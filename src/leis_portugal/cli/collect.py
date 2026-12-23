@@ -922,6 +922,8 @@ def _years(value: str | None, available: list[int]) -> list[int]:
 
 
 def collect_tjue(args) -> int:
+    from leis_portugal.infrastructure.http import HttpClient
+    from leis_portugal.sources.eurlex.client import CellarClient
     from leis_portugal.sources.recolha_local import JsonlStore
 
     if args.tipos.strip().lower() in ("todos", "todas"):
@@ -941,7 +943,7 @@ def collect_tjue(args) -> int:
     _quiet_pdf_warnings()
     years = _years(args.anos, list(range(tjue.FIRST_YEAR, date.today().year + 1)))
     summary = tjue.collect(
-        lambda: tjue.TjueClient(raw=folder / "bruto"), store, kinds, years,
+        lambda: tjue.TjueClient(CellarClient(HttpClient(timeout=120, min_interval=0.3, max_retries=7)), raw=folder / "bruto"), store, kinds, years,
         workers=min(max(args.workers, 1), 4), limit=args.limit, progress=progress,
     )
     states = "; ".join(f"{state}: {count}" for state, count in summary.states.most_common())

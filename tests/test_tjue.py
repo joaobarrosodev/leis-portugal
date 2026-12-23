@@ -169,3 +169,16 @@ def test_falha_de_um_documento_nao_para_a_recolha(tmp_path):
     summary = tjue.collect(lambda: tjue.TjueClient(cellar), store, ["CJ"], [1970])
     assert (summary.saved, summary.failed) == (1, 1)
     assert "61970CJ0001" in store.failures_path("CJ").read_text(encoding="utf-8")
+
+
+def test_para_quando_a_fonte_recusa_as_listagens(tmp_path):
+    cellar = FakeCellar({"61970CJ0001": {"POR": SUMMARY}}, missing_rows=1)
+    summary = tjue.collect(lambda: tjue.TjueClient(cellar), JsonlStore(tmp_path, key="celex"), ["CJ"], range(1970, 1990))
+    assert summary.failed == tjue.MAX_LISTING_FAILURES
+
+
+def test_o_catalogo_guardado_poupa_as_listagens(tmp_path):
+    cellar = FakeCellar({"61970CJ0001": {"POR": full("Fundamentos")}})
+    first = tjue.TjueClient(cellar, raw=tmp_path / "bruto").catalogue("CJ", 1970)
+    cellar.sparql = None
+    assert tjue.TjueClient(cellar, raw=tmp_path / "bruto").catalogue("CJ", 1970) == first

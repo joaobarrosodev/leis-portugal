@@ -29,6 +29,7 @@ import gzip
 import json
 import re
 import threading
+import time
 from collections import Counter
 from collections.abc import Callable, Iterable
 from concurrent.futures import ThreadPoolExecutor
@@ -55,6 +56,10 @@ TEXT_FORMATS = ("xhtml", "html", "fmx4", "txt")
 SHORT_TEXT = 8000
 # Abaixo disto também o inglês pode ser um resumo: compara-se com a língua do processo e o francês.
 VERY_SHORT_TEXT = 3000
+# O catálogo guarda-se e serve durante estes dias: retomar a recolha não repete as listagens.
+CATALOGUE_DAYS = 7
+# Listagens falhadas seguidas a partir das quais se para: a fonte está a recusar pedidos.
+MAX_LISTING_FAILURES = 3
 # Um texto serve se tiver pelo menos esta parte do tamanho do maior.
 COMPLETE_RATIO = 0.6
 
@@ -345,6 +350,17 @@ class TjueClient:
         return rows
 
     def catalogue(self, kind: str, year: int) -> list[Entry]:
+        """Os documentos de um tipo e ano, do ficheiro guardado se for recente."""
+        path = self.raw.parent / "catalogo" / f"{kind}-{year}.json" if self.raw else None
+        if path and path.exists() and time.time() - path.stat().st_mtime < CATALOGUE_DAYS * 86400:
+            return [Entry(**item) for item in json.loads(path.read_text(encoding="utf-8"))]
+        entries = self._catalogue(kind, year)
+        if path:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps([asdict(entry) for entry in entries], ensure_ascii=False), encoding="utf-8")
+        return entries
+
+    def _catalogue(self, kind: str, year: int) -> list[Entry]:
         where = self._where(kind, year)
         entries: dict[str, Entry] = {}
         for row in self._complete(
@@ -530,6 +546,7 @@ def collect(
             summary.states[f"{document.estado} {document.lingua or ''}".strip()] += 1
 
     listing = client_factory()
+    refused = 0
     with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
         for kind in kinds:
             done = store.collected(kind)
@@ -540,7 +557,12 @@ def collect(
                     store.fail(kind, {"ano": year, "erro": str(exc)})
                     summary.failed += 1
                     progress(f"{kind} {year}: a listagem falhou ({exc})")
+                    refused += 1
+                    if refused >= MAX_LISTING_FAILURES:
+                        progress("A fonte está a recusar as listagens: parou aqui. Volte a correr mais tarde, que retoma.")
+                        return summary
                     continue
+                refused = 0
                 pending = [entry for entry in entries if entry.celex not in done]
                 summary.listed += len(entries)
                 summary.skipped += len(entries) - len(pending)

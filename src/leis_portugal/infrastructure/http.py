@@ -17,7 +17,8 @@ class HttpClient:
     """Sessão HTTP educada para fontes públicas.
 
     - espera `min_interval` segundos entre pedidos da mesma sessão;
-    - repete com espera exponencial em erros de rede, 5xx e 429;
+    - repete com espera exponencial em erros de rede, 5xx, 429 e 202 (o CELLAR responde 202 sem dados quando
+      recebe pedidos a mais);
     - qualquer outra resposta diferente de 200 é um `FetchError`.
 
     Não é partilhável entre threads: cada thread usa a sua instância.
@@ -57,13 +58,15 @@ class HttpClient:
                 if attempt == self.max_retries:
                     raise FetchError(f"Falha de acesso a {url}: {exc}") from exc
             else:
-                retryable = response.status_code >= 500 or response.status_code == 429
+                retryable = response.status_code >= 500 or response.status_code in (202, 429)
                 if not retryable:
                     if response.status_code != 200:
                         raise FetchError(f"HTTP {response.status_code} para {url}")
                     return response
                 if attempt == self.max_retries:
-                    raise FetchError(f"HTTP {response.status_code} para {url}")
+                    # A firewall da fonte diz às vezes neste cabeçalho porque recusou («challenge», «block»).
+                    action = response.headers.get("x-amzn-waf-action")
+                    raise FetchError(f"HTTP {response.status_code} para {url}" + (f" (firewall: {action})" if action else ""))
             self._sleep(min(self.max_backoff, 2 ** (attempt + 1)))
         raise FetchError(f"Falha de acesso a {url}")  # pragma: no cover
 
