@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:447729:por
 title: Decreto n.º 24532
 short_title: null
-summary: Autoriza a firma Bernardino Jordão, Filhos & C.ª, Limitada, com sede em Guimarãis, a construir duas linhas de transporte
-  de energia eléctrica, a 12500 volts, de Guimarãis a Caldas das Taipas e de Guimarãis a Covas, e seus ramais, à mesma tensão,
+summary: Autoriza a firma [nome], Filhos & C.ª, Limitada, com sede em Guimarãis, a construir duas linhas de transporte de
+  energia eléctrica, a 12500 volts, de Guimarãis a Caldas das Taipas e de Guimarãis a Covas, e seus ramais, à mesma tensão,
   no concelho de Guimarãis
 jurisdiction: portugal
 territory: null
@@ -28,7 +28,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

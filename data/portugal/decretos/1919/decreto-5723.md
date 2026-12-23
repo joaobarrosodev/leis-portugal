@@ -3,9 +3,7 @@ schema_version: '1.0'
 id: pt:dre:274977:por
 title: Decreto n.º 5723
 short_title: null
-summary: Decreto n.  5723, concedendo uma pensão a D. Maria Inácia de Faria Machado Pinto Robi Miranda Pereira, de 900$00,
-  em homenagem a seus heróicos filhos, os oficiais João de Faria Machado Robi Miranda Pereira e Sebastião Luís de Faria Machado
-  Pinto Robi Miranda Pereira
+summary: Decreto n. 5723, concedendo uma pensão a [nome], de 900$00, em homenagem a seus heróicos filhos, os oficiais [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

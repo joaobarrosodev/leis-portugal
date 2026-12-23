@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:213177:por
 title: Decreto n.º 19635
 short_title: null
-summary: Determina que na relação de que trata o artigo 2.º do decreto n.º 19219 seja substituído o nome do semafórico Augusto
-  Pinto Pantaleão, da estação de Leixões, pelo do semafórico Francisco de Assis Ferraz Bettencourt Leça, da estação da Ponta
-  da Ferraria
+summary: Determina que na relação de que trata o artigo 2.º do decreto n.º 19219 seja substituído o nome do semafórico [nome],
+  da estação de Leixões, pelo do semafórico [nome], da estação da Ponta da Ferraria
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

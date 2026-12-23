@@ -3,10 +3,10 @@ schema_version: '1.0'
 id: pt:dre:506237:por
 title: Decreto n.º 20635
 short_title: null
-summary: Autoriza o Ministro das Finanças a aceitar, em nome do Estado, a arbitragem proposta pela viúva e filhos de Júlio
-  Biel ou Júlio Emílio Biel, para o efeito da verificação e avaliação das perdas e danos que lhes resultaram do procedimento
-  que para com êles e para com seu marido e pai, o mesmo Estado adoptou considerando êste como súbdito inimigo após a declaração
-  do estado de guerra entre Portugal e a Alemanha
+summary: Autoriza o Ministro das Finanças a aceitar, em nome do Estado, a arbitragem proposta pela viúva e filhos de [nome]
+  ou [nome], para o efeito da verificação e avaliação das perdas e danos que lhes resultaram do procedimento que para com
+  êles e para com seu marido e pai, o mesmo Estado adoptou considerando êste como súbdito inimigo após a declaração do estado
+  de guerra entre Portugal e a Alemanha
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -28,7 +28,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

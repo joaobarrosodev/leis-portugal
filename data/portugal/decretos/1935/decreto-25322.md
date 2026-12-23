@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:577320:por
 title: Decreto n.º 25322
 short_title: null
-summary: Autoriza o governador geral de Angola a abrir um crédito destinado ao pagamento a Maurice Morlion de diversos materiais
-  de construção para as obras do edifício do pôrto civil do Luvo, da circunscrição civil de S. Salvador do Congo
+summary: Autoriza o governador geral de Angola a abrir um crédito destinado ao pagamento a [nome] de diversos materiais de
+  construção para as obras do edifício do pôrto civil do Luvo, da circunscrição civil de S. Salvador do Congo
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

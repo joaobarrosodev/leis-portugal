@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:167425:por
 title: Decreto n.º 4329
 short_title: null
-summary: Decreto n.º 4329, concedendo a pensão anual vitalícia de 48$00 ao mestre de corneteiros da armada, n.º 1380, Manuel
-  Vicente
+summary: Decreto n.º 4329, concedendo a pensão anual vitalícia de 48$00 ao mestre de corneteiros da armada, n.º 1380, [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

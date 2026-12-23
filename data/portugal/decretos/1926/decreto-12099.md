@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:162859:por
 title: Decreto n.º 12099
 short_title: null
-summary: Considera sem efeito o decreto de 15 de Maio de 1919, que havia demitido Leopoldo Rui Gomes de Oliveira de primeiro
-  secretário de legação - Reintegra e considera na situação de disponibilidade o referido funcionário
+summary: Considera sem efeito o decreto de 15 de Maio de 1919, que havia demitido [nome] de primeiro secretário de legação
+  - Reintegra e considera na situação de disponibilidade o referido funcionário
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

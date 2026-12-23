@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:672081:por
 title: Portaria n.º 7781
 short_title: null
-summary: Declara que William Edward Clode, casado, médico, residente no Funchal, é, para todos os efeitos legais, cidadão
-  português originário, por fôrça do disposto no artigo 18.º e § 2.º do Código Civil Português
+summary: Declara que [nome], casado, médico, residente no [morada], é, para todos os efeitos legais, cidadão português originário,
+  por fôrça do disposto no artigo 18.º e § 2.º do Código Civil Português
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -4,9 +4,9 @@ id: pt:dre:173743:por
 title: Portaria n.º 3210
 short_title: null
 summary: 'Autoriza a mesa administrativa da Misericórdia de Castelo de Vide, distrito de Portalegre, a aceitar a propriedade
-  de todos os bens deixados, com sujeição à cláusula de usufruto, pelo falecido bemfeitor Alfredo Carlos Le Cocq, para a fundação
-  de um albergue de inválidos do trabalho agrícola das freguesias de Santa Maria da Devesa, de S. João Baptista e de Santiago
-  de Castelo de Vide, o qual deverá denominar-se: «Albergue de João José Le-Cocq»'
+  de todos os bens deixados, com sujeição à cláusula de usufruto, pelo falecido bemfeitor [nome], para a fundação de um albergue
+  de inválidos do trabalho agrícola das freguesias de Santa Maria da Devesa, de S. João Baptista e de Santiago de Castelo
+  de Vide, o qual deverá denominar-se: «Albergue de João José Le-Cocq»'
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -29,7 +29,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

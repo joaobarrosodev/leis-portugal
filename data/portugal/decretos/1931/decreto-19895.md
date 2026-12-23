@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:525001:por
 title: Decreto n.º 19895
 short_title: null
-summary: Manda que a acção cível iniciada por Joaquim da Rocha Reis contra o presidente e alguns vogais de uma ex-comissão
-  administrativa da Câmara Municipal de Penafiel e contra o chefe da secretaria da mesma Câmara não possa prosseguir sem a
-  citação do Estado e da referida Câmara Municipal, para o efeito de contra estes sòmente correr tal acção
+summary: Manda que a acção cível iniciada por [nome] contra o presidente e alguns vogais de uma ex-comissão administrativa
+  da Câmara Municipal de Penafiel e contra o chefe da secretaria da mesma Câmara não possa prosseguir sem a citação do Estado
+  e da referida Câmara Municipal, para o efeito de contra estes sòmente correr tal acção
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

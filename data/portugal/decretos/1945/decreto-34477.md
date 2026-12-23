@@ -4,8 +4,7 @@ id: pt:dre:613456:por
 title: Decreto n.º 34477
 short_title: null
 summary: Eleva a partir de 1 de Abril, inclusive, para 1700$00 e 800$00, respectivamente, as pensões mensais que pelo legado
-  instituído pelo falecido arquitecto Ventura Terra e nos termos do decreto-lei n.º 29876 vêm sendo pagas a Ana de Lemos e
-  a Palmira Terra Renda da Costa
+  instituído pelo falecido arquitecto [nome] e nos termos do decreto-lei n.º 29876 vêm sendo pagas a [nome] e a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

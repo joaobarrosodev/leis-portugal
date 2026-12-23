@@ -4,7 +4,7 @@ id: pt:dre:486680:por
 title: Decreto n.º 828
 short_title: null
 summary: Decreto n.º 828, resolvendo, sob consulta do Supremo Tribunal Administrativo, o recurso n.º 14627, em que era recorrente
-  Cândido de Oliveira, do Carvalhal
+  [nome], do [morada]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

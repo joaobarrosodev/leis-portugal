@@ -4,8 +4,8 @@ id: pt:dre:299386:por
 title: Decreto n.º 33621
 short_title: null
 summary: Autoriza a 8.ª Repartição da Direcção Geral da Contabilidade Pública a mandar satisfazer as quantias devidas a dois
-  médicos pelo tratamento dos engenheiros João Alberto Barbosa Carmona e Raúl de Mesquita Lima, gravemente feridos no desastre
-  que vitimou o Ministro das Obras Públicas e Comunicações, engenheiro Duarte Pacheco
+  médicos pelo tratamento dos engenheiros [nome], gravemente feridos no desastre que vitimou o Ministro das Obras Públicas
+  e Comunicações, engenheiro Duarte Pacheco
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

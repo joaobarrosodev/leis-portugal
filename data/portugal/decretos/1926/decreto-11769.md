@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:153877:por
 title: Decreto n.º 11769
 short_title: null
-summary: Reintegra no serviço do exército o ex-capitão de cavalaria, pilôto aviador António de Sousa Maia
+summary: Reintegra no serviço do exército o ex-capitão de cavalaria, pilôto aviador [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

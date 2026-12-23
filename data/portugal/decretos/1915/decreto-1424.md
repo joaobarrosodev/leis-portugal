@@ -4,7 +4,7 @@ id: pt:dre:286126:por
 title: Decreto n.º 1424
 short_title: null
 summary: Decreto n.º 1424, resolvendo, sob consulta do Supremo Tribunal Administrativo, os recursos n.os 14892 e 15080, em
-  que eram recorrentes, respectivamente, a Câmara Municipal de Seia e a Câmara Municipal de Oeiras e José da Costa Cravo
+  que eram recorrentes, respectivamente, a Câmara Municipal de Seia e a Câmara Municipal de [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

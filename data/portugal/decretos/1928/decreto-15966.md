@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:606367:por
 title: Decreto n.º 15966
 short_title: null
-summary: Reintegra no serviço do exército o ex-coronel da arma de cavalaria António Rodrigues Montês
+summary: Reintegra no serviço do exército o ex-coronel da arma de cavalaria [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

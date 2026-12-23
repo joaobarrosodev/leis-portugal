@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:171306:por
 title: Decreto n.º 4608
 short_title: null
-summary: Decreto n.º 4608, determinando ter fôrça de lei o decreto que deu por nula e sem efeito a exoneração de Eduardo Burnay
-  do lugar de delegado de saúde do distrito de Lisboa, publicado no Diário do Govêrno n.º 128, 2.ª série, de 3 de Junho de
-  1918
+summary: Decreto n.º 4608, determinando ter fôrça de lei o decreto que deu por nula e sem efeito a exoneração de [nome] do
+  lugar de delegado de saúde do distrito de Lisboa, publicado no Diário do Govêrno n.º 128, 2.ª série, de 3 de Junho de 1918
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:345357:por
 title: Portaria n.º 2446
 short_title: null
-summary: Portaria n.º 2446, autorizando o traspasse da concessão feita a Manuel Alves do Rio, por decreto de 15 de Maio de
-  1911, para construir um barracão e ponte-cais no antigo Forte das Cabanas, em Peniche
+summary: Portaria n.º 2446, autorizando o traspasse da concessão feita a [nome], por decreto de 15 de Maio de 1911, para construir
+  um barracão e ponte-cais no antigo Forte das Cabanas, em Peniche
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

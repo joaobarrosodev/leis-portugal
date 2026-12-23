@@ -6,8 +6,7 @@ short_title: null
 summary: Concede a transferência para os Serviços Federados Municipais da Região do Basto, de que são componentes as Câmaras
   Municipais de Celorico de Basto, Mondim de Basto e Cabeceiras de Basto, com sede em Cabeceiras de Basto, de todos os direitos
   e encargos inerentes à concessão do aproveitamento hidroeléctrico do rio Ouro (Tâmega), no lugar da Cefra, freguesia de
-  Santa Senhorinha de Basto, concelho de Cabeceiras de Basto, concessão que foi outorgada a Florêncio Leite Pereira de Sousa
-  Lôbo por decreto n.º 27145
+  Santa Senhorinha de Basto, concelho de Cabeceiras de Basto, concessão que foi outorgada a [nome] por decreto n.º 27145
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -29,7 +28,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

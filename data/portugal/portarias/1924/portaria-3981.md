@@ -4,8 +4,8 @@ id: pt:dre:652503:por
 title: Portaria n.º 3981
 short_title: null
 summary: Autoriza a Inspecção Geral dos Serviços de Protecção a Menores Delinqüentes a aceitar, em nome do Estado, uma herança
-  deixada pelo Dr. José da Cunha Navarro e Paiva, para a fundação de um estabelecimento de detenção, reforma ou correcção
-  de menores, ao qual será dado o nome do seu instituïdor
+  deixada pelo Dr. [nome], para a fundação de um estabelecimento de detenção, reforma ou correcção de menores, ao qual será
+  dado o nome do seu instituïdor
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:204229:por
 title: Decreto n.º 5425
 short_title: null
-summary: Decreto n.º 5425, determinando que ao chefe de serviço do quadro geral aduaneiro Luís António dos Reis, nomeado para
-  fazer parte de uma comissão de estudo, sejam abonados os vencimentos que percebia durante o desempenho do lugar que exerceu
-  de chefe da 2.ª Repartição da Direcção Geral das Alfândegas
+summary: Decreto n.º 5425, determinando que ao chefe de serviço do quadro geral aduaneiro [nome], nomeado para fazer parte
+  de uma comissão de estudo, sejam abonados os vencimentos que percebia durante o desempenho do lugar que exerceu de chefe
+  da 2.ª Repartição da Direcção Geral das Alfândegas
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

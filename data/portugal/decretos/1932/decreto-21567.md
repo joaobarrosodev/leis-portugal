@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:563842:por
 title: Decreto n.º 21567
 short_title: null
-summary: Autoriza a inumação do cadáver do benemérito padre João Pedro Ferreira Airosa, fundador do Colégio da Regeneração,
-  de Braga, no sarcófago lateral da igreja do mesmo Colégio
+summary: Autoriza a inumação do cadáver do benemérito padre [nome], fundador do Colégio da Regeneração, de Braga, no sarcófago
+  lateral da igreja do mesmo Colégio
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

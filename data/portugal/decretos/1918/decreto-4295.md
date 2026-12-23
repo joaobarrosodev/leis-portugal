@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:167612:por
 title: Decreto n.º 4295
 short_title: null
-summary: Decreto n.º 4295, concedendo à actriz Ana Pereira uma pensão anual de 900$00, correspondente a aposentação de artista
+summary: Decreto n.º 4295, concedendo à actriz [nome] uma pensão anual de 900$00, correspondente a aposentação de artista
   de 1.ª classe
 jurisdiction: portugal
 territory: null
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

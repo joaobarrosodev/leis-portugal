@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:162102:por
 title: Decreto n.º 12577
 short_title: null
-summary: Reintegra no lugar de conservador do registo predial o bacharel Mateus de Oliveira Monteiro, o qual deverá ser colocado
-  na primeira vaga que se der em conservatórias de comarcas de 1.ª classe
+summary: Reintegra no lugar de conservador do registo predial o bacharel [nome], o qual deverá ser colocado na primeira vaga
+  que se der em conservatórias de comarcas de 1.ª classe
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

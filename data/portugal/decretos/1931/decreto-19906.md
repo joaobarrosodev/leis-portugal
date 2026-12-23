@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:530835:por
 title: Decreto n.º 19906
 short_title: null
-summary: Concede a Lisette de Jesus Rodrigues Jácome, respectivamente pai e madrasta do falecido segundo sargento Manuel Jácome
-  Moreira, n.º 285 da 1.ª comp nhia do batalhão de caçadores n.º 2, promovido a primeiro sargento por decreto de 30 de Maio
-  do corrente ano, a pensão mensal correspondente ao quantitativo dêste pôsto
+summary: Concede a [nome], respectivamente pai e madrasta do falecido segundo sargento [nome], n.º 285 da 1.ª comp nhia do
+  batalhão de caçadores n.º 2, promovido a primeiro sargento por decreto de 30 de Maio do corrente ano, a pensão mensal correspondente
+  ao quantitativo dêste pôsto
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

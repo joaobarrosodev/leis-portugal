@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:676408:por
 title: Decreto n.º 14264
 short_title: null
-summary: Promove a contra-almirante, por distinção, o capitão de mar e guerra Guilherme Ivens Ferraz
+summary: Promove a contra-almirante, por distinção, o capitão de mar e guerra [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

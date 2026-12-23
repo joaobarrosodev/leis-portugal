@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:220174:por
 title: Decreto n.º 282
 short_title: null
-summary: Decreto n.º 282, resolvendo o recurso n.º 13933, em que era recorrente Joaquim José Rodrigues da Silva Júnior
+summary: Decreto n.º 282, resolvendo o recurso n.º 13933, em que era recorrente [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

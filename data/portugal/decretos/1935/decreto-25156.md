@@ -4,7 +4,7 @@ id: pt:dre:379339:por
 title: Decreto n.º 25156
 short_title: null
 summary: Declara caduca a concessão dos aproveitamentos das águas do rio Paiva para a produção de energia eléctrica na oficina
-  denominada Espiunca, no concelho de Arouca, outorgada a Martinho Pinto de Miranda Montenegro (Conde de Castelo de Paiva)
+  denominada Espiunca, no concelho de Arouca, outorgada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

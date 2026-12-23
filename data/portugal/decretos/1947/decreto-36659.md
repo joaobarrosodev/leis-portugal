@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:637227:por
 title: Decreto n.º 36659
 short_title: null
-summary: Autoriza o Ministro a conceder a Carlos da Câmara Pinto Coelho o exclusivo de pesquisas e a subsequente exploração
-  dos jazigos de hidrocarbonetos sólidos, líquidos e gasosos, particularmente petróleos, nafta, ozocerite e gás natural, existentes
-  nas áreas da ilha de Timor
+summary: Autoriza o Ministro a conceder a [nome] o exclusivo de pesquisas e a subsequente exploração dos jazigos de hidrocarbonetos
+  sólidos, líquidos e gasosos, particularmente petróleos, nafta, ozocerite e gás natural, existentes nas áreas da ilha de
+  Timor
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

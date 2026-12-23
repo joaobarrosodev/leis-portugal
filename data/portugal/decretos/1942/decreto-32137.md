@@ -4,7 +4,7 @@ id: pt:dre:316094:por
 title: Decreto n.º 32137
 short_title: null
 summary: Abre um crédito para pagamento da indemnização arbitrada por sentença do tribunal colectivo da comarca do Funchal,
-  confirmada pelo acórdão da Relação de Lisboa de 1 de Outubro de 1941, a favor de José Artur Dâmaso
+  confirmada pelo acórdão da Relação de Lisboa de 1 de Outubro de 1941, a favor de [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

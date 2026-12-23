@@ -4,7 +4,7 @@ id: pt:dre:171115:por
 title: Decreto n.º 4548
 short_title: null
 summary: Decreto n.º 4548, concedendo uma pensão anual vitalícia de 48$00 ao primeiro sargento de manobra da armada, n.º 251,
-  Paulo da Costa Gageiro
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

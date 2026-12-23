@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:314226:por
 title: Decreto n.º 32016
 short_title: null
-summary: Abre um crédito destinado ao pagamento de indemnização aos herdeiros de Hermann Burmester e espôsa, fixada por acórdão
-  do Supremo Tribunal de Justiça de 29 de Maio de 1936
+summary: Abre um crédito destinado ao pagamento de indemnização aos herdeiros de [nome] e espôsa, fixada por acórdão do Supremo
+  Tribunal de Justiça de 29 de Maio de 1936
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

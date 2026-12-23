@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:550240:por
 title: Decreto n.º 26158
 short_title: null
-summary: Autoriza a Direcção Geral dos Edifícios e Monumentos Nacionais a celebrar contrato com Adelino Campos Abranches para
-  a execução das obras de conclusão do quartel da guarda nacional republicana em Braço de Prata
+summary: Autoriza a Direcção Geral dos Edifícios e Monumentos Nacionais a celebrar contrato com [nome] para a execução das
+  obras de conclusão do quartel da guarda nacional republicana em Braço de Prata
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

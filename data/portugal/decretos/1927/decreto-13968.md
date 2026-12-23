@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:691665:por
 title: Decreto n.º 13968
 short_title: null
-summary: Concede a pensão de sangue à viúva do patrão da falua do Bugio e sota-patrão do salva-vidas de Paço de Arcos, Quirino
-  António Lopes Júnior
+summary: Concede a pensão de sangue à viúva do patrão da falua do Bugio e sota-patrão do salva-vidas de Paço de Arcos, [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

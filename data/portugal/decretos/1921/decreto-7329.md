@@ -4,7 +4,7 @@ id: pt:dre:361728:por
 title: Decreto n.º 7329
 short_title: null
 summary: Decreto n.º 7329, tornando extensiva à sucursal no Pôrto do Banco Industrial Português, com sede em Lisboa, e à firma
-  comercial João de Melo Abreu, Sucessores Melo Abreu, Limitada, de Ponta Delgada, a permissão para emittirem guias-ouro
+  comercial [nome], Sucessores [nome], Limitada, de Ponta Delgada, a permissão para emittirem guias-ouro
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

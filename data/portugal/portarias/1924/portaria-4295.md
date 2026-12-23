@@ -4,7 +4,7 @@ id: pt:dre:562058:por
 title: Portaria n.º 4295
 short_title: null
 summary: Autoriza o presidente da Comissão de Administração dos Bens das Igrejas do concelho de Braga a outorgar, por parte
-  do Estado, numa escritura pública a celebrar com D. José Maria de Queiroz e Lencastre, nos termos fixados na presente portaria
+  do Estado, numa escritura pública a celebrar com [nome], nos termos fixados na presente portaria
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

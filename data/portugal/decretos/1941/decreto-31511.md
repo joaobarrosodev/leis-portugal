@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:370858:por
 title: Decreto n.º 31511
 short_title: null
-summary: Autoriza a 11.ª Repartição da Direcção Geral da Contabilidade Pública a mandar satisfazer a D. Maria Rosa Catarino
-  Baptista da Costa a importância relativa à concessão do subsídio de funeral pelo falecimento de seu marido, Luiz Baptista
-  da Costa, que prestou serviço no Instituto Geográfico e Cadastral
+summary: Autoriza a 11.ª Repartição da Direcção Geral da Contabilidade Pública a mandar satisfazer a [nome] a importância
+  relativa à concessão do subsídio de funeral pelo falecimento de seu marido, [nome], que prestou serviço no Instituto Geográfico
+  e Cadastral
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

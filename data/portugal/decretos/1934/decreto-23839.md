@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:463210:por
 title: Decreto n.º 23839
 short_title: null
-summary: Declara de utilidade pública a concessão feita pela Câmara Municipal de Vale de Cambra a António de Almeida Pinho
-  para distribuïção de energia eléctrica para iluminação e fôrça motriz na área do concelho de Vale de Cambra
+summary: Declara de utilidade pública a concessão feita pela Câmara Municipal de Vale de Cambra a [nome] para distribuïção
+  de energia eléctrica para iluminação e fôrça motriz na área do concelho de Vale de Cambra
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

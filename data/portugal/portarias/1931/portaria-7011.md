@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:210066:por
 title: Portaria n.º 7011
 short_title: null
-summary: Concede o título e honras de cônsul geral de Portugal ao antigo cônsul de Portugal em Lausanne, António de Portugal
-  de Faria (Marquês de Faria)
+summary: Concede o título e honras de cônsul geral de Portugal ao antigo cônsul de Portugal em Lausanne, [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -26,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

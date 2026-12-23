@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:376657:por
 title: Decreto n.º 24963
 short_title: null
-summary: Isenta de direitos de importação vários objectos oferecidos ao tenente aviador Humberto da Cruz e ao mecânico que
-  o acompanhou na sua recente viagem aérea a Timor
+summary: Isenta de direitos de importação vários objectos oferecidos ao tenente aviador [nome] e ao mecânico que o acompanhou
+  na sua recente viagem aérea a Timor
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

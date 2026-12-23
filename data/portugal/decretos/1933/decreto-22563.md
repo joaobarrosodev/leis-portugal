@@ -4,8 +4,8 @@ id: pt:dre:321092:por
 title: Decreto n.º 22563
 short_title: null
 summary: Autoriza a comissão administrativa da Câmara Municipal de Anadia a expropriar, por utilidade pública e urgente, o
-  terreno, muros e cocheira situados naquela vila, pertencentes aos credores de António Ferreira Duarte, destinados à construção
-  de um mercado municipal
+  terreno, muros e cocheira situados naquela vila, pertencentes aos credores de [nome], destinados à construção de um mercado
+  municipal
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +27,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

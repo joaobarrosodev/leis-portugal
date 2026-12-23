@@ -4,8 +4,7 @@ id: pt:dre:529041:por
 title: Decreto n.º 34650
 short_title: null
 summary: Autoriza a 6.ª Repartição da Direcção Geral da Contabilidade Pública a mandar satisfazer uma quantia em dívida a
-  António Goulart Cardoso, respeitante às rendas, nos anos de 1939 a 1941, do terreno onde está instalada a Estação Rádio
-  Naval da Horta
+  [nome], respeitante às rendas, nos anos de 1939 a 1941, do terreno onde está instalada a Estação Rádio Naval da Horta
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

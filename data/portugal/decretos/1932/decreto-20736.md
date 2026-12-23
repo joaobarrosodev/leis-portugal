@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:484457:por
 title: Decreto n.º 20736
 short_title: null
-summary: Autoriza a casa bancária H. Figueira da Silva, do Funchal, a concorrer, por intermédio da sua comissão liquidatária,
-  às arrematações judiciárias, em execuções promovidas, ainda que por terceiros, contra devedores da casa
+summary: Autoriza a casa bancária [nome], do [morada], a concorrer, por intermédio da sua comissão liquidatária, às arrematações
+  judiciárias, em execuções promovidas, ainda que por terceiros, contra devedores da casa
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

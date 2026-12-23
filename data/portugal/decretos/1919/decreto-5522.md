@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:203844:por
 title: Decreto n.º 5522
 short_title: null
-summary: Decreto n.º 5522, concedendo ao professor de inglês do Liceu de Macau, Henrique Hyndman, a pensão extraordinária
-  de 400$00 anuais
+summary: Decreto n.º 5522, concedendo ao professor de inglês do Liceu de Macau, [nome], a pensão extraordinária de 400$00
+  anuais
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

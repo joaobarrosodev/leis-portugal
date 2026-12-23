@@ -4,7 +4,7 @@ id: pt:dre:410076:por
 title: Decreto n.º 1638
 short_title: null
 summary: Decreto n.º 1638, resolvendo, sob consulta do Supremo Tribunal Administrativo, o recurso n.º 15327, em que era recorrente
-  Joaquim Brandão
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:211861:por
 title: Decreto n.º 19498
 short_title: null
-summary: Concede à viúva e filha do coronel de infantaria João Maria Ferreira do Amaral a pensão mensal de 2000$00, isenta
-  de quaisquer deduções por virtude do direito a montepios
+summary: Concede à viúva e filha do coronel de infantaria [nome] a pensão mensal de 2000$00, isenta de quaisquer deduções
+  por virtude do direito a montepios
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

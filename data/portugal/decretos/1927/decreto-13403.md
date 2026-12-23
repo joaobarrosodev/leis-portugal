@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:457236:por
 title: Decreto n.º 13403
 short_title: null
-summary: Concede à viúva e filhos do tenente do exército Álvaro de Faria Miranda Pinto Roby a pensão de sangue a que têm direito
-  nos termos do decreto n.º 3632, em substituïção da que lhes foi concedida pela lei n.º 1316
+summary: Concede à viúva e filhos do tenente do exército [nome] a pensão de sangue a que têm direito nos termos do decreto
+  n.º 3632, em substituïção da que lhes foi concedida pela lei n.º 1316
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

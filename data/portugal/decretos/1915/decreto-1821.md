@@ -4,7 +4,7 @@ id: pt:dre:410749:por
 title: Decreto n.º 1821
 short_title: null
 summary: Decreto n.º 1821, resolvendo, sob consulta do Supremo Tribunal Administrativo, o recurso n.º 14441, em que era recorrente
-  Álvaro Eduardo Guimarães de Caires
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

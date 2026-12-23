@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:607485:por
 title: Decreto n.º 15995
 short_title: null
-summary: Determina que, a título de compensação pela desvalorização da moeda, seja elevada a pensão legada a D. Eufrásia Terra
-  por seu irmão Ventura Terra
+summary: Determina que, a título de compensação pela desvalorização da moeda, seja elevada a pensão legada a [nome] por seu
+  irmão [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

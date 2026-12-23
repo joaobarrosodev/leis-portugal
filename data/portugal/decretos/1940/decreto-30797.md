@@ -4,8 +4,7 @@ id: pt:dre:196566:por
 title: Decreto n.º 30797
 short_title: null
 summary: Autoriza a 2.ª Repartição da Direcção Geral da Contabilidade Pública a mandar satisfazer a importância respeitante
-  a pensões de sangue do período de 1 de Outubro de 1928 a 30 de Junho de 1929 à pensionista pelo título n.º 5759, Aurora
-  Rodrigues de Abreu
+  a pensões de sangue do período de 1 de Outubro de 1928 a 30 de Junho de 1929 à pensionista pelo título n.º 5759, [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

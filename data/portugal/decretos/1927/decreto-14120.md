@@ -4,7 +4,7 @@ id: pt:dre:690433:por
 title: Decreto n.º 14120
 short_title: null
 summary: Considera de utilidade pública e urgente a expropriação do terreno ocupado pelo edifício da Sociedade Nacional de
-  Belas Artes, confinando com as Ruas de Barata Salgueiro e de Mousinho da Silveira, pertencente aos herdeiros de Barata Salgueiro
+  Belas Artes, confinando com as Ruas de Barata Salgueiro e de Mousinho da Silveira, pertencente aos herdeiros de [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -26,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
