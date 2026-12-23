@@ -1,6 +1,6 @@
 # 2.ª Série do Diário da República: o que falta recolher
 
-Estado a 23/12/2026. O índice de 2015 a 2021 está lido (contagem). Os outros anos vêm de uma amostra e mudam quando o índice acabar.
+Estado a 23/12/2026. O índice de 2015 a 2026 está lido nos dias úteis (contagem, até 22/12/2026). Os outros anos vêm de uma amostra e mudam quando o índice acabar.
 
 ## Contagem de 2015 a 2021
 
@@ -20,6 +20,26 @@ Leram-se os 1.827 dias úteis, sem falhas: 396.482 atos. Faltam os sábados e do
 Os despachos normativos, os regulamentos da CMVM e os avisos do Banco de Portugal estão no acervo, com uma exceção (um despacho normativo). Faltam também 3 resoluções e 13 declarações. As deliberações em extrato (7.074), os louvores, os acórdãos e os contratos não são tipos do vocabulário e ficam fora desta conta, tal como os anúncios de contratação pública.
 
 Dos avisos, despachos, deliberações e restantes tipos sobretudo da 2.ª Série em falta, a triagem pelo sumário põe 11.914 em «regras», 3.862 em «consulta pública» e 172.703 em «pessoas». Das portarias em falta, 1.482 ficam em «pessoas».
+
+## Contagem de 2022 a 2026
+
+Leram-se os 1.297 dias úteis de 3/1/2022 a 22/12/2026, sem falhas: 408.504 atos. Faltam os sábados e domingos.
+
+| Tipo | No Diário | No acervo | Em falta |
+|---|--:|--:|--:|
+| Avisos (com extratos) | 144.207 | 2.436 | 141.771 |
+| Despachos (com extratos) | 75.385 | 1.884 | 73.501 |
+| Editais | 9.364 | 8.175 | 1.189 |
+| Portarias | 4.201 | 3.819 | 382 |
+| Declarações de retificação | 5.542 | 5.269 | 273 |
+| Regulamentos | 6.971 | 6.740 | 231 |
+| Deliberações | 3.679 | 3.572 | 107 |
+| Diretivas | 94 | 33 | 61 |
+
+Faltam também 20 declarações, 19 acordos coletivos de trabalho, 9 despachos normativos e 2 regulamentos da CMVM. Ao todo são 217.565 atos em falta. Ficam fora desta conta os tipos que não estão no vocabulário, como na contagem anterior.
+
+- **Pela triagem:** 8.325 em «regras», 4.802 em «consulta pública», 14.136 em «competências», 2.614 em «ensino», 15.911 em «outros» e 171.777 em «pessoas».
+- **Tipos principais:** dos 666 em falta, 568 são de janeiro a julho de 2022 (562 até março) e 97 de outubro a dezembro de 2026.
 
 ## Os sitemaps do DRE não servem de total
 
