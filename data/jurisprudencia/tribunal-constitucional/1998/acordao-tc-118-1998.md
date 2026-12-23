@@ -113,7 +113,7 @@ Exposição preliminar nos termos do nº 1 do artigo 78º-A da Lei nº 28/82, de
 
 1.- O magistrado do Ministério Público na comarca de Povoação instaurou acção declarativa constitutiva com processo ordinário - investigação de paternidade - contra R..., identificado nos autos.
 
-O Tribunal do Círculo Judicial de Ponta Delgada, por sentença de 10 de Julho de 1995, julgou a acção procedente por provada e, consequentemente, declarou o menor Luís Miguel Cabral Mendonça filho do demandado, condenando este a reconhecê-lo como seu filho e ordenando a rectificação do respectivo assento de nascimento.
+O Tribunal do Círculo Judicial de Ponta Delgada, por sentença de 10 de Julho de 1995, julgou a acção procedente por provada e, consequentemente, declarou o menor [nome] filho do demandado, condenando este a reconhecê-lo como seu filho e ordenando a rectificação do respectivo assento de nascimento.
 
 Interposto recurso, o Tribunal da Relação de Lisboa, por acórdão de 14 de Novembro de 1996, negou provimento ao mesmo, confirmando a sentença da 1ª instância.
 

@@ -91,7 +91,7 @@ I – RELATÓRIO
 
 2. O arguido recorreu dessa decisão para o TRP, terminando esse recurso com as seguintes conclusões (como transcritas no primeiro acórdão do TRP a seguir referido):
 
-«1ª - O Tribunal a quo condenou o aqui A, alterando a acusação um crime de roubo simples, p. e p. pelo artigo 210º, nº 1, do C.P, no âmbito do NUIPC 317/22.3 PAVNG - Apenso C, na pessoa do ofendido Tiago Costa, numa pena de 1 (um) ano e 10 (dez) meses de prisão.
+«1ª - O Tribunal a quo condenou o aqui A, alterando a acusação um crime de roubo simples, p. e p. pelo artigo 210º, nº 1, do C.P, no âmbito do NUIPC 317/22.3 PAVNG - Apenso C, na pessoa do ofendido [nome], numa pena de 1 (um) ano e 10 (dez) meses de prisão.
 
 2ª - Segundo o Acórdão da TRP, do Relator Pedro Afonso Lucas, proc. n.º 614/15.4GBAGD-C.P1, de 24/01/2024, consultável in dgsi.pt., I - A condenação por crime de roubo na sua forma simples, previsto e punido nos termos do art.º 210/1 do Cód. Penal, não se mostra excluída da aplicação do perdão previsto na Lei 38-A/2023, de 2 de agosto”.
 

@@ -123,19 +123,19 @@ Todavia, salvo o devido respeito e melhor opinião, o Acórdão recorrido nada s
 
 Por outro lado, com o devido respeito, o acórdão faz uma interpretação inconstitucional, na medida em que da sua fundamentação não resulta claro o raciocínio lógico que permite aceitar a condenação do arguido. Em primeiro lugar, o acórdão entende manter a mesma condenação ao arguido.
 
-Mas admite dar apenas relevância, na verdade e em concreto ao primeiro ato sexual perpetrado pelo arguido e Melissa Poças.
+Mas admite dar apenas relevância, na verdade e em concreto ao primeiro ato sexual perpetrado pelo arguido e [nome].
 
 Veja-se nesse sentido o que é dito no acórdão que por um lado entende:
 
-Por mais de uma vez acima se deixou dito que o cerne da questão, nos autos, no que se refere ao relacionamento do arguido com a menor Melissa Poças Dias, prende-se com o preenchimento do conceito «abuso da inexperiência» como meio para a prática de ato sexual de relevo com menor de 14 a 16 anos de idade - é o que linearmente resulta do texto do nº 1 do artigo 173º do Código Penal"
+Por mais de uma vez acima se deixou dito que o cerne da questão, nos autos, no que se refere ao relacionamento do arguido com a menor [nome], prende-se com o preenchimento do conceito «abuso da inexperiência» como meio para a prática de ato sexual de relevo com menor de 14 a 16 anos de idade - é o que linearmente resulta do texto do nº 1 do artigo 173º do Código Penal"
 
 Mas, por outro lado, a mesma decisão estabelece:
 
-O acento tónico do ponto 7- da matéria de facto provada manifestamente antes se reconduz ao início do relacionamento entre o arguido e a Melissa Poças Dias, concretamente ao ascendente emocional de que o arguido dispunha sobre a Melissa Poças Dias que abriu caminho ao início da relação Isto é, o que resulta demonstrado e apurado na decisão ora reclamada é que a conduta do arguido se subsume ao início da relação.
+O acento tónico do ponto 7- da matéria de facto provada manifestamente antes se reconduz ao início do relacionamento entre o arguido e a [nome], concretamente ao ascendente emocional de que o arguido dispunha sobre a [nome] que abriu caminho ao início da relação Isto é, o que resulta demonstrado e apurado na decisão ora reclamada é que a conduta do arguido se subsume ao início da relação.
 
 Por isso, com o devido respeito, tal entendimento não podia resultar num acervo de 8 crimes, mas apenas em 1 crime,
 
-Até porque, se verifica a dificuldade da decisão reclamada ignorar o relacionamento e a abundância de relações entre arguido e Melissa Poças.
+Até porque, se verifica a dificuldade da decisão reclamada ignorar o relacionamento e a abundância de relações entre arguido e [nome].
 
 E por isso, parece-nos que resolveu considerar apenas a primeira relação.
 

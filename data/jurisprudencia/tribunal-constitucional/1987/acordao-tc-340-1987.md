@@ -107,17 +107,17 @@ A prevalência de tais valores sobre o direito de não ser privado da propriedad
 
 Do processo constam os seguintes factos com interesse para a decisão:
 
-a) No dia 19 de Agosto de 1985, os réus José Luís e Manuel António, em Sesimbra, apoderaram-se do veículo automóvel de matrícula FB-25-88, pertencente a Mário da Silva Porto Carita;
+a) No dia 19 de Agosto de 1985, os réus José Luís e Manuel António, em Sesimbra, apoderaram-se do veículo automóvel de matrícula FB-25-88, pertencente a [nome];
 
 b) Na posse do veículo, dirigiram-se para Setúbal já na companhia do R. Vasco;
 
-c) Nesta cidade, combinaram apoderar-se da carteira de Maria Celeste Veríssimo, que se dirigia para o seu local de trabalho;
+c) Nesta cidade, combinaram apoderar-se da carteira de [nome], que se dirigia para o seu local de trabalho;
 
 d) Conforme o acordado, o réu Manuel António passou para o banco traseiro do veículo e o José Luís tomou conta do volante;
 
-e) Entretanto, o réu Vasco saiu do veículo e, aproximando-se por detrás da ofendida Celeste, deu um forte esticão na mala que ela usava na mão direita, tentando arrancar-lha;
+e) Entretanto, o réu Vasco saiu do veículo e, aproximando-se por detrás da ofendida [nome], deu um forte esticão na mala que ela usava na mão direita, tentando arrancar-lha;
 
-f) Como o não conseguisse, empurrou violentamente a Celeste para a frente, fazendo-a cair;
+f) Como o não conseguisse, empurrou violentamente a [nome] para a frente, fazendo-a cair;
 
 g) Então, agarrou na mala e entrou no veículo que se pôs, de imediato, em marcha;
 

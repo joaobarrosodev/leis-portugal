@@ -113,7 +113,7 @@ l- Está o recorrente condenado pelo crime de violência doméstica p.p no Códi
 
 "4) Desde o início do casamento a vida do casal foi pautada por frequentes agressões físicas do arguido à ofendida, tendo aquele por hábito desferir-lhe bofetadas, pontapés, apertões nos braços e empurrões, por vezes atirando-a ao chão."
 
-"5) As agressões físicas ocorreram até ao ano de 2015, tiveram lugar mesmo durante a gravidez da filha Patrícia e provocaram na ofendida hematomas em diversas partes do corpo, nomeadamente nos braços e na região ocular"
+"5) As agressões físicas ocorreram até ao ano de 2015, tiveram lugar mesmo durante a gravidez da filha [nome] e provocaram na ofendida hematomas em diversas partes do corpo, nomeadamente nos braços e na região ocular"
 
 com a devida vénia
 

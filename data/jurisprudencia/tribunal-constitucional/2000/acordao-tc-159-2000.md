@@ -91,7 +91,7 @@ I
 
 O magistrado, que não deixa de reconhecer, no entanto, inexistir unanimidade de opiniões quanto à interpretação a conceder à norma do nº 2 do artigo 101º do Código de Processo Penal (CPP), após invocar os artigos 18º, nº 1, 204º e 277º, nº 1, da Constituição da República (CR), não aplicou, por inconstitucionalidade, aquela norma "com o sentido de a mesma, nos casos de documentação da audiência de julgamento mediante gravação magnetofónica ou audiovisual, impor a transcrição do teor da respectiva gravação para a acta porquanto tal interpretação viola o disposto nos artigos 20º, nº 5, e 32º, nºs. 1 e 2, da Constituição da República Portuguesa o que, desde já, declaro".
 
-Os autos prosseguiram a sua normal tramitação e, posteriormente, em 7 de Julho seguinte, seria proferida decisão, objecto de recurso para o Tribunal da Relação do Porto por parte do queixoso, Manuel Ferreira Ribeiro, constituído assistente nos autos.
+Os autos prosseguiram a sua normal tramitação e, posteriormente, em 7 de Julho seguinte, seria proferida decisão, objecto de recurso para o Tribunal da Relação do Porto por parte do queixoso, [nome], constituído assistente nos autos.
 
 Entretanto, perante o juízo de inconstitucionalidade formulado, com a consequente desaplicação normativa, o magistrado do Ministério Público competente interpôs recurso para o Tribunal Constitucional, ao abrigo da alínea a) do nº 1 do artigo 70º da Lei nº 28/82, de 15 de Novembro, para apreciação da questão de constitucionalidade levantada.
 

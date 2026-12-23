@@ -101,7 +101,7 @@ I. Relatório
 
 2. Condenar o arguido A. nas penas acessórias de proibição de exercer profissão, emprego, funções ou atividades, públicas ou privadas, cujo exercício envolva contacto regular com menores e na pena acessória de proibição de assumir a confiança de menor, em especial a adoção, tutela, curatela, acolhimento familiar, apadrinhamento civil, entrega, guarda ou confiança de menor, nos termos previstos no art.º artigo 69.º-B n.º 2 e art.º artigo 69.º-C n.º 2, ambos do Código Penal, pelo período de 5 (cinco) anos.
 
-3. Ao abrigo do disposto no art. 82.º-A do CPP, condenar o arguido a pagar à ofendida Ana Carolina a quantia de €5.000,00 (cinco mil euros).
+3. Ao abrigo do disposto no art. 82.º-A do CPP, condenar o arguido a pagar à ofendida [nome] a quantia de €5.000,00 (cinco mil euros).
 
 […]»
 
