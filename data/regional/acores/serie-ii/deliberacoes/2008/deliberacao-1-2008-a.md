@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2133968:por
 title: Deliberação n.º 1/2008/A
 short_title: null
-summary: Dedicação exclusiva - Dr. Dinis Manuel Pacheco Martins
+summary: Dedicação exclusiva - Dr. [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -82,6 +83,6 @@ validation:
 
 # Deliberação n.º 1/2008/A
 
-Por deliberação do Conselho de administração do Hospital do Divino Espírito Santo de Ponta Delgada, EPE de 23 de Janeiro de 2008, autorizado a passagem ao regime de dedicação exclusiva de 42 horas semanais com efeitos a 24 de Janeiro de 2008, ao Chefe de Serviço de Cardiologia, Dr. Dinis Manuel Pacheco Martins.
+Por deliberação do Conselho de administração do Hospital do Divino Espírito Santo de Ponta Delgada, EPE de 23 de Janeiro de 2008, autorizado a passagem ao regime de dedicação exclusiva de 42 horas semanais com efeitos a 24 de Janeiro de 2008, ao Chefe de Serviço de Cardiologia, Dr. [nome].
 
 28 de Janeiro de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:31114726:por
 title: Resolução n.º 201/2002
 short_title: null
-summary: "Desclassifica o moínho de vento propriedade de Saúl Fontes Chaves, situado em Vila do Porto, Santa Maria. Revoga\
-  \ a Resolução nº 107/2001, de 2 de Agosto.\0"
+summary: Desclassifica o moínho de vento propriedade de [nome], situado em Vila do Porto, Santa Maria. Revoga a Resolução
+  nº 107/2001, de 2 de Agosto.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

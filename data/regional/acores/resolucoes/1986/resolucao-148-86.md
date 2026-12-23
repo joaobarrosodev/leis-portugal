@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30973417:por
 title: Resolução n.º 148/86
 short_title: null
-summary: "Adjudica ao construtor naval José Teixeira a construção do casco e superestrutura de uma embarcação de pesca, pelo\
-  \ preço de 38 000 000$00.\0"
+summary: Adjudica ao construtor naval [nome] a construção do casco e superestrutura de uma embarcação de pesca, pelo preço
+  de 38 000 000$00.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: not_in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30983489:por
 title: Resolução n.º 242/83
 short_title: null
-summary: "Declara dispensar a realização do concurso público e limitado respeitante à obra de construção de um edificio escolar\
-  \ primário R3, no lugar da Ribeira do Meio, concelho das Lajes do Pico, e adjudicá-la a José Almério Brum Macedo.\0"
+summary: Declara dispensar a realização do concurso público e limitado respeitante à obra de construção de um edificio escolar
+  primário R3, no lugar da Ribeira do Meio, concelho das Lajes do Pico, e adjudicá-la a [nome].
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

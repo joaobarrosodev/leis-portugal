@@ -4,8 +4,7 @@ id: pt:dre:107975391:por
 title: Resolução n.º 96/2017
 short_title: null
 summary: Transfere para o Hospital do Divino Espírito Santo de Ponta Delgada, EPER, sob a forma de cedência, a título definitivo
-  e gratuito, os bens imóveis, deixados em testamento ao INAT, pela Senhora Dona Ema do Canto Rego Leite, por testamento de
-  6 de abril de 1964.
+  e gratuito, os bens imóveis, deixados em testamento ao INAT, pela Senhora [nome], por testamento de 6 de abril de 1964.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -29,6 +28,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

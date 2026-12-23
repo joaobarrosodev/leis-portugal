@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:30967544:por
 title: Resolução n.º 20/86
 short_title: null
-summary: "Atribui a \"Ilídio Brasil\", empresa com sede na Calheta, S. Jorge, o benefício de apoio financeiro num total de\
-  \ 6.355 contos.\0"
+summary: Atribui a "[nome]", empresa com sede na Calheta, S. Jorge, o benefício de apoio financeiro num total de 6.355 contos.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +27,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

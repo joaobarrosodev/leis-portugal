@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:31778122:por
 title: Resolução n.º 156/2010
 short_title: null
-summary: "Declara a utilidade pública, com carácter de urgência, da expropriação da moradia sita à Rua do Saco, n.º 12, freguesia\
-  \ da Agualva, concelho da Praia da Vitória, necessária à execução da Empreitada de concepção-construção de limpeza e renaturalização\
-  \ da Ribeira da Agualva e da Empreitada de concepção-construção do reperfilamento do leito da Ribeira da Agualva.\0"
+summary: Declara a utilidade pública, com carácter de urgência, da expropriação da moradia [morada], freguesia da Agualva,
+  concelho da Praia da Vitória, necessária à execução da Empreitada de concepção-construção de limpeza e renaturalização da
+  Ribeira da Agualva e da Empreitada de concepção-construção do reperfilamento do leito da Ribeira da Agualva.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -29,6 +29,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

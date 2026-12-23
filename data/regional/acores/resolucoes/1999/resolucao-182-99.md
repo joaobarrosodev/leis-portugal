@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:31013229:por
 title: Resolução n.º 182/99
 short_title: null
-summary: "Autoriza a cedência de uma habitação, sita ao Lugar do Pasteleiro, na Horta, a agregado familiar, vitima do sismo\
-  \ de 9 de Julho de 1998.\0"
+summary: Autoriza a cedência de uma habitação, [morada], a agregado familiar, vitima do sismo de 9 de Julho de 1998.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +27,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

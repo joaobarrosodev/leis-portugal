@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30991436:por
 title: Resolução n.º 194/85
 short_title: null
-summary: "Adjudica à firma Raul Paim e Filhos a aquisição de uma tractor semi-reboque destinado ao Programa de Desenvolvimento\
-  \ Agro-Pecuário da Ilha do Pico.\0"
+summary: Adjudica à firma [nome] a aquisição de uma tractor semi-reboque destinado ao Programa de Desenvolvimento Agro-Pecuário
+  da Ilha do Pico.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

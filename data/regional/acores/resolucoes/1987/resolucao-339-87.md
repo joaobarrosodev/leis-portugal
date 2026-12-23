@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:30966327:por
 title: Resolução n.º 339/87
 short_title: null
-summary: "Dispensa a realização de concurso público, limitado e consultas para a elaboração do projecto das novas instalações\
-  \ para o Departamento de Oceanografia e Pescas - Ilha do Faial, bem como contratar com o Arquitecto Manuel Correia Fernandes,\
-  \ para o projecto do novo edifício da Assembleia Regional.\0"
+summary: Dispensa a realização de concurso público, limitado e consultas para a elaboração do projecto das novas instalações
+  para o Departamento de Oceanografia e Pescas - Ilha do Faial, bem como contratar com o Arquitecto [nome], para o projecto
+  do novo edifício da Assembleia Regional.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -29,6 +29,7 @@ end_of_validity_date: null
 legal_status: not_in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

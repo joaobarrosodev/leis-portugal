@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:31004491:por
 title: Resolução n.º 127/81
 short_title: null
-summary: "Autoriza Clementina Ferreira de Sousa Relvas a exercer as funções públicas de resposável pela assistência pedagógica\
-  \ à disiciplina de francês, com o vencimento de Técnico Superior de 1ª classe.\0"
+summary: Autoriza [nome] a exercer as funções públicas de resposável pela assistência pedagógica à disiciplina de francês,
+  com o vencimento de Técnico Superior de 1ª classe.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

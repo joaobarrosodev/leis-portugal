@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1073161:por
 title: Deliberação n.º 45/2008/A
 short_title: null
-summary: Cessação de horário acrescido - Maria Manuela Velozo Silos Cunha Correia
+summary: Cessação de horário acrescido - [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -82,6 +83,6 @@ validation:
 
 # Deliberação n.º 45/2008/A
 
-Por deliberação de 13 de Agosto de 2008 do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada E.P.E, foi deliberado a cessação do horário acrescido à Enfermeira Maria Manuela Velozo Silos Cunha Correia, com efeitos a 01 de Novembro de 2008
+Por deliberação de 13 de Agosto de 2008 do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada E.P.E, foi deliberado a cessação do horário acrescido à Enfermeira [nome], com efeitos a 01 de Novembro de 2008
 
 21 de Agosto de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

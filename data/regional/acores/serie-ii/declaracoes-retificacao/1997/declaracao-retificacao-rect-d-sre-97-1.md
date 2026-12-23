@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:128071771:por
 title: Declaração de Rectificação n.º RECT/D/SRE/97/1
 short_title: null
-summary: Retifica o Despacho D/SRJECIE/96/105, de 17 de dezembro, referente à nomeação do  licenciado em Direito, Adelino
-  Couto Rodrigues da Silva.
+summary: Retifica o Despacho D/SRJECIE/96/105, de 17 de dezembro, referente à nomeação do licenciado em Direito, [nome].
 jurisdiction: regional
 territory: acores
 document_type: declaracao-retificacao
@@ -28,6 +27,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

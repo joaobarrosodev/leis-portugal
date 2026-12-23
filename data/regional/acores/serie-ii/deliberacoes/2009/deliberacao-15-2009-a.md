@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:789718:por
 title: Deliberação n.º 15/2009/A
 short_title: null
-summary: Nomeação de Antelma Maria Dias Bettencourt Domingos
+summary: Nomeação de [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -82,6 +83,6 @@ validation:
 
 # Deliberação n.º 15/2009/A
 
-Por deliberação do conselho de administração do Hospital Divino Espírito Santo de Ponta Delgada, E. P. E., foi nomeada Técnica Especialista de 1.ª Classe de Cardiopneumologia, Escalão I, Índice 195, Antelma Maria Dias Bettencourt Domingos
+Por deliberação do conselho de administração do Hospital Divino Espírito Santo de Ponta Delgada, E. P. E., foi nomeada Técnica Especialista de 1.ª Classe de Cardiopneumologia, Escalão I, Índice 195, [nome]
 
 19 de Dezembro de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

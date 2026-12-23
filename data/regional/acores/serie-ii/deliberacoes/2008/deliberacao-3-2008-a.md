@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1805907:por
 title: Deliberação n.º 3/2008/A
 short_title: null
-summary: Nomeação como enfermeiro - Bruno Nicola Alonso Salgueiro
+summary: Nomeação como enfermeiro - [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -84,6 +85,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 30 de Janeiro de 2008, nomeado Enfermeiro Nível I Escalão 1 Índice 114:
 
-- Bruno Nicola Alonso Salgueiro.
+- [nome].
 
 8 de Fevereiro de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

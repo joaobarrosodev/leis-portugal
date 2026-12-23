@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2022326:por
 title: Deliberação n.º 31/2009/A
 short_title: null
-summary: Licença parental de 15 dias do Dr. Hernâni Oliveira Resendes
+summary: Licença parental de 15 dias do Dr. [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -82,6 +83,6 @@ validation:
 
 # Deliberação n.º 31/2009/A
 
-Por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada E. P. E., de 16 de Janeiro de 2009, foi autorizada a licença parental de 15 dias ao Dr. Hernâni Oliveira Resendes a partir do dia 22 de Fevereiro de 2009.
+Por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada E. P. E., de 16 de Janeiro de 2009, foi autorizada a licença parental de 15 dias ao Dr. [nome] a partir do dia 22 de Fevereiro de 2009.
 
 27 de Janeiro de 2009. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

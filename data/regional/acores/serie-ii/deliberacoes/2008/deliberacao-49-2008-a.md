@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1528000:por
 title: Deliberação n.º 49/2008/A
 short_title: null
-summary: Autorização de licença sem vencimento por 90 dias a Maria Carlota Vieira
+summary: Autorização de licença sem vencimento por 90 dias a [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -82,6 +83,6 @@ validation:
 
 # Deliberação n.º 49/2008/A
 
-Por deliberação do conselho de administração de 17 de Setembro de 2008 do Hospital Divino Espírito Santo de Ponta Delgada, E. P. E, foi autorizada a licença sem vencimento por 90 dias, com efeitos a 1 de Novembro de 2008, à técnica de diagnóstico e terapêutica, terapeuta ocupacional especialista, Maria Carlota Celorico Moreira Pacheco Vieira.
+Por deliberação do conselho de administração de 17 de Setembro de 2008 do Hospital Divino Espírito Santo de Ponta Delgada, E. P. E, foi autorizada a licença sem vencimento por 90 dias, com efeitos a 1 de Novembro de 2008, à técnica de diagnóstico e terapêutica, terapeuta ocupacional especialista, [nome].
 
 14 de Novembro de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

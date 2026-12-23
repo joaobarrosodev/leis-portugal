@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:30976466:por
 title: Resolução n.º 79/85
 short_title: null
-summary: "Homologa o acordo de saneamento económico-financeiro a celebrar entre a António Ribeiro Casanova e várias Instituições\
-  \ de Crédito.\0"
+summary: Homologa o acordo de saneamento económico-financeiro a celebrar entre a [nome] e várias Instituições de Crédito.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +27,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:30992324:por
 title: Resolução n.º 7/82
 short_title: null
-summary: "Autoriza o capitão Jaime Bento Vieitas, na situação de reformado a exercer funções docentes na Escola Secundária\
-  \ Antero de Quental.\0"
+summary: Autoriza o capitão [nome], na situação de reformado a exercer funções docentes na Escola Secundária Antero de Quental.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +27,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

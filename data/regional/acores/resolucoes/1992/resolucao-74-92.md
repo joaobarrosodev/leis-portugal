@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30940424:por
 title: Resolução n.º 74/92
 short_title: null
-summary: "Atribui ao mestre pescador José Eduardo Moniz Terceira um subsídio a fundo perdido e um empréstimo reembolsável,\
-  \ nos valores de, respectivamente, 11 475 000$00 e 72 675 000$00 destinado à construção de um navio de pesca costeira de\
-  \ 15,30 metros de comprim\0"
+summary: Atribui ao mestre pescador [nome] um subsídio a fundo perdido e um empréstimo reembolsável, nos valores de, respectivamente,
+  11 475 000$00 e 72 675 000$00 destinado à construção de um navio de pesca costeira de 15,30 metros de comprim
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -29,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30984991:por
 title: Resolução n.º 170/84
 short_title: null
-summary: "Autoriza o professor aposentado Manuel Vieira Custódio a exercer, nos anos lectivos de 83/84 e 84/85, as funções\
-  \ públicas remuneradas no Centro de Educação Especial dos Açores.\0"
+summary: Autoriza o professor aposentado [nome] a exercer, nos anos lectivos de 83/84 e 84/85, as funções públicas remuneradas
+  no Centro de Educação Especial dos Açores.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
