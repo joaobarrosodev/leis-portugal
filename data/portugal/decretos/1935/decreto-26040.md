@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26040-1935-537630
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26040-1935-537630
+  content_url: https://files.diariodarepublica.pt/1s/1935/11/26200/16671668.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:29:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9ef5447425270cc6889bace5866575d4b10ec7a4ff4bc4ac177fafac369c255b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,132 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:29:42Z'
+  checked_at: '2026-12-23T14:48:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26040
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/26200/16671668.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/26200/16671668.pdf)
+
+Considerando que é necessário evitar a exportação de azeitonas de conserva que pelo seu estado de deficiente sanidade, selecção e calibragem possam prejudicar o bom nome dos produtos portugueses nos mercados externos ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: - . Regulamento do cemércio de exportação de azeitonas de conserva Artigo 1.º O comércio de exportação de azeitonas de conserva de origem metropolitana passa a ser regulado pelo presente decreto. o o .
+
+Art. 2.º E obrigatória a inscrição dos exportadores do azeitonas de conserva no Grémio do Comércio de Exportação de Frutas. -
+
+I— Tipos e qualidades
+
+Art. 3.º Na azeitona de conserva destinada aos mercados externos consideram-se os. seguintes tipos:
+
+a) Tipos regionais:
+
+1) Azeitonas do tipo Elvas: constituído por azeitonas verdes da variedade Sevilhana produzidas na região de Elvas; .
+
+2) Azeitonas do tipo Douro: constituído por azeitonas de conserva oriundas da região duriense.
+
+b) Tipos gerais de qualquer proveniência :
+
+1) Azeitonas pretas: constituído por azeitonas de côr preta nos seus diversos tons até ao castanho sépia;
+
+2) Azeitonas verdes: constituido por azeitonas curtidas em verde.
+
+Art. 4.º No tipo de azeitonas de Elvas de exportação consideram-se as seguintes qualidades:
+
+a) N.º 1 ou extra — constituída por azeitonas cujo número não ultrapasse 175 frutos por quilograma;
+
+b) N.º 2 ou superior — constituída por azeitonas cujo número, por quilograma, se encontra compreendido entre 175 e 200 frutos;
+
+c) N.º 3 ou corrente — constituída por azeitonas cujo número, por quilograma, se encontra compreendido entre 200 e 250 frutos.
+
+Art. 5.º No tipo de azeitonas do Douro de exportação consideram-se as seguintes qualidades :
+
+a) N.º 1 ou extra — constituída por azeitonas cujo número não ultrapasse 400 frutos por quilograma;
+
+b) N.º 2 ou corrente —- constituída por azeitonas cujo número, por quilograma, se encontra compreendido entre 400 e 600 frutos.
+
+Art. 6.º No tipo de azeitonas pretas de exportação consideram-se as seguintes qualidades:
+
+a) N.º 1 ou extra — constituída por azeitonas cujo número não ultrapasse 400 frutos por quilograma;
+
+d) N.º 2 ou corrente — constituída por azeitonas cujo número, por quilograma, se encontra compreendido entre 400 e 600 frutos.
+
+Art. 7.º No tipo de azeitonas verdes de exportação consideram-se as seguintes qualidades:
+
+a) N.º 1 ou extra — constituída por azeitonas cujo número não ultrapasse 200 frutos por quilograma;
+
+b) N.º 2 ou superior — constituída por azeitonas cujo número, por quilograma, se encontra compreendido entre 200 6,250 frutos ;
+
+“e N.º 3 ou corrente — constituída por azeitonas cujo número, por quilograma, se encontra compreendido entre 250 e 400 frutos.
+
+Art. 8.º As azeitonas deverão apresentar-se bem conformadas e em perfeito estado de conservação; o conteúdo de cada tara deverá corresponder à qualidade nela designada, permitindo-se uma tolerância de 10 por cento de azeitonas furadas ou deformadas.
+
+II— Taras a) Latas
+
+Art. 9.º Consideram-se como recipientes legais para o acondicionamento das azeitonas de conserva para exportação os seguintes tipos de latas:
+
+a) Latas de 250 gramas de pêso líquido e cêrca de 500 gramas de pêso bruto;
+
+b) De 450 gramas de pêso líquido e cêrca de 1 quilograma de pêso bruto;
+
+c) De 1 quilograma de pêso líquido e cêrca de 28,100 de pêso bruto;
+
+d) De 1,870 de pêso líquido e cêrca de 38,800 de pêso bruto;
+
+e) De 2*5,750 de pêso líquido e cêrca de 5 quilogramas de pêso bruto;
+
+f) De 5 quilogramas de peso líquido e cêrca de 9 quilogramas de pêso bruto;
+
+9) De 10 quilogramas de pêso líquido e cêrca de 16 quilogramas de pêso bruto.
+
+b) Barris
+
+Art. 10.º Os barris considerados legais para o acondicionamento das azeitonas de conserva deverão ter o formato corrente e o seu conteúdo não deverá ultrapassar 20 quilogramas de pêso líquido.
+
+c) Frascos
+
+Art. 11.º Os frascos usados no acondicionamento das azeitonas de conserva poderão ser de qualquer formato e pêso.
+
+Art. 12.º Todos os recipientes deverão indicar em caracteres bem visíveis, litografados, o tipo de azeitonas que contêm, a sua qualidade, o pêso líquido do conteúdo, assim como o nome do fabricante ou exportador.
+
+HI — Verificação e disposições gerais
+
+Art. 13.º Antes de se efectuar qualquer exportação de azeitonas de conserva o exportador comunicá-lo-á, com a devida antecedência, à Divisão dos Serviços Arborícolas e Hortícolas, para se realizar a respectiva verificação comercial.
+
+S 1.º Quando o exportador não seja fabricante deverá indicar, na carta em que é feito o pedido de verificação, o nome do fabricante das conservas que deseja exportar.
+
+§ 2.º São considerados fabricantes para efeitos do parágrafo anterior :
+
+a) Os agricultores que fabriquem exclusivamente as azeitonas produzidas nas propriedades por êles cultivadas;
+
+b) As entidades singulares ou colectivas que provem, perante a Direcção Geral dos Serviços Agrícolas, que são colectadas como fabricantes e que se mostrem habilitadas com o respectivo alvará ou licença.
+
+Art. 14.º À verificação a que se refere o artigo anterior realizar-se-á pela forma seguinte:
+
+a) Em lotes inferiores a 25 caixas por qualidade, pela abertura de uma caixa por qualidade e de uma lata dessas caixas;
+
+b) Em lotes superiores a 25 vaixas por qualidade, pela abertura do máximo de duas caixas por qualidade e de uma lata dessas caixas.
+
+§ único. Quando se trate de taras de pêso superior a 5 quilogramas a verificação far-se-á segundo as normas indicadas na alinea anterior, e, quando seja requerido, será levada a efeito na fábrica, no decurso do acto da fabricação ou posteriormente a êle, correndo porém as despesas realizadas com a deslocação do pessoal verificador por conta do interessado.
+
+Art. 15.º As azeitonas de conserva pagarão as seguintes taxas por quilograma de pêso bruto:
+
+a) 801 de taxa de verificação comercial;
+
+b) 800(5) de taxa para o Grémio do Comércio de Exportação de Frutas.
+
+Art. 16.º Os casos omissos neste decreto serão regalados pelo disposto no decreto-lei n.º 22:800, de 4 de Julho de 1933, que promulga o Estatuto da Fruticultura e Horticultura Nacionais, e nos seus regulamentos.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paçus do Govêrno da República, 12 de Novembro de 1985. — AxróxIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Sebastião Garcia Ramires.

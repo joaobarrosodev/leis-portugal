@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15254-1955-537849
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15254-1955-537849
+  content_url: https://files.diariodarepublica.pt/1s/1955/02/03600/01170118.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:23:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6f06470927bcc4707eedd9ffd65595afbae8c7e760844786a4321239646425da
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:23:10Z'
+  checked_at: '2026-12-23T14:49:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15254
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/02/03600/01170118.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/02/03600/01170118.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, o seguinte:
+
+1) Em Moçambique
+
+Nos termos do artigo 17.º do Decreto n.º 35 770, de 29 de Julho de 1946, com contrapartida nos saldos das contas de exercícios findos:
+
+a) Abrir um crédito especial de 20.000$ para pagamento das despesas de alimentação do técnico de garantia dos estaleiros a bordo do rebocador Macuti.
+
+2) Em Timor
+
+Nos termos do artigo 9.º do Decreto n.º 35 770, de 29 de Julho de 1946:
+
+a) Reforçar com 3.700$ a verba do capítulo 10.º, artigo 230.º, n.º 4), alínea a) «Encargos gerais — Despesas de comunicações fora da província — Transporte de material, fretes e seguros, despachos e outras despesas conexas — À pagar na metrópole», da tabela de despesa 9 ]]D—>——D——— ordinária do orçamento geral de 1954, usando para contrapartida as disponibilidades existentes na verba do capítulo 10.º, artigo 231.º, n.º 2), alínea É) «Encargos gerais — Deslocações do pessoal — Ajudas de custo inerentes às deslocações fora da província — À pagar na metrópole», da mesma tabela de despesa.
+
+Ministério do Ultramar, 15 de Fevereiro de 1955. — Pelo Ministro do Ultramar, Raul Jorge Rodrigues Ventura, Subsecretário de Estado do Ultramar.
+
+Para ser publicada no Boletim Oficial de Moçambique e Timor. - R. Ventura.

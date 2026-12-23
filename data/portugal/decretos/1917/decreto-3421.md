@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3421-1917-495169
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3421-1917-495169
+  content_url: https://files.diariodarepublica.pt/1s/1917/10/17200/09590959.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:36:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4d33acf097c541aa320e6702c9cde203b2626e8e614d507b516104145e2bc704
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:36:13Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3421
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/17200/09590959.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/17200/09590959.pdf)
+
+Os operários jornaleiros da Imprensa Nacional percebem, na sua grande maioria, salários que, conquanto fixados alguns em 1913 ou 1915, são hoje insuficientes para o custeio da vida a mais modesta, dado 0 notável e' rápido encarecimento de todas as subsistências.
+
+“Urge acudir a uma tal situação. Ao Estado é manifestâmente impossível restabelecer a paridade do salário com o custo da vida antes da crise económica desenvolvida pela guerra; procura êle, todavia, minorar o mal, estabelecendo pequenas subvenções extraordinárias ao pessoal dos seus serviços. Assim tem feito já para algumas classes, e vai fazê-lo, no presento decreto, para os assalariados daquele seu importanto estabelecimento, tendo em. consideração, não só as circunstâncias especiais do trabalho. que alguns deles prestam, mas ainda o facto de a muitos ser dado emprêgo, e consequente remuneração, só nos dias úteis.
+
+Para isso, usando das faculdades conferidas pelas leis n.º 373, de 2 de Setembro de 1915, e n.º 491, de 12 de Março de 1916: hei por bem, sob proposta do Ministro do Interior, o ouvido o Conselho de. Ministros, decretar o seguinte: o
+
+Artigo 1.º Aos operários jornaleiros da Imprensa Nacional, cujo salário não exceda a 14, é concedida uma subvenção . extraordinária de $20 por cada dia remunerado. - no
+
+- § único. Para- aqueles cujo salário, superior a lá, não exceda, todavia, a 1980, a subronção extraordinária será de 815, nás mesmas condições.
+
+“ Art. 2.º As subvenções de que trata o artigo anterior o seu & único serão abonadas emquanto durar O estado de guerra, e custeadas pela dotação do Ministério do In terior no orçamento das despesas de guerra. ., ss
+
+Art. 3.º Ficam revogadas as disposições em contrário.
+
+O Presidente do Ministério e Ministro das Finanças e o Ministro do Interior assim o tenham entendido, e façam executar. Paços do Govêrno da República, 5 de Outubro de 1917. — BERNARDINO MACHADO — Afonso Costa — dr-“tur R. de Almeida Ribeiro.

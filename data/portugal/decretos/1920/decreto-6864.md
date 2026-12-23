@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6864-1920-346492
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6864-1920-346492
+  content_url: https://files.diariodarepublica.pt/1s/1920/08/16900/10481048.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:51:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 574674c199952e2175e12a4ec54b85370a3c95666dde3c55666877572517bb77
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:51:55Z'
+  checked_at: '2026-12-23T14:46:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6864
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/08/16900/10481048.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/08/16900/10481048.pdf)
+
+Usando das atribuições conferidas pelo artigo 6.º da lei n.º 1:005, de 7 de Agosto do corrente ano, que modificou a Constitulção Política da República Portuguesa, e nos termos do § 1.º do artigo 3.º da lei n.º 1:022, de 20 do mesmo mês e ano, e do decreto n.º 6:857, de 25 do corrente: hei por bem, sob proposta do Ministro das Colónias, decretar o seguinte:
+
+Artigo 1.º É submetida temporáriamente ao regime de Alto Comissariado a colónia de Angola.
+
+Art. 2.º Os vencimentos anuais do Alto Comissário da República em Angola serão os seguintes :
+
+Categoria, 6.000 ;
+
+Exercico, 12.000$ ;
+
+Para despesas de representação, 18.000$.
+
+Art. 3.º O Alto Comissário da Ropública em Angola tomará posse na metrópole, no Ministério das Colónias, percebendo desde na data da posse até a sua chegada à colónia sómente o vencimento de categoria, devendo até partir para aquela colónia tomar conhecimento de todos ' os processos pendentes que a esta disserem respeito e propor uo Governo tudo o que julgar necessário para o cumprimento da missão que lhe é incumbida.
+
+Art. 4.º Fica revogada à legislação em contrário.
+
+O Ministro das Colónias assim o tonha entendido G) faça executar. Paços do Govôrno da República, 31 de Agosto de 1920.— ANTÓNIO JOSE DE ALMEIDA — Manuel Ferreira da Rocha. |
+
+COPO DOC IDO“SOSOCDOCONCOQOCSOCOCOCOOCOLSECSCS

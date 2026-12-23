@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42125-1959-591479
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42125-1959-591479
+  content_url: https://files.diariodarepublica.pt/1s/1959/01/02400/00950096.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:42:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9e768b9b50dce2b92a079b07020d706e90f95ce184db0be345949f88f9f0ebf2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +78,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:42:13Z'
+  checked_at: '2026-12-23T14:47:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42125
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/01/02400/00950096.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/01/02400/00950096.pdf)
+
+Considerando o modo relevante como a Câmara Portuguesa de Comércio e Indústria do Rio de Janeiro tem procurado actuar no sentido de fomentar um maior intercâmbio comercial entre Portugal e o Brasil;
+
+Considerando a conveniência de aumentar o subsídio que lhe vinha sendo atribuído, nos termos da Lei n.º 223, de 380 de Junho de 1914;
+
+Considerando ainda o interesse de que se reveste a manutenção de uma exposição permanente de produtos portugueses no Rio de Janeiro;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo de-'creta e eu promulgo, para valer como lei, o seguinte: |
+
+Artigo único. É concedido à Câmara Portuguesa de Comércio e Indústria do Rio de Janeiro um subsídio anual de 30.000$$, sob condição de a mesma Câmara manter uma exposição permanente de produtos portugueses naquela capital.
+
+96.
+
+§ único. Este subsídio, de carácter excepcional e temporário, cessará logo que o Governo assim o entenda.
+
+Publique-se e cumpra-se como nele se contém. Paços do Governo da República, 29 de Janeiro de 1959. — AmériICo Deus RopriIGUES THOMAZ — António de Oliveira Salazar — Pedro Theotónio Pereira — Júlo Carlos Alves Dias Botelho Moniz — Arnaldo Schulz — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Afonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Vasco Lopes Alves — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Dias Júnior — Carlos Gomes da Silva Ribeiro — Henrique Veiga de Macedo — Henrique de Miranda Vasconcelos Martins de Carvalho.
+
+SSSSSSSSSSSSSSSSSSSSSSSSESGSSSGCCHSOSGSSSGOD (2

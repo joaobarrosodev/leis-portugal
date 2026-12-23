@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6154-1919-348731
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6154-1919-348731
+  content_url: https://files.diariodarepublica.pt/1s/1919/10/20600/21352136.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:57:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 50dc064358f00972c31f927716f7f87afcc409dd5d79df40e34248f1c893f3f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:57:04Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6154
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/10/20600/21352136.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/10/20600/21352136.pdf)
+
+Sendo absolutamente indispensável criar no país novos institutos que sirvam para dar guarida à crianças desprotegidas e desvalidas, facultando a sua admissão desde o período maternal, de modo a tornar mais benéfica a acção da Assistência Pública;
+
+Considerando que a proteeção à criança nos primeiros periodos da vida é sem dúvida uma parte importantissima a que se deve atender, a fm de convenientemente educados se prepararem os homens para a vida profissional em todos os aspectos que ela pode revestir ;'-
+
+Considerando que as maternidados são o ponto de partida eficaz para se atingir uma obra de tam grandes -Iintuitos humanitários, especialmente quando com o au: xílio do Estado possam ser instaladas convenientemente, transformando-se tambêm em escolas profissionais :
+
+Hei por bem decretar o seguinte, nos termos do decreto com fôrça de lei de 25 de Maio de 1911:
+
+Artigo 1.º É criada no distrito do Porto, funcionando no extinto Convento do Vairão, a Escola Maternal e Profissional, para indivíduos do sexo feminino dos dois aos dezóito anos, normais.
+
+Art. 2.º O regime da Escola será interno e semi-interno, compreendendo duas secções com uma população total de 100 alunos. .
+
+Art. 3.º A Escola Maternal e Profissional de Vairão fica na dependência do Instituto de Seguros Sociais Obrigatórios e de Previdência Geral, devendo ser elaborados pelo respectivo conselho de administração os regulamentos necessários para a execução dêste decreto.
+
+Art. 4.º Os recursos financeiros para custear os encargos da instalação da Escola Maternal e Profissional do Vairão devem sair da extinta Assistência 5 de Dezembro, devendo o respectivo orçamento ser submetido " à aprovação do Ministro do Trabalho.
+
+Os fundos necessários para a manutenção da Escola sairão, em partes iguais, do fundo nacional 'da Assistência e do fundo criado pela extinta Assistência 5 de Dezembro.
+
+O Ministro do Trabalho o faça publicar. Paços do Govêrno da República, 4 de Outubro de 1919. — João DO CanTO E CASTRO SILVA ANTUNES — José Domingues dos Santos. o

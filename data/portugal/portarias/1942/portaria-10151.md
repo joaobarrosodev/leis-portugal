@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10151-1942-315360
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10151-1942-315360
+  content_url: https://files.diariodarepublica.pt/1s/1942/07/17700/09980998.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:47:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b05928f43324f784c445ac444f86e66032910e124ba250f7215f6e010af42222
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:47:53Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10151
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/07/17700/09980998.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/07/17700/09980998.pdf)
+
+Por fórça do disposto no artigo 20.º do decreto-lei n.º 30:083, de 23 de Novembro de 1939: manda o Govêrno da República Portuguesa, pelo Ministro da Economia, o seguinte:
+
+1.º É obrigatória a inscrição na Comissão Reguladora do Comércio de Metais, dentro do prazo máximo de quinze dias, a contar da data da publicação desta portaria, de todas as emprêsas de tratamento e separação de minérios, não lhes sendo permitido, antes desta inscrição, nomear agentes e sub-agentes de compras de minério, nog termos do preceituado no n.º 5.º do despacho ministerial publicado no Diário do Govêrno de 29 de Junho de 1942,
+
+A falta de inscrição de qualquer oficina no prazo estabelecido determinará o seu imediato encerramento.
+
+2.º São condições indispensáveis à inscrição a prova de pagamento da contribuição industrial pelo exercício da respectiva actividade, a exibição do documento que autoriza êsse exercício é a indicação do local onde êle é exercido.
+
+3.º Devem ser comunicadas à Comissão Reguladora do Comércio de Metais todas as mudanças de local e bem assim quaisquer transferências de propriedade das mesmas oficinas antes de terem decorrido oito dias depois da mudança de local ou da transferência,
+
+Exceptuam-se, porém, os casos em que estes factos estejam sujeitos & autorização superior, nos termos dos artigos 1.º e 2.º do decreto n.º 27:994, de 26 de Agosto de 1937.
+
+Ministério da Economia, 31 de Julho de 1942. — O Ministro da Economia, Rafael da Silva Neves Duque.

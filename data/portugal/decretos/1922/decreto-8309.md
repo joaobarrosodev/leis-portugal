@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8309-1922-165593
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8309-1922-165593
+  content_url: https://files.diariodarepublica.pt/1s/1922/08/16100/08080808.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:08:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 52fad047356c774fd655260e763bbda971a9a8791c0352413078185198462c94
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:08:07Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8309
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/08/16100/08080808.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/08/16100/08080808.pdf)
+
+Atendendo a que no dia 15 do corrente devem estar terminados, em todas as Universidades, os trabalhos escolares relativos ao ano lectivo findo;
+
+Atendendo a que o serviço ds matrículas e inscrições nas diferentes Faculdades e Escolas Universitárias começa no dia 25 de Setembro;
+
+Tendo em vista o grande número de pedidos de licenca apresentados por funcionários dependentes das Secretarias Gerais das Universidades;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Cunstituíção Politica da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decret r o seguinte:
+
+Artigo 1.º As Secretarias Gerais e Tesourarias das três Universidades da República estarão encerradas desde 15 de Agosto corrento a 15 do Setembro próximo, inclugive.
+
+& único. Os reitores das Univ. rsidadoes tomarão as providências necessárias para quo O encerramento, a quo êste artigo se refere, não impeça o pagamento dos vencimentos, no dia próprio, a todo o pessoal universitário.
+
+Art. 2.º As secretarias privativas das Faculdades e - Escolas Universitárias polerão ser encerrad.s duranto o mesmo período se assim o entender o respectivo director, de acôrdo-com o conselho escolar.
+
+Ârt. 3.º Fica revogala a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha enten: dido e faça executar. Paços do Govêrno da República, - em 10 de Agosto de 1922. — AxTÓNIO JOSÉ DE ALMEIDA— - Augusto Pereira Nobre.

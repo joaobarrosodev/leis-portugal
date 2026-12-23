@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4275-1924-560394
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4275-1924-560394
+  content_url: https://files.diariodarepublica.pt/1s/1924/11/25700/17171717.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:40:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: af3d6d92e3fab8230d59ca525c45208f3604ff9eb01d3ab29ef4f9b6c80d3ab3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:40:21Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4275
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/25700/17171717.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/25700/17171717.pdf)
+
+Tendo-se reconhecido a necessidade de recolher os carros automóveis ao serviço dos diferentes Ministérios num edificio único e possuindo a Garage Militar todas “as condições necessárias para recolher e abastecer todos êsses carros: manda o Govêrno da República Portuguesa, pelo Ministro da Guerra, que de futuro todos os carros em serviço nos diversos Ministérios recolham à Garage Militar e se abastoçam na mesma Garage, observando-so para êsse fim o seguinte:
+
+1.º À Garage Militar recolherá e abastecorá os car-tos dos diferentes Ministérios estranhos ao da Guerra, excepto o da Marinha, nas seguintes condições :
+
+a) Os fornecimentos feitos durante o mês serão liquidado até ao dia 10 do mês seguinte;
+
+b) Sobro as despesas de combustível e óleo será cobrada a percentagem de 15 por cento para pagamento das despezas de recolha e limpeza de material;
+
+c) Qualguer pequena reparação será feita na Garage, mediante requisição da entidade interessada, que se responsabilizará pelo seu pagamento.
+
+2.º Os chauffeurs civis deverão obedecer às seguintes regras de disciplina:
+
+a) Ão entrarem na Garage, quer seja de dia ou de noite, devem dirigir-se ao oficial de dia, a quem comaunicarão so terminou o serviço, se necessitam de qualquer artigo para o sen carro e se têm algumas ordens a transmitir-lhe e que tenham sido recebidas da entidade a quem o carro presta serviço;
+
+d) Assistirem sempre ao atestamento do sea carro, que será feito na presença do oficial de dia, com prejuízo de todos os serviços da Garage, entregar-lhe o boletim de trânsito do carro, onde o chauffeur terá mencionado o - itinerário que o mesmo fez durante o dia;
+
+e) Assistirom à lavagem do carro, não podendo discutir com o lavador se está bem ou mal lavado, limitando-se a comunicar qualquer ocorrência ao oficial de dia;
+
+d) Comunicarem ao oficial de dia qualquer ocorrência que se tenha dado fora da Garage;
+
+e) Manterem o seu carro sempre em estado de asseio interior e em condições de prestar serviço, respeitarem todas as ordens de serviço da Garage, serem correctos não só com os oficiais, como com os sargentos e mais praças, limitando-se a comunicar qualquer falta que com êles possa haver.
+
+Paços do Govêmo da;República, 17 de Novembro de 1924. — Alfredo Rodrigues Gaspar — João Catanho de Meneses — Daniel José Rodrigues — Ernesto Maria Vieira da Rocha — Vitorino Ienriques Godinho — Henrique Sátiro Lopes Pires Monteiro — .ilvaro Antônio de Bulhão Pato — António de Abranches Ferrão — Rodolfo Xavier da Silva — António Alberto Torres Garcia.
+
+cena DE mem

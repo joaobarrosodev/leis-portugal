@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (9 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41730-1958-352338
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41730-1958-352338
+  content_url: https://files.diariodarepublica.pt/1s/1958/07/14900/06150623.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:04:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0756006a42074edc31210537e6dc422835f0bf40435000e977c0812eed028f2c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:04:52Z'
+  checked_at: '2026-12-23T14:49:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41730
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/07/14900/06150623.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/07/14900/06150623.pdf)
+
+Tornando-se necessário regulamentar as disposições do Decreto-Lei n.º 41 368, de 16 de Novembro de 1957, que criou o Centro Militer de Educação Física, Equitação e Desportos;
+
+me aaa NDT
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+REGULAMENTO
+
+Centro Militar de Educação Física, Equitação e Desportos
+
+Organização
+
+Artigo 1.º O Centro Militar de Jiducação Física, Jquitação e Desportos compreende, além do Comando e da formação, as Direcções do Ensino da Educação Física e da Equitação e os serviços médico e veterinário.
+
+§ único. O Centro disporá das instalações e dependências necessárias aos serviços da administração e do ensino, e, nomeadamente, em relação a este, de:
+
+“ a) Salas para aulas;
+
+b) Ginásio;
+
+c) Sala de armas;
+
+d) Pistas de aplicação militar;
+
+e) Campos de jogos e de destreza;
+
+f) Laboratórios e gabinetes de estudo;
+
+y) Picadeiros; :
+
+h) Pistas de galope e de corrida e campos de obs- .
+
+táculos para provas equestres;
+
+1) Piscina, balneários e vestiários.
+
+Art. 2.º Ao Comando, que inclui a Secção Técnica, com a respectiva biblioteca, a secretaria e o conselho administrativo, pertence a coordenação de todos os trabalhos técnico-pedagógicos e a disciplina e administração do Centro e das explorações agro-pecuárias que lhe estão anexas.
+
+Art. 3.º A Direcção do Ensino da Educação Física é constituída por duas secções, encarregadas:

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22839-1933-317716
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22839-1933-317716
+  content_url: https://files.diariodarepublica.pt/1s/1933/07/16000/13961396.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:18:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e5718c58bbe48218f41079e1bc0dfc044bd4b935a30fc45833b790b21b39b78d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:18:19Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22839
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/16000/13961396.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/16000/13961396.pdf)
+
+Usando da faculdade conferida pelo n.º 4.º do artigo 108.º da Constituição, o Govêrno decreta o seguinte:
+
+Artigo 1.º São cedidos à comissão administrativa da Camara Municipal do concelho de Tábua 24 metros quadrados de terreno do adro da igreja paroquial da freguesia do Pinheiro de Coja, do referido concelho, para aí ser construido um chafariz é tanque para bebedouro de animais, mediante a indemnização pecuniária, para os efeitos do artigo 104.º da lei de 20 de Abril de 1911, de 445, que serão pagos à Comissão Jurisdicional dos Bens Cultuais, por intermédio da comissão sua. delegada no concelho de Tábua, logo após a publicação do presente decreto, ficando a entidado cessionária obrigada a fazer à-sua custa as necessárias vedações do adro, na parte expropriada, e a aplicar o terreno cedido ao fim em vista, no prazo de um ano, contado desta data, sob pena de anulação dêste decreto, sem direito a qualquer indemnização ou restituição.
+
+Art. 2.º fiste decreto substitue o decreto n.º 22:100, publicado em 19 de Junho do corrente ano.
+
+Publique-se.
+
+Paços do Govêrno da República, 18 de Julho de 1933. Antóxio Oscar DE FRAGoso CARMONA — Jlanuel Kodrigues Júnior.

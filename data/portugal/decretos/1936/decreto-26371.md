@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26371-1936-686981
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26371-1936-686981
+  content_url: https://files.diariodarepublica.pt/1s/1936/02/04500/02320232.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:29:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0053a1fef6c1a8db69341b7d5564c7533d04f582f3bda95e68fe8941504c6b6e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:29:57Z'
+  checked_at: '2026-12-23T14:48:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26371
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/02/04500/02320232.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/02/04500/02320232.pdf)
+
+A venda de fábricas de conservas de peixe, a cessão de direitos dos sócios de emprêsas que as exploram e bem assim a reabertura de fábricas fechadas por mais de dois anos estão dependentes de autorização prévia do Ministro do Comércio e Indústria, sob parecer do Conselho Superior Técnico das Indústrias e ouvida a União dos Industriais e Exportadores do Conservas de Peixe (Consórcio Português de Conservas de Peixe), por fórça dos n.º 3.º e 4.º do artigo 64.º e do n.º 3.º do artigo 68.º do decreto n.º 24:947, de 10 de Janeiro de 1935.
+
+Estas disposições dificultam, como é natural, as operações de crédito a longo prazo, com garantia hipotecária ou do penhor de cotas, pois deixam o valor do objecto da garantia práticamente reduzido ao imóvel onde se acha instalada a fábrica.
+
+Por êste diploma facilita-se aos industriais a negociação de créditos com garantia do valor industrial da fábrica, pois autoriza-se a transferência da sua propriedade ou de outros direitos sociais que lhe respeitem.
+
+No entanto, entendeu-se que convinha limitar a aquisição de direitos relacionados com a indústria conserveira às entidades já previstas no decreto n.º 22:635, de 7 de Junho de 1935, e ainda à União dos Industriais e Exportadores de Conservas de Peixe.
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promalgo o seguinte:
+
+Artigo 1.º E autorizada a transferência da propriedade de fábricas de conservas de peixe ou de quaisquer direitos sociais em emprêsas conserveiras a favor da Caixa Geral de Depósitos, Crédito e Previdência, da Companhia Geral de Crédito Predial Português ou da União dos Industriais e Exportadores de Conservas de Peixe.
+
+Art. 2.º As fábricas de conservas de peixe adquiridas pelas entidades referidas no artigo anterior conservarão a faculdade de laboração que possuem no momento da aquisição, ou, quando esta resultar de execução judicial, na data em que teve início o respectivo processo. .
+
+Art. 3.º As fábricas de conservas de peixe adquiridas pelas entidades referidas no artigo 1.º ficarão sujeitas às disposições do decreto-lei n.º 24:947, de 10 de Janeiro de 1935, mas para os efeitos da sua reabertura não será tido em consideração o tempo durante o qual essas fábricas se tenham conservado inactivas em poder das referidas entidades.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 24 de Fevereiro de 1936. — António Oscar DE Fragoso CARMONA — António de Oliveira Salazar — Pedro Teotônio Pereira.
+
+Imrsensa NacronaL DE Lagsoa

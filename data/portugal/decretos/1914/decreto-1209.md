@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1209-1914-506859
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1209-1914-506859
+  content_url: https://files.diariodarepublica.pt/1s/1914/12/24100/14551456.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:49:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a4342e818c5323071f557eb0a935c154b0aea27a84cfe8b2a2fcc89eaf336f38
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,62 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:49:16Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1209
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/24100/14551456.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/24100/14551456.pdf)
+
+o avultado serviço «do expediente onvindo simplicar ; E hei por bem, sob proda capitania do pôrto de Aveiro:
+
+posta do Presidente do Ministério e Ministro da, Marinha, decretar que sejam adoptados os impressos cujos modelos acompanham êste diploma.
+
+O referido Presidente do Ministério e Ministro da Marinha assim o tenha entendido e faça executar. Dado nos Paços do Grovêrno da República, o publicado em 23 de Dezembro de 1914. Manuel de Arriaga == Vitor . Hugo de Azevedo Coutinho.
+
+* LICENÇA DE MOLIÇO
+
+Departamento Marítimo do Norte
+
+Capitania do pórto de Aveiro
+
+Por esta capitania do pôrto de Aveiro se concede licença ao barco A, n.º. . . O, de que é dono . . ., de . . ., para colher e transportar moliço na ria até O dia . . . de... de 191...
+
+. de .
+
+Capitania do pôrto de Aveiro, . - .. de 191. ..
+
+O Capitão do pórto, Pagou de emolumentos &
+
+Pelo impresso .. .. 501
+
+Total .... 6
+
+Verba n.º ,
+
+LICENÇA DE PESCA
+
+Departamento Maritimo do Norte
+
+* Capitania do pórto de Aveiro | o Por esta capitania do pôrto de Aveiro se concede licença 20 barco À, n.º. . ., de que é dono . . ., de . . ., para pescar nas águas marítimas é salobras até o dia . de . . . de 191...
+
+Capitania do pôrto de Aveiro; . . . de... de
+
+- O Capitão do pôrto, Pagou de emolumentos 436
+
+Pelo impresso . . .. 01
+
+Total .... 537
+
+Verba n.º +. '

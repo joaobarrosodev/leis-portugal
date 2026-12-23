@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5771-1919-275209
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5771-1919-275209
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09814/12301230.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:40:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0b5fef5d090c1d305f9b683d942cce6001438c8145a9debe4a48d8341711dd4b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:40:55Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5771
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09814/12301230.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09814/12301230.pdf)
+
+Considerando que para a população de Lisboa são manifestamente insuficientes duas escolas primárias superiores, 'q que aliás-foi reconhecido no decreto com fôrça de lei de 29 de Março do 1911, que determina a existência do uma escola por cada um-dos bairros das cidades de Lisboa e Pórto; .. A
+
+Considerando que, no que respeita 20 Pôrto, já este desideratum foi atingido, pois ali existem duas escolas pri-*márias superiotes, uma resultante da transformação da antiga escola normal e outra criada pelo decreto n.º * 5:505, de 29 de Abril de 1919; :
+
+" . Sendo, portanto, de grande conveniência que no pró-“zimo ano lectivo funcionem em Lisboa ao menos três escolas primárias superiores:
+
+"Em nome da Nação, o Govêrno da República Porta-” guesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É eriada ama terceira escola primária su- . perior na cidade de Lisboa, que começará a funcionar ' no ano lectivo do 1919-1920; '
+
+Art. 2.º A fim de ocorrer ao pagamento dos encargos resultantes das disposições do presente decreto, é autorizado o Govêrno a abrir, sem dependência da lei de 29 "de Abril de 1919, os créditos especiais necessários, devendo, oportunamente, deserever-se no Orçamento Geral do Estado a receita correspondente ao valor desses encargos, que, nos termos do decreto com fôrça do lei, de 29 de Março de 1911, deverão ser subsidiados pela Camara Manicipal de Lisboa. :
+
+Art. 3.º Ésto decreto entra imediatamente em vigor é revoga a legislação em contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e exeenção do presente decreto com. iorça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramento como nele so contêm.
+
+- Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 10 de Maio de 1919. — João po Caxto E Castro SILVA ÁNTUNES — "Domingos Leite Pereira — António Joaquim Granjo--Amilcar da Silva Rumada Cnrto — Antônio Maria Baptista — Vitor .José de Deus de Blucedo Pinto — Xavier da Silva Júnior — Júlio do Patrocínio Martins — Jodo Lopes Soares — Leonardo .José Coimbra — Jorge de Vasconcêlos Nunes — Luis de Brito Guimarães. o

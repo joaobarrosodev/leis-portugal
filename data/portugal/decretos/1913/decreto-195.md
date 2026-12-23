@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/195-1913-624177
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/195-1913-624177
+  content_url: https://files.diariodarepublica.pt/1s/1913/10/25300/40754075.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:21:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5339c8ca9a58a8735afc8b372dce6c54476dc54d2f8e7e09dd7d14f8fb6d14c4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:21:19Z'
+  checked_at: '2026-12-23T14:47:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 195
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/10/25300/40754075.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/10/25300/40754075.pdf)
+
+4004
+
+Tornando-se necessário estabelecer as condições em 1504 | que os professores de instrução primária podem permu-
+
+“| tar os seus lugares; e,
+
+2508 Incumbindo às câmaras municipais, pelo artigo 64.º, 210% | D.º 5.º do decreto, com foórça de lei, de 29 do Março de
+
+1911, transferit, nos termos do mesmo decreto e do respectivo regulamento, todo o pessoal docente, mas, tor-4003 nando-se necessário tambem a interferência do Governo quando se tratar de permutas entre professores de conce-150g | lhos diforentes; -
+
+Usando da faculdade que me confere o n.º 2.º do ars00g | figo 47.º da Constituição Políties da República Portuguesa, hei por bem, sob proposta do Ministro de Ins-250g | trução Pública, e nos termos do artigo 175.º do decreto, com força de lei, de 29 de Março de 1911, decretar 0 seguinte regulamento:
+
+2508 Artigo 1.º 14 permitida a permuta entre os professores de instrução primária sempre que contem um ano de bom e efectivo serviço na respectiva escola.
+
+Art. 2.º Os professores que pretenderem permutar os 250g | seus lugares deverão entregar os requerimentos ao iuspector dos círculos respectivos, a fim do que estes os instruam com o mapa da qualificação do serviço dos reque-2508 rentes e, quando pertençam a concelhos diferentes, com a informação da Câmara Municipal, enviando-os em seguida ao inspector da circunscrição, que, por sua vez, informará sôbre a efectividade do serviço dos professores remetendo 250g |º Processo ao Ministério de Instrução Pública ou à cãmara municipal, conforme se trate de permuta entre professores de concelhos diferentes ou do mesmo concelho.
+
+O Ministro de Instrução Pública assim o tenha enten-2508 dido e faça: executar. Dado nos Pacos do Governo da República, e publicado em 29 de Outubro de 1918.== Manuel 2506 | de Arriaga== António Joaquim de Sousa Jínior.
+
+mai
+
+Sobre proposta do Ministrô de Instrução Pública, con-250g | formando-me com a proposta da extinta Direcção Geral da Instrução Primária, e tendo em vista a informação da

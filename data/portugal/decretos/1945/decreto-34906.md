@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34906-1945-468629
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34906-1945-468629
+  content_url: https://files.diariodarepublica.pt/1s/1945/09/20200/07360736.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:20:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b86b53090cd47d2d87326964e73a971af4288dbffd1e13e3adba2bfa7cd0f11b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:20:04Z'
+  checked_at: '2026-12-23T14:48:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34906
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/20200/07360736.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/20200/07360736.pdf)
+
+Com fundamento nas disposições do artigo 2.º do docreto-lei n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conforida pelo n.º 3.º do artigo 109.º da Constituição, o Covêrno deerota e eu promulvo 'o seguinte:
+
+Artigo 1.º Ti aberto no Ministório das Finanças, a favor do Ministério da Economia, um crédito especial da quantia de 200.000$, destinado a ocorrer a várias despesas da Direcção Geral dos Serviç :s Agricolas, devendo a mesma importância ser adicionada às dotações seguintes do capítulo 3.º do orçamento respeitante ao corrento ano económico «do segundo dos mencionados Ministérios, como segue:
+
+CAPÍTULO 3.º
+
+Direcção Geral dos Serviços Agricolas
+
+Artigo 44.º — Encargos das instalações :
+
+1) Rendas de casa e de propriedades 15.200$00 Artigo 46.º — Outros encargos:
+
+9; luvestigação dis condições de cultura, cstudos cconómicos e técnicos, inquéritos e assistência em propriedades particulares 184.800 300
+
+200.000 aU) Art. 2.º Nos mesmos capítulo e orçamento é anulada a importância de 200.000$ no n.º 1) «Pessoal dos quailros aprovados por loi» do artigo 34.º «Remunerações certas ao pessoal em exercício».
+
+“Éste créilito foi registado na Direeção Geral da Contabilidado Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 1t:381, do 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêlo so contém.
+
+Paços do Govêmo da República, 10 de Setembro de 1945. — Axtvóxio Óscar DE Iragoso CarmoNA — «Lntónio de Oliveira Salazar — Júlio Carlos Alves Dius Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — José Caeiro du Muta — Clotário Luiz Supico Ribeiro Pinto.
+
+IsbueNsa NACIONAL DE LISHOA

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25201-1935-378120
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25201-1935-378120
+  content_url: https://files.diariodarepublica.pt/1s/1935/04/07400/04580459.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:45:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7b2acebc6bfef111ffd4fa259b9f3f331135c063203cd12df17ff081a3880864
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:45:00Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25201
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/07400/04580459.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/07400/04580459.pdf)
+
+Considerando que não deram resultado as diligências empregadas pelas entidades oficiais para que o capitão do vapor Orania, afundado dentro do pôrto de Leixões em 19 de Dezembro último, procedesse à sua remoção ;
+
+Considerando que a permanência do vapor afundado na bacia de Leixões causa em certas ocasiões sérios embaraços à entrada dos navios que demandam aquele pôrto:
+
+Toma o Estado a iniciativa de mandar proceder urgentemente aos necessários trabalhos de remoção, sem prejuízo de promover oportunamente, nos termos das leis e convenções em vigor, a cobrança das despesas a que houver lugar ;
+
+Nestes termos :
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Governo decreta e eu promulgo o seguinte: .
+
+Artigo 1.º É autorizada a Administração dos Portos do Douro e Leixões, pela Direcção dos Serviços Técnicos e sob a orientação da Administração Geral dos Serviços Hidráulicos e Eléctricos, a contratar, por concurso público on limitado, a remoção do vapor Orania, afondado dentro do pôrto de Leixões.
+
+Art. 2.º A Administração dos Portos do Douro e Leixões superintenderá em tudo o que respeite aos trabalhos de remoção do vapor Orania, ouvindo a alfândega e a Capitania do pôrto quando o julgae conveniente.
+
+Art. 3.º Os encargos resultantes dos contratos a efectuar serão satisfeitos por conta da verba a inscrever oportunamente no orçamento da Administração dos Portos do Douro e Leixões, por decreto referendado pelos Ministros das Finanças e das Obras Públicas e Comunicações. -
+
+§ único. Concluídos os trabalhos de remoção será a respectiva nota de despesa enviada à Capitania do pôrto, para. o efeito do disposto no artigo 28.º. do decreto n.º 5:708, de 10 de Maio de 1919.
+
+Publique-se e campra-se como nêle se contém.
+
+- Pagos do Govêrno da Repúblies, 1 de Abril de 1955. — Axróxio Óscar DE FRAGOSO CARMONA — Antório de Oliveira Saltzar — Aníbal de Mesquita Guimarãis — Duarte Pacheco.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2884-1921-510440
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2884-1921-510440
+  content_url: https://files.diariodarepublica.pt/1s/1921/08/17100/10641064.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:02:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 528c8e9df8ff40ee5b294f2ed654d8bd8c4d40f53fb4d459a4b4a42dbcc5a502
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:02:01Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2884
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/08/17100/10641064.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/08/17100/10641064.pdf)
+
+Tendo-se constituído aó abrigo do artigo 6.º do deereto n.º 5:687, de 10 de Maio de 1919, e nas condições preceituadas pelo decreto de 21 de Outubro de 1907, a União Patronal, sociedade mútua de seguros contra desastres no trabalho, para explorar o ramo de seguros contra desastres no trabalho: manda o Govêrno da República Portuguesa, pelo Ministro. do Trabalho, de harmonia com o parecer favorável do Conselho de Seguros, autorizar a referida União Patronal, com sede na cidade de Lisboa, a explorar o ramo de seguros citado, em contormidade com os documentos que apresentou, e que ficam arquivados na Direcção dos Serviços de Desastres no Trabalho e das Sociedades Mútuas, devendo, porém, eliminar do & 1.º do artigo 3.º do projecto dos ustatutos as palavras «de harmonia com a legislação em vigor», e acrescentar ao mesmo parágrafo «depois de cumpridas as formalidades legais».
+
+Paços do Govêrno da República, 24 de Agosto do 1921. — O Ministro do Trabalho, Júlio Ernesto de Lima Duque.
+
+EDS TGOCDGSSDTOOO7r

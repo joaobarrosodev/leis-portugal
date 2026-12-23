@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14239-1953-525667
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14239-1953-525667
+  content_url: https://files.diariodarepublica.pt/1s/1953/01/01500/03620362.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:09:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 725da9bef4a029d9287a34a40cbd02e446d5744514c7ba46f1859ac8117a7a38
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:09:09Z'
+  checked_at: '2026-12-23T14:49:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14239
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/01/01500/03620362.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/01/01500/03620362.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Comunicações, nos termos do artigo 1.º do Decreto-Lei n.º 28 940, de 25 de Agosto de 19838:
+
+a) Que sejam retirados da circulação os valores postais das seguintes emissões e taxas :
+
+Selos comemorativos do encerramento do Ano
+
+Eid de 1950, em Portugal, de 350, 18, 28 e
+
+2
+
+Selos comemorativos do 4.º centenário do falecimento de S. João de Deus, dé 820, 550, 14, 1550, 25 e 48;
+
+Selos comemorativos do centenário do nascimento de Guerra Junqueiro, de 450 e 18;
+
+Selos comemorativos do 3.º Congresso Nacional de
+
+Pesca, de 850 e-ld.
+
+b) Que os selos indicados na presente portaria deixem de ter validade no prazo de três meses, a contar desta ata; .
+
+c) Que os mesmos selos possam ser trocados por outros em circulação nas estações do correió, telégrafo e telefone do Terreiro do Paço (urbana de Lisboa) e da Batalha (urbana do Porto) ou nas tesourarias'da Fazenda Pública das outras localidades, dentro do prazo de seis meses, também a contar desta data.
+
+Ministério das Comunicações, 23 de Janeiro de 1953. — O Ministro das Comunicações, Manuel Gomes de Araújo.

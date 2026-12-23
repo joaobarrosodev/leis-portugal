@@ -30,7 +30,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,13 +52,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8451-1922-208650
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8451-1922-208650
+  content_url: https://files.diariodarepublica.pt/1s/1922/10/22200/12431243.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:11:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8753c27db9a7fd668d8e33200995fd4ac17ea62f765806cca4bdd8a758628330
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +77,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:11:37Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8451
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/10/22200/12431243.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/10/22200/12431243.pdf)
+
+Sob proposta dos Ministros das Finanças e da Agricultura, com fundamento no § 4.º do artigo 59.º do decreto n.º 7:027, de 15 de Outubro de 1920:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, deeretar o seguinte:
+
+São transferidas das verbas de 293.964$ o de 4:290.000$, inscritas no orçamento do Ministério da Agricultura para o corrento ano económico: de 1922-1923, respectivamente, no capítulo 2.º, artigo 6.º, e capítulo 16.º, artigo 40.º, as quantias de 2.100$ e 3.090$ para o orçamento do Ministério das Finanças para o mesmo ano cconómico, devendo a importância de 3.090$ reforçar a verba de «Subvenções diferenciais, ajudas de custo o diversos abonos», inscrita no capítulo 22.º, artigo 91.º, e a de 2.100 a verba de 58.220$ inserita no mencionado orçamento no capítulo 8.º, artigo 31.0, sob à rubrica «Pessoal transforido do Ministério da Agrieultura».
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do CGovêrno da República, 25 de Outubro de 1922.— AxTÔNIO JOSÉ DE ALMEIDA — António Maria da Silva— João Catanho de Meneses — Vitorino Máximo de Carvalho Guimarães — António Xavier Correia Barreto—Vitor Hugo de Azevedo Coutinho — José Maria Vilhena Barbosa de Magalhães — Vasco Borges — Alfredo Rodrigues Gaspar — Augusto Pereira Nobre — Ernesto Júlio Navarro.

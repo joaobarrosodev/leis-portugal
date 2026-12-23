@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3539-1923-340448
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3539-1923-340448
+  content_url: https://files.diariodarepublica.pt/1s/1923/04/07900/04290429.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:08:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ab87fa0cc63c4073e05af816b2c86a29a8e759d475e38c2b2e99bdc28d711bd8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:08:42Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3539
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/04/07900/04290429.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/04/07900/04290429.pdf)
+
+Convindo, para melhor utilização do crédito aberto em Inglaterra, prorrogar o prazo estabelecido para embarque das mercadorias importadas ao abrigo do mesmo crédito;
+
+Havendo a repartição pública britânica Export Credits Department mostrado a sua concordância com a mesma prorrogação até 31 de Dezembro de 1924;
+
+Usando da autorização concedida. pela alínea 9) do artigo 1.º da lei n.º 1:272, de 26 de Maio de 1922, e ouvido o Conselho de Ministros :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Comunicações, que o prazo para embarque de mercadorias a que se refere a parte final da 8.º das condições anexas 20 decreto n.º 8:172, de 3 de Junho próximo passado, seja prorrogado até 31 de Dezembro de 1924.
+
+Paços do Govêrno da República, 17 de Abril de 1923. — O -Ministro do Comércio e Comunicações, João Teixeira de Queiroz Vaz Guedes.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3247-1917-499977
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3247-1917-499977
+  content_url: https://files.diariodarepublica.pt/1s/1917/07/11400/05280528.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:41:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bf44af1e6982e9cd2902204b8570211feb2cbd5eec5a7cd63ee8b16e85c6c432
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:41:14Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3247
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/11400/05280528.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/11400/05280528.pdf)
+
+Atendendo ao que me representou o Ministro de Instrução Pública e usando da autorização concedida pelas leis n.ºº 378, de 2 de Setembro de 1915, e n.º 491, de
+
+12 de Março de 1916:
+
+Hei por bem, ouvido o Conselho de Ministros; decretar o seguinte:
+
+Artigo 1.º Os alunos do período transitório das Faculdades de Medicina, que na presente época ficaram reprovados em algum ou alguns dos exames do 5.º ano poderão, se assim o requererem, ser admitidos a novos exa- .
+
+mes.
+
+Art. 2.º Os directores e conselhos das Faculdades de
+
+LA LLDLII DDS DDS LL PILL PL PD SAAP ra Medicina tomarão as providências necessárias para que estes exames suplementares se realizem, impreterívelmente, até o dia 15 de Agosto.
+
+Art. 3.º Tambêm podem requerer a sua admissão a estes exames os alunos habilitados com o 5.º ano do referido período transitório e que não se apresentaram a exame na presente época.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Grovêrno da República, 13 de Julho de 1917.— BERNARDINO MACHADO — Afonso Costa— Artur R. de Almeida Ribeiro — Alexandre Braga — José Mendes Ribeiro Norton de Matos — José António Arantes Pedroso -— Augusto Luís Vieira Soares — Herculano Jorge Galhardo — Ernesto Jardim de Vilhena—José Maria Vilhena Barbosa de Magalhães — Eduardo Alberto Lima Basto.

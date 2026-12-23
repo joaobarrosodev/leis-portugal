@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26574-1936-362349
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26574-1936-362349
+  content_url: https://files.diariodarepublica.pt/1s/1936/05/10700/04950495.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:24:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 570e690fe9e79861edb4deec812c62b060861e2ba15621eb562708faad2f1c26
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:24:06Z'
+  checked_at: '2026-12-23T14:48:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26574
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/05/10700/04950495.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/05/10700/04950495.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109,º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Os dizeres dos artigos 11.º e 13.º da tabela de emolumentos anexa ao decreto n.º 26:323, de 30 de Janeiro último, são modificados da seguinte forma:
+
+a) No artigo 11.º são adicionadas as palavras «por entrada» a seguir à palavra «cabotagem» ;
+
+b) No artigo 13.º fica adicionado o dizer com as palavras «e pelo de cabotagem por saída».
+
+Publique-se e cumpra-se como nêle se cóntém.
+
+Paços do Govêrno da República, 8 de Maio de 1936. — AnxTÓNIO Óscar DE FRAGosO CARMONA — António de Oliveira Salazar.

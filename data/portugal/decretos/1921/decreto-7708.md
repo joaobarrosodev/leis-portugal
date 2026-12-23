@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7708-1921-509975
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7708-1921-509975
+  content_url: https://files.diariodarepublica.pt/1s/1921/09/18700/11361136.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:51:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2f1664ac0c7c3ca81800b2c6eccd2fa3ba841a1f04c5cf736163dc107264cc93
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:51:12Z'
+  checked_at: '2026-12-23T14:46:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7708
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/09/18700/11361136.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/09/18700/11361136.pdf)
+
+Tendo a experiência demonstrado a necessidade de introduzir algumas modificações no decreto n.º 6:205, de 8 doe Novembro de 1919, que aprovou e pôs em execução o regulamento das Ordens Militares Portuguesas ;
+
+Atêndendo a que em casos excepcionais a concessão de qualquer grau das Ordens Militares Portuguesas a militares e civis das nações estrangeiras carece duma sànção imediata, sem se poder esperar pela aprovação dos Conselhos das Ordens respectivos, como há puuco sucedeu quando da visita das missões militares estrangeiras que vieram honrar com a sua presença as homenagens prestadas aos Soldados Desconhecidos:
+
+« Hei por bem decrétar, sob proposta do Ministro da Guerra, o seguinte:
+
+Artigo 1.º Que ao artigo 7.º do citado decreto n.º 6:205 seja acrescentado o seguinte:
+
+«S§ único. São dispensadas as condições dêste artigo sempre que se trate de visitas de Chefes de Estado ou príncipes estrangeiros e de missões militares ou navais, podendo o Presidente da República conceder imediatamente quaisquer graus das Ordens Militares Portuguesas sem se tornar necessário aprovação do Conselho da Ordem respectivo e sempre que à concessão implique uma sanção imediata, devendo neste caso os diplomas . serem passados no Ministério respectivo».
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Paços do Govêrno da República, 14 de Setembro de 1921.— ANTÓNIO JOSÉ DE ALMEIDA — António Joaquim Granjo — Raúl Leto Portela — António Vicente Ferreira — António Maria de Freitas Soares — Ricardo Pais Gomes — João Carlos de Melo Barreto — Francisco José Fernandes Costa— Manuel Ferreira da Rocha— António Ginestal Machado — Júlio Ernesto de Tima Duque— António Lôbo de Aboim Inglês.

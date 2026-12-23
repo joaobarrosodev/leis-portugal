@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9953-1924-547630
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9953-1924-547630
+  content_url: https://files.diariodarepublica.pt/1s/1924/07/17100/10341034.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:39:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ffd65df4c86f84da62bd217f70e0dcabbb4167b4fb03f6f7c9a51930a45fd45e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:39:15Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9953
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/17100/10341034.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/17100/10341034.pdf)
+
+Tendo em vista o que propõe o Conselho de Arte é Arqueologia da 2.º circunscrição ;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuesa:
+
+Hei por bem decretar, sob proposta do Ministro da Instrução Pública, que sejam classificados monumentos nacionais, nos termos do artigo 45.º do decreto com força de lei de 26 de Maio de 1911, a capela de 8. Pe-' dro, na vila de Seia, distrito de Viseu, e o edifício do antigo seminário desta cidade, depois Paço dos Bispos de Viseu, e contíguo à Sé Catedral, vulgarmente conhecido pelo nome de «Colégio».
+
+BO Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 81 de Julho de 1924. — ManvEL TEIXEIRA GOMES — Antório de Abranches Ferrão.
+
+MINISTÉRIO DO TRABALHO .

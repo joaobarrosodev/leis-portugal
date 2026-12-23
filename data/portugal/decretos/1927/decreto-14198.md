@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14198-1927-682643
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14198-1927-682643
+  content_url: https://files.diariodarepublica.pt/1s/1927/09/19200/17511752.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:26:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 93e7dc3a2a5f0c2f0c5f394ce85e727bfbf11c48b79ad5423decab329e670459
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -87,18 +90,46 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:26:43Z'
+  checked_at: '2026-12-23T14:47:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14198
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/19200/17511752.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/19200/17511752.pdf)
+
+Considerando que a liberdade até agora mantida nas colónias para toda e qualquer espécie de operações bancárias contraria, podendo chegar a inntilizar, a política cambial praticada pelo Govêrno da metrópole ;
+
+Considerando que, para ocorrer a tam grave inconveniente, se mostra necessário aplicar nas colónias disposições legais restritivas da especulação cambial;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartiões:
+
+é Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º O comércio de cambiais nas colónias só é permitido aos baneos e casas bancárias quando devidamente autorizado pelos respectivos governadores.
+
+Art. 2.º É livre a venda, nas colónias, de saques e ordens de pagamento expressos em escudos; os saques e ordens de pagamento expressos noutras espécies de moeda só poderão ser vendidos mediante prévia autorização dos mesmos governadores.
+
+& único. As autorizações referidas neste artigo só poderão ser concedidas para pagamento da importação de maquinismos e utensílios para a agricultura e indústria, matérias primas, géneros e artigos de primeira necessidade e, em casos especiais, para satisfação de despesas comprovadamente inadiáveis.
+
+Art. 3.º É aplicável ao Banco Nacional Ultramarino o preceituado no artigo antérior e seu parágrafo.
+
+Art. 4.º Biste decreto entra imediatamente em vigor é . fica revogada toda a legislação em contrário, nos o me Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça - de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Dado nos Paços do Govêrno da República, em 1 de Setembro de 1927. — António ÓscaR DE Fragoso Carmoxa— José Vicente de Freitas — Manuel Rodrigues Júnior—João José Sinel de Cordes — Abílio Augusto Valdês de Passos e Sousa— Agnelo Portela— António Maria de Bettencourt Rodrigues-— Artur Ivens Ferraz — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.
+
+CETTE ITA TDT DDD OD

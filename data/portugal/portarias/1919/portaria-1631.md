@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1631-1919-237650
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1631-1919-237650
+  content_url: https://files.diariodarepublica.pt/1s/1919/01/00100/00010001.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:50:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ccf8808579d2b0dd277d2c58c72299c0b938d5be2caae84dec467ebdd6ebb41c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:50:04Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1631
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/01/00100/00010001.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/01/00100/00010001.pdf)
+
+Tendo-se suseitado dúvidas sôbre a interpretação dos decretos n.º* 3:384 e 3:386, respeetivamente, de 25 e 26 de Setembro de 1917, e n.º 5:030, de 1 de Dezembro de 1918, na parte relativa à correspondência entre as elasses estaelecidas nos primeiros dos citados diplomas e os graus criados pelo último:
+
+Manda q Govêrno da República Portuguesa, pelo Secretário de Estado da Guerra, que se observem as seguintes equivalências :
+
+. Ordem Militar de Avis
+
+1.º Classe — Grrande Oficial.
+
+2.º Classe — Comendador.
+
+3.º Classe — Cavaleiro.
+
+Ordem da Tôrre e Espada, do Valor, Lialdade e Mérito | 1.º Classe — Gran-Cruz.
+
+2.º Classe — Comendador.
+
+* 3.º Classe — Oficial.
+
+4.º Classe — Cavaleiro.
+
+Paços do Govêrno da República, 2U de Dezembro de 1918.— 0 Secretário do Estado da Guerra, Alvaro Cêsar de Mendonça. ,

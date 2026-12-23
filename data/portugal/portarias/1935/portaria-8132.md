@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8132-1935-575957
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8132-1935-575957
+  content_url: https://files.diariodarepublica.pt/1s/1935/06/12900/08350835.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:48:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bf1d3ea7ef7a6ff4060576678eb6b5d6c5aa870e9f905a01179943ba75e5eac5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:48:45Z'
+  checked_at: '2026-12-23T14:48:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8132
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/12900/08350835.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/12900/08350835.pdf)
+
+“Manda 6 Govêrno da República Portuguesa, pelo Ministro. das Finanças, que os cartões selados de taxas inferiores às legais ainda existóntos nas tesourarias da Fazenda Pública dos bairros e concelhos sejam devolvidos à Casa da Moeda e Valores Selados no prazo improrrogável de trinta dias, a fim de lhes ser aposta a sobrecarga das taxas que lhes correspondem segundo a tabela geral do imposto do sêlo aprovada pelo decreto-n.º 21:916, de 28 de Novembro de 1932. Decorrido aquele prazo semque se tenha efectuado a devolução dos referidos valores selados, serão estes incluídos na primeira tabela de cobrança, sem direito ao reembôlso da respectiva importância.
+
+As estampilhas fiscais da taxa de 2850 poderão ser utilizadas até à sua completa extinção. -
+
+Ministério das Finanças, 6 de Junho de 1935. — Pelo Ministro das Finanças, Jodo Pinto da Costa Leite, Sub-Secretário de Estado das Finanças.

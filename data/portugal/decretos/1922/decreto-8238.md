@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8238-1922-174139
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8238-1922-174139
+  content_url: https://files.diariodarepublica.pt/1s/1922/07/13600/06820683.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:21:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c3881f7d1a1992fe16cb450e2deab97e2c367dfaa64d600bb9a2bf5ba5d0c053
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:21:30Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8238
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/13600/06820683.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/13600/06820683.pdf)
+
+Estando esgotadas as verbas consignadas na proposta orçamental da despesa do Ministério da Guerra para o ano económico de 1921-1922, no capítulo 1.º, artigo 20.º, a despesas das juntas de recrutamonto o das revistas de inspecção, e no capítulo 5.º, artigo 53.º, a despesas com o fornecimento de água a diversos quartéis e estabelecimentos militares; e
+
+Havendo disponibilidades no capitulo 1.º, artigo 11.º, «Fondo de tratamento hospitalar», o no capitulo 5.º, artigo 52.º, «Iluminação de quartéis, guardas, destacamentos, etc.»:
+
+Hei por bem, nos termos do n.º 5.º do artigo 25.º da lei de 9 de Sotembro de 1908, sob proposta do Ministro da Guerra e tendo ouvido o Conselho de Ministros, decretar que se efectuem as transferências constantes do mapa anexo ao presente decreto e que dele faz parto.
+
+Pato decreto - erá registado na Direcção Geral da Contabilidade Pública e publicado no Diário do Govêrno.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Junho do 1922. — AntTÔNIO JosÉ DE ALMEIDA — António Muria da Silva - -João Catanho de Meneses--- Albano Augusto de Portugoi Durão — António Xavier Correia Burreto — Vitor Hugo de Azevedo Coutinho — .Jusé Maria Vilhena Barbosa de Mugalhões — Eduardo Alberto Lima Basto — Alfredo Redrigues Gaspar--- Augusto Pereiro Nobre— Vasco Borges — Ernesto Júlio Navarro.
+
+(Foi registado na Direcção Geral da Contabilidade Pública).
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

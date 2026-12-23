@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2838-1916-261360
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2838-1916-261360
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/24100/10811081.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:16:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a5470a2a648ec2678721adf6a8002d78258df4e0994f0c26ae8dd3f6c8d04ac9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:16:07Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2838
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/24100/10811081.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/24100/10811081.pdf)
+
+Seb proposta do Ministro das Colónias, ouvido o Conselho de Ministros, e usando da faculdade concedida ao
+
+Governo pelo artigo 87.º da Constituição Política da República Portuguesa: hei por bem decretar o seguinte:
+
+Artigo 1.º Ás contribuições, impostos directos e indirectos 6 os demais rendimentos e recursos da colônia de
+
+Macau, constantes do resumo que faz parte do presente decreto, avaliados na quantia de 1:085.362$15, continuarão a ser cobrados na gerência de 1916-1917, de conformidade com as disposições que regulam ou vierem a regular à respectiva arrecadação, aplicando-se 0 seu produto a despesas legalmente autorizadas.
+
+Art. 2.º São fixadas as despesas ordinária e extraordinária da colónia de Maeau para o ano económico de
+
+1916-1917, na quantia de 1:085.362$15, sendo a ordinária de 650.779$44(5) o a extraordinária de 434.582$70(5), conforme o resumo que faz parte do presente decreto.
+
+O Ministro das Colônias assim o tenha entendido e faca
+
+NINE SSL ANIS executar. Paços do Govêrno da República, 28 de Novembro de 1916.— BeeNARDINO MACHADO — António José de Almeida,
+
+Resumo da receita e despesa da colónia de Macau para o amo económico de 1916-1947
+
+RECEITA
+
+Contribuições e impostos direetos . . . . ... 1:010.696$70 Impostos indirectos ....scctecuvos 30.765$45 Próprios Nacionais e diversos rendimentos . . . 36.100$00 Rendimentos com aplicação especial. . . . +. 7.800$00
+
+Total .... cc. ,e. 1:085.862$15
+
+DESPESA . Administração geral. . . cc... voc. 126.964$58 Administração de fazenda +... . e... .. 22287886 Administração de justiça . . . .. eras 15.234$80 Administração eelesiástica +. . . ... .. 16.570$55 Administração militar... +... ca at. +» 280.840$97(5) Administração de marinha . . . . cc. cc. 134.891$32 Encargos gerais. «rc. va ccs 00. e 44.786$68 Diversas despesas. . «cv... ..... 58.702$73 Exercicios findos. +... .. Cr rasa. . 500800
+
+Total ecc. 650.779$44(5) Despesa extraordinária. + . . cc cc cc. 434.082$70(5)
+
+Total geral... .... 1:085862815 Ministério das Colónias, 28 de Novembro de 1916. — O Ministro das Colônias, António José de Almeida, ANPAD LDO LDA,

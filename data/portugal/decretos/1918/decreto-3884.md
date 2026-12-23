@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3884-1918-405174
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3884-1918-405174
+  content_url: https://files.diariodarepublica.pt/1s/1918/03/04300/01550155.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:06:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 83f65068fed57b0cc1752d230bf14185fa7b5159571253cfb55b0468b9006914
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:06:49Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3884
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04300/01550155.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04300/01550155.pdf)
+
+O Govêrno da República Portuguesa decreta, para va« ler como lei, o seguinte :
+
+Artigo 1.º A organização, pelas Direcções Gerais dos diversos Ministérios, serviços seus dependentes, com ou sem administração autónoma, do cadastro de todas as propriedades, que se encontrem na sua superintendência.
+
+§ 1.º Êsse cadastro indicará as que são aplicadas ao serviço público. os
+
+8 2.º As cedidas, por qualquer título, a entidades oficiais autónomas ou particulares, corporações administrativas ou outras.
+
+3 3.º Se, actualmente, tem aplicação pará que foram autorizadas.
+
+“ Art, 2.º Ao Ministério das Finanças, pela Repartição do Património Nacional, até o dia 31 de Março próximo, “deverão ser remetidos os respectivos cadastros e facul-. Semestre +. cc. O preço dos avúnsios é do SM4a linha, acresvido de 301 de sélo por cada um, devendo vir avonpunhados das respeutivas importâncias. As publicações literárias de que se resebam 2 exem-2550 | plares anunciam-se gratuitamente.
+
+tados todos o» esclarecimentos que posteriormente, pela mesma Repartição, forem solicitados.
+
+- Art. 3.º Pela Direcção Geral da Fazenda Pública será. tomada posse de todos os imóveis na situação expressa no § 2.º do artigo 1.º e do artigo 2.º dêstê decreto, e cobradas quaisquer rendas que estejam sendo pagas. - Art. 4.º Esto decreto entra imediatamente em vigor é revoga a legislação em. contrário.
+
+Determina-se portanto a todas as autoridades, a quem o cumprimento e execução do presente decreto com fórça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm..
+
+. Paços do Govêrno da República, 27 de Fevereiro de 1918. — Sidónio Pais — António Maria de Azevedo Ma-. chado Santos — Alberto de Moura Pinto = António dos Santos Viegas — Antônio Aresta Branco — Francisco. Xavier Esteves — João Tamagninide Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior.

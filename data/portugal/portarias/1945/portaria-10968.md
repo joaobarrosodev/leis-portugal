@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10968-1945-529457
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10968-1945-529457
+  content_url: https://files.diariodarepublica.pt/1s/1945/05/11200/04310432.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:14:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0041da0b235498320087a127afd3641f22627e1137df2355650cd20949bbc68d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -90,18 +93,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:14:03Z'
+  checked_at: '2026-12-23T14:47:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10968
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/05/11200/04310432.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/05/11200/04310432.pdf)
+
+Manda o Govêrno da Ropública Portuguesa, pelo Ministro das Colónias, nos termos do artigo 91.º da Carta Orgânica do Império Colonial Português, que se publique em todas as colónias, para ter nelas execução imediata, o decreto-lei n.º 34:600, de 14 de Maio de 1945, salvo o disposto no § 2.º do artigo 2.º e nos artigos 8.º e 11.º, e observadas as seguintes modificações :
+
+D) Exceptuando o artigo 5.º, onde se alude à «Inspecção do Comércio Bancário», deverá entender-se a Direcção ou Repartição Central dos Serviços de Fazenda da Colónia.
+
+II) No 8 4.º do artigo 4.º, em vez de «secção de finanças dos bairros ou concelhos», entender-se-á a direcção ou repartição de Fazenda da área em que o declarante tiver o seu domicílio. |
+
+III) No artigo 5.º deverá substituir-se « Portugal» e «Govêrno», respectivamente, por «colónia» e «governador geral ou da colónia» e entender-se a referência à «Inspecção do Comércio Bancário» como feita às «Juntas de Exportação» e às «Comissões Reguladoras da Importação», on, nas colónias em que não existam estes organismos, aos que superintenderem nos respectivos ramos de serviço.
+
+IV) As obrigações impostas no artigo 6.º aos serviços dos registos predial e comercial e de finanças considerar-se-ão estabelecidas para os conservadores do registo predial ou delegados do Procurador da República nas comarcas onde não houver conservador e para as direcções ou repartições de Fazenda, no que a cada um dêstes serviços compete.
+
+Para ser publicada no «Boletim Oficial» de todas as colónias.
+
+Ministério das Colónias, 23 de Maio de 1945.— O Ministro das Colónias, Marcelo José das Neves Alves Caetano.

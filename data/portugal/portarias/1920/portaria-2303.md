@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2303-1920-347723
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2303-1920-347723
+  content_url: https://files.diariodarepublica.pt/1s/1920/06/11500/07550755.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:15:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 51a42817c0f971032c453a2a3ba8bd8f672e88e819815c8bb00f4aef8659097b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:15:26Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2303
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/06/11500/07550755.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/06/11500/07550755.pdf)
+
+Tendo o Ministério da Guerra exposto a conveniência . de se evitar a aplicação do § 2.º do artigo 12.º do regulamento geral dos sérviços de emigração, de 19 de Junho de 1919, aos passaportes de indivíduos sujeitos às leis e regulamentos militarês, disposição que não deverá ser permitida senão em face da apresentação do passaporte de licença passado pela autoridade militar, da qual conste a localidade de destino, a fim de se evitarem abusos e prejuízos para a Fazenda Nacional: manda o Govôrno da República Portuguesa, pelo Ministro do Interior, que durante o periodo de validade do passaporte, o govêrno civil que o concedeu deverá, se o emigrante “o pedir, modificar a indicação acêrea do destino, se não se tratar de indivíduos sujeitos às leis e regulamentos militares. .
+
+Paços do Govêrno da República, 3 de. Junho de 1920. —O Presidente do Ministério e Miristro do Interior, António Maria Baptista.

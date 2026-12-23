@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13418-1951-435387
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13418-1951-435387
+  content_url: https://files.diariodarepublica.pt/1s/1951/01/00800/00170017.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:28:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 217cbe2d223c97d33b8e8b6a3978c9c074441384d95d6e675e8516957df7fabc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:28:49Z'
+  checked_at: '2026-12-23T14:49:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13418
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/01/00800/00170017.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/01/00800/00170017.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Finanças, nos termos do Decreto-Lei n.º 29:105, de 8 de Novembro de 1938, que na actual tabela de valores de exportação, publicada pela Portaria n.º 11:276, de 27 de Fevereiro de 1946, e alterada pelas Portarias n.º 11:460, de 15 de Agosto, e 11:656, de 30 de Dezembro de 1946, 11:920, de 30 de Junho, e 12:152, de 3 de Dezembro de 1947, 12:262, de 22 de Janeiro, e 12:561, de 23 de Setembro de 1948, e 13:053, de 23 de Janeiro de 1950, se introduzam as seguintes alterações: .
+
+Unidade Valor Peles em bruto ou simplesmente preparadas para a sua conservação (couros verdes e secos):
+
+—— de gado ovino ......... Quilograma 18500 —— de gado caprino ........ » 15500 Alfarroba triturada ......... 'Tonelada 800500 Cobre:
+
+—— emarame ....ciccc. » 24.000$00 em bruto, não especificado. ... » 16.800$00 Estanho metálico, em bruto ou afinado | Quilograma 60800 Zinco em barra +. cc. .ccc.c... Tonelada 8.400$00 Borras de vinho . . .. cc... » 600300 Sarro de vinho. .. ... e » 1.800$00 Vaginha (feijão verde da Madeira) . .| Quilograma - 3800
+
+Unidade Valor Enxadas:
+
+—— ecafreais ....ccrccers. Quilograma 7850 não especificadas . ....... » 7850 Pás deferro. .. .. cc... » 6550 Granito :
+
+—— em outros paralelepípedos . . .. » $80 Aço emlimas . .. cc... 0.0... » 22800 Ferro forjado:
+
+—— em louça esmaltada . +. .... » 33800 —— em pregadura. ......... » 10300 — em vigamentos e armações para telhados +. cccclclccc.c.c.. » 6350 Ferro fundido :
+
+emcolunas . .....c.... » 7350 — emgrelhas . ......0..0.. » 5350 — em tubos. ..... cc... » 5850 Prata em obra não especificada ... » 1.7003800 Calçado de couro: . ,
+
+— atéaonº33 .......... Par 80500 de número superior . . . .... » 160800 Ministério das Finanças, 10 de Janeiro de 1951. — Pelo Ministro das Finanças, Fernando Maria Alberto de Seabra, Subsecretário de Estado do Orçamento.

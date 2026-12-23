@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5469-1919-204414
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5469-1919-204414
+  content_url: https://files.diariodarepublica.pt/1s/1919/04/08900/07110712.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:55:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e825850f75d8150bda3f4b14f1bac3432d27403e98bef428aa16e84ec6edac20
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:55:37Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5469
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/08900/07110712.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/08900/07110712.pdf)
+
+Reconhecendo-se a imediata necessidade de proceder & conveniente instalação do Museu Nacional do Arte Contemporânea, a fim de evitar quo as preciosas colecções deste Museu sejam prejudicatas pelas condições deficientissimas em que até agora se têm mantido ;
+
+*onsiderando que as exíguas dotações sutorizadas eee e mei e a erram para este Museu dificultam a realização de quaisquer iniciativas que habilitem êsto estabelecimento a desempenhar a altaá missão educativa. a que se destina ;*
+
+Em nome da-Nação, o CGovêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinto:
+
+"Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Instrução Pública, um crédito especial da quantia de 8.500$, destinado a ocorrer ao pagamento das despesas com as obras de ampliação e outras do Museu Nacional de Arte Contemporânea.
+
+Art. 2.º A importância do presente crédito será descrita no capítulo 18.º, artigo. 78.º, do orçamento da despesá ,oxtraordinária do orçamento do Ministório da Instrução Pública autorizado para o ano econômico de 1918-1919, sob à rubrica seguinte:
+
+Obras de ampliação e outras dor Museu Nacional de Arte Contemporânea, 8.500$:
+
+Determina-se' portanto que todas as autoridades, a quem o conhecimento e a.execução do presente decreto pertencer, o façam cumprir e guardar tam inteiramente como nêle se contêm.
+
+Os Ministros. de todas as Repartições o façam imprimir, publicar e correr. Paços do Governo da República, em 24 de Março de 1919. —JoÃo Do-Canto E CASTRO Sirva AnTUNES — José Ielvas — Francisco Manuel Couceiro da Costa — António de Paiva Gomes — António Maria da Freitas Soaxes — Tito Augusto de Morais — Júlio do Patrocinio Martins — Domingos Leite Pereira— Augusto Dias. da . Silva — Jorge de Vasconcelos Nunes:

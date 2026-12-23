@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4588-1926-208473
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4588-1926-208473
+  content_url: https://files.diariodarepublica.pt/1s/1926/03/05500/02450246.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:29:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b4ecd8892271cf1b842f0bb169e57be8f2ae124056e707ba4afa296a78ab8569
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:29:35Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4588
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/03/05500/02450246.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/03/05500/02450246.pdf)
+
+Tendo a Companhia dos Caminhos de Ferro de Benguela, sociedade anónima de responsabilidade limitada, | com sede em Lisboa, pedido que lhe seja permitido emitir a 6.º sério das obrigações autorizadas em assemblea geral extraordinária de 29 de Julho de 1924, nos termos do artigo 3.º do contrato de concessão de 28 de Novembro de 1902, e pela forma que consta da acta daquela assembleá geral;
+
+E atendendo a que a emissão, cuja autorização a Companhia solicita, está conforme as disposições legais e portanto em condições de ser aprovada:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, autorizar a referida Companhia a criar e a emitir, nos termos e para os fins por ela propostos, a 6.º série (série F), de 12:000 obrigações nominativas ou ao portador, do valor nominal de 100 libras ' ou 4508 (ouro) cada uma, na totalidade de 1.200:000 libras ou 5:400.000$ (ouro), sob as seguintes condições:
+
+1.º Que desta emissão nenhuma responsabilidade, de qualquer natureza ou espécie, resultará para o Estado;
+
+2.º Que a referida emissão só possa realizar-se depois de cumpridas as disposições do artigo 11.º do regulamento de 27 de Agosto de 1896.
+
+Paços do Govêrno da República, 16 de Março de 1926. — O Ministro das Colónias, Ernesto Maria Vieira da Rocha, .
+
+Inpaensa NactoxaL pa LIagos

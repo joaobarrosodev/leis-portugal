@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8127-1922-543755
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8127-1922-543755
+  content_url: https://files.diariodarepublica.pt/1s/1922/05/08500/04370438.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:35:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a2e9019f4c0c613f8db3d59a30520c0c91fa5cca5d464c1db100e28efca41bee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:35:14Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8127
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/05/08500/04370438.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/05/08500/04370438.pdf)
+
+Sob proposta do Ministro da Instrução Pública, com fundamento na autorização conferida ao CGovêrno pelo artigo 1.º da lei n.º 1:222, de 22 de Setembro de 1921;
+
+Usando da faculdade concedida pelo n.º 1.º do artigo 34.º da carta de lei de 9 de Setembro de 1908: .
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar que no Ministério das Finanças, cumpridas as formalidades da alínca a) do n.º 2.º do artigo 10.º do decroto com fôrça de lei n.º 5:525, de 8 de Maio do 1919, seja aberto, a favor do Ministério da Instrução Pública, um crédito especial, devidamente registado na Direcção Geral da Contabilidade Pública, da quantia do 150.000$, -a fim de ocorrer ao pagamento das despesas com a aquisição do Cancioneiro Português Colocci-Brancuti.
+
+À importância deste crédito será descrita no capítúlo 24.º, artigo 88.º, da tabela da despesa extraordinária do orçamento do Ministério da Instrução Pública, do ano económico de 1921-1922, sob a rubrica seguinte: : « Aquisição do Cancioneiro Português Colocei-Brancuti, 150.000$».
+
+O Conselho Superior de Finanças julgou gste crédito nos termos legais de ser decretado.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 4 de Maio de 1922. —AnTÓNIO JOSÉ DE ALMEIDA — António Maria da Silva— João Catanho de Meneses — Albano Augusto de Portugal Durão — António Xavier Correia Barreto— Vítor Hugo de Azevedo Coutinho — José - Maria Vilhena Barbosa de Magalhães — Eduardo Alberto Lima Basto — Alfredo Rodrigues Gaspar — Augusto Pereira Nobre — Vasco Borges — Ernesto Júlio Navarro. VERA AMAR PPPS PPP PIPA APPA PIS A,

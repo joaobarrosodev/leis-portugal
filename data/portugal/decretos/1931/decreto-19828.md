@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19828-1931-525580
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19828-1931-525580
+  content_url: https://files.diariodarepublica.pt/1s/1931/06/12800/10451046.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:07:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f2f558f1ab0252c29a344a8a2b61dac50ae140d9250334e2061bf991e632e428
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:07:53Z'
+  checked_at: '2026-12-23T14:48:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19828
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/12800/10451046.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/12800/10451046.pdf)
+
+| propósito do Govêrno actualizar e codificar a legislação relativa aos serviços eléctricos; êsse trabalho, já iniciado, é porém de larga envergadura e exige demoxado e ponderado estudo.
+
+Tem-se reconhecido frequentemente a conveniência de alterar detorminados preceitos ' actuais, por incômodos e inconvenientes, havendo ideas assentes sobre tais assuntos.
+
+Nesse caso só encontra a disposição regulamentar que manda submeter à sanção ministerial os cadernos de encargos das concessões a fazer pelos corpos administrativos, depois de reduzida a escritura; é desnecessário insistir nas desvantagens de tal obrigação; a mais ligeira alteração ordenada obriga ao trabalho e às despesas de um aditamento ao contrato.
+
+Mais rázoável será, portanto, que os corpos administrativos submetam à aprovação superior as minutas dos cadernos de encargos, só os reduzindo a escritura pública depois de devidamente aprovados ;
+
+Nestes termos e usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por firça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições: o
+
+Hei por bem decretar, para valer como lei, O séguinte: .
+
+Artigo 1.º O § único do artigo 28.º do regulamento para a concessão e estabelecimento das instalações eléctricas de interêsse público, aprovado pelo decreto n.º 14:829, de 5 de Janeiro de 1928, passa a ter a seguinte redacção :
+
+§ único. Para cumprimento do disposto neste artigo serão as minutas dos cadernos de encargos das concessões enviadas à Administração Geral dos Serviços Hidráulicos e Eléctricos, a qual, depois de verificar a sua concordância com o caderno de encargos-tipo, as submeterá à aprovação do Ministro do Comércio e Comunicações.
+
+Os corpos administrativos enviarão seguidamente certidão da escritura celebrada, considerando-se nulas e de nenhum efeito as concessões cujos ca-+ —dernos de encargos por qualquer forma divirjam das minutas aprovadas.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com Ífôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém. .
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 3 de Junho de 1931. — AnTÓNIO OsCAR DE Fragoso CarMoNA — Domingos Augusto Alves da Costa Oliveira — Antônio Lopes Mateus — José de Ál-“meida Eusébio — Antônio de Oliveira Salazar — Júlio Alberto de Sousa Schiappa de Azevedo — Luís António de Magolhães Correia — João Antunes Guimardes — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ra- mos — Henrique Linhares de Lima.

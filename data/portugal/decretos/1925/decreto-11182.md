@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11182-1925-202989
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11182-1925-202989
+  content_url: https://files.diariodarepublica.pt/1s/1925/10/23100/13401341.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:50:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 617ea9692c5d550771c86e8dc505e7f4ba7b831d93a4fa76a542d9ffee8ecf9a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:50:24Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11182
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/10/23100/13401341.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/10/23100/13401341.pdf)
+
+- Não podendo os sargentos e praças da armada, que pelo decreto n.º 11:007, de 30 de Maio último, deviam substituir o jaquetão pelo dólman, modificar nesse sentido os uniformes dentro de um prazo razoável, porque os seus vencimentos não comportaní uma despesa forçada em vista do excessivo custo dos novos fardamentos:
+
+Hei por bem, sob proposta do Ministro da Marinha, decretar que no. artigo 20.º do supracitado decreto se substituam as alíneas subordinadas aos títulos Dólmanes e Jaguetão, pelas do teor seguinte:
+
+Dólman — Como os dos oficiais, de cotim de algodão. branco ou cinzento, gola direita de cantos rectangulares com 07,03 a 07,06 de altura, toda pespontada horizontalmente para lhe dar fortaleza, e fechada à frente com três colchetes, tendo neste sítio pestana interior; ligeiramente cintados e com uma abotoadura de seis botões, tipo grande, fechados, tendo canhões também fechados, da mesma fazenda, com 0,08 de altura. O comprimento até a segunda falange quando na posição de sentido. Nos “embros têm platinas do mesmo cotim que abotoam com botões tipo pequeno, com a largara de 07,04. Duas algibeiras à altura do peito com 0",10 de comrido e outras duas laterais abaixo da cintura, com 0016 de comprimento, todas com pestanas de 09,04 de largura, interiores e abrindo para fora. Na costura traseira, uma abertura de 0",15 com pestana. Usam-se completamente abotoados.
+
+Jaquetão — Para a classe II, cabos, marinheiros e grumetes, músicos e cabos enfermeiros, de pano azul ferreto, comprimento até a segunda falange quando em sentido, ligeiramente cintados, golas e bandas viradas, duas ordens paralelas de cinco botões, tipo grande, mangas como as das sobrecasacas, tendo na fólha da frente dos canhões três botões, tipo grande. A altura da cinta e nas costuras dos quartos traseiros dois botões grandes, e entre êles uma abertura de 0,15 de comprido com pestana.
+
+Para os primeiros e segundos despenseiros e primeiros cozinheiros, análogos aos da classe II, mas com mangas como as dos capotes, lisos, sem botões na fôlha da frente dos canhões das mangas, e sem abertura nem botões nas costuras dos quartos trazeiros. Na gola de cada lado'o distintivo da-respectiva especialidade.
+
+[4
+
+Para a classe III e classe IV, não incluídas acima, de pano aznl ferrete, mais compridos do que os da classe II, tecido mais forte, direitos, com duas ordens paralelas de três botões de latão lisos com uma âncora gravada, duas algibeiras laterais abaixo da cintura com 07,16 de comprimento, com pestanas de 07,04 de largura, interiores e abrindo para fora. Na gola de cada lado, para a classe IV, o distintivo da * respectiva especialidade.
+
+Fica revogada a legislação em contrário.
+
+O Ministro da Marinha assim o tenha entendido e faça executar. Paços do Govêrno da República, 27 de Ontubro do 1925. — MAanvEL TEIXEIRA Gomes — Fernando Au-" gusto Pereira da Silva.
+
+TICKET
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES *

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8814-1923-339273
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8814-1923-339273
+  content_url: https://files.diariodarepublica.pt/1s/1923/05/09800/05130513.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:40:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 082bff635a1277e56c2f4a4b47707f9483c9a20dcab6c4164b3f9f1a16e5a278
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:40:52Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8814
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/09800/05130513.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/09800/05130513.pdf)
+
+Atendendo ao que expôs o director geral da Imprensa. Nacional de Lisboa sôbre a urgente conveniência, a bem daquele estabelecimento ser limitado a três, passando q quarto lugar a ser preenchido por um foto-gravador ;
+
+E não advindo daí o menor agravamento de despesa, pois que com semelhante alteração apenas se procura prover às necessidades do serviço, que hoje são maiores no ramo da fotogravura e da zincografia, 0 que foi reconhecido pelo Conselho Administrativo e Disciplinar da Imprensa: ,
+
+Hei por bem, sob proposta do Presidente do Ministério e Ministro do Interior, decretar o seguinte:
+
+Artigo 1.º O quadro da oficina de gravura da Imprensa Nacional de Lisboa é constituído por um chefe, três gravadores, dois fotogravadores, que acumularão o seu serviço com o de fotografia, um desenhador, um conservador arquivista de gravuras, um montador de clichés e um aprendiz.
+
+Art. 2.º. Os trabalhos de galvanoplastia incumbirão sempre de preferência ao gravador mais moderno que estiver ao serviço, e, na ausência dêste, não só o referido serviço como quaisquer outros que estejam a seu cargo continuarão a ser praticados nos termos do artigo 176.º do decreto regulamentar n.º 174, de 20 de Outubro de 1913.
+
+Art. 3.º Os aprendizes de gravura da Imprensa Nacional de Lisboa devem praticar nos diferentes ramos da oficina, ficando sujeitos do futuro, como todos os demais aprendizes é praticantes das várias oficinas do estabelecimento, à doutrina do artigo 320.º do referido decreto n.º 174, isto é, não devendo passar de ano desde que não tenham obtido no fim de cada ano de prática dois têrços das notas mensais com a classificação de bom e ficando assim obrigados a tantas novas provas mensais quantas as notas de boa aplicação que lhes faltem para obter aquele número.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior assim o tenha entendido e faça executar. Paços do Governo da República, 11 de Maio de 1923. — António JOS DE ALMEIDA — António Maria da Silva. R

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/664-1914-487323
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/664-1914-487323
+  content_url: https://files.diariodarepublica.pt/1s/1914/07/12300/05230523.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:31:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1691501fa64fb5034be9be30949df474fbc58927f2f68eabd22a3b111b12ea97
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:31:42Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 664
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/07/12300/05230523.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/07/12300/05230523.pdf)
+
+Tendo o auditor administrativo do distrito de Lisboa, por sua sentença de 20 de Junho último, anulado as eleições, em segunda convocação, da juntas de paróquia de: Aveiras de, Cima, concelho de Azambuja; Odivelas, concelho de Loures; Ameixoeira, 3.º bairro de Lisboa; e Ramalhal, concelho de Tôrres Vedras: hei por bem, sob proposta do Ministro do Interior e no uso da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, decretar a fixação de nova época para a repetição das eleições das referidas juntas de paróquia, para o que é designado o dia 16 do próximo mês de Agosto. . .
+
+|O Presidente do Ministério e Ministro do Interior assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República, e publicado cm 22 de Julho de 1914. == Manuel de Arriaga == Bernardino Machado.

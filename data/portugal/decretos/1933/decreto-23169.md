@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23169-1933-328643
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23169-1933-328643
+  content_url: https://files.diariodarepublica.pt/1s/1933/10/24300/17871788.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:32:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3ac42a1deb4b113970e382e2e1a4ecc5601dda793c564dd14879611e8613d624
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:32:28Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23169
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/10/24300/17871788.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/10/24300/17871788.pdf)
+
+Tendo em vista o disposto nos artigos 9.º e 10.º do decreto h.º 19:410, de 5 de Março de 1931, e no § único do artigo 1.º do decreto n.º 20:285, de 7 de Setembro do mesmo ano;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte :
+
+Artigo 1.º O quadro do pessoal pedagógico da Casa Pia de Lisboa é acrescido de um lugar de professor para e rt e a ea ee e a e rr e e e re e e o RR e e a regência das cadeiras de mecânica, electrotecnia e de desenho de máquinas, que ficam fazendo parte dos cursos industriais do ensino técnico profissional do mesmo estabelecimento.
+
+§ único. O vencimento deste professor é o que está ou vier a estar atribuído aos restantes professores do aludido ensino.
+
+Art. 2.º A nomeação do pessoal docente do ensino técnico profissional da Casa Pia de Lisboa continua a ser feita por concurso, de harmonia com a legislação aplicável para igual ensino do Ministério da Instrução Pública e nos termos do artigo 9.º do decreto n.º 13:508, de 9 de Abril de 1927.
+
+Art. 3.º O ensino especial da Casa Pia de Lisboa é constituído pelas disciplinas de geografia artística, educação física, trabalhos manuais, canto coral' e música instrumental.
+
+§ único. O vencimento dos respectivos professores continua a ser o que actualmente lhes está atribuido, e a sua admissão far-se-á, nos termos do artigo 9.º do de: creto n.º 13:508, de 9 de Abril de 1927, de entre indivíduos munidos dos competentes diplomas ou habilitados, pelo menos, com um curso secundário tratando-se de disciplina para cuja regência não seja exigida preparação especial.
+
+Art. 4.º O ensino da cadeira de geografia artística é dividido em dois anos lectivos.
+
+Art. 5.º Éste decreto entra imediatamente em vigor. Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 25 de Outubro de 1933. — António Oscar DE Fragoso CARMONA — Ântonino Raúl da Mata Gomes Pereira.

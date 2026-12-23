@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27648-1937-419402
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27648-1937-419402
+  content_url: https://files.diariodarepublica.pt/1s/1937/04/08300/03450345.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:20:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b11aca44b507ede0aa7b877a3e7976911de08ee5c25250f74e0915c5f93e9530
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:20:02Z'
+  checked_at: '2026-12-23T14:48:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27648
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/04/08300/03450345.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/04/08300/03450345.pdf)
+
+Ouvido o Conselho do Serviço Técnico Aduaneiro ; Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:.
+
+Artigo 1.º É eliminada da tabela oficial das taras de que trata o artigo 49.º das instruções preliminares das pautas a percentagem de 1,5 referente ao açúcar, em sacos simples ou dobrados.
+
+Art. 2.º Ac artigo 48.º das instruções preliminares das pautas é aditado um § único, com a seguinte redacção:
+
+§ único. Exceptua-se destas disposições o açúcar acondicionado em sacos simples ou dobrados, cujo pêso tributável será calculado descontando-se do pêso bruto, avaliado por pesagem directa ou por estimativa, o pôso dos sacos, obtido por estimativa. Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govôrno da República, 10 de Abril de 1937. — Anrónio ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar.

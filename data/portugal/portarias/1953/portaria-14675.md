@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14675-1953-649963
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14675-1953-649963
+  content_url: https://files.diariodarepublica.pt/1s/1953/12/28700/16291630.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:02:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ed2c76e6a24a30be1b46cdaa6ca87fc5e1224fe0d77917e649e57379cdcef7ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,128 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:02:47Z'
+  checked_at: '2026-12-23T14:47:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14675
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/12/28700/16291630.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/12/28700/16291630.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Comunicações, nos termos dos artigos 3.º € 5.º do Decreto-Lei n.º 388292, de 8 de Junho de 1951,
+
+, 1 629 fixar as taxas e o prazo do seu pagamento pela ocupação e utilização dos terrenos e das instalações no Áeroporto de Santa Maria: |
+
+Tabela
+
+A) Ocupação de terrenos
+
+(Taxa mensal)
+
+1) Por edificações :
+
+Por metro quadrado:
+
+Por superfície coberta... cc... 850 Por logradouros à... Mov S£$O02 II) Por depósitos de combustíveis ou lubrificantes:
+
+Por metro quadrado :
+
+Superfície ocupada pela sua projecção horizontal — 1525
+
+Por metro cúbico: : Capacidade de armazenagem . . . 1.0.0.0... 1300 III) Por aparelhagem de enchimento ou de trasfega de produtos combustíveis ou lubrificantes :
+
+Por metro quadrado:
+
+Superfície ocupada pela sua projecção horizontal. . 1325 IV) Por tubagem te produtos combustiveis ou lubrificantes:
+
+Por metro linear:
+
+Cada condutor :
+
+a) Em túnel. co cc cc 15300 b) Fora de túmel. à. cl cl. $25 V) Por armazenagem ao ar livre:
+
+Por metro quadrado... 1.1.0.0... $50 VI) Por reclamos:
+
+Por metro quadrado:
+
+Superfície do reelamo à... 75800
+
+Por metro cúbico:
+
+Volume ocupado. à... cce 35500 Nota.— Para avaliação do volume considera-se área a do menor rectângulo circunscrito à projecção horizontal do reclamo, seu suporte e acessórios e altura a do ponto mais alto do reclamo, suporte OU acessorios. '
+
+B) Ocupação de instalações
+
+(Taxa mensal)
+
+VII) Na aerogare:
+
+a) Por gabinetes ou escritórios para serviços públicos e para companhias de navegação aórea e abastecedoras de combustíveis ou lubrificantes para aeronaves e para actividades bancárias :
+
+Por metro quadrado:
+
+Delad4O0. 11d 1 o ce 20300 De4La60 ... 11.0 10300 De 6LadlO0O. . 1... 1100 5800 Além de DO. Lc. 3800 b) Por estabelecimentos comerciais ou industriais e de outras actividades, exceptuados os hoteleiros: |
+
+Por metro quadrado:
+
+1) Com duas frentes:
+
+DeLla2XD.. 12110000 50300 De 2La4d0 lc cc 35800 De 4labO.. 1.111 cc 20800 De6LadlO0O. 1.11 c0 00 10500 Além de 00. cc cc 4800
+
+. 2) Com uma frente:
+
+Dela20. .... 121202010 0000000.0. 40800 De 2 a dO ll 30,800 De4lLa60..... Ma 15800 De Gl adOO. 1.111.100 7850 Alêén de 100. 1... c cc 3850 c) Por montras de exposição de produtos e de publicidade:
+
+Por metro eúbico - . 1... 1... o... 150300 VIII) Em outros edifícios:
+
+a) Por gabinetes ou escritórios para serviços públicos e para companhias de navegação aérea e abastecedoras de combustíveis ou lubrificantes para aeronaves e para actividades bancárias:
+
+Por metro quadrado. 1.0.0.1... 750 b) Por estabelecimentos comerciais ou industriais e de outras actividades, exceptuados os hoteleiros:
+
+Por metro quadrado. . 1.1... 10500 c) Por habitações para pessoal das companhias de navegação aérea e abastecedoras de combustíveis ou lubrificantes para aeronaves:
+
+Por metro quadrado:
+
+Por superfície coberta . . 1.010.000... 12300 Por logradouros à. 0.0.0.0... $10 d) Por armazéns, garagens e oficinas:
+
+Por metro quadrado. à... 0.0.0.0... 8800 e) Por montras de exposição de produtos e de publicidade:
+
+Por metro eúbieo à... 10.0. 150800 IX) Nos frigoríficos: | '
+
+Por metro cúbico. 1.1.0. 100500 "X) De recepção e distribuição de produtos petrolíferos :
+
+Por metro cúbico:
+
+Capacidade de armazenagem . . . 1.1.0.1... 3880
+
+C) Água .e energia eléctrica
+
+(Taxa mensal)
+
+Pela água e energia eléctrica consumidas nos terrenos e instalações ocupados:
+
+XI) Agua (mínirho de cotrança: 5 m3):
+
+Por metro cúbico . 1... 1850 Aluguer de contador à... 1.110.000... 2850 XII) Energia eléctrica:
+
+Por kWh:
+
+DeilaiO ...... Ms 1840 De 101 a 200 .. 1.1 cc 00. 1820 Além de 200 LL. cc cc 1500 Aluguer de contador. à... 1.00. 2850
+
+D) Bóias de amarração para descarga de produtos petroliferos
+
+(Taxa diária)
+
+XII) Por tonelada bruta:
+
+Até SOO0Ot Lc $07 De 5000 a 10000 t LL. 1.000... $06 Além de 10000 t 12112100 $05 Nota.— Para efeito da aplicação destas taxas, navio é todo o aparelho flutuante ou embarcação empregado na navegação ou no comércio marítimo.

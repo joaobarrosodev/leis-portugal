@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13469-1951-323744
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13469-1951-323744
+  content_url: https://files.diariodarepublica.pt/1s/1951/03/04600/01930194.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:56:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 88e2744dba93db663d772822984108b60c725525b70455203e2cb444171ed174
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:56:42Z'
+  checked_at: '2026-12-23T14:49:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13469
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/03/04600/01930194.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/03/04600/01930194.pdf)
+
+Tendo-se reconhecido a conveniência de simplificar as formalidades exigidas aos missionários que servem nas missões católicas portuguesas das colônias de África e de Timor, para a obtênção do bilhete de identidade e da carta de condução de automóveis, dando-lhes facilidades idênticas às que, pela legislação geral ou local, são dadas aos funcionários do Estado: manda o Governo da República Portuguesa, pelo Ministro das Colónias, nos termos do n.º 1.º do § 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português, que nas colónias onde se encontrem prestando serviço sejam dadas aos missionários das missões católicas portuguesas facilidades idênticas às que se achem legalmente estabelecidas para os funcionários do Estado que sirvam na mesma colónia, no que respeita a documentação a apresentar para a obtenção do bilhete de identidade ou da carta de condução de automóveis, sendo a informação a prestar pelo chefe do. serviço respectivo substituida por uma declaração! prestada pelo respectivo ordinário ou por quem legalmente o substituir.
+
+Para ser publicada no «Boletim Oficial» das colónias de Cabo Verde, Guiné, S. Tomé e Principe, Angola, Moçambique e Timor.
+
+Ministério das Colónias, 8 de Março de 1951. O Ministro das Colónias, Manuel Maria Sarmento Rodrigues. MINISTÉRIO DAS CORPORAÇÕES E PREVIDÊNCIA
+
+SOCIAL
+
+Magistratura do Trabalho

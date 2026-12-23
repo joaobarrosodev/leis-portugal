@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20732-1932-484447
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20732-1932-484447
+  content_url: https://files.diariodarepublica.pt/1s/1932/01/00700/00520053.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:24:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 21bd52604b8e20c25f0d4f97b97fb79ee996de606289fdc4c236b889133e0d13
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:24:16Z'
+  checked_at: '2026-12-23T14:48:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20732
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/01/00700/00520053.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/01/00700/00520053.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 do Novembro do 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições: hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º O armamento demorado nas alfândegas o suas dependências além dos prazos regulamentares do permanência em tais recintos; o trazido por passageiros que venham fixar residência no Pais e que pelos mesmos não chegue a ser despachado, bem como o abandonado por declaração verbal, cujo têrmo de abandono não tenha sido redigido por ausência dos interessados, ficam sujeitos ao regime estabelecido no artigo 88.º do decreto n.º 18:754, de 16 do Agosto de 1930, bem como ao do decreto n.º 19:208, de 7 de Janeiro de 1931, e portarias n.ºº 7:064 e 7:126, do 31 de Março e 11 de Junho do mesmo ano.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 9 de Janeiro de 1932. — AntónIO Óscar DE Fragoso CarMONA — Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa — José de Almeida HFusébio — António de Oliveira Salazár — António Lopes Mateus — Luiz António de Magalháis Correia — Fernando Augusto Branco — Jodo Antunes Quimarâis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Itamos — Henrique Linhares de Lima.

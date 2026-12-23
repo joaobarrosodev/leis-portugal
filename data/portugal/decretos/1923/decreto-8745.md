@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8745-1923-337992
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8745-1923-337992
+  content_url: https://files.diariodarepublica.pt/1s/1923/03/06600/03570357.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:38:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 00b9bc623863c9dbe3beb036909d6fd5eca21ebf9a97701fb228ca98ac76e140
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:38:04Z'
+  checked_at: '2026-12-23T14:46:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8745
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/03/06600/03570357.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/03/06600/03570357.pdf)
+
+Considerando que a organização do ensino agrícola médio, aprovada pelo decreto n.º 5:627, de 10 de Maio de 1919, nada estabelece sôbre o regime disciplinar aplicável aos alunos das escolas nacionais de agricultura;
+
+AOTET OE ANEOLOE LOS DANCADINES TEDEEPDSEDEDEA DES ATDTT
+
+IMPRÉNSA NACIONAL DE LISBOA
+
+. Considerando que a falta de disposição expressa só0bre o regime disciplinar no diploma legal que faz parte do decreto acima referido tem dado lugar à organização de processos por formas muito variadas e inconvenientes; . .
+
+Considerando que a aplicação de penas duma certa severidade exige que aos argúiidos seja dada a maior amplitude de defesa e que os processos tenham uma organização regular e uniforme em todas as escolas da mesma natureza;
+
+Considerando que, segundo os princípios gerais de direito, o regime disciplinar constante do regulamento da Escola Nacional de Agricultura, aprovado pelo decreto de 23 de Novembro de 1905, continua em vigor porquanto nem expressa nem tàcitamente foisrevogado;
+
+Considerando que o regime disciplinar anteriormente referido satisfaz a todas as condições necessárias ao fim que se pretende; :
+
+Considerando que é no emtanto conveniente fazer desaparecer todas as dúvidas que porventura possam surgir sôbre o regime disciplinar em vigor quanto aos alunos dos já referidos estabelecimentos de ensino ;
+
+Tendo, pois, em consideração o exposto, ouvindo o Conselho de Ministros e usando da faculdade que meconfere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º Continua em vigor para todos os efeitos nas Escolas Nacionais de Agricultura o regime disciplinar constante do artigo 98.º e seus parágrafos do regulamento aprovado por decreto de 23 de Novembro de 1905.
+
+Art. 2.º À requerimento da parte interessada poderá o Ministro da Agricultura determinar que se proceda à revisão dos processos instaurados aos alunos das Escolas Nacionais de Agricultura desde o princípio do ano lectivo de 1918-1919 até a data da publicação do presente decreto.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições ass:m o tenham entendido e façam executar. Paços do Govêrno da KRepública, 31 de Março de 1923. — ANTÓNIO JOSÉ DE AL-MEIDA — Ántório Maria da Silva— António de Abranches Ferrão— Vitorino Máximo de Carvalho Guimarães — Fernando Augusto Freiria — Vitor Hugo de Ázevedo Coutinho— Domingos Leite Pereira — João Teixeira de Queiroz Vaz Guedes — Alfredo Rodrigues Gaspar — Alberto da Cunha Rocha Saraiva — João José da Conceição Camoesas — Abel Fontoura da Costa.

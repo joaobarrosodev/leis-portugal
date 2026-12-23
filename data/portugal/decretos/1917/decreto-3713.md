@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3713-1917-511254
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3713-1917-511254
+  content_url: https://files.diariodarepublica.pt/1s/1917/12/22900/14211421.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:52:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e4fac7e8484a944cbcde0aa953b9f28cf3836fc280022f908469593621909dbf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:52:47Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3713
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/22900/14211421.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/22900/14211421.pdf)
+
+Ateridendo ao que representou a Irmandade de Nossa Senhora da Lapa, do bairro ocidental do Pórto;
+
+Vistas as informações oficiais e o disposto no artigo 438.º do Código Administrativo de 1896:
+
+“Hei por bem aprovar o novo quadro dos seus empregados, e respectivos vencimentos anuais, o qual ficará constituído da seguinte forma: o
+
+Secretaria Vo l'chefo +... clic 0 600800 1 primeiro oficial. +... .cccc. - 4805800: 1 amanuense. .....ccccc. 264300 1 continuo. ...cc ss. 186300 Port Igreja
+
+2 capelães, a 150800, cada um . +... 300500 À sacristão. . ....c.ccccc 252800
+
+Escolas
+
+1 professor; . . cw. cclcccc 3248500 + 1 professora. ....<.cc cc... 300500 1 professora ajudante . +... +... 0 180800 o . Hospital
+
+2 médicos, a 216300 cada um. . +... "482800 lfiscal...cccclccc.c cc. 252800 1 enfermeiro. +... ..ccccccc lc. 216500 2' enfermeiros: ajudantes, vencendo um
+
+144500, outro 12800 +... .. co... 216300 1 enfermeira. +. ..cccccc re. 180800 2 enfermeiras ajudantes, vencendo uma .
+
+129460, outra 108800. +. +. ..... 237860 “Paços do Govêrno da República, 28 de Dezembro de 1917.--Sidónio Bernardino Cardoso da Silva Pais — Antómio Maria de Azevedo Machado Santos.

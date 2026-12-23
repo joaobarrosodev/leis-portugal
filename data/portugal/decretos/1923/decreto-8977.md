@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8977-1923-319570
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8977-1923-319570
+  content_url: https://files.diariodarepublica.pt/1s/1923/07/14500/07310732.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:22:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 42626a5b72a14383d67a74247e0c0168db49a7e1b3000151f29dfa2ba32afe84
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:22:05Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8977
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/14500/07310732.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/14500/07310732.pdf)
+
+Tendo o Banto Industrial Português, sociedade anónima de responsabilidade limitada, com sede em Lisboa, requerido autorização para modificar os seus estatutos, nos termos do artigo 18.º da lei de 3 de Abril de 1896;
+
+Examinando o projecto de alteração dos estatutos por que há-de reger-se o referido Banço;
+
+Satisfeito o disposto no decreto n.º 7:868, de 5 de Dezembro de 1921; '
+
+E conformando-me com o parecer da Secção do Comércio do Conselho Superior do Comércio e Indústria:
+
+Hei por bem, sob proposta do Ministro do Comércio 'e Comunicações, conceder a permissão requerida nas seguintes condições:
+
+1.: O Banco adoptará os estatutos na conformidade eta e e nero meme rt e mr na arara ra rena do projecto que foi junto ao requerimento, porém com a seguinte alteração no artigo 6.º:
+
+Artigo 6.º Adquirir por meio de arrendamento ou compra os edificios necessários para a instalação da sede, delegações, filiuis e agências. E alienar, sem necessidade de qualquer outra autorizacão. mas sempre e de cada vez com parecer favorável do conselho fiscal, os bens móveis e imóveis que tenham adquirido por compra, arresto, caução, penhora ou qualquer outro título.
+
+2.º O Banco fica inteiramente sujeito às disposições da carta de lei de 3 de Abril de 1896 e respectivo regulamento de 27 de Agosto do mesmo ano, como está preceitnado no artigo 29.º do dito regulamento ;
+
+3.º O Banco enviará à Direcção Geral do Comércio é Indústria a cópia da escritura da altoração dos estatutos, dentro do prazo do quinze dias.
+
+* O Ministro do Comércio e Comunicações assim o tenha entendido e faça executar. Paços do Govêrno da República, 6 de Julho de 1923. — AnTÓNIO José DE ALMEIDA — João Teixeira de Queiroz Vaz Guedes.

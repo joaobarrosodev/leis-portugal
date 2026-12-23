@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19397-1931-211058
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19397-1931-211058
+  content_url: https://files.diariodarepublica.pt/1s/1931/02/04900/03810381.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:17:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 45b479dd9fe1a687aa9d8935844736cf9ea03eb2cc1b4e332c893fcab1a9d75e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:17:55Z'
+  checked_at: '2026-12-23T14:48:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19397
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/02/04900/03810381.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/02/04900/03810381.pdf)
+
+Considerando que se torna necessário roforçar com a quantia de 30.000$ a verba descrita, no orçamento do Ministério do Interior em vigor nó ano económico de "* 1930-1931, para pagamento de ajudas de custo ao pessoal dependente da Intendência Geral de Segurança Pública ;
+
+Considerando que igual importância pode ser anulada, por desnecossária, na verba inscrita no aludido orçamento para remunerações certas ao pessoal dos quadros aprovados por lei, da polícia de segurança pública de Lisboa;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 do Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É reforçada com a quantia de 30.000$ a verba de 90.000$ inscrita no capítulo 4.º «Serviços de Segurança Pública — Intendência Geral do Segurança Pública», divisão «Repartição dos Serviços de Segurança», classe «Despesas com o pessoal», attigo 64.º «Outras despesas com o pessoal», «Ajudas de custo», do orçamento do Ministério do Interior decretado para o ano econômico de 1930-1931.
+
+Art. 2.º É anulada a importância de 30.000$ na verba de 17:190.041$18 descrita no capitulo 4.º «Serviços de Segurança Pública — Intendência Geral de Segurança. Pública», divisão «Polícia de Segurança Pública de Lis- exercício», n.º 1) «Pessoal dos quadros aprovados por lei», do orçamento do Ministério do Interior decretado para o ano económico do 1980-1931.
+
+Art. 3.º Esto decreto entra imediatamente em vigor é revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do prescnto decreto com fórça do lei pertencer o compram e façam cumprir e guardar tam inteiramente como nêlo so contém. .
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 28 de Fovereiro de 1931. — António Os-CAR DE Fragoso CARMONA — Domingos Augusto Alves da Costa Oliveira— António Lopes Mateus — José de Almeida Eusébio — António de Oliveira Salazar — Júlio Alberto de Sousa Schiappa de Azevedo — Luis António de Magalhães Correia— Fernando Augusto Branco — Jodo Antunes Guimarães — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Ilenrique Linhares de Lima.

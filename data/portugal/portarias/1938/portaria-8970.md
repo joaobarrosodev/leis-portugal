@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8970-1938-229516
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8970-1938-229516
+  content_url: https://files.diariodarepublica.pt/1s/1938/04/07800/06300630.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:42:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 97784db8df3b0c19f5a89b68a029ab4d1f7e5dc1337e2d2997c31df9761fe357
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,62 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:42:36Z'
+  checked_at: '2026-12-23T14:49:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8970
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/04/07800/06300630.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/04/07800/06300630.pdf)
+
+Tornando-se necessário regular a forma do concurso para admissão, nos termos do decreto n.º 25:492, de 12 de Junho de 1935, de ajudantes meteorologistas: - manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que sejam observadas as seguintes regras:
+
+1.º As condições de admissão a concurso são:
+
+«) Ser cidadão português;
+
+b) Ter mais de dezóito e menos de trinta'e cinco anos contados por anos completos, feitos no ano civil da admissão ;
+
+c) Ter o curso geral dos liceus;
+
+d) Não ter sofrido condenação criminal ou policial; e) Ter praticado como ajudante meteorologista, na Repartição de Meteorologia do Ministério da Marinha, ou na Estação Meteorológica da Marinha no Atlântico, com boas informações ;
+
+f) Ter satisfeito às leis do recrutamento militar 6 não ter sido isento dêle por incapacidade física.
+
+2.º Os candidatos admitidos ao concurso prestarão uma prova constituída por uma parte teórica e uma parte prática, sendo o programa de cada uma delas o seguinte:
+
+4) Parte teórica:
+
+a) Ideas gerais sôbre pressão atmosférica, ventos, temperatura, humidade, nuvens e seus tipos;
+
+b) Conhecimento prático, leitura, correcções, transporte e instalação dos seguintes instrumentos: barómetros, barógrafos, termômetros, termógrafos, psicrómetros, higrógrafos, anemómetros, anemógrafos, pluviómetros, pluviógrafos e heliógrafos;
+
+c) Conhecimento das fórmulas internacionais em uso para a transmissão das observações dos postos costeiros é interiores, navios, nefoscópio (Neph), sondagens aerológicas (Pilotos), médias mensais de pressão, temperatura e chuva (Climat), ondulação (Houle), aviação (código reduzido) e interpretação das letras dessas fórmulas e respectivos códigos;
+
+d) Conhecimento exacto dos símbolos usados nas cartas meteorológicas e disposição adoptada internacionalmente para os colocar junto aos postos; 5F5* e) Idea geral do serviço meteorológico, classificação dos postos; concentração dos meteos e emissões colectivas; horas de recepção dos meteos mais usuais; horas da emissão das observações e dos boletins ;
+
+f) Idea geral do modo como se efectuam e são colocadas na carta meteorológica as observações aerológicas.
+
+B) Parte prática:
+
+1) Elaboração de uma carta do Atlântico com meteos recebidos da América do Norte, da Europa'e de navios;
+
+2) Elaboração de cartas das tendências barométricas, das temperaturas e da nebulosidade, com os traçados respectivos ; ' rms.
+
+3) Cifrar as observações completas feitas por um navio e por uma estação interior ou costeira.
+
+3.º Os candidatos serão classificados de O a 20 valores, sendo considerados reprovados os que não obtiveram elassificação igual ou superior a 10;
+
+4.º A escolha final será feita pelo Ministro da Marinha e só poderá recair em indivíduo que dê garantias de cooperar na realização dos fins superiores do Estado e se encontre filiado na Legião Portuguesa, se não estiver impedido disso por disposição legal.
+
+Ministério da Marinha, 5 de Abril de 1938. — O Ministro da Marinha, Manuel Ortins de Bettencourt.

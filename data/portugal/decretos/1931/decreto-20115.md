@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20115-1931-529611
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20115-1931-529611
+  content_url: https://files.diariodarepublica.pt/1s/1931/07/17300/17441744.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:13:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f39e599ca4a7ef4325338070c4f669bf7081324ddea1693f0ba9ea9c6019ad79
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:13:40Z'
+  checked_at: '2026-12-23T14:48:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20115
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/17300/17441744.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/17300/17441744.pdf)
+
+Usando da faculdade que me confere 0 n.º 2.º do artigo 2.º do decreio n.º 12:740, de 26 de Novembro de 1996, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob propósta dos Ministros do todas as Repartições: hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É transferida da verba de 145 0008 inscrita no capítulo 13:º «Serviços das alfândegas — Servigo interno», artigo 203.º «Despesas de higiene, saúde e confôrto», n.º 2) «Luz, aquecimento, água, lavagem, limpeza e outras despesas», do orçamento decretado para o ano económico de 1930-1931 a importância de 5 0008, a fim de reforçar a verba de 15.000$ inscrita no reterido orçameuto, no mesmo capítulo, artigo 209,º «Diversos serviços», n.º 2) «Abonos para pagamento de serviços, não especificados — Para pagamento dos emolumentos, a98 peritos agrónomos, nos termos do dospacho, do 11 do Março do 1929, artigo 18.º do decreto n.º 10:349, de 21 de Novembro de 1924».
+
+Art. 2.º Considera-se devidamente liquidada na sua «totalidade a verba de que trata O artigo 1.º do presente “decreto. podendo a 2,º Repartição da Direcção Geral da “Contabilidade Pública autorizar do sua conta oportunamente as respectivas despesas.
+
+* Art. 3.º Fiça revogada a legislação em contrário.
+
+Determina- -se portanto a todas as autoridades a quem 6 conhecimento e execução do presente decreto com fôrca de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, públicar e correr. Dado nos Paços do Govêrno da República, em 28 do Julho de 1931. — Axtóxio Ós-CAR DE FRAGUsO CARMONA — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — José de Almeida Eusébio — António de Oliveira Salazar — Luiz António de Magalhãis Correia — Fernando Augusto Branco — João mntunes Quimaráis — Armindo Rodriques Monteiro — Gustavo Cordeiro Feamos — Henrique Linhares de Lima.

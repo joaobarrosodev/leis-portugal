@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34539-1945-615019
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34539-1945-615019
+  content_url: https://files.diariodarepublica.pt/1s/1945/04/09000/03000300.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:13:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c8d305ef76f7d3cf10319521df1a624f2c42ab8378290a9c2a92bb38492d08bc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:13:23Z'
+  checked_at: '2026-12-23T14:48:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34539
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/04/09000/03000300.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/04/09000/03000300.pdf)
+
+Considerou o Conselho Superior da Indústria a conveniência de; em face das circunstâncias do momento, ser alargada a capacidade dos fornos -de telha e tejolo isentos do condicionamento industrial, e nesso sentido . apresentou o seu parecer, que mereceu inteira aprovação.-
+
+Nestas condições:
+
+Usando da faculdade conterida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. O n.º 5) do artigo 1.º do decreto n.º 31:403, de 18 de Julho de 1941, passa a ter a seguinte redacção:
+
+5) Indústria de cerâmica e de materiais de construção:
+
+a) Yábricas de telha e tejolo, com ou sem emprêgo de fórça motriz e com capacidade de fornos não superior u 50 metros cúbicos;
+
+db) Olarias, com ou sem emprêgo de fórça motriz e com capacidade de fornos não superior a 25 metros cúbicos, não excedendo 15 metros cúbicos a capacidade de cada forno;
+
+c) Fornos de cal, sem emprêgo de fôrça motriz.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Governo da República, 26 de Abril de 1945. — Axtóxio OscaR DE FRAGOSO CARMONA — Antóuio de Oliveira Salazar — Clotário Luiz Supico Ribeiro Pinto.

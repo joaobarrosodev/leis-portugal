@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36930-1948-386428
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36930-1948-386428
+  content_url: https://files.diariodarepublica.pt/1s/1948/06/14400/05440544.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:49:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bf7ce9e07d0c59c4d55e49b565f6739dfcbce979ba85a1e0535031a0541ab3fd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:49:43Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36930
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/06/14400/05440544.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/06/14400/05440544.pdf)
+
+Podendo a redacção. do artigo 24.º do decreto º 86:615, de 24 de Novembro de 1947, que promulgou o regulamento da pesca de arrasto, conduzir à interpretação de que só às embarcações nacionais de tonelagem de arqueação bruta igual ou superior a 70 toneladas Moorsom e movidas por motor de propulsão mecânica é vedado o arrasto por dentro das 6 milhas de distância à costa e em fundos inferiores a 60 metros;
+
+Considerando que só em circunstâncias de anormal abastecimento do País e nos termos do artigo 7.º do regulamento poderá permitir-se o arrasto a menor distância da costa ou em fundos inferiores, com prejuízo da conservaçio dos recursos naturais do nosso planalto continental;
+
+Não se justificando, em quaisquer circunstâncias, que as embarcações cuja actividade é excepcionalmente consentida pelo artigo +7.º do regulamento até 31 de Dezembro de 1950 possam exercê-la em condições mais favoráveis;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu eu promulgo o seguinte:
+
+Artigo único. O artigo 24.º do decreto n.º 36:615, de 24 de Novembro de 1947, passa a ter a seguinte redacção:
+
+Artigo 24.º Na costa continental portuguesa a pesca de arrasto por embarcações de propulsão mecânica sómente é permitida por fora das 6 milhas de distância à costa, mas nunca em menos de 60 metros de profundidade, salvo o disposto no artigo 7.º
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 23 de Junho de 1948, — Axróxio OscaR DE FRAGOSO CARMONA — António de Oliveira Salazar — Américo Deus Rodrigues Thomaz.

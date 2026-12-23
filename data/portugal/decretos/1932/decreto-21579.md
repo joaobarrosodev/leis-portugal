@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21579-1932-564009
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21579-1932-564009
+  content_url: https://files.diariodarepublica.pt/1s/1932/08/18600/16911692.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:04:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 03ee539027a15a55193cb1b68c31889a2ac6955487bd47cbd20c8b5403c9f078
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:04:30Z'
+  checked_at: '2026-12-23T14:48:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21579
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/08/18600/16911692.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/08/18600/16911692.pdf)
+
+Tornando-se necessário reforçar algumas dotações do orçamento do antigo Ministério do Comórcio o Comunicações que vigorou para o ano econômico de 1931-1932:
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros das diversas Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º No capítulo 7.º do orçamento que no ano económico de 1931-1932 vigorou para o Ministério do Comércio e Comunicações são reforçadas com as quantias abaixo indicadas as seguintes dotações:
+
+Artigo 91.º — Material de consumo corrente:
+
+3) Artigos de expediente, etc.
+
+a) Direcção Geral. +... . cv... 510800 Artigo 92.º — Despesas de higiene, saúde e conforto : | a) Direcção Geral. . . «cc cc cc. 645904
+
+Total. . cresc 1,1555804 Art. 2.º No mesmo orçamento e capítulo são eliminadas nas seguintes dotações correspondentes quantias : Artigo 90.º — Despesas de conservação e aproveitamento de material:
+
+1) Reparação de máquinas, aparelhos e utensi-
+
+| q) Direcção Geral. . ...... ... 215800 2) Reparação de mobiliário :
+
+a) Direeção Geral. +... .... 0... 500800 Artigo 91.º — Material de consumo corrente :
+
+2) Impressos:
+
+a) Direcção Geral. . . . cc... cc. 440804
+
+Total como acima ...... 1.155$04 Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 9 de Agosto de 1932. — António Oscar DE Fragoso CarMoNA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Anibal de Mesquita Guimarâis — César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.
+
+EESC DOCS SSD COCO SOCOS

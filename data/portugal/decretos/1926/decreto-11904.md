@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11904-1926-163851
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11904-1926-163851
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/15500/08220822.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:05:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9c81e28093c206a481be899b470d5997ea23beddeeab536cfd44ec030fd7babe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:05:46Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11904
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/15500/08220822.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/15500/08220822.pdf)
+
+Convindo moralizar e regularizar com a maior urgência possível a vida dos corpos administrativos por forma que nôles haja a menor perturbação :
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Nos concelhos sedes de distrito serão as funções de administradores de concelho desempenhadas pelos comissários de polícia, nos termos do decreto n.º 11:743, de 17 de Junho último.
+
+Art. 2.º Nos distritos e concelhos em que já houver comissões administrativas nomeadas pelos governadores civis continuarão estas em exercício emquanto não forem “nomeadas as comissões definitivas.
+
+Art. 3.º São confirmadas as comissões administrativas de Lisboa e Pôrto nomeadas por decretos n.º 11:822 e 11:840, de 2 e 5 de Julho corrente.
+
+Art. 4.º Poderão também os governadores civis nomear interinamente comissões administrativas com as atribuições que já pertenciam aos corpos administrativos emquanto o Govêrno não proceder à nomeação definitiva delas.
+
+§ único. Das comissões administrativas poderão fazer parto cidadãos que pertenciam às gerências dissolvidas.
+
+Art. 5.º Sempre que contra a administração de qualquer corpo administrativo forem formuladas queixas na imprensa ou fora dela, ou houver rumores públicos que importem suspeição de peculato, farto ou qualquer crime, ou ainda mera responsabilidade civil, os juízes de direito procederão aos inquéritos que julgarem necessários e mandarão depois de dar vista dêles ao Ministério Público para os efeitos legais.
+
+§ único. Quando houver inquéritos contra os corpos administratrativos de que tivesse feito parte algum ou alguns. membros dos corpos em exercício cessarão estes as suas, funções, entrando em exercício os respectivos substitutos.
+
+Art. 6.º Este decreto entra imediatamente em vigor é revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam impri-«mir, publicar e correr. Dado nos Paços do Govêrno da República, em 19 de Julho de 1926.— António Óscar de Fragoso Carmona — José Ribeiro Castanho — Manuel . Bodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Ábilio Augusto Valdês de Passos e Sousa — João Belo — Artur Ricardo Jorge -- Felisberto Alves Pedrosa.

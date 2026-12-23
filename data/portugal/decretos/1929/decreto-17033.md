@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17033-1929-294759
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17033-1929-294759
+  content_url: https://files.diariodarepublica.pt/1s/1929/06/14300/15311532.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:03:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1d73649ed01b81505d86a14d1ff04c2051bf7111c7a3e7594544539454287411
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:03:04Z'
+  checked_at: '2026-12-23T14:48:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17033
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/14300/15311532.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/14300/15311532.pdf)
+
+Considerando que 'de há muito se vem mostrando a necessidade de modificar a actual organização dos serviços farmacênticos dos Hospitais Civis de Lisboa;
+
+Considerando que se tem reconhecido a vantagem da concentração dêsses serviços, da qual resultará também apreciável economia;
+
+Considerando que se verificou que o internato de farmácia não corresponde a qualquer necessidade;
+
+Usando da faculdade que me confere o n.º 2.º da artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1996, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: E
+
+Artigo 1.º São eliminados a alinea 4) do artigo 93.º, os artigos 94.º 6 98.º e o & único do artigo 102.º do decreto-lei n.º 4:563, de 9 de Julho de 1918, e são alterados os artigos 95.º, 96.º, 97.º, 99.º, 100.º; 101.º 6 102.º do mesmo decreto-lei, que passam à ter a redacção seguinte :
+
+Artigo 95.º Os serviços farmacêuticos terão as suas instalações no Hospital de S. José. Para o seu funcionamento são consideradas as seguintes secções: to
+
+1.º — Farmácia.
+
+2*-— Laboratório de farmacotecnia,
+
+3.º-— Laboratório de análises.
+
+Como simples dependência da farmácia 6 mantido o pósto do Dispensário Popular de Alcântara.
+
+Artigo 96.º O pessoal dos serviços farmacêuticos será dividido em pessoal técnico e pessoal auxiliar,
+
+O pessoal técnico compõe-se de:

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7947-1934-447094
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7947-1934-447094
+  content_url: https://files.diariodarepublica.pt/1s/1934/12/29300/21142115.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:38:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 73054678e6ec2302f01b642c81750ed06462f988e40317846a6132c56a00d0cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:38:29Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7947
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/12/29300/21142115.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/12/29300/21142115.pdf)
+
+- No uso das atribuições conferidas ao Ministro das Colónias pelo n.º 3.º do 8 1.º do artigo 10.º da Carta Orgênica do Império Colonial Português, foi editado o decreto n.º 23:940, de 31 de Maio de 1934, estabelecendo as normas. respeitantes ao abono de vencimentos a fazer aos funcionários e empregados públicos; civis e militares, em serviço na colónia de Angola.
+
+Pelo § 2.º.do artigo 25.º do mesmo decreto dispôs-se que certos emolumentos e percentagens sôbre receitas entrassem .no cofre do emolumentos: dos funcionários do serviço respectivo, -para serem distribuídos entre todos proporcionalmente aos seus vencimentos de categoria e exercício orgamentados, autorizando-se o govêrno geral amo ret a e e mr ee mr er eme de Angola a tomar as providências necessárias. para à boa execução da doutrina exposta.
+
+O referido govêrno, invocando essa autorização, publicou o diploma legislativo n.º 643, de 13 de Outubro de 1934, estabelecendo vencimentos de categoria virtual para servirem de base à divisão proporcional das percentagens sôbre as receitas e impondo uma nova forma de distribuição dos emolumentos, que, sendo contrária à letra e espírito do decreto n.º 23:940, de 31 de Maio de . 1934, não tem a apoiá-la a equidade e à justiça que a divisão proporcional aos vencimentos de categoria e exercício orçamentados revela.
+
+Por tais fundamentos :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 13.º e seus parágrafos da Carta Orgânica do Império Colonial Português, rejeitar o diploma legislativo n.º 643 da colónia de Angola, publicado no Boletim Oficial n.º 41, de 13 de Outubro de 1934, por ser contrário às disposições do 8 2.º do artigo 25.º do decreto n.º 23:940, de 31 de Maio de 1934, e aos preceitos consignados no § 1.º é seu n.º 3.º do artigo 10.º da referida Carta Orgânica.
+
+Para ser publicada no «Boletim Oficial» da colónia de Angola.
+
+Ministério das Colônias, 14 de Dezembro de 1934. — O Ministro das Colônias, Armindo Rodrigues Monteiro.

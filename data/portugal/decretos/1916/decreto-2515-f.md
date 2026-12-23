@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2515-f-1916-300271
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2515-f-1916-300271
+  content_url: https://files.diariodarepublica.pt/1s/1916/07/14202/710C710D.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:09:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 792912bb944bce3eb9a3fa7e16fce13bc156a5ccc46ef8805573cc129276f603
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:09:22Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2515-F
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/14202/710C710D.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/14202/710C710D.pdf)
+
+Tendo as diversas divisões do exército comunicado à Secretaria da Guerra as dificuldades que tem havido na cobrança das multas impostas aos licenciados, reservistas e territoriais, nos termos do artigo 44.º da parte VI do regulamento geral do serviço do exéreito, em virtude das dúvidas que se tem suscitado por parte dalgumas autoridades, e sendo de toda a conveniência para os in-Este sunlemento é distribuido com o «Diário do Govêrno» de 20 de Julho de 1946.
+
+710-D terêsses do Estado que a importância das mesmas multas, que é destinada, exclusivamente aos fundos da Instrução Militar Preparatória, dê entrada nos respectivos cofres;
+
+Atendendo ao que me representou o Ministro da Guerra; e
+
+Usando da autorização concedida pela Jei n.º 491, de 12 de Março último:
+
+Hei por bom, ouvido o Conselho de Ministros, decretar o seguinto:
+
+«Artigo 1.º À importância das multas impostas às praças das tropas activas, de reserva ou territoriais, nos termos do artigo 44.º da parte vt do regulamento geral do serviço do exército, de 6 de Junho de 1914, dará entrada nas tosourarias de finanças dos concelhos ou bairtros correspondentes ao domicílio da praça, e fará parte exclusivamente do fundo destinado para a Instrução Militar Preparatória.
+
+Art. 2.º Os comandantes das unidades activas e de reserva, os chefes dos distritos de recrutamento e à ins-peeção do servico militar de caminhos de ferro enviarão, à respectiva secretarin de finanças do domicilio da praça, relações em duplicado. modêlo n.º 62 da parto vI do regulamento geral do serviço do exército das pragas infractoras, nas quais será mencionada u transgressão cometida e a multa que lhe corresponde, para ser cobrade nos termos da lei.
+
+Art. 3.º As secretarias de finanças, em tace das relações de que trata o artigo anterior, deverão passar guias individuais em duplicado, para a entrega das multas na Tesonraria de Finanças do respectivo concelho ou bairro. Realizada a cobrança, as secretarias de finanças devolverão aos comandantes das unidades, chefes dos distritos de recrutamento e inspecção do serviço militar de caminhos de ferro, o duplicado das referidas relações, em que será mencionada a circunstância das praças terem satisfeito a multa, ou indicação de ter havido reclamação.
+
+Art. 4.º A praça que não pagar voluntáriamente no prazo de dez dias, a contar da intimação, a multa que lhe fôr aplicada, será executada pela forma seguida para o pagamento das multas impostas polos regulamentos de policia urhana e rural.
+
+Art. 5.º Ficam por esta forma alterados os artigos 50.º, 8.º e 57.º da parte ví do regulamento geral do serviço do exército de 6 de Junho de 1914.
+
+Art. 6.º Este decreto entra imediatamente em vigor e ficam revogadas as disposições em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 15 de Julho de 1916. — BerxARDINO MACHADO - — António José de Almeida — Luis Pinto de uesquita Carvalho — José Mendes Ribeiro Nortor de Matos — Fitor Jlugo de Azevedo Coutinho — Francisco José Fernandes Costa — Joaguim Pedro Martins — Antônio Maria da

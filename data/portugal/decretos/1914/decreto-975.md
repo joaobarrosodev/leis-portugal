@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/975-1914-489996
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/975-1914-489996
+  content_url: https://files.diariodarepublica.pt/1s/1914/10/19700/10311032.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:34:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9d3616d108e25d063d08c5e28e94e26676b294f606146bcf1722e24752fbce5b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:34:02Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 975
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/19700/10311032.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/10/19700/10311032.pdf)
+
+Tendo representado alguns industriais da indústria de caixotaria para batata e cebola a conveniência de, pára manter a laboração, submeterem a sua exploração -ao regime dos armazêns gerais e industriais; 6 .
+
+Havendo-se reconhecido, 'por um inquérito, à paralisação ou a redução do trabalho em muitas fábricas ou dfi-cinas, embaraçadas com grandes stocks de caixas, em consequência da crise que atravessa à Europa; e
+
+Cobsideranão que o material para taixotaria tem uma certa analogia com a cortiça, que permite a aplicação de -disposições idênticas às que foram promulgadas para êste último material; e
+
+Usando da faculdade que me confere a lei n:º 275, de 8 de Agosto findo ; |
+
+Hei por bem decretar o seguinto: | . o Artigo 1.º Os industriais da indústria de -caixotaria para batata o cobola poderão constituir, numa ou mais casas das suas oficinas ou fábricas, os armazéns para faxdos .dé madeira para cinco caixas do tiponórmal para esportação daqueles artigos, nas condições do regime de armazêm geral industrial, e nos termos do decreto n.º 865, de 16 de Setembro de 1914, e mais legislação aplicável.
+
+§ único. Consideram-se do tipo normal para exportação as caixas. que. tem as dimensões correntes no mercado, . comportando as de-batata, 30 ou: 60 quilogramas desta mercadoria, e as de cebola 20, 25, 30, 45, 50 e 60 quilogramas.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Dado nos Paços do' Govêrno da República," e publicado em 26 de Outubro de 1914. Manuel de Arriaga == Bernardino . Machado = Eduardo Augusto da. Silva Monteiro= António dos Santos Lucas== António Júlio da Costa Pereira de Eça== Augusto Eduardo Neuparth=='A. ' Freire de Andrade==João Maria de Almeida Lima = Alfredo Augusto Lisboa de Lima == José de Matos Sobral Cid.

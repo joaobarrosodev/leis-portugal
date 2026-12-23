@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1062-1914-485438
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1062-1914-485438
+  content_url: https://files.diariodarepublica.pt/1s/1914/11/21600/12541254.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:27:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f4feb61e34088573db2d01a18fcbc009aaf342c192399e8e820f6de21d1e06f9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:27:43Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1062
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/21600/12541254.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/21600/12541254.pdf)
+
+Considerando que o estabelecimento da zona franca, a que sc refere o decreto n.º 789, de 22 de Agosto do corrente ano, não é por si só bastante para efectivar o pensamento que sc teve em vista, mas necessita de concurso dedicado das individualidades competentes e inte-' ressadas na realização de tam importante empreendimento ; E
+
+Considerando que é, portanto, da maior conveniência iniciar desde já uma inteira propaganda no sentido de se criar uma forte corrente comercial dos produtos brasileiros para o pôrto de Lisboa; : .
+
+Considerando que ainda para os mesmos fins se tornam indispensáveis medidas tendentes a estabelecer a favor daqueles produtos facilidades de crédito e navegação essenciais para o normal desenvolvimento da instituição do pôrto franco ;
+
+Hei por bem, ouvido o Conselho de Ministros, e sob proposta do Ministro do Fomento, decretar o seguinte:
+
+Artigo 1.º Pelo Ministério do Fomento será nomeada “uma comissão que terá por fim fazer a propaganda do pôrto franco de Lisboa, e estudar as medidas que julgar convenientes para o seu normal desenvolvimento, propondo ao Ministro um curto prazo àquelas que reputar de mais urgente execução para o imediato aproveitamento da zona franca estabelecida pelo decreto n.º 789, de 22 de Agosto do correete ano.
+
+S 1.º Esta comissão será constituída por sete membros, da livre nomeação do Ministro do Fomento, sendo cinco engenheiros em serviço no Ministério do Fomento ou das Colónias, e dois representantes do comércio e da indústria nacionais.
+
+S 2.º As funções dos sete membros da comissão serão gratuitas.
+
+S 3.º Da comissão poderá tambêm fazer parte, com voto consultivo, um representante da República Brasileira, cidadão português ou brasileiro, quando a comissão reconheça a conveniência de tal colaboração para o ca-. bal desempenho da sua missão.
+
+Os Ministros do Fomento e das Colónias assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, e publicado em 18 de Novembro de 1914. Manuel de Arriaga == João Maria de Almeida Lima= Afredo Augusto Lisboa de Lima.

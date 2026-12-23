@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17414-1959-439804
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17414-1959-439804
+  content_url: https://files.diariodarepublica.pt/1s/1959/10/25100/13811381.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:32:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 53c0eeae6bd339f798fd1d1f1fc44c586a8e06134a585fe82292a4766e1c38c6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:32:38Z'
+  checked_at: '2026-12-23T14:49:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17414
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/10/25100/13811381.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/10/25100/13811381.pdf)
+
+Manda o Coverno da República Portuguesa, pelo Ministro do Ultramar, nos termos da base LXXXVIII, n.º 111, da Lei Orgânica do Ultramar Português, que seja aplicado à província de .S. Tomé e Principe o Decreto-Lei n.º 36 507, de 17 de Setembro de 1947, que promulga a reforma do ensino liceal, devendo ser alterados os artigos adiante designados conforme as seguintes redacções:
+
+Art. 9.º A adopção dos compêndios escolares será determinada por despacho do Ministro do Ultra- . mar, tendo em vista a execução dos programas e as soluções adoptadas pelo Ministério da Educação Nacional em relação ao ensino na metrópole. O Ministro do Ultramar poderá condicionar a adopção à obrigação de edições especiais, organizadas de harmonia com as exigências pedagógicas dos meios ultramarinos.
+
+Art. 12.º A hora escolar é de cinquenta minutos e em cada dia os trabalhos escolares são divididos em dois períodos, segundo o que for determinado pelo governo da província, atendendo às condições do clima ou outras a considerar.
+
+Art. 16.º Haverá uma só época de exames, com provas escritas, práticas e orais. As provas escritas “serão prestadas de forma que a identificação dos examinandos só se façã depois da respectiva decisão. - .
+
+Art. 21.º O ensino liceal deverá ser inspeccionado, quer sob os aspectos pedagógico e administrativo, com carácter essencialmente orientador, quer sob o aspecto disciplinar.
+
+Ministério do Ultramar, 31 de Outubro de 1959. — O Ministro do Ultramar, Vasco Lopes Alves.
+
+- Para ser publicada no Boletim Oficial de
+
+S. Tomé e Príncipe. — Vasco Lopes Alves.

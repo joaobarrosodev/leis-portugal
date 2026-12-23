@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5689-1928-603569
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5689-1928-603569
+  content_url: https://files.diariodarepublica.pt/1s/1928/11/25200/22642265.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:20:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a327c05b12909c895e20544fa3c15c9b62e18f0a576ae1cde66cc497c3a1a1ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:20:24Z'
+  checked_at: '2026-12-23T14:49:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5689
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/11/25200/22642265.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/11/25200/22642265.pdf)
+
+Atendendo a que de uma boa regularização da emigração para a América do Norte podem resultar salutares vantagens para a economia nacional; .
+
+Considerando que a nossa legislação sôbre êste importante assunto tem sido elaborada sem o preciso conhecimento das leis que regulam a immigração na América do Norte, resultando dêsse facto um conflito de leis que tem sido hâbilmente aproveitado por engajadoros que em Portugal exploram êste negócio ;
+
+Considerando que ao Govérno da República Portuguesa compete harmonizar a legislação existente com a recente lei do immigração promulgada pelo Govêrno dos Estados Unidos da América do Norte, pois será assim a forma mais prática de salvaguardar os interêsses da Nação e dos emigrantes:
+
+Manda o Govêrno da República Portuguesa, pelo Mi- . nistro do Interior, de conformidade com o artigo 13.º do decreto n.º 15:433:
+
+1.º Que se considere sem efeito a ordem de preferências estabelecida nas alíneas do artigo 1.º, e bem assim o disposto no artigo 3.º daquele referido decreto ;
+
+2.º Que a parte da cota que fica livre das preferências designada pela lei americana é desde já aplicada aos indivíduos nascidos no continente e ilhas adjacentes, actualmente inscritos na alínea 9), restabelecida por despacho do Ministro do Interior, de 17 de Agosto último, devendo a percentagem mensal de embarque ser regulada em relação ao número total da cota nas condições acima referidas e nos termos daquele referido despacho;
+
+3.º Os requerimentos dos indivíduos abrangidos pelas preferências da lei americana, para o efeito da concessão de passaporte, darão entrada na Inspecção Geral dos Serviços de Emigração, e por esta, devidamente infórmados, serão apresentados a despacho ministerial;
+
+4.º A Inspecção Geral dos Serviços de Emigração diligenciará junto dos respectivos consulados americanos regularizar todos os serviços nos termos estabelecidos neste diploma, harmonizando-os, quanto possível, com o espirito das modificações feitas na lei americana;
+
+5.º As relações da cota mensal e dos suplentes serão submetidas à sanção ministerial e publicadas no Diário do Govêrno, com antecedência, pelo menos, de sessenta dias, devendo a primeira a ser publicada abranger os meses de Novembro e Dezembro de 1928 e Janciro de 1929; ,
+
+6.º As percentagens para a cota mensal são as esta-[00 OT teem NS belecidas no despacho ministerial de 17 de Agosto último. :
+
+Paços do Govêrno da República, 31 de Outubro de 1928. — O Ministro do Interior, José Vicente de Freitas.

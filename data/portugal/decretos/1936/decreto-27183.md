@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27183-1936-323347
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27183-1936-323347
+  content_url: https://files.diariodarepublica.pt/1s/1936/11/26700/14091409.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:27:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f644284019ea442058fa3cdb13beb431bbb87af33824ad2843d4c2075111d761
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:27:39Z'
+  checked_at: '2026-12-23T14:48:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27183
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/11/26700/14091409.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/11/26700/14091409.pdf)
+
+Usando da faculdade conferida pelos n.º 3.º e4.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o segainte:
+
+De harmonia com o artigo 438.º do Código Administrativo de 1896 é aprovado o quadro do pessoal da Misericórdia de Portel, e bem assim os respectivos vencimentos anuais, o qual fica constituído da maneira seguinte:
+
+2 médicos, a 1.500$ . . ct. 3.000$00 1 farmacêutico (a)... .... vs... 1.200$00 Isecretário. .......c..l... 600500 1 cobrador, meirinho e sacristão . ... 360800 l enfermeiro (Db). ......... 1.200$00 lenfermeira (Db)... ........ 1.080$00 Icozinheira(b) ........... 7] 20500 lcriada (b). ............ 7.20800 lcriado (db). ....ccc..ll.. 1.080$00 llavandeira ....cccll.... 660800 (a) Tem casa e 70 por cento dos lucros liquidos da farmácia. (6) Têm sustento e cama da cara, :
+
+Publique-se é cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 13 de Novembro de 1936. — Axtóxio Óscar DE FRAGOSO CARMONA — Antónto de Oliveira Salazar — Mário Pais de Sousa.

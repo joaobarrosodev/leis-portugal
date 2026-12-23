@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1073-1914-485465
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1073-1914-485465
+  content_url: https://files.diariodarepublica.pt/1s/1914/11/21800/12751275.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:27:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 891f1d3ab3c89794c5538d28522aa35c0bc886e61278848977f6b4c6b4e89ead
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:27:52Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1073
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/21800/12751275.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/21800/12751275.pdf)
+
+Sob proposta dos Ministros da Justiça e do Interior, e nos termos dos decretos de 8 de Outubro e 31 de Dezembro de 1910: hei por bem decretar que o edifício do extinto Colégio das Ursulinas, em Coimbra, cedido, por decreto de 23 de Agosto de 1911, ao Ministério do Interior, para instalação dum colégio de meninas, volte à posse do Ministério da Justiça, por não haver sido pelo referido Ministério do Interior aplicado ag fim especial para que fôra cedido.
+
+Até que aplicação ulterior lhe seja dada, o Colégio das Ursulinas ficará de novo sob a guarda e administração da Comissão Jurisdicional dos Bens da Extintas Congregações Religiosas.
+
+Dado nos Paços do (Governo da República, e publicado em 20 de Novembro de 1914.== Manuel de Arriaga == Bernardino Machado == Eduardo Angusto de Sousa Monteiro.

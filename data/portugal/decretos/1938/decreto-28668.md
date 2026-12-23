@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28668-1938-367395
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28668-1938-367395
+  content_url: https://files.diariodarepublica.pt/1s/1938/05/11200/07940794.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:32:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f6eacc3f1c6b8ec84d667d03f0e9c8d7f40c1a77e15627bc82b118abc4a7ec17
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:32:55Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28668
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/11200/07940794.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/11200/07940794.pdf)
+
+Com fundamento nas disposições do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: ,
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério das Colónias, um crédito especial da, quantia de 893423, a fim de constituir a dotação de duas novas rubricas a inscrever no orçamento do corrente ano económico do segundo dos referidos Ministérios, pela forma seguinte : -
+
+No capitulo 3.º, artigo 21.º, n.º 2) «Pessoal contratado — Repartição dos Serviços de Saúde e Higiene» : i
+
+Compensação de vencimentos, nos termos do artigo 7.º do decreto-lei n.º 26:115, de 23 de Novembro de 1935. . . . ... cc... 446862 No capitulo 5.º, artigo 35.º, n.º 2) «Pessoal con-
+
+«tratado — Repartição dos Correios, Telégrafos e Electricidade» :
+
+Compensação de vencimentos, nos termos do artigo 7.º do decreto-lei n.º 26:115, de 23 de Novembro de 1935. +... ...... 446861
+
+893823
+
+Art. 2.º As referidas importâncias serão compensadas, respectivamente, nas dotações de 4928 descritas em idênticas rubricas no capítulo 3.º, artigo 21.º, n.º 2) «Pessoal contratado — Repartição de Justiça, Instrução e Missões», e no capítulo 5.º, artigo 35.º, n.º 2) «Pessoal contratado — Repartição dos Serviços Económicos».
+
+ste crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto-lei n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 17 de Maio de 1938. — AxtóxIO Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Francisco José Vieira Machado — António Famia Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.
+
+SO COCO DOIDA DOADO DTD OT

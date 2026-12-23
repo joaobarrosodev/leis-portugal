@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16667-1958-305212
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16667-1958-305212
+  content_url: https://files.diariodarepublica.pt/1s/1958/04/08000/02510252.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:44:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1572787a47baa571531d31a4d78e1c708143e5fa3e621bc3a449e442b0655aa4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:44:36Z'
+  checked_at: '2026-12-23T14:49:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16667
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/04/08000/02510252.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/04/08000/02510252.pdf)
+
+Convindo, em relação aos quadros, actualmente em vigor, fixados no artigo 1.º do Decreto-Lei n.º 39 921, de 23 de Novembro de 1954, e nos artigos 11.º, 12.º e 13.º do Decreto-Lei n.º 40 950, de 28 de Dezembro de 1956, e tendo em consideração o disposto nas alíneas a), b) ec) do artigo 55.º do Decreto-Lei n.º 41 492, de 31 de Dezembro de 1957, dar cumprimento ao estabelecido na alínea e) do artigo 55.º deste mesmo decreto-lei:
+
+Manda o Governo da República Portuguesa, pelo Subsecretário de Estado da Aeronáutica, que se observe o seguinte:
+
+Enquanto não forem fixades os quadros referidos no artigo 7.º do Decreto-Lei n.º 41 492, de 31 de Dezembro de 1957, os quadros do pessoal da Força Aérea das especialidades estabelecidas no artigo 5.º do mesmo decreto-Jei são os constantes dos mapas I e IX anexos.
+
+Presidência do Conselho, 18 de Abril de 1958. — O Subsecretário de Estado da Aeronáutica, Kaulza Olkveira de Arriaga.
+
+MAPA I
+
+Decenal militar nermanente privativo da Forca Aérea de oficiais
+
+= o
+
+Técnicos | | = | | De operações Do manutenção ntabili geral
+
+E o = e o o
+
+2 o 2 E q $ E 5 & Bl & e | os E 3 ã = E S o|lo.&> s - = vs a a En o
+
+S|gss s E Sa aa 3 q ET) o 1355 no aa so 2 a 2 8 A snhloza SE 2 7) ii E E
+
+So g Sa e SE E) a
+
+= es9| & sa = as E! g

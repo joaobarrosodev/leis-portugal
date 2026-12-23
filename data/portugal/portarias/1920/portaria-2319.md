@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2319-1920-347677
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2319-1920-347677
+  content_url: https://files.diariodarepublica.pt/1s/1920/06/12200/08190819.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:15:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 984424f88a479b322cd73b2287856b9b49dab031373c1b1e8a9002a4aed52bca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:15:21Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2319
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/06/12200/08190819.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/06/12200/08190819.pdf)
+
+Considerando que so torna absolutamente indispensável ter a garantia da permafiência do pessoal docente do ensino elementar industrial e comercial nas escolas para onde fôr nomeado; manda o Govêrno da República Portuguesa, pelo: Ministro do Comércio e Comunicações, o seguinto: . .
+
+1.º Quando o concorrente a qualquer vaga aberta nas escolas de ensino industrial e comercial fôr funcionário público deverá juntar aos demais documentos exigidos pelos respectivos regulamentos um documento comprovativo de que o Ministro de quem o funcionário depende o autoriza a concorrer e declara que o cargo que exerce não é incompatível com o cargo do professor; podendo êste documento ser substituído pela declaração do requerente, devidamente reconhecida por notário, de que pedirá a exoneração do cargo que exerce, caso seja classificado em primeiro lugar, devendo neste caso o decreto de nomeação só vir a publicar-se depois de o haver sid o do exoneração.
+
+2.º Que os candidatos que concorrerem a mais duma vaga, aberta simultâneamente, apresentem declaração devidamente reconhecida de qual à vaga a que dão preforência. ,
+
+3.º Que estas disposições sejam aplicáveis aos concursos que ao presente estão correndo pela Direcção Geral do linsino Industrial e Comercial.
+
+Paços do Govêrno da República, 14 de Junho de 1920. — O Ministro do Comércio e Comunicações, Anibal Lúcio de Azevedo.

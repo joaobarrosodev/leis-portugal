@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11799-1926-153936
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11799-1926-153936
+  content_url: https://files.diariodarepublica.pt/1s/1926/06/13900/06420642.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:49:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d25e10474e078aeaf51cf1b28f88504c068ad5c68aef1ab309d4deef56cce7a7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:49:13Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11799
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/13900/06420642.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/13900/06420642.pdf)
+
+Atendendo a que a reforma tributária promulgada pela lei n.º 1:368 e diplomas subsequentes está exigindo nos distritos do arquipélago açoreano uma mais intensa e. uniforme execução e maior e mais proficua execução ;
+
+Considerando que a situação de afastamento geográfico das ilhas dos Açõres, com as consequentes demoras € froquentes interrupções de correspondência postal entre as sedes dos seus distritos e a capital da República, origina certos inconvenientos e causa atrasos na regular arrecadação dos réditos públicos, prejudicando actos fiscais cuja realização 'depende de prazos fixos e obrigando” por vezes ou a retardar a decisão de assuntos que demandam resolução superior ou a avolamar as despesas com a correspondência telegráfica trocada entro as Direcgões Gerais do Ministério das Finanças é as direcções de finanças dos distritos insulares; '
+
+* Considerando que estas circunstâncias determinam uma relativa descentralização dos serviços fiscais do arquipélago, indicando deverem ser confiadas certas atribuigões do Poder Central a um director de finanças de 1.º classe, fancionário de categoria superior em quem a Direcção Geral das Contribuições e Impostos, ou mesmo: as demais Direcções Gerais e outros órgãos superiores do, Ministério das Finanças, quando o tenham por convediente, possam delegar funções de fiscalização especial, de inspecção é orientação de serviços em todo o arquipélago, e também a competência para a resolução de casos urgentes nós três distritos agoreanos :
+
+» Govârno da República Portuguesa, sob proposta do Ministro. das Finanças, e nos termos do artigo 54.º à seu; $-úúico do decreto com fórça de lei n.º 5:524, de 8 de Maio de 1919, decreta o seguinte:
+
+Artigo 1.º Um dos directores de finanças de 1.º classe, actualménte em serviço nos distritos ou no corpo da fiscalização superior, assumirá a direcção de finanças. do distrito de Ponta Delgada, passando a prestar serviço no referido corpo o director de finanças de 2.º classe que competia ao mesmo distrito.
+
+Art. 2.º Ao director de finanças de Ponta Delgada compete, cumulativamente com as funções do seu cargo, activar a execução do novo regime tributário nos trêsdistritos do arquípelago dos Açõres e nêles exercer a fiscalização superior e especial que a Direcção Geral das Contribuições e Impostos lhe ordenar.
+
+Art. 3.º As Direcções Gerais e demais estações superiores do Ministério das Finanças, quando o tenham por conveniente, poderão delegar no director de finanças de Ponta Delgada funções de inspecção e orientação de serviços, extensivas aos três distritos açoreanos, bem. como atribuir-lhe competência para a resolução de casos urgentes e para a emissão de instruções e providências. tendentes a regularizar e uniformizar os respectivos serviços nos mesmos distritos.
+
+§ único. As resoluções e instruções que, no uso destas atribuições, tomar e emitir o director de finanças de Ponta Delgada terão carácier provisório e só se torna rão definitivas depois de aprovadas pelas competentes. Direcções Gerais, a quem serão logo comunicadas.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 30 de Junhode 1926. — Manuel de Oliveira Gomes da Costa — Filomeno da Câmara Melo Cabral.

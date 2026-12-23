@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8525-1922-205794
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8525-1922-205794
+  content_url: https://files.diariodarepublica.pt/1s/1922/12/25100/14241424.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:02:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7a88890e223fb62f3ec8fcead0dfb4f1633a8a80122fc3de4cdc18b7b3356cd4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:02:07Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8525
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/12/25100/14241424.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/12/25100/14241424.pdf)
+
+Considerando que o decreto regulamentar n.º 6:145, de 1 de Outubro de 1919, modifica as disposições contidas na lei n.º 861, de 27 de Agosto de 1919, e em especial o sen artigo 1.º; o
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem decretar o seguinte:
+
+Artigo único. Fica revogado o decreto n.º 6:145, de 1 de Outubro de 1919.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 29 de Novembro de 1922.— AntóxIO JOSÉ DE ALMEIDA — - Augusto Pereira Nobre.

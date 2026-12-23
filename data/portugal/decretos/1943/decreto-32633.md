@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32633-1943-598371
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32633-1943-598371
+  content_url: https://files.diariodarepublica.pt/1s/1943/01/01500/00470047.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:53:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4d904eaa1a97dd24367bf368f44576c14859c5910b680da32438274dcbfd4c52
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -86,18 +89,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:53:40Z'
+  checked_at: '2026-12-23T14:47:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32633
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/01/01500/00470047.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/01/01500/00470047.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do ar- .tigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É criada a Caixa de Reformas dos Jornalistas, instituição de previdência da segunda das categorias previstas na lei n.º 1:884, de 16 de Março de 1935, destinada a abranger todos os indivíduos inscritos no Sindicato Nacional dos Jornalistas.
+
+Art. 2.º Além das contribuições das emprêsas e dos beneficiários, constitue receita da Caixa um adicional de 1 por cento sôbre toda a publicidade paga nos jornais diários, com o mínimo de cobrança de $10 por cada 108 ou fracção.
+
+§ único. Este adicional começará a ser cobrado trinta dias após a publicação do presente diploma.
+
+Art. 3.º O adicional referido no artigo anterior será cobrado por meio de sêlo especial emitido pela Caixa e apôsto em todos os recibos da publicidade paga nos jornais diários.
+
+§ 1.º Os selos do adicional serão adquiridos à Caixa pelo Grémio Nacional da Imprensa Diária, na quantidade necessária para os efeitos dêste artigo.
+
+§ 2.º A falta de aposição do sêlo devido será punida com a multa de 100%, elevada ao dôbro no caso de reincidência.
+
+S§ 3.º As multas serão aplicadas pela direcção da Caixa, com recurso para o Tribunal do Trabalho.
+
+§ 4.º O produto das multas reverterá para a Caixa. Art. 4.º À receita proveniente do adicional a que se referem as disposições antecedentes poderá ser aplicada, . depois de constituídas as reservas matemáticas e de reforçar o fundo de reserva, na manutenção de um fundo de: assistência, nos termos dos artigos 83.º e seguintes do decreto n.º 28:321, de 27 de Dezembro de 1937, o qual se destinará principalmente à concessão de pensões .de sobrevivência às famílias dos beneficiários, conforme se estabelecer no regulamento da Caixa.
+
+Art. 5.º À comissão organizadora da Caixa e os primeiros corpos directivos serão nomeados pelo Sub-Secretário de Estado das Corporações e Previdência Social.
+
+Art. 6.º Até à nomeação da primeira direcção, as funções que a esta competirem serão exercidas pela comissão organizadora, na medida do necessário para a constituição da Caixa,
+
+Árt. 7.º Os casos omissos serão resolvidos por despacho do Sub-Secretário de Estado das Corporações e - Previdência Social.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 20 de Janeiro de 1943. — ANTÓNIO ÓscAaR DE FrAGOSO CARMONA — António de Oliveira Salazar.

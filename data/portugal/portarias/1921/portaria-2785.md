@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2785-1921-511459
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2785-1921-511459
+  content_url: https://files.diariodarepublica.pt/1s/1921/06/11700/08090809.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:03:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c7ab24bd5dce7d101dd687fc15539121ac8e9697df3fe3855ffdc254148504f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -86,18 +89,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:03:34Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2785
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/06/11700/08090809.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/06/11700/08090809.pdf)
+
+Atendendo a que o decreto n.º 5:703, de 10 de Maio de 1919, estabelece na tabela das verbas a satisfazer pelos diferentes serviços. e documentos passados pelas capitanias dos portos e pelas delegações marítimas a dispensa de vistoria ou arqueação a navio ou embarcação registada no Lloyd's e instituições similares de Teconhecida competência, quando requerida, e o capitão do pôrto concorde;
+
+Atendendo, ainda, a que, além do Lloyd's Register of
+
+Shipping, requereram também para serem reconhecidas oficialmente pelo Govêrno Portugnês as sociedades de classificação Bureau Veritas, Norske Veritas e Registro
+
+Navale Italiano, e que as mesmas sociedades entregaram já na Secção de Construção Naval Mercante da 2.º Repartição da 4.º Direcção Geral de Marinha todos os documentos que para tal lhes forem exigidos e se comprometeram a informar regular e oportunamente o Govêrno
+
+Português de quaisquer alterações que os respectivos regulamentos e registos anuais sofram:
+
+Manda o Góvêrno da República Portuguesa, pelo Ministro da Marinha, publicar o seguinte:
+
+As sociedades de classificação de navios Lloyd's Re-
+
+Di dd a dl e dd a A A A A A dd LA AD AV gister of Shipping, Burean Veritas, Norske Veritas e Reistro Navale Italiano são oficialmente reconhecidas pelo ovêrno Português, até a publicação da nova legislação sôbre marinha mercante, para os efeitos do disposto no n.º 22.º da tabela anexa ao decreto n.º 5:703, de 10 de Maio de 1919, reservando-se, contudo, o Govêrno Português O direito de examinar se as exigências requeridas pelos regulamentos das referidas sociedades para a classificação de navios foram devidamente observadas, o que as capitanias verificarão nas vistorias obrigatórias pela legislação em vigor para considerar os navios prontos a entrar em serviço com as necessárias condições de segurança para à navegação.
+
+Paços do Govêrno da República, 11 de Junho de 1921.— O Ministro da Marinha, Ricardo Pais G'omes.

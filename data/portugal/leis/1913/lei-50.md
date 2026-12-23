@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/lei/50-1913-590714
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/lei/50-1913-590714
+  content_url: https://files.diariodarepublica.pt/1s/1913/07/16300/26182618.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:56:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 514a5ef2bafe7347c665898096a1f32f20edb849d9c2099da4b34fbdab8ab717
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:56:01Z'
+  checked_at: '2026-12-23T14:46:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Lei n.º 50
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/16300/26182618.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/16300/26182618.pdf)
+
+Em nome da Nação, o Congresso da Ropública decreta, e ou promulgo, a loi seguinte:
+
+Artigo 1.º Os indivíduos que, sob diversas designações, servem actualmente como empregados jornaleiros nas socretarias dos diferentes sorviços de obras públicas serão conservados nesses serviços, tendo à necessária aptidão e bom comportamento, emquanto forem necessários ; e torão ingresso no quadro dos apontadores em soguida aos § 8.º do artigo 47.º do decreto de 24 de Outubro de 1901, relativo ao pessoal das Direcções de Obras Públicas, dos serviços hidráulicos e especiais.
+
+Art. 2.º Serão igualmente conservados em serviço, emquanto forom necessários, os indivíduos quo actualmente se encontram empregados nas Direcções de Obras Públicas como serventes jornaleiros, tondo ingresso no quadro dos serventes dos serviços externos, fixado no referido docreto de 24 de Outubro de 1901.
+
+Art. 3." Para rogular o acesso do pessoal de que tratam os artigos antecedentes aos quadros dos apontadores e serventos, serão publicadas listas por ordem de antiguidado, sogundo as datas do entrada dos empregados para o scrviço e descontando-se o tempo que dêle tenham estado ausentes.
+
+— Art. 4.º É expressamente proibido, fora das condições preceituadas nesta lei, no decreto aludido, de 24 de Outubro de 1901 e demais legislação vigente, a admissão, sob qualquer pretexto ou designação, de novos empregados para os serviços complementares ou administrativos de obras públicas, sendo imediatamente despedido o, pessoal que venha a encontrar-se ilegalmente admitido ao serviço e chamando-se à responsabilidade efectiva og funcionários que tenham ordenado a admissão ou mandado processar as respectivas fôlhas de pagamento.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+O Ministro do Fomento a faça imprimir, publicar, e correr. Dada nos Paços do Govêruo da República e pu-: blicada em 15 de Julho de 1913. == Manuel de Arriaga == António Maria da Silva.

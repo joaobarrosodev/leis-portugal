@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5556-1928-588789
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5556-1928-588789
+  content_url: https://files.diariodarepublica.pt/1s/1928/08/18600/17171717.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:02:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f3ba05553b86cda44e08f5b6793a8cf89ea667a7d3027ec2bf5e8a0fae2cddfb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:02:47Z'
+  checked_at: '2026-12-23T14:49:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5556
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/18600/17171717.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/18600/17171717.pdf)
+
+Tendo a Companhia Nacional de Caminhos de Ferro pedido autorização para emitir 500.000$ de obrigações do valor nominal de 1008, com juro de 9 por cento ao ano, amortizáveis por compra ou sorteio ao par, no prazo de trinta anos, com isenção de contribuições gerais e municipais, nos termos do artigo 43.º do decreto n.º 13:829, devendo &sse capital sor destinado exclusivamente à exploração das linhas do Vale do Corgo, do Vale do Sabor e do Régua a Vila Franca das Naves (em construção); - . .
+
+Ouvido o Conselho Superior dos Caminhos de Ferro, nos termos do artigo 36.º do decreto n.º 13:829, de 17 de Junho de 1927;
+
+Satisfeita a taxa devida nos termos do decreto n.º 7:868, de 5 do Dezembro de 1921, c alterada por decreto n.º 9:602, de 17 de Abril de 1924:
+
+Manda o Governo da República Portuguesa, pelo Ministro do Comércio e Comunicações, que seja autorizada a Companhia Nacional de Caminhos de Ferro a emitir 500.000$ de obrigações do valor nominal de 1008, com Juro de 9 por cento ao ano, com isenção de contribuições gerais e municipais, nos termos do artigo 483.º do decreto n.º 13:829, devendo êsse capital ser destinado exclusivamente à exploração das linhas de Vale de Corgo, do Vale do Sabor e do Régua a Vila Franca das Naves (em construção).
+
+Esta autorização é dada nas seguintes condições:
+
+1.º Que da emissão nenhuma responsabilidade de qualquer natureza ou espécie resultará para o Estado;
+
+2.º Que a emissão só poderá ter lugar depois de dar “entrada na Repartição do Comércio o documento comprovativo de ter sido feito o competente registo no Tribunal do Comércio, como dispõe o artigo 49.º do Código Comercial; A
+
+3.º Fica à responsabilidade da Companhia o pagamento dos impostos que competem aos portadores destas obrigações;
+
+4.º O plano de amortização será publicado no Diário do Govêrno por conta da interessada.
+
+Paços do Govêrno da República, 14 de Agosto de 1928.— O Ministro do Comércio e Comunicações, José Dias de Araújo Correia,

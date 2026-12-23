@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28909-1938-348141
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28909-1938-348141
+  content_url: https://files.diariodarepublica.pt/1s/1938/08/18600/11961196.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:56:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3f0d0665ca5febb1c784d699f49a38d8c2c3ae384e612accb54a4739c1ed0f4c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:56:07Z'
+  checked_at: '2026-12-23T14:48:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28909
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/08/18600/11961196.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/08/18600/11961196.pdf)
+
+Tornando-se necessário alterar algumas disposições do regulamento de promoções dos sargentos da armada, aprovado e mandado pôr em execução pelo decreto n.º 18:360, de 30 de Abril de 1930;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, o seguinte:
+
+Artigo único. Os artigos 11.º e 15.º do regulamento de promoções dos sargentos da armada passam a ter a seguinte redacção:
+
+Artigo 11.º Os sargentos ajudantes e os primeiros sargentos com tirocínio para sargento ajudante, das especialidades com acesso à oficial, fregientarão o curso geral de sargentos, que os habilita à promoção a oficial, a não ser que façam declaração escrita de desistirem dessa promoção.
+
+Artigo 15.º Os sargentos ajudantes e os primeiros sargentos, depois de habilitados com o curso geral de sargentos, deverão, como tirocínio para a promoção a oficial, presta? serviço durante seis meses em algum ou em alguns dos organismos que a seguir a cada especialidade vão indicados:
+
+1) Artilheiros — Na Direcção dos Serviços do Material de Guerra e Tiro Naval, nas repartições da Administração Central da Marinha ou nas secretarias das unidades da armada ;
+
+2) Condutores de máquinas — Em navios cujo sistema de propulsão tenha potência igual ou superior a 500 cavalos, de preferência em reparação, ou em oficinas de máquinas do Ministério da Marinha ;
+
+3) Telegrafistas e artífices telegrafistas — Nos organismos dependentes da Direcção dos Serviços de Electricidade e Comunicações ou na Escola de Mecânicos ;
+
+4) Torpedeiros e artífices torpedeiros — Na Direcção dos Serviços do Material de Guerra e Tiro Naval, na Escola de Mecânicos ou na Direcção do Serviço de Submersíveis ;
+
+5) Manobra — Na Direcção dos Serviços Marítimos, em capitanias dos portos, em escolas, como instrutores da especialidade, ou nos navios de mais de 1:000 toneladas, como mestres;
+
+6) Enfermeiros — No Hospital da Marinha ou na Repartição de Saúde Naval;
+
+7) Instrutores gerais — Na Escola de Alunos Marinheiros ou noutro estabelecimento onde seja ministrada instrução de infantaria ou educação física sob a direcção de um oficial com o respectivo curso de aperfeiçoamento.
+
+§ 1.º A Superintendência dos Serviços da Armada elaborará as instruções que forem necessárias para a realização dêstes tirocínios.
+
+§ 2.º A distribuição dos sargentos ajudantes e dos primeiros sargentos pelas unidades e organismos aqui mencionados será feita de modo a atender às necessidades dos serviços e a conseguir, de futuro, um certo número de oficiais preparados para o desempenho de cada uma das funções que mais provavelmente lhes virão a caber.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 12 de Agosto de 1938. — Antóxio DE OLrvEIRA SALAZAR — Manuel Ortens de Bettencourt.

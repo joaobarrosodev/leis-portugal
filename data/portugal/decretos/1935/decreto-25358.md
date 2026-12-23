@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25358-1935-577896
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25358-1935-577896
+  content_url: https://files.diariodarepublica.pt/1s/1935/05/11200/06830684.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:16:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 977e4d230cd94ca7c498ae538efcacbcebf610fc1afec902b6ae5390d4463205
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:16:37Z'
+  checked_at: '2026-12-23T14:48:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25358
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/05/11200/06830684.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/05/11200/06830684.pdf)
+
+Há necessidade de fixar prazo para a liquidação do vinho regional de Bucelas engarrafado nos armazéns dos comerciantes que desistiram da sua inscrição na respectiva União Vinícola ou não quiseram transferir para dentro daquela regiio demarcada as suas instalações.
+
+Com êsse fim:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo: 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: ' o
+
+“Artigo único. À liquidação do vinho regional de que trata o artigo 79.º do regulamento da produção e comércio dos vinhos de Bucelas, promulgado pelo deereto n.º 28:900, de 24 de Maio do ano findo, considera-se . terminada no prazo de quinze dias, a contar da data da publicação do presente decreto, pelo que, decorrido êsse prazo, deixará a União Vinícola Regional de forhecer marcas de garantia aos comerciantes a que se refere a citada disposição regulamentar.
+
+Publique-se e cumpra-se como néle se contém.
+
+Paços do CGovêrno da República, 17 de Maio de 1935. — Axróxio Oscar DE Fragoso CarMONA — Ántómio de Oliveira Salazar — Sebastio Garcia Ramires.

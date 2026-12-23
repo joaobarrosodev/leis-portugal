@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4633-1918-171295
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4633-1918-171295
+  content_url: https://files.diariodarepublica.pt/1s/1918/07/15700/12751275.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:17:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a12d584d087d5f11e335e6d54d5fa549114efa725896fa49bf5cc10ca2d07460
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:17:46Z'
+  checked_at: '2026-12-23T14:47:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4633
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15700/12751275.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15700/12751275.pdf)
+
+- Segundo o disposto no 8 3.º do-artigo 14.º do decreto com: fórça de lei, n.º 1:075, de 20 de Novembro de-1914, os oficiais do exército e da armada que, ao regressarem . à metrópole, não tenham vacatura para entrarem nos respectivos quadros, são desde logo mandados apresentar na Secretaria de.Estado da Guerra ou da Marinha, sendo os seus vencimentos de sóldo e gratificação pagos pela Secretaria de Estado das Colónias até a sua entrada” nos referidos quadros.
+
+Atingindo actualmente uma cifra importante o custeamento das. despesas com os oficiais que se encontram nas condições referidas, e não sendo justo que caiba à Secretaria de Estado das Colónias o pagamento a oficiais que nela não estejam prestando serviço ;
+
+Em nome .da Nação, o Govêrno da República Portuguesa decreta, para valer como lei,.o seguinte:
+
+Artigo 1.º Os oficiais do exército e da armada regressados do ultramar deixam de ser abonados por conta da Secretaria de Estado das Colônias desde o dia em que lhes fôr conferida guia para se apresentarem nas Secretarias de Estado da Guerra ou da Marinha conforme pertençam ao exéreito ou à armada.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portânto que todas as autoridades, a quem o:conhecimento e a execução do presente decreto com fórça de lei pertencer, o cumpram o façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Secretários de Estado das Colónias, da Marinha o, da Guerra.o façam publicar. Paços do Govêrno da República, 13 de Julho de 1918. — Srpóxio Pais — Amilcar de Castro Abreu e Mota — Alexandre José Botelho de Vasconcelos e Sá -— José, Alfredo Mendes de Magahães.
+
+DCE OO VERÃO GARD 078 50.078 0 07850 07006 070507 05066/059 5870/0567 0785070505 07 050 0050 07050 OURO O 0

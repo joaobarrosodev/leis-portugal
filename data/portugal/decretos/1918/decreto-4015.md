@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4015-1918-403879
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4015-1918-403879
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/06500/03240325.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:01:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9f7c6b92086a9f1ace1206c7d3146fca1ac82cabce0edb8a63e508263e7b4da0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:01:56Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4015
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/06500/03240325.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/06500/03240325.pdf)
+
+Considerando que das verbas concedidas pelo Ministério do Trabalho à Escola Técnica Secundária de Ágricultura, em Santarêm, para a aquisição de máquinas, instrumentos, motores agrícolas e gados, restam importantes saldos;
+
+Considerando que há vinte e oito anos que funciona esta Escola, e, não obstante êste longo período do existência, tem ainda deficiências que prejudicam o ensino técnico e outras, que um plano devidamente estudado teria feito desaparecer, com benefício para o seu funcionamento regular ;
+
+- Considerando que não tem oficinas vinárias nem oleícolas, que tal nome mereçam, de que resultam produtos “inferiores aos que poderiam produzir-se;
+
+Considerando que não tem uma sala para reúnião do Conselho, nem gabinetes para professores ;
+
+Considerando, finalmente, que muitas casas, presentemente sem utilidade, podem ser aproveitadas para alguns dos fins acima indicados:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os saldos das importâncias destinadas pelo Ministério do Trabalho à aquisição de máquinas, instrumentos, motores agrícolas e gados continuarão à ordem do director da Escola Téenica Secundária de Agricnltura, em Santarêm, e serão aplicados a obras diversas de reconhecida necessidade, tais como: a instalação de oficinas vinárias e oleícolas, salá para reinião do Conselho, gabinetes para professores, e aproveitamento dalgumas casas, presentemente sem utilidade, devendo essas obras ser feitas segundo um plano préviamente consertado pelo Conselho Escolar. '
+
+Att. 2.º Fica revogada a lagislação em contrário. - Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros da Instrução Pública e do Trabalho o façam publicar. Paços do Governo da República, 28 de Março de 1918. — Sidónio Pais— Henrique Forbes de Bessa — Murtinho Nobre de Melo — Francisco Xavier Esteves — José Carlos da Maia -— Manuel José Pinto Osório — João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior — Eduardo Fernandes de Oliveira — António Maria de Azevedo Machado Santos.

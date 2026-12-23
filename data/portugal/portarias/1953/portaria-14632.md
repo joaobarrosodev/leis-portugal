@@ -32,7 +32,10 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:282121:por#art-3'
     detail: Fica revogada a [Portaria n.º 14632], de 26 de Novembro de 1953.
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -51,13 +54,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14632-1953-648751
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14632-1953-648751
+  content_url: https://files.diariodarepublica.pt/1s/1953/11/26300/14821482.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:00:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ded256e31a74cb94a2090a81ead47d03b26e10494891a9d2128a88d33464b3f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:00:39Z'
+  checked_at: '2026-12-23T14:49:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14632
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/11/26300/14821482.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/11/26300/14821482.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Comunicações, nos termos do artigo único do Decreto n.º 39 430, de 14 de Novembro de 1953, aprovar o seguinte
+
+Plano de uniformes para os destacamentos da Polícia de Segurança Pública em serviço nos aeroportos
+
+Artigo 1.º O pessoal da Polícia de Segurança Pública destacado para serviço nos aeroportos terá dois tipos de uniforme de igual modelo, confeccionados com os tecidos e nas cores que estão estabelecidos para a Polícia de Segurança Pública,
+
+Art. 2.º O tipo de uniforme a usar em serviço será determinado pelos directores dos aeroportos, conforme as condições climáticas das quadras do ano e as conveniências impostas pelo serviço.
+
+8 único. Nos dias de feriado nacional é obrigatório o uso de cordões com o uniforme confeccionado em pano de lã azul-ferrete.
+
+Art. 3.º Exceptuando as condecorações devidamente concedidas e oficialmente autorizadas, é proibido o uso de quaisquer artigos não previstos no presente plano ou de modelo, cor ou qualidade diferentes dos estabelecidos. - e.
+
+Art. 4.º Os artigos que constituem os uniformes são os seguintes:
+
+a) Boné. — De modelo igual ao da tigura n.º 9 anexa ao Decreto n.º 31 930, de 19 de Marco de 1942;
+
+b) Dólman.— De modelo igual ao da figura n.º 35 anexa ao Decreto n.º 26 885, de 14 de Agosto de 1936, com platinas;
+
+e) Camisa. — De cor branca, com colarinho pegado ; d) Gravata. — De cor preta, em tecido de algodão; e) Calça, capote, capa de borracha, cordões, luvas e botas iguais aos da Polícia de Segurança Pública.
+
+§ único. É permitido o uso de sapatos pretos, que não terão, além da biqueira, qualquer enfeite e só poderão ser usados com meias de cor preta.
+
+Art. 5.º O boné, dólman e calça serão confeccionados: um conjunto em pano de lã azul-férrete e o outro em cotim de lã cinzento; o capote será confeccionado em pano de lã preto.
+
+Art. 6.º Os distintivos de graduação e de serviço, os botões e francalete serão iguais aos da Polícia de Segurança Pública. Os distintivos de graduação e de servico serão aplicados como na Polícia de Segurança Pública.
+
+Art. 7.º No boné, em substituição do emblema da Policia de Segurança Pública, e na gola dos dólmanes será usado o emblema, de metal prateado, da Direcção-“Geral da Aeronáutica Civil,
+
+Art. 8.º Fica revogada a Portaria n.º 11 016, de 4 de Julho de 1945.
+
+Ministério das Comunicações, 26 de Novembro de 1953. - O Ministro das Comunicações, Manuel Gomes de Araujo.

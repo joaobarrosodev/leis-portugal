@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33153-1943-256177
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33153-1943-256177
+  content_url: https://files.diariodarepublica.pt/1s/1943/10/22800/06890690.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:09:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 21f8c80f052edb93f8e500efa8c8f568d0fa9cdefd57c4ca75cf1a2c0230d460
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:09:23Z'
+  checked_at: '2026-12-23T14:48:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33153
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/10/22800/06890690.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/10/22800/06890690.pdf)
+
+Com fundamento nas disposições do artigo 35.º e sua. alínea a) do decreto n.º 18:381, de 24 de Maio de 1930, de harmonia com o decreto-lei n.º 32:688, de 20 de F'evereiro de 1943, depois de ouvido o Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1933;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: .
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor dos Ministérios do Interior, das Finanças, dos Negócios Estrangeiros, das Obras Públicas e Comunicações e da Economia, um crédito especial da quantia de 1:949.000$, destinado a reforçar as seguintes dotações Ce e e a Sa O e er orçamentais consignadas ao pagamento de abono de família aos funcionários do Estado:
+
+Ministério do Interior
+
+Capitulo 6.º-A, artigo 186.04 .....cc.... 800.000$00
+
+Ministério das Finanças
+
+Capítulo 20.-A, artigo 385.0-A . ......... 500.000$00
+
+Ministério dos Negócios Estrangeiros
+
+Capitulo 4.º-A, artigo 44.0-A. Lc... 25.000$00
+
+Ministério das Obras Públicas e Comunicações
+
+Capítulo 6.-A, artigo 140.7A ....cccc... 800.0005800
+
+Ministério da Economia
+
+Capitulo 14.-A, artigo 982-A . LL... 824.000$00
+
+Art. 2.º É anulada à importância de 1:949.000$ no n.º 2) do artigo 7.º, capítulo 1.º, do orçamento do Ministério das Finanças do corrente ano económico.
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o & único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da Repúblita, 20 de Outubro de 1943. — António Oscar DE FRAGOSO CARMONA — Antómio de Oliveira Salazar — Mário Pais de Sousa — João Pinto da Costa Leite — Duarte Pacheco — Rafael da Silva Neves Duque.
+
+o
+
+Birecção Geral das Alfândegas

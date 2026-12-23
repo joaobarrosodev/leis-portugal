@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15359-1955-540460
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15359-1955-540460
+  content_url: https://files.diariodarepublica.pt/1s/1955/04/09200/03450345.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:25:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 031a59c5c5157280384e61e0074d17e92592af0658cd2678bcfdf1024ac5f332
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:25:41Z'
+  checked_at: '2026-12-23T14:49:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15359
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/04/09200/03450345.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/04/09200/03450345.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro dos Negócios Estrangeiros, abonar ao Consulado-“Geral de Portugal em Bombaim, a partir de 20 de Abril corrente, pela verba da alínea a) do n.º 3) do artigo 37.º, capítulo 4.º, do orçamento em vigor, as importâncias mensais abaixo designadas para ocorrer ao pagamento de salários ao pessoal assalariado em serviço naquele posto consular, ficando assim, a partir daquela data, alterada a Portaria n.º 15 280, de 4 de Março de 1955:
+
+Ruplas
+
+Chanceler .....c.(.. 1:100-00-00 Primeiro-eseriturário. . . .... 625-00-00 Segundo-escriturário . . . .... 4838-00-00 Dactilógrafo ...cccc... 375-00-00 Empregado (provisório) ..... 3800-00-00 Dactilógrato . cc... 250-00-00 * Empregado . +... . 0... .- 188-00-00
+
+Empregado (provisório) ..... 150-00-00 Empregado (provisório) ..... 150-00-00 Continuo. ....cccccc(.. 100-00-00 Servente. .....ccccco. 88-00-00 Servente. .......... 5717-00-00 Servente. .. cc... 32-00-00
+
+3.858-00-00 Ministério dos Negócios Estrangeiros, 28 de Abril de 1955. — O Ministro dos Negócios Estrangeiros, Paulo Arsénio Virissimo Cunha.
+
+(Não carece de visto ou de anotação do Tribunal de Contas). -

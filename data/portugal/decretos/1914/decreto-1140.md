@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1140-1914-485209
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1140-1914-485209
+  content_url: https://files.diariodarepublica.pt/1s/1914/12/22600/13561356.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:26:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2a4a98e785a9940aecf63a887050a3c1c33ccef2617ad880b22cf7df62eb7181
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:26:26Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1140
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/22600/13561356.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/22600/13561356.pdf)
+
+“Tendo diversos proprictários do Campo da Amieira . tequerido a classificação e demarcação da zona hidráulica, constituída por parte do Campo da Amieira, ao nascente do Rio do'Pranto; .
+
+Tendo sido instaurado o respectivo processo, em hazmonia com as disposições do regulamento hidráulico de 19 de Dezembro de. 1892 e do decreto de 24 de Setembro de 1898, e não tendo nem a classificação, nem a demarção constantes do mesmo processo, sofrido impugnação alguma durante o inquérito público a que se procedeu :
+
+Hei por bem, conformando-me com o parecer do Conselho Superior de Obras Públicas e Minas, e nos termos do artigo 9.º do decreto n.º 8, de 1 de Dezembro de 1892, determinar que, para os efeitos do disposto no mesmo decreto, sejam adoptadas como definitivas as referidas classificação e demarcação do teor seguinte:
+
+A zona, compreendendo parte do Campo da Amieira, vale secundário ao nascente do Rio do Pranto, onde aflui a vala da Encosta, corrente de uso comum, e classifcada: «zona cultivada e inundável para leste do Rio do Pranto, entre a serventia do pôsto da Pedra e os campos do Bicanho».
+
+A zona é demarcada: ao norte, pela serventia do pôrto da Pedra, ao sul pelos campos do Bicanho, ao nascente pelo perímetro das máximas cheias do Rio Pranto, pelo caminho de ferro de Oeste e pela estrada de serviço da estação da Amieira, e ao poente pela vala da encosta marginal do Rio do Pranto.
+
+A zona está compreendida no concelho de Soure, freguesia de Samuel, sendo o perímetro de 5:950 metros e a área de 110 hectares, aproximadamente.
+
+O Ministro do. Fomento assim o tenha entendido e faça executar. Dado nos Paços do Governo da República, e' “publicado em 3 de Dezembro de 1914. — Manuel de Arriaga==João Maria de Almeida Lima.

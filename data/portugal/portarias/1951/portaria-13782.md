@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13782-1951-594516
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13782-1951-594516
+  content_url: https://files.diariodarepublica.pt/1s/1951/12/26800/11641164.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:11:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 83ff6d6ce8a0e9ae863ab7948a1bd0af32284b1c319cc133136549a590f974d3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:11:06Z'
+  checked_at: '2026-12-23T14:49:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13782
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/12/26800/11641164.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/12/26800/11641164.pdf)
+
+Considerando que até à publicação do Decreto-Lei n.º 38:277, de 31 de Maio último, a Escola Técnica de
+
+Coimbra, eriada por Decreto de 3 de Janeiro de 1884, manteve a denominação de Brotero, que lhe foi atribuída por portaria de 5 de Dezembro do mesmo ano;
+
+Considerando que o nome «o insigne cientista português se identificou assim, através de numerosas gerações de professores e alunos, com o daquele estabelecimento de ensino, contribuindo desse modo, e muito valiosamente, para fortalecer no espírito público o prestígio pelo mesmo até agora alcançado;
+
+Considerando que, como acaba de significar o respectivo conselho escolar, a supressão daquela designação poderia originar, na opinião geral, o falso conceito
+
+ImpreNsa -NACIONAL DE LISROA” de que se quebrou a continuidade da mesma instituicão docente :
+
+Manda o Governo da República Portuguesa, pelo Ministro da Educação Nacional, que, nos termos do artigo 15.º do Decreto-Lei n.º 37:028, de 25 de Agostode 1948, continue a denominar-se Escola Industrial e Comercial Brotero o estabelecimento oficial de ensino técnico profissional existente em Coimbra.
+
+Ministério da Educação Nacional, 24 de Dezembro de 1951. — Pelo Ministro da Educação Nacional, Ienrique Veiga de Macedo, Subsecretário de Estado da Educação Nacional.

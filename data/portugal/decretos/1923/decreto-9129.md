@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9129-1923-379298
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9129-1923-379298
+  content_url: https://files.diariodarepublica.pt/1s/1923/09/20100/10641064.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:46:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0234a0d1dbf9e3ec6cb9dcb11dbbe4c8d7fe0d85fab6f5115080ed3ae566c6f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:46:26Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9129
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/20100/10641064.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/20100/10641064.pdf)
+
+Tendo-se reconhecido a necessidade de conceder aos: importadores uma ampliação de prazo para pagamento de mercadorias despachadas anteriormente a 28 de Maio último além do facultado no artigo 15.º do decreto n.º 8:864, do 25 do mês citado, tendo em vista o disposto no artigo 39.º do decreto n.º 8:442, de 21 de Outubro do 1922, usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, ouvido o Conselho de Ministros: hei por bem decretar 0 seguinte:
+
+Artigo 1.º A aquisição de cambiais ou qualquer outra operação destinada ao pagamento de mercadorias despachadas anteriormente à ontrada em vigor do decreto n.º 8:864, de 25 de Maio último, continua: a ser permitida com autorização da Inspecção de Câmbios, mediante prova fornecida pelo importador de que se encontram ainda por liquidar as facturas relativas a essas mercadorias e apresentação, devidamente visada pelas alfândegas ou delegações aduaneiras, dos duplicado e tri-Plicado do modêlo C, nos termos do artigo 14.º é seu parágrafo.
+
+§ único. À permissão facultada por este artigo cessa em 15 de Outubro, podendo, no emtanto, as autorizações concedidas utilizarem-so até o fim do corrente ano civil, '
+
+Art. 2.º O presente decreto entra imudiatamente em vigor, ficando revogada a legislação em contrário.
+
+Os Ministros das Finanças, Comércio e Comunicações e Colónias assim o tenham entendido e façam executar. Paços do Govêrno da República, 20 de Setembro de 1923. — AntTÓNIO JOSÉ DE ÁLMEIDA — Francisco Gonçalves Velhinho Correia — Jodo Teixeira de Queiroz Vaz Guedes — Alfredo Rodrigues Gaspar.

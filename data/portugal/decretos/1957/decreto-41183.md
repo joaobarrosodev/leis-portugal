@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (5 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41183-1957-278937
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41183-1957-278937
+  content_url: https://files.diariodarepublica.pt/1s/1957/07/15700/07110715.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:42:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ccda492ae79daf254add260d71aefaaae496896ed9aeba84560bdca18e79adc6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,68 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:42:09Z'
+  checked_at: '2026-12-23T14:49:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41183
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/07/15700/07110715.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/07/15700/07110715.pdf)
+
+Com fundamento nas disposições do artigo 35.º e sua alínea a) do Decreto n.º 18 381, de 24 de Maio de 1930, em execução do Decreto-Lei n.º 41 169, de 29 de Junho de 1957, mediante proposta aprovada pelo Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do Decreto-Lei n.º 22 470, de 11 de Abril de 1933;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º São abertos no Ministério das Finanças, a favor do Ministério do Ultramar, créditos especiais, no montante de 7:447.950$, destinados quer a reforçar verbas insuficientemente dotadas, quer a prover à realização de despesas não previstas no orçamento respeitante ao corrente ano económico do segundo dos mencionados Ministérios :
+
+CAPÍTULO 1.º
+
+Gabinete do Ministro
+
+Artigo 1.º «Remunerações certas ao pessoal em exercício», n.º 1)
+
+«Pessoal dos quadros aprovados por lei»:
+
+(6 meses):
+
+Secção de Expediente e Cifra
+
+1 segundo-oficial . . .... 14.400$00
+
+1 terceiro-oficial. . . . . .. 10.800$00
+
+1 encarregado do arquivo .. 10.800$00 36.000$00 Artigo 10.-A «Remunerações certas ao pessoal em exercicio», n.º 1) «Pessoal dos quadros aprovados por lei»: '
+
+(6 meses):
+
+Quadro da Secção Militar
+
+1 capitão ou oficial superior. . 36.000$00
+
+3 oficiais reformados (gratificações) . .. cc... 18,000500
+
+2 sargentos. . . cc... 19.200$00
+
+1 dactilógrafo. . . cc. 7.200$00
+
+Quadro especial da Secção de Marinha toficial ....c.c... . 36.000$00
+
+1 sargento .....ccu... 9.600$00
+
+Il praça... tea 6.600$00
+
+Compensação nos termos da primeira parte do artigo 31.º do Decreto-Lei n.º 30249, de 30 de Dezembro de 1939:
+
+Para 2 sargentos. . . 2.400$00
+
+Compensação nos termos do s Do do artigo 6.º do Decreto-Lei n.º 28 408. de 31 de Dezembro de 1937, e da segunda parte do artigo d1.º

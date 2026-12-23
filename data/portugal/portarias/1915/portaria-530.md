@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/530-1915-420381
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/530-1915-420381
+  content_url: https://files.diariodarepublica.pt/1s/1915/12/24700/13241324.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:16:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 287be007247e7084578a743a56296ee5293fd51cecd85ed6dede9e0bcd901101
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:16:40Z'
+  checked_at: '2026-12-23T14:46:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 530
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/24700/13241324.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/24700/13241324.pdf)
+
+Tendo sido expressamente proibida por portaria de 3 de Março de 1913, na área da capitania do pôrto de Setúbal, o uso das rêdes denominadas chinchorros, contiuuando todavia a ser tolerada; até a sua total extinção, as existentes nessa data ; |
+
+E atendendo a que esta disposição pode ser fácilmente sofismada, com evidente prejuízo da pesca local, tornando-se' portanto necessário ratificá-la: |
+
+Manda o Govêrno da República: Portuguesa que as. Têdes chinchorros terminem definitivamente. a sua laboração no dia 31 de Dezembro de 1917.
+
+Dado nos Paços do Govêrno da República em 26 de Novembro, e publicada em 3 de Dezembro de 1915.—0 Ministro da. Marinha, José de Castro.

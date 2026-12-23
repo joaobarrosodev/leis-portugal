@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3064-1917-270242
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3064-1917-270242
+  content_url: https://files.diariodarepublica.pt/1s/1917/04/05200/02190220.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:31:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 95bd9c42f46e2ca6d20f5431456ae52e7415242de985b73b8daf7afbbbcc76a0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:31:45Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3064
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/05200/02190220.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/04/05200/02190220.pdf)
+
+Sendo de toda a justiça que aos sargentos que tenham tomado parte em todo o período de instrução de qualquer divisão mobilizada ou que venha a mobilizar se aplique a doutrina do determinado, para os eabos e soldados, no decreto n.º 2:706, de 26 de Outubro de 1916, e para os oficiais, no artigo 3.º do decreto n.º 2:872, de 30 de Novembro do mesmo ano, atendendo ao que me representou o Ministro da Guerra, tendo ouvido o Con- Selho de Ministros e usando da autorização concedida pelas leis n,º 373, de 2 de Setembro de 1915, e n.º 491, de 12 de Março de 1916: hei por bem decretar o seguin-«te, para vigorar durânte o estado de guerra:
+
+Artigo 1.º Aos sargentos que tenham tomado parte em todo o período de instrução da divisão de instrução, de qualquer divisão mobilizada ou que venha a mobilizar, será considerada essa instrução como equivalente às escolas de repetição e de recrutas necessárias para efei-' tos de promoção. '
+
+Art. 2.º Éste decreto entra imediatamente em vigor é substitui quaisquer determinações em contrário.
+
+O Ministro da Guerra assim o tenha entendido e faça executar. Paços do Govêrno da República, 4 de Abril de 1917. — BernaRDINO MAacHADO — José Mendes Ribeiro Norton de Matos. -
+
+HINISTÉRIO DA MARINHA

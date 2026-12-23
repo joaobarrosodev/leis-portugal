@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7510-1921-513377
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7510-1921-513377
+  content_url: https://files.diariodarepublica.pt/1s/1921/05/10500/07530753.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:56:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 98ad22e789aa612280eb87da5a3d99cc489e2e85c31a694cda846413aefd10e3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:56:21Z'
+  checked_at: '2026-12-23T14:46:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7510
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/05/10500/07530753.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/05/10500/07530753.pdf)
+
+Tornando-se necessário regular a colocação na escala de acesso dos oficiais milicianos que se encontram ao abrigo do disposto no decreto n.º 3:103, de 21 de Abril de 1917, por terem sido ampliados os prazos de validado dalguns concursos para o pôsto de primeiro sargento do quadro permanente das diversas armas e serviços:
+
+Hei por bem, sob propostu do Ministro da Guerra, decretar o seguinte: :
+
+Artigo 1.º Os oficiais milicianos a quem foi ou venha a ser concedido serem incluídos na lista dos primeiros sargentos e sargentos ajuduntes, para a promoção a alferes do quadro permanente, nela serão colocados pela seguinte forma: | a) Quando tenham sido promovidos a aspirante a oficial miliciano, antes da data em que se devia realizar o concurso ordinário da sua arma ou serviço, ou quando do concurso ordinário realizado posteriormente à sua promoção não tenha sido promovido nenhum dos candidatos. aprovados, por se terem efectuado promoções de aprovados em concursos anteriores, cujos prazos de validade já deverinm ter cessado, serão colocados à direita do primeiro sargento mais antigo promovido a êste pôsto no ano civil seguinte, contando a antiguidade do mesmo ano; í b) Quando tenham sido promovidos a aspirante a oficial miliciano, depois da data em que se devia realizar o concurso ordinário da sua arma ou serviço, serão colocados à direita do primeiro sargento mais antigo promovido a êste pôsto no segundo ano civil seguinte, contando a antiguidade desde o mesmo ano; | c) Para os efeitos do disposto nas alíneas antecedentes, será tomada como data em que devia realizar-se o concurso aquela em que deviam começar as respectivas rovas, segundo o determinado no artigo 40.º do reguamento para a promoção aos postos inferiores do exército. -
+
+Art. 2.º São ressalvados os direitos à contagem de maior antiguidade, por motivo de classificação em concurso anterior, em conformidade. com o disposto na última parte do artigo 3.º do decreto n.º 3:103, de 30 de Abril de 1917.
+
+Art. 3.º Fica revogada a legislação em contrário. -O Ministro da Guerra àássim o tenha entendido e faça executar. Paços do Govêrno da República, 21 de Maio de 1991.— ANTÓNIO JOSÉ DE ALMEIDA — Álvaro Xavier de Castro.

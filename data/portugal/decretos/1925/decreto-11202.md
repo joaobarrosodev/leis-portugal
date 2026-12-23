@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11202-1925-202790
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11202-1925-202790
+  content_url: https://files.diariodarepublica.pt/1s/1925/11/23600/13681368.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:49:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6fa3cf4936ea82f0a6202add0ab9b7c636c2ce151233f58bb6002f53d2ebc6b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:49:39Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11202
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/23600/13681368.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/23600/13681368.pdf)
+
+" Tendo-se suscitado dúvidas sôbre a interpretação do artigo 3.º do decreto n.º 10:843, de 11 de Junho último: hei por bem, sob proposta dos Ministros do Interior, Finanças, Guerra e Marinha, decretar o seguinte:
+
+1.º O artigo 3.º do decreto n.º 10:843, de 11 de Junho último, publicado na Ordem do Exército n.º 8, 1.º série, de 16 do referido mês, passa a ter a seguinte redacção: .
+
+Artigo 3.º Não pagam auxílio para alimentação:
+
+Os órfãos de'pai classificados no 2.º grupo (pobres);
+
+Os filhos dos militares que forem classificados como socorridos pelo Conselho Tutelar;
+
+Todos os alunos que, durante as férias grandes, não permanecerem nos estabelecimentos. 2º Fica revogada a legislação em contrário. o - O Presidento do Ministério o Ministro do Interior e os Ministros das Finanças, da Guerra e da Marinha assim o tenham entendido e façam executar. Paços do Govêrno da República, 29 de Outubro de 1925. — MANUEL "Temema Gomes — Domingos Leite Pereira — Antônio Alberto Torres Garcia — Ernesto Maria Vieira da Rocha — Fernando Augusto Pereira da Silta.
+
+MINISTÉRIO DOS NEGÓCIOS ESTRANGEIROS
+
+Direcção Geral dos Negócios Comerciais e Consulares à.* Repartição
+
+Deoreto h. 11:203
+
+Usando da autorização que me confere o n.º 8.º do artigo 1.º da lei constituinte n.º 891, e tendo em vista o que dispõe o artigo 11.º do regulamento consular português : hei por bem, sob proposta do Ministro dos Negó- Cios Estrangeiros, elevar à categoria de consulado de 2.º classe o vice-consulado de Portugal em Cristiansund.
+
+O mesmo Ministro o faça publicar. Paços do Govêrno da República, 2 de Novembro de 1925.— MaxvEL TxI-XEIBA Gomes — Vasco Borges. .
+
+EDGSCISSSSCOSSSSCSSS SOCOS SO SS: 6
+
+MINISTÉRIO DAS -COLÓNIAS o

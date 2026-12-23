@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15684-1928-587408
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15684-1928-587408
+  content_url: https://files.diariodarepublica.pt/1s/1928/07/15500/14611462.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:28:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c63bb3e3918de450eb73c12b2bf0145926c0752fc255b329104b8e5e5e9082dc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:28:33Z'
+  checked_at: '2026-12-23T14:48:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15684
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/15500/14611462.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/15500/14611462.pdf)
+
+Considerando que o decreto n.º 12:560, de 27 de Outubro de 1926, na disposição 2.º dos artigos 5.º e 6.º dá o direito à reforma nos postos de alferes e tenente aos sargentos quo optarem pelo serviço das colónias, ou que não obtenham classificação nas provas exigidas para o ingresso no exército metropolitano, quando contem - vinte e cinco e trinta anos de serviço com percentagens;
+
+Considerando porém que a referida disposição não - esclarece as condições em que devem passar à situação de reforma os referidos sargentos: .
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por -fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, e sob proposta do : Ministro das Colônias: hei por bem decretar o seguinte:
+
+Artigo 1.º Os sargentos a quem se refere a disposicio 2.º dos artigos 5.º e 6.º do deereto n.º 12:560, de 27 de Outubro de 1926, só têm passagem à situação de reforma quando forem julgados incapazes do serviço activo por uma junta de inspecção médica, ou quando completem cinquenta e dois anos de idade.
+
+Art. 2.º Fica revogada a legislação em contrário. * O Ministro das Colônias assim o tenha entendido e faça executar.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 9 do Julho de 1928. — AntTÓNIO ÓSCAR DE FRAGOSO CARMONA — José Bacelar Bebiano. .

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10995-1925-212175
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10995-1925-212175
+  content_url: https://files.diariodarepublica.pt/1s/1925/08/17100/08710872.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:21:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 56d6fa95dd00920b17ca2ab7ba9118581f355ed2e49897090c9092025593c739
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:21:21Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10995
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/08/17100/08710872.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/08/17100/08710872.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no 8 2.º do artigo 93.º do decreto com fôrça de lei n.º 5:524, de 8 de Maio de 1919: hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+aberto no Ministério das Finanças, e a seu favor, um crédito especial da quantia de 86.330$60, destinada a reforçar a verba de 4:002.000$, inscrita no capítulo 11.-A, artigo 51.º-A, da proposta orçamental do ano económico de 1924-1925, sob a rubrica de «Cofre geral de emolumentos do Ministério das Finanças», adicionando-se igual quantia à verba de 4:002.000$, descrita na proposta orçamental da receita para o mesmo ano econémico, no capítulo 8.º, artigo 129.º, sob a rubrica de «Cofre geral de emolumentos do Ministério das Finanças».
+
+fiste crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, nos da alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro da Guerra e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Julho de 1925.— ManuEL TeixemrAa Gomes — António Maria da Silva — Germano Lopes Martins — Augusto Casimiro Alves Monteiro — Eduardo Alberto Lima Basto — Fernando Augusto Pereira da Silva -- Maniel Gaspar de Lemos — Filemon da' Silveira Duarte de Almeida — Eduardo Ferreira dos Santos Silva — António Joaquim Machado do Lago Cerqueira — António Alberto Torres Garcia.

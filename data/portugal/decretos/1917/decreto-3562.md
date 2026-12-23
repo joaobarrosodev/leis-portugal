@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3562-1917-512232
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3562-1917-512232
+  content_url: https://files.diariodarepublica.pt/1s/1917/11/20000/11341135.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:54:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4e8c3b7d5eae672e503ee2a1f88e871c2dac0718d6b78ccf61b4be1a59429910
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:54:50Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3562
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20000/11341135.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20000/11341135.pdf)
+
+Sendo necessário, em virtude do disposto no § 2.º do . artigo 72.º do decreto n.º 3:059, de 30 de Março de 1917, que extinguiu a classe dos escreventes das repartições de fazenda concelhias do Estado da Índia .e mandou que ingrossassem no quadro privativo dos serviços de fazenda do mesmo Estado com a categoria de terceitos aspirantes, fazer a distribuição deles pelas diversas repartições de fazenda; e
+
+Considerando que, pelo artigo 145.º do citado decreto, foi aumentado o quadro acima referido com um primeiro oficial; .
+
+Atenta a necessidade-de dar uma Repartição de Fazenda ao concelho de Mormugio, criada pela carta orgânica, aprovada peló decreto n.º 3:266, de 27 de Julho de 1917, e de estabelecer em Assolnã uma delegação da Repartisão de Fazenda Concelhia de Salsete; ,.
+
+Ouvido o Conselho de Ministros; e
+
+. Usando da faculdade concedida ao Govêrno pelo artigo 87.º da Constituição Política 'da República: Portuguesa:
+
+Hei por bem, sob proposta do Ministro das Colônias, decretar o seguinte:
+
+Artigo 1.º O quadro privativo dos serviços de Fazenda do Estado da Índia é o constante da tabela que faz parte integrante dêste diploma e baixa assinada pelo Ministro das Colónias..
+
+Art: 2.º É criada uma Repartição de Fazenda Concelhia em Mormugão, é uma Delegação de Fazenda em Assolnã, com o pessoal e vencimentos designados na tabela a que: se refere o artigo antecedente.
+
+" § único. À Delegação criada por êste artigo funcionará na Administração Rural de Assolnã. -
+
+* Art. 3:º Fica revogada a legislação em contrário.
+
+O Ministro das Colônias assim o tenha entendido e façã executar. Paços do Governo da República, 16 de Novembro do 1917.— BerxaRDINO MACHADO — Ernesto Jardim de Vilhena. Nisto
+
+. Tabela a que se refere o decreto n.º 3:562 desta data

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24858-1935-467991
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24858-1935-467991
+  content_url: https://files.diariodarepublica.pt/1s/1935/01/00500/00230024.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:11:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 81c993811ed8091de493632afebe33395062da4f6bfa480fb49c00757e01ee44
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +86,52 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:11:03Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 24858
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/00500/00230024.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/00500/00230024.pdf)
+
+Tornando-se necessário, em complemento do decreto n.º 20:842, de 30 de Janeiro de 1932, fixar as condições em que deve ser admitido o pessoal da Administração dos Portos do Douro e Leixões;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O pessoal da Administração dos Portos do Douro e Leixões, com excepção do pessoal operário, só pode ser admitido ao serviço na situação de contratado.
+
+Art. 2.º Os contratos serão sempre feitos pelo prazo de um ano, considerando-se tàcitamente renovados, por iguais períodos, se qualquer das partes o não denunciar trinta dias antes do seu têrmo.
+
+Art. 3.º Ao Estado fica sempre reservado o direito de rescindir qualquer contrato, quando o julgar conveniente, e, nomeadamente, quando o contratado, no desempenho das suas funções, não mostrar o zêlo e competência necessários. Para êste efeito, será o contratado prevenido pela Administração dos Portos do Douro e Leixões com a antecedência de trinta dias, salvo se convier a rescisão imediata, que pode ser efectuada, desde logo, mediante uma indemnização correspondente àquele período.
+
+Art. 4.º A Administração dos Portos do Douro e Leixões submeterá à aprovação do Ministro das Obras Púóblicas e Comunicações os quadros do seu pessoal técnico e administrativo, juntando, desde logo, a lista dos funcionários actualmente em serviço.
+
+§ 1.º Pela publicação no Diário do Govêrno da lista aprovada os funcionários nela incluídos consideram-se, independentemente de outra formalidade, como contratados nos termos e para todos os efeitos dêste decreto-lei. De futuro, será em cada caso lavrado o respectivo contrato e só depois de êste visado pelo Tribunal de Contas poderão os interessados tomar posse e entrar em exercício.
+
+Art. 5.º No impedimento do pessoal dos quadros, poderá a Administração dos Portos do Douro e Leixões propor que se contratem outros indivíduos para os substituir interinamente, desde que os respectivos encargos caibam nas disponibilidades da dotação global dos quarOs.
+
+Art. 6.º Os funcionários contratados da Administração dos Portos do Douro e Leixões têm direito à aposentação, nos termos e pela forma estabelecida no decreto n.º 16:669, de 27 de Março de 1929, e demais legislação aplicável, ficando entretanto, e em relação a todo o tempo de serviço que lhes fôr contado, imediatamente sujeitos ao disposto no artigo 22.º do citado decreto n.º 16:669, de 27 de Março de 1929.
+
+§ 1.º Na liquidação das cotas que forem devidas, nos termos do artigo 15.º e seus parágrafos do decreto n.º 16:669, de 27 de Março de 1929, o desconto à que êste artigo se refere incidirá sôbre a totalidade do que O funeionário tiver percebido em remuneração normal do seu serviço e a título de gratificação ou emolumentos.
+
+S§ 2.º Considera-se como tendo desistido do direito à contagem do tempo de serviço a que se refere o § 1.º dêste artigo o funcionário que, no prazo de trinta dias, a contar do aviso que fôr feito pela Caixa Geral de Aposentações, não declare a forma por que, nos termos da lei, deseja fazer o respectivo pagamento; ou, devendo efectná-lo directamente, o não satisfaça com regularidade no prazo competente. |
+
+Art. 7.º À Administração dos Portos do Douro e Leixões, dentro de trinta dias, a contar da publicação dêste decreto, dará cumprimento ao disposto no artigo 4.º dêste decreto-lei e ao artigo 9.º do decreto n.º 16:667, de 27 de Março de 1929.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 7 de Janeiro de 1935.— AnTÓNIO ÓscAaR DE FraGoso CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima— Manuel Rodrigues Júnior— Abilio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita GQuimarãia — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.
+
+IDE
+
+Acdiministração Geral dos Serviços Hidráuilcos e Eléctricos

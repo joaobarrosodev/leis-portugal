@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11659-1926-153156
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11659-1926-153156
+  content_url: https://files.diariodarepublica.pt/1s/1926/05/10100/04940495.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:46:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3188bd00bab016c875be0cb8b1005137d496a34faec8b89e77874798882f3876
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:46:57Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11659
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/10100/04940495.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/10100/04940495.pdf)
+
+Reconhecendo-se que os aspirantes que compõem o quadro da Repartição de Finanças do concelho de Ponta Delgada, em numero de quatro, são insuficientes para o serviço e expediente da mesma Repartição, que é a de maior movimento do respectivo distrito; o
+
+Tendo-se aumentado na distribuição ordenada pelo decreto n.º 9:189, de 29 de Setembro de 1928, um aspirante ao quadro da Repartição de Finanças do concelho de Vila Franca: do Campo, do mesmo distrito, ficando assim com dois, número mais que suficiente para a execução dos serviços que lhe competem, pois que estes, sem qualquer prejuízo, podem ser executados apenas por um;
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8033-1922-569742
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8033-1922-569742
+  content_url: https://files.diariodarepublica.pt/1s/1922/02/03500/01550155.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:11:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c7bea870adbf6bde8d0d57533a095a78ce5e8d294ca2fbf1819810ef29e1f2f3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,80 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:11:10Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8033
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/03500/01550155.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/03500/01550155.pdf)
+
+Tornando-se necessário introduzir algumas alterações no Regulamento da Escola de Esgrima do Exército, aprovado e mandado pôr em execução pelo decreto n.º 1:907, de 13 de Dezembro próximo passado e publicado na Ordem do Kxército n.º 16, 1.º série, de 15 de Dezembro de 1921: hei por bem, sob proposta do Ministro da Guerra, aprovar e mandar pôr em execução as alterações que a seguir se publicam, e fazom parte deste decreto. “ º
+
+O Ministro da Guerra assim o tenha entendido e faça executar. Paços do Govêrno da República, 4 de Janeiro de 1922.— António José pe ALMEIDA — Fernando, Augusto Freiria.
+
+" Alterações ao Regulamento da Escola de Esgrima do Exército Os artigos do Regulamento da Escola de Esgrima do Exército, publicado na Ordem do Exército n.º 16, 1.º sério, do 15 de Dezembro do 1921, e que abaixo se transcrevem, passam a tor a seguinto redacção :
+
+Artigo 1.º A Escola de Esgrima do Exército tem por fim formar'instrutores c monitores para difundir no exército a instrução do esgrima, de floreto, espada e sabre, segundo owmanual aprovado pelo Ministério da Guerra.
+
+Artigo 2.º A Escola compreende:
+
+1.º Sida de armas.
+
+2.º Gimnásio.
+
+3.º Terreno apropriado para esgrima,
+
+4.º Balneário.
+
+d.º Biblioteca.
+
+7.º Secretaria e mais dependências.
+
+Artigo 13,º Cumpre ao médico professor:
+
+a) Fiscalizar a instrução sob o ponto de vista higiênico ; o .
+
+b) Ministrar o engino da anatomia, fisiológia e higiene na parte que diz respeito aos exercícios de esgrima;
+
+c) Ter a seu cargo o serviço de antropometria na parte que interessa à instrução de esgrima;
+
+d) Desempenhar todo o serviço sanitário em conformidado com a legislação vigente, e bem assim " prestar gratuitamento o auxílio da sua clínica ao pessoal em serviço na Escola e suas familias ;
+
+e) Providenciar de modo que na Escola existam sempre os medicamentos e pensos necessários para tratamentos de urgência;
+
+f) Apresentar ao comandante, até 31 de Agosto, o relatório anual da instrução. o
+
+Artigo 29.º O ensino constará do seguinte:
+
+Para oficiais e sargentos
+
+Estudo teórico e prático do regulamento de esgrima, aprovado pelo Ministério da Guerra.
+
+Instrução prática de esgrima de florete, espada e sbre, ministrada segundo o método do referido Regulamento.
+
+Conferências.
+
+Para oficiais
+
+Anatomia, fisiologia e higiene aplicada à instrucão de esgrima.
+
+' Para sargentos
+
+- Noções de anatomia, fisiologia é higiene aplicadas à instrução de esgrima. e
+
+Teorias sôbro regulamentos militares.
+
+Paços do Governo da República, 4 de Janciro de 1922.—-- O Ministro da Guerra, Fernando Augusto Preiria.
+
+LESSA DDD DDD DSO

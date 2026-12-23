@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2135-1915-420640
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2135-1915-420640
+  content_url: https://files.diariodarepublica.pt/1s/1915/12/25700/13491349.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:21:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 59fead7747e4e0cf3b0c879dbac8d2f19ff750ff24f49e857780e45d8e7fa482
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:21:19Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2135
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/25700/13491349.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/25700/13491349.pdf)
+
+Sendo a lei de 20 de Abril de 1911 omissa quanto ao prazo dentro do qual dove ser interposto o recurso, a que se refere o artigo 108.” da citada lei; o
+
+Convindo fixar doutrina a 6ss0 respeito para se saber quando a decisão administrativa transita em julgado;
+
+Visto o disposto no artigo 191.º da mesma lei:
+
+Sob proposta do Ministro da Justiça e dos Cultos, o conformando-mo com o parecer do Procurador Geral da República, de 27 de Novembro próximo findo: hei por bem decretar que, por analogia do artigo 344.º do Código Administrativo de 1896, seja do dez dias o, prazo.
+
+Dado nos Paços do Govêrno da República em 11, e publicado em 18 de Dezembro de 1915. — Bernardino Machado — João Catanho de Meneses.
+
+tra 00 Oman

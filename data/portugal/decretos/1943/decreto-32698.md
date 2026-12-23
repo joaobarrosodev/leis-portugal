@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32698-1943-594324
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32698-1943-594324
+  content_url: https://files.diariodarepublica.pt/1s/1943/02/04500/01530153.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:45:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f1a6b031c5ead0ca78fe8f9d7ee66c36b9662d3ea6ed22e696f349ee8df6e9c7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:45:03Z'
+  checked_at: '2026-12-23T14:48:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32698
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/02/04500/01530153.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/02/04500/01530153.pdf)
+
+Têm sido frequentes as confasões resultantes da igualdade de nomes da vila do Barreiro, distrito de Setábal, e da povoação do Barreiro, freguesia do mesmo nome, do concelho de Tondela, distrito de Viseu.
+
+Muitas vezes a correspondência postal e telegráfica endereçada para a segunda era remetida para a primeira, e só tardiamente chegava aos seus destinatários.
+
+Por tal razão, deu a Administração Geral dos Correios, Telégrafos e Telefones instruções no sentido de, na correspondência destinada a Barreiro do concelho de Tondela serem aditadas as palavras «de Besteiroso, que igualmente figuram na designação da Casa do Povo da mesma freguesia. '
+
+Por igual motivo, e tendo em consideração o disposto no n.º 1.º do artigo 12.º do Código Administrativo, solicitou a Junta de Freguesia do Barreiro ao Govêrno que o nome daquela povoação e da respectiva freguesia passassem a ser de futuro e oficialmento Barreiro de Besteiros.
+
+Ouvida a Camara Municipal de Tondela, a Junta de Província da Beira Alta e o governador civil do distrito de Viseu;
+
+Nos termos e de harmonia com o citado artigo 12.º do referido diploma; '
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Govôrno decreta e eu promulgo o seguinte :
+
+Artigo único. A povoação e freguesia do Barreiro, do concelho de Tondêla, distrito de Viseu, passam a denominar-se Barreiro de Besteiros e freguesia de Barreiro de Besteiros.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 26 de Fevereiro de 1943. - António ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Puis de Sousa,

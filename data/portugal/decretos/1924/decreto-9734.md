@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9734-1924-543508
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9734-1924-543508
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/11800/07630763.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:34:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3c66cdb29456454195d2058aeadadfac1d823827d29b421e297ff44b1cd17996
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:34:33Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9734
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11800/07630763.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11800/07630763.pdf)
+
+Estabelecendo a alínea a) do artigo 8.º do decreto n.º 8:383, de 25 de Setembro de 1922, que 30 por cento da diferença entre as taxas de imposto de farolagem estabelecidas em escudos e as importâncias resultantes da conversão para moeda portuguesa das que lhe forem cobradass em libras sejam destinados a um fundo especial de melhoramento de serviço de farolagem, com fundamento no 8 único do artigo 3.º do decreto n.º 5:519, de 8 de Maio de 1919: j
+
+Hei por bem, tendo ouvido o Conselho de Ministros e sob proposta do Ministro da Marinha, decretar que seja aberto no Ministério das Finanças, a favor do Ministério da Marinha, um crédito especial da quantia de 600.000.
+
+A referida importância deverá ser inscrita no capitulo 2.º, artigo 15.º, do orçamento deste último Ministério em vigor no corrente ano económico, constituindo a epigrafe: «Fundo especial de melhoramento do serviço do faróis», e igual importância no orçamento de receitas, não podendo, porém, ser paga quantia superior à que se arrecadar, a qual deverá, nos termos do artigo 9.º do citado decreto n.º 8:383, ser depositada na Caixa Geral de Depósitos à ordem da Repartição de Faróis.
+
+Éste crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, de conformidade com a alinea a) do n.º 2.º do artigo 10.º db decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros de todas Repartições assim o tenham entendido o façam executar. Paços do Govêrno da República, 28 de Maio de 1924. — MaxuEL TEIXEIRA Gomes — Alvaro. Xavier de Castro — Alfredo Ernesto de Sá Cardoso — José Domingues dos Santos — Américo Olavo Correia de Azevedo — Fernando Augusto Pereira da Silva — Domingos Leite Pereira — Nuno Simões — Mariano Martins — Helder Armando dos Santos Ribeiro — Júlio Ernesto de Lima Duque — Joaquim António de Melo e Castro Ribeiro.

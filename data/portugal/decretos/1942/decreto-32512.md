@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32512-1942-341627
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32512-1942-341627
+  content_url: https://files.diariodarepublica.pt/1s/1942/12/28900/15371537.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:45:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 66df45544e79c58102b5b2ad486364f346c84f5eeacd1108dea40b58f52910c1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:45:12Z'
+  checked_at: '2026-12-23T14:48:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32512
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/12/28900/15371537.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/12/28900/15371537.pdf)
+
+«4 fim de descongestionar a execução do serviço telegráfico de boas festas do regime interior, reconhece-se, pela experiência dos anos decorridos, a necessidade de promover a sua regularização.
+
+Para tal efeito adopta-se a mesma tarifação para os telegramas BF urbanos e interurbanos, fixando-se para ambos o mesmo limite de vinte palavras, por se ter verificado que o limite anterior de dez era insuficiente na maioria dos casos.
+
+Ao mesmo tempo satisfaz-se uma tendência já demonstrada pelos usuários de utilizar os autógrafos BF para todas as localidades do regime interior, o que facilitará o descongestionamento da rêde telegráfica nacional pela deslocação para a rêde postal de recurso de uma grande parte do serviço diferido BF.
+
+Nestes termos: :
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Os telegramas BF, urbanos e interurbanos, passam a ser tarifados com o coeficiente 0,5, aplicado sôbre a taxa dos telegramas ordinários. .
+
+§ único. O limite de cobrança mínima dos telegramas referidos neste artigo será alargado para vinte palavras.
+
+Art. 2.º Os autógrafos BF mantêm a sua taxa fixa de 1$ por unidade e podem ser aceites para qualquer destino do regime interior.
+
+§ único. A entrega dos autógrafos no destino será efectuada, tanto quanto possível, pelos serviços telegráficos de distribuição.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 15 de Dezembro de 1942. — Anxtóxio Óscar DE Fragoso CARMONA — ÁAntómio de Oliveira Salazar — Duarte Pacheco.

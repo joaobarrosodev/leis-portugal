@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7305-1921-362919
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7305-1921-362919
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/02900/00950097.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:25:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b83e0ea05ff21ec93a97c7e5af94243688a0464fd57a1452ad7d45745877bcab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:25:31Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7305
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/02900/00950097.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/02900/00950097.pdf)
+
+Tendo o director do Hospital Colonial e a Direcção Técnica de Saúde das Colónias ponderado a necessidade de elevar o quantitativo das diárias pagas pelos doentes internados no referido Hospital, bem como de modificar a composição das dietas abonadas aos doentes, de modo a torná-las mais económicas, sem lhes diminuir o valor nutritivo: hei por bem, sob proposta do Ministro das Colónias, e usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919, que alterou a Constituição Política da República Portuguesa, decretar o segainte:
+
+Artigo 1.º O § único do artigo 1.º do regulamento do Hospital Colonial de Lisboa, aprovado por decreto. de 28 de Fevereiro de 1903, é substituido pelo seguinte:
+
+§ único. Também é permitida a admissão de doentes particulares com autorização do director do Hospital, mediante o pagamento de 2850 diários, . quando tratados nas enfermarias gerais, de 3850, nas enfermarias de oficiais inferiores, e de 54 nos quartos de oficiais.
+
+Art. 2.º À tabela B de dietas e rações, e as instruções para a sua execução, anexas ao referido regulamento, são substituídas pela nova tabela de dietas e pelas instruções que adiante se publicam e ficam fazendo parte integrante dêste decreto.
+
+Art. 3.º Fica revogada à legislação em .contrário.
+
+O Ministro das Colônias o faça publicar. Paços do Govêrno da República, 11 de Fevereiro de 1921. — AnróxIO José DE ALMEIDA — Antônio de Paiva Gomes.
+
+| | | | | 00740 oo7ho| cor | 00840 00140 - - - S6010 - x - 09010 | ss0%0 08010 08010 quc ad ao | 008% - - - - — | | 00340 0STÃO 08840 a - - -(9) oro fo) ot | | | | — 09050 = 06059 “| ogoão . 08040 08050 “| OUT 08740 20 05040 | USTAO 06040 00Ta0 - - | | | | | | | 00840 0070 00820 00640 ongão 00740 — — | | | c0040 Sonho -. - - - - - > | | 08140 OST4O = [080| [090] - —

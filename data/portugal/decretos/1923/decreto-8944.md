@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8944-1923-319166
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8944-1923-319166
+  content_url: https://files.diariodarepublica.pt/1s/1923/06/13200/06940694.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:21:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 38d3802b769ea7c360ed4fa4fcdc3e247c9cedaff35c5a8389f9d8b213361436
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:21:13Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8944
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/13200/06940694.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/13200/06940694.pdf)
+
+Atendendo ao disposto no artigo 239.º do decreto n.º 5:029, com fôrça de lei, de 1 de Dezembro de 1918, que organizou o ensino comercial e industrial;
+
+Usando da faculdade que me confere o n.º 4.º do artigo 47.º da Constituição Politica da República Portuuesa;
+
+8 Sob proposta do Ministro do Comércio e Comunicações: hei por bem decretar o seguinte:
+
+Artigo 1.º É obrigatória a frequência de cursos práticos de línguas francesa, inglesa e alemã para os alunos dos Institutos Superiores de Comércio.
+
+Art. 2.º Os cursos de língua francesa e inglesa são professados em dois anos e o de língua alemã em três anos, em quatro tempos semanais de hora e meia cada um para cada uma das línguas.
+
+Art. 3.º O ensino dôstes cursos tem como objectivo ministrar aos alunos os conhecimentos adequados que lhes permitam tratar com segurança é correcção, vocalmente e por escrito, todos os assuntos comerciais, e deve iniciar-se por uma revisão dos conhecimentos adquiridos pelos alunos antes da sua entrada nos Institutos.
+
+“ Art. 4.º É permitido aos alunos habilitados pelos Institutos Comerciais com os exames dos últimos anos de línguas francesa, inglesa ou alemã, requerer exames finais de cada uma dessas linguas, sendo dispensados da sua frequência nos Institutos Superiores de Comércio.
+
+8 único. A mesma concessão é feita aos diplomados com o curso de sciências dos lireus, que poderão ser dispensados da frequência do primeiro ano do curso prático de língua alemã, requerendo o respectivo exame.
+
+Art. 5.º Os cursos práticos de caligrafia, dactilcgrafia e estenografia constituem uma secção do escritório comercial e são professados em um ano para cada uma das três disciplinas, em tempos de aula de hora e meia.
+
+Art. 6.º Na distribuição dos serviços para fixação do semanário e horário escolar atender-se há à conveniência de não obrigar o- aluno à aprendizagem simultânea de mais de duas línguas. .
+
+Art. 7.º Ficam revogadas as disposições regulamentares em contrário.
+
+- O Ministro do Comércio e Comunicações assim o tenha entendido e. faça executar. Paços do Govêrno da Re-Pública, 21 de Junho de 1923. — António José DE AL-MEIDA — Jodo Teixeira de Queiroz Vaz Guedes.
+
+PEDIDOS DDS DDS

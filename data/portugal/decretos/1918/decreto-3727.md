@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3727-1918-240396
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3727-1918-240396
+  content_url: https://files.diariodarepublica.pt/1s/1918/01/00400/00090009.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:48:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7f015e75fd4d40ae9e4a0b4a12970fc088215f60e4c556b6cd7b7329b8136c38
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:48:28Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3727
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/00400/00090009.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/00400/00090009.pdf)
+
+Considerando que pelo decreto n.º 3:674, de 19 do corrente mês, foi concedida uma subvenção extraordinária de 820, por cada dia remunerado, aos funcionários contratados, interinos, provisórios, assalariados ou equiparados, dependentes do Ministério do Comércio, que não wenciam mais de 1 diário, e de 415 àqueles que tinham remuneração compreendida entre aquela importância é 1880, por não estarem compreendidos nas disposições do decreto n.º 3:420, de 5 de Outubro último, relativo ao pessoal dos quadros;
+
+Tendo em atenção que, pelo decreto n.º 3:421, disposições idênticas se aplicaram aos operários jornaleiros da Imprensa Nacional; .
+
+O Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º As disposições do decreto n.º 3:674, de 19 de Dezembro de 1917, são aplicáveis aos guardas florestais auxiliares e demais pessoal dependente da Direcção Geral da Agricultura que se encontre nas condições previstas no referido decreto.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e execução do presente decreto com Íórça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Ministro do Trabalho o faça publicar. Paços do Govêrno da República, 21 de Dezembro de 1917. — Sidónio Bernardino Cardoso da Silva Pais — Antônio Maria de Azevedo Machado Santos -— Alberto de Moura Pinto — António dos Santos Viegas — António Aresta Branco — Francisco Xavier Esteves — João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães —; José Feliciano da Costa Júnior.

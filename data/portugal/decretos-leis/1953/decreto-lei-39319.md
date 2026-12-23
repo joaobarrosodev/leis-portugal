@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39319-1953-639704
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39319-1953-639704
+  content_url: https://files.diariodarepublica.pt/1s/1953/08/17700/10991099.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:56:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d63a3555306d119162dbb63bf600b09b1bc01c7df87aeb342446fc1122815cf3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -87,18 +90,50 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:56:04Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 39319
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/08/17700/10991099.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/08/17700/10991099.pdf)
+
+Considerando que o movimento dos tribunais militares territoriais de Ángola e Moçambique tem aumentado por forma a sobrecarregar extraordinàriamente os juízes das comarcas de Luanda e Lourenço Marques, onde, por acumulação, desempenham as funções de juízes auditores;
+
+Considerando que esse movimento maiores proporções tomará após a execução da lei da organização geral, recrutamento e serviço militar das forças terrestres ultramarinas ;
+
+Convindo remediar a morosidade com que áctualmente são julgados os processos que transitam por aqueles tribunais ;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os tribunais militares territoriais de Angola e Moçambique passam a ter juiz auditor privativo e permanente.
+
+Art. 2.º À nomeação destes juízes será feita pelo Ministro do Ultramar, a requisição do Ministério do Exército, entre os juízes de direito do quadro da magistratura do ultramar em comissão de serviço judicial, por períodos de quatro anos renováveis.
+
+Art. 3.º Nas ausências ou impedimento do juiz auditor será este substituído pelo juiz da comarca onde funcionar o tribunal, ou, nos impedimentos deste, pelo legal substituto.
+
+§ único. Quando houver mais de uma vara será o juiz da 1.º o substituto do juiz auditor.
+
+Art. 4.º. Os auditores privativos dos tribunais militares territoriais, criados por este decreto, exercerão cumulativamente as funções de consultores jurídicos, cumprindo-lhes, como tais, dar o seu parecer fundamentado acerca de todos os assuntos não relativos a processos de justiça militar, mas que envolvam questões de direito, sempre que lhes seja determinado verbalmente ou por escrito pelos respectivos comandos militares.
+
+. Art. 5.º Os juízes auditores privativos terão os vencimentos e regalias que competirem aos cargos de juízes de direito das comarcas que forem sede do respectivo tribunal militar territorial.
+
+Art. 6.º As despesas resultantes da criação dos cargos de juízes auditores serão inscritas no capítulo 8.º dos orçamentos das respectivas províncias.
+
+Art. 7.º Ficam os governadores-gerais autorizados a abrir, observadas as disposições legais aplicáveis, os . créditos especiais necessários para suportar os encargos criados por este decreto-lei, servindo de contrapartida disponibilidades ou recursos do capítulo 8.º da tabela de despesa ordinária do erçamento geral em vigor. '
+
+Art. 8.º Ficam revogados os artigos 18.º e 19.º do Decreto n.º 12 393, de 27 de Setembro de 1996, e artigo 12.º do Decreto n.º 20 905, de 15 de Fevereiro de 1932, novamente publicado em 18 de Abril de 1932, na parte referente às províncias de Angola e Moçambique.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 17 de Agosto de 1953. — FraNcCISCo HIGINO CRAVEIRO LoPES -— António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur ÁAqguedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich— Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima— Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Jnsé Soares da Fonseca,

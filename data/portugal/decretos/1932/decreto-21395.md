@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21395-1932-560993
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21395-1932-560993
+  content_url: https://files.diariodarepublica.pt/1s/1932/06/14500/12801280.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:59:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 53c921b46af9ad5a68896a6a9dd0cc5f9e2c5a0b5e9dbf653b6192cd08d784ba
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,96 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:59:19Z'
+  checked_at: '2026-12-23T14:48:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21395
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/06/14500/12801280.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/06/14500/12801280.pdf)
+
+Tornando-se indispensável reforçar algumas dotações do Ministério do Comércio e Comunicações em vigor para o corrente ano económico ;
+
+Usando das atribuições que me são conferidas pelo n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 do Novembro de 1926, por fórça do disposto no artigo 1,º do deereto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º São reforçadas com as quantias abaixo. indicadas as seguintes dotações do orçamento do Ministório do Comércio e Comunicações em vigor para 0 corrente ano econômico :
+
+Conselho Superior de Obras Públicas
+
+Capítulo 2.º — Artigo 25.º:
+
+2) Transportes . .....cccccccço.
+
+Pagadorias de obras públicas
+
+Capitulo 2,º — Artigo 27º;
+
+Ajudas de custo :
+
+b) Pagadores +. .,.cccccc.. 12.000$00
+
+Direeção Geral dos Edifícios e Monumentos Nacionais
+
+Capitulo 4.º -— Artigo 55.º:
+
+2) De móveis:
+
+a) Laboratório de Estudo e Ensaios do Materiais de Construção . +. .... 4.000$00 Capitulo 4.º — Artigo 8.º:
+
+3) Transportes :
+
+a) Edifícios nacionais e construções eseolares. .,.c,ccvcccsc 8.000$00 Administração Geral dos Serviços
+
+Hidráulicos e Eléctricos
+
+Capítulo 8.º — Artigo 115,9:
+
+2) Para pagamento de cotas anuais:
+
+a) Congresso Internacional de Navegação Vs 600800
+
+3 World Power Conference 10800 e) International Electrotecnical Commission . . 20800
+
+630800 34.630$00 Art. 2.º No referido orçamento e nas dotações abaixo designadas são eliminadas as seguintes importâncias : Capítulo 2.º — Artigo 21.º:
+
+1) Ajudas de custo. . . . +... 19000800
+
+Capítulo 2.º — Artigo 27.94
+
+Ajudas de custo :
+
+Serviço de inspecção às pagadorias ...... ... 3.000$00 22.000$00 Capítulo 4.º — Artigo 57.º:
+
+1) Serviços de inspecção do pessoal das obras +... ...c... FT” 4000800
+
+Capítulo 4.º — Artigo 59,º :
+
+Fôrçamotriz . .. 2... .4,.4. 4.000$00
+
+Capítulo 4.º — Artigo 60.º:
+
+Rendas de casas. +... ..... 4.000$00 12.000,00 Capítulo 8.º — Artigo 113.0:
+
+Rendas de casas e armazéns . ........ 630800
+
+Total como acima +, .... 34.630$00 Art. 3.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente deereto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam impri- . mir, publicar e correr. Dado nos Paços do Govêrno da Ropública, em 18 do Junho de 1982. António ÓSCAR DE Fragoso CARMONA — Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa — José de Almeida Eusébio — António de Oliveira Salazar — António Lopes Mateus — Luiz António de Magalháis Correia — João Antunes Guimaráis — Gustavo Cordetro Ramos — Henrique Linhares de Lima,
+
+A am LET 1 ps is, sr
+
+RICK DADO LO DE DO DO DOGS DD TOLDO

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25188-1935-379507
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25188-1935-379507
+  content_url: https://files.diariodarepublica.pt/1s/1935/03/07100/04460446.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:47:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 01324906c7bc86282d4ae7ba81cb1840cce9304540ddb4239cada63d1b9b433d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:47:01Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25188
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/07100/04460446.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/07100/04460446.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Passa a ter a seguinte redacção o artigo 23.º do decreto n.º 24:865, de 8 de Janeiro de 1935:
+
+Aos membros da Comissão Administrativa das Obras dos Hospitais Escolares de Lisboa e Pôrto sorá abonada uma gratificação mensal, acumulável com quaisquer vencimentos, até ao limite fixado no n.º 2.º do artigo 1.º do decreto n.º 11:849, de 1 de Julho de 1926. Estas gratificações serão estabelecidas por despacho do Ministro das Obras Públicas e Comunicações.
+
+Publique-se é cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 28 de Março de 1935.-- ANTÓNIO OSCAR DE FRAGOSO CARMONA — Duarte Pacheco.
+
+CLDSSSS EDDIE SOLOS 2

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24008-1934-464866
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24008-1934-464866
+  content_url: https://files.diariodarepublica.pt/1s/1934/06/13700/08300831.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:03:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d5b2f3587575cea3b7b7176cec61e55ab6f3e4fee27654aa851f7a1fe7298535
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:03:30Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 24008
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/13700/08300831.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/13700/08300831.pdf)
+
+Tornando-se conveniente concentrar no Instituto Nacional do Trabalho e Previdência os actos e contratos referentes à aquisição das moradias económicas e nos termos do decreto-lei n.º 23:052, de 23 de Setembro de 1933;
+
+Assim:
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Em todos os. actos e contratos relativos à aquisição das casas e moradias económicas em que for A A«ÔÚÚÚ€ÔÚÔÔ«ÔÚÓÔÕ€—«Ô«ÔÔ A Ô—ÓÚÓºÚÔ errar A rr outorgante o Estado, por intermédio do Instituto Nacional do Trabalho e Previdência. a função de notário será desempenhada pelo director de serviços da Repartição de Previdência Social, do mesmo Instituto.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 13 de Junho de 1934.— AnTÓNIO OscAR DE FRAGOSO CARMONA -— Ántónio de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira-— Manuel Rodrigues Júnior — Luiz Alberto de Oliveira— Anibal de Mesquita Guimarãis— José Caeiro da Mata— Duarte Pacheco— Armindo Rodri. ques Monteiro— Alexandre Alberto de Sousa Pinto— Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa. De.

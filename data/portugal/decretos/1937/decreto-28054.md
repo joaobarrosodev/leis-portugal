@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28054-1937-434199
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28054-1937-434199
+  content_url: https://files.diariodarepublica.pt/1s/1937/09/22200/09990999.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:33:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f5631c37e3db4d299415f6602c09aa0f45f53a20b9b592eed1909b71bcdd8f40
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:33:34Z'
+  checked_at: '2026-12-23T14:48:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28054
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/09/22200/09990999.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/09/22200/09990999.pdf)
+
+Com fundamento nas disposições do artigo 2.º do decreto n.º 24:914, de 10 de Janeiro de 1985, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Ti aberto no Ministério das Finanças, a favor do Ministério dos Negócios Estrangeiros, um crédito. especial de 3:250.000$, destinado a satisfazer os encargos com a compra de um edifício para a Legação de Portugal em Berlim, e que será inscrito no orçamento do segundo dos mencionados Ministérios em vigor no corrente ano económico, no capítulo 3.º, artigo 23.º «Aquisições de utilização permanente», sob o seguinte número novo:
+
+5) Aquisições de imóveis:
+
+Despesas com a compra de um edifício para a Legação de Portugal em Berlim, encargos de beneficiação e outras despesas relacionadas com a mesma compra e instalação.
+
+Art. 2.º Para compensação dos encargos resultantes do disposto no artigo 1.º, é anulada igual quantia de 3:250.000$ na verba do orçamento do Ministério das Finanças para o mesmo ano económico, inscrita no n.º 4) do artigo 6.º, capítulo 1.º, consignada a «Encargos de empréstimos a realizar com destino ao rearmamento do exército, à aquisição de navios de guerra, construção de portos, construção de edifícios públicos e outros melhoramentos e obras de fomento».
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, nos termos do § único do artigo 38.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 22 de Setembro de 1937. — António Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaguum José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

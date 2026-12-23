@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33813-1944-549855
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33813-1944-549855
+  content_url: https://files.diariodarepublica.pt/1s/1944/07/16100/06890690.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:41:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 27c367c7de308bad2434b5e1edec3f082cd25af96b5c354ecfac814404c4ac02
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -94,18 +97,72 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:41:42Z'
+  checked_at: '2026-12-23T14:47:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33813
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/07/16100/06890690.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/07/16100/06890690.pdf)
+
+Considerando a necessidade de se favorecer a navegação que demanda o pôrto de S. Vicente, na colónia de Cabo Verde, com o fim de se abastecer de combustíveis e carburantes;.
+
+Considerando a conveniência de alterar a redacção do artigo 9.º do decreto n.º 28:574, de 7 de Abril de 1938, por o regime de draubaque nôle estabelecido não poder ser aplicado à mercadoria à que o mesmo artigo se refere, como reconheceu o Conselho Superior Técnico das Alfândegas Coloniais;
+
+Atendendo a que a transformação industrial de que são objecto as mercadorias manufacturadas com matérias primas importadas em regime de draubaque é suficiente para poder ser atribuída àquelas a origem do país onde se efectua essa transformação;
+
+Reconhecendo-se que, num critério de pura justiça fiscal, somente devem ser tributados como automóveis para transporte mixto de pessoas e de mercadorias os veículos que, pelo tipo de construção da sua carroçaria, possuam as características peculiares dos destinados àquele fim, e não os que têm carroçaria própria dos automóveis para transporte de pessoas, embora com adaptação que permita serem também utilizados para carga;
+
+Atendendo ao que foi proposto pelo governador geral da colónia de Angola acôêrca da necessidade de reduzir, no corrente ano, os encargos fiscais que incidem sôbre o trigo exótico importado, com o fim de não se elevar excessivamente o custo do pão, visto ter sido deficitária a produção do referido cereal naquele território ultramarino ;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial e nos termos do artigo 171.º da Carta Orgânica do Império Colonial Português ;
+
+Usando da faculdade conferida pelo n.º 4.º do S§ 1.º do artigo 10.º da referida Carta Orgânica, e por motivo de urgência, nos termos do & 2.º da mesma disposição, ' o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º São isentos do pagamento do emolumento constante do artigo 22 º da tabela de emolumentos gerais anexa ao decreto n.º 31:883, de 12 de Fevereiro de 1942, os combustíveis e carburantes fornecidos sos navios e embarcações empregados na navegação de longo curso que demandem o pôrto de S. Vicente de Cabo Verde.
+
+Art. 2.º O artigo 9.º do decreto n.º 28:574, de 7 de Abril de 1938, passa a ter a seguinte redacção:
+
+Artigo 9.º É autorizado o govêrno geral da colónia de Angola a permitir a entrada sob o regime de A E MA at aa Ea O E EEE EEE A ARA A A MA MO importação temporária dos rótulos litografados na metrópole com destino à indústria de conservas de peixe e cuja ssída da colónia, devidamente aplicados, seja efectuada no prazo de dois anos.
+
+§ único. O prazo referido no corpo dêste artigo poderá ser prorrogado pelo governador geral, mediante requerimento dos interessados, informado pela Direcção dos Serviços Aduanveiros da colónia, desde que se verifiquem circunstâncias justificáveis. Art. 3.º Consideram-se originárias dos países onde sofreram transformação industrial as mercadorias nêles manufacturadas com matérias primas importadas em regime de draubaque, sendo considerados eliminados das pantas aduaneiras ultramarinas de importação quaisquer preceitos contidos em disposições das suas instruções preliminares ou em notas a estas ou ao texto da pauta que prescrevam doutrina diferente. :
+
+Art. 4.º É considerada inserida nas mencionadas pautas de todas as colónias a seguinte nota, correspondente aos artigos por onde sejam classificados os veículos automóveis para transporte mixto de pessoas e mercadorias:
+
+Só podem ser tributados como automóveis para transporte mizto de pessoas e de mercadorias os veículos que, pelo tipo de construção da sua cárroçaria, possuam as carscterísticas peculiares dos destinados àquele fim, e não os que têm carroçaria própria dos antomóveis para transporte de pessoas, embora com qualquer adaptação que permita serem também utilizados para carga.
+
+Art. 5.º São isentos do pagamento de quaisquer taxas cobradas pelas alfindegas, com excepção do imposto do sêlo do despacho aduaneiro, os livros impressos em língua portuguesa e editados em quaisquer territórios nacionais, transportados por qualquer via e acondicionados em volumes que não excedam os limites prescritos no artigo 450.º do Estatuto Orgânico das Alfândegas Coloniais.
+
+Art. 6.º É extensivo às mercadorias importadas nas colónias portuguesas de África o disposto na parte final do artigo 1.º do decreto n.º 31:289, de 29 de Maio de 1941.
+
+Art. 7.º Para cumprimento da disposição do artigo antecedente a Inspecção Superior das Alfândegas Coloniais enviará trimestralmente aos governos das mencionadas colónias as tabelas dos preços estabelecidos para a exportação pelos competentes organismos corporativos ou de coordenação económica metropolitanos e, na sua falta, as dos preços de venda no mercado interno, as quais serão solicitadas por aquela Inspecção Superior aos aludidos organismos.
+
+Art. 8.º No corrente ano as taxas do artigo 17 da pauta de importação da colónia de Angola, referentes a trigo, serão as seguintes:
+
+Na bacia convencional do Zaire:
+
+' Português ou estrangeiro — quilograma, 0,01. Fora da bacia convencional do Zaire:
+
+Português — quilograma, 0,00,5.
+
+Estrangeiro — quilograma, 0,01.
+
+§ único. Nos despachos de importação, efectuados na colónia de Angola, da mercadoria a que se refere o corpo deste artigo é reduzida para 5 por mil a taxa do artigo 22.º da tabela do emolumentos gerais aprovada pelo dêcreto n.º 31:883, de 12 de Fevereiro de 1942,
+
+Art. 9.º São extensivas ao depósito de equipamentos para náufragos, instalado no Lumbo, colónia de Moçambique, pelo Consulado CGteral da Inglaterra em Lourenço Marques, as disposições do decreto n.º 33:099, de 27 de Setembro de 1943.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» de todas as colónias.
+
+Paços do Govêrno da República, 25 de Julho de 1944. — AxTÓNIO OscaR DE KFRrRAGOSO CARMONA — Ántónio de Oliveira Salazar — Francisco José Vieira Ma-

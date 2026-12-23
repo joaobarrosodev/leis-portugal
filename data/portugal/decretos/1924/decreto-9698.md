@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9698-1924-544086
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9698-1924-544086
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/11100/06790679.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:35:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7d64a347de7a60935949783e57ad13fea9ad7bbb53153f6e523838e64ee3b682
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:35:49Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9698
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11100/06790679.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11100/06790679.pdf)
+
+Convindo actualizar, em harmonia com a nova tabela de propinas aprovada por decreto n.º 9:593, de 14 do corrente, a importância do aluguer do Salão do Conservatório, destinada a subsidiar alunos do Conservatório Nacional de Música e Escola da Arto de Ropresentar; o
+
+Usando da faculdade que m.e confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte: 2
+
+Artigo 1.º É elevada a 2003 a importância do aluguer do Salão do Conservatório, a que se refere o artigo 58.º do decreto do 24 de Outubro de 1901, a favor dos subsidios dos alunos do Conservatório Nacional de Música e da Escola do Arto de Representar, nos termos do artigo 78.º do decreto de 22 de Maio de 1911.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 20 de Maio de 1924.—MAnvEL TeIxEIRA Gomes— Helder Armando dos Santos Ribeiro.
+
+CD DOGODCEAO ADDED ACTOS

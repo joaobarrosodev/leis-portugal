@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8017-1922-569966
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8017-1922-569966
+  content_url: https://files.diariodarepublica.pt/1s/1922/02/02600/01140114.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:11:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 229e1cd6747d170e211bc9d5e031a50830af260c5a9f69321abd8d22f58e1d27
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:11:45Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8017
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/02600/01140114.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/02600/01140114.pdf)
+
+Sendo insuficiente a verba prevista na proposta orçamental do actual ano económico para fazer face ao pagamento das rendas das casas ocupadas pelos serviços dependentes da Administração Geral de Hidráulica, mas havendo disponibilidades na dotação atribuída a «Aquisição de material de dragagem» : hei por bem, sob proposta do Ministro do Comércio e Comunicações, tendo ouvido o Conselho de. Ministros, e tom fundamento no n.º 8.º do artigo 25.º da carta de lei de 9 do Setembro de 1908, decretar que, nq; capitulo 6.º do projecto do orçamento do Ministério do Comércio e Comunicações para o actual ano económico, seja transferida do artigo S0.º «Aquisição de material de dragagem», a quantia do 1508, para reforçar a dotação do artigo 7Ô.º «Rendas de casas». o .
+
+O Presidente do Ministério o Ministro do Interior e os Ministros das demais Repartições assim o tonham entendido e façam executar. Paços do Govêrno da República, 4 de Fevereiro de 1922. — ANTÓNIO JOSÉ DE ÁLMEIDA — Francisco Pinto da Cunha Leal — António Abranches Ferrão — Vitorino Máximo de Carvalho Quimardes — Fernando Augusto Freiria — João Manuel de Carvalho — Júlio Dantas — Nuno Simões — Francisco da Cunha Rêgo Chaves — Alberto da Cunha Rocha Saraiva — Augusto Joaquim Alves dos Santos — Mariano Martins.

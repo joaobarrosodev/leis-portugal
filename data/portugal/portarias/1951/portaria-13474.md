@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13474-1951-330828
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13474-1951-330828
+  content_url: https://files.diariodarepublica.pt/1s/1951/03/05400/02100210.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:00:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e7e852d32a833cb9f20aadca6626653fc3fa90049da163b9f94c1dadc131f53d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,82 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:00:54Z'
+  checked_at: '2026-12-23T14:49:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13474
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/03/05400/02100210.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/03/05400/02100210.pdf)
+
+Tendo a prática mostrado serem insuficientes os artigos de uniforme e de-pequeno equipamento distribuídos, nos termos do n.º 7.º da Portaria n.º 13:369, de 28 de Novembro de 1950, aos alunos da reserva marítima que completaram o curso das escolas de-pesca ou da Escola de Marinheiros e de Mecânicos da Marinha Mercante: manda o Governo da República Portuguesa, pelo Ministro da Marinha, que o referido número passe a ter a seguinte redacção :
+
+7.º Os alunos da reserva maritima, tanto no 1.º como no 2.º ciclo, terão os seguintes artigos de uniforme e de pequeno equipamento da classe LI do Regulamento de Uniformes e Pequeno Equipamento, pertença do Estado :
+
+Boné branco . .
+
+Boné de pano azul .
+
+Botas de atanado (par)
+
+Botas pretas (par)
+
+Calças cinzentas
+
+Camisolas cinzentas . foi fred fab frei (NO prá od food fra fe NO EN Chapéu branco.
+
+Colarinho de alcaxa.
+
+Corpete .
+
+Cuecas .. ..
+
+Fita para boné 6 (É. O) ec.
+
+Jersey. .. PP
+
+Lenços brancos .
+
+Máquina de barbear.
+
+Peúgas (pares) .
+
+Pincel para barba.
+
+Sobretudo de pano azul...
+
+Talher (colher, garfo e faca).
+
+Toalha para rosto, de sarja 4
+
+Toalha para rosto, turca.
+
+Capa para colchão . 99, jd jiãO rt pd od jd pod od QN od por od fot ft job fred Capa para travesseiro . ...
+
+Cobertores ....ccccdo...
+
+Colchão .
+
+Maca .
+
+Prato de alumínio
+
+Púcaro de alumínio .
+
+Saco-mochila. PP
+
+Saco para roupa suja Cera A
+
+Travesseiro
+
+Ministério da Marinha, 17 ão Março do 1951.- — o Ministro da Marinha, Américo Deus Rodrigues Thomas.

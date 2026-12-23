@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22564-1933-321093
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22564-1933-321093
+  content_url: https://files.diariodarepublica.pt/1s/1933/05/11400/08810882.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:24:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f29340a91656339b285c5bf92e700d0d7d51fabbdd0ebcda3ee377c5d4f1d79d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:24:00Z'
+  checked_at: '2026-12-23T14:48:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22564
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/05/11400/08810882.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/05/11400/08810882.pdf)
+
+Considerando que, segundo as informações prestadas pelo director do Instituto de Medicina Legal de Coimbra,
+
+WWW] tes as verbas consignadas nos artigos 307.º e 308.º do orçamento do Ministério da Justiça e dos Cultos para o actual ano económico com aplicação a instalação, máquinas, aparelhos e utensílios para o aquecimento central do mesmo estabelecimento têm que ser aplicadas na totalidade à satisfação dêsses encargos;
+
+Com fundamento no & 3.º do artigo 12.º do decreto n.º 21:426, de 30 de Junho de 1933;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+s verbas inscritas nos artigos 307.º e 308.º do orcamento do Ministério da Justiça e dos Cultos para o actual ano económico, respectivamente das importâncias de 1.500$ e 17.300$, e destinadas à instalação e compra de máquinas, aparelhos e utensílios para o aquecimonto central do Instituto de Medicina Legal de Coimbra não é aplicável o disposto no artigo 12.º do decreto n.º 21:426, de 30 de Junho de 1932.
+
+Publique-se o cumpra-se como nôle se contém.
+
+Paços do Govêrno da República, 24 de Maio de 1933. —
+
+ANTÓNIO OSCAR DE FRAGOSO CARMONA — Manuel Rodrigues Júnior — António de Oliveira Salazar.

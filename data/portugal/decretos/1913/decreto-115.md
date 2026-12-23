@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/115-1913-623406
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/115-1913-623406
+  content_url: https://files.diariodarepublica.pt/1s/1913/09/20600/33243325.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:19:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 211d13959f18366118cc05b51a184f6d5faf58fb1bf0c9b04ec6e621a8f0b3db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:19:15Z'
+  checked_at: '2026-12-23T14:47:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 115
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/09/20600/33243325.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/09/20600/33243325.pdf)
+
+Reconheceu-se, quando últimamente se procedia à revisão dos registos das embarcações de cabotagem do Estado da Índia, que muitos dos primitivos, proprietários, cujos nomes ainda figuravam nesses registos, já de há, muito haviam falecido, sem que os herdeiros se tivessem depois habilitado judicialmente, à fim de provarem os sous direitos a essas embarcações, resultando daí não po-. derem regularizar-se devidamento tais 'registos. .
+
+Sucede tambêm, c muitas vezes, que o espólio deixado por cada proprictário consta apenas duma embarcação, cujo valor, na maioria dos casos, não mtingo à importân cia do 2403 e aus herdeiros não 6 fácil obterem a competente habilitação por não ter havido inventário judicial. N.º 206 —3 DE SETEMBRO DE 1913 3325
+
+Por estas razões propõe o governador geral daquele Estado que se tornem extensivas a semclhantes casos as disposições da portaria ministerial de 28 de Maio de 1896, "pela qual são dispensados de habilitação judicial, mediante sumárias formalidades, os herdeiros de pensionistas ou de quaisquer subsidiados do Estado, cujos crédiditos não excedam 2403 e tenham que ser liquidados pelas repartições provinciais, bem como as do decreto com força de lei de 5 de Dezembro de 1910, tornado aplicável às colónias, com ampliação do prazo dos éditos, por decreto de 24 de Março de 1911, de modo a favorecer uma classe pobre e carecida de protecção, aliviando-a dos encargos a que actualmente está sujeita com uma forçada habilitação judicial. ' .
+
+Com a proposta do governador conformou-se o Conselho Colonial, e como na verdade as circunstâncias expostas inteiramente a justificam, hei por bem, sôbre proposta do Ministro das Colónias, ouvido o Conselho de Ministros, e usando da faculdade conferida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa, decretar o seguinte: ==
+
+Artigo 1.º São aplicáveis aos herdeiros dos proprietários de embarcações de cabotagem do Estado da Índia, quando o valor destas não exceda 2403, as disposições da portaria ministerial de 28 de Maio de 1896, bem como as dos decretos, com fórça de lei, de 5 de Dezembro de 1910 .e 24 de Março de 1911, reduzindo-se, porêm, a três meses o prazo dos éditos ordenados por êsses diplomas.
+
+“Art. 2.º Ficã revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República, e publicado em 3 de Setembro de 1913.= Manuel de Ay: riaga= Artur R. de Almeida Ribeiro.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3753-1918-404725
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3753-1918-404725
+  content_url: https://files.diariodarepublica.pt/1s/1918/01/01200/00360036.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:04:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 332b2d0e9bdf42d58eb27ba116227a474070aa2f0ed1f7cadd347b95de12edd8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:04:51Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3753
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/01200/00360036.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/01200/00360036.pdf)
+
+Atendendo à proposta do conselho escolar do Instituto Superior de Agronomia sôbre a conveniência resultante para o ensino de ser atribuído à cadeira 18.º «Economia Agrícola» um professor privativo, como têm as cadeiras 1.º 2 15.º 0 23.º à 25.º;
+
+Em nome da Nação, o Gevêrno da República Portaguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A cadeira 18.º «Economia Agrícola» do Instituto Superior do Agronomia fica fazendo parto das cadeiras cnumeradas no artigo 2.º da Base XI da lei n.º 825, do 8 de Setembro de 1917.
+
+Art. 2º A fim de ocorrer ao pagamento do encargo resultanto da disposição contida no artigo antecedento, será inserita no capitulo 7.º, artigo 72.º, da tabela orçamental em vigor, sob a cpígrafe «Pessoal do quadro do Instituto Superior de Agronomia», averba de 1.130, cor- respondente ao vencimento de um professor ordinário, em que é aumentado o quadro do corpo docente do mesmo Instituto, fixado pela lei n.º 825.
+
+O Ministro das Finanças e de Instrução Pública a facam imprimir, publicar e correr. Paços do Govêrno da República, 10 do Janeiro de 1918. Sidónio Pais — Antóuio Muria de Azevedo Machado Santos — Alberto de Moura Pinto— Antônio dos Suntos Viegas — Antônio Aresta Branco — Francisco Xavier Esteves — João Tamagmini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior.
+
+CELA NINA ALA Ai A LD DDD rea

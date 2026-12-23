@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23793-1934-673597
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23793-1934-673597
+  content_url: https://files.diariodarepublica.pt/1s/1934/04/09500/05370538.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:14:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 13ad6b9659983630472876ff77cb5cbcc73988518e394b1f7bc841c45ad2f26f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +87,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:14:12Z'
+  checked_at: '2026-12-23T14:48:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23793
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/04/09500/05370538.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/04/09500/05370538.pdf)
+
+Considerando que, no decorrer dos processos organizados para a concessão de alvarás de licença nos termos do regulamento das indústrias insalubres, incómodas, perigosas ou tóxicas, aprovado pelo decreto n.º 8:364, de 25 de Agosto de 1922, sucede, por vezes, o requerente falecer sem sucessor conhecido na localidade, ou o mesmo ou os sócios da firma requerente ausentarem-se para parte incerta;
+
+Considerando que se torna necessário estabelecer a forma de se resolverem tais processos, para o bom andamento dos serviços das circunscrições industriais ;
+
+Nos termos do artigo 52.º do regulamento aprovado pelo citado decreto ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Quando o requerente dum processo de licenciamento organizado nos termos do regulamento das indústrias insalubres, incómodas, perigosas ou tóxicas, aprovado pelo decreto n.º 8:364, de 25 de Agosto de 1922, falecer no decorrer da marcha do processo e a secretaria da circunscrição não conheça a direcção dos seus herdeiros, far-se-á uma citação de pessoas incertas, sendo as despesas desta diligência liquidadas por conta do depósito do respectivo processo, se êle fôr suficiente, e, no caso contrário, pela verba do capítulo 5.º, artigo 42.º, n.º 2), alínea d), do orçamento para o actual ano económico e verbas correspondentes nos orçamentos futuros.
+
+Art. 2.º Para resolução dos processos que, na data da publicação do presente decreto, se enconiram pendentes nas circunscrições industriais, porque os respectivos requerentes se ausentaram para local desconhecido, far-se-ão citações de ausentes em parte incerta, sendo as respectivas despesas liquidadas pela forma estabelecida no artigo anterior.
+
+Art. 3.º Findos os prazos das citações sem que os herdeiros, no caso do artigo 1.º, ou o industrial ou seu representante, no caso do artigo 2.º, se aprosentem a reivindicar os seus direitos, a Direcção Geral das Indústrias proporá ao Ministro do Comércio e Indústria que os respectivos processos sejam considerados findos e liquidados nos termos do decreto n.º 21:964, de 9 de Dezembro de 1932.
+
+Art. 4.º Para os processos a organizar a partir da data da publicação do presente decreto não se farão citações de parte incerta, e a Direcção Geral das Indústrias, nos termos do artigo 53.º do regulamento das indústrias insalubres, incómodas, perigosas ou tóxicas, já citado, adoptará as normas que forem necessárias para que os interessados fiquem avisados de que, se não comunicarem à circunscrição industrial respectiva as alterações da sua residôncia e se a circunscrição não lhes puder dar conhecimento das diligências a fazer para a marcha dos processos, os mesmos serão cancelados é liquidados.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 24 de Abril de 1934. — AxrónIO Óscar DE FRAGOsO CARMONA — Sebastião Garcia Ramires.

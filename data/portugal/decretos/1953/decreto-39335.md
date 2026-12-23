@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39335-1953-639728
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39335-1953-639728
+  content_url: https://files.diariodarepublica.pt/1s/1953/08/18600/11191120.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:34:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ba5d7e5fd63b1b96a1a5572441ecffd88bd7bcc5e846e8ba1aa936950dd2ed54
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:34:35Z'
+  checked_at: '2026-12-23T14:49:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39335
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/08/18600/11191120.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/08/18600/11191120.pdf)
+
+Tendo em vista que, nos termos do n.º 2.º da segunda parte da base 11 da Lei n.º 2 058, de 29 de Dezembro de 1952, o Conselho Económico aprovou a alteração dos quantitativos previstos no Plano de Fomento para as obras de hidráulica agrícola da campina da Idanha, mediante redução da verba concedida para as do vale do Sorraia;
+
+Com fundamento no disposto no § 1.º do artigo 17.º do Decreto n.º 16670, de 27 de Março de 1929, por força do que dispõe o artigo 2.º do Decreto-Lei n.º 33 538, de 21 de Fevereiro de 1944, e no artigo 37.º do Decreto n.º 18 381, de 24 de Maio de 1930;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. No orçamento presentemente em vigor do Ministério das Obras Públicas, capítulo 19.º «Plano de Fomento (Lei n.º 2058, de 29 de Dezembro de 1952)», artigo 125.º «Obras de hidráulica agrícola», -1120 n.º 1) «Construções e obras novas», é transferida a importância de 3:150.000$ da verba da alinea e) «Vale do Sorraias para a da alinea a) «Campina da Idanha (2.º parte)».
+
+Este decreto foi registado na Direcção-Geral da Contabilidade Pública, nos termos da parte final do artigo 37.º do Decreto n.º 18 381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do (Governo da República, 27 de Agosto de 1953. — Fraxcisco Hierxo CravEIRO LOPES — António de Oliveira Salazar — Artur Aguedo de Oliveira — José Frederico do Casal Ribeiro Ulrich.

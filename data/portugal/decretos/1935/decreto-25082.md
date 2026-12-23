@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25082-1935-375071
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25082-1935-375071
+  content_url: https://files.diariodarepublica.pt/1s/1935/02/04700/03180318.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:41:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9d07b08efa6c7c757adb196b618529c7727edf49a9395a41ab0f63d49637e999
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:41:44Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25082
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/02/04700/03180318.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/02/04700/03180318.pdf)
+
+Visto o disposto no artigo 1.º do decreto-lei n.º 24:920, de 10 do Janeiro de 1934: .
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e cu promulgo o seguinte:
+
+Artigo único. O artigo 77.º das instruções preliminares das pautas é sabstituído polos seguintes :
+
+Artigo TT.º Para a classificação dos aparelhos, máquinas e instalações mencionados na classe v da pauta pode sempre a alfândega exigir a declaração do fim a que se destinam, bem como a apresentação de descnhos e resenhas minnciosus da quantidade o qualidade dos respeetivos componentes.
+
+Artigo 77.º-A Os aparelhos, máquinas e instalações a que se refere o artigo anterior, importados em diferentes remessas, podem gozar da classificação que vai indicada na pauta, observadas que sejam as formalidades seguintes :
+
+1.º O importador devo obrigar-se, por meio do têrmo, a realizar a importação de toda a máquina ou instalação em prazo determinado ;
+
+2.º Até se ultimar a importação, o importador deve sucessivamento depositar os direitos correspondentes à classificação pautal da parte recebida em cada remessa, podendo igualmente garantir os mesinos direitos por meio de fiança.
+
+§ único. Se no prazo fixado nos termos do n.º 1.º dôste artigo não tiver sido realizada a importação do toda a máquina ou instalação, liquidam-se os direitos da parte importada em harmonia com a classificação feita pela forma estabelecida no n.º 2.º Pablique-se e cumpra-se como néêle se contém.
+
+Paços do Govêrno da República, 27 de Fevereiro de 1935. — Axróxio Óscar DE Fragoso CARMONA -— António de Oliveira Salazar.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34394-1945-625781
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34394-1945-625781
+  content_url: https://files.diariodarepublica.pt/1s/1945/01/02200/00620062.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:51:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5f3e09b4d14b1b9ef16b41ca396084b74d820dd24ba8231ade663030a762063f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -96,18 +99,50 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:51:12Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 34394
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/01/02200/00620062.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/01/02200/00620062.pdf)
+
+Considerando à necessidade de favorecer à rearborização da propriedade particular, atingida pelas requisições de madeiras e lenhas feitas ao abrigo do disposto no decreto-lei n.º 32:271, de 19 de Setembro de 1942, e, bem assim, de um modo geral, o interêsse no aproveitamento efectivo do desenvolvimento da nossa riqueza florestal ;
+
+Tsando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É criado o Fundo do fomento florestal, que se destina a facilitar o repovoamento da propriedade particular atingida pelas requisições efectuadas nos termos do decreto-lei n.º 32:271, de 19 de Setembro de 1944, e à promover, de maneira geral, a valorização das matas pertencentes ao domínio privado.
+
+Art. 2.º À acção à que se refere o artigo anterior exerce-se principalmente através do fornecimento aos proprietários das sementes e árvores de viveiro de que precisem para efeitos de arborização.
+
+§ único. Pelo Fundo, até ao limite de 20 por cento das importâncias arrecadadas, poderão ser pagas indemnizações resultantes de erros na classificação das natas de que advenham prejuízos para os proprietários adstritos ao regime de requisição.
+
+Art. 3.º Constituem receita do Fundo três taxas, respectivamente, de 7550, 5$ e 2550 por tonelada, pagas pelo consumidor nas requisições de lenhas e madeiras, conforme se trate da 1.º, 2.º ou 3.º zonas de abastecimento. |
+
+Art. 4.º O consumidor efectuará até ao dia 10 do mês seguinte o pagamento no Grémio dos Exportadores de Madeiras das importâncias correspondentes às lenhas ou madeiras que lhe hajam sido entregues no decurso do mês anterior, devendo o Grémio depositar na Caixa Geral de Depósitos, Crédito e Previdência o total por êsse título arrecadado nos dez dias imediatos ao têrmo do prazo facultado para o seu recebimento.
+
+Art. 5.º O Fundo é administrado por uma comissão, presidida pelo director geral dos serviços florestais e aqúícolas, e de que farão parte o delegado do Govêrno junto do Grémio dos Exportadores de Madeiras e um proprietário florestal, livremente designado pelo Ministro da Economia.
+
+§ único. O expediente dos assuntos relativos ao Fundo do fomento florestal é assegurado pela Direcção Geral dos Serviços Florestais e Aqúícolas.
+
+Art. 6.º Quando a acção a que se refere o artigo 2.º fôr exercida através de serviços a prestar pela Direcção Geral dos Serviços Florestais e Aqúícolas serão as verbas a tal fim destinadas pela comissão a que se refere o artigo 5.º entregues nos cofres do Tesouro para contrapartida de igual refôrço das dotações orçamentais daquela Direcção Geral.
+
+Art. 7.º À conta referente ao Fundo será movimentada pelo presidente da comissão, precedendo sempre resolução desta no que diz respeito às aplicações a efectuar. |
+
+Art. 8.º As importâncias correspondentes a taxas em dívida serão cobradas pelo processo das execuções fiscais.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 27 de Janeiro de 1945, — AnTóNIO Óscar DE FraGoso CARMONA — 4dntónio de Oliveira Saluzar — Júlio Carlos Alves ias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves ÍÁlves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.
+
+Para ser presente à Assemblea Nucitnal.

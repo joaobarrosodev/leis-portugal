@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39919-1954-681205
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39919-1954-681205
+  content_url: https://files.diariodarepublica.pt/1s/1954/11/26100/13781379.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:25:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 38a95168fa5a091b7480fd5d64bb11568f756c77e5b319f568685fc7ea563dca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -110,18 +113,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:25:35Z'
+  checked_at: '2026-12-23T14:49:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39919
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/11/26100/13781379.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/11/26100/13781379.pdf)
+
+Não sendo possivel prover em professoras agregadas os cargos de serviço eventual do Instituto de Odivelas impostos pelas exigências do ensino e tornando-se urgente tomar medidas que facilitem o preenchimento dos lugares docentes em harmonia com as necessidades da população escolar do mesmo estabelecimento ;
+
+Considerando a conveniência de aplicar nos estabelecimentos de ensino liceal e técnico do Ministério do Exército um critério uniforme no que respeita ao provimento dos cargos docentes de carácter provisório ou eventual;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º Sempre que as necessidades do serviço ou as exigências do horário o imponham poderão ser nomeadas, a título eventual, para o Instituto de Odivelas, além do quadro legal de professoras efectivas, professoras auxiliares e agregadas do ensino liceal e técnico devidamente habilitadas.
+
+As professoras eventuais assim nomeadas para o Instituto adquirirão ou manterão, enquanto estiverem prestando serviço no estabelecimento, a categoria de professoras auxiliares com os mesmos direitos que teriam se nessa qualidade estivessem a prestar serviço nos liceus ou nas escolas técnicas dependentes do Ministério da Educação Nacional.
+
+Art. 2.º Quando não haja professoras legalmente habilitadas para poderem ser providas nos cargos de professoras de Desenho do Instituto de Odivelas, podem ser nomeadas professoras adjuntas, segundo a classificação do Estatuto do Ensino Profissional, diplomadas com o curso completo de Pintura ou de Arquitectura das escolas de belas-artes, com prática de ensino da especialidade em estabelecimento de ensino oficial, e com muito boas informações acerca da sua idoneidade pessoal e profissional.
+
+Art. 3.º A doutrina do presente diploma tem aplicação aóô provimento de cargos docentes no Colégio Militar e no Instituto Profissional dos Pupilos do Exército, especialmente aos professores requisitados para serviço eventual ou em comissão nos termos da última parte do § único do artigo 8.º do Decreto-Lei n.º 36 613, de 24 de Novembro de 1947, e no artigo 10.º do Decreto-Lei n.º 37 136, de 5 de Novembro de 1948.
+
+Mediante despacho fundamentado, o Ministro do Exército pode fazer cessar a comissão a qualquer professor que não convenha manter ao serviço dos estabelecimentos de ensino liceal e técnico na sua directa dependência.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 22 de Novembro de 1954. — Francisco Hicino Craveiro LOPES — António de Oliveira Salazar — Fernando dos Santos Costa — Artur Águedo de Oliveira — Fernando Andrade Pires de Lima.

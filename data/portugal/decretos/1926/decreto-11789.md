@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11789-1926-153939
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11789-1926-153939
+  content_url: https://files.diariodarepublica.pt/1s/1926/06/13800/06340634.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:49:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8af522c70ddf0cd875c1c3c25601ecd7b0312e2939682af7e482faefee79e6ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:49:13Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11789
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/13800/06340634.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/13800/06340634.pdf)
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, pura valer como lei, o seguinte:
+
+Artigo 1.º Ao Presidente do Ministério compete, emquanto não for eleito o Presidente da República:
+
+1.º Nomear os Ministros de entre os cidadãos portagueses e demiti-los; .
+
+2.º Publicar regulamentos e instruções ;
+
+3.º Nomear, reintegrar, transferir, aposentar, refor-* mar, demitir ou exonerar os funcionários civis ou militares, na conformidade das leis, ficando sempre ressalvado aos interessados o direito -do recurso aos tribunais ;
+
+4.º Representar a Nação e dirigir a política externa da República. .
+
+Art. 2.º O Presidente do Ministério, emquanto não fôr eleito o Presidente da República, terá direito às regalias consignadas ao Chefe do Estudo, percebendo pelo Ministério das Finanças os honorários, despesas de representação e melhorias a Este atribuídos. .
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento o, execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como néêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar é correr. Dado nos Paços do Govêrmo da República, em 19 de Junho de 1926. -— Manuel de Oliveira Gomes da Costa — António Claro — Manvel Rodrigues Júnior — Filomeno da Câmara ilela Cabral — Juime Afreizo — António Oscar de Fragoso Carmona — Abílio Augusto Vuldes de Passos e Sousa — Armando Humberto da Gama Ochoa — Artur Ricardo Jorge — Felisberto Alves Pedrosa.

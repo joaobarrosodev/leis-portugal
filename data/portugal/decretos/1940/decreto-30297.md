@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30297-1940-196009
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30297-1940-196009
+  content_url: https://files.diariodarepublica.pt/1s/1940/02/04500/01590159.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:42:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a6f2d242d7ad71d086156b4b4d1ba01273ccc3089ff537c31675c53563c5e269
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:42:36Z'
+  checked_at: '2026-12-23T14:48:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30297
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/02/04500/01590159.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/02/04500/01590159.pdf)
+
+Considerando que, pelo decreto n.º 6:664, de 7 de Junho de 1920, foi cedido, a título de arrendamento, à Junta Escolar do concelho de Fafe, distrito de Braga, entre outros, o edifício da residência paroquial da freguesia de Arôdes (S. Romão), do mesmo concelho, para nêle funcionar uma escola de ensino primário geral;
+
+Considerando que o dito prédio já não está aplicado ao mencionado fim por ter sido transferida a escola para edifício próprio ;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É declarado nulo e de nenhum efeito, nos termos do artigo 6.º da lei n.º 420, de 11 de Setembro de 1915, o decreto n.º 6:664, de 7 de Junho de 1920, na parte em que pelo mesmo foi mandado entregar à Junta Escolar do concelho de Fafe, distrito de Braga, o edifício da residência paroquial da freguesia de Arões (S. Romão), daquele concelho, revertendo o mesmo para a posso do Estado, por intermédio da Comissão Jurisdicional dos Bens Cultuais.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 24 de Fevereiro de 1940. — Axtóxio Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Manuel Rodrigues Júnior.

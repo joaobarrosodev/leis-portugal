@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1093-1914-485018
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1093-1914-485018
+  content_url: https://files.diariodarepublica.pt/1s/1914/11/22000/12861286.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:25:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 62fd92dc602210d165e2a585a3a958fc4019aa2e803c4f621077245f4ab223b7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:25:48Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1093
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/22000/12861286.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/22000/12861286.pdf)
+
+Aclundo-se já criado o laboratório bacteriológico junto do hospital militar c civil da ilha de Moçambique, por despacho ministerial de 14 de Junho de 1898, e que, pela mudança de sede do serviço de saúde para Lourenço Marques, está actualmente funcionando junto do hospital Miguel Bombarda em Lourenço Marques.
+
+Atendendo a que não é nem tem sido regular q seu funcionamento, cm parte por falta de pessoal devidamente habilitado, e não menos pela pequena gratificação arbitrada ao seu director c preparador, numa colônia onde a vida é excessivamente cara;
+
+Tornando-se preciso c urgente tratar convenientemente da defesa sanitária da província de Moçambique, que pelas suas relações constantos com as colónias vizinhas e com os portos do Oriente está ameaçada de invasão pela peste, febre amarela c cólera;
+
+Atendendo, ainda À que, existindo nalguns pontos da província o agente transmissor da doença do sono, preciso se torna pesquisar devidamente à doença nos emigrantes dos pontos infectados para aqiteles que não o estão;
+
+Usando da antorização concedida ao Covêrno pelo artigo 87.º da Constituição Política da República Portuguesa, o tendo ouvido o Conselho Colonial e o Conselho de Ministros :
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar o seguinte:
+
+Artigo 1.º Será criado um laboratório de bactoriologia, parasitologia e análises clínicas anexo ao hospital Miguel Bombarda de Lourenço Marques.
+
+Art. 2.º Os cargos de director c proparidor serão respectivamente exercidos por um oficial médico do quadro do saúde “do Moçambique e por um enfermeiro da respectiva companhia do saúde, competindo ao director uma gratificação que; com os respectivos vençimentos da patente, perfaçam a quantia de 3003 mensais, o ao preparadlor, tambêm mensalmente, a de 208.
+
+Art. 3.º Dentro do prazo de seis meses deverá ser enviulo à Direeção Geral das Colônias, para sanção suporior, o respectivo regulamento claborado pela junta dv saúde da província, e no qual so fixarão nitidamente os seguintes pontos:
+
+1.º Maneira de prover os cargos nos respectivos serventuários, suas isenções doutros serviços, duração das comissões, horas úteis de trabalho, etc.;
+
+2.º Funcionamento dos diferentes serviços e sua distribuição por secções, e pregario, para o público, das análises clínicas e outras, tanto quanto possivel nortcado pelos que estejam em vigor nas colónias vizinhas ;
+
+3.º Forna pela qual e períodos em que deverá ser prestada a imprescindível conta dos trabalhos realizados » em via de realização, a publicar no Boletim Oficial da província; -
+
+4.º Tudo'o mais que tenha cm vista permitir ao laboratório funcionar regular «q satixfatóriamente, por forma a produzir o máximo de rendimento em trabalho fecundo, para os fins em vista, que são a saúdo individual e coleetiva dos colonos v indígenas, à defesa sanitária da provincia v o progresso da sciência nesse importante capitulo da patologia tropical.
+
+Art. 4.º Fica revogada a legislação cm contrário.
+
+O Ministro das Colônias assim o tenha entendido q faça excentar. Dado nos Paços do Govêro da República, e publico cm 24 do Novembro de 191t. == Janucl de Irriaga == Ufredo -lugusto Lisboa de Lima.

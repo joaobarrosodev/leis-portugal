@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36421-1947-184712
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36421-1947-184712
+  content_url: https://files.diariodarepublica.pt/1s/1947/07/16400/06880688.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:29:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b566be317b41e3bd9836d819531deb3d9036195681f9128c6b0f330ef4436196
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:29:34Z'
+  checked_at: '2026-12-23T14:48:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36421
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/07/16400/06880688.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/07/16400/06880688.pdf)
+
+Pelo decreto n.º 36:109, de 21 de Janeiro do ano corrente, foi o Ministério da Guerra autorizado a fazer exp'dições até 200 quilogramas de trotil (trinitrotolueno) « outros explosivos congéneres em cunhetes até 65 quilogramas, com dispensa da aplicação rigorosa de algumas das prescrições contidas no artigo 250.º do regalamento sobre substâncias explosivas, aprovado pelo decreto n.º 2:241, de 29 de Fevereiro de 1916.
+
+Sendo justo dar à indústria e comércio de explosivos as facilidades no transporte dos seus produtos de quo já dispõe o Ministério da Guerra;
+
+Ouvida a Comissão dos Explosivos ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo dêcreta e eu promulgo o seguinte:
+
+Artigo único. As disposições do decreto n.º 36:109, de 21 de Janeiro de 1947, são extensivas a quaisquer entidades oficiais ou particulares.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 18 de Julho de 1947. — Axrónio Oscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Augusto Cancella de Abreu — Fernando dos Santos Costa — Daniel Maria Vieira Barbosa.

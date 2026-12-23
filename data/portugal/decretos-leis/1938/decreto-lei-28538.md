@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28538-1938-229278
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28538-1938-229278
+  content_url: https://files.diariodarepublica.pt/1s/1938/03/06700/05910592.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:58:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 69b045d5ebe3045d7c8063087fac88165521c2dc400e6c5e87b1cfa4f5979325
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -120,18 +123,138 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:58:00Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28538
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/06700/05910592.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/06700/05910592.pdf)
+
+O decreto com fôrça de lei n.º 14:718, de 8 de Dezsembro de 1927, impôs às juntas autónomas dos portos, existentes àquela data, a obrigação de harmonizarem os seus estatutos e seus regulamentos com o que vinha de ser promulgado.
+
+Aprovou o Conselho de Tarifas dos .Portos o regulamento de tarifas da Junta Autónoma do pôrto e barra da Figueira da Foz, que vai ser publicado devidamente aprovado.
+
+Pronunciou-se também favoràvelmente o mesmo Conselho sôbre a parte da proposta de remodelação da. Junta em que, nos termos do artigo 4.º da lei n.º 1:903, de 21 de Maio de 1935, devia ser ouvido.
+
+Julga agora o Govêrno oportuno fazer a remodelação da Junta Autónoma do pôrto e barra da Figueira da Foz, criada pela lei n.º 1:149, dando assim satisfação às solicitações feitas por aquela entidade.
+
+Aproveita-se a oportunidade para definir e fixar a zona de jurisdição da Junta, arrumando-se um assunto que tem trazido perturbações ao desenvolvimento do pôrto, sem vantagem para nenhum outro serviço.
+
+Faz-se voltar à posse do Estado os terrenos da Murraceira que, pela lei n.º 104, de 8 de Janeiro de 1914, tinham sido cedidos à Câmara Municipal da Figueira da Foz para construir um bairro, mas a Câmara não aproveitou. |
+
+Não são aqueles terrenos próprios para construções, porque são ou submersos ou inundados, e ainda mesmo que fôssem aterrados, o que exigiria um grande dispêndio de dinheiro, teriam más condições de salubridade.
+
+Por outro lado, sendo êsses terrenos adjacentes à doca dos navios de pesca, às instalações actuais de secagem de bacalhau e aos terrenos conquistados últimamente, apresentam-se como um bom depósito para os produtos de dragagens de conservação, o que permitirá obter em poucos anos terraplenos com todas as condições para serem explorados como secadouros de bacalhau.
+
+Assim são entregues à Junta para promover o seu aproveitamento.
+
+Nestas condições:
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º À Junta Autónoma do pôrto e barra da Figueira da Foz, criada pela lei n.º 1:149, de 14 de Abril de 1921, passa a designar-se por Junta Autónoma do pôrto da Figueira da Foz, regendo-se pelas disposições dos decretos n.º* 12:757, 14:718 e 14:782, respectivamente de 2 de Dezembro de 1926, de 8 e de 19 de Dezembro de 1927, na parte não revogada pelos decretos n.º 15:645, de 23 de Junho de 1928, e 23:312, de 14 de Março de 1933, e ainda pelas disposições do presente diploma. '
+
+Art. 2.º À área sob a jurisdição da Junta Autónoma do pôrto e barra da Figueira da Foz compreende:
+
+a) O estuário do rio Mondego, constituído pelos seus dois braços salgados, e as respectivas margens, desde a foz até ao sítio do Pontão, e os terrenos do domínio público marítimo adjacentes, incluindo os que sejam objecto de quaisquer concessões dadas pelo Govêrno;
+
+6) O litoral marítimo compreendido entre os paralelos do Farol Novo do Cabo Mondego e do pôsto fiscal do lugar da Cova;
+
+c) Todos os terrenos adjacentes às faixas definidas nas alíneas anteriores, adquiridos ou conquistados ao rio e ao mar pela Junta Autónoma do pôrto da Figueira da Foz;
+
+d) Os molhes, diques, cais, docas, acostadouros, rampas, varadouros, terraplenos e todas as obras de abrigo ou protecção existentes ou que venham a ser construídas entre os limites fixados nas alíneas anteriores.
+
+Art. 3.º Compete especialmente à Junta:
+
+a) Proceder aos estudos e executar as obras que forem aprovadas, necessárias ao melhoramento e conservação do pôrto;
+
+b) Administrar as suas receitas, subsídios de qualquer natureza e os impostos destinados à sua construção, melhoramento e conservação;
+
+c) Superintender dentro da área da sua jurisdição em todos os serviços respeitantes à exploração comercial do pôrto; :
+
+d) Promover, pelos meios julgados mais eficazes, dentro das leis vigentes, o desenvolvimento do pôrto.
+
+Árt. 4.º À Junta Autónoma do pôrto da Figueira da Foz tem a seguinte composição:
+
+1) Vogais natos:
+
+O presidente da comissão administrativa da Câmara Municipal da Figueira da Foz;
+
+O engenheiro director do pôrto, administrador delegado da Junta;
+
+O capitão do pôrto;
+
+O engenheiro director da hidráulica do Mondego; O engenheiro director das estradas do distrito de Coimbra ;
+
+O delegado do Ministério Público da Câmara da Figueira da Foz;
+
+O chefe da delegação aduaneira.
+
+2) Vogais eleitos: |
+
+Um representante da Associação Comercial e Industrial da Figueira da Foz ou da corporação que vier a substituí-la ;
+
+Um representante da Companhia dos Caminhos de Ferro Portugueses da Beira Alta ;
+
+Um representante das emprêsas locais de pesca costeira;
+
+Um representante das emprêsas locais de pesca longínqua ;
+
+Um representante do Sindicato dos Produtores de Sal da Figueira da Foz;
+
+Um representante do Sindicato Nacional dos Pescadores de Buarcos.
+
+Art. 5.º No prazo de dez dias, a contar da data do presente decreto-lei, o actual presidente da Junta Autónoma do pôrto e barra da Figueira da Foz avisará as entidades a que se refere o n.º 2.º do artigo 4.º de que de-. vem, dentro do prazo de vinte dias, a contar da data do aviso, proceder à eleição dos seus representantes e respectivos substitutos, lavrando auto dêsse acto, que lhe será remetido.
+
+§ 1.º Terminado o prazo de vinte dias, fixado no corpo dêste artigo, será pela mesma entidade convocada para sessão a nova Junta, devendo nessa sessão proceder-se:
+
+a) Aos actos a que se refere o artigo 8.º do decreto n.º 14:718; | b) À eleição à que se refere o artigo 7.º do decreto n.º 22:312,
+
+§ 2.º Terminadas as eleições a que se referem as alíneas a) e b) do § 1.º, o presidente da sessão entregará, mediante auto assinado por todos os presentes, a presidência da Junta ao presidente eleito.
+
+§ 3.º Emquanto não fôr nomeado o presidente da nova comissão executiva assumirá a presidência dessa comissão o presidente da Junta. ' '
+
+Art. 6.º Constituem receita da Junta: |
+
+1.º O imposto adicional de 1 por cento sôbre o valor de todo o pescado tributado na área fiscal da delegação aduaneira da Figueira da Foz, com excepção do bacalhau fresco pescado por navios portugueses ;
+
+2.º O imposto de $03 por quilograma de bacalhau fresco pescado por navios portugueses, tributado na área fiscal da delegação aduaneira da Figueira da Foz.
+
+3.º .O rendimento da exploração comercial do pôrto, resultante da aplicação dos regulamentos em vigor de tarifas e de taxas;
+
+4.º O produto das licenças de qualquer natureza é o das ocupações de armazéns e terrenos sob a jurisdição da Junta, concedidas mediante concurso público;
+
+5.º Qualquer outra receita proveniente dos serviços do pôrto ou que por lei ou despacho lhe seja atribuída.
+
+1.º O aluguer de armazéns e terrenos será dado mediante concurso público, que poderá ser dispensado quando o pretendente fôr qualquer repartição do Estado, ou ainda em casos especiais devidamente JjJustificados, com autorização do Ministro das Obras Públicas e Comunicações. '
+
+§ 2.º Às receitas a que se referem os n.º 3.º e 4.º são cobradas e arrecadadas directamente pela Junta.
+
+Art. 7.º É aplicável às importâncias em dívida à Junta Autónoma do pôrto da Figueira da Foz o processo das execuções fiscais, sendo título exeqúível suficiente a certidão da acta da comissão executiva que contenha a deliberação de executar, com a indicação do nome do devedor, do quantitativo da dívida e da sua causa.
+
+§ único. Para o efeito da execução a Junta Autónoma enviará ao respectivo agente do Ministério Público junto do Tribunal das Execuções, além da certidão da deliberação, a nota de que o devedor foi avisado por carta registada e a resposta, se a houver, que êste tiver dado no prazo de oito dias, a contar da data do envio da carta.
+
+Art. 8.º À cobrança e anulação dos impostos referidos no presente decreto serão aplicáveis as disposições que regem idênticos serviços em relação aos rendimentos do Estado.
+
+Art. 9.º Regressam à posse do Estado os terrenos cedidos à Câmara Municipal da Figueira da Foz pela lei n.º 104, de 8 de Janeiro de 1914, devendo a Junta Autónoma promover o seu aproveitamento para os ser-Tiços de exploração comercial do pôrto.
+
+Art. 10º O Ministro das Obras Públicas e Comunicações fará publicar os diplomas regulamentares necessários à completa execução do presente decreto-lei.
+
+Art. 11.º São revogados a lei n.º 1:149, de 14 de Abril de 1921, com excepção do seu artigo 1.º, e o decreto n.º 8:275, e regulamento anexo, de 21 de Julho de 1922.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Março de 1938. — AxTÓNIO ÓscaR DE FrAGOSO CarMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.
+
+(Para ser presente à Assemblea Nacional).

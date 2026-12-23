@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7866-1934-458240
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7866-1934-458240
+  content_url: https://files.diariodarepublica.pt/1s/1934/08/18300/14601461.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:41:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5d427b6bcc695586751501cccc91b4fce3c9c05a66442a0c71e7ffccfb262b97
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:41:56Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7866
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/08/18300/14601461.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/08/18300/14601461.pdf)
+
+Sendo de toda a conveniência que a Junta Autónoma de Estradas possa utilizar nos seus pagamentos as pagadorias privativas do Ministório das Obras Públicas e Comunicações :
+
+Manda o Govêrno da República Portuguesa, pelos Ministros das Finanças e das Obras Públicas e Comunicações:
+
+Artigo 1.º A Junta Autónoma de Estradas poderá utilizar para pagamento das suas despesas as pagadorias de obras públicas.
+
+Art. 2º Os reembolsos das importâncias pagas serão feitos pela 8.º Repartição da Direcção Geral da Contabilidade Pública em face de requisições de fundos que para êsse fim lhe serão enviadas pela comissão executiva da Junta Autónoma de Estradas.
+
+Art. 3.º As relações de despesa serão processadas em quadruplicado, ficando um exemplar em poder do organismo processador e sendo os três restantes remetidos ao respectivo pagador para pagamento das correspondentes despesas.
+
+Feito o pagamento, o pagador remete-las-á à 8.º Repartição da Direcção Geral da Contabilidade Pública para autorização das despesas, após o que será devolvido ao pagador o original para reembôlso das quantias pagas em conta do respectivo fundo permanente.
+
+O duplicado ficará naquela Repartição, justificando a despesa autorizada, e o triplicado será pela mesma Repartição remetido à Junta Autónoma de Estradas para conferência e justificação das suas contas. ss
+
+Imvanssa Nacroxar DE Lissoa
+
+Art. 4.º Sempre que a Junta o tiver por conveniente, poderá, por intermédio das direcções de estradas, mandar que os pagadores efectuem por meio de cheque da Caixa Geral de Depósitos determinados pagamentos.
+
+8 1.º Para ôsse efeito será a respectiva relação remetida ao pagador, com a citada indicação, devendo êste funcionário entregar na agência da Caixa Geral de Depósitos, Crédito e Previdência a importância a transferir e o recibo a cobrar do credor.
+
+A Caixa Geral de Depósitos mandará satisfazer a quantia em dívida na sede do concelho mais próximo da residência do interessado, contra a assinatura do recibo, onde será entregue ao pagador.
+
+§ 2.º Cobrado o recibo, o pagador remeterá a relação respectiva à 8.º Repartição da Direcção Geral da Contabilidade Pública para ser autorizado o reembôlso das despesas pagas.
+
+Ministério das Obras Públicas e Comunicações, 6 de Agosto de 1934. — O Presidente do Conselho e Ministro das Finanças, António de Oliveira Salazar — O Ministro das Obras Públicas e Comunicações, Duarte Pacheco.

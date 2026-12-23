@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7486-1932-597690
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7486-1932-597690
+  content_url: https://files.diariodarepublica.pt/1s/1932/12/29200/24622462.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:14:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 89db0a6f27d29d2587b079b575008b3cd97e77f67fa911f24ec22db940958aa6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:14:48Z'
+  checked_at: '2026-12-23T14:49:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7486
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/29200/24622462.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/29200/24622462.pdf)
+
+Torna-se necessário iniciar sem demora a venda ao público das franquias postais das colónias portuguesas, a cargo da Agência Geral das Colônias, serviço que se oncontra já regulamentado pela portaria ministerial n.º 7:409, de 20 de Agosto findo.
+
+Convém ao mesmo tempo simplificar, quanto possível, o expediente respeitante ao mesmo serviço, de modo a suprimir trabalhos que- a prática demonstra serem dispensáveis,
+
+Assim, e de harmonia com o disposto no artigo 62.º do decreto n.º 21:001, de 14 de Março do corrente ano, manda o Govêrno da República Portuguesa, pelo Ministro das Colónias :
+
+1.º Que o depósito de valores postais a cargo da Agência Geral das Colónias, a que se refere a alínea a) da portaria ministerial n.º 7:409, de 20 de Agosto úl> timo, seja fixado em 500.000$. -
+
+2.º Que todas as requisições dos mesmos valores postais que a Agência Geral das Colónias haja de fazer sejam dirigidas directamente, pela referida Agência, à Casa da Moeda e Valores Selados, devendo, ao mesmo tempo, um duplicado de tais requisições ser sempre enviado, pela Agência, à Repartição dos Correios e Telégrafos do Ministério das Colónias.
+
+3.º A reconstituição do depósito referido no n.º 1.º será sempre feita com importâncias provenientes das vendas efectuadas, devendo, para tal efeito, a Agência Geral requisitar à Repartição de Contabilidade das Colónias as necessárias guias, em triplicado, por colónias, em cujos depósitos, e sob a rubrica «Receita postal», deverão dar entrada as importâncias respeitantes a cada colónia, logo que atinjam 5.000$.
+
+Feita a entrega de tais importâncias, um exemplar das referidas guias ficará arquivado na Agência Geral, que remeterá as restantes à Repartição dos Correios e Telégrafos e à Repartição de Contabilidade das Colónias.
+
+Para ser publicada nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 13 de Dezembro de 1932.— O Ministro das Colônias, Armindo Rodrigues Monteiro.

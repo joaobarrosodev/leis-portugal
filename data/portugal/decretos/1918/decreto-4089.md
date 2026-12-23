@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4089-1918-404149
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4089-1918-404149
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/07900/04000400.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:03:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 81e2edc813e42d06c21a5c49e2cabe2397bd59706d30e5e94ed27fef3f07f9d5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:03:17Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4089
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/07900/04000400.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/07900/04000400.pdf)
+
+Sondo conveniente esclarecer o disposto no artigo 4.º do decreto n.º 4:056, de 6 do corrente, sôbre'a aplicagão do adicional de 50 por cento nos livros comerciais que estejam devidamente selados com as tuxas em vigor à data da publicação do citudo decreto:
+
+Hei por bem decretar, sob proposta do Ministro das Finanças, o seguinto:
+
+Artigo 1.º E aplicável aos livros comerciais para a execução do artigo 4.º do decreto n.º 4:056, de 6 do corrente mês e ano, a disposição transitória do artigo 246º dooRo sulamento do imposto do selo de 9 de Agokto de
+
+Art. 2.º Fica rovogada a legislação em contrário, O Ministro 'das Fibanças o faça publicar. Paços do Govêrno da República, 15 de Abril de 1918. — Sidónio. * Pais — Francisco Aavier Esteves.

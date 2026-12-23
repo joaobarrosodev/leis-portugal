@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9872-1924-543331
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9872-1924-543331
+  content_url: https://files.diariodarepublica.pt/1s/1924/06/14200/09040904.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:34:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ba4f6838d2ea097760f42e91dabd2ac90d937c5f01317511e67304fd29124869
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:34:08Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9872
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/14200/09040904.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/14200/09040904.pdf)
+
+Em conformidade com o disposto no artigo 13.º do decreto eom fôrça de lei.n.º 5:519, de 8 de Maio de 1919: hei por bem, sob proposta do Ministro do Comércio e Comunicações, o tendo ouvido o Conselho de Ministros, decretar que no Ministério das Finanças seja aberto um crédito especial da quantia de 1:750.000$, destinado a reforçar a verba da Administração Geral do Porto de Lisboa, de despesa de exploração no ano económico de 1923-1924, constante do mapa anexo à lei n.º 1:449, de 13 de Julho de 1923, devendo igual importância, em atenção: ao disposto no & único do arti. go 3.º do mencionado decreto, ser adicionada à das receitas provenientes das receitas de exploração, constante do mesmo mapa, não podendo porém, em harmonia com o citado artigo 3.º, ser paga importância superior àquela que se arrecadar.
+
+Este crédito foi registado na Direcção Geral da Contabilidado Pública, nos termos do artigo 1.º de decreto n.º 2 de 15 de Dezembro do 1894, e examinado e visa-“ do pelo Conselho Superior de Finanças, nos da alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro das Finanças é os Ministros das demais Repartições assim o tenham entendido e façam exceutar: Paços do Govêrno da Repáblica, 21 de Junho de 1924. —ManvuzL TEIXEIRA GOMES— Álvaro Xavier de Castro — Alfredo Ernesto de Sá Car- . doso —José Domingues dos Santos — Américo Olavo Correia de Azevedo -—Fernando Augusto Pereira da Silva— Domingos Leite Pereira —Nuno Simões — Mariano Martins — Ielder Armando dos Santos Ribeiro — Júlio Ernesto de Lima Duque — Joaquim Antônio de Melo e Castro Ribeiro.
+
+(Registado na Direcção Geral da Contabilidade
+
+Pública e visado no Conselho Superior de Finanças, em 7 do corrente).
+
+Lisboa, 23 de Junho de 1924. —O Administrador Geral do Pôrto do Lisboa, Alfredo Rodrigues Gaspar.
+
+S." Repartição da Direcção Geral da Contabilidade Pública

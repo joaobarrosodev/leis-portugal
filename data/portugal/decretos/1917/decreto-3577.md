@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3577-1917-512185
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3577-1917-512185
+  content_url: https://files.diariodarepublica.pt/1s/1917/11/20300/11431144.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:54:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8ed84da0ad656bcdbbd8852e8ad5a32358c9bd2f4340d56ed67735098c64c34f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,76 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:54:34Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3577
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20300/11431144.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20300/11431144.pdf)
+
+Sob proposta do Ministro das-Colónias, ouvido o Conselho de Ministros, e usando da faculdade concedida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa :
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º As contribuições, impostos direetos e indirectos e os demais rendimentos e recursos da província de Macau, constantes do resumo que faz parte integranto do presente decreto, avaliados na quantia de 1:917.881$33, continuarão a ser cobrados, na gerência de 1917-1918, de conformidade com as disposições que regulam ou vierem a regular a respectiva arrecadação, aplicando-se o seu produto a despesas. legalmente autorizadas.
+
+Art. 2.º As despesas ordinárias e extraordinárias da província de Macau, para o ano económico de 1917-1918, são fixadas na quantia de 1:783.072$24, sendo a ordinária .de 908.2599444, compreendendo o fundo de reserva de 133.000$,.e a extraordinária do 874.812$80, conforme o resumo .que faz parte integrante dôste decreto.
+
+Art. 3.º O saldo pesitivo na importância de 134.809$09, constante do citado resumo, só poderá ser aplicado nos precisos termos da carta orgânica da mesma província.
+
+-O Ministro das Colônias assim o tenha entendido e faça executar. Paços do Govêrno da República, 21 de Novembro de 1917.— BennarDINO MACHADO — Ernesto Jardim. de Vilhena,
+
+Resumo da receita e desposa da provincia da Macau, para 0 ano econômico do 1917-1918
+
+RECEITA . Saldo da conta da gerência de 1916-1917 699000800 Contribuições e impostos direetos . . . ..... 1:093.956,970 Sêloeregisto. cc cccc careca 33800300 Impostos indirectos. . . ..... 0... . 29.595$45 Próprios nacionais e diversos rendimentos . ... 36.100$00 Compensações de despesa. . .... cc. cc. 9.950$00 Reembolsos e reposições . . ... cc... cc. 11.979$18 Receitas extraordinarias . . . «2... cc... 3.500,800
+
+Total . - 1917881333 DESPESA
+
+Ordinária :
+
+Administração Politica e Civil. . . . 128405435
+
+Serviços de Fazenda. +... ... 26.706$61
+
+Serviços de justiça. . +... .... 15.234$80
+
+Serviços militares . +... +. » 203.664$45
+
+Serviços de saúde . . . ... 0. 348314873
+
+Serviços de marinha. . .. +... 144.398$43
+
+Serviços de obras públicas, correios 6 telefones +... cre. cvs 87.296 888
+
+Serviços da metrópole . . +. .... 21.877$53
+
+Despesas gerais. . ... cc... 109.410$66
+
+Fundo de reserva 1... cc... 133.000$00
+
+Despesas de anos económicos findos 4550800 gng.959 g44
+
+Extraordinária : : '
+
+Administração Politica e Civil . . . 12.000$00
+
+Serviços de Fazenda. . +. ..... 5.000$00
+
+Serviços de mariuha . . ...... 40.918$00
+
+Serviços de obras públicas, correios e telefones . ....cc. cc... 6814.150500
+
+Despesas gerais . . cc... ... 132.744 880 grs 812880
+
+Total. 2..... 1:783 072424 Saldo positivo . . 184.809$09 Total geral. . . . 1:917.881$33 “ Ministério das Colônias, 21 de Novembro de 1917. — O Ministro das Colónias, Ernesto Jardim de Vilhena.

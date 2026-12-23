@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8648-1937-418208
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8648-1937-418208
+  content_url: https://files.diariodarepublica.pt/1s/1937/03/05300/01850186.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:15:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 172379abb7cc307e35f5055cdc30ce4cde3d42c7d22eb15e08bd080f09738829
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:15:18Z'
+  checked_at: '2026-12-23T14:49:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8648
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/03/05300/01850186.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/03/05300/01850186.pdf)
+
+Tendo a Federação Nacional dos Industriais de Moagem, organização corporativa de interêsse público, com sedo em Lisboa, na Rua Augusta, 27, 3.º andar, pedido autorização para emitir 54:988 obrigações do valor nominal de 1.000$, em títulos do 1, 5, 10, 20, 50 e 100 obrigações, ao juro anual de 5 por cento, pagável nos dias 10 de Março e 10 de Setembro de cada ano, amortizáveis pelo valor nominal e por sorteios semestrais, à realizar nos meses de Março e Setembro, no prazo máximo de vinte anos, à começar em 10 do Setembro do corrente ano, com a faculdade de antecipar a amortização por sorteios, ao par, ou por compra no mercado;
+
+Considerando que a Federação Nacional dos Industridis de Moagem está autorizada, nos termos do decreto-Joi n.º 24:185, de 18 de Julho de 1934, a emitir obrigações do valor correspondente à importância total das indemnizações atribuídas às fábricas de moagem que forem expropriadas ; -.
+
+Cumprido o disposto no decreto à.º 9:602, de 17 de Abril de 1924:
+
+-* Manda o'Govêrno da República Portaguesa, pelo Ministro das Finanças, autorizar a Federação Nacional dos “186
+
+Industriais de Moagem, organização corporativa de ioterôsse público, com sede em Lisboa, Rua Augusta, 27, 3.º andar, a emitir 54:988 obrigações do valor nominal de 1.000$, em títulos do 1, 5, 10, 20, 50 e 100 obrigações, ao juro anual de 5 por cento, pagável nos dias 10 de Março o 10 de Setembro de cada ano, amortizáveis pelo valor nominal e por sorteios somestrais, a realizar nos mesos de Março o Setembro, no prazo máximo de vinte anos, a começar em 10 de Setembro do corrente ano, com a faculdade de antecipar a amortização por sorteios, ao par, ou por compra no mercado.
+
+“Além das condições estabelecidas nos artigos 51.º a 60.º do citado decreto-lei n.º 24:185, deverão observar-se - as seguintes:
+
+1.º Que da emissão nenhuma responsabilidade de qualquer natureza ou espécie resultará para o Estado;
+
+2.2 Que a emissão só poderá efectivar-se depois de darem entrada na Inspecção do Comércio Bancário o documento comprovativo de ter sido efectuado o competente registo na conservatória comercial, como dispõe o artigo 49.º do Código Comercial, e um exemplar do Diário do Govêrno em que a requorente tenha feito publicar o respectivo plano de amortização; n
+
+3.º Que o produto da emissão só poderá ser utilizado para os fins expressamente indicados no decreto-lei n.º 24:185, de 18 de Julho de 1934;
+
+4.2 Fica à responsabilidade da Federação o pagamento dos impostos que competem aos portadores destas obrigações, que serão calculados sempre em referência à importância do juro ilíquido ;
+
+5.º A autorização concedida é válida pelo prazo de noventa dias, contados a partir da data da publicação desta portaria no Diário do Govêrno.
+
+Ministério das Finanças,. 5 de Março de 1937. — Pelo Ministro das Finanças, João Pinto da Costa Leite, Sub-Secretário de Estado das Finanças.
+
+ED CIC DADO LO POA

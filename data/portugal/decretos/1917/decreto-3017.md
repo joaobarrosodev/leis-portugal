@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3017-1917-269634
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3017-1917-269634
+  content_url: https://files.diariodarepublica.pt/1s/1917/03/03500/01450146.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:29:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a887a5f75f75aa66924f2ac3ae374111466e1dd2da7c73747a46442fa553572d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:29:58Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3017
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/03/03500/01450146.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/03/03500/01450146.pdf)
+
+Sendo da máxima conveniência evitar quanto possível actos que prejudiquem o abastecimento do pais, e garantir a efectivação da faculdade de requisitar quaisquer meios de transporte, faculdade conferida ao Govêrno pela lei n.º 480, de 7 de Fevereiro de 1916:
+
+Considerando que o artigo 1.º do decreto n.º 1:869, de 6 de Setembro de 1915, proibia a transmissão de quaisquer embarcações a vapor a estrangeiros sem autorização do Govêrno, pois só a êste pertence decidir se tais embarcações podem ou não ser destinadas à pesca;
+
+Considerando que é de toda a vantagem dar a maior latitude a esta disposição ;
+
+Tendo em vista o disposto na referida lei n.º 480, de 7 de Fevereiro de 1916, e nas leis n.º 373, de 2 de Setembro de 1915, e 491, de 12 de Março de 1916: hei por bem, sob proposta do Ministro da Marinha, e ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º Desde a data da publicação dêste decreto não poderá qualquer pessoa ou colectividade transmitir a propriedade ou uso a estrangeiros, ainda que provisóriamente, de qualquer embarcação portuguesa sem prévia autorização do Govêrno.
+
+§ 1.º À infracção desta disposição, alêm de produzir a nulidade do contrato, será punida com prisão correecional de um a três anos e multa até seis meses.
+
+46
+
+“ § 2.º Nenhum notário, cônsul ou agente consular português poderá, sob pena de demissão imediata, intervir em contrato que de qualquer maneira inntilize ou contrario o disposto neste artigo.
+
+§ 3.º As capitanias não procederão ao cancelamento dos registos das embarcações vondidas a estrangeiros sem indicação da Direcção Geral da Marinha.
+
+Art. 2.º Ficam revogadas as disposições em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 7 de Março de 1917. -- BeRNARDINO MACHADO — António José de Almeida — Brás Mousinho de Albuguerque — Luis de Mesquita Carvalho — Afonso Costa — José Mendes Hibeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho — Augusto Luis Vieira Soares — Francisco José Fernundes Costa — Joaquim Pedro Martins — António Maria da Silva, no

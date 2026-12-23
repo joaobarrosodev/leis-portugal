@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41006-1957-653083
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41006-1957-653083
+  content_url: https://files.diariodarepublica.pt/1s/1957/02/03800/01600160.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:00:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 031a822e3fdaeeab9d4c0b1fb6392821bd066d0347d1c75482d39c0d8a9cfcb4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:00:11Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 41006
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/02/03800/01600160.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/02/03800/01600160.pdf)
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Ctoverno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Os artigos 23.º e 24.º do Decreto n.º 57083, de 10 de Maio de 1919, passam a ter a seguinte redacção:
+
+Art. 23.º Na ausência ou falta temporária do capitão do porto, desempenha as suas funções: o adjunto, quando o haja; o mais graduado ou antigo dos adjuntos, quando houver mais do que um; o mais graduado ou antigo dos oficiais das outras classes da Armada em serviço na capitania e suas delegações; o funcionário de secretaria que exerça o cargo de escrivão da capitania; o oficial comandante da companhia ou secção da Guarda Fiscal da sede da capitania; o chefe da estância aduaneira local, quando funcionário do quadro técnico-aduaneiro.
+
+§ único. Nas capitanias ralanas o capitão do porto será sempre substituído por um oficial da classe de marinha, nomeado pelo director-geral da Marinha, de entre os que lhe estejam subordinados por qualquer motivo.
+
+Art. 24.º Na ausência ou falta temporária do delegado marítimo, desempenha as suas funções: o funcionário de secretaria que exerça o cargo de escrivão da delegação; o oficial comandante da secção da Guarda Fiscal da sede da delegação; o chefe da estância aduaneira local, quando funcionário do quadro técnico-aduaneiro.
+
+§ único. Na impossibilidade de a substituição se efectuar nos termos que ficam previstos, o director-geral da Marinha nomeará um delegado marítimo interino, de entre os oficiais que lhe estejam subordinados por qualquer motivo.
+
+Publique-se e cumpra-se como nele se contém. Paços do Governo da República, 16 de Fevereiro de 1957. — Francisco HiGrno ICRAVEIRO LoPES-— Antómo de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela-— António Manuel Pinto Barbosa — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo. =

@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7655-1921-509618
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7655-1921-509618
+  content_url: https://files.diariodarepublica.pt/1s/1921/08/15900/10151015.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:51:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0ba75104842ff80f6c2b0c6effbd4796ffddb4a4f996a125269b8927f5f1f67a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:51:01Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7655
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/08/15900/10151015.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/08/15900/10151015.pdf)
+
+Considerando que tende a generalizar-se o estabelecimento de rêdes eléctricas para a distribuição de energia, sob a forma de correntes alternativas; -
+
+Considerando que a tensão do 220 vóltios se encontra adoptada em muitas rêdes de corrente continua que, num futuro próximo, terão de passar a ser servidas por correntes alternativas, fornecidas pela projectada rêde geral do país;
+
+Considerando que se torna mais económica a distribuição da energia eléctrica utilizando-se transformadodores para 220/380 vóltios, cujo emprêgo se está desenvolvendo;
+
+Considerando que, tanto o regulamento de segurança para a montagem de instalações com correntes fortes, de 23 de Junho de 1913, como os do «Board of Trade», citado no decreto n.º 7:517, de 23 de Maio último, classificam como de baixa tensão as correntes, continuas ou alternativas, até 250 vóltios;
+
+Atendendo ao qne pondera a Administração Geral dos Correios e Telégrafos : -
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, e usando da faenldade que me confere o n.º 8.º do artigo 474.º da organização dos serviços postais, telegráficos, telefónicos, semafóricos e da fiscalizacão das indústrias eléctricas, de 10 de Maio de 1919, decretar que o artigo 1.º do decreto n.º 7:517, de 23 de Maio de 1921, publicado no Diário do Govêrno n.º 107, 1.2 série, de 24 do mesmo mês, seja assim redigido:
+
+Artigo 1.º Nas instalações eléctricas particulares, destinadas a iluminação, não são permitidas tensões de serviço superiores a 250 vóltios entre condutores ou entro estes e a terra, tanto para correntes continuas como para correntes alternativas.
+
+Art. 2.º Fica revogadá a legislação em contrário.
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça executar. Paços do Govêrno da República, 5 de Agosto de 1921. -— AntTÓNIO JOSÉ DE ÁLMEI-DA — António Joaquim Granjo.

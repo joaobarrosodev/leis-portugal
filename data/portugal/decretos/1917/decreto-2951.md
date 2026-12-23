@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2951-1917-263274
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2951-1917-263274
+  content_url: https://files.diariodarepublica.pt/1s/1917/01/01200/00660066.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:18:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 742c2a9182e4f85c356ea283983305ab0fd6624616bebb0ac954f28d41811911
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:18:28Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2951
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/01/01200/00660066.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/01/01200/00660066.pdf)
+
+Atendendo ao disposto no artigo 12.º do: decreto n.º 2:922, de 30 de Dezembro de 1916: hei por bem, sob roposta do Ministro do Trabalho e Previdência Social, decretar o seguinte:
+
+Artigo 1.º O poder calorífico do gás é o número de calorias produzido pela combustão, sob pressão constante de 1 metro cúbico de gás medido à temperatura de 0º é à pressão de 760 milímetros, sendo os produtos da combustão considerados à temperatura inicial o a água produzida vaporizada (poder calorífico inferior).
+
+§ 1.º O poder calorífico assim definido não poderá ser inferior a 4:800 calorias por metro cúbico.
+
+§ 2.º «, concedida uma tolerância de 2 por cento sôbre o limite indicado no parágrafo antecedente.
+
+Art. 2.º O poder calorífico do gás será obtido pela média de três ensaios diários, feitos por um técnico idóneo nomeado pela Câmara Munieipal, podendo a êles assistir um delegado da Sociedade das Companhias Reânidas de Gás e Electricidade.
+
+§ 1.º O resultado dos ensaios será sempre comunicado à referida Sociedade no dia seguinte àquele a que disser respeito.
+
+S 2.º A Câmara Municipal, emquanto não tiver instalado os seus laboratórios, puderá utilizar os do Estado.
+
+Art. 8.º as transgressões do disposto neste deereto são aplicáveis as penalidades estabelecidas no artigo 14.º do decreto n.º 2:922, de 30 de Dezembro de 1916.
+
+Art. 4.º Ficam revogadas as disposições em contrário.
+
+O Presidente do Ministério e Ministro das Colónias e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da Repáblica, 23 do Janeiro de 1917. — BeRxARDINO MACHADO — Antônio José de Almeida — Brás Mousinho de Albuquerque— Luis de Mesquita Carvalho — Afonso Costa — José Mendes Ribeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho — Augusto Luis Vieira Soares — Francisco José Fernandes Costa— Joaquim Pedro Martins — António Maria da Silva. a

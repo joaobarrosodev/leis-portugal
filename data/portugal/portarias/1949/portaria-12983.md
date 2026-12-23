@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12983-1949-266793
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12983-1949-266793
+  content_url: https://files.diariodarepublica.pt/1s/1949/11/23800/07820782.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:14:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ca61be9ccbeaacaee1844d8a0fa0d1105d77e5b9cc8d1b850dd6907238135bb8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:14:23Z'
+  checked_at: '2026-12-23T14:49:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12983
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/11/23800/07820782.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/11/23800/07820782.pdf)
+
+As características legais a que, presentemente, devem obedecer os vinhos de consumo encontram-se fixadas no artigo 14.º do Decreto-Lei n.º 35:846, mas podem, ouvidos os organismos competentes, ser alteradas por portaria, nos tormos do artigo 22.º do mesmo diploma.
+
+Considerando que as actuais circunstâncias aconselham um novo passo no sentido de assegurar a qualidade e genuinidade dos vinhos portugueses e de evitar falsificações que prejudiquem a sua justa reputação;
+
+Ouvido o parecer dos organismos competentes :
+
+Manda o Governo da República Portuguesa, pelo Ministro da Economia, ao abrigo do disposto no artigo 22.º do Decreto-Lei n.º 35:846, o seguinte: -
+
+1.º As características fixadas nas alíneas a) e d) do artigo 14.º do Decreto-Lei n.º 35:846 são alteradas e substituídas pelas seguintes:
+
+a) Acidez fixa mínima, expressa em ácido tartárico, de 38,5 por litro para os vinhos maduros é 68,12 por litro para os vinhos verdes;
+
+d) Cinzas totais em percentagem não inferior a 10 por cento do extracto correcto.
+
+2.º Sempre que se efectue qualquer fiscalização tendo por objecto vinhos e seus derivados, proceder-se-á, para os efeitos dos artigos 23.º e seguintes do Decreto-Lei n.º 35:846, à colheita de amostras, com as formalidades da lei, fixando-se no auto respectivo a quantidade do produto fiscalizado, mas os recipientes que o contenham só serão selados quando, nos precisos termos do artigo 11.º do Decreto-Lei n.º 27:002, de 12 de Setembro de 1936, os agentes da fiscalização encontrarem justo motivo para julgar que o produto não possui as caraeterísticas legais.
+
+Ministério da Economia, 9 de Novembro de 1949. — Pelo Ministro da Economia, José Garcês Pereira Caldas, Subsecretário de Estado da Agricultura. l

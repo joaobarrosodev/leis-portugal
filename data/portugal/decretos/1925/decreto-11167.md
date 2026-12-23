@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11167-1925-214687
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11167-1925-214687
+  content_url: https://files.diariodarepublica.pt/1s/1925/10/22700/13171318.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:27:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6f9fbc73303ef34a746a7e16ec3a6fc7c2fa6a93806db4ddc6fd3038713a0e65
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:27:29Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11167
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/10/22700/13171318.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/10/22700/13171318.pdf)
+
+-Sob proposta do Ministro da Justiça e dos Cultos e nos' termos dos artigos 104.º e 172.º da lei de 20 de Abril de 1911: hei por bem decretar que à Junta de Freguesia . de Serpins, concelho de Lousã, distrito de Coimbra, seja defiditivamente cedida, a título de venda, para instalação da sua sede e arquivo, dos postos de registo civil e da guarda nacional republicana c de outros serviços de interêsse público, a antiga residôncia paroquial da mencionada freguesia, mediante a indemnização única, para os efeitos do citado artigo 104.º, de 2.000$, que serão pagos à Comissão Central de Execução da Lei da Separação, por intermédio da comissão sua delegada no concelho de Lousã, logo após a publicação dêste diploma, que será declarado sem efeito, sem que à entidade cessionária tenha direito a exigir indemnização ou restituição, se “os bens cedidos forem aplicados para outro fim diverso do consignado ou as obras de adaptação da antiga residência não começarem no prazo de seis meses.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 22 de Outubro de 1925. ManueL TEIXEIRA GOMES — Augusto Casimiro Alves Monteiro.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8548-1922-206655
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8548-1922-206655
+  content_url: https://files.diariodarepublica.pt/1s/1922/12/26400/14921492.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:04:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ce88e0efb9ee7a3f8fdc4345e29f87636069b546d6682abe83f068935018254a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:04:42Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8548
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/12/26400/14921492.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/12/26400/14921492.pdf)
+
+Verificando-se a insuficiência da verba inscrita no capítulo 3.º, artigo 22.º, do orçamento do Ministério da amido 3
+
+Instrução Pública, aprovado por lei n.º 1:278, de 30 de
+
+: v] SERIB-— NOMERO 264 Junho de 1922, para o ano económico de 1922-1928, destinada ao pagamento das despesas da instrução pri mária;. o RR no
+
+Com fundamento no disposto na alínea d) do n.º 10.º do artigo 34.º da lei-de 9 de Setembro de 1908:
+
+Hoi por bem, tendo ouvido o Conselho de Ministros, e sob proposta do Ministro da Instrução Pública, decretar 0 segninte: o
+
+É aberto no Ministério das Finanças, a favor do Ministório da Instrução “Pública, um crédito especial da quantia de 5:000.000$, a-fim de reforçar a verba inscrita no capítulo .3.º, artigo 22.º, do orçamento do Ministório da Instrucão Pública para o ano econômico de . 1922--1923, com aplicação ao pagamento das despesas com os- serviços da instrução primária.
+
+A importância dêste crédito será descrita concorrentemente no capítulo 8.º, artigo 155.º-A, do orçamento da receita ordinária do Estado para o ano económico de 1922-1923, não podendo em caso algum ser paga importância superior à que se arrecadar. .
+
+O Conselho Suporior de, Finanças julgou êste crédito nos termos legais de ser decretado..
+
+O Presidente do Ministério o Ministro do Interior e os Ministros das demais Repartições assim o tenham entondido e façam executar. Paços do Govêrno da República, 20 de Dezembro de 1922. — AxtóxIO JOSÉ DE ALMEIDA — Antônio Maria da Silva — Antônio Abranches Ferrão — Vitorino Máximo de Curvalho Quimarães — Fernando Augusto Freiria — Vitor Ilugo de Azevedo Coutinho — Domingos Leite Pereira — Fernando Brederode — Alfredo Rodrigues Gaspar — Leonardo José Coimbra.

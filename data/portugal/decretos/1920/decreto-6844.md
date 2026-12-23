@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6844-1920-346548
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6844-1920-346548
+  content_url: https://files.diariodarepublica.pt/1s/1920/08/16200/10081008.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:52:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ffe6e021d242be27893dc0669f88bf935e1898fa90fd2ddb38775c187c91a8a4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:52:01Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6844
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/08/16200/10081008.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/08/16200/10081008.pdf)
+
+Considerando u grave crise económica que o país está atravessando;
+
+Considerando a necessidade da realização imediata de restrições no consumo;
+
+Considerando que do estabelecimento dum regime para os hotéis e quaisquer outros estabelecimentos que vendam comidas feitas se viria atenuar a presente crise de subsistências ;
+
+Usando da autorização concedida ao Govêrno pela lei n.º 1:009, de 7 do corrente mês:
+
+Iei por bem, sob proposta do Presidente do Ministério é Ministro da Agricultura, decretar o seguinte:
+
+Artigo 1.º Os hotéis e quaisquer outros estabelecimentos, orde se vendam comidas feitas, só poderão fornecer almoços com dois pratos, e jantares com sopa € dois pratos.
+
+§ 1.º O hors d'euvre é considerado um prato.
+
+S 2.º As sobremesas não são consideradas como prato.
+
+Art. 2.º À todas as, autoridades e agentes administra- | tivos o policiais compete, dentro da área das suas jurisdições, à fiscalização do exacto cumprimento do disposto nesto diploma. '
+
+O Presidente do Ministério o Ministro da Agricultura e u Ministro da Justiça e do Interior o façam publicar. Pacos do Govêrno da República, 22 de Agosto de 1920. — Astóxio José vE ALMEIDA — António Joaquim (rrunjo — Kelisberto Alves Pedrosa — Artur Alberto Camacho Lopes Curdoso — Inocêncio Cumacho Rodrigues — Ileliler Armando dos Suntos Itibeiro — Ricardo Pais Go-. mes — João Curtos de Melo Barreto — Francisco Gonçaltes Velhinho Correia — Manuel Ferreira da Rocha — Artur Octávio do Rêgo Chagas — Júlio Ernesto de Lima Duque. ——— —

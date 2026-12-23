@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42262-1959-423449
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42262-1959-423449
+  content_url: https://files.diariodarepublica.pt/1s/1959/05/11000/05030503.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:36:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5bff585799dae54e577f9c3fcfd5ffe4801bc11c319a65a7194c36be67e70dea
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +77,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:36:48Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42262
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/05/11000/05030503.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/05/11000/05030503.pdf)
+
+Enquanto não entrar em funcionamento o Banco de Fomento Nacional, cuja constituição está autorizada pelo Decreto-Lei n.º 41 957, de 13 de Novembro de 1958, torna-se necessário regular a competência do Fundo de Fomento Nacional no tocante à execução do II Plano de Fomento.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Além das suas atribuições actuais, compete ao Fundo de Fomento Nacional realizar a parte que lhe couber nos investimentos previstos pela Lei n.º 2094, de 25 de Novembro de 1958, incluindo-se para o efeito entre os seus recursos disponíveis as importâncias a receber do Ministério das Finanças para os fins dos n.º 7.º e 2.º da base v e os fundos provenientes da execução do n.º 4.º da base Iv, ambas da referida lei. !
+
+§ 1.º Os recursos do Fundo de Fomento de Exportação a que alude o n.º 4.º da base 1v da Lei n.º 2094, determinados na aprovação dos respectivos planos e orçamentos anuais peló Conselho de Ministros para o Comércio Externo, serão transferidos para a conta do Fundo de Fomento Nacional à medida que se verifiquem disponíveis. : . § 2.º As gratificações do presidente e dos vogais do conselho administrativo do Fundo serão fixadas por despacho do Ministro da Presidência, com o acordo do Ministro das Finanças.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 14 de Maio de 1959. — AMÉRICO DEUS RODRIGUES THOMAZ — António de Oliveira Salazar — Pedro, Theotónio Pereira — Júlio Carlos Alves Dias Botelho Moniz — Arnaldo Schulz — João de Matos Antunes Varela — António Manuel Pinto Barbosa— Afonso Magalhães de Almneida Fernandes — Fernando Quintanilha Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias — : Eduardo de Arantes e Oliveira — Vasco Lopes Alves — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Dias Júnior — Carlos Gomes da Silva Ri beiro — Henrique Veiga de Macedo — Henrique . de Miranda Vasconcelos Martins de Carvalho.
+
+Para ser presente à Assembleia Nacional.

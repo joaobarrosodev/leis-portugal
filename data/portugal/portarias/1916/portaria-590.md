@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/590-1916-611321
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/590-1916-611321
+  content_url: https://files.diariodarepublica.pt/1s/1916/02/03000/01610161.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:26:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0a5184382aa298f340daf119391f01324523494dc200d09c9c4124de2297a1f8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:26:32Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 590
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/02/03000/01610161.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/02/03000/01610161.pdf)
+
+Tendo: a Associação de Caridade, do lugar da Cortegana, freguesia de Ventosa, concelho de Alenquer, em sessão de 10 de Outubro de 1909, e por motivo de serem insuficientes as suas receitas pará cumprimento dos seus humanitários fins e sustentação da escola de instrução primária que tinha a seu cargo, deliberado que os respectivos fundos, bem como o edifício da, referida escola, sejam entregues à Câmara Municipal daquele concelho, desde que esta se comprometa a sustentá-la e a converter, para tal fim, as inscrições que pertenciam ao fundo da impetrante, em fundo de instrução primária: manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que a referida associação seja autorizada a fazer a sessão que deliberou realizar, nos termos e para os fins acima expostos.
+
+Paços do Govêrno da República, 18 de Fevereiro de 1916. —O Ministro do Interior, Artur R. de Almeida Ribeiro.

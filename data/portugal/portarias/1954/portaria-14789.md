@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14789-1954-217290
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14789-1954-217290
+  content_url: https://files.diariodarepublica.pt/1s/1954/03/05700/03430343.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:38:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6a380272b8c609ec5906b2ba8492c1ca47ac5951d8d0bdb25d270924cc7abee0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:38:20Z'
+  checked_at: '2026-12-23T14:49:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14789
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/03/05700/03430343.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/03/05700/03430343.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do § único do artigo 19.º do Decreto n.º 85 770, de 29 de Julho de 1946, prorrogar ató ao fim do exercício de 1954 o prazo de validade dos créditos especiais autorizados para a província de Angola pelas seguintes portarias :
+
+a) Portaria n.º 14 480, de 1 de Agosto de 1953; b) Portaria n.º 14 561, de 6 de Outubro de 1953; e) Portaria n.º 14621, de 18 de Novembro de 19583; d) Portaria n.º 14671, de 28 de Dezembro de 1953. Ministério do Ultramar, 19 de Março de 1954. — O Ministro do Ultramar, Manuel Maria Sarmento Redriques.
+
+Para ser publicada no Boletim Oficial de Angola. — M. M. Sarmento Rodrigues.

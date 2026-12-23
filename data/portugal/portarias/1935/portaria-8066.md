@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8066-1935-378137
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8066-1935-378137
+  content_url: https://files.diariodarepublica.pt/1s/1935/04/07500/04650465.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:50:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5be0f1313ab7a55f322df9e407d96bb070fd02990b34d341b7609bcd00a36d03
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:50:42Z'
+  checked_at: '2026-12-23T14:46:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8066
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/07500/04650465.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/07500/04650465.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, nos termos do n.º 17.º do artigo 11.º da Carta Orgânica do Império Colonial Português, esclarecer: que os concursos a que se refere o artigo 1.º do decreto n.º 24:860, de 7 de Janeiro de 1935, devem ser abertos simultâneamente para a respectiva colónia o para a metrópole; que, para êste efeito, se deverá proceder em harmonia com as disposições aplicáveis da portaria n.º 8:007, de 13 de Fevereiro de 1935; e que as provas práticas dos referidos concursos devem ser prestadas sôbre operações aritméticas, redacção e caligrafia e dactilografia.
+
+Para ser publicada nos «Boletins Oficiais» de todas as colónias.
+
+Ministério das Colónias, 2 de Abril de 1935.— O Ministro das Colónias, Armindo Rodrigues Monteiro.
+
+TOCOCQD DIS LCOXKDOOSOODS LONCOODO OCOCCOSDS

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12740-1926-161169
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12740-1926-161169
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/26700/20932093.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:58:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b02415c3ac343eaf34e9456f5d547b17051973c11a4e75d7a911e07c743fe6b2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:58:15Z'
+  checked_at: '2026-12-23T14:46:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12740
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/26700/20932093.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/26700/20932093.pdf)
+
+Em nome da Nação, o Govêrno da República Portuguesa docreta, para valer como lei, o seguinte:
+
+Artigo 1.º Emquanto não fôr eleito o Presidente da República Portuguesa, desempenhará interinamente as suas funções o Presidente do Ministério, sem pasta.
+
+Art. 2.º Ao Presidente interino compete:
+
+1.º Nomear os Ministros de entre os cidadãos portngueses e demití-los ;
+
+2.º Publicar decretos, regulamentos e instruções; 3.º Nomear, reintegrar, transferir, aposentar, reformar, demitir ou exonerar os funcionários civis e militares em conformidade das leis, ficando sempre ressalvado aos interessados o direito de recurso aos tribunais competentes ;
+
+— 4.º Representar a Nação e dirigir a política externa da República; |
+
+5.º Declarar, por período não excedente a trinta dias, o estado de sítio em qualquer ponto do território nacional;
+
+6.º Ajustar quaisquer convenções internacionais e negociar tratados de paz e aliança, de arbitragem e de comércio, submetendo-os à aprovação do Conselho de Ministros;
+
+7.º Indultar e comutar penas;
+
+8.º Prover a tudo quanto fôr concernente à segurança interna e externa do Estado.
+
+públiça Portuguesa serão exercidos por intermédio dos Ministros e por estes referendados, ou pelo menos pelo Ministro competente, salvo a atribnição do n.º 1:º do artigo 2.º, sob pena de nulidade de pleno direito e de não poderem ser executados nem se lhes dever obediência.
+
+Art. 4.º O Presidente, interino, da República Portuguesa perceberá os honorários de Ministro e as despesas de representação de Chefe de Estado.
+
+Art. 5.º Éste decreto entra imediatamente em vigor, ficando revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 26 de Novembro de 1926.— [nome]: car de Fragoso Carmona-— [nome]— [nome]— [nome]— [nome]— [nome] — [nome]— [nome]— [nome] — [nome].

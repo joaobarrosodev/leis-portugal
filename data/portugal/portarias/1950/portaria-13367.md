@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13367-1950-490879
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13367-1950-490879
+  content_url: https://files.diariodarepublica.pt/1s/1950/11/24300/11231124.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:55:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b836c6a582e3494eb4e56f671cd8475bd3fa24a576866543b26b0c1fe194444f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,30 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:55:00Z'
+  checked_at: '2026-12-23T14:49:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13367
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/11/24300/11231124.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/11/24300/11231124.pdf)
+
+Ímpondo-se a necessidade de facilitar a certas categorias de funcionários das secretarias judiciais a prova da respectiva identidade para reconhecimento dos seus diteitos junto das diferentes autoridades e das regalias que a lei lhes faculta, por forma a evitar o ocorrência de situações equivocas, atentatórias do prestígio das respectivas funções: manda o Governo da República Portuguesa, pelo Ministro da Justiça:
+
+1.º Criar, em execução do disposto no artigo 306.º do Estatuto Judiciário, e conforme os modelos anexos a esta portaria, cartões de identidade especiais para uso dos chefes de secção das secretarias judiciais e dos oficiais de diligências em efectivo serviço nos tribunais e organismos dependentes do Ministério da Justiça, com a discriminação dos direitos e privilégios que a lei lhes confere.
+
+2.º Estes cartões levam a assinatura do secretário-geral do Ministério da Justiça sob o selo branco em relevo da respectiva Secretaria-Geral.
+
+3.º Os cartões são substituídos todas as vezes que se verifiquem transferências, promoções ou qualquer outra alteração na situação dos respectivos titulares e recolhidos pela Secretaria-Geral do Ministério da Justiça quando os seus detentores deixarem de exercer a função em virtude da qual os mesmos lhes foram concedidos.
+
+Ministério da Justiça, 27 de Novembro de 1950. — O Ministro da Justiça, Manuel Gonçalves Cavaleiro de Ferreira.

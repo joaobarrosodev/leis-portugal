@@ -36,7 +36,10 @@ legal_status_basis:
   - status: repealed
     provenance: 'prova manual: pt:dre:275619:por'
     detail: Decreto-Lei n.º 25558, de 29 de Junho de 1935;
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -55,13 +58,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25558-1935-582261
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25558-1935-582261
+  content_url: https://files.diariodarepublica.pt/1s/1935/06/14800/09280928.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:37:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b8a6a4aef312349fc4d4641a29afdfcce4dda54a5868b756eb2e29c8d22b2ab5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -138,18 +141,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:37:16Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 25558
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/14800/09280928.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/14800/09280928.pdf)
+
+O decreto-lei n.º 5:519, de 8 de Maio de 1919, que modificou vários preceitos- de contabilidade pública, determinava no seu artigo 9.º que as fôlhas de liquidação de vencimentos a enviar às repartições de contabilidade fôssem processadas em duplicado, sendo um dos exemplares com todas as discriminações e o outro, destinado ao cofre pagador, só com os nomes e categorias dos - funcionários e a importância líquida a abonar a cada
+
+Nos $$ 1.º e 2.º do mesmo artigo estabeleciam-se os preceitos a seguir para a execução daquela determinação, mas no artigo 19.º do citado diploma dizia-se que ela ficava dependente da preparação e organização pelas repartições e estações competentes dos diversos Minis. térios de todos os elementos necessários para êsse fim, devendo porém estar em vigor em 1 de Julho de 1920.
+
+Julgou-se que havia dificuldades no comprimento das mencionadas disposições, em virtude do que foram as mesmas suspensas pelo artigo 6.º da lei n.º 997 (orçamental), de 30 de Junho de 1920, até à data que fôsse fixada em novo regulamento geral da contabilidade pública.
+
+Não obstante isso, o referido sistema de processo de fôlhas de liquidação de vencimentos tem seguido, desde há. anos, quanto àquelas conjo pagamento se realiza em Lisboa, e com vantagem para os serviços.
+
+Nestes termos, convindo simplificar e uniformizar os preceitos de contabilidade em todos os organismos do Estado com base naquela oxperiência;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. À partir do dia 1 de Julho de 1935 as fôlhas de liquidação de vencimentos que tenham de ser enviadas às repartições da Direcção Geral da Contabilidade Pública deverão ser processadas conforme o que está determinado no artigo 9.º e seus parágrafos do decreto-lei n.º 5:519, de 8 de Maio de 1919, seja qual for o cofre público onde o pagamento se deva efectuar.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 29 de Junho de 1935.— AxTÓNIO ÓsCAR DE FRAGOSO CARMONA — Ántônio de Oliveira Salazar — Henrique Linhares de Lima— Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa— Anibal de Mesquita Guimarãis — Armindo Rodrigues Monteiro — Duarte Pacheco — José Silvestre Ferreira Bossa — EHusébio Tamagnint de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

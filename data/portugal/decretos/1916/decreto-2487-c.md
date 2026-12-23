@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2487-c-1916-405494
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2487-c-1916-405494
+  content_url: https://files.diariodarepublica.pt/1s/1916/06/13102/650C650D.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:07:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c3ecacad57c41ecbdfb8e04da06ed1c8336a72849701b4a59b519fb1d46d00b1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:07:02Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2487-C
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/13102/650C650D.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/13102/650C650D.pdf)
+
+Em conformidade com as disposições do § único do artigo 7.º da lei de 29 de Abril de 1913, a verba primitivamente inscrita no orcamento do Ministério da Mariunha de 1915-1916 para impressos, era de 10.900$, mas por determinação do Congresso Nacional foi reduzida a. 8.000$.
+
+Sendo insuficiente esta quantia para satistazer à Imprensa Nacional os trabalhos tipográficos que dnrante o reterido ano forneceu às repartições do Ministério, e reconhecendo-se existir uma disponibilidade no capítulo 3.º, artigo 15.º do mesmo orçamento, que se destinava às despesas gerais da Direcção Geral da Marinha, doude pode ser anulada a importância de 3.414:
+
+Hei por bem, nos termos da alínea 4) do artigo 3.º é artigo 4.º da lei de 29 de Abril de 1913, ouvido o Conselho de Ministros e sob proposta do Ministro da Marinha, decretar que, do capítulo 3.º, artigo 15.º do orçamento de marinha para o ano económico de 1915-1916 da verba consignada para despesas gerais da Direcção Creral da Marinha, seja anulada por desnecessária à quantia de 3.414$, e que idêntica importância seja aumentada à dotação do capitulo 7.º, artigo 31.º do mesmo orçamento, para. sem alteração do nivelamento orçamen-Este suplemento é distribuido com o «Diário do Govêrno» de 4 de Agosto de 4916.
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

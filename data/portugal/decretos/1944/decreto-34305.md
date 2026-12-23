@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34305-1944-568910
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34305-1944-568910
+  content_url: https://files.diariodarepublica.pt/1s/1944/12/28300/12991300.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:09:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 160ee153cacbc0284d41f2cd83c43318a08d5905358020970a2beb15f426d50d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,106 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:09:45Z'
+  checked_at: '2026-12-23T14:48:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34305
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/28300/12991300.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/28300/12991300.pdf)
+
+Com fundamento nas disposições do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de: 1935, b: mnadiante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo. n:º 8.º::do ar: tigo 109.º da Constituição, o Govêrno decreta e em, promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministório das! Finanças, a favor do Ministério da Educação Nacional, um crédito especial da quantia de 46.510$, destinado. à reforçar as seguintes dotações do orçamento do segundo dos jnen-cionados Ministérios respeitante ao corrente:ano econó-
+
+OAPITULO 3.º
+
+Direcção Geral do Ensino Superior 6 das Belas Arfás.
+
+“Universidade de Coimbra
+
+Reltorta, secretaria e tesouraria
+
+Artigo 79.º — Encargos administrativos:
+
+2) Pagamento de serviços e encargos não cepocificados:
+
+b) Despesas de representação da, reitorig . . 20,000$00.
+
+Anexos à Faculdade de Ciências |
+
+“Museu, Laboratório e Jardim Botânico
+
+Instituto Botânico Dr. Júlio Henriques)'
+
+Artigo 160.º — Despesas de conservação. e aproveita.
+
+mento do material:
+
+2» De imóveis:
+
+a) Prédios rústicos:
+
+Férias ao 'pessoal jornaliro. 12.000$00
+
+Universidade de Lisboa
+
+Anexos à Faculdade de Ciências
+
+Musen Nacional de História Natural
+
+Museu. Laboratório e Jardim Botânico
+
+Artigo 296.º — Despesas de conservação e aproveita-
+
+.mento do material:
+
+1) De imóveis:
+
+“q) Prédios urbanos e conservação das estufas e do jardim, incluindo as fé-
+
+" rias ao pessoal jornaleiro . +... 2.000$00
+
+Museu é Laboratório Zoológico e Antropológico (Museu Bocage)
+
+Artigo 808.º — Despesas de conservação e aproveita
+
+'mento do material: :
+
+2) De semoventes:
+
+a) Veiculo com motor. . ....... 12.510$00
+
+46.510$00 Art. 2.º São anuladas nos orçamentos dos Ministérios adiante mencionados em vigor para o ano económico corrente as importâncias seguintes:
+
+No do Ministério das Finanças:
+
+No capítulo 1.º, artigo 7.º, n.º 2)... cc... 20.000$00
+
+No do Ministério da Educação Nacional: -
+
+, No capítulo 3.º, artigo 117.º, n.º 1). . 12.510$00
+
+No capítulo 8.º, artigo 132.º, n.º 1) . . 12.000$00
+
+No capítulo 8.º, artigo 447.º, n.º 1)... 87860 94.547$60
+
+44.547$60 Art. 3.º É adicionada a importância de 1.962$40 à verba inscrita no capítulo 4.º, artigo 85.º e rubrica «Receitas não classificadas» do orçamento das receitas para o actual ano económico.
+
+Este érédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 22 de Dezembro de 1944. — António Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinte da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto. vo

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15457-1928-592326
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15457-1928-592326
+  content_url: https://files.diariodarepublica.pt/1s/1928/05/10700/11301130.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:39:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e4269d47da44c5ceee7a73d394a1eafcb6b2468745c5253737feb0a3bec2735b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:39:41Z'
+  checked_at: '2026-12-23T14:48:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15457
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/05/10700/11301130.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/05/10700/11301130.pdf)
+
+Considerando que para assegurar o desenvolvimento da riqueza cinegética do País 6 indispensável o cumpri-mento rigoroso dos preceitos determinados na lei da caça, em que se conjugam harmônicamento os interêsses desportivos com os da lavoura;
+
+Considerando que para que tal cumprimento seja realizável é absolutamente necessário reforçar a fiscalização geral do Estado com o concurso de guardas especiais munidos dos precisos poderes para o bom êxito da sua missão ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórga do disposto no artigo 1.º do decreto n.º 15:331, de 9 do Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para, valer como lei, o seguinte:
+
+Artigo 1.º As comissões venatórias regionais podem nomear guardas especiais, que terão, no quo respeita à “fiscalização dos preceitos da lci da caça e de outros diplomas que regulam o assunto, atribuições, direitos o poleres iguais aos conferidos aos guardas florestais pelo decreto n.º 12:625, de 3 de Novembro de 1926.
+
+Art. 2.º A escolha do respectivo fardamento e a fixacão de honorários são da competência das comissões vonatórias regionais.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com tfórea de lei pertencer o cumpram e façam cumprir o guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Paços do Govêrno da República, 30 de Abril de 1928. — António Óscar-DE FRAGOSO Carmoxa— José Vicente de Freitas— José da Silva. Monteiro — Antônio de Oliveira Salazar — Júlio Ernesto de Morais Sarmento — Aníbal de Mesquita Guimarães — António Maria de Bettencourt Rodrigues — José Bacelar Bebiano — Duarte Pacheco — Joaquim Nunes Mexia.

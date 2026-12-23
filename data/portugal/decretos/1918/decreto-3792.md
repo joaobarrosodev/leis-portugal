@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3792-1918-404875
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3792-1918-404875
+  content_url: https://files.diariodarepublica.pt/1s/1918/02/02200/00680068.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:05:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 034ca44ec00442cb0b4960935bca269b02c5e3c37576e3506d094e7fed4dfbff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:05:13Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3792
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02200/00680068.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02200/00680068.pdf)
+
+Tornando-se indispensável obviar quanto possível aos inconvenientes que, da falta de transportes marítimos, resulta para o nosso comércio, é atendendo ao que sôbre êste assunto foi representado ao Govêrno por uma comissão de negociantes exportadores de vinho do Pôrto, ponderando as dificuldades existentes na reimportação dentro do prazo legal do vasilhame exportado com aquele vinho, não só pela aludida falta de transporte, mas ainda pela falta de praça nos poucos navios transportadores, em razão do grande volume ocupado pelo dito vasilhame :
+
+Hei por bem, sob proposta do Ministro das Finanças, ouvido o Conselho de Ministros e usando da autorização concedida ao CGovêrno pelas leis n.º 373, de. 2 de Setembro de 1915, e 481, de 12 de Março de 1916, decretar o seguinte :
+
+Artigo 1.º É elevado a um ano, até determinação em contrário, o prazo fixado no artigo 2.º do decreto n.º 1:581, de 24 de Abril de 1915, para a reimportação de vasilhame nacional que tenha servido de tara na exportação para o estrangeiro de vinhos Jicorosos.
+
+Art. 2.º O vasilhame a que se refere o precedente artigo poderá ser reimportado desarmado, ficando sujeito às seguintes taxas: ,
+
+Vasilhas até 270 litros de capacidade, 1880 por 100 quilogramas..
+
+Ditas de mais do 270 litros de capacidade, 1850 idem. Art. 8.º Fica revogada a legislação em contrário.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do (iovêrno da República, 26 de Janeiro de 1918. — Sidónio Pais — António dos Santos Viegas.

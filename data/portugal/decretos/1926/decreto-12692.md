@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12692-1926-160880
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12692-1926-160880
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/25900/19261926.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:57:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c8f16e9d05f85cfd17a081182c8789f2166127f53089c7b48b70d65b66509dfb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:57:15Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12692
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/25900/19261926.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/25900/19261926.pdf)
+
+Reconhecendo-so que é insuficiente o crédito que por decreto n.º 12:254, de 31 de Agosto do corrente ano, foi destinado ao pagamento do abono de ração a dinheiro aos oficiais, guardas-marinhas e aspirantes das diversas classes da armada, em determinadas situações ;
+
+Com fundamento no n.º 1.º do artigo 34.º da carta de lei de 9 de Setembro de 1908 e sob proposta do Ministro da Marinha: o
+
+O Govêrno da República Portuguesa decreta que no Ministério das Finanças seja aberto, a favor do Ministério da Marinha, um crédito especial da quantia de 125.000$, a fim de reforçar a verba inserita no capítulo 2.º, artigo 8.º, «Rações», da despesa ordinária da tabela orçamental dêste último Ministério para o ano económico de 1926-1927.
+
+Êiste crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, de conformidade com a alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro da Guerra e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República 19 de Novembro de 1926. — António Óscar de Fragoso Carmona-—- José Ribeiro Castanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — António Maria de Bettencourt Rodrigues Apilio Augusto Valdês de Passos e Sousa — Jodo Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa.
+
+DCD DDD DADA DER
+
+"MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

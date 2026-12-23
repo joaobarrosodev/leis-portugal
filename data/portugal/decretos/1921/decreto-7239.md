@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7239-1921-362487
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7239-1921-362487
+  content_url: https://files.diariodarepublica.pt/1s/1921/01/01400/00350035.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:24:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2b5be90ba1ebfdce1e5c5e1fd6ed8eee63a3177e28fa58c73d46660ff6ccf0e2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:24:16Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7239
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/01400/00350035.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/01400/00350035.pdf)
+
+Tendo sido autorizada a abertura das escolas primárias superiores de Águeda e Vila Nova de Famalicão, sob a condição de só começarem a ser subsidiadas pelo Tesouro quando, pela elevação das contribuições gerais directas do Estado, se verificar o maior rendimento do imposto municipal para a instrução primária;
+
+Sendo necessário fixar o prazo para a realização dos exames de admissão às referidas escolas;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei constitucional n.º 891, de 22 de Setembro de 1919:
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte:
+
+Artigo 1.º Os exames de admissão às escolas primárias superiores de Águeda e Vila Nova de Famalicão, a realizar no presente ano lectivo, nos termos da lei n.º 1:068, de 18 de Novembro de 1920, e respectivo regulamento de 29 do mesmo mês é ano, começam po dia 27 do corrente mês de Janeiro,
+
+Art. 2.º Os requerimentos dos candidatos ao examo de admissão devem ser entregues na secretaria da escola respectiva até o dia 25 de Janeiro.
+
+Art. 3.º Na admissão dos candidatos e realização das respectivas provas serão observadas as disposições do decreto n.º 7:185, de 29 de Novembro de 1920.
+
+Art. 4.º Terminados os exames e feita a matrícula dos candidatos aprovados, proceder-se há à abertura das aulas.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 21 de Janeiro de 1921. — AnTÓNIO JOSÉ DE ALMEIDA — Augusto Pereira Nobre.

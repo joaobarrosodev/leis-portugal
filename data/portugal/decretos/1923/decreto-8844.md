@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8844-1923-316532
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8844-1923-316532
+  content_url: https://files.diariodarepublica.pt/1s/1923/05/10600/05550556.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:16:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6c76019e940e4d3c63d2f8293f69e0dd865837892fbc8dae1e1a7f2db08e8265
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:16:08Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8844
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/10600/05550556.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/10600/05550556.pdf)
+
+Sob proposta do Ministro dus Finanças, com funda. mento no n.º 5.º do artigo 25.º da terceira das cartas de lei de 9 de Setembro de 1908: hei por bem, tendo ouvido o Consélho do Ministros, decretar o seguinte:
+
+É transferida a quantia de 5.000 da verba de 45.000$, inscrita no capítulo 6.º, artigo 24.º, do orçamento do Ministério das Finanças para o corrente ano económico de 1922-1923, sob a rubrica «Prémios de exportação, referentes a garrafas exportadas com vinho « seus derivados, Ros termos: de decreto do 25 de Maio e portaria do 26.de Setombro de 1894 e decreto do 24 de Outubro de 1895», devendo a mesma quantia reforçar a verba do 18.000$, inscrita no artigo-28.º do aludido eapítulo 6.º, .956
+
+TO ——me e mm sob a rubrica «Despesas com a fiscalizáção da indústria das cortiças». .
+
+O Presidente do Ministério e Ministro do Interior o os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 2t do Maio de 1923. — AntóxiO JOSÉ DE ALMEIDA — «intônio Daria da Silga — Antônio Abranches Ferrão — Vitorino Máximo de Carvalho Guimarães — Fernando Augusto Freiria— Vitor Hugo de Azevedo Coutinho — Do-" mingos Leite Pereira— João Teixeira de Queiroz Vaz
+
+Guedes — Alfredo Rodrigues Gaspar — Jodo José da Conceição Camoesas — Alberto da Cunha Rocha Saraiva — Abel Fontoura da Costa.

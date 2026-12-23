@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7054-1931-211823
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7054-1931-211823
+  content_url: https://files.diariodarepublica.pt/1s/1931/03/06600/04760477.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:33:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 43804d28a2750cb26302ba2d7bd04bce1a4ac0960f9382ba1f79c8a0f4128403
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:33:08Z'
+  checked_at: '2026-12-23T14:49:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7054
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/06600/04760477.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/06600/04760477.pdf)
+
+Tendo sido publicado no Boletim Oficial de Angola n.º 49, 1.º série, doe 20 de Dezembro de 1930, sem a prévia aprovação do Ministro das Colóniás, exigida pelo artigo 38.º, n.º 6.º, da Carta Orgânica daquela colônia, aprovada por decreto n.º 15:917, de 1 de Setembro de 1928, o diploma legislativo n.º 168, de 16 de Dezembro de 1930, mandando contar como servico público para efeitos de reforma o tempo em que serviu uuma emprôsa particular um empregado assalariado dos serviços do abastecimento de águas do Loanda: manda o Govôrno da República Portuguesa, pelo Ministro das Colónias, e nos termos do disposto no n.º 9.º da alinea b) da x das bases orgânicas da administração colonial, aprovadas pelo decreto n.º 15:241, de 4 de Outubro de 1926, anular o referido diploma legislativo do govêrno geral de Angola n.º 168, de 16 de Dezembro de 1930.
+
+Para ser publicado no «Boletim Oficial» da edlónia de Angola.
+
+Paços do Govêrno da República, 20 de Março de 1931. — O Ministro das Colônias, Armindo Itodriques Monteiro.

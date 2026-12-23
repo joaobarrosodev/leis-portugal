@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3401-1922-206442
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3401-1922-206442
+  content_url: https://files.diariodarepublica.pt/1s/1922/12/26100/14811481.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:26:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a4741acdb3e6169e4b61641bf9d21d43fba86eaf12de1b96bc61e91d388d37d5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:26:20Z'
+  checked_at: '2026-12-23T14:49:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3401
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/12/26100/14811481.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/12/26100/14811481.pdf)
+
+Considerando a absoluta e urgente necessidade de ser conhecido o andamento e estado actual dos serviços, de qualquer natureza, desempenhados em comissão temporária por magistrados judiciais e do Ministério Público ;
+
+Considerando que o desempenho de tais comissões não pode: de forma alguma eternizar-se, com grave prejuízo para a boa e regular administração da justiça e prestígio das instituições republicanas:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que, à Procuradoria Geral da República, às Presidôncias dos Tribunais das Relações e às Procuradorias .junto destas, os respectivos magistrados em setviço de comissões temporárias informem no prazo máximo de dez dias:
+
+a) Da data dos despachos ou diploma da sua nomeação;
+
+b) Da data em que começaram o desempenho dos ser-" viços que lhe foram confiados;
+
+é) Da natureza dos serviços a seu cargo, estado actual dos mesmos e tempo provável necessário para a conclasão de tais serviços.
+
+As informações prestadas serão imediatamente transmitidas a ôsto Ministério, considerando-se como terminadas todas as comissões de serviço temporário desempenhadas por magistrados que. não prestem, dentro do prazo acima referido, as informações a que aqui se alude.
+
+O prazo indicado como necessário para à conclusão dos serviços, nos termos da alínea c), não poderá ser excedido sem prévia autorização do Ministério da Justiça e dos Cultos.
+
+O que se leva ao conhecimento da Procuradoria Geral da República, das Presidências das Relações é das Procuradorias da República junto destas, o bem assim dos magistrados interessados, para 08 devidos efeitos e inteira execução.
+
+Paços do Govêrno da República, 16 de Dezembro de 1922. — O Ministro da Justiça o dos Cultos, António de Abranches Ferrão.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11227-1925-202650
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11227-1925-202650
+  content_url: https://files.diariodarepublica.pt/1s/1925/11/24100/14231423.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:49:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1b74877a42a4f4dd37116bcd9e7e7e0bc91d93e0f8d44158870d98693fbdac8d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:49:34Z'
+  checked_at: '2026-12-23T14:47:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11227
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/24100/14231423.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/24100/14231423.pdf)
+
+Considerando que a Estação Zootécnica Nacional é hoje um estabelecimento de magna importância, que vem - prestando relevantes serviços ao país,
+
+Considerando que, para corresponder a esta sua missão e manter a grande massa de animais que vem sustentando, carecê de suficientes propriedades que façam parte do seu domínio cultural para poder acudir às ne: cessidades da alimentação dos mesmos animais; '
+
+Considerando que por êste motivo traz a mesma Estação desde longa data arrendada a propriedade denominada Mouchão de Esfola Vacas, situada nas proximidai des do Pôrto de Muge e pertencente à Companhia das Lezírias do Tejo e Sado;
+
+Considerando que pelo arrendamento que já vem desde 1903 tem sido paga até hoje pelo Estado à referida Companhiaa quantia de 152.679$05, muito superior a 130.000$, pedidos antes do arrendamento pela proprietária para a sua venda a pronto pagamento;
+
+Considerando, por isso, que não convém nem é económico que o Estado continue a fazer a exploração do mesmo Mouchão por meio de arrendamento, pois que dêste modo nunca chegará a ser seu possuidor e perderá cedo ou tarde todas as bemfeitorias que nêle haja realigado; :
+
+“Considerando que, por ser insuficiente o domínio cultural do Mouchão de Esfola Vacas, convém fazer também por compra a aquisição de um terreno junto conhe-“cido pelo nome de Acrescido, igualmente pertencente à citada Companhia das Lezírias do Tejo e Sado;
+
+Usando da faculdado que me confere o n.º 8.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem, ouvido o Conselho de Ministros e sob proposta do Ministro da Agricultura, decretar o seguinte:
+
+Artigo 1.º É o Govêrno autorizado a comprar o Mouchão de Esfola Vacas, que actualmente faz parte do domínio cultural da Estação Zootécnica Nacional, à qual há muito anda arrendado, e bem assim a adquirir o terreno junto, conhecido pela denominação de Acrescido, ambas estas propriedades situadas nas proximidades de Pôrto de Muge e pertencentes à Companhia das Lezírias do Tejo e Sado.
+
+Art. 2.º Sorá esta compra feita a pronto pagamento pela quantia de 950.000$, fornecida pela Junta do Fomento Agrícola e que sairá das suas receitas, por uma só vez se as suas disponibilidades o comportarem ou pela forma que julgar mais conveniente.
+
+Art. 3.º Quaisquer outros encargos provenientes desta operação serão também pagos pela mesma Junta,
+
+Art. 4.º Ficam revogadas as disposições em contrário. '
+
+O Presidente do Ministério, Ministro do Interior 6 interino das Colónias e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 29 de Outubro de 1925. MansvEL TEIXEIRA Gomes — Domingos Leite Pereira — Augusto Casimiro Alves Monteiro — António Alberto Torres Garcia — Ernesto Maria Vieira da Rocha — Fernando Augusto Pereira da Silva — Vasco Borges — Nuno Simões — João José da Conceição Camoesas — Francisco Alberto da Costa Cabral — Mamiel Gaspar de Lemos.

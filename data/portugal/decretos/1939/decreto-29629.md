@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29629-1939-198089
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29629-1939-198089
+  content_url: https://files.diariodarepublica.pt/1s/1939/05/11900/04030404.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:44:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 63a02ec237d9174663b3e8ca3c81b11dc1d3aea986bc1af5e03d77b1a47d7512
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:44:07Z'
+  checked_at: '2026-12-23T14:48:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29629
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/05/11900/04030404.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/05/11900/04030404.pdf)
+
+Atendendo ao que propôs o govêrno geral da colónia de Moçambique por motivo das várias calamidades que sucessivamente vêm assolando a colónia;
+
+Considerando que são avuitados os prejuízos sofridos pelo Estado e pelos comerciantes e agricultores nas povoações devastadas pelo ciclone de Angoche e Moma, pelas inundações no sul do Save e pelas cheias na Zambézia;
+
+Considerando que os prejuízos verificados na agricultura da província do Niassa, excluindo as plantações do sisal, estão computados em 18:100.000$ e que os prejuí-“os causados nas províncias do sul do Save e da Zambézia devem ter atingido também importâncias muito consideráveis, tendo pelos cataclismos que assolaram a colónia de Moçambique sido danificadas culturas lucrativas, como o algodão;
+
+Considerando que será difícil aos agricultores, dadas as. actuais circunstâncias económicas, resarcir-se rapidamente de tam grandes perdas;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+Usando da faculdade conferida pelo n.º 4.º do § 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português, e por motivo de urgência, nos termos do S§ 2.º da mesma disposição, o Ministro das Colónias decreta e eu promulgo o seguinte: R
+
+Artigo 1.º E concedida no ano económico de 1989 a isenção do pagamento da contribuição predial rústica e foros das propriedades que, estando em exploração efectiva na colónia de Moçambique, foram devastadas pelas inundações no sul do Save, pelas cheias da Zambézia e pelo ciclone de Angoche e Moma.
+
+Art. 2.º São isentos de contribuição predial urbana durante três anos os: prédios arrasados ou sêriamente danificados pelas calamidades referidas neste decreto, desde que os respectivos proprietários se obriguem a reconstruí-los e repará-los ainda em 1939.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colóma de Moçambique.
+
+Paços do Govêrno da República, 24 de Maio de 1939. — AxTÔNIO Oscar DE FRAgoso CARMONA — Ântónio de Oliveira Salazar — Francisco José Vieira Machado.

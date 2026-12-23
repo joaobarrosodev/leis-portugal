@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4393-1918-171889
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4393-1918-171889
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/12900/08960897.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:19:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 822d71e019755cbe7f341acb90131470773eea55b1cac1f21a90d9e4c64e0f5f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:19:21Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4393
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/12900/08960897.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/12900/08960897.pdf)
+
+A deficiência das previsões orçamentais, de par com as múltiplas exigências dos diferentes serviços da Secretaria de Estado da Instrução Pública, enjos encargos progressivamente têm aumentado de par com o maior desenvolvimento dêsses serviços, não permitiram que algumas despesas se mantivessem dentro dos limites das respectivas dotações orçamentais.
+
+Ássim tem ocorrido com as despesas da Secretaria Geral e demais Repartições da Secretaria de Estado: mobiliário para a instalação das diferentes repartições, artigos de expediente, iluminação, transportes em caminhos de ferro, etc., desde a instituição do Ministério. que, agravadas ainda pela situação do mercado resultante das circunstâncias anormais dominantes, têm sido sempre superiores à previsão orçamental. ,
+
+Convindo atender às justificadas solicitações dos interessados e reconhecida a legitimidade dos créditos verificados :
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte :
+
+É aberto na Secretaria de Estado das Finanças, a favor da de Instrução Pública, um crédito de 50.203$61, que será inscrito no capítulo 11.º, artigo 114.º, do orçamento da segunda das referidas Secretarias de Estado, sob a epígrafe «Despesas dos anos econômicos findos de 1913-1914, 1914-1915, 1915-1916 e 1916-1917», nos termos seguintes :
+
+Secretaria Geral e Repartições do Ministério
+
+Diferenças de vencimentos, serviços extraordinários prestados por diferentes funcionários, e gratificações a um amanuense nos termos do artigo Bo do regulamento do Ministério da Instrução Pública, de 29 de Outubro de 1913
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

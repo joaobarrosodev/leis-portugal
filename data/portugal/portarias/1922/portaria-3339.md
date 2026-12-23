@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3339-1922-209235
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3339-1922-209235
+  content_url: https://files.diariodarepublica.pt/1s/1922/10/20600/10751076.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:30:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 426d9208770296afe4ae5e5d4baa4b12eaf0833db2055e9e335c6bea9a7b2808
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:30:44Z'
+  checked_at: '2026-12-23T14:49:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3339
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/10/20600/10751076.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/10/20600/10751076.pdf)
+
+Deierminando o n.º 1.º da alínea f) do n.º 2.º do artigo 2.º da lei n.º 1:868, de 21 de Setembro de 1922, que ao imposto sôbre o valor das transacções ficam sujeitas as somas efectivas e definitivamente realizadas rolativas à venda de fundos públicos ou valores comerciais, bem como a soma das receitas definitivamente adquiridas que constituem a remuneração de todas as outras operações bancárias; e estabelecendo o n.º 7.º do artigo 4.º da mesma lci u taxa de 1/3 por milhar para a venda de fundos públicos cu valores comerciais e o n.º 8.º do mesmo artigo n taxa de 1 por cento para os demais casos;
+
+Tendo-se levantado dúvidas sôbre qual das tasas dove sor apiicada a ceda um dos cascs acirua referidos:
+
+Manda o Govêrno da República Portuguesa, pelo Mi. nistro das Finanças, quo à taxa do “/2 por milhar é aplicável ao valor dos saques sobre o estrangeiro, guias-ouro emitidas, moedas e notas estrangeiras e fundos públicos ou títulos negociáveis vendidos, sendo & taxa de 1 por cento aplicável à importância dos juros, de letras e bilhetes do Tesouro descontados, de empréstimos sôbre penhôres, de contas de crédito e suprimentos, de cróditos em liquidação e de todos os juros de mora dos prémios e juros de letres tomadas, letras à receber por conta alheia de sáques nacionais emitidos eu de quaisquer transferências, e em geral de todas as comissões que cobrarem.
+
+Paços do Governo da República, 2 de Outubro de 1922. — O Ministro das Finanças, Vitorino Máximo de Carvalho Guimardes,
+
+LECCE GDS DOCS
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES
+
+Repartição Central :

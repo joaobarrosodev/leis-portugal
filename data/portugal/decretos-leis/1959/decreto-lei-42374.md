@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42374-1959-432874
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42374-1959-432874
+  content_url: https://files.diariodarepublica.pt/1s/1959/07/15500/07950795.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fa2d4088e7aa3d1c3bae75c6567b81999d7837a3436d39b7f68b74059ff22bca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -90,18 +93,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:32Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42374
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/15500/07950795.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/15500/07950795.pdf)
+
+Considerando! o que foi exposto pela Secretaria de Estado do Comércio relativamente à situação em que se encontra actualmente a indústria têxtil do algodão;
+
+Considerando. o desejo do Governo de solucionar a crise que afecta essa indústria por meio de medidas que permitam manter a sua laboração normal; .
+
+Considerando que para a consecução dos fins que se. tem em vista se torna necessário desde já- desagravar de encargos aduaneiros a importação do algodão exótico e a exportação dos produtos fabricados pela indústria algodoeira, embora com apreciável sacrifício para ' as receitas do Estado;
+
+, Usando da faculdade "conferida pela 1.º parte do º 2.º do artigo 109.º da Constituição, o Governo de-creta e eu promulgo, para valer como lei, o o seguinte: Artigo 1.º Até 31 de Dezembro de 1961 aplicar-se-á a pauta mínima, independentemente da origem, ao algodão exótico classificado pelo artigo 55 da pauta de importação.
+
+Art. 2.º Os direitos que recaem sobre a importação do algodão exótico classificado pelo artigo 55 da pauta 'serão postos à disposição do Fundo, de Estabilização do Algodão pela Direcção-Geral das Alfândegas, médiante autorização do Ministro das Finanças, sob proposta da Comissão. Reguladora do Comércio do Algodão em Rama, homologada pelo Secretário de. Estado do Comérclo, nas condições e para os fins estabelecidos pelo Deereto-Lei n.º 42 375, de 9 de Julho de 1959.
+
+Art. 3.º É isento de pagamento do direito correspondente ao artigo 64 da respectiva pauta a exportação para o estrangeiro de fios, tecidos e respectivas obras de -algodão e. “mistos de algodão e fibras artificiais. À
+
+« Art. 4.º Para efeitos de exportação de fios, tecidos e respectivas obras sujeitos ao regime estabelecido pelo “decreto-lei a que se refere o artigo 2.º, a Comissão Reguladora do Comértio de Algodão em Rama comuni-'cará à respectiva alfândega a quantidade de algodão exótico neles incorporada, de acórdo com a tabela anexa ao mesmo diploma.
+
+Art. 5.º É extinto o imposto de. $O01l por quilograma -estabelecido pela Carta de Lei de 17 de Agosto de 1890, regulamentada pelo Decreto de 3 de Maio de 1900, e que incide sobre o algodão entrado no continente. -
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 9 de Julho de - 1959. — AmérICO Deus RoprIGUES THOMAZ — Antó: no de Oliveira Salazar — Pedro Theotónio Pereira — Júbko Carlos Alves Dias: Botelho Moniz — Arnaldo Schulz — João de Matos Antunes Varela — António Manuel Pinto Barbosa— Afonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Dias Júnior — Carlos Gomes da Silva Ribeiro — Henrique Veiga de ' Macedo — Henrique de Miranda Vasconcelos Martins . de Carvalho.
+
+- MINISTÉRIOS DAS FINANÇAS E DA ECONOMIA

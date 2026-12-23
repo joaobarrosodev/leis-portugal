@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5888-1919-364300
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5888-1919-364300
+  content_url: https://files.diariodarepublica.pt/1s/1919/06/11700/16341634.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:28:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 122a9c9f151c97779c5ed9dac0391bbb771ee901ac5fa0a089f71438a07d8436
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:28:17Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5888
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/11700/16341634.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/11700/16341634.pdf)
+
+Tendóô sido modificadas por decreto com fôrça de lei n.º 5:827, de 31 do Maio último, diversas disposições da organização («da Escola Colonial junto da Sociedade de Geografia, e tendo de ser satisfeito pelas colónias o oxcesso de dospesa produzida por êsse diploma: hei por bem decretar o seguinte:
+
+Artigo 1.º O excosso de despesa a realizar com a Escola Colonial, a que se refere o artigo 38.º do decreto n.º 5:827, de 31 de Maio último, será satisfeito até o fim do actual econômico pelo depósito das colónias existente na Caixa Geral de Depósitos, « no futuro ano econômico será inscrito no orçamento do Ministério dus Colónias, por onde terá de ser pago por encontro da respectiva receita, que deverá dar entrada por meio de guia no Banco de Portugal no princípio de cada ano económico.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Colônias o tenha entendido e faça executar. Paços do Govêrno da República, 19 de Junho de 1919. — João po Caxro E Castro SILVA ÂNTUNES — Juão Lopes Soares,

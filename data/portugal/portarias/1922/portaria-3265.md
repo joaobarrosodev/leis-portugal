@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3265-1922-174507
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3265-1922-174507
+  content_url: https://files.diariodarepublica.pt/1s/1922/07/14400/07470747.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:01:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a506884a3aef6f459798374f2d550899f00a8b80f7c767241b0259b9edd79de2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:01:52Z'
+  checked_at: '2026-12-23T14:49:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3265
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/14400/07470747.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/14400/07470747.pdf)
+
+Convindo estabelecer as condições em que o Govêrno da República deve usar da faculdade conferida pela alinea c) do artigo 1.º da lei n.º 1:272, de 26 de Maio último, na parte respeitante à transferência para si das garantias recebidas, pelos bancos ou banqueiros, dos respectivos importadores ;
+
+Usando da autorização concedida pela alínea 9) do artigo 1.º da citada lei: '
+
+Manda o Govêrno da República Portuguesa, pelos Ministros das Finanças e do Comércio e Comunicações, que a transferência para o Govêrno das garantias prestadas “pelos bancos ou banqueiros garantes dos importadores que utilizem do crédito de £ 3.000:000, a que se refere a alínea c) do artigo 1.º da lei n.º 1:272, tenha lugar quando as indicações habituais da praça fizerem presumir um estado de insolvência por parte dêsses bancos ou banqueiros e sob parecer afirmativo da comissão de importação de inercadorias inglesas.
+
+Paços do CGovêrno da República, 18 de Julho de 1922. — O Ministro das Finanças, Albano Augusto de Portugal Durão —O Ministro do Comércio e Comunicações, Eduardo Alberto Lima Basto. -
+
+TEAR E APANANAP ARE PII PPP DO 2

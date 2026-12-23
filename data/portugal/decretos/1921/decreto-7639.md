@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7639-1921-509589
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7639-1921-509589
+  content_url: https://files.diariodarepublica.pt/1s/1921/07/15500/10061006.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:50:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f069ad9b60ea7409cd13316c8253d0e1a0828a699ebd9cb72b01cfdf019a50ac
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +87,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:50:51Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7639
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/15500/10061006.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/15500/10061006.pdf)
+
+Atendendo a que por decreto n.º 5:834, de 31 de Maio de 1919, foi estabelecido o regime de diuturnidade para engenheiros, condutores, arquitectos o chefes de exploração dos quadros das Obras Públicas e Caminhos de Ferro das Colónias é só para efeitos de aposentação e abono de vencimentos quando em gõzo de licença graciosa cu da- Junta de Saúde;
+
+Considerando que os serviços de concessões de terre-Dos nos nossos vastos domínios do ultramar têm tomado nos últimos anos um grande desenvolvimento, que aos poderes públicos compete fomentar, concorrendo de modo a promover com a maior rapidez o andamento dos processos relativos aos pedidos de concessões, para o que se torna indispensável evitar as constantes ausências do pessoal técnico dos quadros respectivos, melhorando as condições da sua aposentação pela efectividade do serviço;
+
+Considerando que os serviços de agrimensura são dos mais violentos e aqueles que produzem maior desgaste, sendo corto que os funcionárias dos respectivos quadros técnicos, como os das Obras Públicas e Caminhos de Ferro, são dos mais expostos a todas as intempéries e rigores dos clinias coloniais;
+
+Usando das atribuições conferidas ao Poder Excentivo pelo artigo 3.º da lei n.º 1:005, do 7 de Agosto de 1920, que alteron a Constituição Política da República Portuguesa, e nos termos do 8 1.º do artigo 3.º da lei n.º 1:022, de 20 do referido mês de Agosto:
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar q seguinte:
+
+Artigo 1.º São extensivas aos agrimensores, agrimensores auxiliares e candidatos a agrimensores as disposições do decreto n.º 5:834, de 81 de Maio de 1919, o só para efeitos do aposentação, pelo tempo de serviço que tenham prestado ou venham a prestar nas Repartições de Agrimensura das Colónias.
+
+§ único. À diuturuidade, a que se refere o artigo 1.º do citado decreto. incidirá sobre o vencimento de categoria em vigor, na data em que os mesmos funcionários forem desligados do serviço ou julgados incapazes, devendo esta disposição também ser aplicada aos funcionários abragidos pelo citado decreto n.º 5:834,
+
+Art. 2.º Fica revogada a legislação em contrário. O. Ministro das Colónias assim o tenha entendido e faça executar. — Paços do Govêrno da República. 30 de Julho de 1921. — António José pE ALxÉIDA — Celestino Germano Pais de Almeida.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/458-1915-416239
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/458-1915-416239
+  content_url: https://files.diariodarepublica.pt/1s/1915/08/16700/08430843.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:13:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1b316c8e7ec52ab7e7fba0c0a36a5d706c6ca9378242d1258632c132d030a21e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:13:02Z'
+  checked_at: '2026-12-23T14:49:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 458
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/08/16700/08430843.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/08/16700/08430843.pdf)
+
+Convindo fixar as normas a que devem obedecer as propostas dos reitores dos liceus, relativas a nomeação -| de proféssores provisórios, para uma ponderada e judiciosa escolha: manda o Govêrno da República Portuguesa, pelo Ministro de Instrução Pública, em aditamento à portaria n.º 442, de 12 do corrente mês, o seguinte :
+
+Nas suas propostas devem os reitores atender a seguinte ordem de preferências: .
+
+1.º Candidatos. habilitados com concurso de provas públicas para o magistério secundário ou com 0 curso do mesmo magistério, em condições de serem nomeados profossores efectivos sem concurso ;
+
+2.º Candidatos habilitados com q curso do magistério secundário, que aindà não tenham prestado concurso de provas públicas ;
+
+3.º Antixos professores provisórios que não estejam compreendidos nos números anteriores ;
+
+4.º Candidatos habilitados com qualquer corso supe-“riox, secundário e especial, .
+
+“Dentro de cada categoria, os conselhos escolares déverio escolher e graduar os candidatos pela forma seguinte: . V. j ' a) Serão excluídos do concurso todos os candidatos que não apresentem os documentos em Tegra; ou acêrca dos quais os mesmos conselhos tenham informações do -mau serviço pedagógico ; ' b) Depois: de excluídos os candidatos atingidos pela: alinea a), os restantes serão graduados pelos conselhos, ' dentro de cada grupo, atendendo-se exclusivamente as garantias de melhor ensino que os candidatos ofereçam, . independentemente do mérito relativo dos diplomas. Es; sas garantias consistirão especialmente 'no mérito dos serviços já prestados. . , )
+
+Para o: provimento dos lugares de professores provisórios no Liceu “de Maria Pia serão preferidos sempre, dentro de cada um dos quatro grupos referidos, os candidatos do sexo feminino, que tenham prestado bom serviço no ano lectivo findo.. , '
+
+Realizada a votação, o reitor elaborará, no prazo de dez dias, a sua proposta definitiva, que enviará. ao Ministro de InStrução Pública, acompanhada. da cópia autêntica da acta da sessão do Conselho Escolar,
+
+Dada nos Paços do Govêrno da República, e publicada em 23 de Agosto de 1915. — O Ministro do Instru-. ção Pública, João Lopes dá Silva Martins Júnior.
+
+DARE ASMA ASAE EAR RARA RA Are AA distrofia
+
+ImpasNia NACIÔNAL DE LiSaOA

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26022-1935-537187
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26022-1935-537187
+  content_url: https://files.diariodarepublica.pt/1s/1935/11/25700/16221622.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:29:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5485a1b0b9d8b5bb1190390a9b0b47eca42e233d4061e55e772c9dd35c1f6c3c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:29:23Z'
+  checked_at: '2026-12-23T14:48:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26022
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/25700/16221622.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/25700/16221622.pdf)
+
+Tendo em atenção o que representou a Escola Industrial e Comercial de Pedro Nunes, de Águeda, sôbre a conveniência de substituir na mesma Escola a oficina de carpintaria pela de marcenaria;
+
+Considerando que desta medida não resulta qualquer aumento de despesa;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo
+
+- AmpRgNsA NACIONAL DE LISBOA 109.º da Constituição, o Govêrno. decreta é eu promulgo o seguinte: . nor
+
+Artigo único. É extinta a oficina de carpintaria da Escola Industrial e Comercial de Pedro Nunes, de Águeda, e criada na mesma Escola a oficina do marcenaria.
+
+Publique-se e cumpra-se como nêle 'se contém.
+
+Paços do Govêrno da República, 6 de Novembro de 1935. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Eusébio Tamagnini de Matos Encarnação.
+
+O, e e iO.' Repartição da Direcção Geral da Contabilidade Pública

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7678-1921-509192
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7678-1921-509192
+  content_url: https://files.diariodarepublica.pt/1s/1921/08/16900/10581058.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:50:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 36b414c3e184181e2b31cbb6e5d5e92af686d0f886d84120a1eedb5488457f89
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:50:06Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7678
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/08/16900/10581058.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/08/16900/10581058.pdf)
+
+Tendo-se suscitado dúvidas sôbre se a Comissão Jurisdicional dos Bens das Extintas Congregações Religiosas pode vender nas Bôlsas, por intermédio de corretores, Bancos ou casas bancárias, os fundos públicos, * aeções ou obrigações de Bancos ou Companhias, em face do n.º 4.º do artigo 3.º da lei n.º 1:062, de 5 de Novembro de 1920, que manda a mesma Comissão vender em hasta pública, directamente, todos os bens mobiliários e imobiliários das Extintas Congregações; e
+
+* Considerando que à venda em hasta pública, a que se refore a disposição da lei supracitada, não pode reforir-so à venda dos mencionados títulos visto estes terem na lei forma especial de ser vendidos, conforme se deduz dos artigos 607.º o 758.º do Código do Processo Civil, reguladores da alienação de bens pertencentes a pessoas a quem as leis conferem a mais especial protecção;
+
+Considerando ainda que a venda do titulos nas Bolsas ou em estabelecimentos de crédito ao preço da cotação do dia da transacção é uma verdadeira venda em hasta pública, pois a Bôlsa não é mais que o local onde habitualmente, em dias e horas fixadus na lei, se procede à venda em hasta pública dos fundos que nela têm cotação ; :
+
+Considerando finalmente que a venda em hasta pública dos mesmos títulos prejudicaria altamente os interêsses do Estado pelo inútil dispêndio a fazer necessã-Tiamente com os meios de publicação, que, nas actuais condições econômicas, chegariam a absorver num grande número de casos o produto das respectivas vendas;
+
+Considerando assim que, para completa execução da mesma disposição de lei, necessária se torda a sua Tegalamentação; .
+
+- Tendo ouvido a Comissão Jurisdicional dos Bens das Extintas Congregações Religiosas:
+
+Hei por bem, ao abrigo do n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 119, e sob proposta do Ministro da Justiça e dos Cultos, deeretar o seguinte:
+
+Artigo 1.º A venda dos fundos públicos, acções ou obrigações de Bancos e Companhias, a que a Comissão Jurisdicional dos Bens das Extintas Congregações Religiosas tiver de proceder em oxceução de n.º 4.º do artigo 3.º da lei n.º 1:002, de 5 de Novembro de 1920, será feita por intermédio de corretores, Bancos ou casas bancárias, por preço não inferior ao da respectiva cotação no dia da transacção.
+
+Art. 2.º A disposição do artigo anteecdente aplica-se às vendas já efetuadas .pela mesma Comissão, mas ainda dependentes dos competentes averbamentos.
+
+O Ministro da Justiça assim o tenha entendido e faça * executar. Paços do Govêmo da República, 20 de Agosto do 1921. — Anróxio José DE ALMEIDA — José do Vule de Matos Cid.
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

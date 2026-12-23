@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9805-1924-542654
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9805-1924-542654
+  content_url: https://files.diariodarepublica.pt/1s/1924/06/13300/08460846.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:33:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ebaaed9482983e984c30679a50c1adcbabffd7bb487173a0f133a080fb177dbc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:33:09Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9805
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/13300/08460846.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/13300/08460846.pdf)
+
+Atendendo a que o pessoal docente e de secretaria do do Instituto de Hidrologia recebe os seus vencimentos como gratificações, nos termos do decreto n.º 5:787-F, de 10 de Maio de 1919; e
+
+Considérando que as entidades oficiais competentes informaram favoràvelmente sôbre a elevação ao triplo das aludidas gratificações, de conformidade com o estabelecido no artigo 26.º e seu § 2.º da lei n.º 1:452, do 20 de Julho de 1923, melhorando-se por essa forma as deminutas remunerações auferidas pelos citados funcionários :
+
+Hei por bem, sob proposta do Ministro do Trabalho, ao abrigo do disposto no artigo 26.º da lei n.º +:452, de 20 de Julho de 1923, e usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, decretar o seguinte:
+
+Artigo 1.º As gratificações de 1.000$ e de 8008 anuais dos professores do Instituto de Hidrologia, à que se refere o 8 1.º do artigo 82.º do decreto n.º 5:787-F, de 10 de Maio de 1919, e a importância de 1.000$ anuais para gratificações aos funcionários incumbidos do serviço de secretaria do aludido Instituto, conforme dispõe o artigo 83.º do já citado decreto n.º 5:787-F, são clevadas ao triplo e serão abonadas a partir de 1 de Julho de 1923, nos termos do § 2.º do artigo 26.º da lei n.º 1:452, de 20 de Julho de 1923, deixando os interessados, por êsse facto, 'de recebor as melhorias que lhes têm sido abonadas nos termos da referida lei n.º 1:452.
+
+O Presidente do Ministério e Ministro das Finanças e o Ministro do Trabalho assim o tenham entendido e facam executar. Paços do CGovêrno da República, 16 de Junho de 1924. — MaxueL Teixerra Gomes — Alvaro Xavier de Castro — Júlio Ernesto de Lima Duque.

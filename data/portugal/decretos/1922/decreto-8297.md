@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8297-1922-166384
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8297-1922-166384
+  content_url: https://files.diariodarepublica.pt/1s/1922/07/15400/07850785.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:09:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 53410139247123fe81c440312ae2f34a4d5585bf33d15c847d55b50630370e50
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:09:17Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8297
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/15400/07850785.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/15400/07850785.pdf)
+
+Sob proposta do Ministro dos Negócios Estrangeiros, com fundamento no artigo 4.º do deereto com fôrça de lei, n.º 5:519, de 8 de Maio de 1919:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+5 aberto no Ministério das Finanças, a favor do Ministério dos Negócios Estrangeiros, um crédito especial da quantia de 120.000$, destinado a reforçar a verba de 470.629$85, inscrita no capítulo 5.º, artigo 24.º, da proposta orçamental para 1921-1922, sob a rubrica de «Cofre geral de emolumentos do Ministério dos Negócios Estrangeiros», adicionando-se igual quantia à verba do 470.620$85 descrita na proposta orçamental da re-
+
+ÊSTE NÚMERO — g24
+
+Bementre. +. . cc « 2 ' O preço dos antincios (Pagamento adiantado), pisca c. I8806 | 6 de 460 a linha, acrescido de £03 de sálo por ” recao. 10800 esda um. Exceptuam-se ou casos provistós nop » cre nus 1.º 9 2.º dosrtigo 3.º daletn.º 1: bi é páginas $15; S51º0 rtigo a letn.º 1:048, publicada no
+
+Diário do Govêrno n.º 168, 1.º sério, Bi-virI-1920, ceita para o mesmo ano econômico, capítulo 9.º artigo 157.º, sob a rabrica de «Cofre geral de emolumentos do Ministério dos Negócios Estrangeiros».
+
+Este crédito foi registado na Direeção Goral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, nos da alinea a) do n.º 2.º, do artigo 10.º do decreto n.º 5:595, de 8 de Maio de 1919.
+
+O Presidento do Ministério o Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 29 de Julho de 1922. — AxTÓNIO Jos DE ÁL-MEIDA — Ántónio Maria da Silva — João Catanho de Meneses — Albano Augusto de Portugal Durão — Antônio Xavier Correia Barreto - Vitor Hugo de Azevedo Coutinho — José Maria Vilhena Barbosa de Magolhães — Eduardo Alberto Lima Basto — Alfredo Rodrigues Gaspar — Augusto Pereira Nobre — Vasco Borges — Ernesto Júlio Navarro.
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

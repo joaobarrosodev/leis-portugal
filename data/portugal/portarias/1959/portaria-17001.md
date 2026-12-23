@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17001-1959-591941
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17001-1959-591941
+  content_url: https://files.diariodarepublica.pt/1s/1959/01/01600/00600060.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:07:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e09fca7a23a3faf59128cdcc441600da7dfd82f6e34ba6cd8ef80f7dac7eeeec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:07:39Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17001
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/01/01600/00600060.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/01/01600/00600060.pdf)
+
+A fim de estudar as actuais condições do trabalho médico, apreciadas em várias exposições e designadamente na exposição entregue ao Presidente do Conselho pelo conselho geral da Ordem dos Médicos: .
+
+Manda o Governo da República Portuguesa, pelo Presidente do Conselho e pelos Ministros das Corporações e Previdência Social e da Saúde e Assistência, nomear uma comissão constituída pelo secretário-geral da Presidência do Conselho, que servirá de presidente, e pelo vice-presidente do Conselho Superior da Previdência Social, presidente da Federação de Caixas de Previdência — Serviços Médico-Sociais e directores-gerais da Assistência e da Saúde, bem como por dois representantes da Ordem dos Médicos, por ela designados.
+
+A comissão, se o julgar aconselhável, poderá delegar em grupos de trabalho o estudo de quaisquer matérias da sua competência e proporá no final as soluções que lhe pareçam convenientes.
+
+Presidência do Conselho e Ministérios das Corporações e Previdência Social e da Saúde e Assistência, 20 de Janeiro de 1959. — O Presidente do Conselho, António de Oliveira Salazar. —O Ministro das Corporações e Previdência Social, Henrique Veiga de Macedo. —O Ministro da Saúde e Assistência, Henrique de Miranda Vasconcelos Martins de Carvalho.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7478-1921-359726
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7478-1921-359726
+  content_url: https://files.diariodarepublica.pt/1s/1921/05/09100/06720672.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:18:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ccf12e2ce8726b9446c754ff8e919555008445eba4286eea216e4855eac260ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:18:03Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7478
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/05/09100/06720672.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/05/09100/06720672.pdf)
+
+Sendo necessário dar cumprimento ao preceituado no 8 único do artigo 22.º da lei n.º 968, de 10 de Maio de 1920, que autorizou o Poder Executivo a fixar as gratificações aos magistrados e mais funcionários encarregados de a executar: hei por bem, nos termos do n.º 3.º do artigo 1.º da Lei Constitncional n.º 891, de 22 de Setembro de 1919, decretar o seguinte:
+
+Artigo 1.º O juiz presidente e os vogais do Tribunal de Recurso criado pelo 2rtigo 3.º da lei n.º 968, de 10 de Maio de 1920, e o magistrado do Ministério Público junto dêsse Tribunal perceberão de gratificações, cada am e em cada processo, 7450.
+
+§ 1.º O funcionário do mesmo Tribunal que servir de escrivão terá de gratificação, em eada processo, 3550.
+
+§ 2.º O oficial de diligências fancionando no mesmo Tribunal terá de gratificação, em cada processo, 29. , 8 3º O contador receberá, por contar cada processo, 220.
+
+Art. 2.º O juiz presidente do Tribunal a que se refero o artigo 2.º da mencionada lei n.º 968 e o magistrado do Ministério Público junto do mesmo Tribunal receberão pela instração de cada processo 4820, o escrivão 2850 e o oficial 18.
+
+- Art. 3.º Por cada sessão do mesmo Tribanal e em cada processo receberão o presidente, cada vogal e o magistrado do Ministério Público 34, o ôserivão 1850, o oficial 14 e o contador, 180. .
+
+Art. 4.º A fim de se poder desde já satisfazer a todos os magistrados e funcionários que nestes processos têm intervindo aquilo a que têm direito desde que a referida lei n.º 968 entrou em vigor, ficam os presidentes do Tribnnal de Recurso e dos Tribunais Distritais obrigados a remeter, dentro de oito dias, ao Ministério das Finançase certidão, passada pelo respectivo escrivão, da qual const, qual o número de processos já instruídos definitivamento, quantas as sessões roalizadas e quantos processos contados até 31 de Março de 1921.
+
+Art. 5.º Para organização da fôlha mensal de pagamento de gratificações aos magistrados e mais funcionários já referidos, deverão estes enviar ao Ministério das Finanças, até completo julgamento de todos os processos, no dia 30 de cada mês, a principiar no corrente mês de Abril, certidão de quantos processos se instruiram durante Gsse mês, definitivamente, quantas as sessões efectuadas o quantos os processos contados.
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+Os Ministros da Justiça e dos Cultos e das Finanças, assim-o tenham entendido e façam executar. Paços do Govêrno da República, 2 de Maio de 1921. — Axrôxio José DE ALMEIDA — Artur Alberto Camacho Lopes Car. doso — António Maria da Silva.

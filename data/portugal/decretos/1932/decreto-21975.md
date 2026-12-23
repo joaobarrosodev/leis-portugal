@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21975-1932-597740
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21975-1932-597740
+  content_url: https://files.diariodarepublica.pt/1s/1932/12/29100/24492449.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:52:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 46d24e2a4aaaa68ba1a138bbaef6ab04e159bd18894e5ba88aa3f6581aa9f0d1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:52:05Z'
+  checked_at: '2026-12-23T14:48:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21975
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/29100/24492449.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/12/29100/24492449.pdf)
+
+No quadro do pessoal dos asilos dependentes da Direcção Geral de Assistência existe um lugar de primeiro oficial, actualmente vago, que pode ser extinto sem pre-Juízo dos serviços.
+
+Por outro lado reconhece-se de há muito a necessidade, dentro do mesmo quadro, embora a título de ensaio, de sôbre o temperamento dos pupilos menores da Assistência Pública e seus tipos de trabalho, fundamentado nos conhecimentos adquiridos de neuro-psicologia e antropobiologia. . ,
+
+Nestes termos e, porque da extinção de um lagar é criação de outro não resulta aumento de despesa;
+
+Tendo em vista o disposto no artigo 9.º do decreto n.º 19:410, de 5 de Março de 1931;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Ministro do Interior :
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º É extinto no Asilo de D. Maria Pia o lugar actualmente vago de primeiro oficial.
+
+“Art. 2.º É criado no mesmo Asilo, mas para prestar serviço junto da Direcção Geral de Assistência e em todos os estabelecimentos de menores, um lugar de médico com o encargo da aplicação da biotipologia a estudos sôbre os temperamentos dos pupilos menores internados nos asilos dependentes da mesma Direcção Geral.
+
+§ único. O vencimento a atribuir-lho é igual ao do lu- gar extinto e a sua admissão pertence à Direcção Geral de Assistência, por meio de assalariamento ou contrato.
+
+O Ministro do Interior assim ó tenha entendido e faça executar. Paços do Govêrno da República, 13 de Dezembro de 1932.— António Óscar DE FRAgoso CaR-MONA— Albino Soares Pinto dos Reis Júnior. |.

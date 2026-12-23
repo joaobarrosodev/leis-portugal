@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42083-1958-342587
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42083-1958-342587
+  content_url: https://files.diariodarepublica.pt/1s/1958/12/28400/16071608.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:45:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d9a8ed9f0207864bb40dbc99a7da48ab998484fc0b939d020fbcc06e7bc6839c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:45:51Z'
+  checked_at: '2026-12-23T14:47:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42083
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/28400/16071608.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/28400/16071608.pdf)
+
+Tendo em consideração a necessidade de se tomarem medidas tendentes a intensificar o ensino primário: na província de Cabo Verde;
+
+Atendendo ao que foi proposto pelo governador dessa província;
+
+Atendendo a que, em relação a este caso, se verifica a urgência prevista na alínea a) do n.º 1v, 4.º, da base x da Lei Orgânica do Ultramar, pois ainda para o corrente ano se pretende obviar à falta de professores ; RÔ A A AAA A rr
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultrumar decreta e eu promulgo o seguinte:
+
+Artigo 1.º É elevado a treze o número de professores do quadro eventual do ensino primário da província de Cabo Verde a que se refere o § 1.º do artigo 4.º do Decreto n.º 40 869, de 20 de Novembro de 1956.
+
+§ único. O vencimento dos professores eventuais é o estabelecido no § 2.º do mesmo artigo e decreto.
+
+Art. 2.º Fica autorizado o Governo de Cabo Verde a abrir, observadas as disposições legais aplicáveis, o crédito especial necessário para suportar os encargos contraídos por este decreto, servindo de contrapartida disponibilidades ou recursos orçamentais.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 31 de Dezembro de 1958. — AvúrIiICoO Deus Roprigues TroMAZ — Antónto de Oliveira Salazar — Vasco Lopes Alves.
+
+Para ser publicado no Boletim Oficial de Cabo
+
+Verde. — Vasco Lopes Alves.

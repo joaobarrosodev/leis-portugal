@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27646-1937-419398
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27646-1937-419398
+  content_url: https://files.diariodarepublica.pt/1s/1937/04/08200/03400341.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:20:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 235442d17f88b91bfd91ab4c99410a429efe0208746a3d315549f6c49e12d9a5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:20:02Z'
+  checked_at: '2026-12-23T14:48:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27646
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/04/08200/03400341.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/04/08200/03400341.pdf)
+
+Com fundamento nas disposições do artigo 35.º do decreto n.º 18:381, de 24 de Maio de 1930, de harmonia com o § único do artigo 7.º do decreto n.º 27:223, de 21 de Novembro de 1936, depois de ouvido o Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto n.º 22:470, de 11 de Abril de 1933;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º E aberto no Ministério das Finanças, a favor do mesmo Ministério, um crédito especial da quantia de 1:060.000$, destinado a constituição de Casas do Povo, devendo a mesma importância ser inscrita na «Despesa extraordinária» do orçamento do referido Ministério para o ano económico de 1937 da seguinte forma:
+
+Capítulo 23.º — Constituição de Casas do Povo:
+
+Artigo 416,º — Dotações concedidas pelo Estado às Casas do
+
+Povo:
+
+1) Importância destinada ao pagamento de dotações às
+
+Casas do Povo, nos termos do artigo 25.º do decreto-“lei n.º 23:051, de 23 de Setembro de 1933 — 1:060.000$.
+
+Art. 2.º É inscrita no capítulo 9.º do orçamento das receitas para o actual ano econômico a verba de 1:060.000$, que constituirá a dotação do artigo 235.º-B «Parte do saldo de contas de anos econômicos findos a aplicar a: — Constituição de Casas do Povo».
+
+Art. 8.º O Instituto Nacional do Trabalho e Previdência processará as fôlhas necessárias ao pagamento das dotações que forem devidas, nos termos do decreto-lei n.º 23:051, de 283 de Setembro de 1933, e remetê-las-á, depois de aprovadas pelo Sub-Seeretário de Estado das Corporações e Previdência Social, à 2.º Repartição da Direcção Geral da Contabilidade Pública, que autorizará o seu pagamento dentro da correspondente verba orçamental, sem dependência de qualquer outra formalidade.
+
+Êste crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o 8 único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 9 de Abril de 1937. — António Óscar DE FRAgoso CARMONA — Antónto de Oliveira Salazar.

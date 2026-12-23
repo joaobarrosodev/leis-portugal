@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12015-1947-175819
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12015-1947-175819
+  content_url: https://files.diariodarepublica.pt/1s/1947/09/20300/08410841.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:02:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 73cdcc98d3181e8f5dbea4faf97aaf2878e25daf6597262c1ed5883c12bcc0f5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:02:12Z'
+  checked_at: '2026-12-23T14:49:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12015
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/09/20300/08410841.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/09/20300/08410841.pdf)
+
+Nos termos do artigo 181.º do decreto-lei n.º 35:108, de 7 de Novembro de 1945: manda o Governo da República Portuguesa, pelos Ministros do Interior e das Finanças, que os quadros do pessoal de direcção e chefia dos Hospitais Rainha D. Leonor e Santo Isidoro, das Caldas da Rainha, fiquem assim constituídos :
+
+Hospital Rainha D. Leonor
+
+Grupo de vencimentos q seguudo Categorias o artigo 19.º do decreto-lei n.º 26:115 eee e e e ço em
+
+1 director... ...cccllccac css. J 1 chefe de secretaria. . . cc. cccc vs... L 1 fiscal-tesoureiro . . ...c.ccrcccc.. N 1 director clínico . ...c.ccccrcrsa (a) Q a) Pela prestação de serviço no Hospital Santo Isidoro terá direito à gratificagio de 300% mensais.
+
+Hospital Santo Isidoro
+
+Grupo de vencimentos Categoria segundo o artigo 12.º + do decreto-lei n.º 26:115 1 director clínico (cirurgião) . ......... (a) OQ
+
+(a) Pela prestação de serviço no Hospital Rainha D. Leonor terá direito à gratificação de 3008 mensais.
+
+As restantes funções de direcção e chefia serão exercidas pelo respectivo pessoal do Hospital Rainha D. Leonor, sem direito a qualquer gratificação.
+
+Ministério do Interior, 2 de Setembro de 1947. — O Ministro do Interior, Augusto Cancella de Abreu. — O Ministro das Finanças, Jodo Pinto da Costa Leite.
+
+rem E amemeem

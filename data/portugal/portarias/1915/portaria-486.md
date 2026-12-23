@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/486-1915-415074
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/486-1915-415074
+  content_url: https://files.diariodarepublica.pt/1s/1915/09/19000/10191019.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:11:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 131fda5cc5568abfe9c956fe10d8bdd91bb142e6497bd3209b0591b398fc8c15
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:11:14Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 486
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/09/19000/10191019.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/09/19000/10191019.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, passar ao estado de meio armamento, a fim de proceder a fabrico urgente, a canhoneira 1bo, com: a lotação que faz parte desta portaria abaixo assinada pelo contra-almirante major general da armada, interino.
+
+Dada nos Paços do Govêrno da República em 16, e publicada em 20 de Setembro de 1915.
+
+Lotação para a canhoneira «Ibo», no estado de meio armamento a que se refere à portaria desta data-
+
+Estado Maior
+
+Primeiro tenente, encarregado do comando . +... 1 Segundo tenente maquinista E
+
+Guardá marinha da administração naval
+
+Corpo de Marinheiros
+
+Cabo artilheiro. . ....ccivlccscc(.. 1 Primeiros artilheiros. . .'. ..1L.......8 Segundos artilheiros. . ........cc.. 2
+
+2.º brigada
+
+Primeiros condutores de máquinas. . ...... 38 Cabo fogueiro . ....cicccccccc. 1 Primeiros fogueiros . . ..... Pera. 6 Segundos fogueiros . +. ..... rca. 6 Chegadores.. ...L...c..c... Cera d
+
+3.º brigada
+
+Primeiro ou segundo contramestre. . ... :.. 1 Cabos marinheiros ........ pec. 2 Primeiros marinheiros . ....ccccc... 2 Segundos marinheiros. .......cccnc.B Telegrafista de 1.º classe. . +. ..... re cars d Primeiros ou segundos grumetes ..... . 10
+
+. Arbrigada
+
+Primeiro torpedeiro . . ......cccc... . L Segundos torpedeiros . +... +... er. 2
+
+5." brigada.
+
+Primeiro ou segundo sargento. . . ......4, 1 Carpinteiro ....... Melo er. 1 Enfermeiro. . ......c.0... Cecssra 1 Despenseiro . .....cclclccccc. 1 Primeiro cozinheiro . . ....... Ce. 1 Segundo cozinheiro . . ...ccccccc.. 1 Criado de câmara. . «e cccccrrvcse. 1
+
+“Total. ...c.... -56 Majoria General da Armada, em 16 de Setembro de 1915. —O Chefe do Estado Maior, Alberto António da Silveira Moreno, capitão de.mar e guerra.

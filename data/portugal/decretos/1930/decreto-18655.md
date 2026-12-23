@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18655-1930-224397
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18655-1930-224397
+  content_url: https://files.diariodarepublica.pt/1s/1930/07/16900/14571458.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:35:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d473395f2bc8b6e764c54bc57f84a5766ddca46d52290e5d16379f140a8c2d2d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:35:02Z'
+  checked_at: '2026-12-23T14:48:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18655
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/16900/14571458.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/16900/14571458.pdf)
+
+Considerando que nos termos do artigo 24.º do decreto n.º 18:527, de 28 de Junho último, passou à situação de inactividade sem vencimento o oficial da Direecão Geral da Contabilidade Pública que exerce as funções de chefe de secção de contabilidade da Administração ce Inspecção Geral das Prisões;
+
+Considerando que o orçamento para 1930-1931 foi publicado também em 28 de Junho, não tendo sido por isso reforçada a dotação do pessoal do quadro da referida Administração e Inspecção Geral das Prisões com a importância correspondente ao vencimento que o aludido oficial deixa de perceber pela Direcção Geral da Contabilidade Pública;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º A dotação do «Pessoal dos quadros aprovados por loi» da Administração e Inspecção Geral das Prisões consignada no capítulo 5.º, artigo 100.º, do orçamento do Ministério da Justiça e dos Cultos para o actual ano económico, é reforçada com a quantia de 12.318$, importância correspondente ao vencimento do oficial da Direcção Geral da Contabilidade Pública que se acha desempenhando as funções de chefe de secção de contabilidade da referida Administração e Inspecção Gral e quo nos termos do artigo 24.º do decreto n.º 18:527 deixou de ser abonado pela Direcção Geral da Contabilidade Pública.
+
+Art. 2.º Na verba consignada no capítulo 5.º, artigo 177.º, destinada à sustentação de presos internados nas cadeias concelhias e comarcãs do País, será anulada a referida importância de 12.812$.
+
+Art. 3.º Fica revogada a legislação em contrário. 1458:
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da.
+
+MINISTÉRIO DAS FINANÇAS
+
+Direcção Geral da Contabilidade Pública

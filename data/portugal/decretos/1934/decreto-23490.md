@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23490-1934-675442
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23490-1934-675442
+  content_url: https://files.diariodarepublica.pt/1s/1934/01/01900/01160116.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:15:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a15b8f6109df519a8db55ce7d6250e1a2c33e43c513bcca5130ed6e866429b1d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:15:00Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23490
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/01/01900/01160116.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/01/01900/01160116.pdf)
+
+Tendo-se reconhecido que nos navios da marinha de guerra que empregam combustível líquido não é possivel cozinhar-se apenas com 1,5 de carvão por praça abonada na caldeira, conforme o estabelecido no decreto n.º 23:036, de 16 de Setembro de 1933, quando o námero de praças abonadas seja de um mínimo abaixo do qual é impossível o funcionamento regular dos fogões ;
+
+Sendo portanto necessário estabelecer que em determinadas circunstâncias possam os conselhos administrativos dos navios abonar o carvão necessário para o funclonamento dos mesmos fogões ;
+
+Usando da faculdade conferida pela n.º 3.º da artigo 108.º da Constituição, o Govêmo decreta e eu promulgo o seguinte:
+
+Artigo 1.º Nos navios da marinha de guerra cujas caldeiras queimem só combustível líquido e em que, para a servigo de cozinha, os fogões queimem carvão de pedra é o ahono dêste combustível fixado em 1X,5 por dia e por praça abonada na caldeira.
+
+§ único. No caso de o número de praças abonadas na caldeira, quando fundeado ou por motivo de fôrça maior, não ser saficiente para que o carvão abonado possa garantir o funcionamento dos fogões deverão os conselhos administrativos justificar superiormente e caso por caso as razões por que foram levados a autorizar um consumo de carvão saperior ao precedentemente fixado para q funcionamento des mesmos fogões.
+
+Art. 2.º Fica por êste decreto alterada a tabela I das rações a géneros das praças da armada, aprovada pelo decreto n.º 20:101, de 30 de Junho de 1931, e revogado o decreto n.º 283:086, de 16 de Setembro de 1983.
+
+Publique-se e cumpra-s6 como nêle se contém.
+
+Paços do Govêrno da República, 23 de Janeiro de 1934. — António OscaB DE FRAGOSO CARMONA — Ánkx dal de Mesquita Quimardis.

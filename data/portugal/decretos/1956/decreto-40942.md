@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40942-1956-293526
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40942-1956-293526
+  content_url: https://files.diariodarepublica.pt/1s/1956/12/28100/20382038.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:59:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 08b80cc97e1ad27064315224a83f5f006c7fadf70db6a89e5cc23bc0c23bf533
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:59:48Z'
+  checked_at: '2026-12-23T14:49:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40942
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/28100/20382038.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/28100/20382038.pdf)
+
+Considerando que foi adjudicado à firma Grande * Empresa Nacional de Importação da América — Génia, 1.º, o fornecimento de sobresselentes para aviões C-47 das forças aéreas portuguesas;
+
+Considerando que para a execução de tal fornecimento estão fixados prazos de entrega que abrangem parte do ano económico de 1956 e do de 1957; '
+
+Tendo em vista o disposto no § único do artigo +.º do Decreto-Lei n.º 27 563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o conselho administrativo da Direcção-Geral do Subsecretariado de Estado da Aeronáutica a celebrar contrato com a firma Grande Empresa Nacional de Importação da América — Génia, 1.º, para o fornecimento de sobresselentes para aviões C-47 das forças aéreas portuguesas no decurso dos anos económicos de 1956 e 1957, no valor total de 90.993 860.
+
+Art. 2.º Seja qual for o valor dos fornecimentos a realizar, não poderá o conselho administrativo da Direcção-Geral do Subsecretariado de Estado da Aeronáutica despender com pagamentos relativos ao encargo indicado no artigo anterior mais do que as importâncias a seguir indicadas:
+
+No ano económico corrente 69.262 320 No ano económico de 1957. 21.731 840
+
+90.993 360 Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 27 de Dezembro de 1956. — Francisco Higino Craveiro Lopes — .Intónio de Oliveira Salazar — Fernando dos Santos Costa — António Manuel Pinto Barbosa.

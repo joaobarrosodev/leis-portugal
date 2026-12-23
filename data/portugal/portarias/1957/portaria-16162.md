@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16162-1957-653152
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16162-1957-653152
+  content_url: https://files.diariodarepublica.pt/1s/1957/02/03000/00930094.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:08:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 241b587737121720dcf6534f921d8e92600821547a16dfddc3f45878ceea1b21
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,76 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:08:04Z'
+  checked_at: '2026-12-23T14:49:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16162
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/02/03000/00930094.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/02/03000/00930094.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, aumentar ao efectivo dos navios da Armada, em 8 de Fevereiro de 1957, e na situação de armamento normal, um draga-minas costeiro, com a designação de Ribeira Grande e a seguinte lotação:
+
+| Oficiats
+
+Primeiro-tenente (a) ........... a Segundos-tenentes ............ 8 4
+
+Sargentos e praças do Corpo de Marinheiros da Armada
+
+1.º brigada
+
+Marinheiros artilheiros . . 2 Primeiros-grumetes artilheiros . .. 1g
+
+2º brigada
+
+Primeiro-sargento artífice condutor de máquinas. cc rr
+
+Segundo-sargento artífice condutor de máquinas. ..ccccc rt erra
+
+Cabo artífice condutor de máquinas .
+
+Marinheiros fogueiros-motoristas . . ..
+
+Primeiros-grumetes fogueiros-motoristas .
+
+Segundo-sargento electricista ... non Ha mn Segundo-sargento artífice electricista
+
+Marinheiros electricistas.
+
+Marinheiro torpedeiro detector .
+
+Marinheiros radiotelegrafistas
+
+Primeiro-grumete radiotelegrafista
+
+Marinheiro radarista e. 19
+
+4
+
+3, brigada
+
+Segundo-sargento de manobra .
+
+Marinheiros de manobra.
+
+Marinheiros sinaleiros.
+
+Segundos-grumetes . non Cabo enfermeiro .
+
+Primeiro-cozinheiro .
+
+Segundo-criado . 13
+
+Total . . 39 (a) Substituído por capitão-tenente, enquanto houver falta premente de primeiros-tenentes.
+
+Ministério da Marinha, 7 de Fevereiro de 1957. — O Ministro da Mariúha, Américo Deus Rodrigues Thomaz.

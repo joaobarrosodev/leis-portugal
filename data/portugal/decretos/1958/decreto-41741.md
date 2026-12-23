@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41741-1958-352533
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41741-1958-352533
+  content_url: https://files.diariodarepublica.pt/1s/1958/07/15600/06660667.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:05:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0da6a6af731c8e67e7ac7b289b31ce319ca734b84865f1426b162bbf66d7a017
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:05:13Z'
+  checked_at: '2026-12-23T14:49:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41741
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/07/15600/06660667.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/07/15600/06660667.pdf)
+
+Com fundamento no disposto no artigo 2.º do Decreto-Lei n.º 24 914, de 10 de. Janeiro de 1935, mediante proposta aprovada pelo Ministro das Finanças, nos termos da disposição legal citada;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º São abertos no Ministério das Finanças, a favor do Ministério das Obras Públicas, créditos especiais, no montante de 10:631.004$60, destinados a reforçar as seguintes verbas do orçamento respeitante ao corrente ano económico do segundo dos mencionados Ministérios: ”
+
+Capitulo 12.º «Plano de Fomento»:
+
+ártigo 112.º «Portos»:
+
+N.º 1) «Construções e obras novas ...»:
+
+Alinea a) «Viana do Castelo» . 4:545.074$60 Alinea e) «Peniche» ô. 774890 Alínea d) «Portimão» 421.921$50' Alínea e) «Faro-Olhão». 27.614$30 Alínea 9) «Figueira da Foz» ... 1:352.450$60 Alinea h) «Funchal (1.º parte)» . 3:985.524$70 Alinea :) «Vila Real de Santo António» Cera 292.644$00
+
+10:631.004$60
+
+Art. 2.º Como compensação dos créditos designados no artigo anterior são efectuadas as seguintes alterações ao Orçamento Geral do Estado em execução, representativas de aumentos de previsão de receitas:
+
+Orçamento das receitas do Estado
+
+Capítulo 9.º, artigo 307.º «Produto da venda de títulos ...v . .... 10:338.360$60 Capitulo 9.º, artigo 310.º «Reembolso do valor do. autofinanciamento da Junta Autónoma dos
+
+Portos de Sotavento do Algarve ...» or 292.644$00
+
+10:631.004$60 Estas correcções orçamentais foram registadas na Direcção-Geral da Contabilidade Pública e a minuta do” presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do Decreto n.º 18 381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 19 de Julho de 1958. — Francisco Higino (Craveiro Lopes — Antómio de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Agutar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.

@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29730-1939-201842
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29730-1939-201842
+  content_url: https://files.diariodarepublica.pt/1s/1939/07/15200/06790680.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:47:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 298d3b2df2b7fd0f95efb94f55b32caa0a7fa64583830711c0eda2c5b28e2414
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:47:33Z'
+  checked_at: '2026-12-23T14:48:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29730
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/07/15200/06790680.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/07/15200/06790680.pdf)
+
+. Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, o seguinte:
+
+Artigo 1.º A admissão de sócios do Grémio dos Exportadores de Frutos e Produtos Hortícolas do Algarve, ou a sua inscrição em qualquer das secções previstas no artigo 4.º do decreto n.º 28:729, de 2 de Junho de 1938, só poderá ser requerida de 1 de Janeiro até 31 de Março de cada ano.
+
+Art. 2.º A inscrição dos intermediários de frutos secos do Algarve na Junta Nacional das Frutas só poderá ser requerida de 1 de Maio a 30 de Junho de cada ano, e nos termos do decrêto n.º 28:729, de 2 de Junho de
+
+Art. 3.º A matrícula dos agentes ou comissários de gos anteriores serão prorrogados até trinta dias a partir “ frútos secos na delegação da Junta Nacional das Frutas da publicação do presente decreto.
+
+no Algarve só poderá ser aceito durante o mês de Ju-
+
+- Fat | z nho de cada ano, nos termos e nas condições estabele- Publique-se e cumpra-se como nêle se contém.
+
+cidas nos decretos n.º 28:729 e 29:203, respectivamente Paços do Govêrno da República, 1 de Julho de 1939. — de 2 de Junho e 3 de Dezembro de 1938. AxTÓxIO DE OLIVEIRA SALAZAR — João Pinto da Costa
+
+Art. 4.º No ano corrente os prazos fixados nos arti- Leite. IMPRENSA NacrnnaL DE LISBOA

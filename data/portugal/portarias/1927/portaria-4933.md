@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4933-1927-688384
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4933-1927-688384
+  content_url: https://files.diariodarepublica.pt/1s/1927/07/14400/12931293.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:31:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0681e27dc949dec7a3a19237594a0f218c7864054697df6ef0874281b11c4feb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:31:30Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4933
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/14400/12931293.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/14400/12931293.pdf)
+
+À corporação encarregada do culto católico na freguesia de S. Cipriano, concelho de Viseu, pediu, nos termos dos artigos 10.º e 11.º do decreto n.º 11:887, a cedência em uso e administração de vários bens destinados ao culto.
+
+Sendo ouvida a Comissão Jurisdicional dos Bens Cultuais,f foi esta de parecer favorável ao pedido. Assim :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que à referida corporação sejam cedidos em uso e administração, nos termos dos citados artigos 10.º e 11.º do decreto n.º 11:887, os se guintes bens: o
+
+À igreja paroquial com seus anexos e pertenças, paramentos, alfaias e móveis, que constam arrolados oficialmente. - e
+
+Nesta cedência não se abrangem a residência paroquial e o passal, por já terom sido desamortizados.
+
+A entrega dos bens cedidos será feita pela junta de freguesia, com intervenção do administrador do concelho, observando-se a portaria n.º 1:241$, de 4 de Março de 1918, e devendo a corporação cessionária tomar o encargo das despesas do conservação, reparação e seguro dos bens cedidos.
+
+Esta cedência caducará desde que se dêem quaisquer das hipóteses do S 2.º do artigo 11.º e artigo 13.º do decreto n.º 11:887.
+
+Paços do Govêrno da República, 5 de Junho de 1997.— O Ministro da Justiça o dos Cultos, Manuel Rodrigues Júnior.

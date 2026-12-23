@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26449-1936-690236
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26449-1936-690236
+  content_url: https://files.diariodarepublica.pt/1s/1936/03/06900/03360336.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:38:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b85a775dec4de5d211ebf2f938293bbc32e174c1a2bac14e42be2c5526678bda
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:38:13Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26449
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/06900/03360336.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/06900/03360336.pdf)
+
+Tornando-se necessário organizar plano de fomento que interesse à colonização portuguesa na nossa colónia da África Oriental com unidade de pensamento e acção;
+
+Usando da faculdade conferida pelo & 2.º do artigo 10.º da Carta Orgânica do Império Colonial Portaguês, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É criada uma missão técnica, com a composição constante dêste decreto, destinada ao estudo de problemas hidro-agrícolas e respectivos projectos organizados sob a superintendência da Direcção Geral de Fomento Colonial, nos quais serão estudadas não só as obras de engenharia e agronomia, mas também o problema económico-social. !
+
+Art. 2.º Os estudos a realizar são:
+
+a) Rega e povoamento do vale do Umbeluzi;
+
+b) Ponte do caminho de ferro em construção do vale do Limpopo, tendo em vista a derivação das águas do Incomati para a rega do respectivo vale;
+
+c) Estudo económico das culturas a fazer nos vales do Limpopo, Umbeluzi e Incomati; i d) Reconhecimento topográfico, agronómico e económico do distrito de Quelimane e das zonas servidas pelo caminho de ferro de Moçambique, tendo em vista o povoamento europeu e indígena.
+
+Art. 3.º O chefe da missão e seus colaboradores serão recrutados entre técnicos de provada competência com trabalho já realizado em estudos similares dos que neste decreto lhe são fixados.
+
+Art. 4.º À missão compõe-se de:
+
+1 engenheiro civil, chefe.
+
+1 engenheiro geógrafo.
+
+3 engenheiros civis.
+
+3 agrónomos.
+
+§ único. O pessoal auxiliar será recrutado na própria colónia de Moçambique, dando-se preferência aos bran-.cos nascidos na própria colónia. ;
+
+Art. 5.º Os vencimentos, ajudas de custo e deslocações de todo o pessoal da missão são fixados por despacho do Ministro das Colónias, mediante proposta da Direcção Geral de Fomento Colonial, e constarão dos respectivos contratos aprovados pelo Ministro.
+
+Art. 6.º Para ocorrer no corrente ano económico aos encargos resultantes do presente diploma, que não podem exceder 950.000$, abrirá o governador geral da colónia de Moçambique, com as formalidades da lei, os necessários créditos especiais.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Oficiais» de to” das as colónias:
+
+Paços do Govêrno da República, 24 de Março de 1936.— AnTÓNIO OscAR DE FraGOSO CARMONA— Ántónio de Oliveira Salazar — Francisco José Vieira Machado.

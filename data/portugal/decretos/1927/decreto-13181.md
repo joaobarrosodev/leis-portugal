@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13181-1927-459388
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13181-1927-459388
+  content_url: https://files.diariodarepublica.pt/1s/1927/02/03800/02550255.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:03:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3b2415df6c6f93cd6112630362936a235a508a4fb1b7626fc4f13dfda75106d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:03:48Z'
+  checked_at: '2026-12-23T14:47:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13181
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/02/03800/02550255.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/02/03800/02550255.pdf)
+
+* “Tendo sido restabelecido, pelo decreto n.º 12:615, de 1 de Novembro de 1926, o concelho de Palmela, e considerando que por &sse motivo, o em harmonia com o § único do artigo 82.º do decreto n.º 8:064, de 18 de Março de 1922, o sub-pôsto da guarda nacional republicana, com sede naquela vila, deve ser elevado a pôsto;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro do Interior:
+
+Hoi por bem decretar o seguinte:
+
+Artigo 1.º A designação de sub-posto dada à fórça da guarda nacional republicana cstabeleeida em Palmela o constante do quadro n.º 43 que faz parto do decreto
+
+Eereanaiaireia É bord a há eo 64 bh ca.
+
+PREÇO BÊSTE NUMERG — 460 Samestro +... .. 1808 O preço dos antineios (pagamento adiantado)
+
+» cc. o. 485 é do 2850 a linha, acrescido do respectivo im-" coro... 488 posto do sêlo. Os anúncios à que se referem cg Po taste 485 8$ 1.º e 2.º do artigo 2.º do decreto n.º 1Q:112, de 24-rx-1924, tâm 40 por cento de abatimento. n.º 12:259, de 81 de Julho de 1926, é alterada para pôsto, que manterá o efectivo constitutivo do sub-póôsto.
+
+Art. 2.º Ficam revogadas as disposições em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto competir o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Paços do Govêrno da República, 23 de Fevereiro de 1927. — AntónxIO Oscar DE FRAGOSO CARMONA — Adriano da Costa Macedo.
+
++ TIDO DOIS

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5094-1927-679412
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5094-1927-679412
+  content_url: https://files.diariodarepublica.pt/1s/1927/11/25700/22352235.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:27:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fcc16d867617c2070dcaa561a2cf64e78f5d586ce101758f8fccbf899e05a03a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:27:24Z'
+  checked_at: '2026-12-23T14:49:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5094
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/11/25700/22352235.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/11/25700/22352235.pdf)
+
+" Atendendo a que dá mais autenticidade aos mandados “judiciais que tenham de ser cumpridos ou acatados por “outras autoridades a aposição do sêlo branco do juízo, concorrendo assim para melhor evitar possíveis abusos ;
+
+Atendendo a que as disposições da tabela dos emolumentos e salários judiciais, no artigo 17.º, n.º d7.º é 49.º (alínea 5), apenas estabelecem os casos ali taxativamente designados tm que tem de ser cobrado emolumento por essa aposição, sem de modo algum a impedir nos mandados ou documentos em que a sua autenticidade precise de melhor ser garantida, obstando sômente a que por ela se cobre qualquer emolumento ;
+
+Atendendo a que, tratando-se de assunto de ordem administrativa, convém terminar as dúvidas que a 8sse respeito se têm levantado :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que, sempre que os mandados judiciais ou ordens do Poder Judicial tenham de ser cumpridos ou acatados por outras autoridades que os devam executar ou prestar auxílio lhes seja apôsto o selo branco do juízo, sem direito porém a qualquer emolumento.
+
+Ministério da Justiça e dos Cultos, 18 de Novembro de 1927. — O Ministro da Justiça e dos Cultos, Manuel Rodrigues Júnior.
+
+CO LOESOSOSOCGOCCC OTTO

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10358-1924-561274
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10358-1924-561274
+  content_url: https://files.diariodarepublica.pt/1s/1924/12/26900/18131813.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:00:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b26d9e4cd802adea3c0270e1873e81f48983e0666bf37f2aec6d218160d43523
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:00:04Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10358
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/12/26900/18131813.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/12/26900/18131813.pdf)
+
+Considerando que o decreto de 3 de Outubro de 1902 fixou em quatro o número dc escrivães de direito da comarca de Ovar, mas, nos termos do & 2.º do artigo 9.º o urtigo 10." do decreto de 29 de Novembro de 1901, um dos cinco lugares de escrivies então e ainda agora existentes só seria suprimido quando vagasse, e, nessa conformidade, já foi determinado, pelo decreto de 29 de Maio de 1922, publicado no Diário do Govêrno, 2.º série, de 13 de Julho seguinte, que não fôsse provido o lugar de escrivão substituto do quinto ofício do juízo de direito da mesma comarca;
+
+Considerando que, em verdade, o movimento judicial da comarca de Ovar não justifica a existência de cinco ofícios de escrivães de direito;
+
+Considerando que se acha vago o lugar de escrivão substituto do quinto ofício, existindo, porém, o escrivão substituído do mesmo ofício, cumprindo providenciar de forma u harmonizar a situação econômica dos funcionários com as necessidades é regularidades do serviço; é
+
+Atondendo ao parecer do Conselho Superior Judiciário, favorável à regularização da situação do referido escrivão substituído, pela forma estabelecida em casos análogos, nomeadamente no decreto n.º 9:261, de 27 de Novembro de 1923:
+
+Hei por bem, sob proposta do Ministro da Justiça o dos Cultos, e fundado no artigo 1.º da lei n.º 1:344, de 26 de Agosto de 1922, decretar o seguinte:
+
+Artigo 1.º É extinto o actual quinto ofício de escrivão do juízo de direito da comarca de Ovar, devendo o arquivo do respectivo cartório sor distribuído pelos quatro oficios restantes.
+
+Art. 2.º O actnal escrivão substituído do ofício agora extinto ficará percebendo um décimo dos emolumentos que devessem ser contados aos quatro escrivães dos oficios quo ficam subsistindo, devendo fazer-se a respectiva discriminação em todas as contas dos processos e papéis avulsos.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Pacos do Governo da República, 3 de Dezembro de 1924. — MAxuEL TEIXEIRA GuU-MES — Pedro Augusto Pereira de Castro.
+
+DGCI TODO
+
+INISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

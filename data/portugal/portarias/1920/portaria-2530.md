@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2530-1920-396118
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2530-1920-396118
+  content_url: https://files.diariodarepublica.pt/1s/1920/12/25200/17001700.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:00:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 41d40f94e759cbb4821b1b4b188bf5ef22d5277b7694a7646b2ea3331dd37acd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:00:08Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2530
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/12/25200/17001700.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/12/25200/17001700.pdf)
+
+Considerando sor necessário dar toda a amplitudo e máxima protocção à indústria extractiva do solo do substâncias que, pelas suas modornas aplicações industriais, tendem a valorizar-se; )
+
+Considorando que, só com seguras garantias do posse o do direitos à sua exploração, se pode protegor toda e qualquer iniciativa tendento à colocação no mercado dos novos produtos oxtraídos ;
+
+Considerando quo a legislação e regulamento de pedreiras se torna insuficiento para o grande desonvolvimento quo futuros trabalhos de arranque possam atingir; .
+
+Cousiderando que se têm encontrado quer filõos quer outras concentrações do mica, cuja exploração parcco assegurar e garantir uma fácil e vantajosa venda no mercado:
+
+Manda o Govêrno da Ropública Portuguesa, pelo Ministro do Trabalho, e ouvido o Conselho Superior de Minas o Serviços Geológicos, que, nos termos do & único do artigo 2.º da lei n.º 677, de 13 de Abril de 1917, seja cousiderada como substância concessfvel o incluída na alínca b) do mesmo artigo a mica, quando so provo por inspecção prévia feita por cogonhoiro do minas do Govêrno a existência de jazigos de mica em condições favoráveis de exploração.
+
+Paços do Govêrno da República, 11 de Dezembro do 1920. — O Ministro do Trabalho, José Domingues «us Santos.

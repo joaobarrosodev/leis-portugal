@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10972-1925-211785
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10972-1925-211785
+  content_url: https://files.diariodarepublica.pt/1s/1925/07/16600/08440844.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:19:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4b5c4ebe8627316de21751cd856d38d2e48a761b013c666e1e822ad92ab42b21
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:19:46Z'
+  checked_at: '2026-12-23T14:46:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10972
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16600/08440844.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16600/08440844.pdf)
+
+Tendo-se reconhecido que a percentagem de 1 por cento a cobrar pelo. corretor ou agente de vendas nos leilões das mercadorias depositadas nos Armazéns Gerais Industriais, e & que so refere o artigo 26.º do deereto n.º 766, de 18 de Agosto de 1914, se torna já insuficiente em face dos encargos que àqueles indivíduos, em geral, acarreta a realização dos mesmos leilões ;
+
+Considerando que da não realização imediata dêsses leilões poderão resultar graves prejuízos para o Estado;
+
+Considerando também que um aumento da percentagem n cobrar dos compradores das mercadorias depositadas nada afecta os interêsses do Estado nem dos industriais depositantes ; ; ;
+
+Considerando, finalmente, que tudo aconselha a actualização dessa percentagem:
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa e sob proposta do Ministro do Comércio e Comunicações: hei por bem decretar a seguinte tabela de percentagens a cobrar dos compradores das mercadorias vendidas em leilão nos Armazéns Gerais Industriais:
+
+Vendas:
+
+Até 50.000$ — 7 por cento.
+
+De 50.000$01 a 100.000$ — 6 por cento.
+
+De 100.000$01 a 150.000$— 5 por cento.
+
+Superiores a 150.000$ — 4 por cento.
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça executar. Paços do Govêrno da República, 28 de Julho de 1925.— MaNUEL TemrxeiRA Go-MES — Manuel Gaspar de Lemos.

@@ -38,7 +38,10 @@ legal_status_basis:
     detail: Decreto-Lei n.º 24949, de 10 de Janeiro de 1935, Decreto-Lei n.º 26695, de 16 de Junho de 1936, Decreto-Lei n.º
       26890, de 14 de Agosto de 1936, Decreto n.º 27148, de 30 de Outubro de 1936, Decreto-Lei n.º 27286, de 24 de Novembro
       de 1936, Decreto-Lei n.º 28009, de 3 de Setembro de 1937,
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -57,13 +60,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40681-1956-231937
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40681-1956-231937
+  content_url: https://files.diariodarepublica.pt/1s/1956/07/14400/10861086.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:01:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5d36a55f5a9bb34a21ef7525c524c5205242d5e22553cba2343f65ac800a1cea
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -91,18 +94,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:01:18Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 40681
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/07/14400/10861086.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/07/14400/10861086.pdf)
+
+Apresenta-se com alto interesse económico o melhoramento das forragens açorianas e nomeadamente a substituição do tremoço por outras leguminosas.
+
+Fá, assim, toda a conveniência em comprar no continente as sementes necessárias, facultando-as no arqui-Pélago aos agricultores que pretendam adquiri-las.
+
+A Comissão Reguladora dos Cereais do Arquipélago dos Açores é o organismo naturalmente indicado para colaborar na consecução desse objectivo.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Compete à Comissão Reguladora dos Cereais do Arquipélago dos Açores (C. R. O. A. A.), além das atribuições que lhe foram conferidas pelos Decretos-Leis n.ºº 27 286, 28 009 e 29 779, respectivamente de 24 de Novembro de 1936, 3 de Setembro de 1937 e 25 de Julho de 1939, a realização das operações necessárias para fomentar a cultura de forragens naquele arquipélago.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 11 de Julho de 1956. — FrancISCo HiGINO CravEIRO LorPES — António de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa— Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.
+
+Para ser presente à Assembleia National.

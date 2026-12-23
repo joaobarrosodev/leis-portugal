@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17908-1930-531981
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17908-1930-531981
+  content_url: https://files.diariodarepublica.pt/1s/1930/02/02600/02040204.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:21:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9e1f7bb439357b4cb7cc25f35406514ed824e31385f498e5710631ba36739221
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:21:04Z'
+  checked_at: '2026-12-23T14:48:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17908
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/02/02600/02040204.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/02/02600/02040204.pdf)
+
+Considerando -que se torna necessário reforçar a vorba inscrita no capítulo 14.º — Direcção Geral da Estatística, artigo 223.º, «Remunerações acidentais», do orçamento do Ministério das Finanças decretado para O corrente ano económico, com as quantias de 30.000$ e 10.000$, a fim de satisfazer ao pagamento de empreitadas do serviços prôprios da Direcção Geral de Estatística o do censo da população ;
+
+Considerando que esta medida não altera o equilíbrio orçamental por issó que, sem inconveniente para O serviço, podem ser anuladas iguais importâncias no artigo 222.º do mesmo orçamento; . .
+
+Usando da faculdado que me confere o n.º 2.º do artigo. 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:931, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Lei por bem decretar, para valer como lei, o seguinte: Artigo 1.º Na verba insérita no capítulo 14.º — Direcção Geral de Estatística, artigo 223.º «Remunerações acidentais», do orçamento do Ministório das Finanças decretado para o actual ano económico, são aumentados dois números com as seguintes rubricas :
+
+4) Para pagamento de empreitadas de serviços próprios da Direcção Geral da Estatística +... cc... 80.000$00 5) Para pagamento de empreitadas de serviço do censo da população a executar por funcionários do qua-.
+
+dro ou ao serviço da Direcção Geral da Estatística . . .... . « 10.000$00 anulando-se nas verbas de 160.000$ e 20.000$, alineas q) e d) do artigo 222.º, capítulo 14.º, do mesmo orçamento, respectivamente, as referidas quantias de 30.000$ e 10.000$.
+
+Art. 2.º Fica revogada 2 legislação em contrário. Determina-so portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém,
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 1 de Fevereiro de 1980. AnTÓNIO Óscar DE Fragoso CARMONA — Domingos Augusto Álves da Costa Oliveira — António Lopes Mateus — Luta Maria Lopes da Fonseca — António de Oliveira Salazar — João Namorado de Aguiar — Luis Antônio de Magalhães Correia — Fernando Augusto Branco — João Antunes Guimardes — Gustavo Cordeiro Iramos — Eknrigue Linhares

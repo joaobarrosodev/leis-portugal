@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/46-1913-591131
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/46-1913-591131
+  content_url: https://files.diariodarepublica.pt/1s/1913/07/16900/27172717.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:37:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f4ce349432eff178d1107033d41d650d42a78cc87bd2539e132bef1415d9d7be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:37:20Z'
+  checked_at: '2026-12-23T14:47:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 46
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/16900/27172717.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/16900/27172717.pdf)
+
+Convindo facilitar a aquisição do recenseamento eleitoral sem prejuízo da verdade que deve presidir a todas as suas operações, e;
+
+Considerando que o reconhecimento autêntico a que se refere o § único do artigo 2:436.º do Código Civil, feito perante as partes e duas testemunhas, garante completamente a autenticidade da letra e assinatura do eleitor;
+
+Considerando que as formalidades do artigo 83.º do regulamento sôbre serviços do notariado de 14 de Setembro de 1900 só serviriam para impedir o ingresso no recenseamento de eleitores que a isso tivessem direito ;
+
+Considerando que desde que um notário da comarca autentique o sinal do notário que fez o reconhecimento nos termos do artigo 18.º do Código Eleitoral está satisfeito o fim que êste artigo teve em vista e;
+
+Considerando que é conveniente regulamentar estas disposições legais, de modo a haver uniformidade na interpretação :
+
+Hei por bem, usando da faculdade que me confero o artigo 47.º da Constituição da República Portuguesa, docretar o seguinte:
+
+Artigo 1.º O reconhecimento autêntico a que se refere o artigo 18.º do Código Eleitoral é o estabelecido no § único do artigo 2:436 do Código Civil.
+
+— Art. 2.º Sempre que a letra e assinatura estiverem re-“conhecidas nos termos do artigo anterior, êsse reconhe-“cimento é válido para todos os efeitos eleitorais, desde que o sinal do notário esteja reconhecido por notário da comarca a cuja área pertença o concelho onde o requerente tenha de ser recenseado.
+
+Art. 8.º Fica assim regulamentado uv artigo 18.º da lei eleitoral.
+
+Os Ministros do Interior e da Justiça assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, e publicado em 22 de Julho de 1913. == Manuel de Arriaga= Rodrigo José Rodrigues == Alvaro de Castro. e

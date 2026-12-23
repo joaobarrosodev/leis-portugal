@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19928-1931-530803
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19928-1931-530803
+  content_url: https://files.diariodarepublica.pt/1s/1931/06/14200/12311232.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:18:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d582e3e226471357208d1ddcf82c36c33a15b486578a97bea57ac6cf67e3f3f2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:18:08Z'
+  checked_at: '2026-12-23T14:48:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19928
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/14200/12311232.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/06/14200/12311232.pdf)
+
+“Tendo, pelo decreto n.º 9:743, de 29 de Maio de 1924, sido entregue à Câmara Municipal de Espinho uma faixa do domínio público marítimo para ficar sob a sua jurisdi-' ção, com as condições, além de outras estabelecidas no mesmo decreto, de que a mesma Câmara continuaria a considerar esta faixa como sendo do domínio público e logradouro municipal, só alienando a parte indispensável para alinhamento dos prédios corroídos pelo mar, unicamente a estes, e depois de um plano geral da orla litoral da povoação apresêntado ao Ministério da Marinha e por. êsto aprovado, e de que todas as divergências que viessem a suscitar-se entre a Câmara e as diferentes autoridades seriam resolvidas pelo Govêrno depois de ouvida a Comissão do Domínio Público Marítimo ;
+
+Tendo a delimitação daquela faixa sido alterada pelo decreto n.º 16:214, de 10 de Dezembro de 1928, continuando porém em vigor todos os outros preceitos estabelecidos pelo decreto n.º 9:743, de 29 do Maio de 1924;
+
+Tendo a comissão administrativa da Câmara Municipal de Espinho, com manifesto desrespeito pelos decretos citados, vendido parcelas da dita faixa a vários par. ticulares, e requerido em 10 de Setembro de 1929 para, ao abrigo do decreto n.º 13:663, de 20 de Maio de 1927, vender parte dos terrenos daquela faixa, e tendo vendido êsses terrenos por meio de arrematação realizada | em 24 do Novembro de 1929; mas
+
+Não podendo nunca os terrenos da citada faixa ser vendidos nem considerados como terrenos baldios a que se aplique a doutrina do decreto, n.º 13:663, de 20 de Maio de 1927; que a dita comissão administrativa in

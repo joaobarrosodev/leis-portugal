@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2005-1915-417463
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2005-1915-417463
+  content_url: https://files.diariodarepublica.pt/1s/1915/11/22300/11951195.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:16:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1050b4c8b5e30755a37fb2a2d1297108292a680974463ce9677e8a58cd164adb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:16:16Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2005
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/22300/11951195.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/22300/11951195.pdf)
+
+Sendo indispensável não dificultar a acção do fundo nacional de assistência na distribuição que, «de parte dos seus réditos, faz pelos estabelecimentos de beneficência do país;
+
+Sendo a situação financeira dos referidos estabelecimentos menos desafogada por virtude das condições anormais à que a actual guerra europeia tem dado causa;
+
+Havendo-se cobrado a quantia de 36.560$64, pertencente ao fundo nacional de assistência, e sendo urgente: fazer-se a respectiva entrega;
+
+Tendo ouvido o Conselho de Ministros; e
+
+Usando da autorização concedida ao (rovêrno pela lei n.º 373, de 2 de Setembro de 1915:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º E aberto no Ministério das Finanças, a favor do do Interior, 'uni" crédito especial da quantia de 36.560$04, representativa da receita cobrada pertencente ao fundo naciornal de assistência, ainda não entregue pelo Estado, sendo 19.773$71 respeitante ao ano econômico de 1911-1912, e 16.786$93 ao de 1912-1918.
+
+Art. 2.º À referida quantia de 36.560$04 será inscrita no capítulo 7.º, artigo 30.º, «Despesas de gerências findas», do orçamento do Ministério do Interior para o an econômico corrente.
+
+Art. 3.º Fica revogada toda a legislação em contrário.
+
+O Presidente do Ministério e Ministro da Marinha, o os Ministros das demais Repartições assim o tenham entendido e façam executar. Dado nos: Paços do Govêrno da República, e publicado em 2 de Novembro de 1915.— Bernardino Machado — José de Castro— José Augusto Ferreira da Silva —João Catanho de Meneses — Vitorino Máximo de Carvalho Guimarães — José Mendes Ribeiro Norton de Matos — Manuel Monteiro— Alfredo Rodriques Gaspar — João Lopes da Silva Martins Júnior.

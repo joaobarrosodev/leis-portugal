@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8335-1936-528860
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8335-1936-528860
+  content_url: https://files.diariodarepublica.pt/1s/1936/01/00900/00550056.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:13:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d3ac07a9961cc2d619a4575174fb539553bafc74e481ac6e86eaf523dfb8bbde
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:13:21Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8335
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/00900/00550056.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/00900/00550056.pdf)
+
+Estando alguns militares da armada obrigados, por sentença dos tribunais civis, ao pagamento de pensões alimentares, por desconto nos seus vencimentos ;
+
+Mas verificando-se que em alguns navios 0 pagamento 6 feito directamente às pessoas que às mesmas pensões têm direito, o que ocasiona por parte delas reclamações quando êsses navios prestam comissão de serviço fora do pôrto de Lisboa; ,
+
+Convindo, por isso, regularizar êste assunto de uma maneira simples e uniformemente seguida por todas as estações de marinha, no sentido de centralizar o pagamento aos interessados e de se manter uma fiscalização continua sôbre a liquidação dos descontos correspondentes:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que as sentenças dos tribunais civis relativas a pensões alimentares se executem da seguinte forma : .
+
+1.º As pensões devidas a divorciadas ou pessoas de família de oficiais são prócessadas pela Repartição de Administração Naval e pagas pelo seu conselho administrativo ;
+
+2.º As pensões devidas a divorciadas ou pessoas de família de sargentos e praças do activo são processadas e pagas pelo conselho administrativo do corpo de marinheiros;
+
+3.º As pensões devidas a divorciadas ou pessoas de família dos sargentos e praças reformadas são processa-Tm emma aeee meet ma SS das e pagas pelo conselho administrativo dos serviços auxiliares da marinha; )
+
+4.º Os títulos ou fôlhas relativas aos processamentos anteriores são classificados pela verba orçamental pela qual se abonam os vencimentos em que incidem os descontos para pensão alimentar ;
+
+5.º Os chefes de contabilidade dos navios ou estabelecimentos de marinha escriturarão o desconto na folha respectiva do livro de contas correntes com a rubrica «Pensão judicial» ; .
+
+6.º Os conselhos administrativos ou encarregados de toda a administração comunicarão imediatamente a realização do desconto à Repartição de Administração Naval, se foi efectuado no vencimento de oficiais, ou ao conselho administrativo do corpo de marinheiros, se foi electuado no vencimento de sargentos ou praças do acuvo.
+
+. Ministério da Marinha, 11 de Janeiro de 1986. — O Ministro da Marinha, Aníbal de Mesquita Quimarais.
+
+DDD DIAS SOC

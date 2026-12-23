@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14711-1954-414046
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14711-1954-414046
+  content_url: https://files.diariodarepublica.pt/1s/1954/01/00800/00150015.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:09:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1b9c1a79878d16943d4ab47a4dbce190d43c137cf755e593444c747b78bca0db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:09:25Z'
+  checked_at: '2026-12-23T14:49:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14711
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/01/00800/00150015.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/01/00800/00150015.pdf)
+
+Porque a cobrança do adicional sobre os emolumentos dos conservadores e notários, transitóriamente mantida pelo § 1.º do artigo 133.º da Lei n.º 2 049, como agravamento ao custo normal dos actos de registo e notariado, só se justifica enquanto indispensável, não devendo assim manter-se, mesmo que autorizada por lei, para além da duração imposta pelas necessidades dos serviços; e porque os encargos que a determinavam, actualmente satisfeitos com as receitas normais, permitem antecipar a extinção da cobrança daquele adicional, aliás, presentemente, já limitada, por força da Portaria n.º 14274, de 26 de Fevereiro de 1953, aos serviços notariais e do registo de automóveis: manda o Governo da República Portuguesa, pelo Ministro da Justiça, que, de harmonia com o disposto no § 2.º do artigo 133.º da Lei n.º 2 049, de 6 de Agosto de 1951, cesse, a partir de 1 de Março de 1954, a cobrança doadicional previsto na alínea 4) do artigo 4.º do Decreto-Lei n.º 34092, de 8 de Novembro de 1944, e nos n.º 2.º e 3.º do artigo 4.º do Decreto-Lei n.º 34 466, de 28 de Março de 1945, que, na medida fixada no citado § 2.º do artigo 133.º da Lei n.º 2 049, vem sendo arrecadado pelas conservatórias do registo de automóveis, cartórios e secretarias notariais.
+
+Ministério da Justica, 13 de Janeiro de 1954.-- O Ministro da Justiça, Manuel Gonçalves Cavaleiro de Ferreira.

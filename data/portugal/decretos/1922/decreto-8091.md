@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8091-1922-542666
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8091-1922-542666
+  content_url: https://files.diariodarepublica.pt/1s/1922/04/06800/03890389.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:33:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8d93395710023e2c9dc87f2b5539522d239e743d46f87093c0ebe16d48e45e40
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:33:14Z'
+  checked_at: '2026-12-23T14:46:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8091
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/04/06800/03890389.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/04/06800/03890389.pdf)
+
+Considerando que está nomeada uma comissão de inquérito às pescas, dependendo dela a obtenção dos esclarecimentos -precisos para que se possa, de uma maneira definitiva, harmonizar a logislação da pesca com as necessidades actuais desta indústria;
+
+Considerando que, tendo a sardinha escassendo nas nossas costas, há toda a vantagem -em não intensificar a sua pesca, convindo, pélo contrário, limitá-la;
+
+Considerando que a depressão cambial, não prevista ao tempo da promulgação do decreto n.º 6:518, de 7 de Abril. de 1920, é um caso de fôrça maior;
+
+Tendo em consideração os pareceres das comissões local, departamental e contral de pescarias;
+
+Considerando, por fim, que está dependente do Parlamento uma proposta de lei sobre a pesca da sardinha em que se procura obviar aos males já reconhecidos;
+
+Usando da faculdade que mo confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguosa, sob proposta do Ministro da Marinha: hei por bem decretar o seguinte: |
+
+Artigo 1:º Ão abrigo do artigo 3.º do decreto n.º 6:518, de 7 de Abril de.1920, é prorrogado até o dia 7 de Outubro do corrente ano o regime estabelecido pelo referido decreto n.º 6:518 para a pesca dos cercos, se até osta data o Parlamento se não tiver pronunciado sobre o assunto.
+
+Art. 2.º Este decreto entra imediatamente em vigor e revoga a legislação em contrário.
+
+O Ministro da Marinha assim o tenha entendido e faça executar. Paços do Govêrno da República, 6 de Abril “de 1922.— ANTÓNIO JOSE DE ALMEIDA — Vítor Hugo de Azevedo Coutinho.

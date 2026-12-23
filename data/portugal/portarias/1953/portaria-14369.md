@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14369-1953-528807
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14369-1953-528807
+  content_url: https://files.diariodarepublica.pt/1s/1953/05/09500/07250725.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:12:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 678e5a72b72a7be88dce3300f28b8db28f8b8210cfdf4d8be77324f33d50c598
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:12:58Z'
+  checked_at: '2026-12-23T14:49:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14369
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/05/09500/07250725.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/05/09500/07250725.pdf)
+
+Nos termos do artigo 25.º do Decreto-Lei n.º 38 884, de 28 de Agosto de 1952: manda o Governo da República Portuguesa, pelo Ministro do Interior, e com o acordo do Ministério das Finanças, aprovar 0 seguinte quadro do pessoal para a Escola de Enfermagem Artur Ravara, de Lisboa:
+
+Categorias Vencimento | Gratificação Idireetor. .....cccl... — 1.800$00 1 administrador. +... ........ — 900800 1 médico escolar. . ......... — 700300 3 professores ......cccc.., J — . 1 vogal professor .......... . — 500800 2 monitores-chefes. ......... L' -4 monitores. .....ccccl(. P -4 auxiliares de monitores. ...... 8 -1 chefe de secretaria. . ....... N — 1 escriturário de 1.º classe . . .... s — 2 escriturários de 2.º classe. . .... Lá -2 catalogadores . +... ....... Li) -1 porteiro. .....ccccc. v — eee eee mm
+
+“Notas
+
+1) Metade dos lugares de monitóres-chefes, monitores e seus auxiliares pode ser preenchida com enfermeiros dos' Hospitais Civis de Lisboa, que receberão gratificações de 4004, 3008 e 2008.
+
+2) Os professores eventuais e os de ginástica receberão, respectivamente, 454 e 30% de gratificação por cada bora de serviço.
+
+3) Os serviços de exames são pagos nos ternos fixados na legislação própria das escolas de ensino técnico. '
+
+4) Os encarregados de enfermarias-escolas terão remuneração mensal equivalente à dos auxiliares de monitores, acrescida da gratificação mensal de 20058.
+
+5) O pessoal de limpeza e qualquer outro da mesma categoria será admitido em regime eventual de prestação de serviço, sendo o seu número e remuneração determinados por despacho ministerial.
+
+Ministério do Interior, 8 de Maio de 1953. 0 Subsecretário de Estado da Assistência Social, Alberto Ribeiro Queirós.

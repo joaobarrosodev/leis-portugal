@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (17 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1029-1914-485919
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1029-1914-485919
+  content_url: https://files.diariodarepublica.pt/1s/1914/11/20700/11631179.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:28:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cf04dc2660580ada945a3921e9e7fab51b6ab6eed09b5396a237d8a96fd2cc21
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -94,18 +97,26 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:28:37Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1029
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/20700/11631179.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/20700/11631179.pdf)
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa e sob proposta do Ministro da Marinha: hei por bem aprovar e mandar pôr em execução o Regulamento dos Serviços de Socorros a Náufragos, que faz parte integrante dêste decreto e baixa assinado pelos Ministros do Interior, da Justiça, das Finanças, da Guerra, da Marinha e do Fomento.
+
+Os referidos Ministros assim o tenham entendido c fa-. cam executar. Dado nos Paços do Govêrno da República e publicado em 6 de Novembro de 1914.== Manuel de Arriaga == Bernardino Machado==Fiduardo Augusto de Sousa Monteiro == António dos Santos Lucas == Antunio Júlio da Costa Pereira de Eça = Augusto Fduardo Neuparth==João Muria de Almeida Lima.
+
+Regulamento dos serviços de socorros a náufragos, a que se refore o decreto desta data

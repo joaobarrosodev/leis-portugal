@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6152-1919-348876
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6152-1919-348876
+  content_url: https://files.diariodarepublica.pt/1s/1919/10/20400/21312132.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:57:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a52679c0af04a3fbfc22001b072254a8c44ac754ee9cbe64474962f84f4fd767
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:57:09Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6152
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/10/20400/21312132.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/10/20400/21312132.pdf)
+
+Atendendo ao que me representou o Conselho de Administração do Hospital e Sanatórios Coloniais, criado. pelo decreto com fôrça de lei n.º 5:726, de 10 de Maio de 1919, que, nos termos do n.º 6.º da base 3.º do citado decreto, deseja levantar um empréstimo amortizável em quarenta e cinco anos, por meio de anuidade fixa, que, incluindo capital e juros, não exeeda a verba de 15.000$ a que sú refere o n.º 1.” da base 6.º do mêsmo decreto:
+
+Atendendo a que o mesmo Conselho de Administração destina o produto do citado empréstimo à compra de terreno necessário às novas instalações do Hospital e Sanatório Coloniais, e a despesas com o estudo e construcão dessas instalações;
+
+Usando da faculdade concedida ao Govêrno pelo n.º8.º da base 7.º do citado decreto n.º 5:726:
+
+Hei por bem, sob proposta do Ministro das Colórias, decretar o seguinte: :
+
+Artigo 1.º É autorizado o Conselho de Administração do Hospital e Sanatório Coloniais a levantar na Caixa Geral de Depósitos um empréstimo amortizável em quarenta e cinco anos, por meio de uma anuidade fixa, para pagamento de capital e juro, contanto que essa anuidade não exceda 15.000$.
+
+- Art. 2.º Para o pagamento da annidade a que se refere o artigo 1.º do presente decreto fica, cativa durante quarentr e cinco anos a verba de 15.000á a que se refere o n.º 1.º da base 6.º do decreto n.º 5:726, de 10 de Maio de 1919. - º
+
+Art. 3.º Fica revogada a legislação em contrário. O-Ministro das Colónias assim o tenha entendido e faça publicar. Paços do Govêrno da República, 4 de Outubro de 1919. --João Do Canto E Castro SILVA AN-TUNES — Alfredo Rodrigues Guspar.
+
+EGOGOGOOT TT OO CEDO TT eia

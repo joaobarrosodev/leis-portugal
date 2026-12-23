@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10693-1925-437865
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10693-1925-437865
+  content_url: https://files.diariodarepublica.pt/1s/1925/04/08000/03970397.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:41:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b58686447cd0dd5f96093b0d836fd8fe9d5b1e597a579589d4d65e38b351ab39
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:41:28Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10693
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/04/08000/03970397.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/04/08000/03970397.pdf)
+
+Tornando-se necessário fixar a execução e medificar as disposições consignadas no decreto com fôrça de lei n.º 10:440, de 8 de Janeiro do corrente ano;
+
+Considerando que a nomeação de professores agregados dos liceus, a que o artigo 3.º do mesmo decreto se refere, constitui apenas o reconhecimento de um direito adquirido, tornando-se efectivô somente quandó o número de professores agregados existentes no respectivo quadro fôr inferior ao fixado pelo decreto com fôrça de lei n.º 4:650, de 14 de Julho de 1918; o
+
+Tendo em vista o disposto no n.º 116.º do 'deereto com força de lei n.º 4:050, já referido;
+
+Usando da facnldade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem decretar, sob proposta do Ministro da Instrução Pública, o segainte:
+
+Artigo 1.º O quadro de professores agregados, estabelecido pelo artigo 58.º do decreto com fôrça de lei n.º 4:650, de 14 de Julho de 1918, só ficará definitivamente extinto quando tenham sido providos todos os individaos abrangidos pelas disposições consignadas no decreto com fôrça de lei n.º 10:440, de 8 de Janeiro do corrente ano.
+
+Art. 2.º Os indivíduos que se encontrem ao abrigo dos artigos 2.º e 3.º do decreto n.º 10:440, de 8 de Janeiro de 1925, terão direito à percepção dos seus vencimentos, como professores agregados, quando sejam pro-“vidos nas vagas do quadro respectivo e entrem em serviço.
+
+Art. 3.º Para os efeitos consignados no artigo 1.º, os professores agregados serão colocados nos liceus segundo a ordem “de classificação e nos grupos onde as necessidades do ensino assim o doterminen.
+
+§ único. Em iguatdade de classificação terá preferência na colocação o profestor agregado com mais tempo de serviço no mugistório secundário, e, na falta “de serviço, o de posse mais antigo.
+
+" Art. 4.º As colocações a que se refere o presente decreto sorão feitas de forma. que o número de professores agregados, do sexo fominino, não exceda um quarto do número de vagas a prover.
+
+Art. 5.º As disposições contidas neste decreto são aplicáveis aos indivíduos que por qualquer motivo tenham deixado ou venham a deixar de ser professores agregados, mas sômente depois de decorridos dois anos, pelo menos, da data da publicação do respectivo diploma de exoneração.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 14 de Abril de 1925. — ManukL TEIXEIRA mes — Rodolfo Xavier da Silva.
+
+SOLO SSCO SO cce nessa . .

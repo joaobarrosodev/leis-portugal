@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41396-1957-251578
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41396-1957-251578
+  content_url: https://files.diariodarepublica.pt/1s/1957/11/26800/12171218.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:08:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ab844450fe217f6a9e68152290a2913503b0420b5ce09f17623dcd0d97e3305b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,46 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:08:07Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 41396
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/11/26800/12171218.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/11/26800/12171218.pdf)
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os funcionários civis do Estado devem ter residência permanente na localidade onde exercerem normalmente as funções dos seus cargos ou que for fixada para centro da sua actividade funcional.
+
+Art. 2.º Os Ministros podem autorizar os funcionários a residirem em localidade diversa da indicada no artigo anterior quando a facilidade de comunicações permita rápida deslocação entre a residência e a sede dos serviços e a distância entre os dois locais não seja superior a 30 km. :
+
+§ único. Quando os casos susceptíveis de causar dúvida forem diversamente resolvidos pelos vários serviços, poderá o Conselho de Ministros estabelecer, por despacho, orientação uniforme.
+
+Art. 3.º Exceptuam-se do disposto no artigo anterior os funcionários cujo serviço imponha presença permanente na localidade onde deva ser exercido.
+
+§ único. Cada Ministro determinará, em relação aos serviços na sua dependência e por meio de portaria, quais as funções abrangidas pelo disposto neste artigo.
+
+Art. 4.º A autorização de residência fora da localidade da sede dos serviços não dispensa do cumprimento integral dos deveres profissionais, designadamente o de observância do horário estabelecido e o de assiduidade.
+
+Art. 5.º A autorização conferida nos termos do artigo 2.º pode ser retirada em qualquer altura pelo Ministro competente em relação aos funcionários cujo serviço se verifique estar .a ser prejudicado por virtude do afastamento da residência.
+
+Art. 6.º Os funcionários são obrigados a comunicar aos serviços de que dependam a sua residência permanente, que aí será devidamente registada, bem como a residência acidental, em caso de ausência por motivo de licença ou outro.
+
+§ único. À ausência da localidade de residência ou da sede do serviço, dentro do País, no intervalo das horas de serviço e sem prejuízo para este, não carece de ser autorizada, excepto nos casos a que se refere o artigo 3.º
+
+Art. 7.º As disposições do presente diploma podem ser aplicadas, por portaria ministerial, a determinadas classes de agentes do Estado, não funcionários, sempre que assim o exijam o interesse do público e as conveniências do serviço.
+
+Publique-se e cumpra-se como nele se contém. Paços do Governo da República, 26 de Novembro de 1957. — FraNncISCco HIGINO CRAVEIRO LoPES — António de Oliveira Salazar — Marcello Caetano — Fernando dos Santos Costa — Joaquim Trigo de Negreiros — João de Matos Antunes Varela— António Manuel Pinto Barbosa— Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco.de Paula Leite Pinto — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.
+
+——— oem —> >>

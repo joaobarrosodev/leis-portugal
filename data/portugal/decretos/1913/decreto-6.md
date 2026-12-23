@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6-1913-586661
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6-1913-586661
+  content_url: https://files.diariodarepublica.pt/1s/1913/07/15100/24202420.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:26:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ec88b78361357f5a3b094d956d2145dd9696a001da83c389b595ac92febb6396
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:26:23Z'
+  checked_at: '2026-12-23T14:47:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/15100/24202420.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/15100/24202420.pdf)
+
+Sob proposta do Ministro da Justiça, e nos termos do artigo 104.º do decreto, com fôrça de lei, de 20 de Abril de 1911: hei por bem decretar que à Câmara Municipal do concelho de Moimenta da Beira, no distrito de Viseu, sejam cedidos, a título de arrendamento, os presbitérios das freguesias de Catia, Paçô, Rua e Sarzedo, pertencen-'tes.a0 referido concelho, para estabelecimento de escolas primárias e residência de seus professores, mediante a renda anual de 20, 9, 10 e 9 escudos, respectivamente, que serão entregues pela dita Câmara Municipal à Comissão Central de execnção da citada lei, por intermédio da comissão sua delegada, e ficandô a cargo e por cônta da mesma corporação administrativa - cessionázia, todas as despesas de adaptação, conservação e prémio de seguro dos presbitérios cedidos. .
+
+-Paços do Govêrno da República, em 1 de Julho de 19183. == Manuel de Arriaga== Álvaro de Castro.

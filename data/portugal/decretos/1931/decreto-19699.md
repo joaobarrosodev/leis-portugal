@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19699-1931-526428
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19699-1931-526428
+  content_url: https://files.diariodarepublica.pt/1s/1931/05/10500/07940794.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:09:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5585aca5c8e73b6b4210387dc6e8c99df098e3a4c9e5a7d79bf921e9f051ecfc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:09:14Z'
+  checked_at: '2026-12-23T14:48:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19699
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/05/10500/07940794.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/05/10500/07940794.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de to- das as Repartições: hei por bem decretar, para valor como lei, o seguinte:
+
+Artigo 1.º E o Govêrno autorizado a aderir, em nome das colônias portuguesas ou de alguma ou algumas delas, à Convenção Internacional relativa-à circulação de automóveis c seus anexos, e à Convenção Internacional concernente à circulação por estradas, assinadas em Paris, entre Portugal e outras nações, em 24 de Abril de 1926.
+
+Art. 2.º Fica revógada a legislação em contrário. . Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar 6 correr. Dado nos Paços do Govêrno da Repú-“ blica, em 27 de Março de 1931. — AntóNiIO ÓSCAR DE
+
+Fragoso CArMoNA — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — José de Almeida Hwsébio — António de Oliveira Salazar — Júlio Alberto de Sousa Schiappa de Azevedo — Luts António de Magalhães Correia — Fernando Augusto Branco — João Antunes Guimarâães — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.
+
+CXDICPD RD DDD DDT oe

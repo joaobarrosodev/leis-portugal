@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1694-1919-205436
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1694-1919-205436
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/05300/04150415.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:25:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b029e6c5c823eb1fc4e4e90a9e135f242238a15f01b5db02e3c4fe8c1eb4dbeb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:25:10Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1694
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05300/04150415.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/05300/04150415.pdf)
+
+-Convindo regular à execução do artigo 6.º e seus parágrafos do decreto com fórça de lei n.º 3:856, de 22 de Fevereiro de 1918, do decreto n.º 4:678, de 9 de Julho do mesmo ano, e do artigo 11.º da lei de 20 de Abril de 1911, sôbre a forma de se efectuar a cedência gra- . tuita dos edifícios declarados afectos ao estabelecimento de seminários, e ouvida a Comissão Central de Execução da Lei da Separação:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, observar o seguinte:
+
+1.º Os edifícios serão entregues às entidades a cargo de quem estiver a direcção dos estabelecimentos de ensino teológico, mediante inventário, acompanhado de um auto ou termo de responsabilidade, com intervenção da executiva da câmara municipal da sede do estabelecimento de ensino.
+
+2.º No referido. auto ou termo de responsabilidade consignar-se há a obrigação de a eritidade cessionária prover à guarda do edifício e de satisfazer as despesas da sua conservação e respectivo seguro, sob a inspecção da câmara municipal, em conformidade do artigo 11.º da lei citada. : . º
+
+'B.º Para os efeitos desta portaria e mais disposições legais nela citadas, e em cumprimento do n.º 4.º do artigo 4.º do decreto n.º 5:021, de 29 de Novembro de 1918, são declarados afectos ao estabelecimento “de seminários os edifícios de Braga, Porto, Coimbra, Santa- rêm e Évora, ainda não utilizados em serviço do Estado, e-em que actualmente se exerce 0 ensino teológico.
+
+Paços do Govêrno da República, 12 de Março de 1919. — O Ministro de Justiça e dos Cultos, Francisco Manuel" Couceiro da Costa. o
+
+- MINISTÉRIO DOS MEGÓCIOS ESTRANGEIROS

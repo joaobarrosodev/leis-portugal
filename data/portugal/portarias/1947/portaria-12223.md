@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12223-1947-639551
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12223-1947-639551
+  content_url: https://files.diariodarepublica.pt/1s/1947/12/30200/14021402.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:49:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4577f3642349f5fe27844152c7b953d1be297fd84719dbdb227cb14ced8d0e09
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:49:24Z'
+  checked_at: '2026-12-23T14:49:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12223
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/12/30200/14021402.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/12/30200/14021402.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Comunicações, ao abrigo do n.º 2.º do artigo 31.º do decreto com força de lei n.º 5:786, de 10 de Maio de 1919, e nos termos do artigo 1.º do decreto-lei n.º 28:940, de 25 de Agosto de 1938:
+
+1.º Que sejam criadas e postas em circulação duas sóries de bilhetes-postais simples, denominadas « Conheça a sua poesia» e «Conheça os seus prosadores», com as seguintes características :
+
+a) Cada uma das séries é composta por vinte e seis bilhetes-postais, com as dimensões de 15 centímetros por 10,5;
+
+Eira b) O rosto dos bilhetes-postais é bipartido por uma linha ideal que une os dois lados maiores.
+
+A metade do lado direito tem os dizeres «Correio — Bilhete-Postal — Portugal» e um selo de 930 impresso em negro; o da série «Conheça a sua poesia» representa a figura de Camões e o da série «Conheça Os seus prosadores» a do padre Vieira. O resto é ocupado pelas linhas destinadas ao endereço.
+
+Na parte esquerda, sobre um espaço destinado às indicações do remetente, há um enquadramento, na parte superior do qual se inscreve a denominação da série, contendo: o da primeira série, em cada bilhete-postal, um trecho da obra de um grande poeta português, de entre os vinte e seis que para o efeito foram seleccionados; o da segunda série, um trecho da obra de um grande escritor português, em idênticas condições ;
+
+c) O verso dos bilhetes-postais destina-se inteiramente à correspondência.
+
+2.º Que possam ser vendidas ao público colecções completas de cada uma das séries, ao preço de 8%, dentro de sobrescritos artísticos apropriados.
+
+Ministério das Comunicações, 30 de Dezembro de 1947. — O Ministro das Comunicações, Manuel Gomes de Araújo.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17897-1930-532011
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17897-1930-532011
+  content_url: https://files.diariodarepublica.pt/1s/1930/01/02400/01920192.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:21:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aafc5497bfb894a8b884109f49cf1c6bdde339fbb1b20c0b02cb39cdf3bafc12
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:21:10Z'
+  checked_at: '2026-12-23T14:48:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17897
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/02400/01920192.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/01/02400/01920192.pdf)
+
+Considerando que por decreto de 27 de Maio de 1913 foi cedido, a título de arrendamento, à Câmara Municipal do concelho de Arganil, pura serviços de higiene, o terreno do antigo passal do pároco da freguesia de Arganil e que, pelo decreto n.º 14:605, publicado no Diário do Govêrno n.º 258, 1.º série, de 22 de Novémbro de 1927, foi esta cedência convertida em definitiva mediante o pagamento de 8.000$ até 31 de Janeiro do ano seguinte;
+
+Considerando que, tendo a cessionária recebido aviso para satisfazer: a indemnização fixada, informou de qne o facto de a sua antecessora não ter pago no prazo marcado se podia interpretar como desistência de aquisição do terreno;
+
+Usando da faculdade que me confere o n.º 2.º do, artigo 2.º do decreto n.º 12:740, dé 26 de Novembro da 1926, por fórça do disposto no artigo 1.º do decreto D.º 15:531, de 9 de Abril de 1928, sob proposta do Mi nistro da Justiça e dos Cultos e nós termos do artigo 6.º da lei n.º 420, de 11 de Setembro de 1915:
+
+Hei por bem decretar que sejam declerados nulos e sem efeito o decreto de 27 de Maio de 1913 e o decreto n.º 14:605, publicado no Diário do Govêrno: fi.º 258, 1.º série, de 22 de Novembro de 1927, cedendo, quer a título de arrendamento, quer a título definitivo, à Câmara Municipal do concelho de Arganil, para serviços de higiene, o terreno do antigo passal do pároco da fregaesia de Arganil, que assim regressa à administração da: Comissão Jurisdicional dos Bens Cultuais; em homé do Éstado.
+
+O Ministró da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do GHovárno da República, 25 de Janeiro de 1930.-- Antônio Oscar DE FRAGOSO Carmona — Luis Muria Lopes da Fonseca.

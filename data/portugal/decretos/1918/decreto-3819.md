@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3819-1918-404886
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3819-1918-404886
+  content_url: https://files.diariodarepublica.pt/1s/1918/02/02600/00860086.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:05:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 503bdcf77f5e6ae55c5898a633daa07fc5a84e65a047627da1c5a2551a3df150
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:05:25Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3819
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02600/00860086.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02600/00860086.pdf)
+
+Em nome da Nação o Govêrno da República Portaguesa decreta, e eu promulgo, para valer como lei, o seguinte: ,
+
+Artigo 1.º E aberto no Ministério das Finanças, a favor do mesmo Ministério, um crédito especial da quantia de 12.000$ com aplicação a «Emolumentos do contencioso fiscal e técnico, nos termos da tabela anexa ao decreto n.º 2 de 27 de Setembro de 1894 e portaria de 30 de Setembro de 1911» e destinada a reforçar a verba de 3.000$ deserita no capítulo 15.º, artigo 69.º do orçamento das despesas do dito Ministério para o ano económico de 1917-1918, adicionando-se à verba de 5.200g, descrita .no capítulo 1.º, artigo 14.º, do orçamento das receitas para o mesmo ano económico a quantia de 24.000$, em que é avaliado o aumento na cobrança dos referidos emolumentos.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm. -
+
+Paços do Govêrno da República, 26 de Janeiro de 1918. — Sidónio Pais — António Maria de Azevedo Machado Santos — Alberto de Moura Pinto — Antônio dos Santos Viegas — Antônio Aresta Branco — Francisco Xavier Esteves — João Tamagnini de Sousa Barbosa —José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3928-1918-403519
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3928-1918-403519
+  content_url: https://files.diariodarepublica.pt/1s/1918/03/05100/01970197.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:00:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 81906e8f4faf9c9d855ffbbfbae4888a639254c8736d647f0ce3afb0a730da9c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:00:48Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3928
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/05100/01970197.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/05100/01970197.pdf)
+
+Atendendo u que o decreto n.º 3:813, de 2 do corrente, alterando o sistema de administração dos Hospitais Civis de Lishoa, foi omisso quanto à forma da representação em juízo dêste estabelecimento ; e
+
+Considerando que, por virtude do disposto na lei de 25 de Maio de 1911, o contencioso privativo dos referidos Hospitais se fundiu com o da Provedoria da Assistência, e portanto que, tratando-se dum serviço de in-“terêsse do Estado, e dada a identidade do objectivo que caracteriza as duas instituições, ambas sob a superintendência do Ministério do Interior, nenhuma razão há que se oponha, antes é de conveniência mútua, a que a Repartição do Contencioso da Provedoria da Assistência continue a ter a seu cargo os trabalhos forenses dos referidos Hospitais :
+
+O Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º A representação em juízo dos Hospitais Civis de Lisboa, embora eaiba ao director dos mesmos Hospitais, será exercida por intermédio do pessoal privativo da Repartição do Contencioso da Provedoria da Assistência, subsistindo em pleno vigor o que sôbre a matéria preceitua a lei de 25 de Maio de 1911.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Ministro do Interior o faça publicar. Paços do Govêrno da República, 2? de Março de 1918. — Sidónio Pais — António Maria de Azevedo Machado Santos — Alberto de Moura Pinto — Antônio dos Santos Viegas — António Aresta Branco -— Francisco Nuvier Esteves — João Tumagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães -— José Feliciuno da Costa Júnior.

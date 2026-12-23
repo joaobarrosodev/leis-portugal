@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6563-1920-630858
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6563-1920-630858
+  content_url: https://files.diariodarepublica.pt/1s/1920/04/08400/06150615.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:28:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 581ec68c35e7da61ccd86bf80f39f6bf17302a6b894c38fcdeefad004edcb986
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:28:24Z'
+  checked_at: '2026-12-23T14:47:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6563
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/04/08400/06150615.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/04/08400/06150615.pdf)
+
+Considerando que o regulamento do Instituto Comercial de Lisboa, aprovado pelo decreto n.º 162, de 14 de Fevereiro de 1919, estabelece que o conselho escolar seja constituído pelos professores ordinários do Instituto Comercial, não estando incluídos nele os professores do Instituto Industrial que completam o respectivo quadro” do que podem resultar inconvenientes para a boa mar cha daquele estabelecimento de ensino;
+
+Usando da faculdade que me confere o n.º 8.º do artigo 1.º da lei n.º 891, de 23 de Setembro findo, que alterou a Constituição Política da República Portuguesa : hei por bem decretar o seguinte:
+
+Artigo 1.º Os professores ordinários do Instituto Industrial de Lisboa que, em virtude do disposto no artigo 133.º do decreto n.º 5:162, de 14 de Fevereiro do 1919, regem quaisquer cadeiras no Instituto Comercial de Lisboa passam, por conveniência do ensino, a fazer parte do conselho escolar dêste Instituto.
+
+§ único. Os direitos destes professores serão iguais aos dos professores ordinários do Instituto Comercial de Lisboa, salvo o não poderem tomar parte nas decisões do conselho escolar quando se tratar do provimento definitivo de qualquer cadeira.
+
+Art. 2.º Ficam revogadas todas as disposições em contrário.
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça executar. Paços do Govêrno da República, 22 de Abril de 1920... AntÓsIO Josú DE AL-MEIDA — Anibal Lúcio de Azevedo.

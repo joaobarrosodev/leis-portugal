@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3849-1923-371228
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3849-1923-371228
+  content_url: https://files.diariodarepublica.pt/1s/1923/12/26900/14631464.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:46:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d657b8f6f12c49fab1a75bba43226995b0b46f459c8433a88d94d8446caa158c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:46:30Z'
+  checked_at: '2026-12-23T14:49:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3849
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/12/26900/14631464.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/12/26900/14631464.pdf)
+
+Tendo em atenção que, pelo disposto no artigo 32.º da lei n.º 1:355, de 15 de Setembro de 1922, se determina que os funcionários que estavam equiparados pela totalidade dos vencimentos e melhorias, conforme o decreto n.º 7:088 e diplomas subsequentes, devem continuar equiparados, e considerando que pela aplicação do disposto na portaria n.º 3:838, de 8 do corrente mês, os chefes de repartição e seus equiparados ficaram em desigualdade de vencimentos e melhoria: manda o Govêruo da República Portuguesa, pelo Ministro do Comércio é Comunicações, que as disposições da supracitada portaria que foram aplicadas aos engenheiros civis de 1.º classe do quadro técnico de obras públicas sejam extensivas aos chefes de repartição e seus equiparados do Ministório do Comércio e Comunicações.
+
+Paços do Governo da República, 18 de Dezembro do 1923. — O Ministro do Comércio e Comunicações, Pedro Góis Pita. a
+
+DENDICSLIGOS SS SDSSGCICODIIS CO SSIS SDS

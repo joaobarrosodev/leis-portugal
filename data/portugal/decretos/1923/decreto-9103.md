@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9103-1923-320714
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9103-1923-320714
+  content_url: https://files.diariodarepublica.pt/1s/1923/09/19100/09810981.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:23:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5dbeec05a22792f71b8b0a6a63ba7b706bd2ab40cafa0289ac75d680b036b0d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:23:35Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9103
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/19100/09810981.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/19100/09810981.pdf)
+
+Atendendo ao que representou a Misericórdia de Ovar: Vistas as informações oficiais e o digposto no artigo 488.º do Código Administrativo de 1896:
+
+Hei por bem, sob proposta do Ministro do Trabalho, aprovar o novo quadro e respectivos vencimentos é gra-" tificações anuais do pessoal da secretaria, dos serviços dências da mesma Misericórdia, a saber:
+
+Secretaria, serviços gerais e religiosos o
+
+Ê Designação do cargo Ordenado Gratlficações 1 | Cartorário +... cc... 120400 —-g-1.| Cobrador +... 0... -g- dO por cento sôbre a co- brança (a). 1| Capelão. ... cc... 90800 E 1| Sacristão. .. cc... 20800 —S-1 | Contínuo-servente . . . ..- 48500 -g-
+
+- Hospital geral
+
+1 | Directorclínico . . .... —$- 3008C0 2 | Directores de enfermaria. . -g— (0) 250800 2 | Clínicos adjuntos (0) .'. .. =3- -g-1 | Enfermeiro... ...-. 120500 —8-1 | Enfermeira... . cc... 114400 -g-1 | Ajudante de enfermeiro 102300 -S-1 | Ajudante de enfermeira 96300
+
+1| Parteira . cc... -3- 100400 1 | Criado servente . +. . ... 48800 = 1 | Criada servente . . .... 36400 --1 | Cozinheiro .. cc... 54500 == 1 | Ajudante do cozinheiro. . - 86500 -8-
+
+Creche Asilo-Escola

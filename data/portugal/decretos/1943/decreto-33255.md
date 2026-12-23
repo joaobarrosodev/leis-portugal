@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33255-1943-253785
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33255-1943-253785
+  content_url: https://files.diariodarepublica.pt/1s/1943/11/25400/08020802.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:03:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c33b2956febee6004bde49f8c90bb92df9127a51d38cceeaf374057c6b66636b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:03:37Z'
+  checked_at: '2026-12-23T14:48:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33255
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/11/25400/08020802.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/11/25400/08020802.pdf)
+
+Tendo o Ministro das Colónias julgado necessário e urgente deiegar no governador da colónia de Macau a competência, que lhe é conferida pelo artigo 23.º do deereto-lei n.º 27:552, de 5 de Março de 1937,.para criar na colónia a Comissão Reguladora de Importação, a que se-refere a alínea q) do artigo 24.º do mesmo diploma;
+
+Considerando que a mencionada Comissão foi efectivamente criada e compreende entre as suas atribuições as do fundo de maneio a que se referem os decretos n.º 31:083 e 31:517, de 30 de Dezembro de 1940 e 22 de Setembro de 1941, e o artigo 4.º do decreto n.º 31:857, de 16 de Janeiro de 1942; '
+
+“E atendendo ao que foi exposto e solicitado pelo governador da colónia de Macau;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial e por motivo de urgência;
+
+Usando da faculdade conferida pelo n.º 4.º do 8 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do § 2.º da mesma disposição, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º São revogados os decretos n.º 31:083 e 31:517, de 30 de Dezembro de 1940 e 22 de Setembro de 4
+
+1941, e o artigo 4.º do decreto n.º 81:857, de 16 de Janeiro de 1942,
+
+Art. 2.º Passa a constituir encargo da Comissão Reguladora de Importação tudo o que diz respeito ao abastecimento da colónia.
+
+Art. 3.º O governador da colónia de Macau é antorizado a mandar adiantar à Comissão Reguladora de Importação, por operações de tesouraria, até à importância de $ 3:000.000,00, mediante garantia de mercadorias e géneros armazenados ou valores em cofre de importância não inferior à adiantada.
+
+Art. 4.º O governador da colónia de Macau regulará em portaria a execução do presente decreto e a forma de liquidação do organismo a que se referem os decretos revogados pelo artigo 1.º
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colóma de Macau.
+
+Paços do Govêrno da República, 22 de Novembro de 1948. — António Óscar DE Fragoso CarMoNA — António de Oliveira Salazar —- Francisco José Vieira Machado.

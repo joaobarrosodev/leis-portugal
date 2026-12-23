@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38425-1951-584072
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38425-1951-584072
+  content_url: https://files.diariodarepublica.pt/1s/1951/09/18700/08030804.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:22:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bc3e1b4b713792e0a1c7b0cc5625247ec1fb4cc994b16d194fac2b32d87ad0fe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -86,18 +89,56 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:22:39Z'
+  checked_at: '2026-12-23T14:47:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38425
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/09/18700/08030804.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/09/18700/08030804.pdf)
+
+Tornándo-se necessário e urgente acudir com providências adequadas às exigências crescentes do aumento de frequência nas escolas oficiais de diferentes ramos do | ensino nas províncias de Cabo Verde, Angola e Moçambique, e atendendo ao que representaram os respectivos gOVernos;
+
+Usando da faculdade conferida pelo artigo 150.º, n.º 3.º, da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º São aumentados os seguintes lugares de professores nos liceus do ultramar :
+
+Cabo Verde — Liceu Gil Eanes: um do. 5.º grupo. Angola: i
+
+Liceu Salvador Correia: um de cada um dos grupos 2.º, 3.º, 6.º e 7.º e uma professora de Educação Física;
+
+Liceu Diogo Cão: um de cada um dos grupos
+
+2.º, 3.º, 6.º e 7.º.
+
+Moçambique — Liceu Salazar: uma professora de
+
+Educação Física.
+
+& único. No Liceu de Cabo Verde fica atribuído ao 4.º grupo o lugar existente, do 4.º ou 5.º, mantendo-se para o 4.º grupo o contrato do actual professor.
+
+Art. 2.º É aumentado .em doze unidades o quadro de professores do ensino primário oficial da província de Moçambique. |
+
+Art. 3.º O governador-geral de Moçambique poderá contratar professores além do quadro para prestarem serviço eventual na Escola Técnica Sá da Bandeira, em condições análogas às que constam do n.º 1 do artizo 87.º do Estatuto do Ensino Liceal, conforme a redacção que lhe foi dada pela Portaria n.º 12:238, de 9 de Janeiro de 1948, e remunerando-os com 70 por cento do vencimento dos professores do quadro.
+
+Art. 4.º São autorizados os Governos das províncias de Cabo Verde, Angola e Moçambique a abrir os créditos especiais necessários para ocorrer aos encargos da execução deste diploma no presente ano económico.
+
+Publique-se e: cumpra-se como nele se contém.
+
+Paços do Governo da República, 12 de Setembro de 1951.— Fraxcisco Hrerxo CravEIRO LoOPES— António de Oliveira Salazar — Manuel Maria Sarmento Rodriques.
+
+1
+
+Para ser publicado no Boletim Oficial de Cabo
+
+Verde, Angola e Mocambique.— M. M. Sarmento Rodrigues.

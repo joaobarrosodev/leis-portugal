@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15029-1928-651501
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15029-1928-651501
+  content_url: https://files.diariodarepublica.pt/1s/1928/02/03700/03210323.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:50:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 54c4e9a8c612242987ab32ec529d3f4c386079be7d1dca8e59dd6a9295cfc97f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:50:40Z'
+  checked_at: '2026-12-23T14:47:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15029
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/03700/03210323.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/03700/03210323.pdf)
+
+Por diversos decretos'tem o Govêrno melhorado e aperfeiçoado alguns serviços do Ministório dos Negócios Estrangeiros. O presente decreto tem igual fim, corrigindo defeitos e desigualdades, tornando mais equitativas algumas dotações e obviando a omissões. Melhorando alguns serviços e dotações realiza, ainda assim, uma redução de despesa na importância de 138.979$78. E como pela actualização do emolumento da cédula ou certificado da inscrição consular nos governos civis há um aumento de rendimentos é êle aproveitado para que o Estado possa reaver metade da receita que, nos ter-' mos do artigo 5.º do decreto com fôrça de lei n.º 5:706, de 10 de Maio de 1919, estava consignada na sua totalidade ao cofre geral de emolumentos do Ministério dos Negócios Estrangeiros.
+
+Somando êste acréscimo na receita do Estado, orçado no mínimo de 200.000$ por ano, com a importância da redução de despesas acima mencionada, verifica-se que . ôste decreto produzirá ao Estado um benefício mínimo de 338.979$76 anuais.
+
+Por estas razides:
+
+Usando da faculdade que me confere o n.º 2.º do ar-ERA 2.º do decreto n.º 12:740, de 26 de Novembro de
+
+Sob proposta dos Ministros de todas as Repartições: Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É elevado à 1.º classe o consulado de Portugal em Tânger.
+
+§ único. O quadro a que se refere o artigo 6.º do decreto n.º 13:125, do 3 de Fevereiro de 19927, fica modificado pela seguinte forma: 17 cônsules de 1.º classe, 19 de 2.º classe, e 17 de 3.º classe.
+
+e Art. 2.º As verbas fixadas na tabela anexa ao decreto n.º 13:125 para material e expediente dos consulados são modificadas pela seguinte forma para os postos adiante indicados :
+
+Antuérpia. +... cc 3.500$00
+
+Bóston . . ... cc. 4.500$00
+
+Cantão. +... eo. 1.800$00
+
+Hamburgo .. . . 4.000$00

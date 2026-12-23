@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6438-1920-629594
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6438-1920-629594
+  content_url: https://files.diariodarepublica.pt/1s/1920/03/04600/03250325.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:25:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0f1608aabb92d5bf68ae589e6f4f4779436eaba3d3d639b708644a3591e72c88
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:25:53Z'
+  checked_at: '2026-12-23T14:47:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6438
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/03/04600/03250325.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/03/04600/03250325.pdf)
+
+Tendo sido anulada por sentença do respectivo anditor administrativo a eleição de procuradores à Junta Geral do distrito de Portalegre e de vereadores da Câmara Municipal do concelho de Alter do Chão, que se realizou nos dias 16 e 17 de Novembro de 1919 em segunda convocação, feita pelo decreto n.º 6:148, de 8 de Outubro do referido ano: hei por bem, usando da faculdade ue me confere o n.º 3.º do artigo 1.º da lei n.º 891, de 32 de Setembro do referido ano, que alterou a Constituição Política da República Portuguesa, fixar o dia 29 de Março corrente para a realização da mencionada eleição.
+
+O Presidente do Ministério e Ministro do Interior assim o tenha entendido e faça. executar. Paços do Govêrno da República, 3 de Março de 1920, — AxrTónNIO José DE ALuEIDA — Domingos Leite Pereira.

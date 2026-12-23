@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2589-1921-362539
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2589-1921-362539
+  content_url: https://files.diariodarepublica.pt/1s/1921/01/01900/00530053.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:36:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 12c9848ebcd257d24957941838fa6dca190622b22bce9cdd33303017227fb97d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:36:33Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2589
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/01900/00530053.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/01900/00530053.pdf)
+
+Reconhecendo-se a conveniência de tornar administrati- vamente autónomos os grupos de metralhadoras não. só porque não estão todos aquartelados em sedes de regimentos de infantaria, mas porque sendo agrupamentos importantes, comandados por oficiais superiores devem ter uma administração própria que lhes permita a melhor utilização dos seas fundos: manda o Govêrno da República Portuguesa, pelo Ministro da Guerra, que se ” ecampra o seguinte:
+
+1.º Fica sém efeito a nota final do quadro n.º 28 da organização do exéreito de 25 de Maio de 1911.
+
+2.º Que os grupos de metralhadoras tenham administração independente, confiada a um conselho administrativo que, em cada um dos grupos, terá a composição indicada na alinea b) do artigo 2.º do regulamento aprovado por decreto de 19 de Agosto de 1911, publicado na Ordem do Exército n.º 18, 1.º série, do mesmo ano e no decreto n.º 5:401, inserto na Ordem do Exército n.º 12, 1.º sério, de 1919. .
+
+Paços do Govêrno da República, 27 de Janeiro de 1921.—0 Ministro da Guerra, Álvaro Xuvier de Custro. DDD DDD Di EK OO 1 2

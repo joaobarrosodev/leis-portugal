@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14340-1927-677252
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14340-1927-677252
+  content_url: https://files.diariodarepublica.pt/1s/1927/09/21500/19111911.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:18:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d2f79133bb33e5a18be0839789309b53d0fd2c5d8de81f369a4fea5bd2a64046
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:18:06Z'
+  checked_at: '2026-12-23T14:47:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14340
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/21500/19111911.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/21500/19111911.pdf)
+
+Sendo necessário habilitar os conselhos administrativos das regiões militares o do Govêrno Militar de Lisboa com os fundos necessários, para por sua vez habilitarem os conselhos administrativos das unidades para pagamento de despesas derivadas da manutenção da ordem pública:
+
+Em nomo da Nação, o Govêrno da República Portuguesa decrota, para valer como lei, o seguinte:
+
+Artigo 1.º ES aberto no Ministério das Finanças a favor do Ministério da Guerra um crédito especial da quantia de 600.000$ destinado a despesas resultantes da manutenção da ordem pública.
+
+Art. 2.º À importância do que trata o artigo anterior será inscrita no orçamento da dospesa extraordinária do segundo daqueles Ministérios para o ano económico do 1927-1928, onde constituirá capítulo 24.º, sob a epigrafe «Manutenção da ordem pública».
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento é exccução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir o guardar tam inteiramente como nêlo so contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nus Paços do Govêrno da República, cm 13 de Setembro do 1927. — AntTóxiO Óscar DE Fragoso Carmona — José Vicente de Freitis — Manuel Rodrigues Júnior — João José Sinel de Curdes — Abilio Augusto Valdes de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodrigues — Artur Ivens Ferruz — João Belo— José Alfredo Mendes de Mugalhães — Felisberto Alves Pedrosa.

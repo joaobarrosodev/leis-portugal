@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3719-1918-240420
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3719-1918-240420
+  content_url: https://files.diariodarepublica.pt/1s/1918/01/00100/00020002.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:48:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 410f1fce3ebe6237e8c7031a63df6375123a14f1c72a4d6efd7ca9a47841d938
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:48:39Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3719
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/00100/00020002.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/00100/00020002.pdf)
+
+Pelo artigo 2.º da lei n.º 750, de 28 de Julho de 1917, foi concedido aos serventuários do Ministério das Colónias, que tenham vencimentos inferiores a 4208, a melhoria de situação por diuturnidade de serviço, na razão de 608, ao fim de quinzo anos, e de 1208 depois de completarem vinte anos, melhoria esta que, nos termos-do artigo 8.º da lei de 29 dá Abril de 1913, deverá ser paga aos interessados no corrente ano económico pelas sobras' que haja nos artigos a que pertençam os respectivos vencimentos e, quando insolúvel por êste meio, será satisfeita no ano seguinte pela verba que para tal fim e para outros análogos imprevistos é anualmente descrita no orçamento sob a denominação de «Despesas de anos económicos findos». . :
+
+Verifica-se, porêm, desde já que no artigo 19.º do ca-.pitulo 2.º da despesa ordinária do orçamento do referido Ministério, por onde os aludidos serventuários percebem os seus vencimentos, não haverá sobras e que o cumprimento das formalidades prescritas no citado artigo 8.º da lei de 29 de Abril de 1913 obriga os interessados a aguardarem durante longos meses a aprovação do orçamento' do Ministério das Colónias para 1918-1919, onde deverá inscrever-se verba destinada a satisfazer 0 encargo de que se trata.
+
+Para obstar a tal inconveniente e em vista da carestia da vida não permitir a estes modestos funcionários aguardar por mais tempo o pagamento da melhoria de vencimentos que lhe foi concedida; considerando que no artigo 5.º do actual orçamento deste Ministério existem presentemente sobras provenientes de vacaturas que se têm dado, que atingem a importância precisa, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte! .
+
+Artigo 1.º É transferida do artigo 5.º, capítulo 2.º, do orçamento do Ministério das Colónias, para 1917-1918, a quantia de 1.225$, para o artigo 19.º do mesmo capítulo, onde será inscrita sob a rubrica de «Diuturnidade de serviço aos serventuários, por, lei n.º 750, de 28 de Julho de 1917».
+
+Art. 2.º Fica revogada a legislação em contrário. | Determina-se portanto que todas as autoridades, a quem o. conhecimento o execução do: presente decreto com força de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar 6 correr. Paços do Govêrno da República, 27 de Dezembro de 1917.— Sidónio Bernardino Cardoso da Silva Pais — António Maria de Azevedo Machado Santos — Alberto de Moura Pinto -— Antônio Aresta Branco — Frantisco Xavier Esteves — João amagnim de Sousa Barbosa — José Alfredo Mendes de Magalhães — José-Feliciano da Costa Júnior. :

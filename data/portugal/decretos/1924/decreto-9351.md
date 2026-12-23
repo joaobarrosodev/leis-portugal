@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9351-1924-236360
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9351-1924-236360
+  content_url: https://files.diariodarepublica.pt/1s/1924/01/00400/00150015.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 265499dc08b2c816bd49700d6410d69203c729b88e2665b0815a563701cdfff3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:28Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9351
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/00400/00150015.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/00400/00150015.pdf)
+
+Sendo bastante reduzido o número de depósitos até agora efectuados no Armazêm Geral Industrial de Évora, eriado pelo decreto n,º 808, de 28 de Agosto de 1914, é destinado a warrantagem. de cortiças;
+
+E existindo na mesma cidade um Armazém Geral Agrícola onde, sem prejuízo dos indastriais, podem ser depositados e warrantados todos os produtos da indistria corticeira; .. o
+
+Usando da autorização que me é conferida pelo n.º 8.º do artigo 47.º da Constituição Política da República Portuguesa, e artigo 1.º-da lei n.º 1:344, de 26 de Agosto de 1922; é Do o
+
+Sob proposta do Ministro do Comércio e Comunica-Hei por bem decretar o seguinte:
+
+n Artigo 1.º E extinto o Armazém Geral Industrial de úvora.
+
+Art. 2.º São transferidos para o Armazém Geral Agrícola de «vora os depósitos de mercadorias que existiam no Armazém Geral Industrial da mesma cidade.
+
+Art. 3.º O pessoal do quadro do Armazém Geral Industrial de Évora será distribuído pelos outros Armazéns Gerais Industriais, conforme as necessidades do serviço. .
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do CGovêrno da República, 7, de Janeiro de 1924. ManvEL TerxEIRA Go-MES — Alvaro Xavier de Castro — Alfredo Ernesto de Sá Cardoso— José Domingues dos Santos — António Ger. mano Ribeiro de Carvalho — Fernando Augusto Pereira da Silva — Domingos Leite Pereira — António Joaquim Ferreira da Fonseca— Mariano Martins — Antônio Sérgro de Sousa — Júlio Ernesto de Lima Duque — Mário de. Azevedo Gomes.

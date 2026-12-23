@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15695-1928-587375
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15695-1928-587375
+  content_url: https://files.diariodarepublica.pt/1s/1928/07/15700/14691469.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:28:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2638e353ac9c7671a154a5a51cf62e8244ae3cde09e244628e6c148a72e7d289
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:28:08Z'
+  checked_at: '2026-12-23T14:48:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15695
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/15700/14691469.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/15700/14691469.pdf)
+
+- Considerando que urge satisfazer à Caixa Geral de Depósitos a quantia de 35:500.000$, importância dos juros a liquidar, proveniente da conta corrente da mesma Caixa com o Tesouro no ano econômico do 1926-1927;
+
+Considerando quo a respectiva veiba orçamental não comporta a totalidade de tal encargo;
+
+Considerando que portanto se torna necessário reforcar a competente verba com a quantia suficiente para o Completo pagamento daquela importância ; .
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, do 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros do todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: |
+
+Artigo 1.º É aberto no Ministério das Finanças, e a seu favor, um erédito especial da quantia de 6:000.000$ “destinado a reforçar a verba de 101:000.000$, inscrita sob a rubrica «Dívida flatuanto — Encargos de juros da dívida flutuante», no capítulo 1.º, artigo 12.º, do orcamento dêste Ministério decretado para o ano econômico de 1926-1927.
+
+Art. 2.º A respectiva despesa considera-so devidamente liquidada em tempo oportuno, podendo a 2.2 Repartição da Dirceção Geral da Contabilidade Pública proceder à sua autorização de pagamento,
+
+Art. 3.º Êisto decreto entra imediatamente em vigor e rovoga a legislação om contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e exccução do presente decreto com fórça do lei pertencor o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+"Os Ministros de todas as Repartições o façam imptimir, publicar e correr. Dado nos Paços do Govêrno da República, em 11 de Julho de 1928. — António Oscar DE FRAGOSO CARMONA — José Vicente de Freitas — José da Silva Monteiro — Antônio de Oliveira Salazar — Júlio Ernesto de Morais Sarmento — Anibal de Mesquita Qui-mardes — António Maria de Bettencourt Rodrigues — José Dias de Araújo Correia — José Bacelar Bebrano — Duarte Pacheco — Joaguim Mendes do-Amaral. ..

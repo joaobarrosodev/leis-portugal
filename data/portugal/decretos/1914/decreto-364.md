@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/364-1914-663724
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/364-1914-663724
+  content_url: https://files.diariodarepublica.pt/1s/1914/03/03700/01520152.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:05:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b8bbe05730729049940ed66321f1e790744fe0d774452cf5168187c4f5d13e6d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:05:52Z'
+  checked_at: '2026-12-23T14:47:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 364
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/03/03700/01520152.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/03/03700/01520152.pdf)
+
+- Convindo aclarar o decreto de 1 de Julho de 1913, relativo à protecção das obras literárias e artísticas, em “harmonia com os artigos 594.º, 595.º e seus parágrafos, e 596.º do Código Civil;
+
+Tendo em atenção que Portugal, pela sua adesão à União Internacional para a protecção da propriedade literária e artística, por decreto, com fôrça de lei, de 18 de Março de 1911, deve tornar efectivo o cumprimento | dos artigos 4.º e 11.º da Convenção de Berlim, de 13 de Novembro de 1908;
+
+Outrossim, tendo em atenção o acôrdo luso-brasileiro, ratificado pelo decreto de 28 de Setembro de 1889, e o acôrdo com a Itália, por troca de notas, de 12 de Maio de 1906;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa ;
+
+Hei por bem decretar, sob proposta dos Ministros dos Estrangeiros, do Interior e da Instrução Pública;
+
+Artigo 1.º Todas as autoridades administrativas a quem incumbe pôr o visto nos cartazes de qualquer espectáculo ou audição em que se pague a entrada e se representem ou ouçam peças originais ou extraídas e adaptadas de obras originais de autores naturais de países que, por lei ou tratado, gozam no nosso pais de tratamento nacional, devem negar o' seu visto e não permitir a respectiva representação ou audição sem que os empresários, directores ou quaisquer outros responsáveis pelas companhias ou grupos artísticos que promovam ou executem a exibição ou audição dessas peças, apresentem autorização por escrito dos autores, colectividades ou indivíduos seus representantes, herdeiros ou cessionários.
+
+Art. 2.º As referidas autoridades quando concederem o visto ao cartaz duma peça averbarão êsse visto no verso da autorizacio mencionada tantas vezes quantas “forem as exibições ou audições da obra, mencionando a localidade e a data de cada uma.
+
+Art. 3.º O regulamento sôbre a propriedade literária - e artística será objecto de decret» especial.
+
+Os Ministros dos Estrangeiros, do Interior e da Instrução Pública assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, e publicado em 11 de Março de 1914. = Manuel de Arriaga=" Bernardino Machado ==.José de Matos Sobral Cid.
+
+nana NVIDIA a a 0º 2 AD

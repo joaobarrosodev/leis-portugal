@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10533-1925-436822
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10533-1925-436822
+  content_url: https://files.diariodarepublica.pt/1s/1925/02/03300/01590159.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:38:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 68fbd73b847f2e0ae9709d5bb4d9081168f197fa6f1228cd786e9ca6570a3324
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:38:46Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10533
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/02/03300/01590159.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/02/03300/01590159.pdf)
+
+. Tendo em consideração o que me representou o Sindicato dos Profissionais da Imprensa, acêrea da necessidade de os seus associados andarem munidos de meios. de defesa no exercício da sua árdua missão;
+
+Atendendo a que, do facto, a profissão do jornalista o obriga a percorrer por vezes e a horas incertas locais. onde a sua segurança individual pode perigar ;
+
+Considerando que a concessão graciosa de licença para uso o porto de arma do detosa excepcionalmente se justifica:
+
+Manda o Govêrno da República Portuguesa, pelo Presidente do Ministério e Ministro do Interior, que aos sócios do Sindicato dos Profissionais da Imprensa de Lisboa seja concedida licença gratuita para nso e porte de armas para defesa, do calibre e dimensões estabelecidos no artigo 8.º do decreto n.º 10:524, sob as condições seguintes:
+
+a) À licença, cujo modêlo será apresentado pelo Sindicato e aprovado pola Secção dos Serviços de Segurança Pública do Ministério do Interior, será incluída e fará parte da carteira de identidade, criada pelo decreto n.º 10:041, de 22 de Dezembro de 1924;
+
+db) À licença será assinada pelo presidente o secretário geral do Sindicato, conterá o nome do sócio e as caracteristicas da arma, nos termos do artigo 3.º do decreto n.º 10:524, e será, nestas condições, submetida ao visto do chefe da Secção dos Serviços de Segurança Pública do Ministério do Interior, sem o qual não terá validade;
+
+c) Cumpridas as formalidades acima prescritas, deverá a licença ser assigada pelo portador e registada na Repartição da Polícia Administrativa;
+
+d) A licença, válida em todo o país, poderá, por motivos justificados, ser cassada, a requisição do presidente do Sindicato e sob proposta fundamentada do governador civil de qualquer distrito, dirigida à Secção dos Serviços de Segurança Pública ;
+
+e) O presidente e o secretário geral do Sindicato dos Profissionais da Imprensa serão, como abonadores, os responsáveis pela idoneidade dos portadores das licenças ;
+
+f) O presidente do Sindicato será obrigado a remeter ao governador civil de Lisboa, para os efeitos do 8 2.º do artigo 6.º do citado decreto n.º 10:524, uma relação nominal dos sócios a quem fôr concedida a licença especial de que trata esta portaria.
+
+Paços do Grovêrno da República, 12 de Fevereiro de 1925. — O Presidente do Ministério e Ministro do Interior, José Domingues dos Santos.

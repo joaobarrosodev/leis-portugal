@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37794-1950-658463
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37794-1950-658463
+  content_url: https://files.diariodarepublica.pt/1s/1950/03/06200/02010202.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:03:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 708929b55e1b528f542b5e6246ffb1681f163f7d5d11c1547dc8bc52561286e5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,82 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:03:12Z'
+  checked_at: '2026-12-23T14:48:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37794
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/03/06200/02010202.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/03/06200/02010202.pdf)
+
+Visto o n.º 6.º do artigo 4.º e o § único do artigo 3.º da Reforma Aduaneira, aprovada pelo Decreto-Lei n.º 31:665, de 22 de Novembro de 1941;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte :
+
+Artigo 1.º E alterado como segue o texto é respeetivas taxas do artigo 699 da pauta de importação :
+
+Máquinas de costura para usos industriais:
+
+Pauta máxima, quilograma 816.
+
+Pauta minima, quilograma 808.
+
+Art. 2.º São introduzidos no texto da pauta de importação os seguintes artigos :
+
+Artigo 698-A — Máquinas de costura para uso doméstico :
+
+Pauta máxima, uma 267.
+
+Pauta minima, uma 134.
+
+“Artigo 707-A — Peças separadas de máquinas de costura:
+
+' Bases dos braços, bobinadores, bobinas de lançadeiras, calcadores. cápsulas de lançadeiras, carcaças dos braços, lançadeiras, libertadores do volante, montantes, pedais, quadros, varas da agulha e volantes:
+
+Pauta máxima, quilograma 1850.
+
+Pauta mínima, quilograma 875.
+
+Art. 3.º São suprimidas no índice remissivo da pauta de importação as seguintes rubricas e respectivas remissões :
+
+Máquinas de costura para tecidos e cabedal, accionadas ou não pela corrente eléctrica, incluindo as tampas — artigo 699. Lançadeiras. V. Peças separadas de maquinismos, não especificadas.
+
+Art. 4.º São introduzidas no índice remissivo da pauta de importação as seguintes rubricas e respectivas remissões :
+
+Lançadeiras de máquinas de costura — artigo TO7-A.
+
+Lançadeiras não especificadas. V. Peças separadas de maquinismos, não especificadas.
+
+Máquinas de costura accionadas ou não pela corrente eléctrica, incluindo as tampas:
+
+Para uso doméstico — 698-A.
+
+Para usos industriais — 699,
+
+Peças separadas de máquinas de costura:
+
+Bases dos braços, bobinadores, bobinas de lançadeiras,” calcadores, cápsulas de lançadeiras, carcaças dos braços, lançadeiras, libertadores do volante, montantes, pedais, quadros, varas da agulha e volantes — T07-A. Art. 5.º É introduzido na pauta de exportação o seguinte artigo:
+
+Artigo 100-B — Máquinas de costura:
+
+* Ad valorem 0,5 por cento.
+
+Art. 6.º É alterada para o artigo 100-B a remissão da rubrica «Máquinas de costura» do índice da pauta de exportação.
+
+Art. 7.º A sinopse do índice remissivo da pauta de importação deverá ser alterada de harmonia com o estabelecido no presente decreto.
+
+Art. 8.º As mercadorias importadas ao abrigo dos artigos 698-A e TOT-A ficam sujeitas a despacho por declaração obrigatória.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 27 de Março de: 1950. — Axmróxio Oscar DE Fragoso CARMONA — Antór nio de Oliveira Salazar — João Pinto da Costa Leite.

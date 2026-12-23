@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8557-1923-240070
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8557-1923-240070
+  content_url: https://files.diariodarepublica.pt/1s/1923/01/00100/00010001.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:47:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d82bb88fb25567e33ed5165a0cb718cb528ea03afbe07f85b4fd34b63f75555d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:47:59Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8557
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/00100/00010001.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/00100/00010001.pdf)
+
+Considerando que o artigo 416.º do regulamento ge-Caixa de Socorros, aprovado pelo decreto n.º 174, de 20 de Outubro do 1913, indica a forma como deve ser conatituída a Comissão Administrativa dá mesma Caixa;
+
+Considerando, porém, que posteriormente, é ela tabela n.º 1 da lei n.º.1:043, foiinstituído o cargo de chefe dos serviços da citada Caixa; .
+
+Considerando ainda que, conforme informou o direetor geral da Imprensa Nacional de Lisboa, é de toda a conveniência que o aludido chefe assista às sessões da Comissão Administrativa da Caixa de Socorros, a fim de prestar os esclarecimentos necessários a bem dos serviços que lhe estão confiados e colaborár na resolução de todos os interêsses da referida, instituição:
+
+Hei por bem, sob proposta do Ministro do Interior, decretar que o chefe dos serviços da Caixa de Socorrôs da Imprensa Nacional .faça parte da referida Comissão Administrativa, com os mesmos direitos e deveres que a todos os outros vogais cabem pelo decreto n.º li4, de 20 de Outubrô de 1913.
+
+O Presidente do Ministério e Ministro do Interior assim o tenha entendido e faça executar. Paços do Govôrno da República, 2 de Janeiro de 1923. — ANTÓNIO José DE ALMEIDA — Antônio Maria da Silva.

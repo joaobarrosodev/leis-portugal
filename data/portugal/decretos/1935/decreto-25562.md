@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25562-1935-582265
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25562-1935-582265
+  content_url: https://files.diariodarepublica.pt/1s/1935/06/14800/09340934.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:21:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8849edc8cff8e4d3b663bf325c5fc167490951653337d42b4e28dcf14f07a19d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:21:28Z'
+  checked_at: '2026-12-23T14:48:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25562
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/14800/09340934.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/14800/09340934.pdf)
+
+Com fundamento nas disposições do artigo 3.º do deereto n.º 24:914, de 10 de Janeiro de 1935, mediante proposta aprovada pelo Ministro das Finanças;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É autorizado o pagamento pela dotação destinada a despesas de anos económicos findos, capítulo 8.º, artigo 87.º, do orçamento do Ministério da Instrução Páblica para o ano económico de 1934-1935, da quantia de 33.402$09 a mais despendida pelo Museu Nacional de Arte Antiga com os encargos das exposições de arte francesa.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Goxvôrno da República, 29 de Junho de 1985. Anróxio Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Hen ique Linhares de Lima— Manuel Rodrigues Júnior — Abilio Augusto Valdez de Passos e Sousa — Anibal de Mesquita Quimaráis — Armindo Rodrigues Monteiro — Duarte Pacheco — José Silvestre Ferreira Bossa — Eusébio Tumagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

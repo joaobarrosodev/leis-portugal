@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1196-1918-240395
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1196-1918-240395
+  content_url: https://files.diariodarepublica.pt/1s/1918/01/00300/00070007.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:51:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b3b93d413ecd87f1f8e272ba12a6ce0d285e4da1b4228260e579eee0a657ab33
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:51:20Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1196
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/00300/00070007.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/00300/00070007.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, que, sendo presumível a existência de carvão na formação carbónica, seja declarada, em virtude do artigo 5.º da lei n.º 677, de 13 de Abril de 1917, cativa para pesquisas de carvão na referida formação a área, limitada pelas rectas que unem a estação de caminho de ferro de Espinho com a pirâmide geodésica do Bussaco, esta com a pirâmide geodésica do Bodeal ; esta com a pirâmide geodésica de Vendas Novas; esta com a pirâmide geodésica de Carrascais; esta com a pirâmide geodésica de Atalaia e sua continuação até o Atlântico ; e, por último, pela parte da nossa costa compreendida entre os pontos da mesma costa, interceptados pelos prolongamentos, até lá, das linhas rectas acima referidas: Carrascais, Atalaia, Bussaco e Espinho, ressalvando os direitos de concessão e manifestos feitos anteriormente a esta portaria e outros que venham a fazer-se em virtude de trabalhos antigos ou afloramentos.
+
+Paços do Govêrno da República, 29 de Dezembro de 1917. —- O Ministro do Trabalho, José Feliciano da Costa. Júnior.

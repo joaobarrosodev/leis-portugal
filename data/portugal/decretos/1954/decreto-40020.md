@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40020-1954-674855
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40020-1954-674855
+  content_url: https://files.diariodarepublica.pt/1s/1954/12/29200/16561657.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:14:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bd0a373c9371cc7fcd44371bb4f216800d67a72833e24dba9c88a9593c109853
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:14:36Z'
+  checked_at: '2026-12-23T14:49:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40020
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/12/29200/16561657.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/12/29200/16561657.pdf)
+
+Com fundamento nas disposições do artigo 3.º do Decreto-Lei n.º 24 914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. É autorizada a Emissora Nacional de Radiodifusão a satisfazer, em conta da verba de «Des-pesas de anos económicos findos» inscrita no seu actual orçamento privativo, a quantia de 1:386.000$ à Administração-Geral dos ' Correios, Telégrafos e Telefones, por conta das compensações que venham a Ser fixadas, nas termos do artigo 7.º do Decreto-Lei n.º 38 293, de 9 de Junho de 1951, pela utilização até ao ano de 1958, inclusive, das linhas de transmissão da rede do Estado.
+
+Publique-se o cumpra-se como nele se contém:
+
+Paços do Governo de República, 31 de Dezembro de 1954. — Francisco Hrarso Craveiro LOPES — Antómio de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa — J. oaquim Trigo de Negreiros — João de Matos Antunes Varela — Artur Á guedo de Oliveira— Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.
+
+Casa da Moeda

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40555-1956-306246
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40555-1956-306246
+  content_url: https://files.diariodarepublica.pt/1s/1956/03/05500/03350336.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:12:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4d5d54c00083cf1685244f02ada701fa5502f8d739023bbcc044c99d9648aa3d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:12:40Z'
+  checked_at: '2026-12-23T14:49:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40555
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/03/05500/03350336.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/03/05500/03350336.pdf)
+
+Tendo o Governo-Geral de Moçambique solicitado a necessária autorização ministerial para que os serviços autônomos dos correios, telégrafos e telefones da aludida província possam contrair na Caixa Econômica Postal dessa província um empréstimo de 5:000.000$, ao juro de 3 por cento ao ano e por vinte anos, destinado à ampliação das centrais telefónicas automáticas de Lourenço Marques e da Beira;
+
+Mostrando-se necessárias tais ampliações e visto o disposto nas bases X e Lx1I, n.º 11, da Lei Orgânica do UItramar;
+
+Ouvido o Conselho Ultramarino;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o conselho dê administração dos serviços autónomos dos correios, telégrafos e telefones da província de Moçambique a contrair na Caixa Económica Postal da mesma província um empréstimo até ao montante de 5:000.000$, destinado às obras de ampliação das centrais telefónicas automáticas de Lourenço Marques e da Beira.
+
+— Art. 2.º Este empréstimo vencerá o juro de 3 por cento ao ano e será reembolsado em vinte anuidades iguais, vencendo-se a primeira um ano depois do levantamento da importância do empréstimo.
+
+Art. 3.º O governador-geral de Moçambique poderá determinar a antecipação das amortizações sempre que 0 julgar conveniente.
+
+Árt. 4.º Os encargos do empréstimo a que este diploma se refere constituem despesa obrigatória dos serviços autónomos dos correios, telégrafos e telefones da província de Moçambique, devendo anualmente ser inscritas nos orçamentos as verbas necessárias à sua liquidação.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 15 de Março de 1956. — Fraxcisco Hraixo CRAVEIRO LoPEs — António de Oliveira Salazar — Raul Jorge Rodrigues Ventura.
+
+Para ser publicado no Boletim Oficial de Moçambique. — R. Ventura.
+
+—emeai da qm mem

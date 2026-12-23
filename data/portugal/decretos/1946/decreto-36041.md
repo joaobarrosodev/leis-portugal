@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36041-1946-148644
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36041-1946-148644
+  content_url: https://files.diariodarepublica.pt/1s/1946/12/28500/12781279.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:43:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7958bb6815a6d3d33056cbfbce955d74a150c0f00b6585e57d0aab5e43362ccf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:43:16Z'
+  checked_at: '2026-12-23T14:48:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36041
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/12/28500/12781279.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/12/28500/12781279.pdf)
+
+Considerando que foi adjudicada à firma Estaleiro Moderno, Limitada, a construção de uma lancha de sondagens;
+
+Considerando que, de acordo com q respectivo caderno de encargos, os trabalhos a levar a efeito abrangem parte do ano económico de 1946 e do de 1947;
+
+Tendo em vista o disposto no 8 único do artigo 4.º e na alínea c) do artigo 6.º do decreto-lei n.º 27:568, de 13 de Março de 1987;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promalgo o seguinte:
+
+Artigo 1.º É autorizada a Direcção Geral dos Serviços Hidráulicos a celebrar contrato, com dispensa de concurso público, com a firma Estaleiro Moderno, Limitada, para a construção de uma lancha de sondagens pela quantia total de 330.900$.
+
+Art. 2.º Seja qual for o valor dos trabalhos realizados, não poderá a Direcção Geral dos Serviços Hidráulicos despender com a respectiva liquidação mais de 211.000$ no corrente ano económico e 119.900$, oa o que se apurar como saldo, no ano de 1947.
+
+8 único. Os encargos resultantes do presente decreto serão satisfeitos no actual ano económico por conta da dotação consignada no capítulo 4.º, artigo 84.º, n.º 1), alínea a), à aquisição de barcos, bateldes e material auxiliar de dragagem, do orçamento ordinário do Ministério das Obras Públicas e Comunicações, e no ano de 1947 pela rubrica orçamental que lhe corresponder.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 14 de Dezembro de 1946.— António Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite—

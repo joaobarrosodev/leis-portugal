@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37915-1950-481130
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37915-1950-481130
+  content_url: https://files.diariodarepublica.pt/1s/1950/08/15200/05030504.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:23:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0297a8856b796aada8998a631b62ad5faa603729357ad6eaa71425a375bf0d50
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:23:22Z'
+  checked_at: '2026-12-23T14:48:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37915
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/08/15200/05030504.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/08/15200/05030504.pdf)
+
+Com vista a intensificar a assistência a tubereulosos pobres e indigentes em estabelecimentos adequados ;
+
+Com fundamento no artigo 2.º do Decreto-Lein.º 24:914, de 10 de Janeiro de 1935, mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo ;
+
+Usando da faculdade conferida pelo n.º 3.º do axtigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério do Interior, um crédito especial de 1:000.000$, destinado a reforçar a dotação do n.º 2) do artigo 146.º, capítulo 6.º, do orçamento respeitante ao corrente ano económico do segundo dos mencionados Ministérios.
+
+Art. 2.º Como compensação do crédito designado no artigo anterior, é adicionada a importância de 1:000.000$ à verba inscrita no capítulo 5.º, artigo 156.º, sob a rubrica de «Lotarias», do orçamento das receitas para o actual ano económico.
+
+Este crédito foi registado na Direcção-Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do Decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se é cumpra-se como nele se contém.
+
+Paços do Governo da República, 1 de Agosto de 1950. — António Óscar DE Fragoso CARMONA — Ánera cm + tónio de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa— Américo Deus Rodrigues Thomaz —José Caeiro da Matta — José Frederico do Uasal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel (Comes de Araújo.

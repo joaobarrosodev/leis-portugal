@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16832-1929-297387
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16832-1929-297387
+  content_url: https://files.diariodarepublica.pt/1s/1929/05/10600/11441144.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:06:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cb29515760d0c8092f2c7813cae4dd9881a5832e1426437770185e8bc9c4d297
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:06:47Z'
+  checked_at: '2026-12-23T14:48:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16832
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/05/10600/11441144.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/05/10600/11441144.pdf)
+
+Considerando que o cruzador espanhol Almirante Cervera veio a Lisboa em visita oficial à Nação Portuguesa;
+
+Considerando que por êsse motivo não é justo que o referido cruzador fique sujeito ao pagamento das despesas efectuadas com o auxílio que lhe foi prestado por. um rebocador do Pôrto de Lisboa em 13 do mês findo;
+
+Considerando que esta tem sido a prática seguida com relação a casos idênticos;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro do 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 19:8, e sob proposta dos Ministros do Comércio e Comunicações e das Finanças:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º Fica isento do pagamento devido à Administração Geral do Pôrto de Lisboa pelo auxílio que lhe' foi prestado em 13 do mês findo por um rebocador da mesma Administração o cruzador espanhol Almirante Cervera.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros do Comércio e Comunicações e das Finanças assim o tenham entendido e façam executar. Paços do Govêrno da República, 4 de Maio de 1929. — AnTÓNIO Oscar DE FRAgoso CARMONA — José Vicente de Freitas — António de Oliveira Salazar.
+
+Iurransa Nacionar pm Liggos

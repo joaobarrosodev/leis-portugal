@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5832-1919-363512
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5832-1919-363512
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/10500/14141414.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:27:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e403f83f0d590aa1341d53d6c9465557cef8a6b5b56a58e62c1c0b5743b3490a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:27:02Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5832
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10500/14141414.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10500/14141414.pdf)
+
+À falta doma linha férrea de penetração, ocupando q centro de Angola e cuja influência se estenda, per uma larga zona, a um e outro lado do seu traçado, pela abertura .de estradas subsidiárias do caminho de ferro, servindo os férteis distritos do interior da província a “fim de promover o seu desenvolvimento e o aproveitamento das suas riquezas naturais, impõe-se, não só pelos objectivos citados, mas ainda pela necessidade de completar a ocupação na vasta zona do interior de Angola, onde a autoridade portuguesa ainda se nilo: exerce duma maneira completa.
+
+A análise das despesas realizadas nos últimos anos «com a acção militar no interior de Angola levar-nos-ia à conclusão do que com as somas já despendidas teria sido possível realizar esto grande melhoramento, evitandp prejuízos dontra ordem, realizando uma grande obra de fomento colonial e submetendo as populações indígenas à acção das autoridades portuguesas por meios pacíficos, como são o desenvolvimento da agricultura e comércio.
+
+À circunstância de existirem alêm da fronteira leste da província grandes territórios mineiros, linhas férreas já om formação e projecto doutras que, necessáriamente, ne ligarão à linha férrea de penetração, aumentando considerávelmente o seu tráfego, dando ao porto de Loanda condiéões excepcionais para o trânsito de mer-“cadorias, basta para fazer prever, a um caminho de ferro construído em tais condições, um fataro de larga prosperidade. .
+
+- Considerando que o resgate feito pelo decreto n.º 4:600, “de 13 de Julho de 1918, da linha de Loanda a Ambaca, obedeceu à orientação de colocar' nas mãos do Estado e debaixo da administração duma só entidade essa linha e a de Malange, sem o que o projecto dum caminho de ferro de penetração até a fronteira não teria realização . prática; “
+
+Considerando que 08 razões expostas aconselham é justificam & construção urgente dam caminho. de- ferro . de penetração que, partindo do terminus do caminho de - ferro de Malange, se dirija à fronteira;,
+
+Considerando que, em relatórios o itinerários que existem no Ministério das Colónias, nos quais pormenorizadamento se alude ao citado caminho de ferro e às suas vantagens, quer sob o ponto de vista do .fomento do país, quer sob o ponto de vista da expansão da autoridade portuguesa, se indica a conveniência de aproximar o traçado do caminho de ferro de Malange da fronteira inglesa alcançando-a num ponto que ficará para determinar ; . '
+
+Considerando que, em vista da corrente geral que se está acentuando, depois dos preliminares da paz com a Alemanha, é absolutamente necessário que gs países coloniais realizem, sem perda de tempo, nas suas colónias, grandes obras de fomento para garantia da soberania nacional, 8 que prejuízos consideráveis nos podiam advir se nos isolíssemos, não acompanhando essa corrente de opiniões, que se têm evidenciado nos últimos tempos; .
+
+endo ouvido o Conselho de Ministros; e ' Usando da autorização concedida ao Govêrno pel artigo 87.º da Constituição Política da República Portu-guesa :
+
+Hei por bem, sob proposta do Ministro das Colónias, . decretar o seguinto:
+
+Artigo 1.º E o Govêrno autorizado a construir e a explorar ou a contratar a construção dum caminho de ferro, que, partindo do terminus da linha de Malange, . se dirija para a fronteira ontre Angola e as colônias limitrofes.
+
+& único. À exploração do prosseguimento da linha pertencorá sempre e em qualquer caso ao Estado.
+
+Art. 2.º Fica revogada a legislação em contrário. . O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 31 de Maio de 1919. — João po Canto E Castro-SiLVA ÁN-TUNES — João Lopes Soares. .

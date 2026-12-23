@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3099-1922-569325
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3099-1922-569325
+  content_url: https://files.diariodarepublica.pt/1s/1922/03/04200/01810182.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:46:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6d8a4cba4ddb3794ef104362e5b983797454ef0c33dd8d7b5ac615034dbaf4f2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:46:39Z'
+  checked_at: '2026-12-23T14:49:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3099
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/03/04200/01810182.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/03/04200/01810182.pdf)
+
+Tendo a Companhia de Resseguros Centro Ressegurador, sociedade anônima de responsabilidade limitada, com sedo no Pórto, solicitado autorização para reformar og seus estatutos, como foi resolvido na sua assemblea geral de 31 de Dezembro do ano findo: manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, do harmonia com o parecer favorável do Conselho do Seguros, autorizar a referida Companhia de Resseguros Centro Ressegurador, socicdado anónima de responsabilidade limitada. com sede no Porto, a reformar os seus estatutos, podendo adoptar a denominação de Juvicta, Companhia de Ressoguros, devendo porém fazer as seguintes alterações no respectivo projecto do reforma : .
+
+No artigo 28.º deverá acrescentar-so om seguida ao termo «parágrafo» a palavra «primeiro» ;
+
+No artigo 31.º, que enumera os fundos de reserva que a sociedade constituirá, deverá oliminar-se do «segundo» a referência à portaria n.º 346, do 93 de Abril de 1915, visto que ela não estabelece quaisquer reservas, mas apenas o modo de as constituir;
+
+“O artigo 41.º deve ser eliminado, em virtude de a sociedado requerente existir legalmente desdo 22 do Julho de 1919, não podendo por êsse facto aproveitar-so do disposto no & único do artigo 171.º do Código Comercial, e em virtude desta climinação devê-lo há ser também o artigo 42.º
+
+DO O —mem Ot E
+
+Oportunamente será entregue na Direcção dos Serviços de Seguros Industriais o traslado da escritura pública que outorgar as referidas alterações, tudo em conformidade com os documentos que apresentou é ficam arquivados na mesma Direcção dos Serviços.
+
+Paços do Govêrno da República, 1 de Março de 1922. — O Ministro do Trabalho, Vasco Borges.
+
+—— ACC ' ll.º Repartição da Direcção Geral | da Contabilidade Pública

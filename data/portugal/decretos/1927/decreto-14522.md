@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14522-1927-677782
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14522-1927-677782
+  content_url: https://files.diariodarepublica.pt/1s/1927/11/24200/21512151.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:19:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0b4023a0f942390f3d569706bd18f9570c131630766aced754c4da6a510ec0b9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:19:15Z'
+  checked_at: '2026-12-23T14:47:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14522
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/11/24200/21512151.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/11/24200/21512151.pdf)
+
+Não havendo no orçamento do Ministério da Guerra para o ano económico de 1927-1928 verba alguma por onde possam ser pagos os subsídios de vôo e gratificações de brevet que competem aos oficiais da arma de ae-ronáutica que terminaram os respectivos cursos é aos que vão ser admitidos a um novo curso;
+
+Sendo necessário ocorrer ao pagamento désses subsldios e gratificações a que aqueles oficiais têm direito pela legislação em vigor;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições: ,
+
+Hei por bem decretar, para valer como let, o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Cinerra, um crédito especial da quantia de 766.500$, importância esta que será desde já inscrita no artigo 17.º do capítulo 4.º da despesa ordinária do orçamento do Ministério da Guerra para 0 ano económico do 1927-1928, sob a seguinte epígrafe: «Subsídio de vôo e gratificação de brevet aos oficiais da arma de aeronáutica que terminaram os respectivos cursos e aos que vão ser admitidos a um novo enurso»,
+
+Art. 2.º É anulada no capítulo 4.º da despesa ordinátia do referido orçamento, artigo 19.º, «Propriedades e obras militaros dependentes da Direcção da Arma de Aeronáutica», » quantia de 766.500$.
+
+Art. 8.º Êste decreto com fórça de lei entra imediatamente em vigor e revoga toda a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem dv conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém:
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 20 de Setembro de 1927..- -AnTÓNIO Óscar DE Fragoso Carmona — José Vicente de Freitas — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodrigues — Artur Jvens Ferraz — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

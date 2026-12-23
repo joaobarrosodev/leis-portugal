@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8295-1935-538379
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8295-1935-538379
+  content_url: https://files.diariodarepublica.pt/1s/1935/11/27800/18481848.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:23:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f9af26d4079542cb51c527ab35e52b63c21b83e73bbd351f7b40bac0d73bb02d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:23:42Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8295
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/27800/18481848.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/11/27800/18481848.pdf)
+
+Para uma boa execução do disposto nas alíneas 2.º e 3.º do artigo 1.º do decreto-lei n.º 25:947, de 15 de Outubro de 1935: manda o Govêrno da República Portuguesa, pelo Ministro da Agricultura, que sejam aprovadas e postas em vigor as instruções anexas a esta portaria.
+
+Ministério da Agricultura, 29 de Novembro de 1985.— O Ministro da Agricultura, Rafael da Silva Neves Duque,
+
+BASES
+
+Constitnição dos povonmentos a) Considera-se montado de sôbro o povôamento cuja população é constituída por mais de 70 por cento de sobreiros ;
+
+b) Considera-se montado de azinho o povoamento que contém mais de 70 por cento de azinheiros ;
+
+c) Considera-se montado mixto de azinho e sôbro todo o povoamento em que a percentagem das suas espécies que compõem seja sensivelmente equivalente ou, no caso de uma delas predominar, que não exceda 70 por cento.
+
+Consociação arbórea-arvense a) No montado de sôbro em produção, ou em cujo solo se pratique, anual ou periddicamente, a cultura cerealifera, considera-se a cultura florestal como predominante quando o número de árvores por hectare fôr superior a 50.
+
+O mesmo é dizer que todo o montado com menos de d0 árvores adultas por hectare se considera com feição arvense predominante, visto a exploração do arvoredo ter lngar acessório ou secundário ;
+
+b) Nos montados de sôbro em formação (em desbóia ou produtores de cortiça secundária) a feição florestal predomina quando o número de árvores por hectare fôr superior a 100. ,
+
+Consideram-se montados de azinho os que tiverem 70 ou mais azinheiros por hectare.
+
+Consideram-se montados atacados de burgo aqueles que em virtude dêsse ataque acusem êste ano uma frutificação nitidamente insuficiente.

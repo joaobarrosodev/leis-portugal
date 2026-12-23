@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10815-1925-213387
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10815-1925-213387
+  content_url: https://files.diariodarepublica.pt/1s/1925/05/11900/06060606.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:25:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 73e305d5d5644eeebc663cff21103f10dc5aa80340c3edead587c8c0f3275b8d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:25:08Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10815
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/05/11900/06060606.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/05/11900/06060606.pdf)
+
+Considerando que a arma de engenharia vem lutando de há anos com a falta de oficiais sabalternos dessa arma, fulta esta que mais se acentua com a promoção ao pôsto imediato dos poucos quo já existem e cujas vagas deixam de ser proenchidas na sua quási totalidade, visto que o número de oficiais de engenharia que anualmente concluem o respectivo curso da Escola Militar é insignificantíssimo e está muito longe de preencher as necessidades da arma, e tendo-se agravado ainda mais essa falta em virtude dos acontecimentos de 18 o 19 de Abril do corrente ano;
+
+Usando da autorização concedida ao Govêrno pelo artigo 2.º da lei n.º 1:773, de 30 de Abril do corrente ano, é nos termos do artigo 47.º da Constituição Politica da República: Portuguesa :
+
+Hei por bem, sob proposta do Ministro da Guerra, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º Podem ser desde já promovidos a alferes para o quadro auxiliar dos serviços de engenharia vinto sargentos ajudantes e primeiros sargentos da arma de engonharia, os quais ficarão supranumerários no respectivo quadro até lhes pertencor entrar nêle,
+
+§ único. Para as promoções a efectuar, nos termos deste artigo, serão exigidas as condições prescritas pelo artigo 431.º da organização do exército, do 25 de Maio de 1911, o artigo 67.º do regulamento para a promoção aos postos inferiores do exóreito, de 1 de Maio de 1913,
+
+Art. 2.º Os oficiais promovidos, nos termos do artigo 1.º, serão destinados exclusivamente ao serviço das tropas, nas unidades da arma de engenharia, onde se conservarão até lhes pertencer o pôsto de capitão.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Maio de 1925, — ManvEL Terxerra Gomes — Vitorino Máximo de Carvalho Guimarides — Vitorino Ienriques Godinho — Adolfo Augusto de Oliveira Coutinho — António Nogueira Mimoso Guerra — Fernando Augusto Pereira da Silva— Joaquim Pedro Martins — Frederico António Ferreira de Simas — Henrique Monteiro Correia da Silva — Rodolfo Xavier da Silva — Angelo de Sá Couto da Cemha Sampaio Maia — Franeisco Cuelho do Amaral Reis.

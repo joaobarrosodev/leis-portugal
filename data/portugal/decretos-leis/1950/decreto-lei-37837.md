@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37837-1950-657783
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37837-1950-657783
+  content_url: https://files.diariodarepublica.pt/1s/1950/05/09600/03080308.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:01:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6733c64e69cfd980c1232992ec6efe254f22be37249fb78bc10882c0a34d69bd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -87,18 +90,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:01:22Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37837
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/05/09600/03080308.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/05/09600/03080308.pdf)
+
+O artigo 1.º do Decreto n.º 15:602, de 18 de Junho de 1928, proibiu a instalação de novos estabelecimentos de venda de vinho a copo, bem como de cervejas ou de quaisquer outras bebidas alcoólicas num raio de 300 metros, em Lisboa e Porto, de 200 metros, nas demais capitais de distrito, e de 100 metros, nas outras localidades, em torno de edifícios onde estejam instalados escolas oficiais, secundárias ou superiores, ou quartéis, tendo-se esclarecido mais tarde que aquela disposição legal abrange as escolas de ensino primário.
+
+Reconhece o Governo que é de manter, devendo até tornar-se mais rigorosa, a proibição respeitante a tabernas e a outros estabelecimentos, qualquer que seja a sua designação, onde predomine a venda de bebidas alcoólicas. Não se justifica, porém, a mesma proibição genérica quanto a estabelecimentos onde a venda de bebidas alcoólicas constitui actividade secundária, tais como pastelarias, leitarias e cafés. i
+
+Impõe-se, por outro lado, atenuar o regime excepceional que vigora quanto ao horário de funcionamento de tabernas, de modo a prevenir os danos que agora se verificam na ordem familiar e social.
+
+Nestes termos :
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É proibida a instalação de tabernas e de quaisquer outros estabelecimentos destinados a venda a copo de vinhos e aguardentes num raio de 300 metros em torno dos quartéis militares, ou num raio de 300 metros, em Lisboa e Porto, de 200 metros, nas outras capitais de distrito, e de 100 metros, nas restantes localidades, em torno de edifícios onde estejam instaladas escolas, oficiais ou particulares, de qualquer grau de ensino.
+
+8 único. O disposto neste artigo não abrange casas de pasto, pastelarias, leitarias, cervejarias ou quaisquer outros estabelecimentos comerciais que explorem acessôriamente a venda ao público de bebidas alcoólicas engarrafadas.
+
+Art. 2.º Os governadores civis deverão retirar a autorização de funcionamento a quaisquer estabelecimentos onde se vendam bebidas alcoólicas instalados nas zonas a que se refere o artigo anterior sempre que da sua exploração resulte manifesto inconveniente de ordem moral para as populações das escolas ou dos quartéis.
+
+Art. 3.º À partir do próximo dia 1 de Julho é proibido o funcionamento de tabernas para além das 22 horas, ou das 24 horas nos dias de festa local.
+
+§ 1.º Compete ao governo civil, ouvida a câmara municipal respectiva, designar os dias considerados festivos.
+
+8 2.º As transgressões a este artigo são punidas com a multa de 5005, cujo produto terá o destino previsto nos regulamentos policiais do distrito. Em caso de reincidência a multa é acrescida de um terço e será cassada à licença para funcionamento da taberna.
+
+§ 3.º (transitório). Os proprietários das tabernas autorizadas à funcionar depois das 24 horas até ao fim do ano corrente têm direito à restituição ex officio de metade da taxa e do imposto do selo respeitantes à licença concedida.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 24 de Maio de 1950. — AntTónIO Óscar DE FraGOSO CARMONA — Amntónio de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira -— João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — José Frederico do Casal Ribeiro Ulrich— Teófilo Duarte — Fernando Andrade Pires de Iúâma -— António Júlio de Castro Fernandes — Manuel Gomes de Araújo.

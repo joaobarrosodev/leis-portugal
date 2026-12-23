@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25064-1935-375049
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25064-1935-375049
+  content_url: https://files.diariodarepublica.pt/1s/1935/02/04100/03000300.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:41:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 67d1eb7702cb8abb56ae28ccd47b3805dd89192b27a5589900d79a9869915aee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:41:37Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25064
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/02/04100/03000300.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/02/04100/03000300.pdf)
+
+Considerando o que representou o govêrno geral do Estado da Índia sobre a necessidade de tomar providências que evitem “os gravos prejuízos que para a colónia podem resultar de desregradas importações de gasolina;
+
+Atendendo à urgência de tomar medidas rápidas sôbre o assunto ;
+
+Visto o disposto no artigo 28.º do Acto Colonial; Usando da faculdade counterida pelo n.º 4.º do § 1.º do artigo 10.º, nos termos do § 2.º do mesmo artigo e nos. do artigo 171.º da Carta Orgânica do Império Colonial Português, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo único. É autorizado o govêrno geral do Estado da Índia a lançar a sobretaxa que julgar conveniente sôbre a gasolina importada a partir da data da entrada em vigor na colónia do presente decreto.
+
+§ único. Esta autorização é válida por seis meses, renováveis por períodos iguais, mediante despacho do Ministro das Colônias.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» do Estado da Índia.
+
+Paços do Govêrno da República, 20 de Fevereiro de 1935. — Axtóxio Oscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Armindo Rodrigues Mon-

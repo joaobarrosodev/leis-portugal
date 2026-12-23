@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15281-1955-538441
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15281-1955-538441
+  content_url: https://files.diariodarepublica.pt/1s/1955/03/04900/01570158.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:23:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3b64788fad87fe3013bb3910c9b232af7e4ab41a816394f267c58e173418b80e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:23:56Z'
+  checked_at: '2026-12-23T14:49:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15281
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/03/04900/01570158.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/03/04900/01570158.pdf)
+
+Nos termos do artigo 170.º e § 1.º do Decreto-Lei n.º 35 108, de 7 de Novembro de 1945, e do artigo 3.º do Decreto-Lei n.º 31 913, de 12 de Março de 1942: manda o Governo da República Portuguesa, pelo Ministro do Interior, que o pessoal do Instituto de Assistência Nacional aos Tuberculosos, suas delegações, subdelegações e estabelecimentos ou serviços dele dependentes que não esteja compreendido no quadro de direcção e chefia seja distribuído pelos seguintes mapas:
+
+I— Serviços centrais
+
+8 ok Vencimento sa segundo EE Categorias o arti o 12.º as Decreto-Lei e n.º 26 115 a) Pessoal administrativo:
+
+3 | Primeiros-oficiais L 6 | Segundos-oficiais N 11 | Terceiros-oficiais . PPP Q 1 | Encarregado de armazéns (primeiro-ajudante de farmácia) Cc. Q 1 | Ajudante de tesoureiro . 5) 1 | Fiel dos armazéns ..... E) 12 | Escriturários de 1.º classe . E) 2 | Ajudantes de fiel ..... V 18 | Escriturários de 2.º classe . Ú 29 | Catalogadores .. x b) Pessoal técnico:
+
+1 | Primeiro-aseistente farmacêutico 0 2 | Segundos-assistentes farmacêuticos . Q 1 | Primeiro-ajudante de farmácia . R 2 | Segundos-ajudantes de farmácia . .. s 3 | Auxiliares de farmácia de 1.º classe . v 3 | Auxiliares de farmácia de 2.º classe . X 3 | Auxiliares de embalagens Y

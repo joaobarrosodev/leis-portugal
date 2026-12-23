@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23422-1933-325884
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/23422-1933-325884
+  content_url: https://files.diariodarepublica.pt/1s/1933/12/29700/22252226.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:44:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 79bad71d87736714e0aef333f5ee312928035c9effbb3fd8c0c6a48ff5751fa4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,56 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:44:12Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 23422
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/12/29700/22252226.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/12/29700/22252226.pdf)
+
+O decreto n.º 17:636, de 19 de Novembro de 1929, sôbre o exercício profissional de farmácia, tem vindo a ser executado de forma activa e frutuosa. Verifica-se, contudo, extraordinária dificuidade em vencer os recursos postos em prática para se iludir aquela obrigação imprescritível de ser assumida a gerência técnica com a mais escrupulosa assiduidade;
+
+Como porém está assente, segundo o resultado da aplicação das leis de certos países estrangeiros, que a melhor garantia para essa assiduídade é o interêsse directo do farmacêutico na propriedade da farmácia, não quis o Govêrno eximir-se a determinações orientadas nesse sentido.
+
+Desta forma fica sôlidamente estabelecida a orgânica mais apropriada à defesa da saúde do público e à moral da profissão farmacêutica. De resto o decreto que agora se promulga, sendo uma afirmação daquele interêsse real com que o Govêrno tem vindo sempre a olhar para a regularização das condições de trabalho da farmácia portuguesa, é também a seqúência legítima das prescrições referente ao ensino de farmácia.
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Nenhuma farmácia pode estar aberta ao público sem que o farmacêutico, seu director técnico, seja seu proprietário no todo ou em parte, por associação com outro ou outros farmacêuticos.
+
+§ único. Podem deizar de ser propriedade de farmacênticos:
+
+a) As farmácias das misericórdias e de outros estabelecimentos de assistência;
+
+b) As farmácias das associações do socorros mútuos; c) As farmácias anexas a estabelecimentos de águas minerais ;
+
+d) As farmácias das viúvas dos proprietários de far. mácias, no prazo de um ano, a contar do falecimento dos maridos;
+
+e) Às farmácias dos órfãos que forem alunos de qualquer Escola de Farmácia, até conclusão do curso, no tempo máximo de seis anos, a contar da primeira inscrição.
+
+Art. 2.º As farmácias que actualmente não são propriedade de farmacêutico ou farmacêuticos podem continuar a laborar nas condições da legislação anterior à publicação dêste decreto, emquanto não mudem de proprietário por venda, doação, cedência ou qualquer outra forma.
+
+Art. 3.º Nenhum farmacêntico poderá ser proprietário de mais de uma farmácia aberta ao público.
+
+§ único. Exceptuam-se os casos existentes à data da promulgação dêste decreto.
+
+Art. 4.º As farmácias que presentemente funcionam ao abrigo do & único do artigo 18.º do decreto n.º 17:636 podem continuar na mesma situação emquanto não mudem de proprietário ou de lugar.
+
+Art. 5.º Três anos depois da publicação dêste decreto todas as farmácias são obrigadas a possuir os utensílios constantes da lista a que se refere o 8 2.º do artigo 15.º ds decreto n.º 17:636.
+
+Art. 6.º A falta de observância das disposições dêste decreto e das determinações e instruções que a Direcção Geral de Saúde entende por bem publicar para a sua boa execução será punida com a multa de 1.000$, além do imediato encerramento da farmácia a pedido da referida Direcção Geral.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 29 de Dezembro de 1933.— AnTÓNIO OscAR DE FRAGOSO CARMONA — António de Olivetra Salazar — Antonino Raúl da Mata Gomes Pereira — Manuel Rodrigues Júnior — Lutz Alberto de Oliveira— Aníbal de Mesquita Guimarãis — José Caeiro da Mata— Duarte Pacheco— Armindo Rodriques Monteiro — Alexandre Alberto de Sousa Pinto — Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

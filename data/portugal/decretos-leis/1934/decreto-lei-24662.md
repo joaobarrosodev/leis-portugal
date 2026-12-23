@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24662-1934-446168
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24662-1934-446168
+  content_url: https://files.diariodarepublica.pt/1s/1934/11/27300/20072007.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:52:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 41e94bb5e82fefcf0e818df608a11560d96980145c23eff585ff2cd8f050400e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:52:45Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 24662
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/27300/20072007.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/27300/20072007.pdf)
+
+' Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Goveêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os indivíduos que tenham capacidade eleitoral e que não estejam inscritos no recenseamento podem ser admitidos como candidatos a membros da Assemblea Nacional ou da Câmara Corporativa, desde que apresentem certidão comprovativa de que possuem essa capacidade.
+
+Art. 2.º A certidão a que se refere o artigo anterior será passada pelo presidente da comissão administrativa da junta de freguesia. a requerimento escrito e assinado pelo interessado.
+
+§ único. À assinatura e letra do requerente deverão ser devidamente reconhecidas por notário.
+
+Art. 3.º A certidão a passar pelo presidente da junta limitar-se-á a atestar que o requerente é cidadão português, maior ou emancipado e que reside na freguesia há mais de seis meses. |
+
+§ único. À prova da nacionalidade e maioridade pode fazer-se pela simples exibição do bilhete de identidade.
+
+Art. 4.º Se o requerente fôr do sexo feminino juntará ao requerimento diploma que comprove que tem curso especial, secundário ou superior ou exerce funções para o exercício das quais é necessário qualquer dêsses cursos.
+
+Art. 5.º Quando o requerente não tenha residência na freguesia há mais de seis meses mas exerça quaisquer funções públicas, fará prova dêste facto por documento * passado pela repartição ou organismo onde presta serviço.
+
+§ único. O exercício de funções públicas supre para todos os efeitos a exigência de residência há mais de seis meses.
+
+Art. 6.º Éste decreto entra imediatamente em vigor. Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 20 de Novembro de 1934.— ANTÓNIO OSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa— Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco -— Armindo Rodrigues Monteiro — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

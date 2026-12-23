@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (4 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39684-1954-635657
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39684-1954-635657
+  content_url: https://files.diariodarepublica.pt/1s/1954/05/11700/06270630.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:31:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: af5e80e9a0eb272dec3a5e693600ed788f09ad7a8b6ed318cd43d8f6dab403c2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:31:34Z'
+  checked_at: '2026-12-23T14:49:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39684
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/05/11700/06270630.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/05/11700/06270630.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, nos termos do 8 2.º do artigo 80.º, o segninte:
+
+Regulamento do Fundo de Teatro
+
+“Administração do Fundo
+
+Artigo 1.º Até 15 de Dezembro de cada ano, o -conselho administrativo do Fundo de Teatro apresentará à aprovação do Presidente do Conselho, acompanhado do parecer do Conselho de Teatro, o orçamento para O ano seguinte.
+
+§ 1.º As alterações ao orçamento aprovado nos termos deste artigo serão feitas por orçamentos suplementares, de acordo com as leis aplicáveis e sempre com prévio parecer do Conselho de Teatro.
+
+g 2.º A utilização dos reforços a que se refere o $ 2. do artigo 5.º do Decreto-Lei n.º 39 688 far-se-á também por orçamento suplementar, que não contará para os limites estabelecidos na. lei.
+
+Art. 2.º As receitas do Fundo de Teatro serão escrituradas segundo os números seguintes :
+
+1.º Dotação orçamental nos termos da alínea c) do artigo 2.º da Lei n.º 2 041, de 16 de Junho de 1950;
+
+2.º Taxas cobradas dos cine-teatros nos termos do artigo 10.º da mesma lei;
+
+3.º Fundo de Desemprego [alinea b) do artigo 2.º

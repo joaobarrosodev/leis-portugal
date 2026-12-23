@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1411-1918-170571
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1411-1918-170571
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/14000/09630964.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:59:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b1a613b0029c02fc8c874b1d16cd5db0688ac033327e6a45f261b2894de38029
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:59:16Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1411
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/14000/09630964.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/14000/09630964.pdf)
+
+Convindo estabelecer novos preceitos que realizem a indispensável selecção dos elementos que se destinam a constituir a guarnição das unidades navais portuguesas ;
+
+Tendo em atenção a necessidade absoluta de tornar eficaz a acção do comando para que em todas as conjunturas se verifique nas guarnições a mais sólida e forte disciplina ;
+
+rats mt
+
+Considerando a vantagem de permitir o acesso rápido às praças dotadas de mais aptidões ;
+
+Tendo em vista a utilidade manifestá de considerar as promoções não só um direito mas principalmente um prémio conferido ao estudo e à dedicação pelo serviço :
+
+Manda o Govêrno da República Portuguesa, pelo Secretário de Estado da Marinha, que na organização dos serviços cometidos. às praças da armada sejam adoptados os seguintes princípios:
+
+Selecção nas promoções combinando a escolha com a antiguidade.
+
+Eliminação rápida dos elementos considerados inadaptáveis ao meio.
+
+Intervenção directa e eficaz dos comandantes ou chefes: de sérviço na promoção on eliminação dos elementos actuando sob à sua direcção.
+
+Criação do estímulo sob as suas diversas formas.
+
+Possível descentralização dalguns serviços.
+
+Regulamentação nova dos tirocínios das praças.
+
+VII
+
+Selecção na entrada para os cursos de especialização.
+
+VIII
+
+Criação dos cursos de cabos marinheiros e sargentos de manobra.
+
+Paços do Govêrno da República, 24 de Junho de 1918. — O Secretário de Estado da Marinha, José Carlos da Maia.
+
+Majoria General da Armada
+
+4,º Ropartição

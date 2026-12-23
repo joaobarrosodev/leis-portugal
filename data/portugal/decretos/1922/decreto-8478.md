@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8478-1922-207398
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8478-1922-207398
+  content_url: https://files.diariodarepublica.pt/1s/1922/11/23400/13331333.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:07:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f01d05b2ed91328bae7a224c013efc12669e95e8139f1eb1fa404b7a22c68a2a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:07:10Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8478
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/11/23400/13331333.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/11/23400/13331333.pdf)
+
+Verificando-se, de processo regular existente neste Ministério do Interior, haver sido viciado o recenseamento eleitoral do concelho de Barcelos, distrito de Braga, no original arquivado na secretaria da respectiva Câmara Municipal, após. ter sido cumprida, designadamente, a disposição do artigo 28.º do Código Eleitoral em vigor;
+
+Considerando que as cópias autênticas mandadas, por aquela disposição, remeter ao governador civil e ao juiz de direito, da comarca a que pertencer a sede do concelho, o são exactamente para prevenir abusos e até crimes da natureza do de que se trata;
+
+Considerando, porém, que por deliberação da comissão executiva da Câmara Municipal daquele concelho, em 7 de Agosto último, foi reputado válido o recenseacomissão executiva entidade competente para decidir em. pleitos dêstes, tanto mais quanto o próprio presiente da Câmara informa telegraficamente êste Ministério de terem sido as viciações feitas após a observância do disposto nos artigos 27.º e 28.º do Código Eleitoral, antes isso cabe, apenas aos tribunais competentes ;
+
+Considerando que, pelo exposto, o acto eleitoral de domingo 12 do corrente naquele concelho será irregular e menos conforme com a realidade, por ser falso o respectivo recenseamento eleitoral :
+
+Hei por bem, usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, adiar o acto eleitoral no concelho de Barcelos, distrito de Braga, para a eleição da respectiva Câmara Municipal e procuradores à Junta Geral, devendo a mesma eleição efectuar-se no domingo 3 de Dezembro próximo, fazendo-se, quer a aludida eleição, quer as das respectivas Juntas de Freguesia, pelo recenseamento eleitoral constante das cópias autênticas enviadas ao governador civil e ao juiz de direito.
+
+O Presidente do Ministério e Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 11 de Novembro de 1922, — AxTó-NIO JOSÉ DE ALMEIDA — António Maria da Silva.
+
+DEISE TOO TT
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3470-1917-496159
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3470-1917-496159
+  content_url: https://files.diariodarepublica.pt/1s/1917/10/18000/10291029.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:38:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2083099e68555a7496f6d665a26257241cc0acb939cfa4c81c7aebba48d63100
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:38:24Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3470
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/18000/10291029.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/18000/10291029.pdf)
+
+Tendo em vista o disposto no decreto n.º 3:353, de 8 de Setembro de 1917;
+
+Atendendo a que é uso e costume não se publicarem jornais em dia de feriado nacional, ou nos seguintes a êstes;
+
+Atendendo às reclamações das classes interessadas; Tendo em atenção o disposto na lei n.º 480, de 7 de Fevereiro de 1916, e usando das faculdades por ela conferidas e pelas leis n.º 373, de 2 de Setembro de 1915, e n.º 491, de 12 de Março de 1916;
+
+Tendo ouvido o Conselho de Ministros e nos termos do artigo 38.º, § 3.º, da Constituição Política da República Portuguesa, havemos por bem decretar o seguinte:
+
+Artigo 1.º Nas semanas em que haja feriado nacional, os jornais poderão, mesmo às quartas e sextas-feiras, publicar-se com quatro páginas, sem que, contudo, se possa alterar o seu formato habitual.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 19 de Outubro de 1917. — José Mendes Ribeiro Norton de Matos — Artur R. de Almeida Ribeiro — Alexandre Braga— José António Arantes Pedroso — Ernesto Jardim de Vilhena — José Maria Vilhena Barbosa de Magalhivs — Herculano Jorge Galhardo — Eduardo Alberto de Lima Basto.

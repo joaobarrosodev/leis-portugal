@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11346-1925-203267
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11346-1925-203267
+  content_url: https://files.diariodarepublica.pt/1s/1925/12/26500/18261826.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:51:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f5f5c618a492723e891a5b2d2a71b7d1e6ca6c8cbfad90b916af224a05afc6f3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:51:50Z'
+  checked_at: '2026-12-23T14:47:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11346
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/12/26500/18261826.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/12/26500/18261826.pdf)
+
+Considerando que as Repartições da Direcção Geral da Contabilidade Pública junto dos Ministérios do Interior, Finanças, Comércio e Comunicações e Instrução Pública se encontram na impossibilidade de autorizar as despesas respeitantes às Direcções Gerais e outros organismos que ingressaram nos referidos Ministérios em virtude do estabelecido no decreto n.º 11:267, de 25 de Novembro último, porquanto ainda não foram efectuadas as transferências de verbas antorizadas pelo artigo 57.º do mesmo diploma;
+
+Considerando que só depois de decretada a colocação do pessoal que pertenceu ao Ministério do Trabalho se poderão fixar as verbas a transferir para cada Ministério ;
+
+E não sendo justo que os funcionários abrangidos pelo citado decreto n.º 11:267 recebam os seus vencimentos fora dos prazos normais;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa :
+
+Hei por bem, sob proposta do Presidente do Ministé-“tio e Ministro do Interior e dos Ministros das Finanças,
+
+Comércio e Comunicações e da Instrução Pública, decretar o seguinte:
+
+Artigo 1.º As despesas dos organismos que constituíam o Ministério do Trabalho, extinto pelo decreto n.º 11:267, de 25 de Novembro de 1925, serão liquidadas e autorizadas até o último dia do mês em que fôr decretada a colocação do respectivo pessoal, nos termos do mesmo decreto, pelas respectivas verbas e organismos descritos nos orçamentos do Ministério do Trabalho e dos serviços autónomos.
+
+§ único. Até a colocação do pessoal referido neste artigo os assuntos que necessitem de sanção ministerial serão submetidos a despacho do Ministro das Finanças.
+
+Art. 2.º Ficam revogadas as disposições em contrário.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das Finanças, Comércio e Comunicações e Instrução Pública assim o tenham entendido e façam executar. Paços do Govêrno da República, 9 de Dezembro de 1925. — ManveL Teixeira Gomes — Domingos Leite Pereira — António Alberto Tôrres Garcia — Nuno Simões — João José da Conceição Camoesas.

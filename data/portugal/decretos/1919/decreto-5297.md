@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5297-1919-204872
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5297-1919-204872
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/06000/04580458.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:57:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 31ed7f65bbff43bbc73cb7b86979a1b237fa4d7446a211d03aca94395cf0ac8a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:57:53Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5297
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06000/04580458.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06000/04580458.pdf)
+
+Não teudo sido previsto no decreto com fórça de lei de 25 de Maio de 1911 o caso dos oficiais serem julgados incapazes do serviço activo do, exército, nos mesmos termos em que o são de todo o serviço nos termos do artigo 9.º da referida lei;
+
+E sendo manifestamente injusto e não equitativo que os oficiais que se incapacitam para o serviço activo, em serviço ou por motivo do mesmo, mas que contudo ainda continuam a prestar o seu concurso em serviços compatíreis com o seu estado físico, fiquem em condições de manifesta inferioridade em relação àqueles que pelo mesmo motivo foram julgados incapazes de todo o servigo: .
+
+Em nome da Nação, o Govêrno da República'Portaguesa decreta, e eu promulgo, para valer como lei, 0 seguinte:
+
+Artigo 1.º Ao artigo 9.º da lei de 25 de Maio de 1911, que regula as situações de reserva e reforma dos oficiais do' exército, é adicionado o seguinte parágrafo :
+
+§ único. Os oficiais cuja incapacidade para 0 serviço activo se prove que foi adquirida nos tormos dêste artigo têm direito à reserva extraordinária. Art. 2.º Ao artigo 14.º da mesma lei passa a ter a seguinte redaeção : '
+
+Art. 14.º O soldo dos oficiais, a quem fôr concedida a reserva extraordinária ou reforma extraordinária, será o da respectiva patente, se em virtude do disposto nos artigos 12.º e 13.º não tiverem direito a outro superior.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 15 de Março de 1919. — João po Canto E Cas-TRO SILVA ANTUNES — José Relvas — Francisco Manuel Couceiro da Costa António de Paiva Gomes — Antônio Maria de Freitas Soares— Tito Augusto de Morais—Júbio do Patrocinio Martins — José Curlos da Maia — Domingos Leite Pereira -— Augusto Dias da Silva — Jorge de Vasconcelos Nunes.

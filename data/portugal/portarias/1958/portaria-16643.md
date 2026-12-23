@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16643-1958-305025
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16643-1958-305025
+  content_url: https://files.diariodarepublica.pt/1s/1958/03/06300/01830183.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:44:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ec392c3f04496c471d278ab5c0f9323d434e0a0fd0fc8df7acd758eb8a8ee185
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:44:10Z'
+  checked_at: '2026-12-23T14:49:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16643
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/03/06300/01830183.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/03/06300/01830183.pdf)
+
+Pela Portaria n.º 14 483, de 4 de Agosto de 1953, foram criadas as brigadas de estudos e de construção dos caminhos de ferro do Congo e de Moçâmedes e definidas as respectivas atribuições.
+
+Encontram-se já muito adiantados os estudos do primeiro destes caminhos de ferro até à fronteira do Congo Belga e os respectivos trabalhos de construção entram agora em fase de grande intensidade, que se prolongará pelos próximos anos.
+
+Estas circunstâncias e o elevado número de obras de arte a construir, cujo vulto e responsabilidade exigem, em muitos casos, uma especialização apreciável, não apenas da parte de quem projecta como da de quem executa ou dirige a execução, mostram que será preferível, de futuro, dispor de uma brigada de pontes e obras de arte e de uma brigada de terraplenagens e assentamento da via, ocupando-se ambas da construção e do que resta dos estudos no respectivo sector especializado. .
+
+Nestes termos, tendo em vista a faculdade conferida pela alínea a) do artigo 7.º do Decreto n.º 40 869, de 20 de Novembro de 1956:
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, o seguinte:
+
+1.º São extintas as actuais brigadas de estudos e de construção do caminho de ferro do Congo.
+
+2.º São criadas, em sua substituição e com carácter temporário, a brigada de terraplenagens e assentamento da via e a brigada de pontes e obras de arte do mesmo caminho de ferro, para as quais transitará, mediante despacho do Ministro do Ultramar ou do governador-geral de Angola, consoante os casos, o pessoal em servigo nas brigadas que se extinguem.
+
+3.º Compete a cada uma das brigadas a que se refere o número anterior o estudo, projecto, execução ou fiscalização de todas as obras do caminho de ferro do Congo, até à fronteira do Congo Belga, abrangidas no sector especializado que lhe é atribuído, directamente ou pelo recurso a especialistas ou a empreiteiros, conforme seja reconhecido mais conveniente. A cargo da primeira das brigadas mencionadas ficarão também as obras relativas às estações, apeadeiros e partidos da conservação da via, salvo quando a complexidade da estrutura indique deverem ficar a cargo da segunda.
+
+4.º Em tudo o que o não tenha sido contrariado por lei posterior ou pela presente portaria subsiste o disposto na Portaria n.º 14 483, de 4 de Agosto de 1953.
+
+Ministério do Ultramar, 26 de Março de 1958. — Pelo Ministro do Ultramar, Carlos Krus Abecasis, Subsecretário de Estado do Ultramar.
+
+Para ser publicada no Boletim Oficial de Angola. — Carlos Abecasis.

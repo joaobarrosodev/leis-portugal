@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1889-1919-367464
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1889-1919-367464
+  content_url: https://files.diariodarepublica.pt/1s/1919/07/13900/18011801.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a586c64137c61a7c6521afefcdcad90c0b29b98053a840eecfad76cdaad94613
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:58Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1889
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/13900/18011801.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/13900/18011801.pdf)
+
+Tendo. os habitantes do lugar de Xartinho, freguesia de Alcanede, concelho e distrito de Santarêm, solicitado autorização para reconstruir, sem encargo algum para 0 Estado, a capela em ruínas existente no referido lugar: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, conformando-se com o parecer favorável da Comissão Central de Execução da Lei da Separação, que os aludidos peticionários sejam autorizados a fazer a reconstrução do edifício da dita capela, na certeza de que nenhuns direitos lhe ficarão pertencendo pelas obras e benefícios a realizar, nos termos da planta que se acha junta ao processo, continuando o Estado a ser o único senhor e proprietário do edifício, embora afecto ao culto católico emquanto se verificarem as condições legais.
+
+As obras deverão ser fiscalizadas pela Junta da respectiva freguesia, a cargo de quem estão a guarda e con- servação do edifício, em conformidade com a portaria n.º 1:244, de 4 de Março de 1918 e artigo 106.º com referência ao artigo 89.º da lei de 20 de. Abril de 1911.
+
+Paços do Govêrno da República, 16 de Julho de 1919. — O Ministro da Justiça e dos Cultos, Artur Camacho Lopes Cardoso.
+
+DAL LESSA SD,
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES Direcção Geral do Ensino Industrial e Comercial

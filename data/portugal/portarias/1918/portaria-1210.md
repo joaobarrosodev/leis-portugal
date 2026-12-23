@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1210-1918-404701
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1210-1918-404701
+  content_url: https://files.diariodarepublica.pt/1s/1918/01/01600/00440044.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:04:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7459b214524f92ff87e70f11cea4d620a04b30966218487820cf2e2d98a3d6e6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:04:53Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1210
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/01600/00440044.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/01600/00440044.pdf)
+
+Atendendo a que, pelo agravamento do custo dos nicios de. transporte, se torna necessário alterar os proceitos estabelecidos nas alíneas a) a d) do artigo 5.º da portaria de 9 de Julho de 1912, relativa aos abonos a que têm direito não só os funcionários do quadro da Direeção Geral das Contribuições e Impostos, mas tambêm. aqueles a que se referem as disposições do artigo 48,º do decreto de 26 de Maio de 1911:
+
+. Manda o Govêrno da República Portuguesa que sejam elevados a 815, 810, 805 « 302 por quilómetro os limites dos abonos respectivamente mencionados nas alíneas «), b), e) e d) do artigo 5.º da portaria de 9 de Ju-“lho de 1912, emquanto se mantiver a actual elevação do preço dos transportes.
+
+Paços do Govêrno da República, 19 de Janeiro do 1918. —O Ministro das Finanças, António dos Santos Viegas.
+
+LDA CDA CDE OO DRT CDE DD DS DOS DM: DD

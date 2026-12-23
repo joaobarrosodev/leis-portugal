@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20769-1932-522455
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20769-1932-522455
+  content_url: https://files.diariodarepublica.pt/1s/1932/01/01200/01420143.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:58:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c1bf652dfce8edb727e4dcc828f2345662922fe8d5acdfa96bf11a06e6051efb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:58:56Z'
+  checked_at: '2026-12-23T14:48:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20769
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/01/01200/01420143.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/01/01200/01420143.pdf)
+
+Considerando que deixaram de subsistir as razões que determinaram a livre importação de trigos e farinhas no distrito da Horta;
+
+Sendo necessário fixar o direito de importação para o trigo exótico a despachar na respectiva alfândega ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do docreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Torna-se extensivo ao distrito da Horta O regime de importação de trigos e a proibição de importação de farinhas que vigora para os outros distritos do arquipélago dos Açõres.
+
+Art. 2.º Fica autorizado o despacho das farinhas adquiridas anteriormente à data da publicação dêste decreto, em quantidade que não exceda as necessidades previstas para o consumo no actual ano cerealifero.
+
+§ 1.º Os interessados deverão provar perante a delegação da Inspecção Técnica das Indústrias e Comércio Agrícolas da Horta a aquisição feita, justificando-a com a documentação precisa para comprovar a data em que foi realizada.
+
+§ 2.º A delegação comunicará à alfândega quais as quantidades adquiridas e que poderão ser despachadas nos termos do presente artigo.
+
+Art. 3.º As farinhas a que se refere o artigo anterior pagarão o direito de 1805 por quilograma.
+
+Art. 4.º Fica autorizada a importação, no actual ano cerealífero, de 300 toneladas de trigo para ocorrer às necessidades do abastecimento do distrito da Horta.
+
+Art. 5.º O direito a cobrar pelo trigo a que se refere o artigo anterior é fixado em 880 por quilograma.
+
+Art. 6.º Fica revogada a legislação em contrário. 1ã DE JANEIRO DE 1988
+
+Determina-se portanto a todas as autoridades'a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 15 de Janeiro de 1932.— António Oscar DE Fragoso Carmona — Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa—José de Almeida Eusébio — Antônio de Oliveira Salazar — Antônio Lopes Mateus — Luiz António de Magalhâis Correia — Fernando Augusto Branco — João Antunes Guimardis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima,

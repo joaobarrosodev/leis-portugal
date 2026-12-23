@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10827-1925-213443
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10827-1925-213443
+  content_url: https://files.diariodarepublica.pt/1s/1925/06/12200/06180619.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:25:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 964b21cdb8bf1bd199c01c9fb7a6e03e2bfb9c4c28c0cd2a1404c857324be28d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:25:23Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10827
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/12200/06180619.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/06/12200/06180619.pdf)
+
+Considerando que de há muito se acham esgotadas as disponibilidades dos fundos que constituem a dotação da Direcção Geral do Crédito e das Instituições Sociais Agricolas, dependendo das liquidações, actualmente morosas e de importâncias relativamente deminutas, as concessões às caixas de crédito agricola mútno, e por isso, não sendo autorizadas pelas quantias pedidas em época oportuna para a realização dos trabalhos empreendidos ou pelos exigidos para o bom resultado das culturas e colheitas;
+
+Considerando que a esta situação, por prejudicial à benéfica acção das instituições de crédito agrícola mátuo, que convém manter e desenvolver como factores poderosos de fomento rural, se tem procurado dar solução compatível com a capacidade do Tesouro Público, destinando para refôrço dos fundos da citada Direcção Geral algumas verbas dos rendimentos do Estado, mas que até hoje não foram liquidadas por virtude da suspensão ou inexecução dos diplomas que as consigna-' vam;
+
+Considerando que o decreto n.º 9:149, de 25 de Setembro de 1923, concedendo pelo seu artigo 4.º, para refôrço do crédito agrícola, 25 por cento do produto da cobrança das sobretaxas de exportação quo incidiam sôbre as mercadorias constantes da sua tabela anexa, foi suspenso logo em 13 de Janeiro de 1925 pela portaria n.º 4:327 daquela data, e que dessa cobrança, em tam curto período de vigência do mencionado decreto, só aproveitou à referida Direcção Geral uma receita infima, o que o decreto n.º 10:268, de 8 de Novembro de 1924, que extinguia o Comissariado Geral dos Abastecimentos, ordenando, pelo seu artigo 7.º, que do remanescente da liquidação do mesmo Comissariado metade fôsse destinada a aumentar a verba do crédito agrícola, ainda não teve execução; '

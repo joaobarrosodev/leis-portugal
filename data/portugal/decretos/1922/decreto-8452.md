@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8452-1922-208651
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8452-1922-208651
+  content_url: https://files.diariodarepublica.pt/1s/1922/10/22200/12431244.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:11:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d45907699caea7caf81003f05bd2e09dd1f3759d8f0333eaad606d51a9e41c77
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:11:37Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8452
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/10/22200/12431244.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/10/22200/12431244.pdf)
+
+Sob proposta do Ministro das Financas, com fundamento no n.º 5.º do artigo 25.º da 3.º das cartas de lei de 9 de Setembro de 1908:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+É transferida da verba do 5144.0968, inserita no capítulo 15.º, artigo 62.º, do orçamento do Ministério das Finanças, aprovado para o ano económico de 1922-1928, a quantia de 24.000$ para refôrço da verba de 100.000$, inscrita no capitulo 15.º, artigo 66.º, do aludido orçamento sob a rubrica: «Pessoal adventício —para pagamento de salários a trabalhadores adventícios».
+
+O Presidente do Ministério o Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 25 de Outubro de 1922. — AnTÔxIO JoSÉ DE ALMEIDA — Antónia Maria da Silva-— João Catanho de Meneses — Vitorino Máximo de Carvalho Guimarães — Antônio Navier Correia Barreto—Vitor Ilugo de Azevedo Coutinho — José Maria Vilhena Barbosa de Magalhães — Al. fredo Rodrigues Gaspar — Augusto Pereira Nobre— Vasco Borges — Ernesto Júlio Navarro.

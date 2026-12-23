@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4793-1918-169452
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4793-1918-169452
+  content_url: https://files.diariodarepublica.pt/1s/1918/09/19600/16351635.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:14:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 472b811ca7e0fd8947343d3f6459d0ecf00f6257995501cb0aab93d72af82214
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:14:19Z'
+  checked_at: '2026-12-23T14:47:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4793
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/19600/16351635.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/19600/16351635.pdf)
+
+Tendo diversas câmaras municipais deixado de cumprir as disposições do decreto n.º 4:315, do 25 de Maio de 1918, e da portaria n.º 1:435, de 27 de Junho de
+
+1918, e sendo indispensável assegurar o abono das subvenções do professorado primário, que em devido tempo deveriam ter sido liquidadas por essas câmaras, requisitando igualmente os fundos necessários para 0 seu pagamento;
+
+Verificado-se outrossim que por parto dalgumas câmaras municipais deixaram de ser abonados vencimentos respeitantes a periodos anteriores ao corrente ano económico de 1918-1919, em que, pela promulgação do decreto n.º 4:594, de 12 de Julho de 1918, foram de novo centralizados os serviços da instrução primária;
+
+E importando promover o rápido pagamento dêsses vencimentos para satisfação das justas reclamações dos interessados :
+
+Hei por bem decretar, sob proposta dos Secretários de Estado do Interior, das Finanças e da Instrução Pública, o seguinte:
+
+Artigo 1.º Os inspectores dos círculos escolares procederão desde já, em relação aos concelhos em que por parto das câmaras municipais não tenha sido dado cumprimento às disposições do artigo 1.º do decreto n.º
+
+4:315, do 25 de Maio de 1918, à organização: da nota no mesmo artigo preceituada ec segundo as instruções complementares da portaria n.º 1:435, de 27 de Junho de 1918. Esta nota será enviada sem perda de tempo à
+
+Inspecção de Finanças do respectivo distrito, e por cópia
+
+VN A PN A 6 PISO RESP DSI SDS LSIADAO DDS SPA a à 10.º Repartição da Direcção Geral da Contabilidado Pública.
+
+Art. 2.º Comprido o disposto no artigo antecedente remeterão os inspectores das círculos escolares à 10.º Repartição da Direcção Geral da Contabilidade Pública tôlhas em duplicado das subvenções em divida pelas càmaras municipais até 30 de Junho último, processadas nos impressos modêlo n.º 109-0, qne requisitarão directamente à Imprensa Nacional. A 2.º e 10.º Repartições da Direcção Geral da Contabilidade Pública promoverão, na parte que lhes compete, o imediato pagamento das referidas fôlhas.
+
+Art. 3.º Os inspectoros dos círculos escolares procederio com igual urgência ao processamento das fôlhas dos vencimentos respeitantes a períodos anteriores a 1 de Julho de 1918 que, por quaisquer circunstâncias, tenham deixado de ser pagas pelas câmaras municipais. Estas fólhas deverão ser processadas por meses é em duplicado e remetidas à 2.º Repartição da Instrução Primária e Normal, que promoverá o seu pagamento nos termos instituídos pela lei n.º 424, de 11 de Setembro de 1915, nos casos em que as câmaras municipais se recusam ao abono do quantias em dívida aos professores.
+
+S§ único. O processamento destas fôlhas deverá ser sempre instruído pela exposição das circunstâncias que determinaram a falta de abono, e sôbre o assunto informará a 10.? Repartição da Direcção Geral da Contabilidude Pública quando a interrupção do pagamento tiver derivado da cessão ou redução de subsídios requisitados pelas câmaras.
+
+Os Secretários de Estado do Interior, interino das Finanças e da Instrução Pública o façam publicar. Paços do Govêrno da República, 6 de Setembro de 1918. — Sipónio Paris — Jodo Tamagnini de Sousa Barbosa — Joaquim Mendes do Amaral — José Alfredo Mendes de Magalhães.

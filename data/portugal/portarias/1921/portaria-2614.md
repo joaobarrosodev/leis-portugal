@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2614-1921-361878
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2614-1921-361878
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/03100/01070108.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:35:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7ac3b096461f9d52af4604feb5b9cdd3bcfde6f22bc641375b7c2ac169409bac
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:35:20Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2614
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03100/01070108.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03100/01070108.pdf)
+
+Considerando que a actual crise de transportes ferroviários não pode ser resolvida com a urgência que exige o abastecimento das mercadorias indispensáveis à alimentação pública e à laboração das indústrias;
+
+Atendendo a que se torna impossivel estabelecer preceitos absolutos e permanentes para determinar as preferências de transporte das diversas mercadorias, por variarem continuamente as circunstâncias relativas a cada uma;
+
+Tendo em vista a conveniência em unificar a acção de todos os organismos oficiais e particulares a quem compete a direcção e fiscalização dêstes serviços :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Comunicações, que, com o fim de fixar a ordem de preferência a seguir no transporte das mereadorias que exigirem êste regime especial, e as quantidades a transportar, designando os respectivos prazos e demais condições, em harmonia com as necessidades do País, se constitua uma comissão presidida pelo director da fiscalização dos caminhos de ferro e formada pelos seguintes vogais :
+
+O comissário geral dos abastecimentos ou seu delegado; .
+
+O director geral dos transportes terrestres;
+
+O presidente do conselho de administração dos caminhos de ferro do Estado;
+
+. Os vogais representantes das emprêsas ferroviárias na junta consultiva dos caminhos de ferro;
+
+O secretário da mesma junta.
+
+Para o cabal desempenho das suas funções poderá a comissão requisitar a todas as estações e serviços os esclarecimentos necessários e bem assim agregar os membros que julgar convenientes, bem como propor ao Govêrno a adopção de quaisquer medidas tendentes a promover o melhor aproveitamento dos transportes ferroviários.
+
+Paços do Govêrno da República, 14 de Fevereiro de 1921. — O Ministro do Comércio e Comunicações, António Joaquim Ferreira da Fonseca.
+
+COSTS DCE >

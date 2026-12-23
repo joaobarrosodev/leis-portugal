@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (6 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7182-1931-502625
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7182-1931-502625
+  content_url: https://files.diariodarepublica.pt/1s/1931/09/20800/20232028.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:58:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4d938399e50a5235150906044f4565cb298f02365b48e62b1be51c47c02bd205
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:58:42Z'
+  checked_at: '2026-12-23T14:49:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7182
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/09/20800/20232028.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/09/20800/20232028.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, nos termos do artigo 6.º do decreto n.º 19:922, de 22 de Junho de 1931, aprovar os mode» los dos seguintes livros para uso dos asilos e recolhimentos dependentes da Direcção Cteral de Assistência, modelos que desta portaria fazem parte integrante e com ela so publicam:
+
+De contrôle das despensas e armazéns e de movis mento das despensas, armazéns qu depósitos ;
+
+Do caixa;
+
+De liquidação de receita;
+
+De liquidação de despesa;
+
+De contas correntes ou devedores e credores; De registo de ordens de pagamento;
+
+De registo de guias de receita;
+
+De contas correntes com a Caixa Económica Portuguesa;
+
+De contas correntes das verbas orçamentais de despesa;
+
+De inventário geral movimentado por secções; De diário de entradas e saídas de material e obras manufaeturadas nas oficinas;
+
+De registo, matrícula e cadastro de internados (menores).
+
+Os livros de registo de entrada e saída de correspondência são do modêlo igual ao usado na Direcção Geral de Assistência, os de matrícula e registo biográfico dos funcionários e empregados escriturados de harmonia com o estabelecido no decreto n.º 19:478, de 18 de Março de 1931, e do ponto do pessoal o indicado na portaria n.º 7:061, de 24 do mesmo mês e ano.
+
+Os livros de matrícula e cadastro de internados maiores devem obedecer ao princípio estabelecido no modêlo adoptado para os menores, desprezando-s6 o que para aqueles não tenha aplicação. E
+
+Dos restantes livros indicados no artigo 6.º do decreto n.º 19:922, de que não se publicam modelos, são estes da escolha dos conselhos administrativos.
+
+Paços do Govêrno da República, 9 de Setembro' de 1931: O Ministro do Interior, António Lopes Mateus:
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

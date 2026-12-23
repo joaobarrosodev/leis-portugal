@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20683-1931-506209
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20683-1931-506209
+  content_url: https://files.diariodarepublica.pt/1s/1931/12/29900/27732773.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:47:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9649c9a9b622954a9c72b5af23b3a97ef88eb494e1e0de03bf6930c21de2afed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:47:45Z'
+  checked_at: '2026-12-23T14:48:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20683
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/12/29900/27732773.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/12/29900/27732773.pdf)
+
+Usando da faculdade que me 'confere o n.º 2.º do .artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições: hei por bem decretar, para valer como lei, o seguinte :
+
+“Artigo 1.º É o Banco de Portugal dispensado traúsitbriamente e até 80 de Abril de 1932 da obrigação constante do artigo 5.º do decreto n.º 19:870, de 9 de Junho de 1931, continuando a ser obrigatório para o Banco o reembôlso das notas, previsto no artigo 19.º do mesmo decreto.
+
+§ único. O Banco poderá porém fazer êste reembôlso em cheque sôbre Londres na equivalência de uma libra esterlina por 1108, acrescida dos encargos referidos no § único do mencionado artigo 15.º .
+
+Art. 2.º E o Banco de Portugal autorizado, pelo prazo fisado no artigo anterior, a compreender na reserva a que se refere o artigo 12.º do decreto n.º, 19:869, de 9 de Junho de 1981, as divisas e os títulos públicos estrangeiros expressos em libras esterlinas.
+
+Art. 3.º Consideram-se ao abrigo das disposições dêste decreto todas as operações por êle abrangidas, e realizadas desde 22 de Setembro findo pelo Banco de Portugal, dé acôrdo com o Ministério das Finanças. ' o conhecimento e execução do presente decreto com força de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+“Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da - República, em 29 de Dezembro de 1931. — AnTÓNIO Óscar DE Fragoso CARMONA — Domingos Augusto Alves da Costa Oliveira — Mário: Pais de Sousa — José de Almeida Eusébio — António de Oliveira Salazar — Antó-“mio Lopes Mateus — Luiz António de Magalhãis Correia— Fernando Augusto Branco — João Antunes Guimarâis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.
+
+ECSCSSOCSEDOSSSSE SECO SECO SECOS oa

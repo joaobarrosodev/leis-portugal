@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6259-1929-282938
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6259-1929-282938
+  content_url: https://files.diariodarepublica.pt/1s/1929/06/14601/15891589.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:25:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b804e31670e3f068eb0507d91c3f4c0bde77aaad07452465615086f5d9230368
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:25:23Z'
+  checked_at: '2026-12-23T14:49:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6259
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/14601/15891589.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/14601/15891589.pdf)
+
+Têm-se levantado dúvidas, por parte das autoridades administrativas, sôbre se é necessária autorização prévia para a realização de procissões religiosas e ainda sobre a possibilidade de tocar os sinos de noite para a celebração de actos do culto público.
+
+Assim é que algumas autoridades administrativas fazem depender a realização de procissões de autorização prévia e proíbem o toque de sinos depois do pôr do sol.
+
+Estas restrições são contrárias à lei.
+
+Efectivamente, o decreto n.º 11:887, de 6 de Julho de 1926, estabelece no artigo 18.º que o culto público pode realizar-so fpra dos lugares a isso habitualmente destinados, nos termos em que se exerce o direito de reúnião.
+
+Com esta disposição quiseram atingir-se os artigos 55.º e seguintes, inclusive 57.º, do decreto de 20 de Abril de 1911.
+
+Isso se vê nitidamente do confronto dêstes artigos com o artigo 43.º e com o citado artigo 18.º Quere dizer que com êsto artigo se teve precisamente em vista não fazer depender os actos do culto público, mesmo quando realizados nas praças ou vias públicas, de autorização prévia. A remissão que nêle se faz para as disposições sôbre o direito de reúnião refere-se só à exigência de participação prévia. Podem, por isso, realizar-se hojo procissões religiosas, mediante a simples participação feita pelo ministro da respectiva religião à competente autoridade administrativa, nos termos do artigo 2.º da lei de 26 de Julho de 1893, devendo presumir-se, de harmonia com o § único do artigo 4.º, que quem a faz está no gôzo dos seus direitos civis e políticos.
+
+Quanto ao toque de sinos, visto que constitui, e emquanto constitui, um acto do culto público, pode, nos termos do artigo 2.º do decreto de 22 de Fevereiro de 1918, ser realizado, independentemente de autorização ou participação, a qualquer hora, competindo à autoridade administrativa regnlar-lho a duração em condições que não inutilizem o fim a que visa.
+
+Nestas condições :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos:
+
+1.º Que se não ponham embaraços à realização de procissões ou outros cortejos de carácter cultual, desde que seja feita a competente participação prévia, que é exigida para, no decorrer do acto, a ordem ser convenientemente assegurada ;
+
+2.º Que se não ponham embaraços ao toque de sinos a qualquer hora, podendo regular a sua duração de for: ma compatível com o fim a que destina.
+
+Paços do Govêrno da República, 26 de Junho de 1929. — O Ministro da Justiça e dos Cultos, Mário de Figueiredo,

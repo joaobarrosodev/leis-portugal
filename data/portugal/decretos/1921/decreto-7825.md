@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7825-1921-578300
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7825-1921-578300
+  content_url: https://files.diariodarepublica.pt/1s/1921/11/23600/13761376.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:16:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2ae2d785488a31c6c76b55c4ada037ed6fdda74b69c7a1867c1df54a80d038e0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:16:52Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7825
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/23600/13761376.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/23600/13761376.pdf)
+
+Tendo-se suscitado dúvidas sôbre a situação ce atributções dos professores do música e canto coral das Faculdades de Letras, por não ter sido regulamentado o artigo 10.º da lei n.º 861, de 27 do Agosto de 1919;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa : .
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinto:
+
+Artigo 1.º Os professores contratados de música e canto coral das Faculdades de Letras, cuja categoria o vencimentos são os mesmos que os dos restantes professoros contratados das mesmas Iaculdades, terão a seu cargo: .
+
+1.º Reger a cadeira de música e canto coral, segundo os programas aprovados pelos conselhos das Faculdades;
+
+2.º Proceder à investigação e estudo das canções nacionais;
+
+3.º Dirigir os orfedos académicos.
+
+Art. 2.º O Govêrno inscreverá no orçamento do Ministório da Instrução Pública a verba necessária para a execução do artigo antorior.
+
+Art. 3.º Fiea revogada a legislação em contrário.
+
+O Ministro da Instração Pública assim o tenha entendido e faca executar. Paços do Govêrno da República, 23 de Novembro de 1921. — AnTÓXIO JOSÉ DE ÁLMEIDA — Francisco Alberto da Costa Cabral.
+
+MIRA ANAL A a nn An Zn E qrniaha AA?

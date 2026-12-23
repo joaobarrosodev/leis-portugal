@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6256-1919-350552
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6256-1919-350552
+  content_url: https://files.diariodarepublica.pt/1s/1919/11/24300/24452445.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:01:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0312e75ea313564755372ee3d0c978a924bf66be0111a548d9551dcb97b3eb43
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:01:20Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6256
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/24300/24452445.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/24300/24452445.pdf)
+
+Tendo cessado o estado de guerra, durânte o qual foi suspensa a exigência das condições de promoção ostabe-Iceidas peló decreto-lei de 25 de Maio de 1911, que reorganizou o exército, o considerando que essas condições são a garantia da capacidade profissional o da competôncia técnica dos. quadros, e que urge regressar à normalidade cm matéria de promoções : hei por bem, sob proposta do Ministro na Guerra, decretar 9, seguinte:
+
+Artigo 1.º Posteriormento a 80 de Junho do 1920, ne-“nhuma promoção sorá feita nos diferentes. quadros do exército sem quo o militar à promover satisfaça a todas as condições de promoção exigidas por lei, desde que tenha tido tempo para as satisfazer, total ou parcialmente, a contar de 1 de Janeiro do 1920.
+
+Art. 2.º As dispensas do condições de promoção ou oquivalências do doterminados serviços com aquelas condições estabelecidas posteriormente a 7 de Agosto de 1914 e ainda-não revogadas só são consideradas quando disserem respeito aos militares tendo foito parte do Corpo Expedicionário Portugues em França ou “das expedições militares ao. ultramar nas colónias, contra os alemães, prestando serviço por espaço do tempo: superior a seis mesos nas zonas de operações o com boas informações dos respectivos chefes, o
+
+S único. Estas dispensas são consideradas só para as condições oxigidas para a promoção ao pôsto imediato àquelo que possuia o militar na data om que foi desmobilizado.
+
+O Ministro da Guerra o faça publicar: Paços do Govêrno da República, 28 de Novembro do 1919. — AnTó-NIO JOSÉ DE ALMEIDA — Ilelder Arimando dos Santos Ri-

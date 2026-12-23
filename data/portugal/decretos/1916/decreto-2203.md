@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2203-1916-614088
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2203-1916-614088
+  content_url: https://files.diariodarepublica.pt/1s/1916/02/02000/00520052.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:12:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 100b658b5f283ff30a9763b7c5a4c2349bf72adabdd5e42999df4e84589add38
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:12:02Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2203
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/02/02000/00520052.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/02/02000/00520052.pdf)
+
+Segundo preceitua o artigo 17.º do regulamento dos Armazêns Gerais Agrícolas, aprovado pelo decreto n.º 206 de 7 de Novembro de 1913, são os depositantes obrigados a segurar as mercadorias pelo seu valor real, indossando as apólices de seguro à administração do Armazêm Geral Agrícola onde as mesmas mercadorias derem entrada.
+
+Esta disposição regulamentar é absolutamente indispensável no caso das mercadorias serem depositadas em regime de armazêm geral visto que por ôsse facto podem servir de garantia no caso de requisição de conhecimento de depósito e warrant..
+
+Quando, porêm, se trate de produtos recebidos, nos Armazêns Gerais, em depósito mercantil, nada justifica a formalidade exigida pelo citado artigo 17.º do regulamento de 7 de Novembro de 1913 desde que os depositantes declarem sujeitar-se aos prejuizos provenientes de qualquer sinistro. ,
+
+Nestas coudições, considerando que a exigência do seguro para as mercadorias depositadas em regime de simples depósito mercantil tem originado o retraimento por parte dos interessados em se utilizarem das vantagons que lhes pode oferecer a instituição dos Armazêns Gorais Agrícolas;
+
+Considerando que da circunstância de não poder o sognro ser feito por menos do três meses, resulta um grande prejuizo para os depositantes, quando as mercadorias apenas estão armazenadas durante alguns dias.
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa;
+
+Tendo em vista o preceituado no artigo 302.º da lei n.º 26, de 9 de Julho de 1913;
+
+Tomando em consideração o parecer do Conselho Su-“perior Técnico da Direcção Geral de Agricultura; e
+
+Sob proposta do Ministro do Fomento; .
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º O seguro das mercadorias recebidas nos Armazêns Gerais Agricolas, à que se refero o artigo 17.º do regulamento aprovado polo decreto n.º 200, de 7 de Novembro de 1913, só é obrigatório quando essas mercadorias fiquem depositadas em regime de armazêm geral.
+
+Art. 2.º Para as mereadorias recebidas nos Armazêns Gerais Agrícolas em depósito mercantil não é obrigatório O seguro a que se refere o artigo 17.º do regulamento citado no artigo quando os respectivos depositantes declarem que se sujeitam aos prejuízos ocasionados nes géneros depositados por ineêndio ou qualquer outro sinistro.
+
+Art. 3.º Ficam revogadas as disposições regulamenta res que contrariem as do presente diploma.
+
+O mesmo Ministro assim o tenha entendido e faça executar. Paços do Govêrno da República, 4 de Fevereiro do 1916. — Bernardino Machado — Antônio Maria da ilva.

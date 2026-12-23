@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17234-1959-433194
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17234-1959-433194
+  content_url: https://files.diariodarepublica.pt/1s/1959/06/14200/07280728.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:26:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f103bc030672e9709fab7348a6ceaa8faf1ebac109e1bb441b25057bed982aff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:26:13Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17234
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/06/14200/07280728.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/06/14200/07280728.pdf)
+
+Manda o Governo da “República Portuguesa, pelo Ministro do Uliramar, o seguinte:
+
+1.º Nos termos do artigo 18.º do Decreto n.º 35 770, de 29 de Julho de 1946, abrir em Angola os créditos especiais adiante discriminados, a adicionar à tabela de despesa ordinária do orçamento geral em vigor:
+
+a) Um de 45.000$$, destinado a suportar os encargos com a. renda de um andar no edifício pertencente à Associação Comercial do Luso, para instalação das de-” pendências dos serviços de justiça da comarca do Moxico e da Conservatória do Registo Predial, tomando como contrapartida as disponibilidades existentes na verba. . do capítulo 7.º, artigo 1014.º, n.º 1) «Serviços de economia e estatística geral — Despesas com o pessoal — Remunerações certas o pessoal em exercício — Pessoal dos quadros aprovados por lei — Vencimentos», da rteferida tabela de despesa.
+
+b) Um de 95.000$$, destinado a pagar o subsídio de campo ao pessoal do Museu de Angola encarregado da recolha e preparação de exemplares para a secção de Ciências Naturais, tomando como contrapartida as disponibilidades existentes na verba do capítulo 4.º, artigo 117.º, n.º 1), alínea oc) «Negócios indígenas — Diversos encargos — Encargos administrativos — Despesas de política indígena — Para as .escolas de preparação de autoridades gentílicas», da referida tabela de despesa.
+
+2.º Nos termos do artigo e diploma já citados, abrir em Moçambique um crédito especial de 12. 0008, a adicionar à tabela de despesa ordinária do orçamento geral em vigor, destinado a pagar no corrente ano a gratificação mensal de 1. 000% ao oficial ajudante de campo do comandante naval, por desempenhar as funções de director da Estação Radionaval cumulativamente com. as do seu cargo, nos termos do § 4.º do artigo 4.º do . Decreto n.º 42 111, de 19 de Janeiro de 1959, tomando como contrapartida as disponibilidades existentes ,na verba do capítulo 9.º, artigo 1501.º, n.º 1), alínea a) «Serviços de marinha — Despesas com o pessoal — Remunerações certas ao pessoal êm exercício — Pessoal dos quadros aprovados por lei — Vencimentos», da refe-“tida tabela de despesa.
+
+3.º Nos termos do artigo 7.º do Decreto- Lei n.º 23 367, de 18 de Dezembro de 1933, reforçar com a quantia de” 10.000$ a verba do capítulo: 10.º, artigo 252.º, n.º 2), alínea a) «Encargos gerais — Deslocações do pessoal — Ajudas de custo e “subsídios inerentes às deslocações fora da província — À pagar na metrópole»; da tabela de despesa ordinária do. orçamento geral de “Timor, tomando como contrapartida as disponibilidades existentes na verba do capítulo 4.º, artigo 120.º, n.º 1), alínea a) «Polícia Internacional e de Defesa do Estado — Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovados por lei — Vencimentos», da referida tabela de despesa.
+
+4.º Nos termos dos artigos 4.º e 6.º do Decreto n.º 37 879, de 8 de Julho de 1950, reforçar com a quantia'de 600.000$$ a verba do capítulo 8.º, artigo 1486.º, n.º 4) «Serviços militares — Despesas com o material — Despesas de conservação e aproveitamento — De material de defesa e segurança pública», da tabela de des- pesa ordinária do orçamento geral em vigor na província de Mocambique, tomando como contrapartida as disponibilidades existentes na verba do mesmo capítulo, artigo 1481.º, n.º 1), alínea &) «Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovados por lei — Vencimentos», da referida tabela de despesa.
+
+Ministério do Ultramar, 24 de Junho de 1959. — Pelo. ' Ministro do Ultramar, Alvaro Rodrigues da Silva Tavares, Subsecretário de Estado da Administração Ultramarina.
+
+Para ser publicada no Doletim Oficial de Angola, Moçambique e Timor. — 4. Silva Ta-Vvares.

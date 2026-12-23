@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15943-1928-608942
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15943-1928-608942
+  content_url: https://files.diariodarepublica.pt/1s/1928/09/20900/18611861.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:06:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6dbfa6e7a7383ce19aac94f02c344216d6d8d13928150b93102a959be98fb118
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:06:26Z'
+  checked_at: '2026-12-23T14:48:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15943
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/09/20900/18611861.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/09/20900/18611861.pdf)
+
+Considerando que não se justifica a referência que ao disposto no artigo 19.º do decrcto n.º 13:152, de.16 de Fevereiro de 1927, é feita no artigo 27.º do decreto n.º 15:019, de 28 de Jaueiro de 1928, que determina aproveitarem os funcionários adidos ao serviço nas se-eretarias dos liceus dos cmolumentos que nestes são co-
+
+, 1861 Tec ee— een a O brados, porquanto não existo relação alguma entre a'matória das referidas disposições de lei; .
+
+Considorando que por certo aquele artigo 19.º é mencionado por equivoro com o artigo 19.º do decreto n.º 13:056, publicado no Diário do Governo de 22 de
+
+Janeiro de 1927, pelo qual foi estabelecida a cobrança de emolumentos para o pessoal da secretaria dos liceus;
+
+Usando da faculdade que me confere o n.º 2.º do ar.
+
+tigo 2.º do decreto n.º 12:740, de 26 do Novembro de.
+
+1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 do Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinto: .
+
+Artigo 1.º É corrigida a redacção do artigo 27.º do decreto n.º 15:019, de 28 de Janeiro de 1928, a qual passa a ser a seguinte:
+
+Os funcionários adidos ao serviço das secretarias dos liceus aproveitam dos emolumentos cobrados nos termos do artigo 19.º do decreto n.º 13:056, publicado no Diário do Govêrno do 22 de Janeiro de
+
+1927.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades à quem o conhecimento e execução do presente decreto com fôrga de loi pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 11 de Sotembro de 1928. — AxTÓNIO ÓSCAR : DE Fragoso CARMONA — José Vicente de Freitas — José da Silva Monteiro— António de Oliveira Salazar — Júlio
+
+Hirnesto de Morais Sarmento — Anibal de Mesquita Guimarâães — Antônio Maria de Bettencourt Kodrigues-— José
+
+Dias de Aráijo Correia— José Bacelar Bebiano— Duarte
+
+Pacheco — Joaquim Mendes do Amaral.

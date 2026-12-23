@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23992-1934-464814
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23992-1934-464814
+  content_url: https://files.diariodarepublica.pt/1s/1934/06/13500/08190819.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:11:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 15b8f1603440e9c59baa4b231dc785d1d08ba54eb16aec2566b8d8418b87b818
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:11:54Z'
+  checked_at: '2026-12-23T14:48:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23992
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/13500/08190819.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/13500/08190819.pdf)
+
+Estão quási concluídas as obras autorizadas pelo deereto n.º 22:258, de 25 de Fevereiro de 1933, para limpeza da parte superior do Sado, nas quais têm sido empregados cêrca de 1:000 rurais.
+
+Motivos idênticos aos que levaram o Estado a empreender estas obras impõem a sua continuação nos lansos em que já haja elementos técnicos que sirvam de ase.
+
+Atendendo pois à necessidade de continuar a assegurar trabalho aos rurais dos distritos de Setúbal, Évora e Beja e à circunstância de a obra que vai realizar-se poder ser integrada no plano de melhoramentos da bacia idrográfica do Sado;
+
+Ouvido o Conselho de Ministros, nos termos do artigo 2.º do decreto n.º 19:485, de 11 de Março de 1931;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a realização da obra de regularização do lanço de Benagazil, da bacia do Sado, sob a direcção da Junta Autónoma das Obras de Hidráulica Agrícola, em regime de comparticipação com o Comissariado do Desemprêgo, ao abrigo dos artigos 109.º e 118.º do decreto n.º 21:699.
+
+& único. A Junta despenderá até à quantia de 887.270$, cota parte máxima de mão de obra e materiais.
+
+Art. 2.º Fica a Junta Autónoma das Obras de Hidráulica Agrícola autorizada a ocupar temporâriamente os terrenos para instalação de armazéns, estaleiros e caminhos de acesso durante o período de execução dos referidos trabalhos.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 11 de Junho, de 1934. AnxTÓNIO Óscar DE FRAGoso CARMONA — Duarte Pacheco.
+
+O o A 2 O O Dc Sr 2 do 0 ai 2 OD A OD GA DO A Pd DD E DO DA DD DS

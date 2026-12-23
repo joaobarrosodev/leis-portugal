@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36502-1947-637748
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36502-1947-637748
+  content_url: https://files.diariodarepublica.pt/1s/1947/09/21000/08590860.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:32:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f64c6617459dcde30ece52aa5d3970ec5a585db5b75d75364f8d3ec2032cd56b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:32:55Z'
+  checked_at: '2026-12-23T14:48:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36502
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/09/21000/08590860.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/09/21000/08590860.pdf)
+
+No decurso da última guerra foram criados pelo decreto-lei n.º 31:422, de 26 de Julho de 1941, os serviços telegráficos imperiais, para melhorar o intensificar as relações entre todos os territórios portugueses, atenuandose assim os graves inconvenientes resultantes da irregularidade das comunicações maritimas e aéreas.
+
+860.
+
+Com os mesmos objectivos propôs a Companhia Portuguesa Rádio Marconi, em Setembro de 1942, o estabelecimento, a título experimental, de tarifas mais redu- | zidas para os telegramas de imprensa (Z) e de saudações com textos fixos (SDS), a permutar entre os territórios portugueses do CAM com o ultramar durante essa fase aguda da vida internacional.
+
+Caminhando-se agora para a normalização das comunicações marítimas 6 aéreas, reconhece-se ter chegado a oportunidade de regularizar definitivamente os referidos serviços telegráficos, de acordo com as regras regulamentares de tarifação e o Convénio de execução de serviços telegráficos celebrado entre o Governo da República Portuguesa e a Companhia Portuguesa Rádio Marconi. |
+
+Com tal finalidade se publica o presente decreto, que estabelece novas normas tarifárias aplicáveis a telegramas do regime ultramarino dos serviços telegráficos imperiais, com o acordo da Companhia Portuguesa Rádio Marconi, nos termos' do artigo 23.º do seu contrato de concessão.
+
+Segundo essas normas, ficam reduzidas as taxas para os telegramas-cartas e enquadra se o serviço telegráfico . de saudações em código (SDS) no conjunto dos serviços regulares análogos (BF e PAX) com um coeficiente de tarifação que evita anomalias tarifárias em relação às demais categorias de telegramas.
+
+Assim, em obediência à base v da lei n.º 1:959, do 3 de Agosto de 1937:
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Governo decreta o eu promulgo o seguinte:
+
+“Artigo 1.º Designam-se por «Telegramas de saudades — SDS» os telegramas diferidos de saudações afectivas com textos fixos, a permutar entre as estações do triângulo CAM e do ultramar.
+
+§ único. Os textos para os telegramas SDS constarão de um código de saudades, a rever periddicamente, aprovado pelas Administrações Telegráficas da metrópole (CTT) e das colónias (CTTO).
+
+Art. 2.º Os coeficientes de tarifação e os mínimos de cobrança a aplicar no regime ultramarino às categorias de telegramas abaixo referidas passam a ser as seguintes a partir do dia 1 de Setembro de 1947:
+
+Categoria Cocficiento dos arara
+
+Noticiosos (4). cc cccccc. 0,2 10
+
+Vestivos (BF, PAX). +... ..... 0,5 10
+
+Saudades (SDS). . .. cc... 0 o 10
+
+Carta (C). . ...... cr. 0,5 20
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 10 de Setembro de 1947. — Antóxio Óscar DE Fragoso CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Teófilo Duarte — Manuel Gomes de Araújo.

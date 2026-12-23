@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21218-1932-557184
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21218-1932-557184
+  content_url: https://files.diariodarepublica.pt/1s/1932/05/10700/08200820.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:49:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a364659754209b5dcb578d816cf448a3e4184729a513da73a873e9809f539fe6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:49:38Z'
+  checked_at: '2026-12-23T14:48:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21218
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/10700/08200820.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/10700/08200820.pdf)
+
+Considerando que pelo decreto n.º 2:410, de 29 de Maio "de 1916, foi cedida à Oâmara Municipal do concélho do Barreiro a antiga igreja paroquial da freguesia de Palhais, a fim de ali se instalar uma escola de ensino primário geral, mediante a renda anual de 128;
+
+Considerando que, não tendo podido a cessionária, por circunstâncias independentes da sua vontade, dar ao edifício a aplicação que lhe fôra consignada, pretende agora fazê-lo, pedindo que, para ôsse fim, a cedência provisória seja convertida em definitiva;
+
+Atendendo à numerosa população infantil, em idade escolar, da freguesia de Palhais que, por falta de edifício conveniente, se vô privada de instrução, sendo necessário providenciar urgentemente ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Ministro da Justiça e dos Cultos:
+
+Hei por bem decretar que seja declarado sem efeito o decreto n.º 2:410, de 29 de Maio de 1916, cedendo, a título de arrendamento, à Câmara Municipal do concelho do Barreiro, para instalação duma escola, o edificio da antiga igreja paroquial da freguesia de Palhais e que êsto mesmo edifício com o terreno circundante seja definitivamente cedido à comissão administrativa da referida Câmara Municipal, para ser convenientemente adaptado a escola de ensino primário geral, mediante a indemnização pecuniária, para os efeitos do artigo 104.º da lei de 20 de Abril de 1911, de 1.000$, que serão pagos, logo depois da publicação dôste decreto, à Comissão Jurisdicional dos Bens Cultuais, por intermédio da comissão sua delegada no concelho do Barreiro, ficando a cedência sem efeito, sem indemnização ou restituição à cessionária, se ao prédio cedido não fôr dada a aplicação aqui designada ou se as obras de adaptação não estiverem concluídas no dia 80 de Junho de 1934.
+
+O Ministro da Justiça é dos Cuitos, assim o tenha entendido e faça executar. Paços do Govêôrno da República, 7 de Maio de 1932. — AxTóNIO ÓSCAR DE Fragoso Car-MONA — José de Almeida Eusébio.

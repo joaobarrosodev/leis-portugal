@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7302-1921-362903
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7302-1921-362903
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/02800/00920092.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:25:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5fbf9287657314932f7142cb7a53b19e857dc6c1d87ca9c6cd9ace9f05ded195
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:25:29Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7302
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/02800/00920092.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/02800/00920092.pdf)
+
+Considerando ser de equidade conceder um prazo de tolerância para o vasilhame estrangeiro atingido pelas disposições do decreto n.º 7:171, de 19 de Novembro último, regressar aos países de origem;
+
+Considerando que na concessão de tal prazo se encontram de acôrdo os representantes dos exportadores de vinhos e dos operários tanoeiros :
+
+Hei por bem, usando da autorização concedida ao Govêrno pela lei n.º 1:009, de 7 de Agosto último, sob proposta do Ministro das Finanças, e ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º É prorrogado por trôs meses o prazo de importação temporária da cascaria estrangeira, despachada antes de entrar em vigor o decreto n.º T:171, de 19 de Novembro de 1920, beneficiando desta concessão os lotes de cascos cujos pedidos de prorrogação tenham sido indeferidos depois da data do mesmo decreto.
+
+§ único. Fica o Govêrno autorizado a prorrogar o prazo de que trata êste artigo quando forem fundadas as razões apresentadas, pelos interessados.
+
+Art. 2.º Decorridas que sejam quarenta e oito horas sôbre a entrada dêste decreto em vigor, fica proibida a circulação da cascaria, a que se refere o artigo antecedente, dos armazêns para qualquer ponto do continente da República, com excepção daquela que directamente se dirigir para os cais de embarque, nos termos do § único do artigo seguinte.
+
+Art. 3º É fixado o prazo de sessenta dias para a casearia mencionada no artigo 1.º deste diploma seguir, vazia ou cheia, das adegas para os armazéns, donde só poderá sair directamente para os cais de embarque.
+
+S único. E obrigatória a declaração à respectiva estâneia alfandegária, com uma antecedência dé quarenta e oito horas, pelo menos, da remessa da cascaria das adegas para os armazéns, com indicação dos números dos cascos, capacidade e marcas respectivas.
+
+Art. 4.º Para cabal fiscalização do disposto neste decreto é obrigatório o manifesto, perante a alfândega importadora, dentro do prazo de quinze dias, de toda a casearia importada nos termos do artigo 1.º, indicando-se Os locais em que se encontra.
+
+Art. 5.º A fiscalização do disposto neste decreto fica a cargo das alfândegas, da guarda fiscal e do corpo da fiscalização dos impostos.
+
+Art. 6.º Este decreto entra imediatamente em vigor é .as contravenções do que nele se dispõe serão punidas conforme o artigo 9.º do decreto n.º 2 de 27 de Setembro de 1894.
+
+O Presidente do Ministério, o Ministro das Finanças e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 4 de Fevereiro de 1921. — AnTÓNIO JOSÉ DE Armeima — Liberato Damião Ribeiro Pinto — Artur Alberto Camacho Lopes Cardoso — Francisco Pinto da Cunha Leal — Alvaro Xavier de Castro — Júlio do Patrocinio Martins — Domingos Leite Pereira — António Joaquim Ferreira da Fonseca— António de Paiva Gomes — Augusto Pereira Nobre—José Domingues dos Santos — João Gonçalves.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7147-1931-530041
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7147-1931-530041
+  content_url: https://files.diariodarepublica.pt/1s/1931/07/16100/15041504.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:14:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2c661353ce20397afe34ed29cf22ad4c5decafeb9129785693413419892584d1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:14:56Z'
+  checked_at: '2026-12-23T14:48:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7147
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/16100/15041504.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/07/16100/15041504.pdf)
+
+Considerando que os. bilhetes de identidade passados pelas três repartições de Lisboa, Pórto e Coimbra dovem ser uniformes: mandá o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, determimar: l .
+
+1.º Os bilhetos de identidade expedidos-pelas repartições de Lisboa, Pôrto e Coimbra deverão ter impressa, respectivamente, a soguinte dosignação: «Arquivo de Identificação de Lisboa», «Arquivo de Identificação do Porto» o «Arquivo de Identificação de Coimbra» ;
+
+2.º. Esses bilhetos devem sempre indicar a localidade da residência do seu portador,-o seu estado civil e o nome do outro cônjuge, e.devem ser escritos, tanto quanto possível, cm francês e inglês;
+
+3.º As ropartições passarão obrigatóriamonte.os bilhetes- com estas formalidados desde 1 de. Outubro do corrente ano.
+
+"Paços do Govêrno da República, 11 de Julho de 1981. — O Ministro da Justiça e dos Cultos, José de ATmeida Eusébu..
+
+MINISTÉRIO DAS FINANÇAS

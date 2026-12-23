@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5500-1919-203983
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5500-1919-203983
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09300/07400740.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:54:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d97428b2a458be3b8039500400470268c16cb959140900930e06f0314d3aca85
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:54:06Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5500
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09300/07400740.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09300/07400740.pdf)
+
+Sob proposta dos Ministros da Justiça e dos Cultos e da Guerra, nos termos do artigo 191.º da lei de 20 de Abril de 1911, e para os efeitos do artigo 11.º e parágrafos do decreto n.º 3:356, de 22 de Fevereiro de
+
+Hei por bem decretar que os promotores de Jústiça-e representantes do Ministério Público, junto dos tribunais militares ou comuns, perante os quais se realizem julgamentos de quaisquer infracções, delitos ou crimes, que afoctem a sociedade, o Estado,ou as suas instituições, praticados por ministros de qualquer religião, remetam à 4.º Repartição da Direcção Geral da Justiça e dos Cultos certidões das sentenças econdenatórias ou absolutórias, no prazo máximo de 8 dias depois de transitarem em julgado.
+
+Das sentenças cuja ordem de execução competir ao Ministro da Ctuerra, nos termos do artigo 18.º do decreto n.º 5:377, de 11 de Abril de 1919, a remessa das certidões competirá à Repartição do Gabinete do mesmo Ministro.
+
+Paços do Govêmo da República, em 5 de Maio de 1919. — João po Canto m Castro SILVA ANTUNES — António Joaquim Cranjo— Antônio Maria Baptista. DOGDCÊDCIDSSSEAASSAOCOOO To

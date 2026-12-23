@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30649-1940-192175
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30649-1940-192175
+  content_url: https://files.diariodarepublica.pt/1s/1940/08/18800/08810881.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:39:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cc42ac9cae7b5e5e7c5441a4de3e7caed2846b25a5646533400e5b9a88b14465
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:39:15Z'
+  checked_at: '2026-12-23T14:48:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30649
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/08/18800/08810881.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/08/18800/08810881.pdf)
+
+Não é fácil a distinção entre certas qualidades de algodão em rama e os desperdícios da penteação de fibras compridas, que são susceptíveis de numerosas aplicações em que se substituem àquela matéria prima.
+
+A importação dêstes desperdícios faz baixar a do algodão em rama e implica uma deminuição da produtividade das taxas que se cobram para fomentar a exploração dêsse téxtil no Império Colonial, E a mesma a imposição aduaneira para -o algodão em rama não tinto e para os desperdícios, mas sôbre aquele incidem várias taxas que estes não suportam.
+
+Nestas condições, julga-se necessário, para evitar a consegiiente desordem dos preços de aquisição da matéria prima, sujeitar ao pagamento daquelas taxas os desperdícios, com exclusão dos provenientes da produvão colonial, e submeter a sua importação ao condicionamento exercido pela Comissão Reguladora do Comércio de Algodão em Rama.
+
+Assim, usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e. eu promulgo o seguinte:
+
+Artigo 1.º Passa a ser extensiva aos desperdícios do algodão em rama a aplicação das imposições estabelecidas para o algodão em rama pelos decretos n.º 27:702, de 15 de Maio de 1937, 28:697 e 28:698, de 25 de Maio de 19398, e 28:851, de 13 de Julho do mesmo ano.
+
+§ único. Exceptuam-se do disposto neste artigo os desperdícios do algodão colonial português, desde que sejam acompanhados de certificados de origem emitidos pela Junta de Exportação de Algodão Colonial.
+
+Art. 2.º É competente a Comissão Reguladora do Comércio de Algodão em Rama para exercer o condicionamento das importações de desperdícios de algodão, as quais só poderão ser efectuadas pelos comerciantes inscritos como importadores de algodão na Comissão Reguladora.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 14 de Agosto de 1940. — António ÓscAR DE Fragoso CARMONA — António de Oliveira Salazar — Francisco José Vieira Machado — João Pinto da Costa Leite.

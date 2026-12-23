@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37891-1950-481328
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37891-1950-481328
+  content_url: https://files.diariodarepublica.pt/1s/1950/07/14300/04550456.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:23:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d9bda6365554cd0cf252aed820ae541f9a77187435828070783f5e32650839e7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:23:39Z'
+  checked_at: '2026-12-23T14:48:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37891
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/07/14300/04550456.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/07/14300/04550456.pdf)
+
+Com fundamento nas disposições do artigo 3.º do Decreto-Lei n.º 24:914, de 10 de Janeiro de 1935, e mediante propostas aprovadas pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º São autorizadas as repartições da Direcção-Geral da Contabilidade Pública junto dos Ministérios abaixo designados a mandar satisfazer, em conta da verba de «Despesas de anos económicos findos» inscrita nos respectivos orçamentos do actual ano económico, as quantias seguintes:
+
+Ministério das Finanças
+
+Salários aos membros das comissões de avaliação de prédios urbanos por trabalhos efectuados no concelho de Espinho durante o mês de Novembro de 1949... erra aa 1.350$00
+
+Ministério dos Negócios Estrangeiros
+
+Abono das despesas efectuadas nos anos de 1947 e'
+
+1918 pelo Ministro de Portugal na China com o transporte dos seus móveis de Nauquim para Xangai e Macau 10. cr... a... a as. 66.891$00
+
+Ministério das Obras Públicas
+
+Despesas efectuadas no ano de 1949 por diversos serviços do Ministério provenientes de ajudas de custo, subsídios de viagem e de marcha, cun:ervação e limpeza e consumo de água e energia eléctica. .... cr rasa 25.056$30
+
+Ministério da Economia
+
+Encargos referentes a transportes € a consumo de água e de energia eléctrica contraídos pela Inspecção-Geral dos Produtos Agrícolas e Industriais no ano de 1949 .. B.0493870
+
+Despesa com a reparação da prensa e execução do cunho do selo em branco da 5.º Delegação da Inspecção-Geral dos Produtos Agricolas e Industriais na Casa da
+
+Moeda no ano de 1948 ..... 570800
+
+Despesas efectuadas no ano de 1949 pela Direcção-Geral dos Serviços lorestais e Aquicolas com a extinção de incêndios ocorridos nas matas nacionais e defesa preven-
+
+19.675$00 tiva contra fogos. .. .. cc. 28.294$70
+
+121.592$00 Art. 2.º Fica a Emissora Nacional de Radiodifusão igualmente autorizada a mandar satisfazer, em conta da verba de «Despesas de anos económicos findos» do seu actual orçamento privativo, a quantia de 58.816$90, das despesas resultantes dos trabalhos efectuados nos seus edifícios pelo Ministério das Obras Públicas.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 21 de Julho de 1950. — António Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa— Américo Deus Rodrigues Thomaz —José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.

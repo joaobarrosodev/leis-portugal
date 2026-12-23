@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3572-1923-316550
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3572-1923-316550
+  content_url: https://files.diariodarepublica.pt/1s/1923/05/10800/05650565.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:49:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a0b6e3f79fb94ad75340e1885b7d207c20941c07011aae30cdc91444c38f388d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:49:19Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3572
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/10800/05650565.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/10800/05650565.pdf)
+
+Havendo necessidade de harmonizar os descontos dos sargentos para amortização das suas dívidas de fardamento com os seus actuais vencimentos e preços dos artigos, de modo a obter-se 0 integral pagamento: manda o Govêrno da República Portuguesa, pelo Ministro da Guerra, aprovar e pôr em execução a seguinte alteração ao artigo 36.º das instruções para o serviço de fardamento, publicadas pela portaria n.º 2:523, de 26 de Junho de 1920, publicada na Ordem do Exército n.º 14, 1.º sério, do mesmo ano:
+
+Os descontos dos sargentos para amortização dos seus débitos de fardamento, que eram, pelo artigo 36.º das instruções para o serviço de fardamento, de 20 por cento do pré, passarão a ser de 20 por cento da totalidade dos seus vencimentos, excluindo apenas a melhoria e ajudas de custo de marcha ou residência eventual.
+
+Paços do Governo da República, 23 de Maio de 1928. — O Ministro dá Guerra, Fernando Augusto Freiria,
+
+[o traço ora 0

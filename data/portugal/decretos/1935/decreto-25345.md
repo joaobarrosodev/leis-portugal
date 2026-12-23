@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25345-1935-577883
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25345-1935-577883
+  content_url: https://files.diariodarepublica.pt/1s/1935/05/11200/06790680.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:16:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a15295d90847c23d61b3ded6992b240202fdefdc32aceba1e32a677ff2d3fa01
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:16:27Z'
+  checked_at: '2026-12-23T14:48:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25345
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/05/11200/06790680.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/05/11200/06790680.pdf)
+
+A comissão administrativa da Câmara Municipal de Ponte da Barca requereu, ao abrigo do decreto n.º 17:508, de 22 de Outubro de 1929, a expropriação de um prédio em ruínas, para ser demolido e, em consegiiência, se poder proceder ao alargamento da congosta que dá acesso ao Largo do Pelourinho, da vila sede do concelho.
+
+Foram ouvidos o Conselho Superior de Obras Públicas, nos termos do artigo 4.º da lei de 26 de Junho de 1912, e o Ministro da Justiça, sendo favoráveis os respectivos pareceres.
+
+Atendendo a que o Conselho de Ministros considerou de utilidade pública urgente a expropriação pedida ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, -o Governo decreta e eu promulgo o seguinte: ,
+
+Artigo 1.º Fica autorizada a Câmara Municipal de Ponte da Barca a expropriar, por utilidade pública urgente, um prédio urbano em ruinas, pertencente a diversos, sito no Largo do Pelourinho, 4 a 6, da vila sede do concelho, para alargamento da congosta que dá acesso ao referido Largo.
+
+Art. 2.º As obras a que se refere o artigo anterior terão início deutro de sessenta dias, contados da data em que a dita Câmara Municipal entrar na posse efectiva do prédio a expropriar, e devem estar concluídas dentro de seis meses, contados do seu início.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 17 de Maio de 1935. — Axróxio Óscar DE FRAGOSO CARMONA — Anlónio de Oliveira Salazar.

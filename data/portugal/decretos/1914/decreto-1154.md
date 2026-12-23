@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1154-1914-485215
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1154-1914-485215
+  content_url: https://files.diariodarepublica.pt/1s/1914/12/22600/13821382.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:26:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 955e1092362db38d7eedb700823c79af2f23c6aaf95fc1071822b1761daa6ad2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:26:32Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1154
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/22600/13821382.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/22600/13821382.pdf)
+
+Considerando. de urgente necessidade regulamentar a -. base 23.º da lei de 15-de Agosto-de 1914, que consignou os benefícios. a conceder aos açúcares coloniais no acto da sua importação na metrópole; .
+
+Usando da autorização concedida ao Govêrno pelo artigo 2.º. da mesma lei: o. Ve,
+
+-* Hei por bem, sob proposta do Ministro das Colónias, ouvido .o Conselho Colonial de Pautas e o de Ministros, aprovar o regulamento para a importação, na metrópole, dos açúcares coloniais, que faz parte integrante deste diploma. - ! Por ta . Vo + Os Ministros das Finanças e Colônias assim 9 tenham entendido e façam executar. Dado nos Paços da Repi. blica, em 28 de Novembro e publicado em 3 de Dezembro de 1914. == Manuel de Arriaga== António dos. Santos Lucas = Alfredo Augusto Lisboa de Lima.
+
+Regulamento para a importação dos açúcares coloniais
+
+Artigo 1.º É ampliado por mais vinte anos o regime actual da importação, na metrópole, dos açúcares de produção de Angolà e Moçambique, estabelecido pelo decreto de 2 de Setembro de 1901, e o mesmo regime é concedido por igual periodo à importação do açúcar produzido em. Cabo Verde até o limite de 1:000 toneladas.
+
+Art. 2.º Quando a importação na metrópole, do açúcar de produção dalgumas dessas colônias, exceder o limite máximo que lhe 6 marcado no artigo 1.º, considerar-se há êsse limite acrescido anualmente de 600 toneladas por cada uma das colónias de Angola e Moçambique, e 100 toneladas para a província de Cabo Verde.
+
+S§ 1.º O ano cultural, para os efeitos da lei de 15 d Agosto de 1914 e dêste regulamento, será o tempo detorrido desde 1 de Maio dêsso ano até 30 de Abril do ano seguinte, e todo O açúcar que, em qualquer ano, não fôr importado da metrópole até esta última data será considerado como pertencente ao ano cultural seguinte.
+
+- § 2.º O disposto neste artigo é aplicável à importação do açúcar colonial que fôr feita desde 1 de Maio do actual ano até 30 de Abril de 1915. ,
+
+§ 3.º A quantidade de açúcar cuja importação é permitida para cada uma das colónias, gozando das vantagens concedidas pelo regime a que se refere o artigo 1.º será, em. qualquer ano, superior de 600 ou 100 toneladas ao limite máximo- correspondente ao ano anterior. ' + Art. 3.º À redução de direitos, estabelecida no artigo-1.º, será sempre calculada sôbre o mais baixo direito aplicável ao mesmo género dontras procedências estrangeiras.
+
+Art. 4:º Emquanto não forem estabelecidas as novas carreiras de navegação para as colónias da África, a que se refere a base 23.º da lei de 15 de Agosto de 1914, manter-se há a protecção actual à navegação sob bandeira nacional, no que diz respeito à importação do açúcar colonial.
+
+Paços do Govêrno da República, em 28 de Novembro de 1914.== António dos Santos Lucas == Alfredo Augusto Lisboa de Lima. ore

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11874-1947-185732
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11874-1947-185732
+  content_url: https://files.diariodarepublica.pt/1s/1947/06/12800/05120512.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:09:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4232aa7f72667f626a50a38cafcdd39ddfe08b25bb5706b4855e6616b79a2fdc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:09:14Z'
+  checked_at: '2026-12-23T14:48:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11874
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/06/12800/05120512.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/06/12800/05120512.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro dos Negócios Estrangeiros, abonar, a partir de 1 de Abril de 1947, ao Consalado Geral de Portugal no Rio de Janeiro, pela verba da alínea a) do n.º 3) do artigo 37.º, capítulo 4.º, do orçamento em vigor, as importâncias mensais abaixo designadas, para ocorrer ao pagamento de salários ao pessoal assalariado do Consulado :
+
+Cruzeiros Vice-cônsul. .....ccccc. 3.000,00 Chanceler +. +... .... + 2.000,00 Caixa. .cccclcc rc. 1.600,00 Arquivista . «cc cc. 1.400,00 Escriturários, 6 a 1.200,00 . . .... 7.200,00 Dactilógrafos, 2 a 1.000,00. . . .... 2.000,00 Contínuos, 2 a 800,00 . +... .... “1.600,00
+
+18.800,00 (Não carece de visto ou anotação do Tribunal. - de Contas). .
+
+Ministério dos Negócios Estrangeiros, O de Junho de 1947. — O Ministro dos Negócios Estrangeiros. «José Caeiro da Matta.

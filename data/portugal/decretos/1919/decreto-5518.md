@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5518-1919-203850
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5518-1919-203850
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09500/07510751.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:53:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 485631bd1a4f4601519922e8b7fe279813baeee5211595a890d4c9ce9de2dff3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:53:51Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5518
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09500/07510751.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09500/07510751.pdf)
+
+Determina o § único do artigo 24.º do regulamento da Caixa de Reformas e Pensões dos Caminhos de Ferro do Estado, de 22 de Março de 1913, que a pensão de reforma não poderá ser, em caso algum, superior a 9008 anuais, e segundo o disposto no n.º 2.º do artigo 9.º do mesmo regulamento a cota mensal de pagamento a que são obrigados os contribuintes será de 5 por cento do vencimento fixo de categoria e exercício.
+
+Verificando-se porêm, pelas tabelas de vencimento actualmente em vigor, que há muitos fancionários cujo vencimento é superior àquela quantia, pelo que não é justo que lhes seja exigida cotização sôbre uma quantia superior à que é determinada como máximo da sua pensão de reforma, tanto mais que aquele máximo foi fixado à data em que o maior vencimento que percebia qualquer dos contribuintes era de 9009 anuais:
+
+Hei por bem, conformando-me com a proposta do Ministro dos Abastecimentos, aprovar a seguinte alteração do regulamento da Caixa de Reformas e Pensões dos Caminhos de Ferro do Estado, de 22 de Março de 1913:
+
+Substituição do § único do artigo 24.º
+
+Artigo 24.º: —§ único. A pensão de reforma não poderá em caso algum ser inferior a 36% anuais e nunca superior ao limite máximo estabelecido nas leis gerais.
+
+O Ministro dos Abastecimentos assim o tenha entendido e faça executar. Paços do Govêrno da República, 7 de Maio de 1919. — João DO CanTO E CASTRO SILVA ANTUNES — Luis de Brito Guimarães.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24205-1934-468010
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24205-1934-468010
+  content_url: https://files.diariodarepublica.pt/1s/1934/07/17000/13611361.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:11:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 04ff8578376febbd0e4d732aaaaa499f3f12ef474bc696873328bb0d28bee693
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +87,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:11:13Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 24205
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/07/17000/13611361.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/07/17000/13611361.pdf)
+
+Considerando que aos alunos actualmente inscritos na Faculdade de Medicina da Universidade de Lisboa faltam meios para adquirir conhecimentos práticos de tísiologia, por isso que o actual Hospital Escolar anexo àquela Faculdade, por deficiência de instalações, não pode receber nos serviços gerais de clínica médica é de patologia doentes portadores de tuberculose, pelo risco que a sua admissão acarretaria para os internados nas respectivas enfermarias; |
+
+Considerando, por outro lado, que o desenvolvimento da tuberculose no nosso País está atingindo cifras de morbilidade e de mortalidade tam assustadoras que, & bem da colectividade, é de absoluta necessidade possuírem os futuros médicos os mais minuciosos conhecimentos acêrca das múltiplas manifestações clínicas da doença, dos seus tratamentos e das medidas profiláticas a adoptar; |
+
+Atendendo ao que foi proposto pelo conselho escolar da referida Faculdade, nos termos do & 1.º do artigo 47.º do decreto n.º 19:678, de 1 de Maio de 1981; =
+
+Ouvida a secção do ensino superior do Conselho Superior de Instrução Pública;
+
+' Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Grovêrno deoreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º À cadeira do clínica terapêutica médica da Faculdade de Medicina da Universidade de Lisboa é transformada numa cadeira de clínica médica, especialmente destinada ano ensino das doenças do aparelho respiratório, que se designará por clínica de doenças pulmonares.
+
+Art. 2,º O pessoal e as instalações da actual cadeira de clínica propedôutica, no Hospital Escolar (hospital das elínicas gerais e especiais da Faculdade de Medicina . da Universidade de Lisboa), e bem assim o assistente que presta serviço na endeira de clínica terapôêntica médica, transitam para a cadeira de clínica de doenças pulmOonares,
+
+§ único. Emquanto não tiver sorviço privativo, o ensino da cadeira de propedênutica médica far-se-á nas três clínicas de medicina que o Hospital Escolar actualmente possue. «
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 21 de Julho de 1934.— ANTÓNIO ÓscaR DE FRAGOSO CARMONA -— Ántónto de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira— Manuel Rodrigues Júnior — Luia Alberto de Oliveira— Aníbal de Mesquita Guimarâãta — José Caeiro da Mata— Duarte Pacheco — Armindo Rodrtiques Monteiro — Sebastido Garoia Ramires — Leovigildo Queimado Franco de Sousa,
+
+DOCS DO DO OD OSD0S DOOU OS OODUIOSO

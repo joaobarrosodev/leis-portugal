@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7813-1921-578510
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7813-1921-578510
+  content_url: https://files.diariodarepublica.pt/1s/1921/11/23100/13581358.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:17:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cc4eed8c93a5c173b656d54ce71712f797c75b13ecce21cf4ff7eb59b194984e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:17:02Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7813
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/23100/13581358.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/23100/13581358.pdf)
+
+Sendo das mais urgentes conveniências da economia portuguesa reduzir, quanto possível, a importação dos combustíveis estrangeiros, assegurando o fornecimento e expansão das indústrias pela utilização da energia hidroeléctrica das correntes e pelo aproveitamento dos carvões nacionais ;
+
+Considerando que da realização dêstes objectivos hão-de resultar, em curto prazo, importantes compensações para o Tesouro Público e notáveis melhoramentos. na vida e trabalho da comunidade:
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, tendo ouvido o Conselho de Ministros, decretar o seguinte: '
+
+Artigo 1.º As mercadorias e artigos abaixo designados que no prazo de cinco anos, a partir de 1 de Janeiro de 1922, forem importados pelas alfândegas do continente o ilhas adjacentes pagarão os seguintes direitos de importação:
+
+Máquinas eléctricas, incluindo dinamos, alternadores, convertidores, transformadores, motores de corrente continua ou alternada e seus respectivos pertences:
+
+E quiberuma Até 50 quilogramas. . . .... 806 De 50até 100 » co. 05 De 100 até 500 » coco. BOL De 500 até 1:000 » coco 803 De 1:000 quilogramas para cima ...... 802 Tubos soldados para condutas forçadas e respectivas peças de ligação e fixação. . ... 402 Art. 2.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 17 de Novembro de 1921. — Axrónio Josi DE ÁLMEIDA — Carlos Henrique da Silva Maia Pinto — Vasco Guedes de Vasconcelos — Francisco Xavier Peres Trancoso— João Evangelista Pinto de Magalhães — João Manuel de Carvalho — Alderto da Veiga Simões — Vasco Borges — Tomás Fernandes — Francisco Alberto da Costa Cabral — Antão Fernandes de Carvalho.

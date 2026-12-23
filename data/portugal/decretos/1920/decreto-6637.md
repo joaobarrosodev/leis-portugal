@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6637-1920-348174
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6637-1920-348174
+  content_url: https://files.diariodarepublica.pt/1s/1920/05/10800/07290729.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:56:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3f164ade2371734779f9cd482807f628af0dcee80dbb520ade9bb25fd7a1c40b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:56:17Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6637
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/10800/07290729.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/10800/07290729.pdf)
+
+Considerando que o artigo 23.º do decreto n.º 5:492, de 2 de Maio de 1919, mantêm o imposto municipal de revenda sôbre a aguardente produzida no distrito do
+
+Fanchal a partir de 1 de Janeiro de 1920;
+
+Considerando que "o § 5.º do mesmo artigo torna dependente de regulamentação a distribuição do referido imposto pelas câmaras municipais do distrito do Funchal;
+
+Considerando que as câmaras municipais têm o direito de participar desde já do beneficio que o deereto citado lhes distribuiu:
+
+Hei por bem, sob proposta do Ministro da Agricultara, decretar o segninte:
+
+Artigo 1.º O imposto municipal de revenda mantido pelo decreto n.º 5:492, de 2 de Maio de 1919, á de 1820 por decalitro, conforme foi votado pelas câmaras municipais do distrito do Funchal, e será arrecadado pelos tesoureiros de finanças.
+
+Art. 2.º A cobrança deste imposto terá por base a avença frita perante a Junta Geral do distrito e por ela são igualmente responsáveis os fabricantes.
+
+Art. 3.º Os fabricantes não poderão iniciar a laboragão sem haverem entrado com a importância do imposto de retenda na tesouraria de finanças do respectivo concelho.
+
+§ 1.º O imposto de revenda poderá ser pago em quatro prestações trimestrais adiantadas, sendo a primeira ao começar a laboragão, a segunda até 1 de Julho, a terceira até 1 de Outabro e a quarta até 1 de Janeiro.
+
+§ 2.º Para êste efeito os fabricantes assinarão termo de responsabilidade perante o secretário de finanças do concelho onde exercerem a sua indústria.
+
+Art. 4.º O imposto munieipal de revenda recai sôbre toda a aguardente produzida.
+
+8 único. Da aguardente que fôr exportada a Alfandega do Funchal fará o reembolso do imposto de revenda qos exportadores na proporção estabelecida no artigo 6.º dêste decreto, deduzindo a respectiva importância das receitas municipais por ela arrecadadas.
+
+Art. 5.º Os empregados de finanças que intervierem na cobrança do imposto municipal de revenda têm direito às percentagens que as leis estabelecem para a cobrança, dos demais impostos.
+
+haras npncnremompo bre gana nhA ha one a nafh
+
+Art. 6.º À distribuição do imposto do revenda é feita pela seguinte forma:
+
+“ Câmara municipal do Funchal, 50 por cento; idem da Câmara de Lôbos, 7 por cento; idem da Ribeira Brava, 4 por cento; idem da Ponta do Sol, 5 por cento; idem da Calhota, 7 por cento; idem do Porto Moniz, 4 por cento; idem de S. Vicente, 4 por cento; idem de Sant'Ana, 4 por cento; idem do Machico, 6 por cento ; idem do Santa Cruz, 6 por cento; idem do Porto Santo, 3 por cento.
+
+Art. 7.º Esto decreto entra imediatamento em rigor, e revoga a legislação em contrário.
+
+Os Ministros do Intorior, das Finanças c da Agricultura assim o tenham entendido .o façam executar. Paços do Govêrno da República, 25 de Maio de 1920. — ANTÓNIO JosÉ DE ALMEIDA — António Maria Baptista — Francisco de Pina Esteves Lopes — João Luis Ricardo,

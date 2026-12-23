@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3604-1923-318931
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3604-1923-318931
+  content_url: https://files.diariodarepublica.pt/1s/1923/06/12300/06220622.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:52:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fbc85d443ce97f5dde9fe5fc748908ee5061d2c68e1ce8e14267d9b22d50aeea
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:52:20Z'
+  checked_at: '2026-12-23T14:49:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3604
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/12300/06220622.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/12300/06220622.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, que, nos termos da alínea a) do & 6.º do artigo 47.º do decreto com fôrça de lei n.º 5:781-J, de 10 de Maio de 1919, e cm conformidade com o parecer do Conselho Superior de Minas e Servigos Geoló- . gicos (Secção de Águas), seja autorizado o aumento da taxu do inscrição médica para as Caldas de S. Jorge, situadas na freguósia de S. Jorge, concelho da Feira, distrito de Aveiro, para 159, devendo, porém, só este aumento poder ser cobrado depois de estar a funcionar a comissão de iniciativa a que se refere a lei n.º 1:152,
+
+1 SERIB — NOMERO 128 de 23 de Abril de 1921, e segundo o & 1.º do artigo 2.º e 8 5.º do artigo 3.º do respectivo regulamento de 24 de Fevereiro de 1922.
+
+" Paços do Govêrno da República, 9 de Junho de 1923. — O Ministro do Trabalho, Alberto da Cunha Rocha Sa-

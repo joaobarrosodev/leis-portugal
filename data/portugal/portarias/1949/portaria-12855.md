@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12855-1949-258501
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12855-1949-258501
+  content_url: https://files.diariodarepublica.pt/1s/1949/06/12700/04190420.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:08:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 215d0b19a187adb0ad6777e992170709fc03476a1d6af1ec5268dbd153dac0a0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:08:46Z'
+  checked_at: '2026-12-23T14:49:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12855
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/06/12700/04190420.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/06/12700/04190420.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, abrir os seguintes créditos especiais, destinados a suportar os encargos com reparações em curso no Palácio da Junqueira:
+
+1) Nos termos do artigo 13.º do Decreto n.º 35:770, de 29 de Julho de 1946:
+
+a) Na colónia da Guiné, um de 12.182$28, com contrapartida nas disponibilidades das seguintes verbas da tabela de despesa ordinária do seu orçamento geral em vigor:
+
+CAPÍTULO 7.º
+
+Artigo 176.º, n.º 1), alínea a) «Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovados por lei — Vencimentos». ., ..... 9.155$00 Artigo 176.º, n.º 2) «Despesas com o pessoal —
+
+Remunerações certas ao pessoal em exercicio — Pessoal contratado» . ...cc... T.027328
+
+12.182$28 b) No Estado da Índia, um de 14.458$29, com contrapartida nas disponibilidades da verba do capítulo 4.º, artigo T7.º, n.º 1) «Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovados por lei — Vencimentos», da tabela de despesa ordinária do orçamento geral daquele Estado em vigor;
+
+c) Na colónia de Macau, um de 18.941$34, com contrapartida nas disponibilidades da verba do capítulo 4.º, artigo 102.º, n.º 1) «Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovados por lei — Vencimentos», da tabela de
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

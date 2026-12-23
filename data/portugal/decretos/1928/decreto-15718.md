@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15718-1928-587253
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15718-1928-587253
+  content_url: https://files.diariodarepublica.pt/1s/1928/07/15900/14901491.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:27:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f5207e376677895b245cafebcf73769cfae4517e764cc98b30270aa99c727696
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:27:53Z'
+  checked_at: '2026-12-23T14:48:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15718
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/15900/14901491.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/15900/14901491.pdf)
+
+Atendendo 20 que requereu a sociedade anónima Compagnie Cotonnitre du Mozambique, legalmente constituída na Bólgica e com zede em Bruxelas, pedindo a aprovação dos seus estatutos para poder legitimamente exercer a sua indústria e comércio nas colónias portuguesas, designamento na colónia Ge Moçambique ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do docroto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Ministro das Colônias :
+
+Tei bom decretar:
+
+Artigo 1.º São aprovados os estatutos da sociedade anónima, com sede em Bruxelas, Compagnie Cotonnidre du Mozambique, cuja tradução, feita por tradutor ajuramentado dos tribunais belgas, vai assinada pelo Ministro das Colónias.
+
+Art. 2.º A referida sociedade, no tocante às suas relações com o Govêrno Português; o govêrno geral de Moçambique e o do território da Companhia de Moçambique, fica sujeita às mesmas regras que a sociedade anónima inglesa Mozambique Industrial & Commercial Company, designadamente às do decreto n.º 6:383, de 20 de Janeiro do 1920.
+
+Art. 3.º Em tudo o mais que se relacione com a sua actividade, exercida ou a exercer no território da Companhia de Moçambique, a mesma sociedade fica sujeita às leis e normas de direito que vigorarem nesse território, incluindo as relativas à competência dos tribunais e mais autoridades constituídas.
+
+Art. 4.º Nenhum texto ou cláusula do contrato pelo qual a referida Mozambique Industrial & Commercial Company transferin os sens direitos sôbre algodão e gados para à Compagnie Cotonnitre du Mozambique, assim como dos actos de constituição e organização dêsta última, torá validade contra os textos, cláusulas, determinações on prazos fixados nos decretos de concessão da Companhia 'de Moçambique e nos seus estatutos.
+
+Art. 5.º A aprovação a que se refere o presente decreto é concedida nos termos e pará, os efeitos do decreto de 23 de Dezembro de 1899 e sem prejuízo do disposto no decreto de 17 de Maio de 1897 o demais legislação aplicável à Companhia de Moçambique.
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido o faça executar.
+
+Para ser publicado no «Boletim Oficial» da co-' lónia de Moçambique.
+
+Paços do Govêrno da República, 30 de Junho de 1928. -—- Antróxio Oscar DE Fragoso Carmona — .José Bacelar Bebiano.
+
+DE EKDEIDED TS TOLOS DDT OT DOC <ora

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6133-1919-359172
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6133-1919-359172
+  content_url: https://files.diariodarepublica.pt/1s/1919/09/19700/20632063.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:17:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 42e549c156e49f1f565ccf9deeee115c8788080bcbdfa25c2b4d25174f5c30dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:17:17Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6133
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/09/19700/20632063.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/09/19700/20632063.pdf)
+
+Convindo especificar as restrições estabelecidas no deereto n.º 6:075, do 2 do corrente, atendendo ao que me representaram os Ministros de todas as Repartições e usando da autorização concedida pela lei n.º 491, de 12 de Março de 1916: hei por bem, ouvido o Censelho de Ministros, decretar o seguinte:
+
+Artigo 1.º As restrições e formalidades aduaneiras estabelecidas nas condições 1.%e 2.º do artigo 1.º do deereto n.º 6:075, de 2 do corrente, são as seguintes: «1 É prolbida a exportação, reexportação, trânsito ou baldcação para a Alemanha das seguintes mercadorias:
+
+a) Armas, munições e material de guerra de qualquer natureza: b) Gases asfixiantes, tóxicos ou similares, bem como todos.os líquidos e substâncias análogas, material para o seu fabrico, conservação e emprêgo ;
+
+e) Carros blindados, tanks ou engenhos similiares, podendo ser aplicados a fins militares;
+
+&) Submarinos de guerra ou comércio; .
+
+e) Aeronayes e seus pertences, incluindo motores o acessórios. . .
+
+2.* Não é permitida a importação das seguintes mercadorias vindas da Alemanha:
+
+a) Ouro;
+
+d) Armas, munições e material de guerra de qualquer natureza;
+
+c) Objectos, máquinas e quaisquer materiais provenientes de demolição de navios de guerra alemães de qualquer tipo; -
+
+" d). Material de acronáutica militar e naval.
+
+3.º” A exportação.e reexportação para a Alemanha de gado, géneros alimentícios e mercadorias, cuja saída actualmente depende de autorização especial, regular-se hão pelos diplomas vigentes. '
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 27 de Setembro de 1919. — João Do Canto E Cas-TRO SILVA ANTUNES— Alfredo Ernesto de Sá Curdoso — Artur Alberto Camacho Lopes Cardoso —Francisco da Cunha Rego Clhúves— Helder Armando dos Santos Rideiro —Silvério Ribeiro da Rocha e Cunha —dJodo Carlos de Melo Barreto—Ernesto Júlio Navarro — Alfredo Rodrigues Gaspar —Joaguim José de Oliveira— José Domingues dos Santos — César Justino de Lima Alves.

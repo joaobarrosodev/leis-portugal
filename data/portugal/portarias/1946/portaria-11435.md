@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11435-1946-155222
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11435-1946-155222
+  content_url: https://files.diariodarepublica.pt/1s/1946/07/16900/06880688.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:49:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9761798fa86b118b4eb434ad9d90727e1e9161a3f8d6912c7aad3df908a1aa78
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:49:04Z'
+  checked_at: '2026-12-23T14:49:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11435
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/07/16900/06880688.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/07/16900/06880688.pdf)
+
+Reconhecendo-se a insuficiência do prazo fixado no n.º 2.º da portaria n.º 11:413, de 4 de Julho do corrente ano, para a entrega dos requerimentos e mais documentação relativa à inscrição dos indivíduos abrangidos pelo artigo 2.º do decreto-lei n.º 35:721, de 26 de Junho últixo; sendo também de' admitir a hipótese de alguns daquelos indivíduos terem exercido a profissão exclusivamento em obras do Estado; o convindo ainda osclarecer o disposto na alínca d) do seu n.º 1.º:
+
+Manda o Goveruo da República Portuguosa, pelo Ministro das Obras Públicas e Comunicações :
+
+1.º Que sejam prorrogados, respectivamente, até 31 de Agosto e 15, 20 o 30 de Setembro do corrente ano os prazos a que se referem os n.º 2.º e 3.º da portaria n.º 11:413, de 4 de Julho de 1946.
+
+2.º Que os documentos a que se refere a alínea c) do n.º 1.º da citada portaria possam também emanar dos serviços competentes do Ministério das Obras Públicas e Comunicações, no caso do o candiduto ter oxercido a sua actividade exclusivamente em obras do Estado.
+
+3.º Que se esclareça terem de ser engenheiros civis os engenheiros a que se refere a alínea d) do n.º 1.º da mesma portaria.
+
+Ministério das Obras Públicas e Comunicações, 30 de Julho de 1946.— O Ministro das Obras Públicas e Comunicações, Augusto Cancella de Abreu.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9745-1924-543525
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9745-1924-543525
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/11900/07710771.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:34:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cc24f74c576c47a40ade9fa0e7900c58b020fca25909e94f32c1e2956536e1ab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:34:44Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9745
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11900/07710771.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11900/07710771.pdf)
+
+Tendo o Conselho da Faculdade de Medicina da Universidadoe do Fôrto proposto, nos termos do § 2.º do artigo 57.º do decreto n.º 4:652, de 12 de Julho de 1918, que seja transformada a cadeira de História da Medicina e de Deontologia em um curso semestral; e que a cadeira de Bacteriologia e Parasitologia e o curso sea mestral de clínica das molestias inficiosas sejam desdobrados em duas cadeiras, a de Bacteriologia e doenças inficiosas e a de Parasitologia e doenças parasitárias ;
+
+Considerando que a referida proposta teve parecer favorável do Senado Universitário, nos termos do n.º 5.º do artigo 13.º do decreto n.º 4:553, de 6 de Julho de 1918, e que não traz aumento de despesa;
+
+Ouvidas as instâncias competentes;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portu-“guesa:
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte:
+
+Artigo 1.º E convertida em curso semestral a cadeira de História da Medicina e de Deontologia da Faculdade de Medicina da Universidade do Pôrto.
+
+Art. 2.º A cadeira de Bacteriologia e Parasitologia e o curso semestral de Clínica das moléstias inficiosas da mesma Faculdade são desdobrados em duas cadeiras: de Bacteriologia e doenças inficiosas, e de Parasitologia e doenças parasitárias.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 29 de Maio de 1924. — MaxueL TEIXEIRA GOMES — Helder Armando dos Santos Ribeiro.

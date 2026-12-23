@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5660-1919-271601
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5660-1919-271601
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09809/10701071.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:35:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 32efaef0c48af58c7342a694957ae23445c68e1921e87dfb82a3d80cb57bd1d5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:35:41Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5660
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10701071.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10701071.pdf)
+
+Tendo a experiência demonstrado a necessidade de modificar algumas das disposições do decreto n.º 4:177, de 27 de Abril de 1918, para melhor corresponder ao desempenho da missão que cabe à guarda fiscal;
+
+Considerando que a distribuição dos serviços da Secretaria pelas três secções não se acha de molde a representar a divisão do trabalho tam necessário para se conseguir o aperfeiçoamento e a especialidade dos mesmos serviços : t
+
+Em nome da Nação, o Govérno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte :
+
+Artigo 1.º Que a doutrina dos artigos 4.º e 6.º do decreto n.º 4:177, de 27 de Abril de 1918, seja substituída pela seguinte : '
+
+Artigo 4.º À Repartição Superior da Guarda Fiscal divide-se em quatro secções:
+
+§ 1.º a 1.º secção compete: recrutamento, movimento de oficiais e praças, registo de matricula dos oficiais da repartição, listas de antiguidade dos oficiais do quadro especial, dos sargentos ajudantes o primeiros sargentos, informações dos oficiais e sargentos, serviço interno dos corpos e uniformes.
+
+2.º À 2.3 secção compete: relações de serviço com a Direcção Geral das Alfândegas e todos os assuntos relativos à fiscalização, disciplina, justiça, serviço de saúde, remonta, inspecção aos postos de socorros, registo dos cavalos e serviço especial das praças montadas.
+
+§ 3.º a 3.º secção compete: organização do orcamento da guarda fiscal, processo e fiscalização de todas as despesas das fórças da mesma guarda, liquidação dos- vencimentos dos oficiais do quadro especial e das praças julgadas incapazes com direito à reforma, pensões, registo de carga e movimento de material de guerra e dos artigos de mobília e utensílios, tombo dos edifícios, aquisição de material de guerra e de fardamento e inspecção das respectivas oficinas e depósitos, processo e liquidação dos vencimentos dos oficiais do exército reformados ou do quadro da reserva que tenham servido na guarda fiscal, exame à escrituração e contas do Montepio da mesma guarda e inspecção às cantinas.
+
+§ 4.º À 4.º secção compete: redacção do Boletim oficial da guarda fiscal, diplomas a publicar no Diário do Gosêrno, reformas dos oficiais do quadro éspecial e das praças, concursos; registo da correspondência ds secretaria e seu arquivo, serviço do expediente, detalhe do serviço do pessoal menor e arranjo da secretaria.
+
+Art. 6.º O pessoal da Repartição Superior e Comando da Guarda Fiscal é o seguinte: .
+
+- Comandante e chefe da Repartição, coronel de infantaria.

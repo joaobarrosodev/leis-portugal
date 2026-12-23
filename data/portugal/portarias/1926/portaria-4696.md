@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4696-1926-162658
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4696-1926-162658
+  content_url: https://files.diariodarepublica.pt/1s/1926/08/18900/11521152.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:53:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5450ae2c6e379e7d6c8431cf53fd0155a9dd13061d534e08365c41896ed8307a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:53:15Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4696
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/18900/11521152.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/18900/11521152.pdf)
+
+Convindo fomentar e desenvolver no País o gôsto pelas excursões marítimas, nomeadamente aquelas que se realizam ao longo da costa de Portugal, tornando assim conhecidas as suas naturais belezas;
+
+Atendendo a que pelos especiais conhecimentos que tanto das margens dos rios como dos detalhes da própria eosta marítima têm os mestres costeiros; e
+
+Considerando que, embora a legislação vigente estabeleça qual a categoria do oficial pilôto a quem pertence o comando de barcos de determinada tonelagem, não pode deixar de concordar-se que, em simples excursões de recreio dentro da área da pequena cabotagem e à vista da costa, são suficientes os conhecimentos profis-* Bionais dos mestres costeiros e maquinistas fluviais para a bom têrmo conduzirem o navio; e
+
+"Atendendo à dificuldade que por vezes surge de haver oficial piloto que aceite o fazer a matrícula por uma viagem de duração inferior a vinte e quatro horas:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, o seguinte:
+
+Dentro da área: dos respectivos departamentos maritimos e em excursões de recreio por tempo não superior a vinto e quatro horas podem os proprietários de embarcações de tráfego local matricular nos seus navios maquinistas fluviais e mestres costeiros de comprovada competência.
+
+Paços do Govêrno da República, 23 de Agosto de 1926. — O Ministro da Marinha, Jaime Áfreixo.
+
+“MINISTÉRIO DOS NEGÓCIOS ESTRANGEIROS

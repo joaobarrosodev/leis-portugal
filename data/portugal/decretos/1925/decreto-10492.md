@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10492-1925-436212
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10492-1925-436212
+  content_url: https://files.diariodarepublica.pt/1s/1925/01/02200/00970098.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:36:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eff07d4591520f26dc0709a28e5183315e47aacf0098368a745d3580308d6483
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:36:45Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10492
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/02200/00970098.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/02200/00970098.pdf)
+
+Sendo necessário manter a realização simultânea das provas escritas em Lisboa, Pôrto e Ponta Delgada dos concursos a realizar para 0 provimento dos lugares de secretários de finanças de 1.º, 2.º e 3.º classe e chefes fiscais do quadro da Direcção Geral das Contribuições e Impostos;
+
+Tendo a falta de meios de transporte impedido que o júri a funcionar em Ponta Delgada seguisse ao seu : destino a tempo de começarem as provas após a conclusão em Lisboa das que em 26 do-corrente tiveram início para directores de finanças de 2.º classe;
+
+Reconhecendo-se que, em face do reduzido número de candidatos a examinar naquela ilha, 6 mester tomar providências tendentes a facilitar a missão do respectivo Júri, que poderia ser prejudicada pela dificuldade existente nas comunicações entre o continente e as ilhas adjacentes, e ainda evitar um maior dispêndio para o Estado com uma longa e escusada permanência ali aguardando que em Lisboa e Porto tivessem lugar as provas para chefes fiscais ;
+
+E sendo conveniente obstar a que dentro de cada classê os respectivos candidatos tenham de resolver pontos em condições de desigualdade, como sucederia se fôssem divididos por turnos diários:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, que sejam revogados os 88 2.º, 6.º e 8.º do artigo 5.º e o artigo 11.º do programa mandado observar pela portaria n.º 4:195, de 10 de Setembro de 1924, substituindo-os pelas seguintes disposições : - Artigo 1.º As provas escritas para os lugares de secretários de finanças de 1.º, 2.º e 3.º classe e chefes fiscais do quadro da Direcção Geral das Contribuições e Impostos serão realizadas respectivamente nos dias 9, 11, 13 e 16 de Fevereiro próximo, para o que em cada um dos referidos dias deverão comparecer, num único turno, todos os candidatos aos lugares da mesma classe ou categoria.
+
+§ único. A admissão dos candidatos à prova oral será anunciada oportunamente, sem indicação de valores, em listas afixadas à porta da sala dos concursos.
+
+Paços do Govêrno da República, 28 de Janeiro do 1925. — O Ministro das Finanças, Manuel Gregório Pestana Júnior.
+
+EXDEEDG DOCS ADDED TT

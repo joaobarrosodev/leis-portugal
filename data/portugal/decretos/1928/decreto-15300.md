@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15300-1928-646362
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15300-1928-646362
+  content_url: https://files.diariodarepublica.pt/1s/1928/03/07500/06520652.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:40:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 873c64a7d63a83701e8a10cc53b6a3aec8bf9bcf34ba9cd55c3c7b0bf135ec83
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:40:07Z'
+  checked_at: '2026-12-23T14:48:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15300
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/07500/06520652.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/07500/06520652.pdf)
+
+Tendo passado a constituir encargo do Estado, por fôreu do disposto no artigo 28.º do decreto n.º 15:035, de 16 de Fovereiro do 1928, o pessoal e os serviços da polícia cívica dos distritos do Funchal, Ponta Delgada e Angra do Heroísmo;
+
+E sendo necessário habilitar o Govêrno a fazer face ao aludido encargo, no decorrer do actual ano económico;
+
+Usando da faculdade que me confero o n.º 2.º do ar-“ tigo 2.º do decreto n.º 12:740, de 26 do Novembro de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º E aberto no Ministério das Finanças, a favor do do Interior, um crédito especial da quantia do 308 057850, que ficará inscrita no capítulo 4.º, artigos 20.º e 24.º do orçamento do segundo dos referidos Ministérios do corrente ano económico, «Segurança pública—Pessoal dos quadros e material o despesas diversas das polícias de segurança pública dos demais distritos», distribuída pela seguinte forma:
+
+Artigo 20º:
+
+Angra do Heroismo. . 90.000$00
+
+Funchal. ...... 140.000$00 . Ponta Delgada .. . 74.000$00 304.000$00 ,
+
+Artigo 24º:
+
+Angra do Heroismo. . 225500
+
+Funchal, . 3.607 850
+
+Ponta Delgada . 225800 4057 550 s080 s50
+
+TO MOBONTES Art. 2.º Té anulada igual quantia na verba descrita nos mesmos capítulo e artigo 20.º do referido orçamento, sob a rubrica «Polícia de segurança pública do Lisboa».
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram c façam cumprir e guardar tam inteiramento como nêle so contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 31 de Março de 1928. — AnxtrÓxIO ÓSCAR DE Fragoso Carmona — José Vicente de Freitas — Munuel Rodrigues Júnior — Abilio Augusto Valdês de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Itodrigues — Alfredo Augusto de Oliveira Machado e Costa— Artur Ivens Ferraz — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa,

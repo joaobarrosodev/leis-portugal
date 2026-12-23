@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5319-1919-204986
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5319-1919-204986
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/06300/04810481.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:58:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0c021edf6c0d546c6e14eb5d8b4ab908d57269f5ea8f479e4b5ba7d7e7d330e2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:58:08Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5319
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06300/04810481.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06300/04810481.pdf)
+
+Considerando que o decreto n.º 5:001 estabeleceu no artigo 478.º, n.º 33.º, a título de subsídio para fardamento, vários abonos anuais ao pessoal menor, efectivo, dos quadros da Administração Geral dos Correios e Telógraios ;
+
+Considerando que as obrigações estabelecidas no. regulamento de uniformes abrangem por igual efectivos e supranumerários : . .
+
+Em nome da Nação, o CGovêrno da República Portuguesa decreta, e eu promulgo, para valer como lei o seguinte: |
+
+Artigo 1.º O n.º 33.º do artigo 478.º do decreto n.º 5:001 fica assim redigido: ,
+
+38.º A título de subsídio para fardamento, e nas condições e com as obrigações estabelecidas no regulamento de nniformes, haverá os seguintes abonos anuais :
+
+Contínuos, carteiros e boletineiros, chauffeurs e cocheiros e serventes em serviço na Administração Geral, nas inspeeções
+
+" enasescolas. +... cc. cs 24800 Distribuidores . .... 0... 0. « 12800 Chefes de guardas-fios, guardas-fios é serventes, excluídos os acima indicados e tratadores . +... cc cc... 10500 Os distribuidores, guardas-fios o serventes, supranumenários, só têm direito ao abono a que se refere Esto número, quando tenham prestado serviço num período não inferior a sessenta dias, a contar da data da sua admissão.
+
+* Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publiear. Paços do Govêrno da República, 24 de Março de 1919. — João po Canto E CASTRO SILVA ANTUNES — José Relvas — Francisco Manuel Couceiro da Costa — António de Paiva Gomes — António Maria de Freitas Soares — Tito Augusto de Morais — Júlio do Patrocinio Martins — Domingos Leite Pereira — Augusto Dias da Silva — Jorne de Vasconcelos Nunes.

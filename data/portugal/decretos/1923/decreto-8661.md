@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8661-1923-338449
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8661-1923-338449
+  content_url: https://files.diariodarepublica.pt/1s/1923/02/03600/02230223.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:38:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bf6e8461a3b9cc255b99a4e3de34b2e9154e6ced9d2fef734198f41e19219e6d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:38:56Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8661
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/02/03600/02230223.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/02/03600/02230223.pdf)
+
+Tendo o Banco Agrícola e Indastrial Visiense pedido para introduzir algumas alterações ao seu estatuto, aq qual foi dada a necessária autorização especial por decreto de 22 de Junho de 1909;
+
+* Concordando com o parecer do Conselho Saperior do Comércio e Indústria;
+
+Cumpridas as formalidades preceituadas pelo decreto n.º 7:868, de 5 de Dezembro de 1921:
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, conceder as alterações requeridas com as seguintes modificações :
+
+O artigo 7.º ficará redigido da seguinte forma: «A gerência, de acôrdo com o conselho fiscal, poderá proceder a uma nova emissão de acções, podendo estas ser nominativas ou ao portador, de valor nominal iguai ao das já emitidas e de preço, gurantias e preferências que tiverem por mais convenientes, devendo o seu pagamento ser realizado em prestações de 25 por cento».
+
+Ao & 8.º do artigo 10.º acrescentar-se hão as palavras «a favor do Banco», suprimindo o n.º 5.º do artigo 14.º
+
+Ao final do artigo 47.º acrescentar-se hão as palavras «avisando prôviamente os depositantes».
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça executar. Paços do Govêrno da República, 21 de Fevereiro de 1923.-- Axrónio JOSÉ DE ALMEIDA — João Teixeira de Queiroz Vuz Guedes.

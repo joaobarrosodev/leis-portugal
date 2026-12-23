@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1853-1919-367036
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1853-1919-367036
+  content_url: https://files.diariodarepublica.pt/1s/1919/06/12000/16511651.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: df977b0861eaf59bb0902b580edfaa22d9fba3d4a353694e9a8580a2380fa7b9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:49Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1853
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/12000/16511651.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/12000/16511651.pdf)
+
+Tendo sido, pelo artigo 1.º do decreto n.º 5:787-I, aumentados os vencimentos do pessoal empreiteiro da Imprensa Nacional de Lisboa e sendo necessário fixar os subsídios que a respectiva Caixa de Socorros lhes devo abonar quando se encontrem doentes ;
+
+Considerando que, pelo artigo 17.º do mencionado decreto, foi elevado o subsídio à Caixa de Socorros da Imprensa Nacional de Lisboa, c que convêm esclarecer à aplicação que lhe poderá ser dada, permitindo-se à mesma Caixa melhorar as condições de vida dos roformados da Imprensa Nacional, alguns dos quais se encontram nas mais precárias circunstâncias :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, ouvida a Comissão Administrativa da Caixa de Socorros da Imprensa Nacional do Lisboa e à Direcção Geral do mesmo estabelecimento:
+
+1.º Que as médias dos operários empreiteiros do ano de 1918, a que se refere o artigo 440.º do regulamento do 20 de Outubro de 1913, se considerem aumentadas, desde 1 de Junho último, de 60 por cento, e que para o cômputo das médias de 1919 se olevem na mesma proporção de 60 por cento as férias dôsse ano que foram pagas sem o mencionado aumento;
+
+2.º Que aos actuais reformados da Imprensa Nacional de Lisboa possa à Direcção Geral da mesma Imprensa, ouvida a Comissão Administrativa da respectiva Caixa de Socorros, conceder uma subvenção, paga pela mesma Caixa, não excedento a 68 por quinzena para aqueles cujas pensões de reforma sejam iguais ou inferiores a 1520 diários e a 4850 por quinzena para aqueles cujaspensões sejam superiores a 1820 diários.
+
+Paços do Govêrno da República, 23 de Junho de 1919. — O Ministro do Interior. Domingos Eeite Pereira,

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2809-1916-258316
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2809-1916-258316
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/23800/10611061.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:12:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e981e85796ed589e143b6ad701900933ec0efc71d3779036af5329b6cb2aa709
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:12:51Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2809
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/23800/10611061.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/23800/10611061.pdf)
+
+Tendo o governador geral de Angola publicado a portaria n.º 7 (extra), de 13 de Fevereiro de 1915, criando seis companhias indígenas de infantaria, numeradas de 28 a 28, com a composição máxima fixada no decreto com força de lei, de 4 de Agosto de 1914;
+
+Considerando que estas unidades se destinaram a reforçar a guarnição militar da colónia, a fim de se dotarem os distritos de Lunda e Benguela com mais duas companhias cada um, e os de Quanza e Congo com mais uma companhia cada um dêles ;
+
+Usando da faculdade concedida ao Govêrno pelo artigo E do deergto com fôrça de lei, de 14 de Novembro de
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar o seguinto:
+
+Artigo 1.º É aprovada à criação de seis companhias indígenas de infantaria, numeradas de 23 a 28, com a composição máxima fixada no decreto com fórça de lei, de 4 de Agosto de 1914, para refórço da guarnição militar da colónia de Angola.
+
+Art. 2.º Fica revogada q legislação em contrário.
+
+O Ministro das Colônias assim o tenha entendido e faça executar, Paços do Govêrno da República, 24 de Novem-Bro de 1916. BERNARDINO MACHADO — António José de lmeida. cm memo

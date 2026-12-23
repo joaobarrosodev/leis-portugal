@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35937-1946-149674
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/35937-1946-149674
+  content_url: https://files.diariodarepublica.pt/1s/1946/11/25500/10631063.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:29:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 15fd1002482a41aba7f49b942e4f32e5c303b48352a786333c0f6921d3794ca5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +87,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:29:00Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 35937
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/11/25500/10631063.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/11/25500/10631063.pdf)
+
+Sendo indispensável providenciar para que na construção de navios mercantes e de pesca no estrangeiro não deixem de ser consideradas as modificações de estrutura que a eventual instalação de armamento determine e, também, para que esses navios não deixem de possuir um equipamento radiotelegráfico que assegure um serviço de comunicações eficiente;
+
+Convindo, por outro lado, definir a quem compete arcar com os encargos que resultem das modificações de estrutura e de equipamento radiotelegráfico que forem determinadas, quer se trate de navios construídos no estrangeiro, quer em estaleiros nacionais; = promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º À concessão de antorizações para a construção de navios mercantes e de pesca no estrangeiro passará a ficar condicionada à obrigação que os armadores que as requeiram assumirão de submeterem os respectivos projectos à aprovação da Direcção da Marinha Mercante e de fazerem executar as alterações que por ela forem determinadas.
+
+8 único. Os projectos a que este artigo se refere consistem nos planos e especificações que as disposições legáis em vigor já exigem aos construtores nacionais.
+
+Art. 2.º A Direcção da Marinha Mercante, no estudo dos projectos, deverá ouvir o Estado Maior Naval quanto às modificações de estrutura a considerar para a eventual instalação de armamento e quanto ao equipamento radiotelegráfico a instalar nos navios para que fique assegurado um serviço de comunicações eficiente.
+
+Art. 3.º Serão suportados pelos armadores os encargos resultantes das modificações determinadas quanto a equipamento radiotelegráfico dos navios; serão igualmente de conta dos armadores os encargos resultantes das modificações na estrutura dos navios de pesca e na dos navios mercantes destinados a carreiras reservadas à bandeira nacional ou subsidiadas pelo Estado; nos navios mercantes que se destinem a outras carreiras serão os encargos relativos às modificações de estrutura divididos em partes iguais pelos armadores e pelo Estado.
+
+8 único. Os encargos que competirem ao Estado serão satisfeitos pela verba que o orçamento do Ministério da Jlarinha destinar a armamento e equipamento de navios.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 9 de Novembro de 1946. — AnTóNIO Óscar DE FraGOSO CARMONA — Ántónio de Oliveira Salazar — Júlio Carlos Alves Dias * Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite— Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — Augusto Cancella de Abreu — Marcello José das Neves Alves Caetano — José Caeiro da Matta — Clotário Luiz Supico Ribeiro Pinto.

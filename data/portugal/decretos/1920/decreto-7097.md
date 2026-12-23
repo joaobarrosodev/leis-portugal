@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7097-1920-393434
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7097-1920-393434
+  content_url: https://files.diariodarepublica.pt/1s/1920/11/22500/15461546.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:51:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ac3ff660ae8cfc04e09837a2b468a911de402b0bd16793074e21f54ece1d9925
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:51:57Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7097
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/22500/15461546.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/22500/15461546.pdf)
+
+Considerando que é absolutamente indispensávol tomar providências enérgicas que se oponham à desmedida especulação dos comerciantos e intormediários, operada com os géneros considerados de primeira necessidade ;
+
+Tendo em vista os elevados encargos actuais da lavoura nacional, mas convindo que a protecção a conceder-lhe, assegurando preços remuneradores para os mais importantes produtos agrícolas, não sirva de incentivo à especulação, mesmo por parte dos produtores;
+
+* Atendendo a que o azeite é um dos géneros cujo preço excessivo últimamente atingido vai alêm do limite razoável, e que é necessário impedir que o facto de se estar ém presença duma safra escassa, dê margem ainda a uma maior subida, pela detenção do artigo e retralmento nas vendas;
+
+Usando da faculdade que me confere o n.º 8.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919, e da autorização concedida ao Govêrno pela lei n:º 1:009, de 7 do Agosto último: bei por bem decretar o seguinte:
+
+Artigo 1.º De harmonia com o artigo 7.º do regulamento dos Serviços de Estatística Agricola, aprovado pelo decreto com fôrça de lei n.º 4:634, todos os produtores o fabricantes de azeite são obrigados a manifestar a produção dêste género dentro do prazo e nos term 2 prescritos nos artigos .8.º e 12.º do citado regulamento.
+
+Art. 2.º O comércio do azeite da colheita do ano agricola corrente será regulado pelas disposições de um decreto especial, considerando-se desdo já nulas e sem nenhum efeito quaisquer transacções que hajam sido realizadas ató o presente e que venham a fazer-se sôbre bases diversas das estabelecidas nesse diploma. :
+
+Art. 3.º A fim de reconhecerem as necessidades de azeite da indústria nacional de conservas de peixo, a Di- ' reeção Geral da Economia e Estatística Agricola inquirirá das respectivas fábricas o consumo normal do referido produto e o provável até 31 de Outubro do próximo ano de 1921, e bem assim arrolará as existências actuais dêsse artigo nas mesmas fábricas.
+
+Art. 4.º O Govêrno nomcará uma comissão encarregada de propor o regime especial que há-de regular o comércio do azeite, de harmonia com o disposto no artigo 2.º do presente decreto.
+
+O Presidente do Ministério e Ministro da Agricultura e os Ministros de todas as mais Repartições assim o tonham entendido e façam executar. Paços do Govêrno da República, 6 de Novembro de 1920. — Antóxio José DE ALMEIDA -- António Joaquim Granjo — Felisberto Alves Pedrosa — Artur Alberto Camacho Lopes Curdoso — Inocêncio Camacho Rodrigues — Helder Armando dos Santos Ribeiro — Ricardo Pais Gomes — João Carlos de Melo Barreto — Francisco Gonçalves Velhinho Correia— Manuel Ferreira da Rocha— Júlio Dantas — Júlio Ernesto de Lima Duque.
+
+PAPAI SIS PIPA CL A PAD DD O

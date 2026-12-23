@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7186-1920-394353
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7186-1920-394353
+  content_url: https://files.diariodarepublica.pt/1s/1920/11/24300/16541654.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:52:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6d895195cab1745e63d4f63a0b5e8d8f99338b5cfe23d66433b0312e201dd109
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:52:54Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7186
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/24300/16541654.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/24300/16541654.pdf)
+
+Não prevenindo o decreto com fórça de lei de 22 de Maio de 1911, na parte relativa à regência de cadeiras no impedimento dos respectivos proprietários, todas as hipóteses que podem suscitar-se quanto à substituição de professores ;
+
+Havendo conseghentemente dificuldades em que os professores do quadro aceitem a regência doutras cadeiras alêm daquelas de que são proprietários, porque acumulando o magistério da estola com outras profis- Sões nem sempre dispõem de tempo para substituir os professores licenciados ou. impedidos por outros moti-Vos;
+
+Dando-se mesmo a circunstância de que, para determinadas cadeiras de especialização, não há no quadro normal do magistério professores com as habilitações precisas para poderem substituir os seus respectivos proprietários ;
+
+Tornando-se, por conseguinte, necessário providenciar relativamente à insuficiência do artigo 26.º do mencionado decreto com fórça de lei, que preceitua sôbre os impedimentos dos professores da Escola da Arte de Representar : .
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte:
+
+Artigo 1.º E autorizado o director da Escola da Arte de Representar, tendo préviamente ouvido o Conselho Escolãr, a propor ao Ministro da Instrução Publica a substituição dos professores impedidos por indivíduos estranhos ao corpo docente e que sejam do competência especial e comprovada.
+
+Art. 2.º Os professores substitutos estranhos ao quadro do pessoal docente da Escola, receberão, durante o tempo que exercerem o magistério, os vencimentos que deveriam competir ao professor ou professores substituídos.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govarno da República, 29 de Novembro de 1920. — AxTóxio José ui ALs méIDA — Júlio Dantas.
+
+ANDES SPSE PPS APPLIED IADS CD dna o a
+
+IariTN3A NACIONAL CD: LISEN,

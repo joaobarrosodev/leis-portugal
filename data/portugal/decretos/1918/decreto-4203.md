@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4203-1918-402919
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4203-1918-402919
+  content_url: https://files.diariodarepublica.pt/1s/1918/05/09600/05990599.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:58:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5ffe5caf5dcda221d6316f555328a05304ab1b6da75ad1e09235c3f8181e460e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:58:59Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4203
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/09600/05990599.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/09600/05990599.pdf)
+
+Atundendo ao que requereu a Anglo-Portuguese (East Africa) Concessions, Limited, sociedado anónima por acções, legalmente constituida em Inglaterra, com v capital de 50:000 libras esterlinas, para poder legitimamente exercer a sua indústria e comércio, e adquirir e explorar quaisquer concessõos mineiras ou doutra natureza, nos territórios das colónias e possessões ultramarinas da República Portuguesa, especialmente na África Oriental, o aí entrar no exercício das explorações industriais é comerciais, que são o scu fim é objecto, conforme os respectivos estatutos e título da sua constituição :
+
+Hei por bem decretar, sob proposta do Ministro das Colônias, o seguinte:
+
+Artigo 1.º São aprovados os estatutos da Anglo-Portugueso (East Africa) Concessions, Limitod, socicdado anónima por acções, logalmente constituída em Inglaterra, para exploração comercial, industrial e mineira, com a faculdade de adquirir quaisquer bens mobiliários ou imobiliários nas colónias portuguesas, designadamenta na Africa Oriental, estatutos que se acham publicados no Diário do Govêrno n.º 27, 3," série, de 2 de Feverciro do corrente ano, a páginas 263 a 271.
+
+§ único. Fica entendido que quaisquer espécies de concessões feitas pelo Ctovêrno Português a outros individuos ou sociedades só poderão scr transíbridas para a referida sociedade mediante licença especial do mesmo Govêrno, depois de cumpridos os preceitos legais.
+
+Art. 2.º A Anglo-Portuguese (East Africa) Concessions, Limited, pelo que respeita à sua acção em território português, fica em tudo, e por tudo, sujeita às leis e tribunais portugueses.
+
+Art. 3.º Fica revogada a legislação em cantrário. O Ministro das Colónias o faça publicar. Paços do Go vêrno da República, 27 de Abril de 1918. — Sidónio Pais — Jodo Tamagnini de Sousa Barbosa.

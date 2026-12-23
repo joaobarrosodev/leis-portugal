@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11302-1946-339644
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11302-1946-339644
+  content_url: https://files.diariodarepublica.pt/1s/1946/03/06700/01950195.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:07:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 07257baf98697f305e9e4c8d3862dd8536ccda655ce1c51f680a75dde69b02cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:07:12Z'
+  checked_at: '2026-12-23T14:49:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11302
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/06700/01950195.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/06700/01950195.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 7.º do decreto n.º 23:367, de 18 de Dezembro de 1933, que seja reforçada com 30.000$ a verba da tabela de despesa do orçamento geral da colónia de Macau em vigor consignada a «Ajudas de custo inerentes às deslocações fora da colónia, a pagar na metrópole», saindo a contrapartida das disponibilidades da verba do n.º 1) do artigo 191.º, capítulo 8.º, da mesma tabela.
+
+Para ser publicada no «Boletim Ofictal» da colónia de Macau. .
+
+Ministério das Colónias, 29 de Março de 1946. — O Ministro das Colónias, Marcello José das Neves Alves Caetano.

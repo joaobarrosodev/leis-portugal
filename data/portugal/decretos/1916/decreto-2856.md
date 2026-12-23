@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2856-1916-261487
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2856-1916-261487
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/24200/10951095.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:16:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1eeaf678e97f661ad75b1fbc1da2518f62c5fc5179a448f49bce43bc7612e87e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:16:26Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2856
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/24200/10951095.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/24200/10951095.pdf)
+
+Atendendo ao estado de guerra em que se encontra a Europa, o qual perturbando a economia nacional, torna, pelo excessivo preço dos transportes, difícil a exploração de determinadas indústrias, entre elas a da extracção do óleo das baleias pescadas no sul da colónia de Angola;
+
+Considerando que é urgente que se tomem medidas de carácter provisório, para que a reforida indústria continue à sua regalar laboração, tanto mais que ela interessa às nações aliadas, devido à natureza do produto fabricado;
+
+Ouvido o Conselho Colonial e o Conselho de Ministros, e usando da faculdade concedida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar o seguinte:
+
+Artigo 1.º É reduzido a 2 por cento ad valorem o direito de exportação de 5 por cento, estabelecido no artigo 10.º da lei n.º 58, de 16 de Julho de 1913, para o óleo de baleia que de Angula se destinar à portos estrangeiros.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça execntar. Paços do Govêrno da República, 29 de Novembro de 1916. — BERNARDINO MACHADO —- .Íntónio José de Almeida. gem

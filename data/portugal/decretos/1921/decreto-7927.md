@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7927-1921-579551
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7927-1921-579551
+  content_url: https://files.diariodarepublica.pt/1s/1921/12/25400/15461546.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:18:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0897401cebac77bff98aad962b72dd2c8f66eb253faefad043c32c59b673fe21
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:18:17Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7927
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/25400/15461546.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/25400/15461546.pdf)
+
+Considerando que o decreto n.º 5:787-B ,estabelece as secções técnicas nas Escolas Primárias Superiores ;
+
+Usando da faculdade que me confere o n.º 3.º do ar-. tigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar 0 seguinte:
+
+Artigo 1.º Emquanto não forem regulamentadas as disposições do § 1.º do artigo 3.º do decreto n.º 5:787-B, são autorizados os conselhos das Escolas Primárias Superiores de Lisboa e Pôrto a criar dentro dos seus recursos actuais, provisôriamente e a título de experiência, a sua secção técnica comercial.
+
+Art. 2.º A regulamentação desta secção técnica é feita pelo conselho escolar.
+
+Art.º 3.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido o faça executar. Paços do Govêrmno da República, 15 de Dezembro de 1921. — AxTÓNIO JOSÉ DE ÁLMEIDA— Francisco Alberto da Costa Cabral. .
+
+Por ter saído com inexactidões, novamente se publica o arfiga 5.º do decreto n.9 7:867:
+
+Art. 5.º Em cada uma das zonas haverá um número de inspectores assim distribuídos :
+
+Zona do Pôrto— 17 inspectores.
+
+Zona de Coimbra — 16 inspectores.
+
+Zona de Lisboa — 14 inspectores.
+
+" Zona de Evora — 9 inspectores.
+
+Zona do Funchal — 2 inspectores.
+
+Zona de Ponta Delgada — 6 inspectores.
+
+§ 1.º Além dos inspectores das zonas haverá junto da Direcção Geral do Ensino Primário e Normal um imspector, a fim de fazer as inspecções extraordinárias que a mesma Direcção Geral ordene.
+
+§ 2.º Os inspectores são escolhidos por ordem de antiguidade entre os actuais inspectores, nos termos do artigo anterior.
+
+§ 3.º Os actuais inspectores que não ficarem colocados em virtude dêste decreto passarão à situação de disponibilidade, nos termos do artigo 5.º da lei n.º 971, de 17 de Maio de 1920, devendo ser colocados nas vagas que se forem abrindo no respectivo quadro.
+
+Por ter saido com inexaetidões, novamente se publica o aF= figo 1.º do decreto n.º 7:894:
+
+Ártigo 1.º A cultura geral dos candidatos ao magistéio das disciplinas que constituem os 1.º, 2.º, 3.º, 4.º 6 5.º grapos das Escolas Primárias Superiores será adquirida, Tespectivamente, nas Faculdades de Letras, nas Faculdades de Sciências, nas Escolas de Belas Artes e Normais Primárias, no curso normal de educação física e nos curgos de piano e harmonia dos Conservatórios,

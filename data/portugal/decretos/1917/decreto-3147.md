@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3147-1917-268793
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3147-1917-268793
+  content_url: https://files.diariodarepublica.pt/1s/1917/05/07800/03540354.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:27:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e3bedb45854f7fc9d4e4d9126111cf5ea6766020835c569f3483b7281b527188
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:27:36Z'
+  checked_at: '2026-12-23T14:46:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3147
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/05/07800/03540354.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/05/07800/03540354.pdf)
+
+Tendo-se suscitado dúvidas sôbre se deve considerar-se como território inimigo, para os efeitos do disposto nos artigos 7.º e 8.º do decreto n.º 2:350, de 20 de Abril de 1913, o território dos países aliados ocupados pelo inimigo;
+
+Considerando que a ampliação a êste último das referidas disposições, conforme o critério já adoptado por outros países aliados e por nós mesmos, no que diz respeito ao eontrabando de guerra, concorrerá dama maneira eficaz para o bloqueio económico dos impérios centrais;
+
+Atendendo ao voto da Comissão Permanente Internacional de Acção Económica;
+
+Ouvido o Conselho de Ministros; e
+
+Usando da autorização concedida pela lei n.º 491, de
+
+12 de Março de 1916:
+
+Hei por bem decretar o seguinte:
+
+Ártigo 1.º E equiparado a território inimigo, para os efeitos do disposto nos artigos 7.º e 8.º do decreto n.º 2:350, de 20 de Abril de 1916, o território dos países aliados ocupado pelo inimigo e emquanto tal ocupação existir,
+
+Art. 2.º Nos actos de comércio que, nos termos dos referidos artigos 7.º e 8.º, é proibido realizar com as | pessoas domiciliadas naqueie território, compreende-se a transferência de fundos. Fica porêm entendido que não são, para êste efeito, considerados actos de comércio as remessas de socorros em géneros ou dinheiro aos habitantes do território ocupado, quando essas remessas fo-
+
+IILLLLDELLDELLELLDLLLLDLILDLDLDLD AS 2 PD rem feitas pelo Govêrno da República ou por pessoas e entidades por fste autorizadas para tal fim.
+
+Paços do Governo da República, 18 de Maio de 1917,— BERNARDINO MACHADO — Augusto Soares.

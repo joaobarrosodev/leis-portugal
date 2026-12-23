@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11598-1926-207997
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11598-1926-207997
+  content_url: https://files.diariodarepublica.pt/1s/1926/04/08400/04310432.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:09:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 755707c500bf9f690cafb6eddf87cae08e93557667da51d5edb01e196a40d1e2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:09:21Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11598
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/04/08400/04310432.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/04/08400/04310432.pdf)
+
+Atendendo a que a Comissão de Administração do Fundo dos Departamentos, Capitanias e Delegações tem a seu cargo o fornecimento aos departamentos, capitanias e delegações de impressos, mapas e livros e a publicação da lista dos navios mercantes e das leis e regulamentos que interessam à marinha mercante e pescas;
+
+Considerando que aquela comissão despende avaltadas quantias com aqueles fornecimentos e publicações e tendo ela por isso proposto que no Ministério da Marinha se criasso o montasse o serviço de impressão e encaderna» çãos
+
+Considerando que da eriação dêste organismo não resulta qualquer aumento de despesa nas verbas orçamentais, antes pelo contrário resulta considerável economia por se dispensar o uso do meios dispendiosos como aqueles que actualmento existem para a publicação de ordens e mais documentos dispersos por vários serviços,
+
+Considerando que das despesas de instalação, montagem e manutenção dêste organismo não resulta qualquer emprêgo das verbas orçamentais;
+
+Considerando que o pessoal empregado neste sérviço não representa qualquer aumento aos quadros existentes;
+
+Coisiderando que a concentração de todos os trabalhos de impressão e encadernação num único organismo, represcnta economia acontaada:
+
+“Hei por bem, sob proposta do Ministro da Marinha e usando da faculdade que me confere o n.º 3.º do artigo 47.º dy Constituição Política da República Portuguesa, decretar o seguinte:
+
+Aítigo 1.º É criada a Imprensa da Armada, que funcionará anexa à Comissão de Administração do Fundo dos Departamentos, Capitanias e Delegações.
+
+“Art. 2.º A Imprensa da Armada é um estabelecimento militar destinado principalmente a fornecer as estações do Ministério da farinha de todos os trabalhos de que necessitarem, tanto de tipografia como de encadernação. '
+
+* Art. 3.º Em diploma especial serão devidamente regulamentados o funcionamento da Imprensa da Armada e:as condições dos fornecimentos indicados no artigo nnterior. o.
+
+Art. 4º Na parto administrativa a Imprensa da Armada observará todas as disposições legais em vigor e submeterá todas as suas resoluções e todas as suas contas ao exame o apreciação da Comissão Permanente Liquidatária do Rosponsabilidades.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+O Ministro da Marinha assim o tenha entendido e faça executar. Paços do Govêrno da República, 20 de Abril de 1926.— BeunanDiNO MacHaDO — Fernando Augusto Pereira da Silva.
+
+ISCA LES CDE *

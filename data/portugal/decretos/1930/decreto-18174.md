@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18174-1930-534221
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18174-1930-534221
+  content_url: https://files.diariodarepublica.pt/1s/1930/04/08000/06270627.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:25:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0d8a65bba929d1e3d55d4e1b4dcdaff7796a6f8a7b04902ecb16793630c28ea0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:25:52Z'
+  checked_at: '2026-12-23T14:48:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18174
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/04/08000/06270627.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/04/08000/06270627.pdf)
+
+Reconhecendo-se que o quadro actual de professores agregados excede as exigôncias do onsino nos liceus femininos e atendendo a que os serviços das professoras da referida categoria, que não forem necessários naqueles liceus, podem ser utilizados em liceus do frequência mixta; - -
+
+Rosultando economia para o Estado da redução gradual do número de professoras agregadas às proporções correspondentes à frequência dos liceus fomnininos;
+
+Usando da faculdade que me confero o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro do 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril do 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valor como lei, o seguinte: Artigo 1.º E fixado o seguinto quadro definitivo de professores agregados dos liceus: .
+
+Sexo masculino: 7 professores do 1.º grupo, 7 do 2.º, 4 do 3.º, 3 do 4.º, 5 do 5.º, 6 do 6.º, 7 do 7.º, 7 do 8.º o 4 do 9.º
+
+Sexo feminino: 2 professoras do 1.º grupo, 2 do 2.º, 1do3.º,1 do 4.º,2 do 5.º,1 do 6.º,1 do 7.º, 2 do 8.º el do 9.º .
+
+§ único. À medida que se forem produzindo vacaturas em cada um dos grupos em que as actuais professoras são em número superior ao que respectivamento lho compete no quadro fixado noste artigo irão sendo extintos os lugares a que as vacaturas respeitam até completa efectivação do referido quadro.
+
+Art. 2.º As actuais professoras agregadas podo ser dada colocação em liceus de frequência mixta quando os seus serviços não sejam necessários nos liceus femininos.
+
+tas § 1.º A colocação provista por âsto artigo deve obedocor inteiramento às disposições reguladoras da distribuição do pessoal doconto da rospoctiva categoria o só pode realizar-so depois de distribuídos todos os professoros agregados.
+
+S 2.º As disposições dôsto artigo não sorá dada execugiio no ano lectivo corrente.
+
+Art. 3.º Às professoras colocadas em licous do frequência mixta deve ser distribuído serviço do preforôncia nas três primeiras classes do curso geral é em turmas do freqiência mixta.
+
+Art. 4.º Tica rovogada a legislação em contrário. Determina-so portanto a todas as autoridades a quem o conhecimento e execução do prosento decreto com fúrca de lei pertencer o cumpram e façam cumprir e guardar tam inteiramento como nôlo so contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 4 de Abril do 1930. — Antônio Oscar DE Fragoso CarMoNA — Domingos Augusto Alves da Costa Oliveira— António Lopes Mateus — Luts Maria Lopes da Fonseca — António de Oliveira Salazar — João Numorado de Aguiar — Luis António de Magalhães Correia— Fernando Augusto Branco — João Antunes Guimarães — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.

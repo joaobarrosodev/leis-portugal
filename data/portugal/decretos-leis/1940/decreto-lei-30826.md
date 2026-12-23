@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30826-1940-195999
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30826-1940-195999
+  content_url: https://files.diariodarepublica.pt/1s/1940/10/24800/12361236.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:50:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f50cc3cf9c07c2e0095b37e7451646d0e3157c723fb53e5910adc5da5f6d29ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:50:04Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30826
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/10/24800/12361236.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/10/24800/12361236.pdf)
+
+Tendo-se reconhecido a insuficiência do subsídio mensal dos mestres de valas dos serviços hidráulicos para custeio das despesas de transportes, fixado na tabela publicada no Diário do Govêrno n.º 170, 1.º série, de 22 . de Julho de 1932, em harmonia com o disposto no artigo 9.º do decreto n.º 21:426, de 30 de Junho do mesmo ano;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2,º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os mestres de valas dos serviços hidráulicos são equiparados aos chefes de conservação de estradas para o efeito da atribuição do subsidio mensal destinado a custeio das despesas de transportes.
+
+Art. 2.º Éste decreto-lei entrará em vigor em 1 de Janeiro de 1941.
+
+Publique-se e cumpra-se como nêle se contóm.
+
+Paços do Govêrno da República, 24 de Outubro de 1940. — AntTóNIO ÓscaR DE FrAGOSO CARMONA — ÁAntónio de Oliveira Salazar — Mário Pais de Sousa— Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Viera Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.
+
+COCO LCDOTSOOCTCOLDIOLOCTOCOLSOSIATOLTOS

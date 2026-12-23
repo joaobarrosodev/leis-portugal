@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7847-1934-465469
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7847-1934-465469
+  content_url: https://files.diariodarepublica.pt/1s/1934/06/14900/11271127.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:45:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5885634a487e7ca1176b58ae0b2289be7517a9e7c3bf7e24a555c00bd97b9797
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:45:15Z'
+  checked_at: '2026-12-23T14:48:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7847
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/14900/11271127.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/14900/11271127.pdf)
+
+Atendendo ao que foi solicitado pela Câmara Municipal do concelho de Vila Viçosa, distrito de m,vora, e ao parecer emitido pela Comissão de Heráldica da Associacão dos Arqueólogos Portugueses: manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que a constituição heráldica das armas, bandeiras e selo daquele Município seja a seguinte:
+
+De ouro com uma imagem de uma santa vestida de prata com manto azul, aureolada por nove estrêlas de azul sôbre um crescente de prata o ôste rematando um globo terrestre de azul envolvido por uma serpente de prata. A imagem acompanhada de duas tôrres, torreadas de vermelho, abertas e iluminadas de azul. Em chefe uma aspa vermelha acompanhada por duas quinas de Portugal. Coroa mural de prata de quatro tôrres. Bandeira de azul, tendo por debaixo das armas um listel branco com os dizeres: «Câmara Municipal de Vila Viçosa» em letras negras. Cordões e borlas de ouro é azul. Haste e lança de ouro. Selo circular, tendo ao centro as peças das armas, sem indicação de esmaltes. Dentro de dois círculos concêntricos os dizeres: «Câmara Municipal de Vila Viçosa».
+
+Ministério do Interior, 27 de Junho do 1934. —O Ministro do Interior, Antonino Raúl da Mata Gomes Pe-

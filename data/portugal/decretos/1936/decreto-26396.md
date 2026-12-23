@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26396-1936-686440
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26396-1936-686440
+  content_url: https://files.diariodarepublica.pt/1s/1936/03/05300/02740274.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:29:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0470d2b5f1ce43d121ee0f1735fa8d21366fdf2951a6ec50b4fa92731733ec53
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:29:23Z'
+  checked_at: '2026-12-23T14:48:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26396
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/05300/02740274.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/05300/02740274.pdf)
+
+Usando da faculdade conferida pelos n.º 3.º e 4.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+De harmonia com o artigo 438.º do Código Administrativo de 1896 é aprovado o quadro do pessoal da Misericórdia de Elvas, e bem assim os respectivos vencimentos anuais, o qual fica constituído da maneira seguinte:
+
+Pessoal mator :
+
+1 capelão-mor ...cccc cc. 4.800$00 1 castorário PA 8.400$00 1 amanuenso da secretaria . +... 6.000$00 1 enfermeiro-mor ....cccccs. 7.200$00
+
+Pessoal menor :
+
+6 irmãs hospitaleiras, a 1.200$ - 7.200$00 Iauzxilar. e cc c cc 1.200$00 1 cobrador e continuo +... .... 3.600$00 1 tesoureiro da igreja . . ..... 2.160$00 1 sangrador e barbeiro. . . .... 1.200$00 1 guarda-portão : . . cc. 1.800$00 1 serva da enfermaria de medicina de mulheres. . .. ão ciruraia” x 1.800$00 1 serva da enfermaria de cirurgia de mulheres. +, «cce. 1.800$00 1 servo da enfermaria de cirurgia de homens. ....ccccc cc. 1.920$00 2 servos da enfermaria de medicina de homens, a 1.920$ . . .... 3.840$00 1 serva da cozinha. . . ...... 300500 1 costureira. +... cc cc. 600300 1 engomadeira da roupa da igreja .. 36800 1 lavandeira do hospital . . .... 1.800$00 1 ajudante de lavandeira . .. ... 600800 1 lavandeira da roupa da igreja . .. 36500 Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 5 de Março de 1936. — AnTÓNIO ÓsCAR DE FRrAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa.
+
+EOSOCOCOOCOICKADCKCDDCOCA

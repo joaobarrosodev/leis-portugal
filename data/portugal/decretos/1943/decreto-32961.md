@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32961-1943-399822
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32961-1943-399822
+  content_url: https://files.diariodarepublica.pt/1s/1943/08/17000/05180518.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:58:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e7cb32074f1e858ea05b03ae9a7e1e8ebf050ce9c1b0b4fc0a8ee1858020a6b6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:58:08Z'
+  checked_at: '2026-12-23T14:48:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32961
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/08/17000/05180518.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/08/17000/05180518.pdf)
+
+Sendo necessário regular a pr estação no corrente ano das provas do concurso para juízes de direito nas colónias- por parte dos delegados do Procurador da República em serviço no Estado da Índia, visto que a dificuldade e a grande demora nas comunicações com essa colónia não permitem que se observe inteiramente o que sôbre a elaboração e remessa dos 'pontos está preceituado nos artigos 45.º e 49.º do decreto n.º 17:880, de 15 de Janeiro de 1930;
+
+Usando da faculdade conferida pelo artigo 10.º, § 1.º, º 9.º, da Carta Orgânica do Império Colonial e nos termos do § 2.º do mesmo artigo, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Nos concursos para juízes de direito nas colónias, a efectudr no ano corrente, ubservar-se-á o seguinte, quanto aos candidatos em serviço no Estado da Índia:
+
+l. — O júri de que trata o artigo 45.º do decreto º 17:880, de 15 de Janeiro de 1930, será constituído pelo presidente e pelos três juízes mais antigos da Relação de Nova Goa e pelo juiz de direito da comarca das Ilhas de Goa, sob a presidência do primeiro, competindo aos quatro últimos organizar os pontos para us provas escritas, tendo em atenção os artigos 46.º 47.º do citado decreto.
+
+Se na Relação não houver os três juízes, serão chamados para compor o júri os juízes dé direito das comarcas de Bardez, Salsete ou Quepém, pela ordem desta designação.
+
+I. — As provas serão prestadas, em. dia designado pelo presidente, de forma a poderem ser remetidas pelo primeiro transporte (de preferência nacional, sendo possível) ao Conselho Superior Judiciário das Colónias, para efeitos do artigo 56.º do referido decreto, depois ae cumprido rigorosamente o disposto nos artigos 54.º e 55.º
+
+JII. — Se, decorridos trinta dias sôbre a prestação das provas, não fôr possível fazer a remessa do que trata o n.º 11, o júri classificá-las-á, e em seguida, por intermédio do governador geral e abertos os boletins de identificação, comunicará telegraficamente ao Ministério o resultado da classificação.
+
+IV. — Em tudo o mais se procederá de conformidade com os artigos 48.º à 54.º, 58. º e 59.º do mesmo decreto º 17:880.
+
+“Pabliquese e cumpra-se como nêle se contém.
+
+Pará ser publicado no «Boletim Oficial» de todas as colónias.
+
+Paços do Govêrno da República, 12 de Agosto de 1943. — António Óscar DE Fracoso CarmoNA — António de Oliveira Salazar — Francisco José Vieira Machado.

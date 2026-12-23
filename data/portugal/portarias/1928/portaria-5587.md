@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5587-1928-609077
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5587-1928-609077
+  content_url: https://files.diariodarepublica.pt/1s/1928/09/20500/18331833.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:24:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: efe28941031cde727b4d2f35bbc939371ff85d7e19a9155ab6719248ed425ac8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:24:52Z'
+  checked_at: '2026-12-23T14:48:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5587
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/09/20500/18331833.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/09/20500/18331833.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Comunicações, ao abrigo do n.º 4.º do artigo 31.º da organização dos serviços postais, telegráficos, telefónicos e fiscalização das indústrias eléctricas, que sejam criados e abertos à exploração os postos telefónicos públicos de Fenais da Ajuda, concelho de Ribeira Grande, Água Retorta, concelho de Povoação e Faial da Terra, concelho de Povoação, todos do distrito de Ponta Delgada e que às conversações originárias dêstes postos sejam aplicadas as taxas seguintes:
+
+De Fenais da Ajuda para Maia. +... ... 2800 De Fenais da Ajuda para qualquer outra localidade, as taxas aplicadas a Maia para idênticas conversações.
+
+De Faial da Terra ou de Água Retorta para
+
+Povoação, on entresi. .. ..... . 2800 De Faial da Terra ou de Água Retorta para qualquer outra localidade, as mesmas taxas aplicadas a Povoação para idênticas conversações.
+
+Paços do Govêrno da República, 6 de Agosto de 1928. — O Ministro do Comércio e Comunicações, José Dias de Araújo Correia.
+
+Para o engenheiro administrador geral dos correios e telógrafos.

@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9036-1923-317371
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9036-1923-317371
+  content_url: https://files.diariodarepublica.pt/1s/1923/08/16700/08450845.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:17:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fa0f22264b9c4da8d23c08d34cc47541f5b6ed017eb40d43ca1104f2ac0250f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:17:33Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9036
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/16700/08450845.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/16700/08450845.pdf)
+
+Sub proposta do Ministro da Agricultnra, tendo ouvido o Conselho de Ministros : hei por bem, com funda-“mento no § 4.º do artigo 59.º do decreto n.º 7:027, de 15 de Outubro do 1920, decretar o seguinte:
+
+São transferidas das verbas do 7205, doscrita no capitulo 5.º, artigo B7.º « Instrução Universitária», «Faculdade du Seiôncius» «Pessoul em disponibilidade» v de ' 3:000.000$, inscrita no capítulo 10.º, artigo 77.º «Molhorias de vencimentos nos termos das leis n.º 1:355 é 1:356$, ambas do orçamento do Ministério da Instrução Pública aprovado para o ano económico de 1922-1928, as quantias de .605 e 393539 para rofôrço. respectivamente, das verbas de 235.387$33 0 '11:552.093$72, descritas nos capítulos 2.º é 16.º, artigos 6.º e 40.º, sob as rubricas «Pessoal do quadro especial a que se refere 0 artigo 9.º da lei n.º 882, do 17 de Setembro de 1919, o decreto n.º 7:027, de 15 do Outubro de 1920», «Pessoal do-quadro» e «Subvenções diferenciais, ajudas de custo de vida e melhorias de vencimentos nos termos das leis n.º 1:355 e 1:356. de 1ô de Setembro de 1922» do orgamento do Ministério da Agricultura aprovado para o citado ano económico de 1922-1928. .
+
+O Presidente do Ministério o Ministro do Interivr e os Ministros das demais Repartições assim 0 tenham entendido o fagum executar. Paços do Govêrno da República, 30 de Julho de 1923. Antonio JOsÉ DE ALMEIDA — António Maria da Silva — António Abranches Ferrão — Vitorino Máximo de Carvalho Guimarães — Domingos Leite !ereira -— João Teixeira de Queiros Viuz Guedes— Alfredo Rodrigues Guspar -- João José da Conceição Camoesas — Alberto da Cunha Rocha Saraiva — Abel Fontoura da Custa. o '

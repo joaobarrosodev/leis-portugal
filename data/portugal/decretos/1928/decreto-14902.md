@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14902-1928-652573
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14902-1928-652573
+  content_url: https://files.diariodarepublica.pt/1s/1928/01/01300/01360136.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:53:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0fddc5b218052db8c1b1f8da03f32c127e6c8b3eaa24364a796b31b4cfe0a3c8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:53:45Z'
+  checked_at: '2026-12-23T14:47:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14902
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/01300/01360136.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/01300/01360136.pdf)
+
+Considerando que pelo artigo +.º do decreto n.º 13:872, de 1 de Julho do 1927, as receitas 6 despesas dos diversos fundos especiais devem ser descritas respectivamente nas receitas gerais do Jistado o no orçamento da despesa do respectivo Ministório ;
+
+Com fundamento no § único do artigo 3.º do decreto n.º 5:519, do 8 do Maio de 1919;
+
+Usando da faculdade quo me confere o n.º 2.º do artigo 2.º do decreto n.º 12:470, de 26 de Novembro de 1926, sob proposta do Ministro do Interior, tendo ouvido o Conselho de Ministros:
+
+Hei por bem decretar quo soja aberto no Ministério das Finanças, a favor do Ministério do Interior, um crédito especial da quantia de .500.0008, devendo a reterida importância constituir o capítulo 5.º, artigo G2-A, da despesa ordinária do orcamento do segundo dos ceitados Ministérios para o ano económico do 1927-1928, sob a epígrafe «Iundo da Direcção Geral do Saúde», inscrevendo-so igual importância no orçamento das receitas, na classo do «Rendimentos próprios do diversos serviços», capítulo 8.º, artigo 147.º-D, sob a rubrica «Emolumentos da Direcção Geral do Saúde, decretos n.º: 12:210, 12:477, 13:106 o 14:372>», não podendo porém scr paga quantia superior à que se arrecadar.
+
+Êsto crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 do 15 de Dezembro de 1894, e examinado o visado pelo Conselho Superior de Finanças, de conformidade com a alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar, Dado nos Paços do Govêrno da República, em 17 de Janeiro de 1928. ANTÔNIO ÓSCAR “DE Fragoso CARMONA — José Vicente de Freitas — Alanuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Agnelo Por. tela — António Maria de Bettencourt Rodrigues — Alfredo Augusto de Oliveira Machado e Costa — Artur Ivens Fer. raz — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

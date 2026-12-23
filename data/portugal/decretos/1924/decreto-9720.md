@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (19 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9720-1924-543551
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9720-1924-543551
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/11400/07180736.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:34:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ff2e6c275a7ac9b6eaee60be418bc3c83b421b090e33377790947030eb09f08c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -125,18 +128,100 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:34:54Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9720
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11400/07180736.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11400/07180736.pdf)
+
+Usando da faculdade que me confero o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, e em cumprimento do disposto no artigo 18.º do decreto n.º 9:663, de 9 do corrente mês e ano: hei por bem, sob proposta do Ministro da Marinha, aprovar e mandar pôr em cxecução o Regulamento Geral Orgãnico do Ministério da Marinha, anexo ao presente decreto, o qual baixa assinado pelo referido Ministro.
+
+O mesmo Ministro assim o tenha entendido e faça executar. Paços do Govêrno da República, 23 de Maio de 1924. — MaxueL TeIXEIRA GOMES — Fernando Augusto - Pereira da Silva.
+
+Hegulamento Geral Orgânico dO Ministério da Marinha
+
+TÍTULO I
+
+Do Ministro da Marinha e seus meios de acção Artigo 1.º O Ministério da Marinha tem por fim tratar de todos os assuntos, tanto de carácter militar naval como civil, que digam respeito ou se relacionem com a eficiência da armada, da marinha mercante e do fomento marítimo nacional.
+
+S único. No funcionamento do Ministério da Marinha ter-se há em vista:
+
+1.º Os dirigentes exercem acção executiva, sendo todas as responsabilidades individualizadas perante as entidades imediatamente superiores às quais estão subordinados; .
+
+2.º As comissões ou conselhos estudam e propõem e exercem funções de carácter consultivo para os chefes de quem dependem;
+
+3.º Os órgãos adjuntos aos chefes são elementos auxiliares dêstes, nãó representando qualquer fraccionamento orgânico do Ministério da Marinha.
+
+Art. 2.º O Ministério da Marinha 6 dirigido superiormente pelo Ministro da Marinha, o qual como membro do Poder Executivo é responsável perante o Parlamento pelo seu funcionamento e eficiência, sob os pontos de vista político-naval, financeiro e económico.
+
+§ único. Para o exercício das funções designadas neste artigo, o Ministro da Marinha dispõe, como órgão superior do consulta e estudo, do Conselho General da Armada.
+
+Art. 3.º Subordinados directamente ao Ministro da Marinha funcionam :
+
+«) Repartição do Gabinete do Ministro da Marinha, para o seu serviço de secretaria e expediente;
+
+b) À Inspecção da Marinha, seu órgão superior adjunto. Art. +.º Junto do Ministro da Marinha funciona a Repartição de Contabilidade de Marinha (6.º Repartição da Direcção Geral da Contabilidade Pública).
+
+Conselho General da Armada
+
+Art. 5.º No exercício da sua função coordenadora entre as duas grandes divisões em que sc reparte o seu Ministério, o Ministro da Marinha dispõe do Conselho General da Armada, como órgão superior de consulta é estudo, om todos os assuntos de carácter administrativo “e de condação dos serviços em que deseje ouvi-lo.
+
+Art. 6.º O Conselho General da Armada é presidido pelo Ministro da Marinha e constituído pelas seguintes entidades, definidas nos artigos 37.º, d1.º, 44.º, 63.º é 163.º:
+
+«) Comandante geral da armada;
+
+b) Director geral da marinha;
+
+e) Chefe do estado maior naval;
+
+d) Superintendente da armada;
+
+e) Secretário, sem voto, o chefe da Secretaria do Comundo Geral da Armada,
+
+Art. 7.º Fazem parte eventual do Conselho General da Armada, e têm voto, os intendentes dos serviços da armada, quando se trate de assuntos que digam respeito aos seus respectivos serviços. s
+
+Repartição do Gabinete do Ministro da Marinha
+
+Art. 8.º Compete à Repartição do Gabinete do Ministro da Marinha a correspondência com o Parlamento, com os diversos Ministérios, com as comissões nomeadas pelo Ministro, com as missões e adidos navais no estrangeiro, ou quaisquer oficiais da armada em serviço do Ministério da Marinha no estrangeiro, bem como com todas as instâncias e corpurações de carácter militar ou civil, com as quais convenha manter relações por conveniência do serviço da armada, da marinha mercante, ou do fomento marítimo.
+
+Art. 9.º Os oficiais e entidades civis da Repartição do Gabinete são da livre escolha do Ministro, e não poderão ser deslocados desta situação senão por demissão ou exoneração, concedida pelo Ministro, tendo esta Repartição normalmente a seguinte constituição:
+
+nO Chefe da repartição, um oficial superior de marinha;
+
+b) Ajudante de campo, um capitão-tenénte ou primeiro tenente de marinha;
+
+O Ajudanto de ordens, um primeiro tenente do marinha;
+
+d) Secretário particular, um tenente de qualquer classe da corporação da armada, funcionário público de qualquer secretaria ou indivíduo da classe civil, não funcionário. +
+
+§ único. Na Repartição do Gabinete servirão dois oficiais do secretariado naval, especialmente encarregados do arquivo e serviço de escrituração da mesma repartição.
+
+Art. 10. O chefe da Repartição do Gabineto do Ministro da Marinha despacha directamente com o Ministro da Marinha em assuntos relativos à sua repartição, e em todos aqueles que nela, ou na sua dependência, . Sejam tratados por ordem do Ministro.
+
+Inspecção da Marinha
+
+Art. 11.º Compete à Inspeeção da Marinha a fiscalização superior o à inspecção do funcionamento técnico e administrativo de todos os serviços da marinha, e tem atribuições para efectivar o ajustamento e aprovação das contas dos respectivos responsáveis, em conformidade com o preceituado no artigo 249.º do regimento do Cónselho Superior de Finanças.'
+
+-S único. O exercício das funções de fiscalização e inspecção de carácter técnico e administrativo são exercidas não só na sede em que funciona a Inspecção, como também nas próprias unidades e demais instâncias na dependência do Ministério da Marinha, para o que deve realizar inspecções periódicas uo continento da República, ou ainda nas ilhas adjacentes, quando neste último caso forem autorizadas pelo Ministro. Para êste fim requisitará a Inspecção da Marinha as entidades técnicas que julgar necessárias para o cumprimento destas funções.
+
+Art. 12.º A Inspecção da Marinha é dirigida superiormente por um oficial general de marinha, que sc intitula inspector da marinha, responsável pelo funcionamento da Inspecção, tendo como ajudante um primeiro ou segundo tenente de marinha.
+
+“— Art. 13.º Fazem parte da Inspecção da Marinha a Secretaria da Inspecção da Marinha, órgão auxiliar do inspector na função de inspecção aos serviços técnicos da marinha, e as Repartições de Administração Naval e de Fiscalização de Marinha, órgãos por meio dos quais se exerce a função de centralização dos serviços de contabilidade e de fiscalização, tendo como órgão superior de consulta e estudo para o inspector da marinha e para o exercício das funções que actualmente por lei lhe são conferidas a Comissão Permanente Liquidatária de Responsabilidades.
+
+§ único. O chefe da Secretaria da Inspecção da Marinha é um capitão do mar e guerra de marinha, designado pelo nome de sub-inspector da marinha, auxiliar do inspéctor na funçio de inspecção técnica, substituindo-o no seu impedimento. ' ,
+
+Art. 14.º A Repartição de Administração Naval cen-.traliza os serviços de contabilidade, processo o liquidação das despesas que respeitam à administração da marinha, tanto de pessoal como de.material, e tem como chefe um capitão de mar e guerra ou de fragata da administração naval e como sub-chefe um capitão de fragata ou capitio-tenente da mesma classe, ao qual compete substituir o chefo nos seus impedimentos. |
+
+Art. 15.º A Repartição de que trata o artigo anterior divide-se em duas Secções:

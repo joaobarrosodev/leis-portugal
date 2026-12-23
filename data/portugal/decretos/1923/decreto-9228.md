@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9228-1923-373008
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9228-1923-373008
+  content_url: https://files.diariodarepublica.pt/1s/1923/11/23900/13011301.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:40:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3d509d02bc3595db1d464b1ce5f8285db47f8178a0e44c42d5a7c32e25c0b0f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:40:34Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9228
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/23900/13011301.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/23900/13011301.pdf)
+
+Considerando que nos sinistros marítimos iltimamente ocorridos se tem claramente patenteado que grande parte das vítimas resultaram da insuficiente preparação profissional dos tripulantes dos navios naufragados, pois na sna angior parte não sabiam nadar ncm sequer remar, avolumando pela sua incompetência o número de desgraças e o horror de tam aíflitivas emergências;
+
+Considerando que disposição alguma legal ou regulamentar coareta a liberdade, a quem quer que o deseje, de se inscrever como marítimo cm qualquer capitania;
+
+Considerando ainda que nenhumas habilitações práticas ou técnicas se exigem a estes inscritos maritimos não obstante se obrigarem os capitães dos navios mercantes a aceitá-los nas suas tripulações; e
+
+Atendendo a que não é justo que vidas e valores importantíssimos estejam à mercê de indivíduos que na ânsiu de angariarem meios de subsistência resolvem inserever-se como maritimos ;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguera:
+
+Hei por bem, sob proposta do Ministro da Marinha, decretar o seguinte:
+
+Artigo 1.º Não pode conceder-se cédula de inscrição marítima senão àqueles que provem praticamente em . exame feito perante a autoridade maritima local que sabera nadar e remar.
+
+prazo de dois anos, a contar da publicação deste decreto, para prestarem as provas à que se refere o artigo anterior, sendo-lhes retirada. a cédula que possuem caso não sejam apurados nas aludidas provas..
+
+Art. 3.º Ficam revogadas quaisquer disposições rogulamentaros em contrário.
+
+Paços do Govêrno da República, 10 de Novembro de 1923. —- Manter Teixema Gomes — Abel Fontoura da Costa. : .
+
+a OCT
+
+Provedoria da Armada

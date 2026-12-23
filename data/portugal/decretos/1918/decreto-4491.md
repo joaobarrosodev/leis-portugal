@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4491-1918-170720
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4491-1918-170720
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/14200/10141014.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:16:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f50da9afd55b5d769e2f0e7d0445e9e8706e9539894372024a1937339556d383
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:16:11Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4491
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/14200/10141014.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/14200/10141014.pdf)
+
+Com fundamento nas disposições do n.º 1.º do artigo 34.º da carta de lei de 9 de Setembro de 1908, tendo-se cumprido o determinado no artigo 1.º do decreto com força de lei n.º 4:291, de 21 de Maio de 1918: hei por bem decretar que na Secretaria de Estado das Finanças, a favor da Secretaria de Estado da Marinha, seja aberto um crédito especial de 1.000 para pagamento das pensões que competem às praças de marinha que vão ser agraciadas no corrente ano econômico com a medalha de valor ntilitar, nos termos do decreto n.º 3:392, de 28 de Setembro de 1917.
+
+Para não alterar o equilíbrio orçamental a referida importância de 1.000$, em conformidade com o preceituado no artigo 4.º da lei de 29 de Abril de 1913, é anulada das disponibilidades do capítulo 3.º, artigo 6.º, do orçamento de marinha em vigor e escriturado com refórço do mesmo capitulo e artigo.
+
+Nos termos da alínea «) do n.º 2.º do axtigo 6.º do decreto com fôrça de lei de 11 de Abril de 1911, o Conse. lho Superior da Administração Financeira do Estado jalgou êste crédito em condições de ser decretado.
+
+Os Secretários de Estado, interino, das Finanças e da Marinha o façam publicar. Paços do Govêrno da República,. 15 de Junho de 1918. — Smónio Pars — Joaguin Mendes do Amaral — José Carlos da Maia.

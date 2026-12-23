@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5495-1919-203804
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5495-1919-203804
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09200/07350735.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:53:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 611d3579cb1e203178e0109d44f52fa03a48bb44f117a8e8116b7cf403d284be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:53:21Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5495
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09200/07350735.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09200/07350735.pdf)
+
+Considerando que é de absoluta e urgente necessidade providenciar-se sôbre o funcionamento do Tribunal do Comércio de Lisboa, cujo edifício acaba de ser atingido por um -violento incêndio, de modo a que as audiências ordinárias e sessões de julgamento possam efectaar-se sem interrupção;
+
+Considerando que o Estado não dispõe actualmente de edifício vago e apropriado para tam importantes actos de serviço público;
+
+Considerando que a sala das sessões do Supremo Tribunal de Justiça, pela sua situação especial, pode ser aproveitada temporáriamente, sem prejuízo do serviço daquele alto Tribunal, de forma a conciliarem-se os interôsses deste e daquele Tribunal;
+
+Considerando que, para êste fim, necessário se torna que as sessões dum e dontro Tribunal se não realizem nos mesmos dias;
+
+Em nome da Nação, o Governo da República Portaguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º As audiências ordinárias do Tribunal do Comércio da comarca de Lisboa, terão lugar, tempóráriamente, na sala das sessões do Supremo Tribunal de Jus-
+
+Art. 2.º As sessões de julgamento na 1.º vara terão lugar às segundas e quartas-feiras de cada semana e as da 2.º vara às quintas-feiras e sábados.
+
+Art. 3.º Esto decreto entra imediatamente em vigor é revoga a legislação em contrário.
+
+Determina-se portanto que todas as autoridades, a quem .º conhecimento e a execução do presente decreto com fórça. de lei pertencer, o compram e façam cumprir tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 3 de Maio de 1919. — João po Caxto E CastRO SiLVvA ANTUNES — Domingos Leite Pereira — António Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baptista— Vitor José de Deus de Macedo Pinto — Xavier da Silva Júnior — Júlio do Patrocinio Martins — João Lopes Soares — Leonardo José Coimbra — Augusto Dias da Silva — Jorge de Vasconcelos Nunes — Luis de Brito Guimarães. .

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16673-1958-305198
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16673-1958-305198
+  content_url: https://files.diariodarepublica.pt/1s/1958/04/08200/02560256.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:44:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 14c6b4f8040aa77b71793550989e0998d12e88bcbb9d3913403a55949ea32311
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:44:31Z'
+  checked_at: '2026-12-23T14:49:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16673
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/04/08200/02560256.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/04/08200/02560256.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Economia, nos termos do artigo 8.º do Decreto-Lei n.º 38 801, de 25 de Junho de 1952, aprovar como definitivas, com a redacção proposta nos respectivos pareceres do Conselho de Normalização e com os n.º NP-175 e NP-176, as seguintes normas provisórias:
+
+P-175 — Ovos de galinha. Classificação comercial. P-176 — Ovos de galinha. Embalagens em grades de madeira e acondicionamento.
+
+Ministério da Economia, 21 de Abril de 1958. — Pelo Ministro da Economia, António Sobral Mendes de Magalhães Ramalho, Subsecretário de Estado do Comércio e Indústria.

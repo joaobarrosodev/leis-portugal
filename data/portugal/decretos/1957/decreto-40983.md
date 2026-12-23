@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40983-1957-654766
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40983-1957-654766
+  content_url: https://files.diariodarepublica.pt/1s/1957/01/01700/00560056.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:56:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 26d90466d6c4428cd278cc193969ee01719c2a097d21a8164b1cb4bdf46a1802
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:56:07Z'
+  checked_at: '2026-12-23T14:49:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40983
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/01/01700/00560056.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/01/01700/00560056.pdf)
+
+Considerando que foi adjudicado à Sociedade Comercial Luso-Italiana, L.!º, o fornecimento de uma instalação completa para o fabrico de pão na Manutenção Militar ; .
+
+Considerando que para a instalação do equipamento são necessários nove meses;
+
+Considerando que a recepçio definitiva será feita seis meses a partir da data da adjudicação do auto de recepção provisório, conforme se verifica do respectivo caderno de encargos;
+
+Considerando, assim, que o encargo resultante abrange os anos econômicos de 1957 e 1958;
+
+Tendo em vista o disposto no § único do artigo 4.º do Decreto-Lei n.º 27 563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Manutenção Militar a celebrar contrato com a Sociedade Comercial Luso-Italiana, L.º2, para o fornecimento de uma instalação completa para o fabrico de pão, pela importância de 5:495.00085.
+
+Art. 2.º Seja qual for o valor dos fornecimentos a realizar, não poderá a Manutenção Militar despender com pagamentos relativos aos fornecimentos executados, por virtude do contrato, mais de 4:883$.5008 no ano de 1957 e 542.500$, ou o que se apurar como saldo, no ano de 1958.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 21 de Janeiro de 1957. — Fraxcrsco Higixo Craveiro Lopes — dntónio de Oliveira Salazar — Fernando dos Santos Costa — António Manuel Pinto Barbosa.

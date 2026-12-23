@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2840-1916-261371
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2840-1916-261371
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/24200/10831084.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:16:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 09c7e42a1b964205c4458f8262e996f2c190042fdd47453fc24324ae4782b1c7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:16:08Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2840
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/24200/10831084.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/24200/10831084.pdf)
+
+Tornando-se necessário reforçar a verba consignada a «Despesas de Justiça, tribunais e estabelecimentos pe-1N84 nais militares» no artigo 15.º do capítulo 1.º do orçamento do- Ministério da Guerra, para 1916-1917,.e havendo disponibilidade no artigo 18.º do mesmo capítulo, destinado a «Despesas de instrução militar»: hei por' bem, tendo ouvido o Conselho de Ministros, sob.proposta.. do Ministro da Guerra, usando da faciildade concedida; no n.º 5.º do artigo 25.º da carta de Jei de 9 de, Setem-: bro de 1908, decretar que seja transferida do citado artigo 18.º do capítulo 1.º, para o artigo 15.º do referido capítulo, a quantia de 3008.
+
+O presente decreto será publicado no Diário do Govêrno, depois de registado na Direcção Geral da Contabilidade Pública.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 29 de Novembro de 1916. — BermaBDINO MA-CHADO — António José de Almeida — Brás Mousinho de Albuquerque — Luís de Mesquita Carvalho — Afonso Costa—-José Mendes Ribeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho — Augusto Luis Vieira Soares — Francisco José Fernandes Costa —- Joaquim Pedro Martins— António Maria da Silva.
+
+(Foi registado na Direcção Geral da Contabilidade Pública). — eso —

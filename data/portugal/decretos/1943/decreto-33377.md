@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33377-1943-254576
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33377-1943-254576
+  content_url: https://files.diariodarepublica.pt/1s/1943/12/27800/09820982.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:05:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1039b717a9cde908ae3409b21f470ae5462d9993c8a832546957b6421da9a96e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +86,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:05:26Z'
+  checked_at: '2026-12-23T14:48:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33377
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/12/27800/09820982.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/12/27800/09820982.pdf)
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial e por motivo de urgência;
+
+Usando da faculdade conferida pelo n.º 4.º do § 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do § 2.º da mesma disposição, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo único. Aos serventuários civis e militares do Estado nas colónias com habitação fornecida gratuitamente ou que percebam subsídio para renda de casa não será abonado o suplemento de vencimentos a que se referem os artigos 19.º a 26.º do decreto n.º 33:303, de 8 de Dezembro de 1948.
+
+§ único. Os governadores das colónias podem aplicar o disposto no presente artigo aos serventuários que hahitem casas do património da respectiva colónia e por, elas paguem renda estatística.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» de tudas as colónias.
+
+Paços do Govêrno da República, 21 de Dezembro de 1943. -— AntóNIO Óscar DE Fragoso CARMONA — Aantónio de Oliveira Salazar — Francisco José Vieira Machado.

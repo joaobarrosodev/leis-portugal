@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32100-1942-315898
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32100-1942-315898
+  content_url: https://files.diariodarepublica.pt/1s/1942/06/14400/05010501.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:15:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3c70f81a7ba00ffdd3bcde443491fc1fd470d73542da5806c2f61f107a0c453d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:15:01Z'
+  checked_at: '2026-12-23T14:48:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32100
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/06/14400/05010501.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/06/14400/05010501.pdf)
+
+Convindo alterar no orçamento de despesa da Administração Geral do Pôrto de Lisboa actualmente em vigor a redacção da rubrica da alínea c) do n.º 1) do artigo 12.º, referente a participações em receitas do pessoal dos quadros, nos termos do artigo 3.º do decreto n.º 24:831, de 31 de Dezembro de 1934, de maneira a abranger também o pessoal contratado fora dos quadros, conforme determina o artigo 8.º do decreto n.º 32:044, de 27 de Maio de 1942;
+
+Tendo em vista o disposto no § único do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935;
+
+Usando di faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu pro. mulgo o seguinte:
+
+Artigo único. É altorada a redacção da dotação da alínea c) «Nos termos do artigo 3.º do decreto n.º 24:831, de 31 de Dezembro de 1934 — Pessoal dos quadros» do n.º 1) «Participações em cobranças ou receitas» do artigo 12.º «Participações em vendas, cobranças, receitas ou heranças» do orçamento privativo de despesas da Administração Geral do Pôrto de Lisboa em vigor no actual ano económico, a qual ficará com a designação de «Nos termos do artigo 3.º do decreto n.º 24:831, de 31 de Dezembro de 1934, e do artigo 8.º do decreto n.º 32:044,. de 27 de Maio de 1942 — Pessoal dos quadros e contratado fora dos quadros».
+
+Publique-se e campra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Junho de 1942. — António Óscar DE FRAGoso CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

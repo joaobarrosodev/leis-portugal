@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4113-1924-543322
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4113-1924-543322
+  content_url: https://files.diariodarepublica.pt/1s/1924/06/14200/09050905.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:28:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5a6b7abc65596fee7a4c7cf992d1f162da34106956966e9b5df54c835d50178b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:28:23Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4113
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/14200/09050905.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/14200/09050905.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, que, nos termos do § único do artigo 53.º do regulamento para o aproveitamento das águas minero-medicinais, aprovado por decreto de 5 de
+
+Julho de 1894, e em conformidade com o parecer do
+
+Conselho Superior de Minas e Serviços Geológicos (Secção de Águas), seja aprovado o aumento de preçário para aplicações terapêuticas e higiénicas das nascentes de águas minero-medicinais Caldinhas ou Caldas de
+
+Saúde, situadas na freguesia de Areias, concelho de
+
+Santo Tirso, distrito do Pôrto, como foi requerido pela concessionária Emprêsa das Águas das Caldas de Saúde, e conforme a tabela junta:
+
+Tabela de preços
+
+Banho de imersão:
+
+Delclasse ...c.ccclclccrcc 8500
+
+De2r classe ,.ccccccccc 2500
+
+De 3.º classe ....cclcclccc. RR 1300
+
+Duche de 1.º classe +... ccclclcccl cl. 2850
+
+* Duche de 2.º classe +. .cccccll cc. 1550
+
+LDO Se a UR A A LLSS LL LD DID o Inalação, pulverização e irrigação nasal, cada uma on todas estas aplicações :
+
+De 1.º classe . . ....... PO 3400 De 2º classe .. ..cccccccrc cr 1450 Irrigação vaginal on rectal em quarto próprio . .. .. 3500 Irrigação vaginal no banho... . cc... cc. 1350 Desinfecção pelo vapor. . ......cccccc co. 860 Taxa de sdmissão para uso de águas . .... +... 20500 Agua para uso fora do estabelecimento em garrafas de delito ...cccccccccrcrrere 850 Idem, cada d litros. . .....lc cells 2800 Acresce nos banhos e duches por aluguer de roupa — em lºclasse ......ccclcrc ea 1350 Idem —em2.ºclasse ....c.cccccrces 1400
+
+Paços do Govêrno da República, 27 de Junho de 1924.-- O Ministro do Trabalho, Júlio Ernesto de Lima Duque.

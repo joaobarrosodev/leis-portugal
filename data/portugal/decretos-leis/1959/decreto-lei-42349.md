@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42349-1959-433039
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42349-1959-433039
+  content_url: https://files.diariodarepublica.pt/1s/1959/07/14900/07450746.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f2eb769a9553aeceea6a271b83352c54f572dcca5a44e4cfcc474f2599766023
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:47Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42349
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/14900/07450746.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/07/14900/07450746.pdf)
+
+Tornando-se necessário dar execução ao disposto no Decreto-Lei n.º 42 152, de 12 de Fevereiro de 1959, que organiza a Academia Militar; | '
+
+Considerando que esta Academia não foi dotada no orçamento para o ano corrente, mas sim. a.Escola do Exército, que substituiu; : |
+
+Sendo indispensável definir as condições em que o pessoal dos quádros da extinta Escola :do Exército transita para os da Academia Militar; |
+
+Sendo também. necessário estabelecer as condições do provimento e exoneração do pessoal civil contratado e assalariado da Academia Militar; |
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o -Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os encargos resultantes da execução do Decreto-Lei-n.º 42 152, de 12 de Févereiro de 1959, serão satisfeitos, até ao fim do corrente ano. económico, pelas disponibilidades das dotações inscritas no Orçamento Geral do Estado destinadas à extinta Escola do Exército.
+
+Art. 2.º São considerados legais todos os àbonos e outras despesas já efectuadas pela Academia Militar por conta das dotações referidas no artigo anterior. Igualmente são considerados legais os salários pagos, pelos quantitativos. actualizados, por força de sobras de verbas de remunerações a pessoal, em relação aos assalariados que, figurando no quadro do orçamento do ano económico de 1958, .não foram previstos no orçamento do corrente ano. ' '
+
+Art. 3.º O pessoal que à data da publicação do Decreto-Lei n.º 42 152 prestava serviço na extinta Escolá do Exército transitará, com dispensa de outras formalidades, para os quadros da Academia Militar, mediante lista nominal a publicar na Ordem do Exército, dentro do prazo de sessenta dias, a contar da data da entrada em vigor do presente diploma, e depois de aprovada pelo Ministro do Exército. oO
+
+§ único. À inclusão do pessoal docentêé na referida lista será objecto de proposta prévia do comandante da: Academia Militar, informada pelo Estado-Maior do Exército, que ouvirá o Ministro da Educação Nacional e o Estado-Maior da Força Aérea, quando aplicável.
+
+Art. 4.º O pessoal civil assalariado, variável com a população da Academia Militar e as conveniências do serviço, bem como as suas remunerações, constarão de quadro aprovado pelos Ministros das Finanças e do Fxército, mediante proposta do comandante da Academia Militar. |
+
+Art. 5.º Os lugares do pessoal civil contratado dos quadros: da Academia Militar serão providos segundo as normas a estabelecer em portaria regulamentar.
+
+§ único. Para os lugares que seja necessário preencher antes da publicação da portaria referida no corpo deste artigo poderão ser contratados indivíduos que reúnam as condições reputadas necessárias. |
+
+Art. 6.º O pessoal civil assalariado é admitido e despedido pelo comandante da Academia Militar, cumpridas as disposições legais aplicáveis. : :
+
+Art. 7.º O estabeleôêido no n.º 2), alínea b), do § 3.º “do artigo 11.º do Decreto-Lei n.º 36 304, de 24 de Maio de 1947, é aplicável à Academia Militar e abrange todos os oficiais nela colocados que do antecedente se encontrem na situação de adidos, com excepção dos oficiais com o posto de general. | :
+
+Art. 8.º Anualmente a Academia Militar publicará um anuário das suas actividades no ano lectivo anterior.
+
+Art. 9.º Fica revogado o que consta sobre pessoal civil assalariado nos quadros anexos ao Decreto-Lei . n.º 42 152, de 12 de Fevereiro de 1959.
+
+Publique-se e cumpra-se como nele sé contém.
+
+Paços do Governo da República, 2 de Julho de-1959. — AmÉéRICO Deus RopriGUES TwOoMAZ — Antó-. "nio de Oliveira Salazar — Pedro Theotónio Pereira — Júlio Carlos Alves Dias Botelho Moniz — Arnaldo Seclulz — João de Matos Antunes Varéla — António Manuel Pinto Barbosa — A fonso Magalhães de Almeruda Fernandes — Fernando Quintanilha Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Dias Júnior — Carlos Gomes da Siva Ribeiro — Henrique Veiga de ' Macedo — Henrique de Miranda Vasconcelos Martins . de Carvalho.
+
+Para ser présente à Assembleia Nacional.

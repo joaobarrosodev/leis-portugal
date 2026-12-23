@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2010-1915-417470
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2010-1915-417470
+  content_url: https://files.diariodarepublica.pt/1s/1915/11/22300/11991199.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:16:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 120e39d1e22defd0530e33932cb63948b7be91597d2e4cb98a2cb9eac2633983
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:16:18Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2010
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/22300/11991199.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/22300/11991199.pdf)
+
+Considerando que, dadas as circunstâncias anormais em que o país se encontra, resultante da tremenda conflagração europeia, se torna indispensável auxiliar tanto quanto possível a cultura do trigo, bãse principal da alimenração das classes menos abastadas, no centro e sul do continente da República;
+
+Considerando que, indcpendentemonte do aumento dos salários que o enearecimento da subsistência pública naturalmente provocou, à clevação de preços dos adubos e de todo o material indispensável à indústria agrícola, cojocou esta em condições tam precárias que não seria remuneradora a sementeira do referido cereal;
+
+Atendendo a que à falta de trigo mo país podo dar lugar a gravíssimas consequências não só de ordem eco- nômica como de sossêgo público, tam necessário no pes riodo difícil que a Nação atravessa;
+
+"Tendo-sê ainda em atenção que se podem dar cireunstâncias que nem mosmo permitam a importação de cereais; e
+
+Considerando finalmente que, pelos motivos expostos, não só se torna absolutamente indispensável não reduzir a área cultural do trigo, como ainda, procurar O .seu. alargamento ; ed
+
+“1199 Tendo duvido o Conselho de .Ministios; - da
+
+- Usando di-.autorização: concedida ao Govêrio pela lei n.º 373, de 2 de-Setembrodo 1915; : cr ess . Hei por'ben decretario seguinte: Pos
+
+Artigo 1.º. Durante os anos .cerealíferos 'de 1916 a 1917, 1917 a 19186 1918 a 1919, os'preços do trigo, a que se refere a base-1:º da carta de leirde 14 -de.Julho de. 1899,. terão o aumento: correspondente à sua qualidada e pôso. específico equivalente a. 015) por quilograma, . o
+
+§ único. Fica. em vigor o dispostó no artigo 12.º. e seu perisralo do decreto n.º 1:969, de 18 de Outubro de
+
+Art. 2.º O Govêrno adquirirá máquinas de lavoura mecânica e aparelhos para pesquisa de águas para as Direcções dos Serviços Agrícolas, a fim de que o mesmo material possa ser alugado aos lavradores das respectivas circuuscrições. ,
+
+Art. 3.º Fica em vigor toda a legislação que não seja contrária às disposições dêste diploma.
+
+O Presidente do Ministério e Ministro da Marinha e os Ministros das demais Repartições assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, o publicado em 2 de Novembro de 1915. — Bernardino Machado — José de Castro — José Augusto ' Ferreira da Silva —Jodo Catanho de Meneses — Pitorino Máximo de Carvalho Guimarães — José Mendes Ribeiro Norton de Matos — Munuel Monteiro — Alfredo Rodrigues Gaspar — João Lopes da Silva Martins Finior.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/563-1914-665369
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/563-1914-665369
+  content_url: https://files.diariodarepublica.pt/1s/1914/06/09600/03570358.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:09:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ce41a55e74a7edf5b6b0bf210cc270a7f8a1826889aaddee2e6ced7fe7c706d1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:09:32Z'
+  checked_at: '2026-12-23T14:47:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 563
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/06/09600/03570358.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/06/09600/03570358.pdf)
+
+Atendendo ao que representou a Mesa Administrativa da Vencrável Ordem Terceira de S. Domingos, da cidade de Guimarães ;
+
+Vistas as informações oficiais e o disposto ng artigo 438.º do Código Administrativo:
+
+Hei' por bém, s6b” Ppróposta”do Ministro do Ihterior, elevar os vencimentos dos empregados da referida institulção, abaixo indicados, da seguinte forma:
+
+Médicos, de 608 por ano, a. . . . . . 1008 Cartorário; de 1805, a. . .. 2505 Continuo, de 865, a. +... +... 1208 Sacristão, de 798, a. +... 1003 O Ministro. do Interior assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República, e publicado em 13 do Junho de, 1914. Manuel de Arriaga== Bernardino Machado.

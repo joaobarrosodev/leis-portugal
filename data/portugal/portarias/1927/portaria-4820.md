@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4820-1927-459414
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4820-1927-459414
+  content_url: https://files.diariodarepublica.pt/1s/1927/02/03600/02480249.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:42:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e77e530a723e4434372ad831cd33811dfb47ae4eec6d87d33dc448981687ee38
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:42:22Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4820
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/02/03600/02480249.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/02/03600/02480249.pdf)
+
+- Tendo o governador da província da Giné promaulgado e pôsto imediatamente em vigor, ao abrigo do dis-“posto na secção 2.º da basé 30.º das bases orgânicas da Administração Civ e Financeira das Colónias, codificadas pelo decreto n.º 7:008, de 9 de Outubro de 1920, o diploma legislativo colonial n.º 821, de 26 de Agosto de 1926, extinguindo um lugar de condntor de 1.º classe à criando, em sua substituição, o de pagador geral das obras públicas;
+
+Mas convindo anular o referido diploma, visto a maioria das obras ser efectuada pelas circunscrições civis e o referido cargo de pagador poder ser desempenhado, cumalativamente, por qualquer dos funcionários. da secretaria das obras públicas :
+
+Manda o Govêrno da Ropública Portuguesa, pelo .Ministro das Colónias, nos termos das atribuições que lho são conferidas pelas bases orgânicas da Administração Colonial, aprovadas pelo decreto n.º 12:42], de 2 de Outubro de 1926, rejeitar o citado diploma legislativo colonial da Guiné n.º 321, de 26 de Agosto do mesmo ano.
+
+(Para ser publicado no «Boletim Oficial» da província da Guiné).
+
+Paços do Govêrno da República, 21 de Fevereiro de 1927. — O Ministro das Colónias, João Belo.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24159-1934-466252
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24159-1934-466252
+  content_url: https://files.diariodarepublica.pt/1s/1934/07/15900/12681268.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:14:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a162f312828dfd4faa00d980acf0137fed1f2647b8f128a7582ba5b73e1d482e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:14:26Z'
+  checked_at: '2026-12-23T14:48:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24159
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/07/15900/12681268.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/07/15900/12681268.pdf)
+
+Tendo algumas firmas exportadoras de frutos secos do Algarve requerido à Delegação da Junta Nacional de Exportação de Frutas do Algarve que lhes fôsse autorizado exportar miolo de amêndoa extra e escólhido em taras exigidas por alguns mercados da Europa e da América do Sul, e tendo em vista O disposto no artigo 20.º do decreto n.º 22: 4014, de 4 de Abril de 1933; “Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+. Artigo único. É autorizada a exportação de miolo do amêndoa extra e escolhido, respectivamente em sacos . de 50 quilogramas com saco duplo e em sacos de 100 quilogramas brancos e resistentes.
+
+Publique-se e cumpra-se como nêle so contém,
+
+Paços do Govêrno da República, 9 do Julho de 1934.— AxTÓxIO ÓSCAR DE F RAGOSO CARMONA — Sebastião Garcia Ramires.

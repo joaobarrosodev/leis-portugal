@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14204-1927-682652
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14204-1927-682652
+  content_url: https://files.diariodarepublica.pt/1s/1927/09/19200/17571758.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:26:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6a1018336763fabfc0388f213c6f11b8cf608d5626eba9fa0a89fe6133b40031
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:26:49Z'
+  checked_at: '2026-12-23T14:47:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14204
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/19200/17571758.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/09/19200/17571758.pdf)
+
+Considerando a necessidade de se estender à todas as fábricas de moagem matriculadas o disposto no & 3.º do artigo 44.º do decreto n.º 8:361 para verificação se, depois de matriculadas, os seus diagramas foram altorados, donde resultasse aumento ou deminuíção de laboração efectiva e de fórça produtiva, o que só se conseguirá pelo estudo dos diversos elementos da instalação fabril e, em regra, pela experiência feita em trabalho normal; '
+
+Considerando que essa verificação é indispensável não só para se atender a reclamações pendéntes sôbre a cota, de rateio distribuída a algumas fábricas, mas ainda para se constatar se a capacidade de laboração das demais, não reclamantes, corresponde efectivamente ao seu trabalho efectivo ;'
+
+Considerando que uma reinspecção de tal amplitude 6, morosa e não pode estar concluída a tempo de ser publicada a tabela de rateio dos trigos no prazo fixado por lei para o ano cerealiforo de 1927-1928;
+
+Considerando finalmente que nenhum inconveniente resultará para as fábricas matriculadas que essa tabela seja desdobrada, excepcionalmente para o ano cerealífero de 1927-1928, em dois períodos iguais de tempo;
+
+Usando da faculdade que me confero o 3º 2.º do aztigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro da Agricultura:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º A tabela do rateio dos trigos nacionais e exóticos será publicada, excepcionalmente durante o ano cerealifero de 1927--1928, por duas vezes, e para ter validade a primeira de Agosto do corrente ano a 81 de Janeiro de 1928, e a segunda de Fevereiro a 31 de Julho do mesmo ano de 1928.
+
+§ único. Durante o primeiro período serão mantidas, para as fábricas de moagem matriculadas, as cotas de rateio que presentemente lhes pertencem, podendo ser alteradas no segundo período para mais ou para menos, se o tiverem de ser, com o direito de compensação no primeiro caso e o dever de reposição no segundo caso. - Art. 2.º Para o cumprimento do disposto na parte final do § único do artigo anterior deverá a comissão inspectora e revisora das fábricas de moagem, nomeada pela portaria de 24 de Agosto do corrente ano, apresentar impreterivelmente os seus trabalhos até o dia 15 do mês de Janeiro de 1928.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro da Agricultura assim o tenha entendido e tata executar. Paços do Govêrno da República, 27 de Agosto de 1927. —- António Óscar DE FRAGOSO CARMONA ---Felisberto Alves Pedrosa,

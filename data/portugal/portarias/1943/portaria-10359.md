@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10359-1943-592880
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10359-1943-592880
+  content_url: https://files.diariodarepublica.pt/1s/1943/03/06200/01960196.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:09:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 046a6747551648286ea266abf1c596f803cf4a1ae62fad2e67e3e5f9e030eb51
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:09:05Z'
+  checked_at: '2026-12-23T14:49:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10359
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/03/06200/01960196.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/03/06200/01960196.pdf)
+
+Havendo necessidade de assegurar o abastecimento de lenhas às emprêsas concessionárias do Estado e outras de interêsse público; e tendo-se verificado que as providências tomadas nas portarias n.º 10:248 e 10:289 não são suficientes para acudir aquelas necessidades;
+
+Havendo também conveniência em esclarecer dúvi- . das que se suscitaram na aplicação do disposto no artigo 5.º do decreto-lei n.º 82:271, de 19 de Setembro de 1942:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Economia, o seguinte:
+
+1.º Consideram-se requisitados os pinhais da 2.º e 3.* zonas a que se refere o despacho de 30 de Setembro de 1942, nos termôs e para os efeitos do disposto no decreto-lei n.º 32:271, de 19 do mesmo mês e ano.
+
+2.º E aplicável a estas requisições o preceituado nas portarias n.º 10:248 e 10:289, respectivamente de 10 de Novembro e 15 de Dezembro de 1942.
+
+“8.º As requisições serão executadas em conformidade com as instruções expedidas pelo Grémio dos Exportadores de Madeiras, aprovadas superiormente, de modo a assegurar a equidade possível quanto aos efeitos das Tequisições.
+
+4.º Os eucaliptos não são havidos como árvores próprias para madeira de construção para efeitos do disposto na alínea a) do § 1.º do artigo 5.º do decreto-lei citado n.º 32:271.
+
+Ministério da Economia, 30 de Março de 1943. — O Ministro da Economia, Rafael da Silva Neves Duque.

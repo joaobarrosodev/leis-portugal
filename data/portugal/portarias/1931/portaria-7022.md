@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7022-1931-210609
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7022-1931-210609
+  content_url: https://files.diariodarepublica.pt/1s/1931/02/03000/02440244.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:31:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6ccc0d15413f85f4d43656907c939217ecbddb2b85a33026220ddc56d5878e8d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:31:54Z'
+  checked_at: '2026-12-23T14:49:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7022
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/02/03000/02440244.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/02/03000/02440244.pdf)
+
+Porque a comissão internacional incumbida da revisão decenal das nomenclaturas nosológicas, na sua quarta gossão de 1929, votou a adopção de uma nova tabela das doenças que são causa de morte, no sentido de assegurar a uniformidade e a comparibilidade das estatísticas ;
+
+Porque nessa convocação tomou parte o delegado de Portugal, que subscreveu o trabalho da comissão, ao qual aderiram mais trinta o três países estrangeiros; o
+
+Porque convém que as determinações contidas na portatia n.º 6:983, de 12 de Dezembro último, sejam também adoptadas pelos organismos dependentes do Ministério das Finanças: .
+
+Manda o Govêrno da República Portuguesa, pelos Ministros do Interior e das Finanças, que sejam adoptadas para a estatística geral, bem como para a mortuária dos hospitais, as nomenclaturas especificadas e abreviadas propostas pela aludida convenção e que fazem parte do quadro anexo ao diploma acima referido.
+
+Paços do Govêrno da República, 19 de Janeiro de 1931. — O Ministro do Interior, António Lopes Mateus. — O Ministro das Finanças, António de Oliveira Salazar.

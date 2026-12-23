@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11486-1946-150565
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11486-1946-150565
+  content_url: https://files.diariodarepublica.pt/1s/1946/09/21200/08480848.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:43:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dfb255cb5f44aa64f83a2ffdc881114528b9d3b202c1549f74af1abd35a166a0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:43:43Z'
+  checked_at: '2026-12-23T14:49:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11486
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/09/21200/08480848.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/09/21200/08480848.pdf)
+
+Manda o Governo da República Portngaesa, pelo Ministro das Colónias, nos termos do & 2.º do artigo 91.º da Carta Orgânica do Império Colonial Português, que seja publicado no Boletim Oficial de todas as colónias, para nelas ter execução, o decreto-lei n.º 35:612, de 2 de Abril do ano corrente, com as alterações seguintes:
+
+No artigo 1.º, onde se diz «Ministro das Finanças» entender-se-á o governador da colónia, precedendo autorização do Ministro das Colônias.
+
+O artigo 2.º é modificado no sentido de que os liquidatários deverão ser designados pelo governador da colónia e a liquidação feita nos termos aplicáveis, modificados pela portaria n.º 11:486, desta data.
+
+O artigo 3.º passará a ter a seguinte redacção:
+
+O produto da liquidação será depositado no estubelecimento onde legalmente sejam feitos os depósitos judiciais, à ordem da Direcção ou Repartição do Fazenda da respectiva colónia.
+
+Para ser publicada no «Boletim Oficial» de todas as colónias.
+
+Ministério das Colónias, 18 de Setembro de 1946. — O Ministro das Colónias, Marcello .José das Neves Alves Caetano.

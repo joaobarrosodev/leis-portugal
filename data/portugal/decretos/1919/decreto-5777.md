@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5777-1919-275228
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5777-1919-275228
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09816/12771277.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6a42700a9edbb9f598f6f420b81ebbeb47299a22967eb64ed95f064a70acff57
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:07Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5777
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09816/12771277.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09816/12771277.pdf)
+
+Considerando que as disposições do decreto com fôrça de lei n.º 5:029, de 1 de Dezembro findo, no que respeita ao provimento dos cargos de professor das escolas do artes e ofícios, industriais, preparatórias e de arté aplicada, bem como das aulas comerciais e escolas comeveiais, não se coadnnam inteiramente com as disposições anteriores, resultantes da aplicação do decreto do 24 de Dezembro do 1901 e» das modificações nole introduzidas pelos decretos n.º 603, de 25 de Junho de 1914, « n.º 036, de: O do Julho do mesmo ano; *
+
+Considerando ainda que tem havido demoras no provimento definitivo dalgans dêsses professores que con-*luiram já os dois anos de tirocínio, devendo ser, portanto, considerados como professores efectivos:
+
+Ilei por bem deerctar, sob proposta do Ministro do Comércio, o seguinte:
+
+Artigo 1.º Os professores provisórios, nomeados nos termos do artigo 17,º do decreto de 24 de Dezembro de 1981, serão considerados professores efectivos, nos termos do artigo 49.º, alinea a), do decreto.n.º 5:029. de 1 de Dezembro do 1918, desde que tonham completado dois anos do serviço nas escolas industriais, comerciais ou preparatórias.
+
+- § único. Para a contagem do tempo de serviço a 0stes professores tomar-se há em consideração não só o tempo d” serviço prestado como provisórios mas tambêm como extraordinários,
+
+Art. 2.º Os professores a que se refere o artigo 1.º passarão à categoria de professores efectivos, mediante requerimento dos interessados dovidamente informado pelos directores das escolas onde prestaram serviço ou por comunicação frita por 6sses directores, da qual conste que êles ostão nas condições do artigo 1.º, devendo estes, nas saas informações, mencionar o tempo e a qualidade do serviço prestado. .
+
+O Ministro do Comércio « Comunicações assim o tenha entendido e faça executar. Paços do Govêrno da República, 1) do Maio de 1919. — João po Caxto E QasqR0 Siva Antunes — Júlio do Patrocínio Martins. . DEOSCSOGSLISSSLCSSOODGOTDATDDO EM TS

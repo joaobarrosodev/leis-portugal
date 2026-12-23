@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3594-1917-512037
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3594-1917-512037
+  content_url: https://files.diariodarepublica.pt/1s/1917/11/20500/11581158.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:54:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: da3c97c926334f45faef084dbf0b11c2f2445e4e0c17966ed485c3c87dfc83d0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:54:11Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3594
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20500/11581158.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20500/11581158.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos termos da lei de 20 de Abril de 1911: hei por bem decretar que à Junta de Paróquia da freguesia de Freixo de Numão, do concelho de Vila Nova de Fozeoa, distrito ' da Guarda, sejam cedidos, a título de venda, uma casa que serviu de residência paroquial, hoje em ruínas, palheiros, quintal e quinteiro, como se vê da planta junta ao processo, pára ali ser construído um edifício destinado àssescolas de ensino primário, residência da professora e biblioteca popular, pela quantia de 1605, que em seguida à publicação deste decreto serão entregues pela dita Junta de Paróquia à Comissão Central de execução da citada lei, por intermédio da sua delegada no concelho de Vila Nova de Fozcoa, ficando a cargo da cessionária todas as despesas a fazer até o conseguimento do fim que tem em vista.
+
+Paços do Govêrno da República, 23 de Novembro de 1917. — BeRNARDINO MACHADO — Alexandre Braga.

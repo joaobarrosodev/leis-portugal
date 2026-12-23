@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25129-1935-379720
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25129-1935-379720
+  content_url: https://files.diariodarepublica.pt/1s/1935/03/05900/03780379.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:47:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ac0beb6c83e51fa23525f7a58bc738ecbde6f7357f5f00fde106db46ae995603
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,64 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:47:27Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25129
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/05900/03780379.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/05900/03780379.pdf)
+
+Com fundamento nas disposições do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janoiro de 1935, depois de ouvido o Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, do 11 de Abril do 1933; .
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Gorvêrno decrota e eu promulgo o seguinte :
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Instrução Pública, um crédito espocial da quantia de 150.000$, destinado a ocorror no pagamento de despesas relativas ao Instituto Superior de Agronomia no corrento ano económico, devendo a mesma importância roforçar no orçamento do segundo dos mencionados Ministérios as seguintes dotações :
+
+CAPÍTULO 5.º
+
+Direcção Geral do Ensino Técnico
+
+Instrução agrícola
+
+Instituto Superior de Agronomia
+
+Despesas com o material:
+
+Artigo 725.º — Aquisições de utilização permanente :
+
+1) Aquisição de móveis:
+
+a) Máquinas, aparelhos, instrumentos e utensílios, livros e outro material didáctico, com . . . cc... 10.000$00 Artigo 727.º — Material de consumo corrente :
+
+2) Diversos não especificados, incluindo artigos de expediente e encadernações, assinaturas de jornais e ontras publicações, compra de livros indispensáveis ao serviço, pequenas reparações eventuais, reagentes c outros produtos químicos, ete., com +. . . .. .... 88.000$00
+
+Pagamento de serviços :
+
+Artigo 728.º— Despesas de higiene, saúde e confôrto:
+
+1) Luz, aquecimento, água, lavagem, limpeza e outras despesas, com . . . .. cc ul. 80.000$00 Artigo 729.º— Despesas de comunicações :
+
+2) Telefones, com +... ..... + 2000500 Artigo 730.º— Diversos serviços:
+
+3) Abonos para pagamento de serviços não especificados — Salários, com. . . ..... 70.000$00
+
+150.000$00 e ——
+
+Art. 2.º X anulada a importância de 150.000$ no n.º 1) do artigo 722.º do capítulo 5.º do orçamento do Ministério da Instrução Pública em vigor no corrente ano económico.
+
+Éste crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como proceitua o § único do artigo 36.º do decreto n.º 18:38], de 24 de Maio de 1930.
+
+Publique-se o cumpra-so como nêle se contém.
+
+Paços do Govêrno da República, 14 do Março do 1935. António Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Ilenrique Linhares de Lima — Manuel Rodrigues Júnior — Abitio Augusto Valdez de Passos e Sousa — Anibal de Mesquita Guimarais — José Caeiro da Mata — Duarte Pacheco— Armindo Rodrigues Monteiro — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

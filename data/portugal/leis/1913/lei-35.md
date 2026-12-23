@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/lei/35-1913-590946
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/lei/35-1913-590946
+  content_url: https://files.diariodarepublica.pt/1s/1913/07/16000/25812581.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:57:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 67585809df44fdde344499bb87e39a499f89cf7417d9bc95dd1a58915037c02d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +77,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:57:39Z'
+  checked_at: '2026-12-23T14:46:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Lei n.º 35
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/16000/25812581.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/16000/25812581.pdf)
+
+Em nome da: Nação, o Congresso da República decreta, e eu promulgo, a lei seguinte:
+
+Artigo 1.º É a Câmara Municipal de Alcobaça autorizada a municipalizar os serviços de iluminação eléctrica na mesma vila, para o que levantará um empréstimo de 16.000$, exclusivamente destinados àquele fim.
+
+« Art. 2.º O pagamento dêste empréstimo, incluindo juros e amortização, fica garantido.com as.próprias instalações eléctricas e com as receitas gorais do município.
+
+- Art. 3.º O capital será pago em vinte anuidades, o o juro nunca superior à 6 por cento.
+
+«Art: 4.º Fita revogada a legislação em contrário.
+
+O Ministro do Interior a faça imprimir, publicar e correr. Dada nos Paços -do Govêrno da República, e publi cada em 11 de Julho de 1913.== Manuel de Arriaga== Rodrigo José Rodrigues. .

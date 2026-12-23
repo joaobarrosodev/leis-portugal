@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16057-1956-299865
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16057-1956-299865
+  content_url: https://files.diariodarepublica.pt/1s/1956/12/26200/18521852.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:40:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aa290e2815ecd2bf3cbc523355c4e49696eade1be5b08c7f52a6966ab40265ef
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:40:35Z'
+  checked_at: '2026-12-23T14:49:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16057
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/26200/18521852.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/26200/18521852.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, o seguinte:
+
+1.º Nos termos do § 1.º do artigo 4.º do Decreto-Lei n.º 28 326, de 27 de Dezembro de 1937, reforçar com 3.000$ a verba do capítulo único, artigo 6.º, n.º 2) «Des- pesas com o material — Material de consumo corrente —
+
+Diversos não especificados, incluindo artigos de expediente e encadernações», da tabela de despesa do orçamento privativo em vigor no Gabinete de Urbanização do Ultramar, tomando como contrapartida igual importância da verba do capítulo único, artigo 4.º, n.º 1), alínea a) «Despesas com o material — Aquisições de utilização permanente — Aquisição de móveis — Mobiliário, pastas para arquivo, ficheiros, máquinas, aparelhos, instrumentos, utensílios, etc.», da mesma tabela de despesa.
+
+2.º Nos termos do artigo 5.º do Decreto-Lei n.º 28 326, de 27 de Dezembro de 1937, abrir um crédito especial de 114,246560, destinado a reforçar a verba do capítulo único, artigo 19.º «Diversos encargos — Missões de estudo», da tabela de despesa do orçamento privativo em vigor no Instituto de Medicina Tropical, tomando como contrapartida as seguintes disponibilidades da mesma tabela de despesa:
+
+CAPÍTULO ÚNICO
+
+Artigo 1.º «Despesas com o pessoal — Remunerações certas ao pessoal em exercicio» :
+
+N.º 1), alínea a) «Pessoal dos quadros aprovados porlei—Vencimentos» +... +... 87.491$80 N.º 2) aPessoal contratado». . +... .... 26.754$80
+
+114.246$60 Ministério do Ultramar, 3 de Dezembro de 1956. — O Ministro do Ultramar, Raul Jorge Rodrigues Ventura. GSGSSSSSSSSSSSSSgoSSSSSSoS CSS so Segs esses so<

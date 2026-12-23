@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23009-1933-319498
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23009-1933-319498
+  content_url: https://files.diariodarepublica.pt/1s/1933/08/19600/15931593.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:21:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f306a90e64c186e5fee91162837cd6501f85f47f22c0de3e5e9e95a6b3a8e2ce
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:21:44Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23009
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/08/19600/15931593.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/08/19600/15931593.pdf)
+
+Atendendo a que a redacção do artigo 14.º do decreto n.º 20:933, de 18 de Fevereiro de 1932, se presta a gonfusões, sucedendo ainda que ao mesmo. artigo não pode ser dado cumprimento quando os concursos para livros se refiram apenas a uma das partes (industrial ou comercial) do ensino técnico profissional;
+
+* Convindo esclarecer a doutrina citada por se neceseitar proceder com urgência à apreciação de livros admitidos aos concursos para cada um daqueles ensinos ;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 108.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º Os livros presentes a concurso, nos termos do decreto n.º 20:933, de 18 de Fevereiro de 1932, depois de sujeitos à apreciação das sub-secções a que se refere o artigo 7.º do mesmo decreto, serão, com os correspondentes pareceres e votações, submetidos à apreciação da secção do ensino técnico do Conselho Superior de Instrução Pública.
+
+§ 1.º As decisões da secção do ensino técnico do Conselho Superior de Instrução Pública serão presentes, por intermédio da Direcção Geral do Ensino Técnico, à apreciação do Ministro da Instrução Pública, que, no caso de haver divergência com a votação da sub-secção respectiva, poderá optar por uma das decisões tomadas.
+
+§ 2.º A Direcção Geral do Ensino Técnico fará publicar no Diário do Govêrno nota das obras cuja apreciação tenha sido submetida a despacho ministerial, com a indicação da aprovação ou rejeição.
+
+8 3.º A aprovação ou rejeição das obras submetidas a concurso fica condicionada às decisões dos recursos interpostos dentro do prazo de cinco dias a contar da data da publicação a que se refere o parágrafo anterior e segundo as normas estabelecidas pelo artigo 15.º é seguintes do decreto n.º 20:938, de 18 de Fevereiro de 1982.
+
+Art. 2.º A doutrina do artigo 1.º será aplicável aos concursos de livros actualmente em via de resolução e para os quais ainda não tenha sido dada sentença definitiva.
+
+Art. 3.º Fica revogado o artigo 14.º do decreto n.º 20:933, de 18 de Fevereiro de 1932.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 30 de Agosto de 1933. — António ÓscaR DE FRAGoso CARMONA — Alevandre Alberto de Sousa Pinto.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20561-1931-505584
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20561-1931-505584
+  content_url: https://files.diariodarepublica.pt/1s/1931/12/27700/26432643.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:46:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6b0bd972fd21380f3058642165d6eaaf0ab8ba926bfc339efe1c6a09264bef2b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:46:21Z'
+  checked_at: '2026-12-23T14:48:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20561
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/12/27700/26432643.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/12/27700/26432643.pdf)
+
+“ Mostrando-se conveniente a alteráção de várias disposições do decreto n.º 12:097, de 11 de Agosto de 1926, para as tornar mais equitativas, e sendo necessário prever novos casos que a experiência da aplicação -dêsse decreto tem levado a considerar;
+
+Nestes termos :
+
+Usando da faculdade que me confere o n.º 2.º doiartigo 2.º do decreto n.º 12:740, de 26 de Novembro do
+
+5648, 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, .sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valet como lei, o seguinte:
+
+Artigo 1.º O § único do artigo 3.º do decreto n.º 12:097, de 11 de Agosto de 1926, é substituído pelos dois pará: grafos seguintes:
+
+§ 1.º Quando a missão ou comissão sé prolongar além de noventa dias no mesmo pais as ajudas de custo desta tabela serão reduzidas de 10 a 80 por cento conforme as importâncias que estiverem sendo . abonadas e o país em que as missões se encontrarem. p ,
+
+S 2.º Quando por motivo de serviço os oficiais tiverem de deslocar-se das localidades consideradas sedes das missões, e já lhes tiver sido aplicada.a redução mencionada no parágrafo anterior, receberão, nos dias em que por êsse motivo estiverem ausentes dessas localidades, mais 20 por cento da ajuda de custo que estiverem recebendo, nenhum ou- . tro abono lhes sendo feito além das despesas de transporte.
+
+Art. 2.º O artigo 5.º do mesmo decreto passa a ter a seguinte redacção :
+
+Artigo 5.º Os oficiais da armada em serviço eventual nas esquadras estrangeiras têm os vencimentos que lhes competirem como embarcados conforme as situações dessas esquadras, ou os vencimentos dos oficiais estrangeiros de igual patente e que desempenhem a bordo cargos idênticos se estes vencimentos forem superiorés.
+
+Art. 3.º Ao mesmo decreto é adicionado um novo ars tigo-nos seguintes termos: .
+
+Artigo 7.º Quando os oficiais que forem mandados fregientar- escolas ou cursos práticos de especialização no estrangeiro tenham alojamento e ran: cho constituido em mess das escolas, navios ou es: belecimentos onde êsses cursos se -professam, as ajudas de custo fixadas nos termos dêste decreto serão reduzidas de 40 por cento.
+
+Se lhes fôr fornecido apenas alojamento ou pro-"porcionada a constituição de rancho em mess, esta redução limitar-se-á a 20 por cento.
+
+S único. Aos aspirantes engenheiros construtores navais cujas ajudas de custo são fixadas pelo decreto n.º 14:243, de 9 de Setembro de 1927, será aplicada a doutrina dêste artigo.
+
+Art. 4.º Este decreto entra imediatamente em vigot e Tevoga a legislação em contrário.
+
+Determina-seo portanto a todas as autoridades a quem O conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêlé se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da * República, em 2 de Dezembro de 1931. — AnróNIO Os:
+
+CAR DE FrAGosO CARMONA — Domingos Augusto Alves da. Costa Oliveira Mário Pais de Sousa José de Almeida Eusébio— António de Oliveira Salazar — António Lopes Mateus — Luiz António de Magalhãis Correia — Fernando Augusto Branco — João Antunes Guimardis — Gustavo Cordeiro Ramos — Henrique Linhares de Lima:

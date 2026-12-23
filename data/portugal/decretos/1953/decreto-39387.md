@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39387-1953-652929
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39387-1953-652929
+  content_url: https://files.diariodarepublica.pt/1s/1953/10/22900/13031303.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:54:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9c4797a2ec4b03e8811779e15524e101c1bbe66421fb6deda0028d3e1a08b22e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:54:09Z'
+  checked_at: '2026-12-23T14:49:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39387
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/10/22900/13031303.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/10/22900/13031303.pdf)
+
+Com fundamento nas disposições do artigo 3.º do Decreto-Lei n.º 24914, de 10 de Janeiro de 1935, e mediante propostas aprovadas pelo Ministro das Finanças, nos termos do mesmo artigo.
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º São autorizadas as repartições da Direccão-Ceral da Contabilidade Pública junto dos Ministérios abaixo designados a mandarem satisfazer, em conta da verba de «Despesas de anos económicos findos», inscrita nos respectivos orçamentos do actual ano económico, as quantias seguintes :
+
+Ministério das Finanças
+
+Despesas com combustíveis fornecidos a aviões portugueses em França relativas ao ano de 1952. . 84.610$50
+
+Ministério da Justiça
+
+Despesas com o serviço de remoção de presos referentes ao ano de 1952 ....cccccc.. 21500
+
+Ministério do Exército
+
+Despesas de alimentação relativas ao periodo de 6 de Junho a 31 de
+
+Dezembro de 1952, a abonar a um artigo 2.º do Decreto-Lei n.º 39 044, de 19 de Dezembro de 1952. .. 4,8075800
+
+Abonos relativos ao ano de 1952 em divida a dois aspirantes a oficial milicianos do S. A. M. 4.408$00
+
+9.215$00 Ministério dos Negócios Estrangeiros
+
+Prémio de seguro, respeitante ao ano de 1950, do automóvel ao serviço da Embaixada de Portugal em
+
+Londres ...c..ccccccc.., . 3.145$80
+
+Ministério da Economia
+
+Gasolina e óleos fornecidos no ano de 1952 à estação de lactícinios da Direcção-Geral dos Serviços Agricolas . . ... cc... ... 6.044$80
+
+103.037$10 Art. 2.º Fica o Tribunal de Recursos das Avaliações do distrito do Porto autorizado a satisfazer, em conta da verba de «Despesas de anos económicos findos», inscrita no n.º 1) do artigo 10.º do seu actual orçamento privativo, a quantia de 134870, respeitante a despesas de correios e telégrafos efectuadas no ano de 1952.
+
+Art. 3.º Fica a Junta Autónoma de Estradas igualmente autorizada a satisfazer, em conta da verba de «Despesas de anos económicos findos», inscrita no artigo 83.º-A, capítulo 6.º, do seu orçamento privativo, a quantia de 13.006$90, respeitante a despesas de assistência clínica, hospitalização e medicamentos com vítimas de acidentes de trabalho ocorridos no ano de 1951.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 17 de Outubro de 1958. — Francisco Hrerno Craveiro Lopes — Antómio de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa—Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich— Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — José Soares da Fonseca.

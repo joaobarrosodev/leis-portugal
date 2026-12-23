@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11476-1926-208223
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11476-1926-208223
+  content_url: https://files.diariodarepublica.pt/1s/1926/03/04300/01780178.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:10:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c0dd42d5afe85b1fdc4f28c72418e89ae0c21d35ce640e8c496b2e05f8084bde
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:10:11Z'
+  checked_at: '2026-12-23T14:46:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11476
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/03/04300/01780178.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/03/04300/01780178.pdf)
+
+Sob proposta do Ministro do Comércio e Comunicações, tendo ouvido o Conselho de Ministros e com fundamento no n.º 5.º do artigo 25.º da carta de lei de 9 de . Setembro de 1908:
+
+Hei por bem decretar que no capítulo 10.º — Artmazêns Gerais Industriais — do orçamento do Ministério do Comércio o Comunicações em vigor para o actual ano económico seja transferida do artigo 134,º — Rendas de casas — para o artigo 136.º — Aquisição de impressos — a quantia de 8003.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 2 de Março de 1926.— BERNARDINO MACHADO — Antónto Maria da Silva — João Catanho de Meneses — Armando Marques Guedes — José Esteves da Conceição Mascarenhas — Fernando Augusto Pereira da Silva — Yasco Borges — Manuel Gaspar de Lemos — Ernesto Maria Visira da Rocha — Eduardo Ferreira dos Santos Sil-— va António Alberto Tôrres Garcia.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2146-1915-419241
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2146-1915-419241
+  content_url: https://files.diariodarepublica.pt/1s/1915/12/26000/13601360.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:19:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dfbdf2b84e57364ca09bac3dec8edf7155b267187e2b3c680f3c1df06580c052
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:19:58Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2146
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/26000/13601360.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/12/26000/13601360.pdf)
+
+Convindo obviar aos inconvenientes que resultam da aplicação dalgumas medidas últimamente decrétadas sôbre o provimento dos lugares de professores para os Ii. ceus femininos do continente da República; ' no
+
+Atendendo a que as nomeações, com carácter transitório, de professores efectivos, alêm de atingirem uma das condições fúndamentais do exercício do magistério, tiram ao ensino a continuidade indispensável para o seu proficuo aproveitamento; . o
+
+Considerando que é de justiça garantir-se, tanto quanto " possível, às concorrentes devidamente habilitadas, a sua colocação efectiva nos institutos secundários femininos;
+
+Usando das atribuições que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa : .
+
+Hei por bem, sob proposta do Ministro de: Instrução Pública, decretar o seguinte: - o
+
+Artigo 1.º Às concorrentes habilitadas com o curso do magistério secundário ou por concurso de provas públicas terio sempre preferência para os efeitos do provimento definitivo dos lugares de- professores dos liceus -“femininos.
+
+Art. 2.º Ficam revogados os decretos n.º 1:858 e 1:906, respectivamente, de 30 de Agosto e 18 de Setembro do corrente ano. Vo
+
+O Ministro de Instrução Pública assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República em 18, e publicado em 23 de Dezembro de “ 1915. — Bernardino Machado — “rederico António Ferreira de Simas.

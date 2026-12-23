@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9805-1941-329401
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9805-1941-329401
+  content_url: https://files.diariodarepublica.pt/1s/1941/06/12700/04960496.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:59:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6e37030cea799860b09e9a1bed2b284fc1291606742d60fd6902a553dafcb24b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:59:34Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9805
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/06/12700/04960496.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/06/12700/04960496.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, que na dotação inscrita no capítulo 4.º, artigo 24.º, do orçamento dêste Comissariado actualmente em vigor seja eliminada a quantia de 22.000$, que irá reforçar a dotação do mesmo capítulo, a saber:
+
+Artigo 26.9,n.º 1) . clic css. 1.500$00 Artigo 26.º, n.º 2) . ...clcccs 8.000$00 Artigo 27.9, nºD) Lc cl. cc. 500800 Artigo 27.9,n.º 2) e. csle cc. 3.500$00 Artigo 27.º,n.º03) . cc. cclcl cs. 1.250$00 Artigo 28.9, nº DD... cc rcclc cs 250800 Artigo 29.º, n.º 3 Vere cc 4,500800 Artigo 30º cc lcccl 1.500$00 Artigo B1.9,D.º 1)... cc. 1.000$00
+
+— 22.000$00 Ministério das Obras Públicas e Comunicações, 3 de Junho de 1941. —- O Ministro das Obras Públicas e Comanicações, Duarte Pacheco.
+
+MINISTÉRIO DAS COLÓNIAS º

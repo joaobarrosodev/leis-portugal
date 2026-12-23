@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42348-1959-433215
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42348-1959-433215
+  content_url: https://files.diariodarepublica.pt/1s/1959/06/14300/07300730.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 77f66c42cbafccbd8294ba2884dd7e52641cc4c00b7d57079f305e3ca07b4185
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +78,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:57Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42348
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/06/14300/07300730.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/06/14300/07300730.pdf)
+
+O artigo 9.º do Decreto-Lei n.º 42 046, de 23 de Dezembro de 1958, autorizou o Ministério da Saúde e Assistência a proceder ao estudo das alterações a introduzir nos vencimentos e outras remunerações dos serv1dores das .pessoas colectivas de utilidade pública administrativa dependentes do referido. Ministério.
+
+Realizados os estudos necessários (bastante difíceis, em consequência da dispersão e diversidade das situações existentes), reconheéeu-se a vantagem de se possibilitarem adequados reajustamentos das condições de remuneração desses servidores. Mas impõe-se fazê-lo sem abstrair das possibilidades financeiras — em regra muito limitadas — das pessoas colectivas desta natureza que visam finalidades de saúde ou assistência. É convém, além disso, ter presente que, nos termos da lei, só excepcionalmente e mediante autorização as mencionadas pessoas colectivas podem gastar, em remunerações e outras despesas com o pessoal, importância superior a 30 por cento das, respectivas receitas.
+
+Nestes termos:
+
+- Usando da faculdade conferida pela 1.º parte do º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º São autorizadas as pessoas colectivas de utilidade pública administrativa dependentes do Ministério. da Saúde e Assistência a conceder aos seus servidores, a partir de 1 de Janeiro de 1959, aumentos de remunerações até níveis idênticos aos que foram estabelecidos para os funcionários públicos de categoria semelhante pelo Decreto-Lei n.º 42 046, de 23 de Dezembro de 1958. Estes aumentos são condicionados às. possibilidades financeiras de cada instituição, € para cálculo destas não serão tomados em conta os subsídios eventuais concedidos pelo Ministério.
+
+§ único. Exceptuam-se do disposto neste artigo as “instituições que há menos de um ano hajam procedido à revisão das remunerações'do seu pessoal.
+
+Art. 2.º O aumento de remunerações a que se refere o artigo 1.º fica condicionado ao disposto no artigo 106.º do Decreto-Lei n.º 35 108, de 7 de Novembro de 1945.
+
+§ 1.º Em casos devidamente justificados poderá o Ministro da Saúde e Assistência autorizar a elevação da referida percentagem, mas nunca para quantitativo superior a 45 por cento.
+
+§ 2.º-O disposto no parágrafo anterior não se aplica às situações porventura já existentes à data do presente decreto-lei.
+
+Art. 3.º Às deliberações sobre as alterações a introduzir nas remunerações carecem, para se tornarem executórias, de aprovação da Direcção- Geral da Assistência. |
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 25 de Junho' de 1959. — AMÉRICO Deus RoprIGUES THoOMAZ — António de Oliveira Salazar — Pedro Theotónio Pereira — Júlo Carlos. Alves Dias Botelho Moniz — Arnaldo Schulz — João -de Matos Antunes Varela — António Manuel Pinto Barbosa-— A fonso Maugalhães de Almeida Fernandes — Fernando Quintanilha: Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Dias Júnior — Carlos Gomes da Silva Ribeiro — Henrique de Miranda Vasconcelos Martins de Carvalho.
+
+Para ser presente à Assembleia Nacional.

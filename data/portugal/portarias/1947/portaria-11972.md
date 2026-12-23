@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11972-1947-182390
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11972-1947-182390
+  content_url: https://files.diariodarepublica.pt/1s/1947/07/17400/07260726.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:06:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9445338b2468ae450ff60a2b0957ee2a21ca879104353748f7b47dc71010b5fe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:06:08Z'
+  checked_at: '2026-12-23T14:49:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11972
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/07/17400/07260726.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/07/17400/07260726.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Economia, nos termos do § 2.º do artigo 45.º do decreto-lei n.º 26:106, de 23 de Novembro de 1985, modificar a distribuição do aumento de taxa ordenado pela portaria do Ministério da Economia n.º 10:067, de 10 de Abril de 1942, nos seguintes termos:
+
+50 por cento da receita proveniente desse aumento - continuam a ser destinados ao Fundo de protecção ao seguro da frota bacalhoeira, até ao limite de 13:000.000$, e os restantes 50 por cento passam a reverter para o Fundo de exercício do Grémio dos Armadores de Navios da Pesca do Bacalhau.
+
+Ministério da Economia, 30 de Julho de 1947. — Pelo Ministro da Economia, José Augusto Correia de Barros, Subsecretário de Estado do Comércio e Indústria.

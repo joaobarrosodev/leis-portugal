@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2972-1921-579288
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2972-1921-579288
+  content_url: https://files.diariodarepublica.pt/1s/1921/11/24000/13981398.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:50:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0b34e8164ce24b0dfd4cf0e0b5d3f9c3e6525bcfc69e30a47c367e44ed15ad79
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:50:23Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2972
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/24000/13981398.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/24000/13981398.pdf)
+
+Considerando gne as circunstâncias da vida actual não permitem aos oficiais em serviço na guarda. fiscal realizar despesas de carácter extraordinário, sem que a sua situação económica se agrave protundamento ;
+
+Considerando que, se as dificuldades que resultam da enorme earestia de quanto se torna indispensável à existência assoberbam mesmo os indivíduos da classo referida que conseguem estabilizar-se nas localidades em que fixarem as suas residências, se tornam imensamente mais sensíveis para aqueles que, pelas imperiosas razões de conveniência do serviço, têm de arrostar com as enormíssimas despesas que inevitâvelmente resultam duma deslocação;
+
+Considerando ainda que a classe dos oficiais em serviço na guarda fiscal, compreendida naturalmente na classe média social, é & que mais amargamente sente o agravamento da situação económica, por serem evidentes as exigências a que pola situação de destaque tem de satisfazer impreterivelmente ; . .
+
+Considerando, finalmente, que tal doutrina já tem aplicação aos oficiais do exército conforme o determinado em circular n.º b, de 21 de Março, publicada na Ordem do Exército n.º 5, 1.º série, do corrente ano, e aos oficiais em serviço na guarda nacional republicana por portaria do Ministério do Interior n.º 2:938, de 28 de Outubro também do corrente ano:
+
+Manda o Govêrno da República Portuguesa, pelo Miuistro das Finanças, que se observe o seguinte:
+
+1.º Que aos oficiais em sorviço na guarda fiscal com família legalmente constituída que de ora avante forom transferidos por conveniência de serviço é permitido requererem à Repartição Superior e Comando da Guarda Fiscal, por intermédio dos batalhões, a concessão de um vagão para transporto das suas mobílias, sempre que a sua nova situação obrigue a mudança de residência com carácter definitivo. Vs | a) A despesa a fazer com os referidos transportes será custoada por conta da verba de «diversas despesas», epigrafe «Transportes». .
+
+2.º Que os comandantes on chefes sob cujas ordens os oficiais servirem sómente mandem ao seu destino os requerimentos referidos quando conscienciosamente possam informar: .
+
+a) Que o requerente vive normalmente com sua famívas Que tem casa e mobilias próprias. .
+
+8.º Esta regalia cessará tam depressa se normalize a situação econômica do país. .
+
+Paços do Govêrno da República, 28 de Novembro de 1921. —O Ministro das Finanças, Francisco Xavier Peres Trancoso.

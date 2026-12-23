@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32168-1942-315478
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32168-1942-315478
+  content_url: https://files.diariodarepublica.pt/1s/1942/07/17300/09870987.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:14:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ef665e48eb4d898a75a54788a0d397af2168712315050cbd524555d3d489c38b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:14:22Z'
+  checked_at: '2026-12-23T14:48:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32168
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/07/17300/09870987.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/07/17300/09870987.pdf)
+
+Considerando que é escassíssima a existência no País de arame para enfandar forragens;
+
+Atendendo à necessidade de abastecer o mercado no mais breve prazo, de forma a permitir o enfardamento de forragens antes das primeiras chuvas, à fim de evitar grave prejuízo à lavoura e à economia nacional;
+
+Ouvido o Conselho Superior Aduaneiro ;
+
+Visto o disposto no n.º 6.º do artigo 4.º da Reforma Aduaneira, aprovada pelo decreto-lei n.º 31:665, de 22 de Novembro de 1941, e no n.º 3.º do artigo 109.º da Constituição, o Govêrmo decreta e eu promulgo o seguinte:
+
+Artigo 1.º Fica autorizado o Ministro das Finanças, ouvido o Ministério da Economia, a mandar tributar pelo artigo 165 da pauta de importação o arame importado até 31 de Dezembro de 1942, com o comprimento apropriado para o enfardamento de fenos, palhas e outras forragens, tendo num dos extremos uma argola obtida por torção do próprio arame.
+
+Art. 2.º Considera-se em descaminho de direitos o arame importado ao abrigo do artigo anterior quando desviado do destino que lhe permite beneficiar do regime especial estabelecido por êste diploma.
+
+Art. 3.º Este decreto entra imediatamente em vigor. Publique-se e cumpra-se como nêle se contém. Paços do Govêrno da República, 27 de Julho de 1942. — António Óscar DE FRAGoso CARMONA — Ántório de Oliveira Salazar — João Pinto da Costa Leite — Rafael da Silva Neves Duque.
+
+OOCOOVODGOOOOOCGOGOG00000000000000000000000008%

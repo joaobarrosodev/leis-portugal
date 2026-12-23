@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31098-1941-145628
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31098-1941-145628
+  content_url: https://files.diariodarepublica.pt/1s/1941/01/00500/00130013.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:42:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 05010e4699c219e9d509c63ad59100a901989a39384416445e77c09a93494357
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:42:36Z'
+  checked_at: '2026-12-23T14:48:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31098
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/01/00500/00130013.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/01/00500/00130013.pdf)
+
+Considerando que a Montanha, Sociedade Mineira Luso-Holandesa, Limitada, concessionária da mina de volfrâmio denominada Pombal n.º 3, situada na freguesia de Salgueiro, concelho de Fundão, distrito de Castelo Branco, requereu que a referida mina fôsse também considerada de estanho ;
+
+Visto o disposto no artigo 43.º do decreto-lei n.º 18:713, de 1 de Agosto de 1930;
+
+Visto o Conselho Superior de Minas e Serviços Greológicos n.º 350, de 9 do corrente mês;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promúlgo o seguinte:
+
+Artigo 1.º A mina denominada Pombal n.º 3, situada na freguesia de Salgueiro, concelho de IW'undão, distrito de Castelo Branco, é considerada de volfrâmio e estanho.
+
+Art. 2.º Fica por esta forma alterada a classificação constante do alvara publicado no Diário do Govêrno, 2.º série, de 15 de Fevereiro de 1938.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 7 de Janeiro de - 1941. — AxróNiO SCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Rafael da Silva Neves Duque.

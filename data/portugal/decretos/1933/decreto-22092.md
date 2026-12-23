@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22092-1933-478595
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22092-1933-478595
+  content_url: https://files.diariodarepublica.pt/1s/1933/01/00800/00360036.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:20:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2577777f3edd71993fbc842e2580360dfb6d6a4a1b377bcd91f5397ba13aa484
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:20:56Z'
+  checked_at: '2026-12-23T14:48:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22092
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/01/00800/00360036.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/01/00800/00360036.pdf)
+
+Tornando-se necessário regular em decreto com fôrça de lei a sitaação criada aos mestres, olheiros e ferramenteiros a quem se referem os n.º* 23.º e 24.º da disposição 4.º inserta na Ordem do Exéreito n.º 6, 1.º série, de 15 de Junho de 1927;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º Os mestres a quem se refere o n.º 23.º da disposição transitória da determinação 4.º inserta na Ordem do Exército n.º 6, 1.º série, de 15 de Junho de 1927, e que prestavam serviço na Inspeeção de Obras e Fortificações do extinto Campo Entrincheirado de Lisboa e continuaram no desempenho do mesmo serviço que ali desempenhavam na Direcção do Serviço de Obras e Propriedades Militares do Ghovêrno Militar de Lisboa, com os vencimentos que competem a um alferes do quadro auxiliar de engenharia, conservam êste vencimento emquanto se mantiverem no desempenho do referido serviço. .
+
+Os mesmos mestres quando tenham completado trinta e cinco anos de bom e efectivo serviço e sejam julgados incapazes de continuar no exercício da sua profissão por uma junta hospitalar de inspecção terão direito à reforma que compete aos alferes do quadro auxiliar de engenharia com o mesmo tempo de serviço.
+
+Art. 2.º Os olheiros e ferramenteiros a quem se refere o n.º 24.º da determinação referida no artigo anterior e que pela mesma determinação passaram a perceber os vencimentos que competem a um segundo sargento de. engenharia conservam êste vencimento quando continuem no desempenho das funções que exerciam na Inspecção de Obras e Fortificações do extinto Campo Entrincheirado de Lisboa.
+
+Os mesmos olheiros e ferramenteiros quando tenham completado trinta é cinco anos de bom e efectivo serviço e sejam julgados incapazes de continuar no exercício da sua profissão por uma junta hospitalar de inspecção terão direito à reforma que normalmente compete aos segundos sargentos de engenharia com o mesmo tempo de serviço.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 10 de Janeiro de 1983. AnTÓNIO ÔscaR DE Fragoso CARMONA — António de Oliveira Salazar— Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Anibal de Mesquita Guimardis — César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Armindo Radrigues Monteiro — Gustavo Cordeiro Ramos — Sebastido Garcia Ramires.

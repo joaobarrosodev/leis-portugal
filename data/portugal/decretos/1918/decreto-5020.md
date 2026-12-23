@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5020-1918-182827
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5020-1918-182827
+  content_url: https://files.diariodarepublica.pt/1s/1918/12/26000/20452046.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:28:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 89f0e0de36551489f2dcecffb47c12758df6e233990777bda13fcc5e6c80b537
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:28:13Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5020
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/12/26000/20452046.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/12/26000/20452046.pdf)
+
+Tendo estabelecido o decreto n.º 4:641, de 13 de Julho de 1918, que reorganizou a Secrotaria de Estado do Trabalho, nos seus artigos 25.º e 40.º que o presidente de todos os conselhos dependentes da mesma Secretaria de Estado, com excepção do de seguros, fôsse o Secretário de Estado do Trabalho ;
+
+E não sendo justificada a referida excepção, antes convindo adoptar a mesma norma para a constituição de todas as corporações consultivas que, sem dúvida, desempenham no funcionamento dos serviços daquela Secretaria de Estado papéis igualmente importantes :
+
+Hci por bem, sob proposta do Secretário de Estado do Trabalho, usando das autorizações que me conferem o n.º 3.º do artigo 47.º da Constituição Politica da República Portuguesa, a lei n.º 373, de 2 de Setembro de 1915, e a n.º 491, de 12 de Março de 1916, decretar, para valer como lei, o seguinte:
+
+Artigo 1.º O artigo 39.º do decreto n.º 4:641, de 13 de Julho de 1918, é substituído pelo seguinte:
+
+«Artigo 39.º O Conselho de Seguros é presidido pelo Secretário de Estado do Trabalho, sendo composto pelos seguintes vogais :' a) Administrador Geral da Caixa Geral de Depósitos; . | b) Director Geral de Previdência Social ;
+
+c) Director Geral da Fazenda Pública;
+
+d) Juízes das duas varas comerciais'de Lisboa; e) Professores das 17.º, 18.º e 21.º cadeiras do Instituto Superior do Comércio;
+
+f) Um vogal cleito por quinguénios pelas companhias e sociedades de seguros e resseguros de vida e sociais;
+
+9) Um vogal. eleito por quingquénios pelas companhias e sociedades de seguros e resseguros reais;
+
+h) O chefe da Repartição de Companhias ce Sociedade de Seguros;
+
+§ único. Servirá.de vice-presidênte do mesmo conselho o vogal quê, por despacho, fôr para êsse fim designado pelo Secretário de Estado do Trabalho». Art. 2.º Fica revogada a legislação em contrário. Dotermina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com força de lei pertencer, que o cumpram c o façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Secretários de Estado de todas as Repartições o façam publicar. Paços do Govêrno da República, 27 de Novembro de 1918. — Sipóxio Pais — António Bernardino Ferreira— Jorge Couceiro da Costa — João Tamagnini de Sousa Barbosa — Álvaro César de Mendonça — João do Canto e Castro Silva Antunes— António Cuetano de Abreu Freire Egas Moniz — João Alberto Pereira de Azevedo Neves — Alexandre José Botelho de Vasconcelos e Sá — Jogé Alfredo Mendes de Magalhies — Henrique Forbes de Bessa — Eduardo Fernandes de Oliveira — José João Pinto da Cruz Azevedo.
+
+DIAS ANIS LIDO

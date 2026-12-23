@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6512-1920-630006
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6512-1920-630006
+  content_url: https://files.diariodarepublica.pt/1s/1920/04/06900/05540554.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:26:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ff509fb8413165c73f0d08b30815d67e09bb4569d54003d57c8968ba5a61db05
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:26:38Z'
+  checked_at: '2026-12-23T14:47:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6512
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/04/06900/05540554.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/04/06900/05540554.pdf)
+
+Continuando.o Govêrno na execução do seu próposito em contribuir para a diminuição do custo da vida, e conhecendo que, ao passo que se dificulta ou impede com outras providências a importação de calçado, se estava fazendo exportação para o estrangeiro dêstes produtos de manufactura portuguesa, O que concorria para a elevação dos seus preços de venda;
+
+Usando da autorização concedida, pela lei n.º 933, de 9 de Fevereiro último:
+
+O Govêrno da República Portuguesa decreta, e eu promulgo, o seguinte:
+
+Artigo 1.º É prolbida a exportação de calçado para países estrangeiros.
+
+Art: 2.º Ficam revogadas as disposições em contrário.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Covêrno da República, 3 de Abril de 1920. — António José DE ALMEIDA- António Maria Baptista — José Ramos Preto — Francisco Pina Esteves Lopes — João Estêvão Águas — Joaquim Pedro Vieira Júdice Bicker — Xavier da Silva — Anibal Lúcio de Azevedo — Fernando Pais Teles de Utra Machado — Vasco Borges — Bartolomeu de Sousa Severino — João Luis Ricardo.
+
+TA ala AAA A AA CA CADA AA A dad fada dd a À

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/980-1917-269047
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/980-1917-269047
+  content_url: https://files.diariodarepublica.pt/1s/1917/06/08900/04490449.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:17:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3c7f206b739c772d892011c146777d8e8d2f9b640f2305c633cccb3b150da178
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:17:14Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 980
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/08900/04490449.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/08900/04490449.pdf)
+
+Atendendo a qui, nos tribunais de transgressões c execuções da comarca de Lishoa, há uma grande aglomeração de processos, não tendo por isso muitos dtles andaniento, o que sc torna prejudicial à boa administração da justica:
+
+Atendendo a que assim se dãoas circunstâncias a quo so réforc o § 1.º do artigo 5.º da lei n.º 683, de 12 do Maio de 1917:
+
+Manda -o Govêrno da: República, Portuguesa, pelos Ministros- da Justiça o dos Cultos e das Finanças, que se proceda desde já à instalação do 3.º juízo das transgressões e execuções na comarca de Lisboa, nos termos da referida lei.
+
+Paços do Govêrno da República, 4 do Junho do 1917. — O Ministro da Justiça e dos Cultos, Alexandre Braga — O Ministro das Finanças, Afonso Costa.
+
+mas premmmm ÃO

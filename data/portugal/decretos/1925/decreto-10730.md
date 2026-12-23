@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10730-1925-437606
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10730-1925-437606
+  content_url: https://files.diariodarepublica.pt/1s/1925/04/09400/04620462.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:40:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 837f3a52451754f8f69d67df63e53b814dcfcc56b39eba9da58912299fe406ec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:40:52Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10730
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/04/09400/04620462.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/04/09400/04620462.pdf)
+
+Atendendo à representação dos interessados, comprovada pelos respectivos delegados do Govêrno em -algans tontelhos do país, fora dos centros de Lisboa e Pórto e concelhos limítrofes, o considerando que na essência é mantido o espírito do decróto n.º 10:604, de 14 do corrente mês:
+
+Hei por bem, sob proposta do Ministro da Agricultura, ouvidos o Conselho de Ministros e a comissão reguladora da compra e abastecimento de cereais, decretar que os artigos 2.º e 7.º do referido decreto sejam substituídos pelos seguintes :
+
+Artigo 2.º Os tipos de farinha para panificação que as fábricas de moagem de todo o país ficam obrigadas a produzir e a fornecer às fábricas de pão e os respectivos preços no período indicado são os seguintes :
+
+Farinha de 1.º qualidade . .... 2536 Farinha de 2.º qualidade . +... 1852 8-.1.º À extracção da farinha deve ser feita nas percentagens de 52 por cento de 1.º qualidade para 26 por cento de 2.º qualidade, quando o pêso por hectolitro seja de 78, conservando a mesma relação para pêso diferente.
+
+8 2.º O preço da farinha para consamo fora de Lisboa e Pórto e concelhos limítrofes poderá ser acrescido com as despesas correspondentes ao excesso verificado sôbre as importâncias de 805 e 08, fixadas para Lisboa e Porto pelo artigo 13.º do presente decreto, devendo, porém, para êsse fim, os delegados do Govêrno submeter à aprovação: doMinistro da Agricultura proposta fundamentada.
+
+Artigo 7.º Toda a farinha encontrada na posse de intermediários que a vendam a preço superior ao legal deverá ser apreendida pelos delegados do Gtovêrno ou pelo serviço de fiscalização do Ministério da Agricultura, sendo fornecida pelos preços legais à indústria de panificação, restituindo-se ao 'seu detentor a importância de 80 por cento do produto da venda e o restante entregue à Provedoria da Assistência Pública.
+
+O'Presidente do Ministério e Ministro das: Finanças e os Ministros das demais Repartições assim otenham entendido e façam executar. Paços do Govêrno da República, 30 de Abril de 1925. —Manvri Teixeira GoMEs — Vitórino Máximo de Carvalho Guimurãâes — Vitorino Ienriques Godinho — Adolfo Augusto de Oliveira Couttnho — Antônio Nogueira Mimoso Querra— Fernando Augusto Pereira da Silva — Joaquim Pedro Mwrtins — Frederico António Ferreira de" Simas — Henrique Montetro Correta da Silva — Rodolfo. Xavier da Silva — Angelo de Sá Couto-da Cunha Sampaio Mata — Frantisco Coelho do Amaral Reis.
+
+Inrnensa NACIONAL PE LIsBoOA

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37557-1949-270993
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37557-1949-270993
+  content_url: https://files.diariodarepublica.pt/1s/1949/09/20500/06790679.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:33:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 62f90258c16f507092d4b51e6076d3e9f5b6959928b9fc00a4a8fbfeb40741d4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:33:46Z'
+  checked_at: '2026-12-23T14:48:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37557
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/09/20500/06790679.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/09/20500/06790679.pdf)
+
+Torna-se necessário para o financiamento do Fundo de renovação da marinha mercante, criado pelo Decreto-Lei n.º 35:876, de 24 de Setembro de 1946, emitir, conforme propõe a respectiva comissão administrativa, mais uma série de 65:000 obrigações de 1.000$ do empréstimo autorizado pelo dito diploma, com as mesmas condições, regalias e direitos fixados pelo Decreto-Lei n.º 36:271, de 10 de Maio de 1947.
+
+Nestes termos:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu pro- . mulgo o seguinte:
+
+Artigo 1.º Com fundamento no artigo 11.º e seu 8 1.º do Decreto-Lei n.º 35:876, de 24 de Setembro de 1946, é o Fundo de renovação da marinha mercante autorizado a emitir a obrigação geral representativa da 5.º série do empréstimo de renovação da marinha mercante, na importância de 65:000.000$, com as condições, regalias e direitos consignados no Decreto-Lei n.º 36:271, de 10 de Muio de 1947.
+
+§ único. Às obrigações da referida série vencem o primeiro juro em 1 de Outubro de 1949, devendo a primeira amortização realizar-se em 1 de Outubro de 1954.
+
+Art. 2.º Anualmente serão inscritas no orçamento de despesa do Ministério das Finanças as importâncias necessárias ao pagamento dos respectivos encargos de juros, amortizações e remição diferida, descrevendo-se em receita iguais importâncias a reembolsar pelo F'undo.
+
+§ único. Ao reemboiso a que se refere este artigo é aplicável o disposto no Decreto n.º 37:430, de 30 de Maio de 1949.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 17 de Setembro de 1949. — AxróxIO Oscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — João Pinto da Costa Leite — Américo Deus Rodrigues Thomaz.

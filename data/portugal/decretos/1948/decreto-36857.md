@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36857-1948-388258
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36857-1948-388258
+  content_url: https://files.diariodarepublica.pt/1s/1948/05/10300/03830383.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:50:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ba35d4e1f64e564d1b581d2dbbf9de4817c8c819c3b4d0fd57069f700ba699a3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:50:29Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36857
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/05/10300/03830383.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/05/10300/03830383.pdf)
+
+Atendendo à conveniência de dar execução imediata às obras de fomento já aprovadas para a colónia da Guiné;
+
+Reconhecida a vantagem de se obterem de pronto, por meio de abertura de um crédito em conta corrente e de um empréstimo a prazo, os fundos suficientes para pagamento dos respectivos encargos ;
+
+Considerando que as receitas anuais da colónia permitem uma segura amortização dessas operações de crédito ;
+
+Tendo em vista o: artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do seu § 2.º, por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Ministro das Colónias decreta e eu promulgo o seguinte :
+
+Artigo 1.º É autorizado o governo da colónia da Guiné a celebrar contrato com o Banco Nacional Ultramarino para a abertura de um crédito em conta corrente até ao limite de 40:000.000$, moeda metropolitana, e a sua subsequente transformação num empréstimo nas condições mencionadas nos artigos seguintes.
+
+Art. 2.º À conta corrente será encerrada em 30 de Junho de 1950 e vencerá o juro de 3 4/2 por cento ao ano, contado e pago trimestralmente, acrescido da comissão de 1/,ç por cento anual sobre o maior saldo devedor.
+
+Art. 3.º O empréstimo será contratado à mesma taxa: de 3 4/a por cento, pagável em semestralidades, tendo o seu início em 1 de Julho de 1950 e podendo ser amortizado até 31 de Julho de 1959 ou no prazo de vinte anos.
+
+Art 4.º À forma de movimentação dos fundos postos à disposição do governo da colónia e o pagamento das amortizações e encargos serão devidamente discriminados no contrato, cujas bases serão prêviamente aprovadas pelo Ministro das Colônias.
+
+Art. 5.º A colónia da Guiné inscreverá anualmente no seu orçamento a verba necessária ao pagamento dos encargos a que se referem os artigos 2.º e 3.º deste decreto.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» da colóma da Guiné.
+
+Paços do Governo da República, 5 de Maio de 1948. — António Oscar DE Fragoso CARMONA — António de Oliveira Salazar — Teófilo Duarte.

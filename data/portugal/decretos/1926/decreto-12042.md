@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12042-1926-163060
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12042-1926-163060
+  content_url: https://files.diariodarepublica.pt/1s/1926/08/17000/09440944.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:03:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e7bfbf4b249da580365a3b1692de088a6c79738d3d28b5503c39df9931a0b1a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:03:36Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12042
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/17000/09440944.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/17000/09440944.pdf)
+
+Considerando que se têm dado por vezes nas nossas colónias factos praticados por nacionais, que pela sua gravidado não podem deixar de chamar a cuidadosa atenção do Govêrno; :
+
+Considerando que a acção, quando perturbadora, de elementos nacionais, pode vir a prejudicar, tanto interna como externamente, a defesa do nosso domínio colonial, que o Govêrno coloca acima de considerações de qualquer natureza;
+
+Considerando que, pelas razões expostas, se torna necessário restabelecer a faculdade, por parte dos governos das colónias, da expulsão de nacionais:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º No exercício de atribuições de polícia geral os governadores das colónias têm a faculdade de recusar a entrada ou ordenar a expulsão do nacionais, quando da sua presença possam resultar graves inconvenientes, quer de ordem pública interna, quer de ordem internacional.
+
+§ 1.º À expalsão far-se há sempre por tempo determinado, precodendo voto afirmativo do Conselho Executivo, para outro lugar da colónia ou para outra parte do território nacional.
+
+§ 2.º Agneles que desrespeitarem a ordem de expulsão serão do novo expulsos, ficando no lugar para onde forem residir sujeitos, para todos os efeitos legais, a especial vigilância da polícia.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-so portanto a todas as autoridades a, quem O conhecimento o execução do presente decreto com fôrca do lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém..
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Dado nos Paços do Govêrno da República, em 5 de Agosto de 1926. António Óscar de Fragoso Carmona—José Ribeiro Custanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreizo — António Maria de Bettencourt Rodrigues — Abilio Augusto Valdes de Passos e Sousa— João Belo — Artur ficardo Jorge — Felisberto Alves Pedrosa.

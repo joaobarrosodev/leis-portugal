@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25972-1935-536838
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25972-1935-536838
+  content_url: https://files.diariodarepublica.pt/1s/1935/10/24600/15431543.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:28:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8cd0e42295979e8db090a8669873f0f8a9f9636e53b1b26c01873b79103f1f1e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:28:58Z'
+  checked_at: '2026-12-23T14:48:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25972
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/10/24600/15431543.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/10/24600/15431543.pdf)
+
+Convindo alterar o artigo 12.º do regulamento para as provas de aptidão para a promoção ao pôsto de major por não haver vantagem em estabelecer doutrina diferente daquela que já está em vigor para as provas de aptidão ao generalato; ,
+
+Usando da faculdade conferida pelo n.º 8.º do artigo ' 109.º da Constituição, o Govêrno decreta é eu promulgo o seguinte:
+
+Artigo único. O artigo 12.º do regulamento para as provas de aptidão para a promoção ao pôsto de major, aprovado pur decreto n.º 23:510, de 26 de Janeiro de 1934, passa a ter a seguinte redacção:
+
+Artigo 12.º Logo que o candidato entregue a resolução da sua parte escrita, todos os membros do júri devem rubricá-la em cada uma das fôlhas, e nos dias imediatos, marcados pelo presidente, reiinirão para a apreciar.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Outubro de 1935. — AxtóxiIO ÓscAR DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar — Abílio Augusto Valdez de Passos e Sousa. ,
+
+BDTD DEDO IDO OO

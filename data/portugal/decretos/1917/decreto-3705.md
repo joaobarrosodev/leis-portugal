@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3705-1917-511043
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3705-1917-511043
+  content_url: https://files.diariodarepublica.pt/1s/1917/12/22700/14141415.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:52:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2dc8c7342a8a99df85b57cfac0761d876a4c6fdb31bce2a51dfeb3fadac4dccb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:52:19Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3705
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/22700/14141415.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/22700/14141415.pdf)
+
+"O Governó da República Portuguesa faz saber que em nome da República, com fundamento em o n.º 5.º do “28 DE DEZEMBRO DE 1917
+
+[DDD TT >>> —>—>—>———emm artigo 25.º da terceira das cartas de lei de 9 de Setembro de 1908, se decreta o seguinte: '
+
+É transferida da verba inscrita para «pessoal em disponibilidade das tesourarias dos concelhos e bairros», no artigo 35.º do capítulo 8.º do orçamento das despesas do Ministério das Finanças, aprovado para o ano económico de 1917-1918, a quantia de 7983, para o artigo 37.º do referido capítulo, para refôrço da verba de «despesas das tesourarias», «abonos das despesas com propostoso, nele descrita, a ffm de, nos termos do & 1.º do artigo 25.º do decreto com força de lei de 26 de Maio de 1911, ser abonada aos tesoureiros dos 1.º e 2.º bairros de Lisboa a parte dos vencimontos que deixaram de perceber dois fieis falecidos.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 21 de Dezembro de 1917. — Sidónio Bernardino Cardoso da Silva Pais — António Maria de Azevedo Machado Santos — Alberto de Moura Pinto — Antônio dos Santos Viegas — António Aresta Branco — Francisco Xavier Esteves — João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior.
+
+MES
+
+WINISTÉRIO DAS COLÓRIAS

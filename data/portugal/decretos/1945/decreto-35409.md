@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35409-1945-463463
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35409-1945-463463
+  content_url: https://files.diariodarepublica.pt/1s/1945/12/28900/12211221.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:08:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dc00e951ed3b3ec02f6e4c16e8eff7f26370f1371684939b3bbde4448d061920
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:08:59Z'
+  checked_at: '2026-12-23T14:48:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35409
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/28900/12211221.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/28900/12211221.pdf)
+
+Atendendo ao que foi proposto pelos governadores gerais das colónias de Angola e de Moçambique;
+
+Tendo em vista o artigo 10.º da Carta Orgânica do Império Colonial Português, e nos termos do seu § 2.º, por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o governador geral de Angola a abrir, observadas as formalidades legais aplicáveis e com contrapartida no excesso de receitas cobradas sôbre a previsão, os seguintes créditos especiais:
+
+a) Um de Ags. 500.000,00, destinado a reforçar a verba do capítulo 4.º, artigo 297.º, n.º 3), alínea d), do orçamento geral da colónia em vigor;
+
+b) Um de Ags. 1:000.000,00, destinado ao pagamento da indemnização à colónia de Cabo Verde pela utilização do vapor 48 de Maio, a que se refere o artigo 12.º, n.º 5), do orçamento privativo do mesmo vapor.
+
+Art. 2.º É autorizado o governador geral de Moçambique a abrir, observadas as formalidades legais aplicáveis e com contrapartida nas disponibilidades da verba do capítulo 4.º, artigo 908.º, n.º 4), alínea b), da tabela de despesa do orçamento geral da colónia em vigor um crédito especial da quantia de 250.000$, destinado ao início da construção de um pavilhão na missão da Munhuana,
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» das colónias de Angola e de Moçambique.
+
+Paços do Govêrno da República, 28 de Dezembro de 1945. — António Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Marcelo José das Neves Alves Caetano.

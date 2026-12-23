@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26286-1936-685848
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26286-1936-685848
+  content_url: https://files.diariodarepublica.pt/1s/1936/01/02300/01180118.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:28:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 94aef0f988e8b91de5373b86866bb75a49012bf21b539606e32ab10082e46615
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:28:22Z'
+  checked_at: '2026-12-23T14:48:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26286
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/02300/01180118.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/01/02300/01180118.pdf)
+
+Com fandamento nas disposições da alínea b) do artigo 85.º do decreto n.º 18:381, de 24 de Maio de 1930, mediante proposta aprovada pelo Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1933;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+“ Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Instrução Pública, um crédito especial da quantia de 1.200$, destinado ao pagamento do fornecimento de gás, energia eléctrica e água feito à Escola de Farmácia da Universidade de Lisboa, devendo a mesma importância reforçar o n.º 1) «Luz, aquecimento, água, etc.» do artigo 298.º «Despesas de higiene, saúde e confórto» do capitulo 3.º do orçamento do segundo dos mencionados Ministérios para o ano económico de 1934-1935.
+
+Art. 2.º É anulada à importância de 1.200 nos 50 por cento da verba inscrita na alinea 5) «Mobiliário» do n.º 1) «Aquisição de móveis» do artigo 329.º « Aquisições de utilização permanente», capítulo 3.º, do orçamento do Ministério da Instrução Pública para o ano econômico de 1934-1935.
+
+Êisto crédito foi registado na Direcção Geral da Contabilidado Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o & único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como néle se contém.
+
+Paços do Govêrno da República, 28 de Janeiro de 1936. — AxtÔNIO OscaR DE FRAGOSO CARMONA — António de Oliveira Salazar — Antônio Faria Carneiro Pacheco.
+
+DDDDEDD DADAS

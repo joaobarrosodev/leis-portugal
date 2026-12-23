@@ -33,7 +33,10 @@ legal_status_basis:
     provenance: 'norma revogatória: pt:dre:499487:por#art-2'
     detail: 1 - São revogados o [Decreto n.º 35755], de 20 de Julho de 1946, e as Portarias n.os 17090, de 30 de Março de
       1959, e 183/71, de 8 de Abril.
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -52,13 +55,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35755-1946-155386
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35755-1946-155386
+  content_url: https://files.diariodarepublica.pt/1s/1946/07/16100/06620662.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:51:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e7e09068525fee5c09c570925a7083611fddee770a49645c849e310d07f4714e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:51:13Z'
+  checked_at: '2026-12-23T14:48:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35755
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/07/16100/06620662.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/07/16100/06620662.pdf)
+
+Tendo sido instituído na Escola Naval, en 1989, a titulo de experiência, o «Prémio de Aprumo Militar» ;
+
+Reconhecendo-se ser oportuno e conveniente tornar definitiva a instituição desse prémio;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É criado, na Escola Naval, o «Prémio de Aprumo Militar», a atribuir no fim de cada curso no cadete que, pela sua conduta, tiver revelado possuir em grau elevado um conjunto de qualidades que o distingam e imponham como exemplo de aprumo militar.
+
+Art. 2.º Como «Prémio de Aprumo Militar» será concedido, normalmente, um objecto de uso profissional ou uma obra de cultura militar ou científica.
+
+Art. 3.º A Escola Naval indicará, no fim de cada curso, o cadete que julgue merecedor do prémio, se o houver.
+
+Art. 4.º No orçamento do Ministério da Marinha será anualmente inscrita a verba de 4.000$ para a concessão do prémio criado por este decreto.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 20 de Julho de 1946. — Axtónio Oscar DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Américo Deus Rodrigues Thomaz.

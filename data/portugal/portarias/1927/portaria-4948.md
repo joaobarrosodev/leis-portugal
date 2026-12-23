@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4948-1927-691636
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4948-1927-691636
+  content_url: https://files.diariodarepublica.pt/1s/1927/07/15200/13861386.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:34:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5dabbdd5b260344d9bb0339fc44501305f01e0cec09e3ef0cc74f423cf7153cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:34:49Z'
+  checked_at: '2026-12-23T14:47:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4948
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/15200/13861386.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/15200/13861386.pdf)
+
+Considerando que o decreto n.º 11:944, de 24 de Julho de 1926, usou no artigo 7.º da expressão «corporações administrativas» que em boa técnica não abrange os corpos administrativos; mas
+
+Considerando que em poucos casos aquela disposição terá aplicação às corporações administrativas prôpriamente ditas;
+
+Considerando que é principalmente aos corpos administrativos que o referido artigo 7.º tem aplicação, ficando assim o espírito do decreto atraiçoado pela sua letra;
+
+Considerando que é necessário e urgente desfazer todas as dúvidas que se têm suscitado :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, esclarecer que a expressão «corporações administrativas», usada no artigo 7.º do deereto n.º 11:944, de 24 de Julho.de 1926, abrange também os corpos adininistrativos.
+
+Paços do CGovêrno da República, 15 de Julho de 1927. —- O Ministro do Interior, Adriano da Costa Ma-

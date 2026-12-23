@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2378-1916-619890
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2378-1916-619890
+  content_url: https://files.diariodarepublica.pt/1s/1916/05/08900/04180418.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:15:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8d1ec530e96a6a60d00bee28262a29e3d108facb669efb48bc63663bd09987b9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:15:43Z'
+  checked_at: '2026-12-23T14:46:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2378
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/05/08900/04180418.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/05/08900/04180418.pdf)
+
+Usando da faculdade que me eonfere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, e atendendo ao que me representam os Ministros da Justiça e Finanças, hei por bem decretar o seguinte :
+
+Artigo 1.º São considerados na administração o frulção do Estado, para os efeitos da isenção concedida polo n.º 1.º do artigo 5.º do Código da Contribuição Predial, os bens administrados pela Comissão Central de Execução da Lei da Separação, emquanto não forem entregues a terceiras pessoas ou entidades, nos termos dos artigos 77.º e seguintes da lei de 20 de Abril de 1911, |
+
+Art. 2.º Se alguns bens deverem ser entregues a terceiras pessoas ou entidades, será liquidada a estas, antes da entrega, a contribuição predial qua fôr devida por todo o tempo em que a propriedade esteve sob a administração da dita Comissão, mas pertencendo já, de direito, às referidas terceiras pessoas:ou entidades.
+
+'§ único. Para os efeitos do disposto neste artigo, a
+
+Comissão Central comunicará aos respectivos secretários doe finanças as entregas de bens que tenham sido autorizadas.
+
+Art. 3.º São anuladas pelo presonte decroto as colectas de contribuição predial lançadas à referida Comissão
+
+Central e comissões concelhias suas delegadas.
+
+Os Ministros da Justiça e das Finanças assim o tenham entendido e façam executar. Paços do Govêrno da República, 9 de Maio de 1916.-— Bernardino Machado — Luís Pinto de Mesquita Carvalho— Afonso Costa.
+
+PNXASÇÃAOALIDDE DANADOS SADAADOLOSLL LADO (A O DA

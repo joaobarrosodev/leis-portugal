@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14912-1954-635650
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14912-1954-635650
+  content_url: https://files.diariodarepublica.pt/1s/1954/06/11800/06330634.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:44:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d771dda52d525994aa3fdd8466fafa0950ffb4d255870a356a83671b8369f126
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:44:08Z'
+  checked_at: '2026-12-23T14:49:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14912
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/06/11800/06330634.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/06/11800/06330634.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar :
+
+1.º Autorizar o governador-geral do Estado da Índia, nos termos do $& 3.º do artigo 10.º da Carta Orgânica, a criar e a regulamentar o abono de um subsídio de deslocação a conceder a todos os servidores do Estado que, por motivo de transferência, colocação ou comissão de serviço, hajam de deslocar-se do distrito de Goa para os distritos de Damão e Diu.
+
+2.º Abrir o crédito especial necessário à cobertura dos encargos resultantes da execução do disposto no número anterior, com contrapartida em recursos orçamentais ou, na sua falta, no saldo das contas de exercícios findos.
+
+Ministério do Ultramar, 1 de Junho de 1954. — O Presidente do Conselho, em substituição do Ministro do Ultramar, António de Oliveira Salazar.
+
+Para ser publicada no Boletim Oficial do Estado da Índia. — Oliveira Salazar.

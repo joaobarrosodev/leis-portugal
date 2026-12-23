@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5317-1919-204984
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5317-1919-204984
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/06300/04800480.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:58:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b1ddcfa9cbfc720354633a79d940427e0df3a33ff4a6fca47967aa9095756592
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:58:03Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5317
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06300/04800480.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06300/04800480.pdf)
+
+Achando-se esgotadas as verbas consignadas no capítulo 6.º da despesa extraordinária do Ministério da Guerra à dotação das fórças em operações contra os revoltosos : .
+
+E tornando-se necessário reforçar essas verbas para satisfação de encargos resultantes dêsse movimento revolucionário:
+
+Usando da autorização concedida pela lei n.º 834, de 6 de Fevereiro de 1919:
+
+Em nome da Nação, o Govêrno da República Portoguesa decreta, e eu promulgo, para Valer como lei, o geguinte: º
+
+Artigo 1.º E aberto no Ministério das Finanças, a favor do Ministério-da G'uerra, um crédito extraordinário de 1:500.000$, destinado a satisfazer as despesas necessárias com as fórças que estiveram em operações contra os revoltosos, importância esta que será adicionada, como refórço, às verbas descritas no capítulo 6.º do orçamento da despesa extraordinária do segundo daqueles Ministérios.
+
+Art. 2.º fiste decreto entra imediatamente em vigor é revoga toda a legislação em contrário.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam publicar e cumprir. Paços do Govêrno da República, 20 de Março de 1919. — João po Canto E Castro SILVA ANTUNES — José Relvas — Francisco Manuel Couceiro da Costa— António de Paiva Gomes — António Maria de Freitas Soares — Tito Augusto de Morais — Júlio do Patrocínio Martins — Domingos Leite Pereira — Augusto Dias da Silva — Jorge de Vasconcelos Nunes. . GIATA AAA eras

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13788-1927-689213
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13788-1927-689213
+  content_url: https://files.diariodarepublica.pt/1s/1927/06/12400/09930993.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:35:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 59696f8904256e5c28ec302fb2b061c26fb24028efc6e2aeb7c5b1efa79db643
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:35:12Z'
+  checked_at: '2026-12-23T14:46:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13788
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/06/12400/09930993.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/06/12400/09930993.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto com fôrça de lei n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros das Finarças e do Comércio e Comunicações:
+
+Fiei por bem decretar:
+
+Artigo 1.º À alinea 5) do artigo 3.º do regnlamento de 20 de Maio de 1925 do decreto com fôrça de lei n.º 5:516, de 7 de Maio de 1919, passa a ter a redacção .— seguinte:
+
+b) Os quiosques com venda de jornais e tabacos, tabacarias, confeitarias e pastelarias poderão funcionar até as vinte e três horas; as mercearias não poderão abrir di&riamente antes das oito horas e não deverão conservar-se abertas depois das vinte horas nos meses de Janeiro a Março e Outubro a Dezembro de cada ano, e depois das vinte e uma horas nos restantes meses; as leitarias, cervejarias, cafés, restaurantes e leilões poderão funcionar, mediante licença especial, até as duas horas do dia seguinte, respeitando se sôbre venda de géneros o disposto na. lei n.º 1:547, de 26 de Fevereiro de 1924, e respectivos regulamentos.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros das Finanças e do Comércio e Comunicações assim o tenham entendido o façam executar. Paços do Govêrno da República, 9 de Junho de 1927.— ANTÓNIO OSCAR DE FRAGOSO CARMONA — João José Sinel de Cordes — Júlio César de Carvalho Teixeira.
+
+COD ODODOOALDCOCODISLCTOISAIOSOOONE
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES
+
+Administração Geral dos Correios e Telegrafos
+
+Por tor saído com inexactidões novamente se publica o seguinte decreto :
+
+' Decreto n.º 13:753
+
+Considerando que à Câmara Municipal da Horta compete concorrer para a construção dos novos bairros que substituaum os destruídos pelos abalos de terra de 5 de Abril e 31 de Agosto de 1926, construindo os novos arruamentos, esgotos, canalizações de água, iluminação e outras obras; mas
+
+Considerando que é presentemente precária a situação financeira da. mesma Câmara, situação essa consideràvelmente agravada com o disposta no deereto n.º 12:768, de 8 de Dezembro de 1926, que anulou: a contribuição predial urbana no concelho da Horta, anulando assim também o respectivo adicional da Câmara;
+
+Incumbindo ao Estado, no exercício do seu dever de

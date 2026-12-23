@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26580-1936-362479
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26580-1936-362479
+  content_url: https://files.diariodarepublica.pt/1s/1936/05/10800/05060507.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:24:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2c0a7c6beb5e82694cda7aa2fb20b10515c200ef5fb26bbda9d84409bf6a21f9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:24:15Z'
+  checked_at: '2026-12-23T14:48:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26580
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/05/10800/05060507.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/05/10800/05060507.pdf)
+
+ob proposta do governador geral da colónia de Angola:
+
+Tendo em vista o disposto no artigo 28.º do Aeto Colonial e por motivo de urgência;
+
+Usando da faculdade conferida pelo n.º 3.º do 8 1.º do artigo 10.º da Carta Orgânica do Império Colonial, nos termos do § 2.º da mesma disposição, o Ministro das Colónias decreta e eu promulgo 0 seguinto:
+
+Artigo único. Para o ofeito de abonos de ajudas de custo e adiantamentos de vencimentos de que trata o decreto n.º 7:416, de 23 de Março de 1921, é declarado em vigor na colónia de Angola o artigo 17.º do decreto n.º 22:822, de 12 de Julho de 1933, servindo de base, para o respectivo cálculo, os vencimentos de categoria vigentes anteriormente à publicação do decreto n.º 23:940, de 31 de Maio de 1934.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colómia de Angola.
+
+“Paços do Govêrno da República, 9 de Maio de 1936. — AxTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Francisco José Vieira Machado.

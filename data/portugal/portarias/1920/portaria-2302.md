@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2302-1920-347882
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2302-1920-347882
+  content_url: https://files.diariodarepublica.pt/1s/1920/06/11300/07510751.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:15:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b8d3a8fbf58f1a48d2eb2d5bfff5815e78f2fb9ee097f72c094a01e6c1b54a72
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:15:41Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2302
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/06/11300/07510751.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/06/11300/07510751.pdf)
+
+Considerando que a comandita de exploração de materiais para a construção- dos Bairros Sociais, nomeada ao abrigo dos disposições da portaria de 13 de Fevereiro de 1920, representou ao Conselho de Administração dos Bairros Sociais no sentido de lhes ser elevado o preço dos materiais que deve fornecer;
+
+Considerando que pelo regulamento para a construção e administração dos Bairros Sociais, aprovado por decreto n.º 6:530, de 12 de Abril de 1920, foi dada ao respectivo Conselho de Administração plena autonomia, competindo-lhe estipular com as comanditas as condições em que devem efectuar o seu trabalho, por forma a zelar é defender a administração que lhe está confiada:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, anular a portaria n.º 2:162, de-13 de Fevereiro de 1920, e confiar ao Conselho de Administração dos Bairros Sociais o encargo de estabelecer com a comandita, nomeada ao abrigo das disposições da. citada portaria, as condições do seu funcionamento.
+
+Paços do Govêrno da República, 1 de Junho de 1920. — - O Ministro do Trabalho, Bartolomeu de Sousa Severino.

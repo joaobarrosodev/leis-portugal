@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27480-1937-422421
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/27480-1937-422421
+  content_url: https://files.diariodarepublica.pt/1s/1937/01/01100/00270028.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:35:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3a4e3e899730d68af2bc666217ec5d3d6c87b86d5eee36a72aae29bc5a86cde6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +86,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:35:58Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 27480
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/01/01100/00270028.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/01/01100/00270028.pdf)
+
+Convindo assegurar a perfeita e completa execução dos acordos entre Portugal e a Itália assinados em Roma em 21 de Dezembro último, com os quais se deve considerar incompatível a doutrina do decreto n.º 26:333;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º As mercadorias importadas em Portugal e ilhas adjacentes que nos termos da legislação em vigor devam considerar-se como originárias de Itália, e cujo valor seja pagável, depois de 31 de Dezembro de 1936, a um credor habitualmente residente ou que habitualmente exerça a sua actividade comercial em Itália, serão pagas, nos prazos contratados, exclusivamente mediante entrega do seu contra-valor em escudos da metrópole no Banco de Portugal, quer directamente, quer por intermédio de outro banco ou banqueiro.
+
+Art. 2.º As alfândegas e delegações aduaneiras do continente e ilhas adjacentes só efectuarão o despacho das mercadorias referidas no artigo anterior quando, além dos documentos necessários, nos termos da legislação em vigor, lhes seja entregue documento firmado pelo Banco de Portugal comprovativo de que o devedor, directamente ou por intermédio de qualquer banco ou banqueiro, entregou ou assumiu a obrigação de entregar naquele Banco, em certo prazo, com ou sem fixação de câmbio, a importância em escudos correspondente ao total da factura.
+
+§ 1.º A obrigação de entrega em certo prazo dos correspondentes escudos, sem fixação de câmbio, será caucionada por meio de depósito feito no Banco de Portugal de uma importância igual a 10 por cento do valor das mercadorias, podendo tal depósito ser substituído por fiança idónea prestada perante o mesmo Banco.
+
+A esta obrigação e ao depósito ou fiança que a caucionarem são extensivas as disposições aplicáveis do decreto-lei n.º 24:547, de 16 de Outubro de 1984.
+
+§ 2.º As alfândegas e suas delegações incumbe verificar se a importância em moeda estrangeira constante do documento firmado pelo Banco de Portugal confere com o total da factura.
+
+Art, 3.º As dúvidas que se suscitarem na execução do presente decreto e os casos omissos serão resolvidos por despacho do Ministro das Finanças.
+
+Art. 4.º As transgressões dêste decreto serão punidas nos termos do artigo 16.º do decreto n.º 15:316, de 24 de Março de 1928.
+
+Art. 5.º Fica revogado o decreto n.º 26:333, de 3 de Fevereiro de 1936, e a utilização das quantias existentes na conta especial escudos aberta pelo Banco de Portugal, na conformidade do artigo 1.º dêsse decreto, far-se-á de harmonia com o acôrdo celebrado em 21 de Dezembro de 1936 entre a República Portuguesa e o Reino de Ttália para a liquidação dos débitos portugueses e italianos atrasados.
+
+Art. 6.º Este decreto entra imediatamente em vigor. Publique-se e cumpra-se eomo nêle se contém. Paços do Govêrno da República, 14 de J aneiro de 1937. — ANTÓNIO ÓSCAR DE FRrAGOSO CARMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches— Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.
+
+(Para ser presente à Assemblea Nacional).

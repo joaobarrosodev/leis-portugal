@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17526-1929-290403
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17526-1929-290403
+  content_url: https://files.diariodarepublica.pt/1s/1929/10/25000/22552256.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:54:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7e367214f8049b8138e7a903a358b3d92127da50314b9dfc4e87118209f57870
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:54:25Z'
+  checked_at: '2026-12-23T14:48:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17526
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/10/25000/22552256.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/10/25000/22552256.pdf)
+
+Considerando que não foi fixada a data para entrega do relatório a que se refere o § único do artigo 21.º do 29256 decreto n.º 13:295, de 11 de Março de 1927, que pro- | mulga várias disposições relativas ao funcionamento das Escolas Normais Superiores ; ' o '
+
+Considerando também que pelo mesmo decreto pão foi fixado o prazo em que devem ser entregues os requerimentos-e documentos dos candidatos ao Exame de Estado das mesmas Escolas :
+
+O Govêrno da República Portuguesa, nos termos do artigo 3.º do decreto n.º 17:460, de 14 de Outubro corrente; ; ,
+
+Usando da faculdade conferida no n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, dé 9 de Abril de 1928, sob proposta: do Ministro da Instrucão Pública:
+
+Decreta, para valer como lei, 0 seguinte:
+
+Artigo 1.º O prazo para a entrega de requerimentos e documentos. dos candidatos ao Exame de Estado nas Escolas Nofmais Superiores das Universidades de Lisboa e de Coimbra é de 1 a 20 de Dezembro.
+
+§ único. Os relatórios sôbre a respectiva prática pedagógica deverão ser entregues nas Escolas em que fôr requerido o Exame de Estado até o dia 28 de Fevereiro do ano seguinte, improrrogâvelmente.
+
+Art. 2.º Findo o prazo para a entrega dos requeri-. mentos e documentos dos candidatos, a Escola Normal Superior enviará a competente relação à Direcção Geral do Ensino Superior, Secundário é Artístico, para a devida publicação no Diário do Govêrno.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as antoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno.da República; em 24 de Outubro de 1929. — Luts Maria Lopes da Fonseca — António de Oliveira Salazar — Hamilcar Barcinio Pinto — Luis António de Magalhães Correia — Jodo Antunes Guimarães — Eduardo Augusto Marques — Eduardo da Costa Ferreira — Henrique Linhares de Lima.

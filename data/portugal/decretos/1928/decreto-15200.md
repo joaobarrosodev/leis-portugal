@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15200-1928-646768
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15200-1928-646768
+  content_url: https://files.diariodarepublica.pt/1s/1928/03/06400/05350536.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:41:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4ff27d893089edfcf608ae685c1ca600c84e739a84ddc1458fae5ef6e242b544
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:41:42Z'
+  checked_at: '2026-12-23T14:48:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15200
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/06400/05350536.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/06400/05350536.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no artigo 3.º do decreto n.º 5:519, de 8 de Maio de 1919, e para execução do disposto no artigo 4.º do decreto n.º 13:872, de 1 de Julho de 1927, mantido em pleno vigor pelo artigo 1.º do decreto n.º,14:908, de 18 de Janeiro de 1928;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, e tendo ouvido o Conselho de Ministros:
+
+Hei por bem decretar o segainte:
+
+aberto no Ministério das Finanças e a seu favor um crédito especial da quantia de 100.000$, a inscrever, sob a rubrica «A Junta Autónoma do Rio Mondego», no capítulo 5:º «Subsídios e compensações», artigo 27.º «Subsídios variáveis» do orçamento do mesmo Ministério decretado para o ano económico de 1927-1928, de. vendo inscrever-se igual quantia no orçamento da «Receita» sob idêntica epígrafe.
+
+Êste crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, nos da. alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, em 19 de Março de 1928. — AnTóNIO ÓS-CAR DE FRAgoso CARMONA — José Vicente de Freitas — Manuel Rodrigues Júnior— Abilio Augusto Valdês de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodrigues — Alfredo Augusto de Oliveira Machado e Costa— José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa,

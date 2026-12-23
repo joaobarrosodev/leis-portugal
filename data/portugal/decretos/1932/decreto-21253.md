@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21253-1932-557025
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21253-1932-557025
+  content_url: https://files.diariodarepublica.pt/1s/1932/05/11500/08690869.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:49:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 60b5ee0a450b7c999f404c65e0e10e0eaac7b65bbfa03c6a01cdf00fcd622d86
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:49:18Z'
+  checked_at: '2026-12-23T14:48:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21253
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/11500/08690869.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/11500/08690869.pdf)
+
+As circunstâncias actuais exigem a substituição do Estatuto Judiciário, aprovado pelo decreto n.º 15:344, de 10 de Abril de 1928, mas êsse trabalho importa a mais cuidada ponderação e consequento morosidade. diploma:
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por força do disposto no artigo 1.º-do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta, dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º São alterados os artigos 332.º, 602.º e 761.º do Estatuto Judiciário, cuja redacção fica sendo a seguinte: .
+
+Artigo 332.º É permitida a mútua transferência ou permuta entro oficiais de Justiça que exerçam funções em comarcas da mesma classe, excepto se algum dos requerentes tiver já completado sessenta e cinco anos de idade.
+
+Artigo 602.º O lugar de primeiro oficial sub-director geral será provido livremente em diplomados em direito ou em algum dos segandos oficiais da secrotaria com mais de vinte e cinco anos de bom e efectivo serviço.
+
+Artigo 761.º O exercício da profissão de advogado é incompatível com as funções da magistratura judicial; com as de Ministro e Sub-Secretário de Estado; com as do contencioso administrativo; com as de autoridade administrativa e policial sômente nos processos-crimes em que como autoridado o advogado tenha intervindo como participante ou instrutor; com as de autoridade fiscal; com as do magis- . trado do Ministério Público e de oficial de justiça, nos termos declarados nesto Estatuto; e com o exercício de outras profissões que a assemblea geral da Ordem indicar.
+
+SS 1ºadº Lccccccc cocos. Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com tôrça do lei pertencer o cumpram e façam cumprir o guardar tam inteiramente como nêlo se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 18 do Maio de 1932. — António ÓscaR DE Fragoso CARMONA — Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa — José de Almeida Eusébio — António de Oliveira Salazar — António Lopes Mateus — Luiz António de Magalhats Correia— Fernando Augusto Branco — João Antunes Quimadis — Gustavo Cordeiro Ramos — Henrique Linhares de

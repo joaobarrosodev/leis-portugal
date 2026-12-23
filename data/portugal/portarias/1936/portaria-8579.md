@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8579-1936-323532
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8579-1936-323532
+  content_url: https://files.diariodarepublica.pt/1s/1936/12/29700/16651665.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:56:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 53687a32646548cd7cf6cf3817dcd90c32393ed0d33859174f4df45235e3ce64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:56:22Z'
+  checked_at: '2026-12-23T14:48:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8579
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/29700/16651665.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/29700/16651665.pdf)
+
+Determinando o artigo 24.º do decreto n.º 25:371, de 18 de Maio de 1935, que: «São mantidos todos os direitos que a legislação em vigor à data dêste decreto estabelece para os actuais funcionários aposentados e para todos os que forem desligados do serviço até à data da publicação do presente decreto no Diário do Govêrno e nos Boletins Oficiais de cada colónia, consoante residam . va metrópole ou nas colónias».
+
+Suseitando-se dúvidas sôbre se esta disposição aproveita aos funcionários públicos que à data da publicação do referido decreto se encontravam já absolutamente incapazes de todo o serviço por padecerem de moléstia grave e incurável, mas dêle não foram desde logo desligados porque só mais tarde, depois daquela publicação, as juntas de saúde os declararam nesse estado ;
+
+Sendo certo que nem a letra da lei, nem qualquer outra razão, autorizam a excluir do seu benefício tais funcionários; antes é do equidade e do mais simples dever de hnmanidade considerá-los por êle abrangidos ;
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, nos termos do n.º 17.º da alinea 5) do artigo 11.º da Carta Orgânica do Império Colonial, aprovada pelo decreto n.º 23:228, de 15 de Novembro de 1933, que o artigo 24.º do decreto n.º 25:371, de 18 de Maio de 1935, seja interpretado no sentido de compreender os funcionários públicos que, tendo sido desligados do serviço depois da entrada em vigor daquele diploma, todavia já anteriormente à data da sua publicação se encontravam absolutamente incapazes de trabalhar por padecerem de moléstia grave e incurável, e nes- Essa tes termos foram julgados pelas respectivas juntas de saúde em época posterior à vigência do citado decreto.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colônias.
+
+Ministério das Colônias, 19 de Dezembro de 1936. — O Ministro das Colónias, Francisco José Vieira Machado.

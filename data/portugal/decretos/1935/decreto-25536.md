@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25536-1935-582206
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25536-1935-582206
+  content_url: https://files.diariodarepublica.pt/1s/1935/06/14400/09070907.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:21:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3bdb2a825b536d9c024e50a272a8fc6774817449a65385be8c5480f4e8cdea8f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:21:18Z'
+  checked_at: '2026-12-23T14:48:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25536
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/14400/09070907.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/14400/09070907.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É de trinta dias o prazo para a votação da lista destinada à escolha, pela direcção da Casa do
+
+Douro, do presidente de cada grémio de vinicultores e
+
+Imprensa NAacroNAL DE LigB0A eleição do respectivo tesoureiro, a que se refere o & 2.º do artigo 15.º do decreto-lei n.º 24:948, de 10 de Janeiro último.
+
+§ único. No corrente ano o prazo fixado neste artigo é reduzido a dez dias, contados da data do presente decreto.
+
+Art. 2.º O substituto do presidente da direcção de cada grémio de vinicultores será escolhido, pela direcção da Casa do Douro, de entre os nomes insertos na lista de que trata o artigo anterior; quando seja decorrido o prazo ali fixado sem que a lista se encontre votada, a direcção desigiará o substituto juntamente com os restantes membros da direcção, anâlogamente ao disposto no citado § 2.º do artigo 15.º do decreto-lei n.º 24:948.
+
+Art. 3.º O substituto do tesoureiro da direcção de cada grémio de vinicultores será eleito juntamente com o tesoureiro, nos termos da 2.º parte do § 1.º do artigo 15.º do citado decreto-lei n.º 24:948; decorrido o prazo fixado no presente decreto sem que se mostre eleito o substituto, a direcção da Casa do Douro proce-“derá nos termos do artigo anterior.
+
+Art. 4.º O substituto do presidente do conselho geral da Casa do Douro será nomeado e substituído pelo Ministro do Comércio e Indústria até à data indicada no artigo 26.º do citado decreto-lei n.º 24:948.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 25 de Junho de 1935. — AxTÓNIO OscaR DE Fragoso CARMONA — Sebdastido Garcia Ramires.

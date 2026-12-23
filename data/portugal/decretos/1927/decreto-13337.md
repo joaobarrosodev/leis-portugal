@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: not_in_force
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13337-1927-458602
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13337-1927-458602
+  content_url: https://files.diariodarepublica.pt/1s/1927/03/06200/04440444.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:01:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3202ff4b3b1108efb9fd0578c062b8fd277644cfa50590d85db58aeffb45c61a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,50 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:01:12Z'
+  checked_at: '2026-12-23T14:47:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13337
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/03/06200/04440444.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/03/06200/04440444.pdf)
+
+Considerando que nas «Normas técnicas e pedagógicas a que devem satisfazer os edifícios escolares», aprovadas pelo decreto n.º 2:904$, de 20 de Janeiro de 1917, taxativamente se prescreve que o local destinado à construção dum edifício escolar deve estar afastado pelo menos 10 metros das edificações fronteiras e o mais possível de vizinhanças perigósas, incómodas e insalubres, ou por qualquer forma inconvenientes, tais como: fábricas, quartéis, matadouros, nitreiras, tabernas, mercaos, etc.
+
+Considerando que no & 1.º do artigo 27.º do decreto n.º 6:137, de 29 de Setembro de 1919, se estabelece quo a distância do edifício escolar ao cemitério será, pelo menos, de 200 metros;
+
+Considerando que a lei n.º 1:547, de 25 de Fevereiro de 1924, no seu artigo 1.º, já proíbe a instalação de tabernas nas proximidades das escolas em um raio que varia entre 200 a 500 metros, segundo as localidades ;
+
+Considerando que, não se tomando iguais providências quanto à instalação, próximo das escolas, dontros estabelecimentos que constituam vizinhanças perigosas, incómodas e insalubres, de nada serviria é ficaria virtualmente prejudicado o pensamento que presidiu à elaboração das já citadas «Normas técnicas e pedagógicas»;
+
+Considerando que muitos edifícios escolares, inicialmente construilos em obediência àquelas normas, se encontram hoje prejudicados por à sua volta se haverem .construído posteriormente fábricas, casas de habitação, armazéns, abegoarias, ete. ;
+
+Considerando que outras construções so projectam junto de edifícios escolares, os quais, desafrontados e salubres hoje, ficariam para sempre comprometidos nas suas condições higiénicas e pedagógicas ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições: hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Fica expressamente proibida a construção de qualquer edifício a menos de 10 metros de distância dos edifícios escolares e suas dependências. .
+
+Art. 2.º Independentemente do disposto na legislação que regula o estabelecimento de indústrias insalubres dentro ou junto dos aglomerados da população, ficam igualmente proibidos a edificação e o funcionamento de novas fábricas, armazéns, matadouros, abegoarias, ou quaisquer outros estabelecimentos que constituam vizinhanças incômodas, perigosas ou insalubres, a menos de 200 metros dos edifícios escolares o suas dependências urbanas ou rurais.
+
+Art. 3.º Fica ainda proibida a instalação de cemitérios, nitreiras, ou fábricas cujas emanações sejam incómodas ou doentias, a menos de 500 metros dos edifícios escolares e suas dependências urbanas ou rústicas.
+
+Art. 4.º Qualquer entidade oficial será parte legitima para junto das autoridades competentes levantar embargos às edificações, instalações e funcionamento de estabelecimentos de que tratam os artigos anteriores.
+
+Art. 5.º Esto decroto entra imediatamente em vigor e revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórga de lei pertencer o cumpram e façam cumprir o guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir; publicar e correr. Dado nos Paços do Govêrno da República, em 25 de Março do 1927,— AxTóxIO Oscar DE Fragoso CARMONA — Adriano da Costa Macedo — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Jaime Afreixo— António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira — Jodo Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa,
+
+LECOSDSS SS COD SONDAS DD

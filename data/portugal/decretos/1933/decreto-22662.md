@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22662-1933-320526
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22662-1933-320526
+  content_url: https://files.diariodarepublica.pt/1s/1933/06/13000/09820982.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:23:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ede664d91f97453230a474ba11ee53ea7025a35756bbc84761bb2cc1efd25b64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:23:12Z'
+  checked_at: '2026-12-23T14:48:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22662
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/06/13000/09820982.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/06/13000/09820982.pdf)
+
+Ouvido o Conselho do Serviço Técnico Aduaneiro ; Usando da faculdade conferida pelo n.º. 4.º do artigo 108.º da Constituição, o Govêrno decreta o seguinte:
+
+Artigo 1.º É alterada , como segue, a redacção dos artigos abaixo indicados da pauta de importação :
+
+Artigo 1:064 -— Relógios sem caixa, de corredor, de paredo -ou de mesa, com pêso superior a 500 gramas, e máquinas não especificadas para relógios.
+
+Artigo 1:066 — Relógios com caixa, de corredor. Artigo 1:067 — Relógios com caixa, de parede ou de mesa, com pêso superior a 500 gramas.
+
+Art. 2.º São inseridas no índice remissivo da pauta de * importação as rubricas seguintes e respectivas remissões:
+
+Relógios de uso pessoal, sem caixas (artigo 1:075). Relógios, com exclusão dos de uso pessoal, sem caixas, de corredor, de parede ou de mesa, com pêso superior a 500 gramas (artigo 1:064).
+
+Art. 3.º As rubricas «Relógios, com exclusão dos de uso pessoal, com caixa de madeira, de corredor» e «Relógios, com exclusão dos de uso pessoal, com caixa de madeira, de mesa ou de parede, com pêso superior a 500 gramas», do índice remissivo da pauta de importação, são substituídas pelas seguintes :
+
+Relógios, com exclusão dos de uso pessoal, com caixa, de corredor.
+
+Relógios, com exclusão dos de uso pessoal, com caixa, do mesa ou de parede, com pêso superior a 500 gramas. Vo
+
+Publique-se.
+
+Paços do Govêrno da República, 13 de Junho de 1933. — ANTÓNIO Óscar DE FRAGoso CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Jánior — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimardis — José Caeiro da Mata— Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.

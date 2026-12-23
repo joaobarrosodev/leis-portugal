@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15031-1954-679671
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15031-1954-679671
+  content_url: https://files.diariodarepublica.pt/1s/1954/09/20200/10791080.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:27:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: df4425502d8b0ac6dd853dc69f0ad754b458894089b5e3955c114baa4bca3a61
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:27:49Z'
+  checked_at: '2026-12-23T14:49:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15031
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/09/20200/10791080.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/09/20200/10791080.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro dos Negócios Estrangeiros, abonar à Embaixada de Portugal em Paris, a partir de 1 de Outubro próximo, pela verba da alínea a) do n.º 4) do artigo 22.º, capítulo 3.º, do orçamento em vigor, as importâncias mensais abaixo designadas para ocorrer ao pagamento de salários ao pessoal assalariado em serviço naquela missão diplomática, ficando assim, a partir daquela data, alterada a Portaria n.º 14 793, de 22 de Março de 1954, na parte respeitante àquela Embaixada :
+
+Francos franceses Encarregado do arquivo . . +... 90.000,00 listenodactilógrah . 60.000,00 Idem .. . 60.000,00 Dactilógr afa (a) 30.000,00 Motorista. 45.000,00 Porteiro . 30.000,00 Contínuo . 35.000,00 -Idem . 35.000,00 Mordomo. 20.000,00 Empregada. 16.000,00 Telefonista . 10.000,00 Servente. 6.000,00
+
+437.000,00 (a) Só durante seis meses, a partir de 1 de Outubro de 1954. Ministério dos Negócios Estrangeiros, 11 de Setembro de 1954. — O Ministro dos Negócios Estrangeiros, Paulo Arsénio Viríssimo Cunha,
+
+(Não carece de visto ou anotação do Tribunal de

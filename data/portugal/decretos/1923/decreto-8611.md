@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8611-1923-326092
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8611-1923-326092
+  content_url: https://files.diariodarepublica.pt/1s/1923/02/02300/01190120.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:30:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b2b3c9b3ee8f4bdc244ce72b1bf7ce321d7b3f04a1e10069da6902be8f25c127
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:30:08Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8611
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/02/02300/01190120.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/02/02300/01190120.pdf)
+
+Necessitando ser actualizadas as verbas fixadas no doereto n.º 6:750, de 14 de Julho de 1990, para pagamento de visitas médicas urgentes, de aparelhos cirár-. gicos, operações ou aplicações que constituam especialidades ou privilégios curativos, e auxilio para funeral, a que se referem os artigos 443.º, 448.º e 452.º do regutubro de 1913;
+
+Considerando que tais despesas estão a cargo da Caixa de Socorros da mesma Imprensa, não sobrecarregando, portanto, o orçamento do Estado ;
+
+Atendendo ao que representou ao Govêrno o director geral da Imprensa Nacional, ouvida a Comissão Administrativa da Caixa de Socorros:
+
+Hei por bem, nos termos do n.º 3.º do artigo 47.º da Constituição, elevar, respectivamente, para 58 e 103 (conforme tôr a visita de dia ou de noite), 505 (máximo) e 608 as verbas constantes dos mencionados artigos do regulamento da Imprensa Nacional.
+
+Os Ministros do Interior e das Finanças “assim o tenham entendido e façam execntar. Paços do Govêrno da República, 3 de Fevereiro de 1923. — AntTÓNiIO Josk DE ALxgIDA— Antônio Maria da Silva — Vitorino Máaimo de Carvalho Guimarães.
+
+EECDTOTO:TTOTODOCAÇDLCCGOTOT TETO

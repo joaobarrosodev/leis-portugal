@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10014-1942-168845
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10014-1942-168845
+  content_url: https://files.diariodarepublica.pt/1s/1942/02/02700/01340134.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:57:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6cd9f6ca662401d7d4ab1a935e383007a7be08627f843747ad894b138f1c7dae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:57:41Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10014
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/02/02700/01340134.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/02/02700/01340134.pdf)
+
+Ao abrigo do disposto no artigo 1.º e seu § único do decreto-lei n.º 29:904, de 7 de Setembro de 1939, e nos termos do n.º 2.º do mesmo artigo: manda o Govêrno da República Portuguesa, pelo Ministro da Economia, que, em aditamento à portaria n.º 9:670, de 21 de Outubro de 1940, fique sujeita a licença prévia a exporta-* ção das seguintes mercadorias :
+
+«) Doces, marmelada e todas as conservas de fruta em cuja composição entre o açúcar.
+
+As licenças de exportação das mercadorias designadas nesta alínea serão passadas pelo Conselho Técnico Corporativo do Comércio e da Indústria.
+
+- b) Sêmeas e todos os sub-produios dos cereais panificáveis.
+
+As licenças de exportação das mercadorias designadas nesta alinea serão passadas pelo Instituto Nacional do Pão.
+
+c) Ossos, sangue sêco, visceras e outros despojos de origem animal; .
+
+Cuseína alimentar, caseina industrial e farinha láctea; Raspa de coiro, pêlo de boi e de cabra, crinas e cerdas, desperdícios de curtidos.
+
+As licenças de exportação das mercadorias designadas nesta alínea serão passadas pela Junta Nacional dos Produtos Pecuários. .
+
+d) Minérios e escórias de fundição de todos os metais. As licenças de exportação das mercadorias designadas nesta alínea serão passadas pela Comissão Reguladora do Comércio de Metais.
+
+e) Aguardentes vínicas e outras; vinagres.
+
+As licenças. de exportação das mercaidorias designadas nesta alinea serão passadas pela Junta Nacional do Vinho, depois de ouvido o Grémio do Comércio de Exportação de Vinhos.
+
+Ministério da Economia, 3 de Fevereiro de 1942. — O Ministro da Economia, Rafael da Silva Neves Du- que.

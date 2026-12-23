@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9395-1939-191154
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9395-1939-191154
+  content_url: https://files.diariodarepublica.pt/1s/1939/12/28500/12991300.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:15:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ce04b60ca11824c28e8b1c64d60b3d77b90f55ef7374e67b24e7fee3d5d16a20
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:15:15Z'
+  checked_at: '2026-12-23T14:49:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9395
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/12/28500/12991300.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/12/28500/12991300.pdf)
+
+Atendendo ao que foi solicitado pela Câmara Municipal do concelho de Angra do Heroismo e tendo em atenção o parecer da secção de heríldica da Associação dos Arqueólogos Portugueses: manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que a constituição heráldica das armas, bandeira e sêlo do referido Município seja a seguinte:
+
+Armas: escudo de prata, tendo ao centro a cruz da Ordem de Cristo com dois açõres de sua côr, “voltados um para o outro, pousados junto à base da cruz, um de cada lado; coroa mural de cinco tôrres e por timbre um açor; o escudo acompanhado lateralmente e no pé pela banda da gri-cruz da Ordem da Tôrre e Espada, com a legenda a ouro-sôbre a banda «Valor, Lealdade e Mérito» e a insígnia da Ordem pendente da fita. Listel azul com os dizeres a negro «Cidade de Angra do Heroismo».
+
+Bandeira: branca, com as armas, cordões e borlas de ouro é azul; haste e lança douradas.
+
+Selo: circular, tendo ao centro as peças das armas, sem indicação de esmaltes, e em volta, dentro de círculos concêntricos, os dizeres «Câmara Maunicipal de Angra do Heroismo».
+
+Ministério do Interior, 7 de Dezembro de 1939. — O Ministro do Interior, Mário Pais de Sousa.
+
+ESSES DDD DT TOA

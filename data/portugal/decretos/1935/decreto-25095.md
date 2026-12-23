@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25095-1935-380080
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25095-1935-380080
+  content_url: https://files.diariodarepublica.pt/1s/1935/03/05100/03390340.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:47:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ec5caa645560c787b7707cd583ab90fea1c2ae7f3bbabb25e1b170dd8bfa0230
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:47:42Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25095
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/05100/03390340.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/05100/03390340.pdf)
+
+Usando .da faculdade conferida pelos n.º 3.º e 4.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+De harmonia com o artigo 438.º do Código Administrativo de 1896 é aprovado o quadro clínico e dos empregados do Hospital da Misericórdia do Fanchal, e bem assim os respectivos vencimentos anuais, o qual fica constituído da maneira seguinte:
+
+1 módico, director do serviço A de medicina (serviço gratuito).
+
+1 médico, director do serviço B de medicina (serviço gratuito).
+
+1 médico, director do serviço O de medicina — tuberculosos (serviço gratuito).
+
+3 médicos, assistentes dos serviços A,
+
+B e C de medicina (serviço gratuito).
+
+1 médico, direetor do serviço A de cirurgia— cancerosos ..... “1.800$00 1 médico, director do serviço B de cirurgia (serviço gratuito).
+
+1 médico, director do serviço O de cirurgia (serviço gratuito). .
+
+3 médicos, assistentes dos. serviços A,
+
+Be C de cirurgia (serviço gratuito).
+
+1 médico, encarregado dos serviços de urgência (serviço gratuito).
+
+1 médico, director dos serviços de radiologia (serviço gratuito).
+
+1 médico, director dos serviços de análises clínicas e anatomia patológica
+
+(serviço gratuito).
+
+Il capelão. ....ccc.c.... 3.600$00 Isacristão ....c.ccccc.c.. 840500 1 chefe da secretaria . +... v.. 14.400$00 lescriturário . ....cc... 10.800$00 1 fiel de tesoureiro. +... ..... 7.800$00 2 amanuenses, a 6.000$. . ..... 12.000$00 1 ajudante de farmacêutico . .... 9.600$00 20 enfermeiras religiosas, a 1.200$ .. 24.000$00 10 religiosas. ajudantes de enfermeiras, aDOD. cc... 7.200$00 9 religiosas encarregadas dos serviços de cozinha, a 1.200$ . +. .... 10.800$00 7 religiosas encarregadas dos serviços de costura, a 7205 . +. ..... 5.040$00 4 religiosas encarregadas dos serviços de lavandaria, a 1.080$. +... 4.320$00 1 maçagista (serviço gratuito).
+
+2 enfermeiros, a 6.000$. . ..... 12.000$00 2 ajudantes de enfermeiro, a 4.800$. 9:600$00 l porteiro. ....ccccccc.(.. 1.800$00 1 cobrador . ....cccc a... 7.800$00 I mecânico .....cccc(.. 7.200$00 1 ajudante de mecânico. . ..... 3.000$00 lfogueiro ...cccrlccc a. 5.400$00 1 carpinteiro ...cc.c.c.... 6.000$00 6 servos de limpeza (internos), a 3.000$ 18.000$00
+
+6 servas de limpeza (internas), a 1.200$ 7.200$00 6 lavandeiras (internas), a 1.200$ . 7.200$00 Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 4 de Março de 1935. — Axróxio Óscar DE Fragoso CARMONA — Lenrique Linhares de Lima.
+
+EISDCO SOCO SD SSIS

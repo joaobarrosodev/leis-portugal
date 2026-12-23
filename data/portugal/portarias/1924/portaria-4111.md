@@ -28,6 +28,9 @@ legal_status: unknown
 notes:
 - A 1.ª série n.º 141 é de quinta-feira 26 de Junho de 1924, e não quarta-feira 26 de Junho de 1924, como, por lapso, foi
   publicado.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4111-1924-543347
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4111-1924-543347
+  content_url: https://files.diariodarepublica.pt/1s/1924/06/14100/08990899.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:28:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 79fe173100ec2ab55ea73791d5dba51158b6224d1eebdb9ee411ac2978fa58a2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:28:33Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4111
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/14100/08990899.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/14100/08990899.pdf)
+
+Manda o Govêrno da República Portaguesa, pelo Ministro do Trabalho, quo nos termos da alínea a) do & 6.º do artigo 47.º do decreto com fôrça de lei n.º 5:787-F, de 10 de Maio de 1919, e em conformidade com o parecer do Conselho Superior de Minas é Serviços Geológicos (Secção de Águas) seja autorizado o aumento da taxa de inscrição médica para 258, conforme foi requerido para as nascentes de águas minerais Caldas de Monção, situadas na freguesia e concelho de Monção, distrito de Viana do Castelo.
+
+Paços do Govêrno da República, 26 de Junho de 1924. — O Ministro do Trabalho, Júlio Ernesto de Lima Duque.

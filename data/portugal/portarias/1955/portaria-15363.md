@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15363-1955-542857
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15363-1955-542857
+  content_url: https://files.diariodarepublica.pt/1s/1955/05/09500/03520352.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:28:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cf2b67dd5f5bbd60b7c0af79e4facde64f1c275610e00a22490d9c69cd9f28a7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:28:02Z'
+  checked_at: '2026-12-23T14:49:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15363
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/05/09500/03520352.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/05/09500/03520352.pdf)
+
+Reconhecendo-se haver toda a conveniência em impedir o aviltamento do preço do sal, por forma a remunerar-se suficiontemente a produção, sem, no entanto, se prejudicar o abastecimento público, e impondo-se a fixação de existôncias mínimas no comércio armazenista : manda o Governo da República Portuguesa, pelo Ministro da Economia, com base no artigo 29.º do Decreto n.º 30 270, de 12 de Janeiro de 1940, e no artigo 1.º do Decreto n.º 38 909, de 12 de Setembro de 1952, o seguinte :
+
+1.º A compra de sal aos produtores só pode ser feita pelos armazenistas inscritos na Comissão Reguladora dos Produtos Químicos e Farmacêuticos e nas condições previstas na presente portaria.
+
+2.º Os armazenistas de sal, conforme a categoria em que forem classificados pela Comissão Reguladora dos Produtos Químicos e Farmacêuticos (armazenistas prôpriamente ditos ou armazenistas-distribuidores), são “obrigados a manter a existência minima, respectivamente, de 200 t ou de 15 t de sal.
+
+3.º A Comissão Reguladora dos Produtos Químicos é Farmacêuticos fixará, em regulamentação interna, as demais condições necessárias ao exercício de qualquer das actividades a que se refere o número anterior.
+
+4.º As transgressões das disposições desta portaria serão punidas pela forma estabelecida no artigo 30.º do Decreto n.º 80 270, de 12 de Janeiro de 1940.
+
+Ministério da Economia, 2 de Maio de 1955. — Pelo Ministro da Economia, António Sobral Mendes de Magalhães Ramalho, Subsecretário de Estado do Comércio e Indústria.

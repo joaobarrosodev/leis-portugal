@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14193-1927-682660
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14193-1927-682660
+  content_url: https://files.diariodarepublica.pt/1s/1927/08/19100/17481749.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:26:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 118f19073e936a9521ee45c9c545bf2d5e88be3ca02df7bce35f4a7b2bec9b8b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:26:55Z'
+  checked_at: '2026-12-23T14:47:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14193
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/19100/17481749.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/19100/17481749.pdf)
+
+Tornando-se necessário reforçar a verba inscrita no orçamento do Instituto de Seguros Sociais Obrigatórios e de Previdência Gerzl para o ano económico de 1926-1927 sob a rubrica: «Despesas imprevistas — Para pagamento de encargós não previstos nas dotações dos diversos serviços, incluindo vencimentos a funcionários que desempenhem funções superiores às dos seus cargos, salários, ajudas de custo, sindicâncias, inquéritos, gratificações e pessoal a contratar nos termos da legislação vigonte, etc.»;
+
+Usando da faculdade que me confere o n.º 2.º do ar-—— ementa tee ri rem ra mr pm eee tigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º E reforçado com a quantia de 6.000$ o artigo 8.º do capítulo 1.º do orçamento do Instituto de Seguros Sociais Obrigatórios e de Previdência Geral para o ano económico de 1926-1927, «Despesas imprevistas».
+
+Art. 2.º Ji anulada no artigo 19.º, capítulo 6.º, do mesmo orçamento, «Cadernetas dos Seguros Sociais Obrigatórios», a quantia de 6.000$.
+
+Art. 8.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da Repáblica, em 27 de Agosto de 1927. — ANTÓNIO ÓSCAR DE Fragoso CarMoNA-— José Vicente de Freitas — Manuel Rodrigues Júnior--João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa António Maria de Bettencourt Rodrigues-— Artur Ivens Ferraz — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.
+
+CX 4 CDC ET CX

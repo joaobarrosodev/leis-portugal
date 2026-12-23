@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12715-1949-219329
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12715-1949-219329
+  content_url: https://files.diariodarepublica.pt/1s/1949/01/00700/00170018.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:39:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2c513af8e04c9b7d494feb1e56985629f0e3f470d6a4d42a904ac9e7d14b4ad7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:39:30Z'
+  checked_at: '2026-12-23T14:47:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12715
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/01/00700/00170018.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/01/00700/00170018.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, nos termos do disposto no 8 2.º do artigo 91.º da Carta Orgânica do Império Colonial Português, que seja publicado no Boletim Oficial de todas as colónias, para nelas ter execução, o Decreto n.º 36:438, de 29 de Julho de 1947, eliminando-se o § único do artigo 21.º, o § único do artigo 39.º, os artigos €O.º, 81.º, 82.º, 83.º, O4.º e 98.º, bem como a referência ao Decreto n.º 30):753 no artigo 53.º, e com as seguintes alterações:
+
+a) As atribuições conferidas à Administração-Cteral dos CTT e à Direcção dos Serviços Radioeléctricos dos CTT são da competência dos serviços dos correios, telégrafos e telefones da colónia;
+
+bh) À competência atribuída no § 3.º do artigo +41.º ao Ministro das Comunicações pertencerá nas colónias aos respectivos governadores e o prazo de três dias ali fixado é aumentado para quinze dias;
+
+c) À interferência e mediação permitidas à rede dus emissores portugueses será permitida à associação que, em cada colónia, for reconhecida como agrupando os operadores amadores, havendo-a, e na falta desta serão aquelas faculdades supridas pelos próprios serviços dos correios, telégrafos e telefones da colónia. Só aquela associação poderá também aproveitar da excepção prevista no artigo 34.º ;
+
+d) Todas as taxas estabelecidas no referido decreto serão substituídus pelas que os governos coloniais fixarem em portaria;
+
+e) As referências ao Diário do Governo devem considerar-se como sendo feitas ao Boletim Oficial da colónia.
+
+Para ser publicada no « Boletim Oficial» de todas as colónias.
+
+Ministério das Colónias, 12 de Janeiro de 1949.— O Ministro das Colónias, Teófilo Duarte.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30369-1940-194218
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30369-1940-194218
+  content_url: https://files.diariodarepublica.pt/1s/1940/04/08200/04770478.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:41:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d4831dea73124490e997ec39bb002f7ba1aec2ca154a10b8f51840d6be7b7ccc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,50 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:41:31Z'
+  checked_at: '2026-12-23T14:48:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30369
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/04/08200/04770478.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/04/08200/04770478.pdf)
+
+O artigo 46.º do regulamento das indústrias insalubres, incómodas, perigosas ou tóxicas determina que quando cessar a exploração de uma indústria o interessado comunicá-lo-á ao chefe da circunserição industrial respectiva, que, depois de proceder às convenientes averiguações, averbará o facto por apostila no alvará do interessado e registá-lo-á mos livros de registo da circunscrição.
+
+Praticamente sucede que, na quási totalidade dos casos, os industriais não se preocupam com esta formalidade, do que resulta conterem os arquivos estatísticos de alvarás numerosas fichas correspondentes a estabelecimentos que, de facto, já não existem.
+
+Pela forma como o artigo 46.º está redigido parece considerar como primordial e indispensável a declaração do industrial de cessação da indústria, o que seguidamente é verificado pelos serviços da circunscrição antes de se averbar a caducidade do alvará.
+
+Ora nos casos em que as circunscrições, pelos seus serviços de fiscalização, averigúem que um estabelecimento acabou definitivamente, por ter sido retirada a sua utensilagem, por ter desaparecido o edifício por demolição, incêndio ou ruína, ou por estar o edifício ocupado por outro estabelecimento diferente ou transformado em habitação, e só nestes casos, não devem restar quaisquer dúvidas quanto à capacidade dos serviços das circunscrições para anularem o alvará respectivo.
+
+- Torna-se portanto necessário, para maior eficiência dos serviços, promover a caducidade dos alvarás dos estabelecimentos que, de facto, já não existam.
+
+Ao abrigo do artigo 52.º do regulamento aprovado pelo decreto n.º 8:364, de 25 de Agosto de 1922;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêro decreta eeu promulgo o seguinte:
+
+Artigo único. A redacção do artigo 46.º do regulamento das indústrias insalubres, incómodas, perigosas ou tóxicas, aprovado pelo decreto n.º 8:364, de 25 de Agosto de 1922, passa a ser a seguinte:
+
+. Artigo 46.º Quando cessar a exploração de uma indústria insalubre, incómoda, perigosa ou tó-Xica, o Interessado comunicá-lo-á por escrito, com a assinatura autenticada, ao chefe da circunseri.
+
+ção industrial respectiva, que averbará, por apostila, mos registos da circunscrição e no alvará a caducidade dêste, depois de verificar que o interessado é o proprietário das instalações.
+
+§ único. O chefe da circunserição, tomando como base as averiguações do serviço externo de que 0 estabelecimento acabou, averbará o facto, por apostila, nos respectivos registos.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêmo da República, 9 de Abril de 1940. — AnróxiO Óscar DE F'raçoso CARMONA — Ántónio de Oliveira Salazar — João Pinto da Costa Leite.
+
+mem VT ———
+
+Direcção Geral de Minas e Serviços Geológicos

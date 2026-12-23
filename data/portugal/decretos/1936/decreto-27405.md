@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27405-1936-331661
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27405-1936-331661
+  content_url: https://files.diariodarepublica.pt/1s/1936/12/30300/17001701.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:35:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bc6c58c1cc998c0cb698f643dd16b8b8ec16b30dcf9e3c630df78b0a400cad4c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:35:54Z'
+  checked_at: '2026-12-23T14:48:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27405
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/30300/17001701.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/12/30300/17001701.pdf)
+
+Em Lisboa o ensino prático da astronomia e os estudos de investigação astronómica andam tradicionalmente adstritos a estabelecimentos diversos: para o ensino destinou-se o observatório astronómico da antiga Escola Politécnica, convertida, pela legislação universitária de 1911, na Faculdade de Ciências da Universidade de Lisboa; para trabalhos de investigação destinou-se o Observatório Astronómico de Lisboa, mais conhecido por Observatório da Tapada da Ajuda, cuja criação o: País deve à generosidade do rei D. Pedro V. NON
+
+No intuito de ajustar definitivamente o primeiro daqueles estabelecimentos científicos à função que lhe foi destinada, o (Gtovêrno, pelo artigo 34.º do decreto n.º 22:789, de 30 de Junho de 1933, resolveu extingui-lo e anunciou que, em providência especial, organizaria o ensino prático da astronomia: professado na Faculdade de Ciências da Universidade de Lisboa.
+
+Tendo chegado a oportunidade de o Govêrno executar aquela disposição legal, cria-se junto da referida Faculdade um gabinete de astronomia, com o pessoal indispensável à conservação e reparação do material nêle existente, e confia-se ao pessoal docente da Faculdade a prática do ensino, nas condições usualmente adoptadas nos laboratórios, museus e demais gabinetes universitários. o.
+
+E assim, em cumprimento do disposto no artigo 34.º do citado decreto-lei n.º 22:789;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, q Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Para o ensino prático das disciplinas do 2.º grupo da 1.º secção (mecânica e astronomia) da Faculdade de Ciências da Universidade de Lisboa é criado junto da mesma Faculdade um gabinete de astronomia, com o seguinte pessoal:

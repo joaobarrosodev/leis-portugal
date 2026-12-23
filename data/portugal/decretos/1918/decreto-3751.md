@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3751-1918-404722
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3751-1918-404722
+  content_url: https://files.diariodarepublica.pt/1s/1918/01/01200/00350036.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:04:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bd47af943cc50ffdee27dde41e274fcedb8b73d133698313008392268d67bd1b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:04:50Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3751
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/01200/00350036.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/01200/00350036.pdf)
+
+Tendo-se reconhecido, na assistência já efectuada pelo Estado aos primeiros mutilados da guerra que regressaram ao país, a necessidade de organizar um serviço por onde passem todos os mutilados, e que permita a sua preparação moral, intelectual e profissional, e onde se faça a sua selecção;
+
+Sendo certo que alguns mutilados carecem de tratamento operatório antes de serem internados nos estabelecimentos especiais de reeducação, como sejam o Instituto para Reeducação dos Mutilados da Guerra, em Arroios, e as aulas de cegos e surdos, e que outros carecem apenas de conselhos, de indicações e de colocação imediata, sem necessidade de estágio naqueles institutos e escolas, por dispensarem a reeducação profissional; ,
+
+Atendendo ao benemérito oferecimento que a Casa Pia de Lisboa fez ao Ministério da Guerra: o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Passa a funcionar como Instituto de Mutilados de Guerra o Instituto Médico-Pedagógico da Casa Pia de Lishoa, situado na Travessa das 'Verras de Sant'-Ana.
+
+| Art. 2.º Os mntilados ou estropiados da guerra, compreendendo os cegos e os surdos, depois de completamente curados dos seus ferimentos, serão recebidos no Instituto Médico-Pedagógico da Casa Pia de Lisboa, a fim de, depois de convenientemente observados: e classificados, se lhes dar o destino que mais convenha à sua valorização e colocação.
+
+Art. 3.º Nesse Instituto funcionará um junta, composta por um cirurgião, um fisioterapeuta e um médico educa» dor, encarregado de serviços de orientação profissional, que procederá à classificação dos feridos e à indicação do destino a dar-se-lhes. .
+
+§ 1.º Essa junta poderá agregar a si médicos especialistas, cuja colaboração seja porventura necessária.
+
+8 2.º Organizar-se há no Instituto Médico-Pedagógico um arquivo de todas as observações ali feitas.
+
+Art. 4.º O ferido conservar-se há no Instituto por tempo uão inferior a 15 dias, a não ser que doença, acidente ou mesmo mau comportamento indique a sua saída antes de decorrida a quinzena.
+
+Art. 5.º Durante todo o tempo que o ferido estiver no Instituto, não só se procederá a todas as observações que se julguem. necessárias para sua reeducação funcional e colocação, mas tambêm se cuidará de; por processos pedagógicos apropriados, se fazer a preparação moral, intelectual e pre-profissional (trabalhos manuais, exercicios de educação sensorial, etc.) que convêm fazer antes do ferido seguir o seu destino.
+
+Art. 6.º Entre o Ministro da Guerra e a Direcção da Casa Pia se combinarão as condições em que poderão ser recebidos, alojados, alimentados e tratados, de acôrdo com as disposições dos artigos anteriores, os feridos que venham para o Instituto Médico-Pedagógico da Casa Pia de Lisboa.
+
+Art. 7.º A Direcção do Instituto Médico-Pedagógico poderá directamente transferir os feridos para serviços dependentes do Ministério da Guerra, ou que com êle se encontram em relação, para onde se reconheça que mais convêm fazer-se essa transferência:
+
+Art. 8.º O serviço dos mntilados da guerra do Instituto Médico-Pedagógico da Casa Pia de Lisboa fica sujeito à Inspecção Geral do Serviço de Saúde do Exército, e os seus regulamentos dependem da aprovação do Ministério da Guerra.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com força de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as repartições o façam publicar. Paços do Govêrno da República, 12 de Janeiro de 1918. — Sidónio Pais — Aritónio Maria de Azevedo Machado Santos — Alberto Moura Pinto —. Antóniv dos Santos Viegas — António Aresta Branco — Francisco Xavier Esteves — João Tamagnint de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Cos'a Júnior.
+
+DOLL COCO DTL >

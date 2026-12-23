@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14697-1927-680983
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14697-1927-680983
+  content_url: https://files.diariodarepublica.pt/1s/1927/12/27200/23262326.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:25:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 776da2a7302949109585ddfd78cd0d3973640e4e485e8b559077e2a87836eb9e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:25:01Z'
+  checked_at: '2026-12-23T14:47:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14697
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/27200/23262326.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/27200/23262326.pdf)
+
+Atendendo ao que reprosentou a comissão administrativa da freguesia de Oliveira do Fazemão, do concelho de Tábua, para que à roferida circunscrição, que em determinados casos também é conhecida pela denominacão de S. João da Boa Vista, seja dada a nomenclatura de S. João de Oliveira;
+
+Considerando que as causas determinativas de uma tal representação justificam bem a necessidade de que a referida freguesia passe a ter a pretendida denominasão ;
+
+Considerando que das denominações que actualmente lhe são atribuidas tem resultado uma natural confusão, que redunda em prejuizo das pessoas interessadas em determinados assuntos que lhe dizem respeito ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte : -
+
+Artigo 1.º A freguesia de Oliveira de Fazemão, a qual também, em determinados casos, era conhecida, como freguesia de S. João da Boa Vista, passa de ora avaúto a denominar-se sómente freguesia de S. João de Oliveira.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem é '* conhecimento e execução do presente decreto com fôrça de lei perteneer o cumpram e façam cumprir o guardar tam inteiramente como nêle se contém. .
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr, Dado nos Paços do Govêrno da República, om 7 de Dezembro do 1927. — AntóNIO ÔS caR DE Fragoso Carmoxa — José Vicente de Freitas — Manuel Rodrigues Júnior — Abílio Augusto Valdês de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodrigues —- Artur Ivens Ferraz — José ALfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

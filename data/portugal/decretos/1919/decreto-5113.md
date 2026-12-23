@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5113-1919-207789
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5113-1919-207789
+  content_url: https://files.diariodarepublica.pt/1s/1919/01/01500/01450145.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:08:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b52cd3b0bdeef792640a4d5eeec85aa59d42f77df6ce826d60b189717d090045
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:08:41Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5113
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/01/01500/01450145.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/01/01500/01450145.pdf)
+
+Considerando que a manutenção da ordem impõe à adopção de providências excepcionais neste momento;
+
+Usando das autorizações concedidas ao Poder Exeentivo pelas leis n.º* 373, de 2 de Setembro de 1915, e 491, de 12 de Março de 1916:
+
+O Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Desde a publicação do presente decreto fica proibida toda e qualquer transferência de fundos ou valores, sejam de que natureza forem, e qualquer que seja a forma de remessa ou permuta, para as localidades situadas nos distritos administrativos do Porto, Brága e Viseu.
+
+Art. 2.º A infracção do disposto no artigo 1.º será punida com a multa calculada pela importância dos valores ou mercadorias que forem apreendidos na sua remessa, e nunca inferior ao décuplo dessa importância.
+
+Art. 3.º Êste decreto entra imediatamente em vigor e revoga a legislação em contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e execução do presente decreto com fórça de lei competir, o cumpram e guardem e facam camprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros e Secretários de Estado de todas as Re-. partições o façam executar. Paços do Govêrno da Repáblica, 20 de Janeiro de 1919. — João po Canto E CAs-TRO SILVA ANTUNES — Jodo Tamagnini de Sousa Barbosa — Francisco Joaquim Fernandes — Ventura Malheiro Reimão — José Alberto da Silva Basto — José Dionísio Carneiro de Sousa e Faro — João Alberto Pereira de Azevedo Neves — Alfredo Baptista Coelho — José Alfredo Mendes de Magalhães — Eurico Máximo Cameira Coelho e Sousa — Eduardo Fernandes de Oliveira — José Joio Pinto da Cruz Azevedo.

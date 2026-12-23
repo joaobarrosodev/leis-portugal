@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8251-1935-536852
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8251-1935-536852
+  content_url: https://files.diariodarepublica.pt/1s/1935/10/24700/15541554.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:22:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fb483431afec4ed4ef2b8b919c6b30bd77f7c02944d44aca4b5791b7fbb93959
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:22:07Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8251
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/10/24700/15541554.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/10/24700/15541554.pdf)
+
+Tendo sido suscitadas dúvidas sôbre a interpretação dos artigos 2.º e 3.º do decreto n.º 23:980, de 7 de Junho de 1934;
+
+Considerando que a exigência de matrícula dos alunos externos dos liceus só se justifica para os que pretendam seguir cursos, não devendo ser exigido para os que apenas pretendam obter diploma de habilitação no exame de algumas disciplinas;
+
+Considerando que o decreto-lei n.º 25:461, de 5 de Junho de 1935, instituindo os exames de admissão aos liceus, se refere expressamente à matrícula na 1.º classe (artigo 1.º), não abrangendo portanto os alunos que, não querendo seguir o curso liceal, pretendem diploma de habilitação em alguma disciplina :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, esclarecer as referidas disposições pelo modo seguinte:
+
+1.º Não é obrigatória a inscrição e matrícula nos liceus para os alunos que não pretendam obter cartas de Curso ;
+
+2.º Esses alunos, independentemente de inscrição ou matrícula, podem ser admitidos a exames de quaisquer disciplinas, com referência à 2.º, à 5.º ou à 7.2 classes, com qualquer idade, e sem que para 0 exame da 5.º ou da 7.º classes lhes seja exigida prévia aprovação respectivamente no exame da 2.º ou da 5.º;
+
+3.º Os mesmos alunos podem ser admitidos aos referidos exames sem precedência do exame de admissão aos liceus, e apenas com aprovação do exame do 2.º grau da instrução primária.
+
+Ministério da Instrução Pública, 24 de Outubro de 1985. O Ministro da Instrução Pública, Eusébio Tamagnini de Matos Encarnação.

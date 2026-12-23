@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22897-1933-317275
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22897-1933-317275
+  content_url: https://files.diariodarepublica.pt/1s/1933/07/17000/14831483.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:28:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d675409a1a372457e29e4d534395be1b0e4d12dcf38930b00952cba467552763
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:28:13Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 22897
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/17000/14831483.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/17000/14831483.pdf)
+
+é Convindo esclarecer algumas disposições do decreto n.º 21:721, de 19 do Setembro de 1932, relativo à constituição das assembleas gerais das emprêsas de navegação subsidiadas pelo Estado;
+
+Considerando que o decreto n.º 22:526, de 15 do Maío do 1933, foi publicado já depois de depositadas muitas acções da Companhia Nacional de Navegação para a próxima assemblea geral, não sendo por isso justa a eliminação dos accionistas que fizeram o seu depósito na presunção de poderem tomar parte naquela assemblea, conforme lhes era permitido pela lei então vigente;
+
+Usando jda faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º As assembleas gerais das emprôsas de navegação subsidiadas pelo Estado devem ser constituídas pela forma expressa nos decretos n.º*º 21:721, de 19 de Setembro de 1932, e 22:526, de 15 de Maio de 1933, com os esclarecimentos e alterações constantes do presente diploma.
+
+Árt. 2.º O mandato para votar previsto no 8 1.º do artigo 7.º do decreto n.º 21:721 só pode ser conferido & quem fôr accionista nas condições dêsse decreto e cada mandatário só pode representar um accionista.
+
+Art. 3.º À representação legal de que trata o artigo 8.º do decreto n.º 21:721, de 19 de Setembro de 1932, refore-se exclnsivamente ans accionistas incapazes (menores, interditos, ausentes, falidos, mulheres casadas) e o mandato a que alude o § único do mesmo artigo é o que à lei confere, quer aos representantes dos incapazes, quer aos órgãos das pessoas colectivas de direito privado ou público. :
+
+Art. 4.º É adiada a execução do decreto n.º 22:526, de 15 de Maio de 1933, para o dia 1 de Janeiro de 1934.
+
+Publique-se e campra-se como nêle se contém.
+
+Paços do Govêrno da República, 29 de Julho de 1933. — AntóNIO ÓsCAR DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira— Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Quimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodriques Monteiro — Alexandre Alberto de Sousa Pínto— Sebastião Garcia Ramires — Leovigildo Queimado Franco de Sousa.

@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18715-1930-224628
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18715-1930-224628
+  content_url: https://files.diariodarepublica.pt/1s/1930/08/17800/15731573.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:36:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5d43b58d82202b5045447acfe887136a98710aebd752ceeaf8ed1accda3957dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:36:08Z'
+  checked_at: '2026-12-23T14:48:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18715
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/08/17800/15731573.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/08/17800/15731573.pdf)
+
+Considerando que se torna necessário reforçár com às quantias de 4.000$ e 6.000$ as verbas de 2,0008 e 4.000$ inscritas no orçamento do Ministério das Finanças em vigor no ano econômico de 1929-1930, sob as rubricas respectivamente «Despesas de material de consumo corrente» e «Despesas de higiene, saúde e confôrto», a fim de so satisfazerem. despesas com aquisição de artigos de expediente, limpeza, .ete., dos Palácios Nacionais ;
+
+- Considerando que iguais importâncias pedem ser anuladas na verba de 1:035.550$ descrita no aludido orçamento para «Despesas de reparações, consertos, pinturas e amanho de propriedades — Despesas de conservação e aproveitamento do material» ;
+
+Usando da faculdade que me confere o n. 2 do artigo 2.º "do decreto n.º 12:740, do 26 de Novembro de 1026, por fórga do disposto no artigo 1.º do decreto º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte :
+
+Artigo 1.º São reforcadas com as quântias de 4,000 e 6.000$ as verbas de 2.000$ e 4.000$ inseritas no capítulo 9.º, artigos 104.º, n.º 2), e 105.º, n.º 1), do orgamento do Ministório das Finanças decretado para o ano económico de 1929-1930, sob as rubricas «Expediente o encadernação de livros, assinaturas de jornais e outras publicações, compra de livros, pequenas reparações eventuais e diversos não especificados» e «Luz, aquecimento, água, lavagem, limpeza e outras despesas».
+
+Art. 2.º São anuladas ds quantias de +.0003 e 6.000$ . na verba de 1:035:550$ descxita no capítulo 9.º, artigo 103.º, n.º 1), alínea a), do orçamento do Ministério das Finanças decretado para o ano económico de 1929-1930.
+
+Art, 3.º As verbas reforçadas pelo presente decreto. consideram-se totalmente liquidadas, podendo a 2.º Repartição da Direcção Geral da Contabilidade Pública autorizar opor tunamente o pagamento da aliidida despesa. — Art. 4.º sto decreto entra imediatamente em vigor é revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conheciménto e execução do presente decreto com força de lei. pertencor o cumpram e façâm cumprir e guardar tam intoiramente como nêle sé contém.
+
+Os Ministros de todas as Repaítições 6 façam imprimir, publicar e correr. Dado nos Paços do Govêrho da República, em 31 de Julho de 1930. —AxtTÓNiIO ÓOsCAB DE Fragoso. Carmona — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — Luis Maria Lopes da Fonseca — António de Oliveira Salazar — João Namorado de Aguiar — Luts Antônio de Magalhães Correia— Fernando Augusto Branco — João Antunes Quimardes — Iiduardo Augusto Marques — Gustavo Cordeiro Feamos — Henrique Linhares de Lima,

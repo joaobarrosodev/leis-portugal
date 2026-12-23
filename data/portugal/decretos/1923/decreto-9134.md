@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9134-1923-379147
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9134-1923-379147
+  content_url: https://files.diariodarepublica.pt/1s/1923/09/20200/10711072.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:46:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 52ef6330e31047140ef6e04490da181a272c67ed18141e1daf862862b3edba1c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:46:16Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9134
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/20200/10711072.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/09/20200/10711072.pdf)
+
+Considerando que a Escola de Equitação é o estabelecimento especialmente destinado à instrução e aperfeiçoamento de todos os serviços de cavalaria;
+
+Considerando que, por isso, só naquela Escola pode ser ministrada com eficácia a instrução sôbre o emprêgo tático das metralhadoras ligeiras na arma de cavalaria;
+
+Considerando que a criação de um curso de metralhadoras ligeiras na Escola de Equitação não traz consigo aumento de despesa :
+
+Hei por bem, sob proposta do Ministro da Guerra, decretar 0 seguinte:
+
+Artigo 1.º E criado ua Escola de Equitação um curso de metralhadoras ligeiras para oficiais e sargentos da arma de cavalaria, o qual funcionará de 1 de Novembro a 20 de Dezembro.
+
+Art. 2.º Os instrutores do curso de metralhadoras ligeiras serão oficiais de cavalaria habilitados com o respectivo curso pela Escola de Tiro de Infantaria ou que, tendo feito parte do Corpo Expedicionário Português em França, ali tivessem frequentado alguma escola da especialidade. '
+
+Art. 3.º Cada regimento de cavalaria enviará anualmente à Escola um subalterno e um sargento, a fim de frequentarem aquele curso.
+
+Art. 4.º Além do pessoal que é obrigado à tregiiência do curso, nos termos do artigo anterior, poderão a ele concorrer os oficiais e sargentos que assim 0 requeiram ao Ministério da Guerra, devendo os requerimentos dar, entrada na 4.º Repartição da 1.º Direcção (Greral de 1 a 15 de Outubro.
+
+Art. d.º Os oficiais que frequentarem o curso de metralhadoras ligeiras e o merecerem serão classificados em «aptos» e «muito aptos», tendo a categoria de instrutores, e as praças serão classificadas do mesmo modo, tendo a categoria de monitores. .
+
+Estas classificações serão averbadas. ..
+
+Art. 6.º Findo o curso, o comandante da Escola de Equitação apresentará um relatório detalhado sôbre a forma como decorreu a instrução, com as propostas que julgar necessárias.
+
+Ministro da Gruerra o faça publicar. Paços do Govêrno da República, 21 de Setembro de 1923. — ANTÓNIO JOSÉ DE ALMEIDA — António Maria da Silva,

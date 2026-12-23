@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3788-1918-404765
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3788-1918-404765
+  content_url: https://files.diariodarepublica.pt/1s/1918/01/02100/00640064.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:05:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c26f56510a5d07f143ac96338ac23448ce20ca95c746bd2461c28834880ebdf1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:05:06Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3788
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/02100/00640064.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/02100/00640064.pdf)
+
+Considerando que, para compensar os serviços prestados nas colónias, estabelecou o decreto de 14 de Novembro de 1901 a percentagem de 5 por cento do sóldo da patente dos oficiais, no acto da reforma, por cada período consecutivo de três anos de serviço efectivo nas mesmas;
+
+Considerando que o decreto do 25 de Maio de 1911 mantevo as disposições daquele decreto, relativas a essa percentagem ;
+
+Considerando que é de justiça gozarem de tal beneficio os oficiais com serviços coloniais antes da publicação do citado decreto, visto terem tambêm estado e prestado ali êsses serviços em circunstâncias, talvez, mais dificeis e trahalhosas de primitiva organização e montagem ;
+
+Considerando que, por isso, têm já sido deferidos alguns pedidos de oficiais nessas circunstâncias; é
+
+Sendo equitativo que o seja a todos por iguais motivos:
+
+O Govêrno da República Portuguesa, em nome da Nação decreta, para. valer como lei, o seguinte:
+
+Artigo 1.º Aos oficiais que tenham servido nas colónias anteriormente à publicação.do decreto de 14 de Novembro de 1901 será aplicado o disposto no artigo 14.º dêsse decreto, relativamente aos períodos de três anos consecutivos de serviço ofectivo, prestado até aquela data, para efeitos de reforma. .
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Guerra o faça publicar. Paços do Govêrno da República, 26 de Janeiro de 1918. — O Ministro da Guerra, Sidónio Pais.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8768-1937-428608
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8768-1937-428608
+  content_url: https://files.diariodarepublica.pt/1s/1937/08/17900/07880788.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:21:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d1cc4bfe37a41e385e2bd50addbb6186f33ff17d98a267c931c3c4ded5afef0f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:21:43Z'
+  checked_at: '2026-12-23T14:48:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8768
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/08/17900/07880788.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/08/17900/07880788.pdf)
+
+'Tendo-se verificado que a portaria n.º 2:219, publi cada no Boletim Oficial de Macau n.º 47, de 21 de Nor vembro de 1936, autorizando o súbdito chinês T..., residente na colónia de Macau, a ocupar, temporariamente, um terreno com a área de 450 metros quadrados, destinado à construção de um curral para a criação de porcos, vai de encontro ao estabelecido no S único do artigo 65.º do regulamento para a concessão de terrenos naquela colónia, aprovado pelo diploma legislativo n.º 18, de 19 de Maio de 1928: manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 12.º da Carta Orgânica do Império Colonial Português, anular, por ilegalmente promulgada, a portaria do govêrno de Macau n.º 2:219, publicada no Boletim Oficial daquela colónia n.º 47, de 21 de Novembro de 1936.
+
+Para ser publicada no «Boletim Oficial» da colónia de Macau.
+
+Ministério das Colônias, 17 de Julho de 1937. — 0 Ministro das Colónias, Francisco José Vieira Machado.

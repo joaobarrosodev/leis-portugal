@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32639-1943-598558
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32639-1943-598558
+  content_url: https://files.diariodarepublica.pt/1s/1943/01/01800/00530053.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:47:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e419c9122d27e569bc4db5b6ba2da3f29c0ca3aa63250ff903dff4df45546cf3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:47:36Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32639
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/01/01800/00530053.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/01/01800/00530053.pdf)
+
+A deslocação dos magistrados dos seus lugares, por terem sido nomeados para o desempenho, em comissão, de outros cargos, causa, em regra, gravíssimos prejuízos ao regular funcionamento dos serviços judiciais. '
+
+Mas as necessidades da administração pública exigem, por vezes, à nomeação de magistrados para o exercício de tais comissões.
+
+O § 2.º do artigo 37.º e o artigo 92.º do Estatuto Judiciário, a fim de evitar os inconvenientes indicados, permitem a nomeação, em substituição dos juízes efectivos que se encontram impedidos, de magistrados judiciais na situação de adidos ou de delegados do Procurador da República aprovados nos exames de habilitação para juízes de direito.
+
+Verifica-se, porém, muitas vezes à impossibilidade de se adoptar qualquer destas soluções em consequência de não haver magistrados nas condições teferidas naqueles preceitos.
+
+Assim, terá que providenciar-se no sentido de poderem ser providos definitivamente os lugares onde serviam os magistrados nomeados para comissões, do que resultará melhoria para os serviços judiciais, visto ser então possível acudir às maiores necessidades, não deixando desprovidas de magistrados as comarcas onde mais se faça sentir a falta dêles.
+
+Por estas razões:
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno deereta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. Os magistrados nomeados para qualquer comissão de que, segundo a lei, não resulte vaga deixarão, quando as conveniências do 'sêrviço o exigirem, vagos os seus lugares nos tribunais,-que serão providos nos termos aplicáveis.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Janeiro de 1943. — AntTÓNIO ÓscaR DE FraGoso CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.
+
+VOVNOOCOOO OO OS OOOOCOOOOOCOOOOOOOGOOCOOOCGOOCOSOOSO

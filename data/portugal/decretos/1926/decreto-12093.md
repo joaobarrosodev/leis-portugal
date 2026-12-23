@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12093-1926-162980
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12093-1926-162980
+  content_url: https://files.diariodarepublica.pt/1s/1926/08/17400/09800980.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:02:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 81a1286effc012e3d680ad9d7959bc6d819a1cc4a557784b76bd450b336a3b94
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:02:46Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12093
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/17400/09800980.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/17400/09800980.pdf)
+
+- Tendo em vista a informação do govemador civil. do. distrito de Faro e o parecer do inspecter de sanidade. maritima de 28 de Julho último, com o: qual concordou a Direcção Geral de Saúde: j
+
+Em nome da Nação, o Guvêrno da República Pprtuguesa decreta, pura valor como lei, o. seguinte:
+
+Artigo 1.º A estação de saúde da 2.º classe: de Pertimão passa para a 8.º classe, ficandb.os actuais guarda-mor e escrivão-intérprete colocados, desde já, no situagão de adidos. ,
+
+Art. 2.º Fica revogada a legislação em contrázio. Determina-sc portanto a todas 'as autoridades a quem o conhecimento e execução do presente decreto com: "fórga de lei pertencor o cumprara e façam cumprir é guardar tam inteiramente como nêie so contém.
+
+Os Ministros de todas as Repartições o façam iinprimir, publicar e correr. Dado nos Paços do Govêrno da - República, cm 6 do Agosto de 1926, — António ucar de Fragoso Carmona — José Ribeir» Castanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo— António Moriu de Bettencourt Rodrigues — Abilio Augusto Vuldês de Passos e Sousa — Jodo
+
+Artur Ricardo Jorge — Felisberto Alves Pedrosa. .

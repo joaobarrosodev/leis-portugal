@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6339-1920-632970
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6339-1920-632970
+  content_url: https://files.diariodarepublica.pt/1s/1920/01/01100/00470047.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:29:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0a4e6ac3eeb59ebd684f000691060cd4bbbbeaedbb316c94f9f797f47bd04c99
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:29:14Z'
+  checked_at: '2026-12-23T14:47:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6339
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/01/01100/00470047.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/01/01100/00470047.pdf)
+
+Atendendo & proposta feita pelo director dos Hospitais da Universidade de Coimbra, sôbre a conveniência de se modificar a tabela das taxas e pensões diárias a aplicar aos doentes pensionistas daqueles Hospitais : º
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º São fixadas em 4350 e 4% as taxas que têm a pagar os pensionistas, respectivamente, de 1.º e 2.2 classe dos Hospitais da Universidade de Coimbra.
+
+Art. 2.º O pernoitamento de pessoas de família, que será permitido quando autorizado pelo clínico, obriga ao pagamento da taxa suplementar de 1$ por noite, e quando utilizem comidas pagarão mais 34, fazendo o depósito prévio da quantia correspondente a quinze noites ou a quinze dias.
+
+- § 1.º A cargo dos doentes pensionistas fica também o pagamento de quatro dias de pensão, embora a permanência seja por prazo inferior, e bem assim das despesas resultantes de quaisquer serviços clínicos extraordinários ou exigências extraordinárias, não previstas nas tabelas e formulários gerais dos Hospitais da Universidade de Coimbra.
+
+8 2.º A cargo dos doentes pensionistas de 1.º e 2.º classe fica tambêm o pagamento dos honorários provenientes de qualquer operação cirúrgica e ao clínico assistente compete a importância de 350, deduzida da taxa diária.
+
+Art. 3.º Os pensionistas de 1.2, 2.º e 3.º classe são “obrigados ao piso da sala das operações quando lhes séja feita qualquer operação cirúrgica.
+
+Art. 4.º São fixadas em 350 diários as taxas dos pensionistas a cargo das Câmaras Municipais e Misericórdias, exceptuada a de Coimbra, devendo os termos da responsabilidade dêstes pensionistas ser substituídos pelas cartas de guia a que se refere o n.º 13.º do artigo 122.º do Código Administrativo.
+
+“Art. 5.º É fixada em 450 cada consulta externa, revertondo o produto em favor do cotre dos Hospitais.
+
+Art. 6.º Fica desta forma alterado o decreto n.º 6:213, de 11 de Novembro de-1919. *
+
+OQ Ministro do Trabalho assim o tenha entendido e faça executar. Paços do Govêrno da República, 14 de Janeiro de 1920. — António José DE ALMEIDA — José Domingues dos Santos. -

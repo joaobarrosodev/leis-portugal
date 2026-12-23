@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/853-1914-490462
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/853-1914-490462
+  content_url: https://files.diariodarepublica.pt/1s/1914/09/16400/08250825.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:34:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c8903ad73f285b18ed3c8ea837d526bc1c8f9aa2447dd5e14e090bcf9c01ee83
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:34:37Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 853
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/16400/08250825.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/16400/08250825.pdf)
+
+Considerando quo a lei n.º 233, de 7 de Julho último, contêm uma disposição transitória, em virtude da qual é permitida a matrícula nas actuais escolas de ensino normal e de habilitação para o magistério primário durante os três próximos anos lectivos ;
+
+Considerando que, embora os alunos possam frequentar qualquer das escolas actualmente existentes, convêm que os exames de admissão se cfectuem apenas em algumas, não só porque está no espirito o na letra da lei reduzir o número das escolas normais, como ainda porque isso representa economia para 0 Estado e torna mais fácil a fiscalização ;
+
+Considerando que o ensino normal exige uma preparação minima que se aproxime do grau de instrução atingida no 3.º ano do curso dos liceus;
+
+Sob proposta do Ministro de Instrução Pública: hei por bem decretar o seguinte;
+
+1.º Os cxames de admissão às escolas normais c de habilitação para o magistério primário, realizar-se hão nas escolas de Braga, Vila Rial, Pórto, Viscu, Castelo Branco, Coimbra, Lisboa, Evora, Faro, Funchal, Horta, Angra do Ileroismo e Ponta Delgada.
+
+2.º Os alunos que pretenderem fazer exame de admissão poderão requerê-lo até o dia 30 de Setembro corrento. .
+
+3.º Estes exames compreenderão as provas escritas, orais e de lavores que constam do regulamento c programas de 11 de Agosto de 1911, que deverão ser apli- cados cum todo o rigor, sem exclusão da prova de francês. ,
+
+4.º Os candidatos que obtiverem na maioria das provas escritas, médias inferiores a dez valores, não serio admitidos às provas orais. '
+
+5.º Em tudo que não estiver regulado neste decreto, observar-se há a legislação vigente.
+
+.O Ministro da Instrução Pública assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República, e publicado em 10 de Setembro de 1914. = Manuel de Arriaga — José de Matos Sobral Cid.

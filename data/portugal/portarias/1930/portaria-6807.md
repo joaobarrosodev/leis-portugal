@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6807-1930-533254
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6807-1930-533254
+  content_url: https://files.diariodarepublica.pt/1s/1930/04/07900/06230624.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:20:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c4a485f09a032fa20f2c00783b843f274d05456546698f36bc5e27a5e1d382d8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:20:01Z'
+  checked_at: '2026-12-23T14:49:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6807
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/04/07900/06230624.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/04/07900/06230624.pdf)
+
+Sendo de prover a absoluta impossibilidade de no corrento ano poder ser dado integral cumprimento ao disposto no deeroto n.º 17:861, por não podor estar convenientemente preparada a Escola Prática do Infantaria com todos os clementos indispensáveis para a execução do citado decreto;
+
+Atendondo a que por cada contingento do recrutas encorporado vai crescondo o número de praças abrangido pelo mesmo decreto, avolumando assim as dificuldades de execução, que podem chegar a ser insuperá-
+
+Atendendo ainda que, deixando-so aumentar o número do praças quo devem frequentar a Escola Preparatória de Quadros, não será exequivel ministrar a necossária iustrução a todas;
+
+Não sendo conveniento, nem para os interôssos do exército, nem para os das próprias praças, nom ainda para os fins que se teve em vista com a criação da Escola Preparatória de Quadros, que cla funcione apenas para uma parto das praças em condições do a frequontarom;
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

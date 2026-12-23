@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41108-1957-282552
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41108-1957-282552
+  content_url: https://files.diariodarepublica.pt/1s/1957/05/11100/05070507.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:43:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ffd2da9ccade2c1aae38cae24db446b8cd5a52aa669b46a5c47b0185d07ed9f7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:43:15Z'
+  checked_at: '2026-12-23T14:49:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41108
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/05/11100/05070507.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/05/11100/05070507.pdf)
+
+Para financiamento de empreendimentos previstos no artigo 2.º do Decreto-Lei n.º 39 283, de 20 de Julho de 1953, carece o Fundo de Renovação e de Apetrechamento da Indústria da Pesca de proceder a nova emissão de obrigações, dentro do limite fixado no artigo 11.º do mesmo diploma.
+
+O presente decreto estabeléce o montante e as condições do empréstimo a realizar.
+
+Nestes termos: .
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º O Fundo de Renovação e de Apetrechamento da Indústria da Pesca é autorizado a emitir um empréstimo amortizável no valor de 50:000.000$.
+
+§ 1.º As obrigações deste empréstimo serão do valor nominal das do empréstimo autorizado pelo Decreto n.º 39 433, de 16 de Novembro de 1953, terão as mesmas condições de juro e amortização e gozarão de idênticos direitos e regalias. O primeiro vencimento de juros terá lugar em 1 de Outubro de 1957 e a primeira anuidade da amortização vencer-se-ã em 1 de ÔOntubro de 1960.
+
+8 2.º O desdobramento da obrigação geral, a colocação das obrigações e a administração do empréstimo efectuar-se-io também nos termos estabelecidos no diploma a que se refere o parágrafo anterior.
+
+Art. 2.º Anualmente serão inscritas no orçamento de despesa do Ministério das Finanças as importâncias necessárias ao pagamento dos encargos de juros e amortizações deste empréstimo, inscrevendo-se no orçamento de receita do Estado importância igual a receber do Fundo de Renovação e de Apetrechamento da Indústria da Pesca.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 14 de Maio de 1957.— Francisco Higino CRAVEIRO LOPES — António de Oliveira Salazar — António Manuel Pinto Barbosa — Américo Deus Rodrigues Thomaz.

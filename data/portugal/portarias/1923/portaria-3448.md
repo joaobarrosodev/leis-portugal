@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3448-1923-326132
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3448-1923-326132
+  content_url: https://files.diariodarepublica.pt/1s/1923/01/02000/01130113.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:57:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9f2dccadc849b569ef39ea8c18e716a3fb4bf71759fe53de6bd5517661e90aad
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:57:57Z'
+  checked_at: '2026-12-23T14:49:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3448
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/02000/01130113.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/02000/01130113.pdf)
+
+Tendo-se suscitado dúvidas sôbre se os conservadores do registo predial devem ou não colocar nos certificados, certidões e notas o sélo do recibo respeitante aos emolumentos devidos por êsses actos;
+
+E tendo em atenção que, de facto, não recebendo êsses funcionários os referidos emolumentos em muitas circunstâncias senão por via de execução, sendo legitima a dúvida que tem levado muitos dêsses funcionários
+
+- à não colarem o respectivo sêlo nos documentos que das ' suas repartições expedem ;
+
+Mas considerando que, uma vez esclarecida esta dúvida, não mais haverá fundamento para que não seja pago êsse imposto :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Fiúanças, esclarecendo o assunto, que, de futuro, será sempre devido o sêlo de recibo pelos emolumentos que forem cobrados pelos conservadores do registo predial, devendo o mesmo sêlo ser colado nos certificados, certidões e notas de registo. .
+
+Paços do Govêrno da República, 29 de Janeiro. de
+
+1923. — Vitorino Máximo de Carvalho Guimardes.
+
+o cm a e a ESP PP DAS AS ALA? Bemestro. ......» 62800 O preço dus anúncios (pagamento asiumado) é pre tro sima de 1620 a linha, acrensido de Gu8 de sho por cada dO cecal - 2400 um. Exceptuam-so or casos previstos nes 53 1.º q Do arca” 21400 2.º do artigo 1.º do desreto 1.º 8:484, publicado np
+
+| Diário do Gorérno n.º 2%u, 1.º sério, de zl=x-193%

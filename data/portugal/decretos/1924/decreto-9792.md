@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9792-1924-542608
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9792-1924-542608
+  content_url: https://files.diariodarepublica.pt/1s/1924/06/13000/08240824.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:32:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 53395ad8ca4c872f2667b152633cf6506357a2219906497e8f3cf4baa9d89230
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:32:44Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9792
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/13000/08240824.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/13000/08240824.pdf)
+
+Tendo. a experiência demonstrado que da insuficiente preparação da maior parte dos alunos que frequentam a Escola Preparatória de Oficiais do Secretariado Militar resulta para os mesmos, dada a curta duração do curso, um enorme e exaustivo trabalho, que pode tor resultados anti-pedagógicos, pelo que se torna necessário o estabelecimento de um exame do admissão à matricula na mesma Escola:
+
+Hei por bem, sob proposta do Ministro da (tuerra, decretar o seguinte:
+
+Artigo 1.º Os candidatos à matricula na Escola Preparatória de Oficiais do Secretariado Militar serão submetidos a um exame de admissão, que constará de duas provas, uma escrita e outra oral. -
+
+8 1.º Aprova escrita, que terá a duração de quatro horas, constará de:
+
+«) Redacção de uma nota ou oficio;
+
+b) Reprodnção livre de um assunto (narração ou descrição) previamente lido ; .
+
+c) Problemas elementares de aritmética, geometria é desenho linear.
+
+§ 2.º A prova oral, cuja duração será de uma hora, constará de:
+
+a) Explicação verbal e real de um trecho e sua análise gramatical;
+
+bd) Noções gerais de História pátria, Geografia geral (noções) e Corografia de Portugal e colónias.
+
+Art. 2.º Os candidatos serão classificados em admitidos e não admitidos.
+
+Paços do Govêrno da República, 12 de Junho de 1924, — ManueL TeixEIRA GoMEs — Américo Olavo Correia de Azevedo.
+
+COGDSDGDIDI OSSO) . ECC ea

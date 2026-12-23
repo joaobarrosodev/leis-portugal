@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16958-1958-340605
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16958-1958-340605
+  content_url: https://files.diariodarepublica.pt/1s/1958/12/27000/14031404.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:08:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 50f08ac1a372a0fddf2e336988b45f32c347528b911f1ccda4b680e7a1b7fa15
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:08:47Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16958
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/27000/14031404.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/27000/14031404.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do artigo 5.º do Decreto-Lei n.º 28 326, de 27 de Dezembro de 1937, abrir os seguintes créditos especiais :
+
+1.º Um de 3.200$, para reforçar a verba do capitulo único, artigo 9.º «Diversos encargos — Abono de familia», do orçamento de despesa do Conselho Ultramarino em vigor no corrente ano, tomando como contrapartida as disponibilidades existentes do mesmo capítulo, artigo 2.º, n.º 1), alínea a) «Despesas com o pessoal — Remunerações acidentais — Gratificações — A treze vogais» do referido orçamento de despesa. É
+
+2.º Um de 80.000$, para reforçar, com as quantias que se indicam, as seguintes verbas do orçamento da despesa do Instituto de Medicina Tropical em vigor no corrente ano:
+
+CAPÍTULO ÚNICO
+
+Despesas com o material:
+
+Artigo 5.º, n.º 1) «Aquisições de utilização permanente — Aquisição de móveis»:
+
+“Alinea 6) «Máquinas, aparelhos, instrumentos, utensílios e material didáctico» . . +... 40.000$00 Alínea c) «Mobiliário» . . 2... 0.0.0.0. 12.000$00 Artigo 6.º, n.º 2), alinea b) «Despesas de conservação e aproveitamento do material — De móveis —
+
+Mobiliário» . ....ccccccscc o. 7.500$00 Artigo 7.º, n.º 3) «Material de consumo corrente —
+
+Diversos não especificados, incluindo artigos de expediente, desenho e fotogratia, assinatura do
+
+Diário do Governo, compra de livros indispensáveis ao serviço, encadernações, reagentes e corantes, vidraria e pequenas reparações eventuais» 20.500$00
+
+80.000$00 tomando como contrapartida as disponibilidades da verba do mesmo capítulo, artigo 1.º, n.º 2) «Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal contratado», do referido orçamento da despesa.
+
+Ministério do Ultramar, 13 de Dezembro de 1958. — Pelo Ministro do Ultramar, Alvaro Rodrigues da Silva Tavares, Subsecretário de Estado da Administração Ultramarina.

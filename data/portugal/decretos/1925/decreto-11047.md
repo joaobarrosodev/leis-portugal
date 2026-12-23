@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11047-1925-210073
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11047-1925-210073
+  content_url: https://files.diariodarepublica.pt/1s/1925/08/19100/10971098.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:14:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8a06a659a7796ee50b59eea0f5a7eae978b982e0fc6dc25f954e3a07a453ad5a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:14:58Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11047
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/08/19100/10971098.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/08/19100/10971098.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no artigo 11.º do decreto n.º 5:519, de.8 do Maio do 1919, mautido em pleno vigor pelo artigo 4.º da lei u.º 1:663, do 30 de Agosto de 1924: hei por bem, tendo ouvido o Conselho de Ministros, devretar o seguinte:
+
+K transferido o saldo de 498.6145527 da verba de 619.000$, inscrita no capítulo 13.º, artigo DT.-A, para «Despesas com a omissão do titulos do fundo interno consolidado do 64/» por cento (ouro) criada pela lei n.º 1:424, de 15 do Maio de 1923», da proposta orça+ mental do Ministério das Finanças do ano económico de 1924-1925 para a proposta orçamental do mesmo Minis+ tório. do ano econômico corrente. do 1025-1026, a insere:
+
+1098:
+
+ver no capítulo 13.º, em novo artizo numerado 57.-A, sob a rubrica «Junta do Crédito Público» — Material e diversas despesas — «Despesas com à emissão de títulos do fundo interno consolidado de 6 4a por cento (ouro), criado pela lei n.º 1:424, de 15 de Maio de 1923».
+
+O Presidente do Ministório e os Ministros das demais Repartições assim o tenham entondido e fagam executar. Paços do Govêrno da República, 29 de Agosto de 1925. — ManueL Teixeira Gomes — Domingos Leite Pereira — Augusto Cusimiro Alves Monteiro — Ant mio Alberto Tôrres Garcia — Ernesto Auria Vieira da Rocha —- Fernando Augusto I'ereira da Silva — Vusvo Borges — Nuno Simões — Isidoro Pedro Leger Pereira Leite — João José da Conceição Camoesas — Francisco * Alberto da Costa Cabral — Manuel Gaspar de Lemos.

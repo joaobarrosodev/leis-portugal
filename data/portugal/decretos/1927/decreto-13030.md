@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13030-1927-461411
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13030-1927-461411
+  content_url: https://files.diariodarepublica.pt/1s/1927/01/01300/00750076.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:06:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8ff9d91218a49a55cd50fe46e83c9f8e5e8615eba523ad53ee7db501d4c1863c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:06:12Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13030
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/01/01300/00750076.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/01/01300/00750076.pdf)
+
+Considerando quo é justo equiparar as dotações do Embaixador em Londres às de igual cargo no Rio de Janeiro e a conveniência de fixar uma verba para o custeio da casa, propricdade do Estado, da respectiva Embaixada, o que tudo já estava aliás roconhecido em pareceres de ambas as casas do Parlamento;
+
+Considerando outrossim que o decreto com fórça de lei n.º 12:194, de 18 de Agosto de 1926, determinando a reversão ao Tesouro de 25 por cento do suldo de roceitas do cofre de emolumentos do referido Ministério que couberem aos funcionários externos, criou uma eco-
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

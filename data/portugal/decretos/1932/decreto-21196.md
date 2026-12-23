@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21196-1932-557977
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21196-1932-557977
+  content_url: https://files.diariodarepublica.pt/1s/1932/05/10400/08000800.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:51:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 31c42d243d192237b780c7330dfc6f7fa26339a10e1064af9c35d9c86b955ee4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:51:14Z'
+  checked_at: '2026-12-23T14:48:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21196
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/10400/08000800.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/10400/08000800.pdf)
+
+Tendo em consideração o que representou a Câmara Municipal do Montijo no sentido de ser autorizada a proceder à construção da estrada de Sarilhos Grandes ao pôrto no Rio Tejo, com dispensa das formalidades de hasta pública;
+
+Atendenão à informação favorâvelmente prestada pelo governador civil de Setúbal;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º É autorizada a Câmara Municipal do Montijo, distrito de Setúbal, a realizar, independentomente do que dispõe o artigo 193.º da lei n.º 88, de 7 de Agosto de 1913, a construção do ramal da estrada nacional n.º 13-1.º classe, que vai de Sarilhos Grandes ao pôrto no Rio Tejo.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nôle se contém,
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 22 de Abril de 1932. — AnTÓNIO ÓsCAR DE Fragoso CARMONA — Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa — José de Al. meida Eusébio — António de Oliveira Salazar — António Lopes Mateus — Luiz António de Magalhãis Correia — Fernando Augusto Branco — João Antunes Guimarâis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.
+
+o Decreto n.º 21197
+
+Ao abrigo do disposto no decreto n.º 13:229, de 3 de Março de 1927, vendeu a Câmara Municipal de Ponte do Lima alguns terrenos baldios, a fim de com o seu produto dar cumprimento ao estabelecido no decreto n.º 11:991, de 29 de Setembro de 1926 — Fornecimen-

@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4865-1918-176737
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4865-1918-176737
+  content_url: https://files.diariodarepublica.pt/1s/1918/10/21600/17521752.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:23:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6c513b2e025765c6808b3943fcc58fd0d70132003b8571d12d9caeb7df87af3f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:23:42Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4865
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/21600/17521752.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/21600/17521752.pdf)
+
+Sendo de toda a conveniência dar cumprimento ao disposto no artigo 1.º do decreto com fôrça de lei n.º 3:939, de 16 de Março do ano corrente, que autoriza o extinto Conselho de Administração dos Caminhos de Ferro do Estado a contratar com a Caixa Geral de Depósitos um empréstimo de 586 contos para distrate e pagamento de juros do empréstimo de 500 contos contraído na mesma Caixa pela Câmara Municipal de Reguengos em 16 de Maio de 1913, destinado à construção do caminho de ferro de Evora a Reguengos, hei por bem, sob proposta do Secretário do Estado do Comércio, decretar o seguinte:
+
+Artigo 1.º É autorizado o director geral dos Transportos Terrestres, a contratar, em nome do Govêrno, com a Administração Geral da Caixa Geral de Depósitos, assinando para isso o respectivo contrato, um empréstimo de 586 contos para distrate e pagamento de juros do empréstimo de 500 contos contraído na mesma Caixa Geral pela Câmara Municipal de Reguengos por contrato de 16 de Maio de 1913 para a construção do caminho de ferro de Evora a Refrnengos.
+
+Art. 2.º Para ocorrer ao pagamento dos encargos dêste empréstimo até total reembólso do capital inscreverá a Direcção Geral dos Transportes Terrestres no seu orçamento a verba necessária a partir de 1918-1919.
+
+Paços do Govêrno da República, 30 de Setembro de 1918. — Smónio Pais — Joaquim Aendes do Amaral.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36131-1947-413787
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36131-1947-413787
+  content_url: https://files.diariodarepublica.pt/1s/1947/02/02800/00820082.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:11:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 670f25fe85cd528993513fbf91feca2c38307ba2e0391dbf2927872b028c4bc4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:11:43Z'
+  checked_at: '2026-12-23T14:48:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36131
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/02/02800/00820082.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/02/02800/00820082.pdf)
+
+Através do inquérito a que se procedeu a certos factos ocorridos na Câmara Municipal de Agueda, provou-se que todos os vereadores manifestam espirito de sistemática oposição à actividade do presidente da Câmara, tomando atitudes francamente nocivas aos interesses da autarquia.
+
+Acresce que alguns dos vereadores têm, por vários meios, procurado criar entre os munícipes e até entre os funcionários municipais ambiente hostil ao referido presidente da Câmara.
+
+Não se encontra justificação séria para estas atitudes dos vereadores, pois do processo de inquérito se verifica reconhecerem todos eles que o presidente da Camara, nomeado há poucos meses, é pessoa correcta, animada dos melhores propósitos e capaz de realizar obra proveitosa em favor do concelho.
+
+Provqu-se ainda existirem irregularidades na eserituração e contabilização de despesas relativas a várias obras municipais.
+
+Nestes termos, e considerando que se acha plenamente demonstrado que a gerência da Câmara Maunicipal de Águeda está a ser nociva aos interesses do concelho, que se encontram, por isso, gravemente comprometidos ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+, Artigo único. É dissolvida a Câmara Municipal de Agueda e estabelecido o regime de tutela para a respectiva autarquia.
+
+& único. A dissolução não abrange o presidente nem o vice-presidente da Câmara.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 4 de Fevereiro de 1947. — Antônio Óscar DE Fragoso CarMoNA — Antónto de Oliveira Salozar — Júlio Carlos Alves Dias Botelho Moniz.

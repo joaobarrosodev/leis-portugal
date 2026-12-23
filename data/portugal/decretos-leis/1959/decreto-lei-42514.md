@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42514-1959-429433
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42514-1959-429433
+  content_url: https://files.diariodarepublica.pt/1s/1959/09/21600/11231124.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:42:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bee079654239ff3b4c085686d7d2d472a21143ade26cba847e615803990c3efc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -86,18 +89,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:42:36Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42514
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/21600/11231124.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/21600/11231124.pdf)
+
+Reflectiram-se sensivelmente na situação financeira das juntas gerais dos distritos autónomos das ilhas adjacentes os encargos derivados do reajustamento dos vencimentos dos funcionários dos respectivos quadros, bem como dos serviços do Estado a seu cargo, em consequência da publicação do Decreto-Lei n.º 42 046, de 23 de Dezembro de 1958.
+
+Tem o Governo, em circunstâncias idênticas, providenciado no sentido de serem facultados os indispensáveis meios finance:ros às referidas juntas gerais, que actualmente recebem, através do Orçamento Geral do Estado, o subsídio anual atribuído pelo Decreto-Lei n.º 36 455, de 4 de Agosto de 1947.
+
+1124 -
+
+Mantendo-se o condicionalismo que tornou necessária a concessão dos subsídios, entendeu o Governo, após estudo da situação financeira de cada uma das juntas gerais, elevar o respectivo montante, em ordem a permitir-lhes ocorrer aos novos encargos com o pessoal sem que resultem afectadas as realizações em curso.
+
+Nestes termos: :
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo de-. creta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os subsídios anuais fixados no artigo 1.º do Decreto-Lei n.º 36 455, de 4 de Agosto de 1947, a atribuir às juntas gerais dos distritos autónomos das. ilhas adjacentes, são alterados como segue:
+
+Contos Angra do Heroísmo . 3 700 Horta . . . . . 3 300 Ponta Delgada . 6 200 Funchal . . . 6 600 Art. 2.º Fica o Ministro das Finanças autorizado a, ' mediante simples decreto por ele referendado, efectuar no corrente ano económico as alterações orçamentais necessárias à execução do presente decreto-lei.
+
+Art. 3.º Este diploma entra imediatamente em vigor. Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 19 de Setembro de . 1959. — AvmÉRICO Deus RoprIGUES THOMAZ— António de Oliveira Salazar — Pedro Theotónio Pereira — Júlio Carlos . Alves Dias Botelho Moniz — Arnaldo Schulz — João de Matos Antunes Varela — António YWHanuel Pinto Barbosa — Afonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Vasco Lopes Alves — Francisco de Paula Leite Pinto — Carlos Gomes da Silva Ribeiro — Henrique Veiga de Macedo — Henrique de Miranda Vasconcelos Martins de Carvalho.

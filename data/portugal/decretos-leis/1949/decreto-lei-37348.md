@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37348-1949-387579
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37348-1949-387579
+  content_url: https://files.diariodarepublica.pt/1s/1949/03/06000/01800180.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:24:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 15e6f7cefccf59c42f694c23bd6ecd9c44517057dd303e97c93b46201d85095c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +86,52 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:24:53Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37348
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/03/06000/01800180.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/03/06000/01800180.pdf)
+
+Com o fim de contribuir para o desenvolvimento do turismo na ilha de S. Miguel foi publicado o Decreto-Lei n.º 28:095, de 19 de Outubro de 1937, que isentou do imposto de tonelagem os navios que no porto de Ponta Delgada limitassem as suas operações comerciais ao embarque e desembarque de passageiros.
+
+Posteriormente reconheceu-se à conveniência de substituir aquele diploma por outro que tivesse também em conta os restantes interesses económicos da ilha, pois certas mercadorias corriam o risco de não serem transportadas para os portos servidos exclusivamente por navios de passageiros, em vista de eles se negarem a recebê-las, para evitar o pagamento do imposto de tonelagem. Tsso explica a publicação do Decreto-Lei n.º 28:494, de 19 de Janeiro de 1938.
+
+Verificou-se, porém, tornar-se ainda necessário ampliar os limites mínimos de tempo de demora fixados para a isenção e reduções no imposto de tonelagem, visto não terem sido atingidos os objectivos que se pretendiam com os limites de tempo consignados no Decreto-Lei n.º 28:424.
+
+Considera-se também conveniente tornar extensivas à ilha do Faial e porto da Elorta, conforme foi solicitado em 1939, as medidas aplicadas à ilha de S. Miguel e porto de Ponta Delgada; e iguais regalias, reclamadas agora para a ilha Terceira e Angra do Heroísmo, consideradas zona de turismo por efeito do disposto no artigo 12.º do Decreto-Lei n.º 37:051, de 9 de Setembro de 1948, são também concedidas por este decreto-lei.
+
+Nestes termos :
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os navios de passageiros que nos portos de Ponta Delgada, Horta e Angra do Heroismo só taçam operações comerciais de embarque e desembarque de passageiros são isentos do pagamento do imposto de tonelagem se tiverem em qualquor desses portos uma demora por tempo igual ou superior a dez horas.
+
+& 1.º Sendo a demora inferior a dez horas mas igual ou superior a cinco horas, o imposto de tonelagem será de 510 por tonelada de arqueação bruta.
+
+8 2.º Sendo a demora inferior a cinco horas mas igual ou superior a duas horas, o imposto de tonelagem será de 820 por tonelada de arqueação bruta.
+
+Art. 2.º Havendo operações de carga ou de descarga, ou sendo a demora do navio de passageiros inferior a duas horas, é mantida a taxa de 530 por tonelada de arqueação bruta, estabelecida no Decreto n.º 24:459, de 3 de Setembro de 1934.
+
+Art. 3.º Não havendo navios de carga para a regular exportação de qualquer dos produtos das ilhas de S. Miguel, do Faial ou da Terceira, directamente ou com baldeação em porto de distribuição próximo do porto de destino, podem os navios de passageiros ampliar as operações comerciais à carga e descarga de mercadorias, no regime de isenção ou reduções previsto no artigo 1.º, desde que, no total, o peso das mercadorias movimentadas não vá além de 50 toneladas.
+
+Art. 4.º À contagem de tempo para efeitos do artigo 1.º e seus parágrafos será comprovada por comunicação oficial da capitania do porto à alífindega respectiva.
+
+Árt. 5.º O presente diploma substitui o Decreto-Lei n.º 28:095, de 19 de Outubro de 1937, e o Decreto-Lei n.º 28:424, de 19 de Janeiro de 1938.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 24 de Março de 1949, — ANTÓNIO ÓscAaR DE FraAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Àd breu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa— Américo Deus Rodrigues Thomaz— José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernanuo Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.
+
+Para ser presente à Assembleia Nacional.

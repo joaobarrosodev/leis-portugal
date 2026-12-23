@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o nome do diploma que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4109-1918-404162
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4109-1918-404162
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/08200/04160416.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:03:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e12b3b96a919162ff86cea8ee401496a09be6528649184da363408627366f686
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,66 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:03:25Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4109
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08200/04160416.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08200/04160416.pdf)
+
+Determinando os artigos 489.º, 490.º, 491.º e 493.º da, organização do exército da metrópole, de 25 de Maio de 1911, quais as classes que naquele exército ficam formando os músicos das bandas militares, clarins c corneteiros, artífices e ferradores, e as graduações que lhes correspondem ;
+
+Estabelecendo o decreto de 28 de Agosto de 1915 os distintivos que no mesmo exército competem aos músicos, contramestres de clarins e de corneteiros, e o plano de uniformes do exército os distintivos que pertencem às praças das demais classes acima referidas ;
+
+Convindo aplicar idênticas disposições às fórças militares do ultramar, harmonizando-as com a organização militar do ultramar, aprovada por decreto de 14 de Novembro de 1901:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte: o
+
+Artigo 1.º Os músicos das extintas bandas militares, europeus ou indígenas, formam cinco classes, a que correspondem as seguintes graduações:
+
+a) Chefe de música, alferes;
+
+b) Sub-chefe de música, sargento ajudante;
+
+c) Músicos de 1.º classe, primeiros sargentos;
+
+d) Músicos de 2.º e 3.º classes, segundos sargentos; e) Aprendizes de música, soldados.
+
+Art. 2.º Os clarins e cornetriros, europeus ou indígenas, formam três classes, com as seguintes graduações :
+
+a) Contramestres de elarins ou corneteiros, primeiro cabo;
+
+b) Clarim ou corneteiro, soldado ;
+
+c) Aprendiz de clarim vu de corneteiro, soldado.
+
+Art. 3.º Os artífices, europeus ou indigenas, têm as graduações de segundos sargentos e formam quatro classes:
+
+a) Seleiro-correeiro ;
+
+b) Serralheiro-ferreiro;
+
+c) Carpinteiro;
+
+| & Espingardeiro.
+
+- Art. 4.º Os ferradores, europeus ou indigenas, têm as graduações de primeiros cabos e soldados, e formam duas classes:
+
+a) Ferrador ;
+
+b) Aprendiz de ferrador.
+
+Art. 5.º Os distintivos dos músicos, clarins ou corneteiros, europeus ou indígenas, são os prescritos no decreto de 28 de Agosto de 1915, publicado na Ordem do. Exército n.º 15 (1.º série), de 1915, e os distintivos dos artífices e ferradores, europeus ou indígenas, são os estatuídos no plano de uniformes para o exército metropolitano, aprovado por decreto de 23 de Agosto de 1913, publicado na Ordem do Exército n.º 15 (1.º série), de 913. .
+
+Art. 6.º Fica revogada a legislação em contrário. O Ministró das Colônias o faça publicar. Paços do Govêrno da República, 13 de Abril de 1918. — Sidónio Pais — Henrique Forbes de Bessa — Martinho Nobre de Melo —- Francisco Xavier Esteves — José Carlos da Maia — Manuel José Pinto Osório — João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior — Eduardo. Fernandes de Oliveira — António Maria de Azevedo Machado Santos,

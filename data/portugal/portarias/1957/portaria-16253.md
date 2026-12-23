@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16253-1957-650482
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16253-1957-650482
+  content_url: https://files.diariodarepublica.pt/1s/1957/04/08400/04010401.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:03:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f760a90c2f1f3429f5ba2a568db594a2f59530bc11db95400834d0a5d7b8afd2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,66 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:03:05Z'
+  checked_at: '2026-12-23T14:49:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16253
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/04/08400/04010401.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/04/08400/04010401.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, aumentar ao efectivo dos navios da Armada em 11 de Abril de 1957, e na situação de armamento normal, um patrulha, com a designação de Fogo e seguinte lotação :
+
+Oficiais
+
+Capitão-tenente. . ....
+
+Primeiro-tenente
+
+Segundo-tenente . PRN Segundo-tenente auxiliar condutor.
+
+Sargentos e praças do Corpo de Marinheiros
+
+[.º brigada
+
+Segundo-sargento artilheiro . ...
+
+Cabo artilheiro .
+
+Marinheiros artilheiros. our Grumetes artilheiros
+
+2.2 brigada
+
+Segundo-sargento artífice electricista ..
+
+Primeiro-sargento artífice condutor de máquinas. cc
+
+Segundos-sargentos artífices condutores de máquinas. . ..
+
+Cabo fogueiro motorista . .
+
+Marinheiros fogueiros motoristas tai GO LO O a O Grumetes fogueiros motoristas
+
+Cabo radiotelegr: afista .
+
+Marinheiros radiotelegrafistas .
+
+Cabo radarista . 1 Marinheiro radarista 1 Grumete radarista 1 Cabo electricista . 1 Marinheiros electricistas . a 2 Grumete electricista. . .. a 1 Segundo-sargento torpedeiro detector . 1 Cabo torpedeiro detector . .... 1 Marinheiros torpedeiros detectores . 3 Grumetes torpedeiros detectores . 2/94
+
+3.º brigada
+
+Segundo-sargento de manobra . .... 1 Marinheiros de manobra. +... ....0. 2 Cabo sinaleiro 1 Marinheiro sinaleiro. 1 Grumete sinaleiro 1 Segundo-sargento enfermeiro . 1 Primeiro- cozinheiro . PPA .
+
+Segundo-cozinheiro . . ... cc cc. 1 Primeiro-criado. . ...cccccccc. 1 Segundo-criado. +... cc. cc cc. 147
+
+Total... cc cs . 5 Ministério da Marinha, 12 de Abril de 1957. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

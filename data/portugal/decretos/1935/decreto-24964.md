@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24964-1935-376658
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24964-1935-376658
+  content_url: https://files.diariodarepublica.pt/1s/1935/01/01800/01730174.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:43:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8d5fbb2ed4c5abb51ac01cfaf72a3ca15011ecc989589de3a9df480a13dfeb47
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:43:40Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24964
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/01800/01730174.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/01800/01730174.pdf)
+
+Sendo deminutos os quadros dos oficiais das unidades da guarnição militar da colónia de Macau, pelo que não convém que aqueles que possuem os cursos das respectivas armas sejam desviados para outros serviços que não sejam os da sua unidade, prejudicando assim o bom andamento dos serviços delas, especialmente os de instrução;
+
+Sendo possível haver nas unidades oficiais do exército metropolitano de outros quadros, ou do extinto quadro privativo das fôrças coloniais, que, até com vantagem, possam ser aproveitados nos serviços de secretaria ;
+
+Tendo em atenção o que a êsto respeito propôs o governador da colónia;
+
+Ouvido o Conselho Superior das Colónias e tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+Usando da faculdade conferida pelo artigo 10.º da Carta Orgânica do Império Colonia! Português, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º O adjunto da 1.º Repartição do Quartel General das fôrças do exército da colónia de Macau será um oficial subalterno do exército metropolitano, de qualquer arma ou serviço, ou do extinto quadro privativo das fórças coloniais, que cumulativamente exercerá o cargo de promotor de justiça junto do Tribunal Militar Territorial.
+
+Art. 2.º Quando o adjunto da 1.º Repartição do Quartel General das fórças do exército da colônia de Macau não tenha as condições exigidas no artigo 249.º do C6digo de Justiça Militar, será pelo governador da colônia nomeado promotor de justiça qualquer oficial que possua essas condições, nos termos do $& 1.º do artigo 21.º do decreto n.º 18:393, de 27 de Setembro de 1926.
+
+Para ser publicado no «Boletim Oficial» da colónia de Macau.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Janeiro de 1935. — Axrônio Oscar DE Fragoso CARMONA — António de Oliveira Salazar — Armindo Rodrigues Monteiro.

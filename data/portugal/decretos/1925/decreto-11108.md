@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11108-1925-214009
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11108-1925-214009
+  content_url: https://files.diariodarepublica.pt/1s/1925/09/20900/12441244.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:26:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 57ad6ba749a1758ae10516c4e72fda488676dacf23fcd0a53f6f4ee365b8f568
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:26:59Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11108
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/09/20900/12441244.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/09/20900/12441244.pdf)
+
+Sendo conveniente regular a expedição dos passaportes diplomáticos a favor de cidadãos portugueses, acabando com antigas práticas que se reconheceu serem prejudiciais aos interêsses do Estado e tendo quanto possível em atenção os preceitos adoptados pela Conferência dos Passaportes, promovida pela Sociedade das Nações: hei por bem, sob proposta do Ministro dos Negócios Estrangeiros e nos termos do artigo 47.º da Constituição Política aa República Portuguesa, decretar o seguinte:
+
+Artigo 1.º Os passaportes diplomáticos expedidos pelo Ministório dos Negócios Estrangeiros ou pelas Embaixadas e Legações de Portugal só poderão ser concedidos às seguintes pessoas: >.
+
+1) Os membros do Govêrno, os antigos Presidentes ecra
+
+0 0 4 6 0 q/da República, os antigos Ministros, os Presidentes e Vice-Presidente do Senado e da Câmara dos Deputados e suas famílias;
+
+2) Os agentes diplomáticos e suas famílias, os agentes consulares de carreira e suas familias ; .
+
+3) Os funcionários superiores da Presidência da República;
+
+4) Os funcionários do Ministério das Negócios Estrangeiros e suas famílias ;
+
+5) Os correios de Gabinete e as pessoas encarregadas pelo Govêrno de uma missão oficial junto de Governos estrangeiros ou junto de organismos internacionais oficiais. .
+
+Art. 2.º Desde a data do presente decreto cessa a concessão e revalidação dos passaportes especiais e laisser-passer que tem sido uso expedir pelo Ministério dos Negócios Estrangeiros.
+
+§ único. Dêstes documentos, os que tiverem sido concedidos ou revalidados antes desta data poderão ser utilizados pelos interessados para saírem de Portugal até 80 de Novembro próximo e pura regressarem até 30 de, Março de 1926. Depois dêste dia ficarão nulos para todos os efeitos, devendo ser cassados pelas autoridades a quem forem apresentados.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro dos Negócios Estrangeiros assim o tenha” entendido e faça executar. Paços do Govêrno da República, 29 de Setembro de 1925, — MAanvEL TeixeiBa Gomes — Vasco Borges.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4624-1926-153292
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4624-1926-153292
+  content_url: https://files.diariodarepublica.pt/1s/1926/05/10600/05090509.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:46:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: feae278d31301944eea05a4951c8a50f4a557d4e5c00a2939c3931cca771a7a0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:46:53Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4624
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/10600/05090509.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/10600/05090509.pdf)
+
+Tendo-se reconhecido que a Casa da Moeda e Valores Selados selou a-tinta de óleo com o imposto de 29% letras para êsse efeito apresentadas por particulares e casas comerciais, sem observância do que dispõe os artigos 1.º o 2.º do decreto n.º 10:020, de 19 de Agosto de 1924, que mandou emitir letras com taxas de sêlo por escalões, fazendo completar por meio de estampilhas, coladas nas letras e inutilizadas pelo sacador, o imposto correspondente às importâncias intermediárias ; não sendo Justo que portadores das referidas letras fiquem sujeitos a qualquer sanção legal por motivo a que não deram causa e lnicamento por errada interpretação da estação competente: manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, que todas as letras nas condições indicadas sejam consideradas devidamente seladas, visto o Estado ter sido embolsado do respectivo imposto, devendo a Casa da Moeda, a contar desta data, observar estritamente, na selagem de tais letras, o disposto no artigo 1.º do referido decreto n.º 10:020.
+
+Paços do Govêrno da República, 18 de Maio de 1926. O Ministro das Finanças, Armando Marques Quedes. EDS LDIDSDCSSDIDIDIDOSS tas

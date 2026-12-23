@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10457-1925-436412
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10457-1925-436412
+  content_url: https://files.diariodarepublica.pt/1s/1925/01/01000/00510051.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:37:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3fc138620a5dea0fadf9f8d270016dedf9af4027d53f1a3d67e63bdd1e35f8a8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:37:31Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10457
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/01000/00510051.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/01000/00510051.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, nos termos do artigo 104.º da lei de 20 de Abril de 1911: hei por bem decretar que à Junta da Freguesia de Cerdal, concelho de Valença, distrito de Viana do Castelo, seja definitivamente cedido, para construção de - um lavadouro público, o resto do terreno do antigo passal do pároco da freguesia, com a área de 800 metros quadrados, como consta da planta que faz parte do processo de cedência, mediante o pagamento, para os efeitos do citado artigo, da indemnização única de 4006, que serão entregues à Comissão Central de Execução da Lei da Separação, logo após a publicação dêste diploma, por intermédio da comissão concelhia respectiva, devendo proceder-so à anulação dêsto decreto se a cessionária der ao terreno cedido destino diverso do indicado, sem que a mesma entidade fique com direito a indemnização ou restituição.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 14 de Janeiro de 1925. — ManugL TEIXEIRA Go-MES — Pedro Augusto Pereira de Castro.

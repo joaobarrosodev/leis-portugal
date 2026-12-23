@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25355-1935-577893
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/25355-1935-577893
+  content_url: https://files.diariodarepublica.pt/1s/1935/05/11200/06820683.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:34:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5ff922f78783346aadd9db2d18dab1714e55ccbe713d91e843f2f069b6cee539
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +85,54 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:34:35Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 25355
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/05/11200/06820683.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/05/11200/06820683.pdf)
+
+O presente decreto obedece à imperiosa necessidade de dotar o Instituto de Oftalmologia do Dr. Gama Pinto com o pessoal indispensável à eficionte execução dos serviços administrativos a cargo da respectiva secretaria.
+
+Integrado no pensamento cecónómico.do Govêrno, restringindo despesas, substitue-se 0 cargo de chefe da secretaria, estabelecido -no mapa 11 do decreto n.º 12:492, de 14 de Outubro de 1926, pelo de um primeiro oficial, a quem ficam competindo, sob as ordens e responsabilidade do respectivo director, os serviços de expediente, de contabilidade e de tesonraria daquele Instituto.
+
+Dada a complexidade de funções e segundo a natureza especial dos mesmos serviços, torna-se indispensável adoptar providências tendentes a que o provimento do referido cargo recaia em individuo idôneo e de comprovada honestidade.
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º No Instituto de Oftalmologia do Dr. Gama Pinto é estabelecido o lugar de um primeiro oficial, em substituição do lugar de chefe de secretaria, fixado no mada 11 do decreto n.º 12:492, de 14 de Outubro de
+
+Art. 2.º À nomeação do primeiro oficial referido no artigo anterior será feita, independentemente de qualquer formalidade, pelo Ministro da Instrução Pública, sob proposta e livre escolha do director do Instituto de Oftalmologia do Dr. Gama Pinto.
+
+§ 1.º À proposta de nomeação só poderá recair em indivíduo habilitado pelo menos com o 5.º ano dos liceus que apresente os seguintes documentos, devidamente reconhecidos por notário ou autenticados com sêlo em branco:
+
+1.º Certidão em que prove ser de maioridade e ter menos de trinta e cinco anos;
+
+2.º Certificado do registo criminal por onde se mostre livre de culpas;
+
+3.º Documento comprovativo de ter cumprido os preceitos da lei do recrutamento militar;
+
+4.º Certificado do registo policial;
+
+5.º Atestados médicos, nos termos do artigo 6.º do decreto n.º 15:518, de 29 de Maio de 1928, e de revacina.
+
+& 2.º Ao funcionário nomeado nos termos dêste artigo serão abonados vencimentos, de categoria e exercicio, iguais aos dos primeiros oficiais de repartição das secretarias gerais das Universidades.
+
+Art. 3.º Ao primeiro oficial competirá executar, sob as ordens e responsabilidade do directur, os serviços da secretaria e dirigir os serviços da contabilidade e tesouraria do mesmo Instituto.
+
+Art. 4.º Fica a 10.º Repartição da Direcção Geral da Contabilidade Pública autorizada a transferir, da dotação consignada no artigo 246.º, capítulo 3.º, do orçamento da despesa do Ministério da Instrução Pública, em vigor, a verba necessária para ocorrer aos encargos resultantes da execução dêste decreto-lei.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 17 de Maio de 1935.— AxTóNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Henrique Linhares de Lima— Manuel Rodrigues Júnior — Abílio Augusto Valdez de Passos e Sousa— Aníbal de Mesquita Guimarãis — Duarte Pacheco— Armindo Rodrigues Monteiro — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

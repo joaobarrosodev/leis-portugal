@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38401-1951-584386
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38401-1951-584386
+  content_url: https://files.diariodarepublica.pt/1s/1951/08/17000/07590759.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:22:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b3b021aa4cf07b8abd7f2fdeba7c3c493c471a999af0f295016b1a7b7f95923f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +86,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:22:43Z'
+  checked_at: '2026-12-23T14:48:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38401
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/08/17000/07590759.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/08/17000/07590759.pdf)
+
+O limite de idade para a admissão dos concorrentes ao quadro médico comum do ultramar português foi fixado pelo n.º 8.º do § único do artigo 68.º do Decreto n.º 34:417, de 21 de Fevereiro de 1945, não tendo sido considerada a circunstância de poder haver candidatos que à data dos concursos fossem já funcionários do Estado e até dos próprios serviços de saúde.
+
+Na actual legislação figura o Decreto n.º 37:741, de 20 de Janeiro de 1950, que pelo seu artigo 5.º determinou que os chefes de secção judicial da metrópole, em efectividade de serviço, poderão ser nomeados escrivães de direito no ultramar, independentemente do limite de idade, quando satisfaçam as demais condições de admissão ao respectivo concurso.
+
+E, na metrópole, o Decreto n.º 26:826, de 25 de Julho de 1936, pelo disposto na alínea d) do artigo 4.º, dispensa a apresentação da certidão de idade aos indivíduos que já servem o Estado.
+
+» portanto, justo e urgente que tais disposições se apliquem aos médicos dos quadros complementares dos serviços de saúde do ultramar que pretendam ser admitidos aos concursos para o quadro médico comum dos mesmos serviços, uma vez que tenham sido nomeados para o primeiro dos referidos quadros com idade inferior a 35 anos, tanto mais que são iguais as condições em que os funcionários de todos estes quadros se encontram para efeitos de licenças e contagem de tempo de serviço para aposentação.
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, o seguinte:
+
+Artigo único. Os médicos dos quadros complementares dos serviços de saúde do ultramar português que tenham ingressado nos respectivos quadros com idade inferior a 35 anos poderão ser nomeados médicos do quadro comum, independentemente do limite de idade estabelecido pelo n.º 3.º do § único do artigo 68.º do Decreto n.º 34:417, de 21 do Fevereiro de 1945 (Reorganização dos Serviços do Saúde), se tiverem sido classificados em | concurso documental a que se refere o citado artigo.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 11 de Agosto de 1951. — Axróxio DE OLtveIRA SALAZAR — Manuel Maria Sarmento Rodrigues.
+
+Para ser publicado no Boletim Oficial de todas as províncias ultramarinas.— M. M. Sarmento Rodrigues.

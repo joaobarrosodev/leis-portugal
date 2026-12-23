@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7244-1921-362497
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7244-1921-362497
+  content_url: https://files.diariodarepublica.pt/1s/1921/01/01500/00380038.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:24:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 86c56d7a6646a89d95879ce0c5969bd43d6a0ec2b6fd3409e1ae7f0f36eb2216
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:24:21Z'
+  checked_at: '2026-12-23T14:46:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7244
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/01500/00380038.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/01/01500/00380038.pdf)
+
+Reconhocendo-se a necessidade de corrigir algumas das diferenciais estabelecidas no decreto n.º 7:190, de 9 de Dezembro último, bem como de fixar as que competem a alguns funcionários não abrangidos por êsse diploma: hei por bem, sob proposta do Ministério do Comércio e Comunicações e com fundamento no & único do artigo 2.º do decreto n.º 7:088, de 4 de Novembro de 1920? decretar para o pessoal dos serviços abaixo designados, e a contar de 1 do eorrente mês, as seguintes diferenciais:
+
+Instituto Superior Técnico:
+
+Colector de 1.º classe à . . 1... . . .. 175800 Contínuo pagador. . . . . . . . +... . . 160500 Guardas. . . . .. e «1a e « 145500
+
+Oficinas de Instrumentos de Precisão:
+
+Contador-fiel. . . «a Ae... o. . 220800
+
+Institutos Superiores do Comércio, Institutos Indostriais e Institutos Comerciais de Lisboa e Pôrto e Musous Industriais e Comereiais :
+
+Guardas. . 0.0.0... AA... . 145500
+
+Escolas Industriais, Preparatórias, de Arte Aplicada e Escola Normal do Ensino de Desenho: Mostres de dactilografia e estenografia e de tra-.
+
+balhos manuais. . . 2. . 2... 2. . 180500
+
+Casas económicas de Lisboa:
+
+Engenheiro presidente da Comissão Adminis-
+
+EDAtiva. . 0. 0. AR a. = . . 800500 O Ministro do Comércio e Comunicações, assim o tenha entendido e faça executar. Paços do Govêrno da República, 223 de Janeiro de 1921.— AnTÓNIO JOSÉ DE AL-MEIDA — António Joaquim Pereira da Fonseca.

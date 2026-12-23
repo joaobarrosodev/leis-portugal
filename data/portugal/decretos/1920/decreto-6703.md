@@ -24,9 +24,21 @@ publication:
   pages: 859 - 860
   pdf_url: https://files.diariodarepublica.pt/1s/1920/06/13100/08590860.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: no dia 1 de Julho próximo
+  method: clausula
+  article: art-2
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +57,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6703-1920-347319
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6703-1920-347319
+  content_url: https://files.diariodarepublica.pt/1s/1920/06/13100/08590860.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:54:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5b97c0770adc0559c11fb042fc8886da4e4a4ac14dc5d85a2b5360f77b2b28da
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +82,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:54:13Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6703
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/06/13100/08590860.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/06/13100/08590860.pdf)
+
+Considerando que a Imprensa atravessa uma grave crise originada na elevação dos preços de papel, material tipográfico e outro, alêm da elevação de vencimentos ao pessoal, o que dificulta a sua elevada função social;
+
+Considerando que, emquanto se não atenuarem as despesas que é obrigada a fazer, dificil se torna a sua existência, se não forem tomadas medidas que a habilitem a prover aos pesados encargos a que está sujeita; .
+
+Considerando que a Imprensa representa, nas socie-"dades bem organizadas, uma função tradutora das várias correntes de opinião e de vulgarização doutrinária, cuja falta representaria grande prejuízo para a colectividade, convindo, por isso, facilitar-lhe a necessária existência;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei constitncional n.º 891, de 22 de Setembro de 1919, o baseado na autorização concedida ao Govêrno pela lei n.º 933, de 9 de Fevereiro do ano corrente:
+
+Hei por bem, sob proposta dos Ministros da Justica o dos Cultos e do Comércio e Comunicações, decretar o seguinte:
+
+Artigo 1.º É estabelecido o limite mínimo do 405 por cada exemplar para o preço de venda de todos os jornais portugueses; c bem assim o limite mínimo, para as assinaturas de todos os jornais, respectivamente, de 1850 por mês, 4550 por trimestre, 9j por semestre é 185 por ano.
+
+Art. 2.º As contravenções à prescrição estabelecida no axtigo anterior serão punidas pela forma seguinte: '
+
+Pela primeira vez com a multa de 508;
+
+Pela segunda vez com a multa de 1008;
+
+Pela terceira vez com a suspensão da publicação por três dias; ,
+
+Pela quarta vez com 2 suspensão.
+
+- Art. 3.º O presente decreto entra em vigor no dia 1 de Julho próximo.
+
+Art. 4.º Fica revogada a logislação em contrário.
+
+Os Ministros da Justiça e dos Cultos e do Comércio e Comunicações assim o tenham entendido e façam publicar. Paços do Governo da República, 24 de Junho de 1920. — ANTÓNIO José DE ALMEIDA — José Ramos Preto — Anidal Lúcio de Azevedo.

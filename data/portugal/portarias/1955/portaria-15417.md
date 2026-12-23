@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15417-1955-237442
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15417-1955-237442
+  content_url: https://files.diariodarepublica.pt/1s/1955/06/12800/04590460.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:49:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0419ffae28aa8fcb2ab5b313ab6765780cba5e7a4ec6e8b0e5e08b0be28a7fe1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:49:44Z'
+  checked_at: '2026-12-23T14:49:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15417
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/06/12800/04590460.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/06/12800/04590460.pdf)
+
+Reconhecendo-se haver conveniência, tanto para o serviço como para uma melhor normalização dos quadros, na alteração, desde já e de acordo com o projecto do novo Estatuto dos Oficiais da Armada, a publicar, de algumas das condições especiais de promoção a que os oficiais têm de satisfazer para poderem ser promovidos: manda o Governo da República Portuguesa, pelo Ministro da Marinha e ao abrigo da faculdade conferida pelo artigo 185.º do Estatuto dos Oficiais da Armada, introduzir as seguintes alterações na subsecção Im da secção vir do capítulo 1 do mesmo estatuto, da qual foi feita uma nova publicação pela Portaria n.º 13 898, de 25 de Março de 1952:
+
+1.º O 8 1.º do artigo 84.º passa a ter a seguinte redacção:
+
+Metade do tempo de permanência no posto tem de ser feita em comissão ordinária ou extraordinária ou prestado em serviço nos quadros das forças aeronavais; os tirocínios referidos na condição 2.º só podem ser realizados encontrando-se o oficial em comissão ordinária; os tirocínios referidos na condição 3.º e os cursos podem ser realizados em comissão ordinária ou extraordinária; as provas podem ser realizadas em comissão ordinária, extraordinária ou especial; os oficiais que pertençam aos quadros das forças aeronavais podem realizar os tirocínios de embarque, os cursos e as provas nessa situação,
+
+2.* A condição única da alínea c) do artigo 85.º passa “a ter a seguinte redacção: .
+
+Contar dois anos no posto de capitão-tenente. 3.º É eliminada a condição 3.º da alínea b) do artigo 88.º, passando a 4.º a 3.º
+
+4.2 A condição 2.º da alínea d) do artigo 88.º passa a ter a seguinte redacção:
+
+Ter dirigido, como oficial superior e por tempo não inferior a dezoito meses, estabelecimentos fabris dependentes do Ministério da Marinha ou serviços ou estudos de construção naval, como chefe ou subchefe de organismos do mesmo Ministério, ou ainda ter servido na Repartição Técnica da Direcção da Marinha Mercante ou exercido o cargo de professor efectivo da Escola Naval, de cadeiras, da sua especialidade, por igual período de tempo. 5.* A condição 2.º da alínea e) do artigo 90.º passa a tor a seguinte redacção:
+
+Ter desempenhado durante dezoito meses, como oficial superior, os cargos de chefe ou de adjunto de qualquer das repartições da Direcção do Serviço de Máquinas ou da Inspecção de Construção Naval, ou de chefe do serviço de máquinas da Direcção de Faróis, ou ainda exercido o cargo de professor efectivo da Escola Naval, de cadeiras da sua especialidade, por igual período de tempo.
+
+Ministério da Marinha, 11 de Junho de 1955. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

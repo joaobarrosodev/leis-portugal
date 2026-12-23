@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17454-1929-289984
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17454-1929-289984
+  content_url: https://files.diariodarepublica.pt/1s/1929/10/23500/21692170.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:53:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1782a1fadc1df38c3adce51af3d770b71f468fa9c521644211089199fd2c0a0d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:53:00Z'
+  checked_at: '2026-12-23T14:48:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17454
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/10/23500/21692170.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/10/23500/21692170.pdf)
+
+Tendo-me sido representado pelo conselho de adminisção da Caixa Geral de Depósitos, Crédito e Previdência sóbre a necessidade de interpretar algumas disposições do regulamento da Caixa Nacional de Crédito e de estabelecer um periodo transitório para a forma de realizar os empréstimos a longo prazo, emquanto não proceda à emissão de obrigações autorizadas pelo artigo 64.º e seguintes do decreto n.º 17:215, de 10 de Agosto de 1929;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto, n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do. decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições: . .
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º Fica suspensa a execução do artigo 42.º do decreto n.º 17:215, de 10 de Agosto de 1929, até a emissão das obrigações a que se referem os artigos 64.º e seguintes do mesmo decreto.
+
+Art. 2.º. As operações de crédito agrícola ou industrial cujos processos pendentes na Caixa Nacional de Crédito hajam sido despachados pelo conselho de administração anteriormente à entrada em vigor do decreto n.º 17:215 serão realizadas nos térmos dos referidos despachos, devendo consegiientemente fazer-se os registos provisórios e as escrituras ou títulos de contrato em harmonia com os mesmos e com a legislação em vigor à data em que foram lançados. no
+
+Art. 3.º A restrição estabelecida na última parte do artigo 31.º do decreto n.º 17:215 não é aplicável aos casos de enfitonse e subenfiteuse. |
+
+S único. Quando se trate de servidão, compáscuo ou -quinhão, poderá a administração da Caixa Nacional de Crédito dispensar a intervenção, nos contratos, dos inte. ressados na propriedade a hipotecar.
+
+Art. 4.º As operações de redesconto-a que se refere o artião 11.º do citado decreto poderão ser feitas em rela-“ção a letras descontadas pelas caixas de crédito agrícola mútuo.
+
+——000110[1([(111[11[W1W]|W|]22|[|1|2 a aa meme
+
+Art. 5.º A Caixa Nacional de Orédito poderá, nas operações a curto prazo, descontar letras sacadas e endossadas pelos sindicatos agrícolas, desde que essas letras contenham a assinatura de dois associados firmando à, letra em qualidades diversas, e representem operação de venda de sementes, adubos, alfaias ou outras permitidas . pelas leis, feitas pelos sindicatos aos mesmos associados. * Art. 6.º O disposto no artigo 29.º do decreto n.º 17:215 é aplicável ainda quando.a primeira hipoteca tenha sido constituída a favor da Caixa Geral de Depósitos, Crédito e Previdência.
+
+Determina-se portanto a tódas as autoridades a quem o conhecimento o execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros: de todas as Repartições o façam imprimir, publicar o'correr. Dado nos Paços do Govêrno da República, em 14 de Outubro de 1929. — AnTóxIO. Os-CAR DE FrÃgoso CARMONA — Artur Ivens Ferraz — Luis Maria Lopes da Fonseca — António de Oliveira Salacar — Hamilcar Barcinio Pinto — Luis Antônio de Magalhães Correia — Jaime da Fonseca Monteiro — João Antunes Guimarães -- Eduardo Augusto Marques — Eduardo da Costa Ferreira — Henrique Linhares de Lima:

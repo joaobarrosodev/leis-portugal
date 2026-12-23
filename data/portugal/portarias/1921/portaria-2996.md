@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2996-1921-579697
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2996-1921-579697
+  content_url: https://files.diariodarepublica.pt/1s/1921/12/25200/15291529.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:50:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 33c4075c260d55d157645945cdb52f2e6cce8b8d0d6d2ef1a8d22d1e3cbf6433
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:50:38Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2996
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/25200/15291529.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/25200/15291529.pdf)
+
+Tendo a Companhia Industrial do Norte, sociedade anónima com sede no Pôrto, pedido autorização para emitir 1:200.000$ em obrigações de juro de 7 4/2 por cento ao ano, amortizáveis, por sorteio ou por compra no mercado, no prazo máximo de vinte e cinco anos.
+
+Cumpridas as prescrições legais exigidas no artigo 7.º do regulamento da lei de 3 de Abril de 1896, aprovado por decreto de 27 de Agosto do mesmo ano:
+
+- Concede o Govêrno da República Portuguesa à Compavhia Industrial do Norte autorização para emitir 1:200.000$ em obrigações do valor nominal de 1008 ao juro anual de 7 4/2 por cento, pago aos semestres, para serem amortizadas no prazo máximo de vinto e cinco anos.
+
+Esta autorização é dada nas seguintes condições : 1.º Que da emissão nenhuma responsabilidade de qualquer espécie ou natureza resultará para o Estado;
+
+2.º Que a emissão só poderá ter lugar depois de dar entrada na Repartição do Comércio documento comprovativo de ter sido feito o competente registo no Tribunal do Comércio, como dispõe o artigo 49.º do Código Comercial;
+
+3.º Que, nos termos da lei de 29 de Julho de 1899, a sociedade ficará obrigada a pagar o imposto de rendimento de todas as obrigações que criar e emitir, ainda que os juros ou cupões não sejam satisfeitos em Portugal, ou, sendo-o, possam também ser exigidos em país estrangeiro, devendo no texto de cada título ser inscrita a declaração de que os juros ou cupões ficam sujeitos
+
+1529 | em qualquer hipótese ao pagamento do imposto de rendimento.
+
+O plano da amortização será publicado no Diário do Govêrno por conta da sociedade requerente.
+
+Pagos do Govêrno da República, 13 de Dezembro de 1921, —-0 Ministro do Comércio e Comunicações, Vasco Borges.
+
+4 esa EEE rr

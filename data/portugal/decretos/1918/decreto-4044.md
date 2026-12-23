@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4044-1918-404080
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4044-1918-404080
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/07000/03480348.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:02:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 14d2fadef7df64a2c7c0631e3ed609fde15ae43ea113fd7d9dbc22533f8c89de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:02:45Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4044
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/07000/03480348.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/07000/03480348.pdf)
+
+Considerando que pelo decreto n.º 3:165, de 30 de Maio de 1917, foi autorizada a criação de escolas preparatórias de oficiais milicianos no corpo expedicionário português, e a promoção a aspirantes a oficial dos alunos que terminassem o curso;
+
+Considerando que o decreto n.º 2:866, de 30 de Novembro de 1916, que fixou as subvenções de campanha a abonar aos oficiais e praças que façam parte dos corpos expodicionários do exército português destinados a combate no teatro da guerra na Europa não incluiu os aspirantes a oficial: ,
+
+Hei por bem decretar que na alínea a) do artigo 1.º do roferido decreto n.º 2:866, do 30 de Novembro de 1916, se inclua a subvenção de 217 francos para os aspirantes a oficial.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrna da República, 30 de Março de 1918. — Sidónio Pais — Henrique Forbes de Bessa — Martinho Nobre de Melo — Francisco Xavier Esteves — José Carlos da Maia — Manuel José Pinto Osório — João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior — Eduardo Fernandes de Oliveira — António Maria de Azevedo Machado Santos.
+
+COCO CDC CDS DO

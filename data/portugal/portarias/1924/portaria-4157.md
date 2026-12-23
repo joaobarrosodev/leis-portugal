@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4157-1924-547258
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4157-1924-547258
+  content_url: https://files.diariodarepublica.pt/1s/1924/08/17300/10431043.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:31:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 743bbec2ef63a9a73bb296670c62d922718ed1af9e79887a394333ef41cda612
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:31:24Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4157
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/17300/10431043.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/17300/10431043.pdf)
+
+Tendo determinado o decreto n.º 9:866, de 26 de Junho último, que, a começar no dia 1 de Julho do cor-Tente ano, fôssem pagos mensalmente por meio de guia o imposto do sêlo e a contribuição industrial que eram arrecadados por meio de estampilhas nos livros dos notários e nos livros dos extractos do registo civil; mas
+
+Considerando que, em virtude da anormalidade dos sorviços postais o do curto prazo fixado para entrar em vigor o referido decreto, muitos funcionários só tiveram conhecimento dêle em data posterior a 1 de Julho;
+
+Considerando que, em relação às Ilhas Adjacentes, eram mesmo impossível dar comprimento àquele decreto no prazo estabelecido ;
+
+Considerando que muitos daqueles funcionários, cumprindo escrupulosamente os seus deveres, já tinham colado é inutilizado as respectivas estampilhas nos seus.livros quando foi recebido o Diário do Govêrno nas suas localidades; e finalmente
+
+Considerando que não é justo obrigá-los a um pagamento em duplicado dos mencionados tributos:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, declarar, para os efeitos da fisealização, que não será considerada transgressão a falta de observância do mencionado decreto em relação aos au-.tos exarados até 31 de Julho do corrente ano nos livros de que se trata, desde que os mesmes autos tenham sido regularmente solados, de harmonia com a legislação anterior. '
+
+Paços do Govêrno da República, 2 de Agosto de 1924.-- O Ministro das Finanças, Daniel José Rodrigues. COSSSESESTS DOCS, paes carecas
+
+MIBISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10970-1925-211783
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10970-1925-211783
+  content_url: https://files.diariodarepublica.pt/1s/1925/07/16600/08430843.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:19:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 813b7f6c3bd9dcd08958390485bd05d274f988acd2dede89904d33603d60fc48
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:19:45Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10970
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16600/08430843.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16600/08430843.pdf)
+
+Em virtude das autorizações concedidas ao Govêrno pelas leis n.º 1:355 e 1:356, de 15 de Setembro de 1922, respectivamente nos seus artigos 43.º e 9.º;
+
+Atendendo ao disposto nas leis n.ºº 1:452 e 1:456, de 20 de Julho e de 6 de Agosto de 1923;
+
+Tendo em vista as disposições do deereto n.º 8:435, que reorganizou as polícias, e o disposto no artigo 1.º - do decreto. n.º 10:884, que regulamentou o decreto n.º 10:790;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa:
+
+Fei por bem, em conformidade com os despachos dos Ministros das Finanças e do Interior, exarados em processo de reclamação apresentado à comissão central do estudo e aplicação das leis de melhorias, decretar o seguinte :
+
+| Artigo 1.º Para os efeitos de melhoria de vencimentos os adjuntos dos directores da Polícia de Investigação Criminal nomeados anteriormente à vigência do decreto n.º 8:435, actualmente na situação de adidos, são equi- parados, emquanto se mantiverem em exercício de funções, aos adjuntos da mesma polícia que forem juízes de direito de 3.º classe.
+
+$. único. A equiparação a que se refere este jarfigo “produzirá os sens efeitos desde a data em que os aludididos funcionários entraram no exercício de funções e emquanto nelas permanecerem.
+
+Art. 2.º Fiea revogada a legislação em contrário.
+
+Os Ministros do Interior e das Finanças assim O te-“nham entendido e façam executar. Paços do Govêrno da República, 28 de Julho de 1925. — MANUEL TEIXEIRA - Gomes — Germano Lopes Martins — Eduardo Alberto Lima Basto.

@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10069-1924-546670
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10069-1924-546670
+  content_url: https://files.diariodarepublica.pt/1s/1924/09/19900/12401240.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:37:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 962f6174679d90738b7101eb01a1250fded1db8a704050a89ff545207e09b9d9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:37:50Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10069
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/19900/12401240.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/19900/12401240.pdf)
+
+Considerando que os deploráveis e graves acontecimentos ocorridos em Coimbra nos dias 27 e 28 de Maio obrigaram o reitor dá Universidade a encerrar as aulas no dia 29, encerramento depois aprovado é confirmado. pelo Govêrno ;
+
+Considerando que a excitação provocada por tais acontecimentos, cuja repercussão se prolongou por muitos dias, produziu uma intranquilidade tal que levou os estudantes a abandonar aquela cidade;
+
+; Considerando que, menos por culpa dos estudantes que das circunstâncias, não puderam realizar-se os exames que normalmente deveriam ter tido lugar na época de Julho; .
+
+Considerando que assim ficou de facto sem efeito a. época de exames de Julho, época a que os alunos da Universidade tinham direito, nos termos da legislação em vigor; .
+
+Considerando que não seria justo, pelos motivos apontados, que estes alunos fôssem prejudicados com a supressão de facto de uma época de exames;
+
+Considerando que a própria Universidade, reconhecendo muito embora que os exames efectuados fora das épocas normais são fundamente perturbadores dos serviços escolares, o que é:igualmente reconhecido pelos estudantes na sua representação a êste Ministério solieitando uma nova época de exames, é a primeira, no emtanto, a declarar que nada tem que opor no desejo dos ' estudantes pela conveniência, mais ainda, pela necessidade de liquidar num. curto prazo de tempo a situação de anormalidade em que se encontra a vida universitária;
+
+Úsando da faculdade que me confere o n.º 8.º do artigo 47.º da Constituição Política da República Portaguesa:
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte :
+
+Artigo 1.º A época de exames que, nos termos do artigo 86.º do estatuto universitário, se deveria ter realizado em Julho de 1924 fica transferida, para os alunos de todas as Faculdades da Universidade de Coimbra, para o próximo mês de Dezembre.
+
+8 1.º-:O disposto neste artigo não é aplicável aos alunos que, ao abrigo das disposições legais, pediram transferência para qualquer das outras duas Universidades é ali prestaram as respectivas provas.
+
+§ 2.º Os requerimentos para a época de exames a que: êsto artigo se refere serão entregues dentro do prazo jue fôr fixado na Secretaria Geral da Universidade.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 8 de Setembro de 1924, ManveL TerxerRA GOMES — António de Abranches Ferrão.

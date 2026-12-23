@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3790-1918-404767
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3790-1918-404767
+  content_url: https://files.diariodarepublica.pt/1s/1918/01/02100/00650065.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:05:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 05d9b5b1d0c30e3cb9b82f5ab810f2f001cf3ff18e3c4f2fb980b4b4ec45b95e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:05:10Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3790
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/02100/00650065.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/01/02100/00650065.pdf)
+
+A fim de assegurar o inteiro cumprimento das disposições do decreto n.º 3:710, de 27 de Dezembro de 1917, preceituando sôbre o abono das ajudas de custo e despesas de transporte dos professores e funcionários do
+
+Ministério de Instrução Pública que se ausentarem da sua residência oficial em missão de scrviço público:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valor como lei, o seguinte:
+
+Artigo 1.º A antecipação de pagamento da quantia autorizada a favor dos professores e funcionários do Ministério de Instrução Pública que tiverem de sair da sua residência oficial ein missão do serviço público será feita independentemente do visto do Conselho Superior da Administração Financeira do Estado, e assim que fôr fixada a importância de abono a realizar. .
+
+S único. Pela Repartição por onde correr o processo respeitante à missão de serviço público autorizada, será,
+
+CANO Ne eg ga dr PES LDO DPS Sp desde logo processada uma fôlha especial (modelo n.º 1) incluindo os abonos que houverem de ser feitos por antecipação.
+
+Art. 2.º Ultimada que seja a comissão de serviço, deverá o interessado apresentar imediatamente a fôlha de liquidação da despesa efectuada. Quando esta for inferior à quantia abonada por antecipação será desde logo expedida a guia de reposição do saldo disponível; quando fôr superior deverá a Repartição que tiver processado a primeira fólha liquidar em outra adicional o abono complementar da despesa realizada.
+
+Art. 8.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fórça de lei pertencer, q cumpram e façam cumprir é guardar tam inteiramente como nele se contêm.
+
+Paços do Govêrno da República, 26 de Janeiro de 1918. — Sidónio Pais — António Maria de Azevedo Machado Santos-- Alberto de Moura Pinto — Antônio dos Santos Viegas — António Aresta Branco — Francisco Xavier Esteves — João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Aagalhães — José Feliciano da Costa

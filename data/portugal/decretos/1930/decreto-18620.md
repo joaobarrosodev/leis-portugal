@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18620-1930-224228
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18620-1930-224228
+  content_url: https://files.diariodarepublica.pt/1s/1930/07/16300/13961396.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:34:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9d18a5dd5a908291e92af460a77dd84ae9edced3cc133dd6aa1313d7679655e9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:34:27Z'
+  checked_at: '2026-12-23T14:48:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18620
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/16300/13961396.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/16300/13961396.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do ar. tigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça -do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sobk proposta dos Ministros de todas as Repartições: hei por bem decretar, para valer como lei, 0 seguinte:
+
+Artigo 1.º São reforçadas respectivamento com as. quantias de 2008 e 8008 as verbas de 5008 e 1.000$ inscritas no capítulo 6.º, artigo 80.º «Despesas de higiene, saúde e confórto», n.º 1) «Serviços clínicos e de hospitalização para a Capitania do pôrto da Horta» e n.º 2) «Luz, aquecimento, água, etc. para a Capitania do pôrto da Horta», do orçamento do Ministério da Marinha para o ano econômico de 1929-1980.
+
+Art. 2.º Tê anulada a quantia de 1.000 na verba de 1.500$ inscrita no capítulo 6. º, artigo 7.º «Aquisições de utilização permanente», n.º 1) «Aquisição de mióveis— Máquinas, aparelhos, ete., para a Capitania do pôrto da Horta». *
+
+"Art. 3.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém,
+
+Os Ministros de todas as Repartições 0 façam imprimir, publicar e correr. Dadó nos Paços do Gorêrno da República, em 80 de Junho de 1930. — Anxtóxio Óscar DE Fragoso CarMoNA — Domingos. Augusto Alves da Costa Oliveira — António Lopes Mateus — Luis Maria Lopes da Fonseca — Antônio de Oliveira Salazar — João Namorado de Aguiar — Luis António de Magalhães Correia— Fernando Augusto Branço— João Antunes Guimardes — Qustavo Cordeiro ramos — Henrique Linhares.

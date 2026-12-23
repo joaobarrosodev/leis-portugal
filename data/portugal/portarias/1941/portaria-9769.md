@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9769-1941-416846
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9769-1941-416846
+  content_url: https://files.diariodarepublica.pt/1s/1941/04/07500/03120312.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:13:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 31d098eca88aca75e454f4060517701b28a9d5dfce08cc04ddef265cd31547f8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:13:42Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9769
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/04/07500/03120312.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/04/07500/03120312.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Economia, nos-tormos do artigo 15.º do decreto-lei n.º 28:971, de 29 de Agosto de 1938, que as emprôsas singulares ou colectivas que se dediquem à cortadoria ou preparação de pêlo para a fabricação de feltros sejam obrigatoriamente inscritas na Comissão Reorganizadora da Indústria de Chapelaria dentro do prazo do trinta dias, a contar desta data, sob pena de lhes ser retirado o direito de exercício da indústria, nos termos do artigo 16.º do mesmo decreto-lei.
+
+A taxa de inscrição, estabelecida na alínea a) do artigo 26.º do decreto citado, é assim fixada :
+
+Cortadorias mecânicas — 1.000$.
+
+Cortadorias manuais com 1Ô ou mais operários —
+
+2504.
+
+Cortadorias manuais com menos de 10 operários — Cortadorias anexas a fabrico de feltros — 50 por cento das taxas anteriores.
+
+Ministério da Economia, 1 de Abril de 1941. — Pelo Ministro da Economia, José Nascimento Ferreira Dias Júnior, Sub-Secretário de Estado do Comércio e Indústria.

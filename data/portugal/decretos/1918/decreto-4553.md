@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4553-1918-171122
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4553-1918-171122
+  content_url: https://files.diariodarepublica.pt/1s/1918/07/15200/10851085.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:16:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4c69d0d96ec0804ecf33e03319b7e69344bcd99c26e08f08e8ea7265d092b6d5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:16:55Z'
+  checked_at: '2026-12-23T14:47:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4553
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15200/10851085.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15200/10851085.pdf)
+
+Hei por bem decretar, sob proposta do Secretário de Estado da Guerra, que é considerada de utilidade pública, para efeitos de expropriação, em harmonia com o disposto na carta de lei de 11 de Setembro de 1890 e no n.º 1.º do artigo 2.º da lei de 26 de Julho de 1912, a fim de se adaptar a hospital militar da cidade de Braga, 0 prédio urbano e rústico do antigo Seminário de Santo António e S. Luís Gonzaga, tambêm conhecido por Colégio da Sopa, situado junto à Rua Camões, na freguesia de S. Vitor da cidade de Braga, sendo excluída da expropriação a parte que está na posse do municipio.
+
+Os Secretários de Estado da Justiça e Gaerra o façam publicar. Paços do Govêrno da República, 29 de Junho de 1918. -—Srpóxro Paris — Alberto Osório de Castro — Amilcar de Castro Abreu e Mota.

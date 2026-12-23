@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4473-1925-211781
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4473-1925-211781
+  content_url: https://files.diariodarepublica.pt/1s/1925/07/16600/08440844.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:33:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4b5c4ebe8627316de21751cd856d38d2e48a761b013c666e1e822ad92ab42b21
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:33:03Z'
+  checked_at: '2026-12-23T14:46:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4473
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16600/08440844.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16600/08440844.pdf)
+
+Tendo sido extintas, pela criação do Ministério da Agricultura, as Direcções dos Serviços Agrícolas das Circunscrições do Norte, Centro e Sul, mas tendo em seu lugar sido criadas posteriormente as Estações Agrárias, a quem estão cometidas as mesmas atribuições que às primeiras pertenciam, e sendo nocessário, dentro da organização actual dos serviços do fomento, constituir a Comissão Organizadora das Exposições e Concursos Agrícolas, criada pelo decreto n.º 2:661, de 2 de Outubro de 1916: manda o Govôêrno da República Portuguesa que a referida Comissão seja constituída pelo chefe da Divisão do Fomento, que será o presidente, e pelo director delegado da Estação Agrária Nacional e pelos directores das Estações Agrárias de Além Douro Litoral, Beira Litoral e Alto Alentejo. '
+
+Paços do: Govêrno da República, 28 de Julho de 1925.— O Ministro da Agricultura, António Alberto Torres Garcia.

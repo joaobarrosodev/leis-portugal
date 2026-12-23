@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36583-1947-636242
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36583-1947-636242
+  content_url: https://files.diariodarepublica.pt/1s/1947/11/26200/11211122.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:31:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0a558f4e03af65730d64f55915945956b4fdd99bdb99abd6f9578068bd3e3fe6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:31:59Z'
+  checked_at: '2026-12-23T14:48:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36583
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/11/26200/11211122.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/11/26200/11211122.pdf)
+
+Visto o disposto no artigo 15.º do decreto-lei n.º 23:801, de 27 de Abril de 1934;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É concedida isenção da taxa de salvação nacional na importação do óleo mineral denominado White Spirit sempre que o referido produto se destine ao fabrico de tintas e vernizes e a sua importação se faça nas condições do presente diploma.
+
+Art, 2.º Os industriais que pretenderem beneficiar da isenção de que trata O artigo anterior assim o requererão ao director da respectiva alfândega, que, tendo em vista as necessidades da respectiva indústria, resolverá, para cada caso, de harmonia com as disposições legais vigentes.
+
+Art. 3.º A importação com isenção da taxa de salva: ção nacional do White Spirit referido no artigo 1.º deverá satisfazer às condições seguintes:
+
+1.º O despacho só poderá fazer-se pelas sedes das Alfândegas e delegações urbanas de Lisboa e Porto ;
+
+2.º Ao White-Spirit importado ao abrigo deste decreto deverão ser adicionados, no acto da importação, 5 por cento de colofônia em pó;
+
+3.º O importador deverá declarar por escrito que se compromete a não dar ao produto outro destino que não seja o consignado no artigo 1.º, lavrando perante a alfândega termo de responsabilidade para garantia do eventual pagamento da malta em que possa incorrer, nos termos do artigo 15.º e seu § único do decreto-lei n.º 23:801, de 27 de Abril de 1934;
+
+4.º O importador deverá ainda organizar e ter em dia uma conta corrente relativa ao White-Spirit importado nestas condições, conta corrente que a alfândega fiscalizará sempre que o julgar conveniente.
+
+Art. 4.º O industrial que for condenado pelo delito previsto na parte final do artigo 15.º do decreto-lei n.º 23:801 perderá imediatamente o direito à concessão ou concessões de que for beneficiário, não podendo mais usar da isenção consignada no presente diploma.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 11 de Novembro de 1947. — ANTÓNIO Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar— João Pinto da Costa Leite.

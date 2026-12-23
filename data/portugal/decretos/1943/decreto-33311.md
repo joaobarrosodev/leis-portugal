@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33311-1943-254214
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33311-1943-254214
+  content_url: https://files.diariodarepublica.pt/1s/1943/12/27200/09350936.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:04:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 88cc2d178760f941c4544fc4f024254ade5a2670138ed80c276ea5d2f512ca54
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:04:06Z'
+  checked_at: '2026-12-23T14:48:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33311
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/12/27200/09350936.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/12/27200/09350936.pdf)
+
+Criada no concelho de Montemor-o-Velho, pela publi cação do Código Administrativo, om 31 de Dezembro de 1936, uma nova freguesia, com sede em Gatões, desmembrada da freguesia de Seixo de Gatões, representaram agora os povos interessados, no sentido de ser definida em termos exactos e precisos a linha de separação das duas freguesias, de modo a obtemperar às dificuldades e confusões resultantes da incerteza actual.
+
+Considerando que efectivamente a conveniência dos povos aconselha a que so proceda à delimitação completa entre as duas freguesias é que esta providência interessa igualmente à Fazenda Nacional, pará uma melhor e mais fácil elaboração das matrizes prediais das várias freguesias limítrofes ; :
+
+Considerando que o estudo da linha divisória foi confiado ao Instituto Geográfico e Cadastral e que estes serviços propuseram que na nova freguesia fiquem encorporados, além da povoação sede, a Quinta da Belveia, o Casal de 8. João, o Casal de Nossa Senhora, a margem da estrada de Gatões e a do Seixo até à Capela de S. Jorge, o Casal das Flórias, a Serrinha e o Vale Grande, e que com esta proposta concordaram o Govêrno Civil do distrito de Coimbra, a Junta de Provincia da Beira Litoral e a Câmara Municipal do concelho de Montemor-o-Velho;
+
+Nos termos do artigo 12.º do Código Administrativo : Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e ea promulgo o seguinte: .
+
+Artigo único. A linha divisória entre as freguesias de Gatões e Seixo de Gatões, do concelho de Montemor-o-Velho, é a seguinte: de Belveia à fonte do Vale Grande coincide com a linha de marcos actualmente existente ; 936 .
+
+desta fonte em diante continua pelo caminho que se dirige ao cruzamento dos caminhos do Casal de Jagaz e depois pelo que dêste cruzamento vai para S. Jorge, até encontrar a estrada de Montemor-o-Velho ao Seixo; dêste ponto segue em linha recta até ao marco de delimitação da freguesia de Liceia.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 14 de Dezembro de 1943.— Axtóxio Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa.

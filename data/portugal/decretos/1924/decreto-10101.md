@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10101-1924-556384
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10101-1924-556384
+  content_url: https://files.diariodarepublica.pt/1s/1924/09/21000/13331334.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:47:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2709fd79b7f7d47b1d73634ef01f2c5f601a7e59560d6e57cb8f5a24bb521fdc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:47:53Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10101
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/21000/13331334.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/21000/13331334.pdf)
+
+Tendo em consideração que o principal fim, em vista do decreto de 14 de Junho de 1901, pelo que respeita à “1334 instituição das estações agrícolas de destilação, extintas pela lei n.º 26, de 9 de Julho de 1913, foi acudir às dificuldades económicas, provindo duma crise vinícola de superabundância, e que tais estabelecimentos não se tornaram recomendáveis sob o seu aspecto essencial, o que justificou que se extinguissem ;
+
+Mas considerando também que as medidas de defesa contra uma possível crise daquela natureza são sempre para ter em conta em um país que continua revestindo o facies da monocultura vitícola em largos tratos do seu território, e que portanto são econômicamente úteis todas as providências tomadas nesta orientação ;
+
+Considerando finalmente que uma destas providências diz respeito ao aperfeiçoamento dos vinhos de consumo por um lado, e por outro ao desenvolvimento do cultivo as uvas de mesa e da produção de passa de uva;
+
+Hei por bem, ouvido o Conselho de Ministros, e sob proposta do Ministro da Agricultura, e usando da antorização concedida no n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, e ainda tendo em
+
+TPL LD rr PA ra conta a autorização concedida no artigo 269.º da supracitada lei n.º 26, decretar o seguinte:
+
+Artigo 1.º Os móveis o imóveis da extinta Estação Agrícola de Destilação de Tôrres Vedras são anexados ao Pôsto Agráriô de Dois Portos, ficando sua pertença a partir da data da publicação dêste decreto.
+
+Art. 2.º O Pôsto Agrário de Dois Portos disporá, como melhor convenha à sua administração e ao fim primordial de intensificar os seus trabalhos de oetecnia, visando 0 afinamento dos vinhos regionais e o aperfeiçoamento da cultura das uvas de mesa e fabrico de passa de uva, dos referidos móveis e imóveis, podendo proceder inclusivamente à alienação dêstes, 'nos termos do artigo 269.º da lei n.º 26, de 9 de Julho de 1913.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Os Ministros das Finanças e da Agricultura assim o tenham entendido e façam executar. Paços do Govêrno da República, 17 de Setembro de 1924. — ManvEL TEI-XEIRA Gomes — Daniel José Rodrigues — António Alberto Torres Garcia.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15089-1928-646968
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15089-1928-646968
+  content_url: https://files.diariodarepublica.pt/1s/1928/02/04800/03880388.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:42:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 657d16a4e593cf92694a1c1582b6f65f4994d0353b36f1379b06bb2c52debb51
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:42:32Z'
+  checked_at: '2026-12-23T14:48:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15089
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/04800/03880388.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/04800/03880388.pdf)
+
+Considerando que existem vários engenheiros diplomados por escolas superiores ostrangeiras que ainda não efectuaram o registo dos seus diplomas;
+
+Considerando que nos termos da legislação vigente lhes 6 vedado efectuar ôsse registo o por consegiiencia exercer a sua profissão em Portugal;
+
+Usando da faculdade que me contere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro do Comércio e Comunicações :
+
+Hei por bem decretar, para valer como lei, o seguinte: e
+
+Artigo 1.º Os engenheiros diplomados por escolas superioros de engenharia estrangeiras, incluidas na lista definitrya das escolas superiores de engenharia estrangeiras equivalentes às escolas superiores de engenharia portuguesas, Instituto Superior Técnico e Faculdade de Engenharia da Universidade do Pórto, aprovada pelo Govêrno e publicada no Diário do Govêrno de 18 de Maio de 1927, podem efectuar o registo dos diplomas, a que são obrigados pelo artiga 18.º do decreto n.º 11:988, de 20 de Julho de 1926, em qualquer época, sem prejuízo do disposto no artigo 14.º do mesmo decreto.
+
+6 único. À obrigatoriodade do registo 6 aplicável tanto aos engenheiros nacionais como aos estrangeiros domiciliados em Portugal.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com força de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nôle se contém. .
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 11 de Fevereiro de 1928.— ANTÔNIO ÓSCAR DE Fragoso Carmona — José Vicente de Freitas—Manuel Rodrigues Júnior — João José Sinel de Cordes — Abílio Augusto Valdês de Passos e Sousa — Agnelo Portela — Antônio Maria de Bettencourt Rodrigues — Alfredo Augusto de Oliveira Machado e Costa— Artur Ívens Ferraz — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa. .

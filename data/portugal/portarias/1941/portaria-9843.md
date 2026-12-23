@@ -34,7 +34,10 @@ legal_status_basis:
     detail: 2. Da província de Angola ficam revogados a [Portaria n.º 9843], de 24 de Julho de 1957, o Diploma Legislativo
       n.º 2875, de 26 de Dezembro de 1957, o [Decreto n.º 43565], de 27 de Março de 1961, o Diploma Legislativo Ministerial
       n.º 68, de 25 de Outubro de 1961, os Diplomas Legislativos n.os 3437, d
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -53,13 +56,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9843-1941-358080
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9843-1941-358080
+  content_url: https://files.diariodarepublica.pt/1s/1941/07/17100/06550655.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:29:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4bc427ea3edbedd4cf52705455835f0089d7d5f52ad31052ddb3c1c13b2a2178
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:29:12Z'
+  checked_at: '2026-12-23T14:48:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9843
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/07/17100/06550655.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/07/17100/06550655.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro dos Negócios Estrangeiros, que, a partir do mês de Julho do ano corrente, sejam pagas à Legação de Portugal em Washington os seguintes abonos mensais :
+
+Dolares 455,35 pela verba do pessoal assalariado das embaixadas e legações (capítulo 3.º, artigo 22.º, n.º 3) e 3.500$ pela verba de material e expediente das embaixadas e legações (capítulo 3.º, artigo 26.º, n.º 1), do orçamento em vigor).
+
+Ministório dos Negócios Estrangeiros, 25 de Julho de 1941. O Ministro dos Negócios Estrangeiros, António de Oliveira Salazpr.
+
+POGODOIGOGODOLGGGGOGOOGOOGOGGGOOO GG OO900 00000004

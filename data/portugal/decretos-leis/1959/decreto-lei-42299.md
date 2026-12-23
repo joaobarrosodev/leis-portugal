@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42299-1959-432619
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/42299-1959-432619
+  content_url: https://files.diariodarepublica.pt/1s/1959/06/12600/06490649.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 91a8db07810fdb7a574a970f0472664d49e24a63d5cfc67748bf6acea1cc9274
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -88,18 +91,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:07Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 42299
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/06/12600/06490649.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/06/12600/06490649.pdf)
+
+Usando da faculdade conferida pela 1.º parte do º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. O § 3.º do artigo 15.º e o § único do artigo 19.º do Decreto-Lei n.º 42 093,.de 9 de Janeiro “ de 19959, passam a ter a seguinte redacção:
+
+Art. 15.º
+
+§ 3.º Na aplicação das receitas provenientes de doações, heranças, legados ou donativos respeitar-se-á a vontade expressa pelos benfeitores, destinando-se sempre as mesmas à execução dos fins assistenciais concretamente especificados, ainda que estes não figurem. entre os objectivos gerais indi-' cados no corpo do presente artigo.
+
+Árt., 19º :
+
+§ único. Aos indivíduos estranhos aos serviços, referidos no corpo deste artigo, é reconhecido o direito ao abono de família e à inscrição nas Caixas de ' Previdência e de Abono de Família dos Empregados da Assistência, nos termos dos respectivos regulamentos, contribuindo o Fundo de 'Socorro Social com a percentagem que competir às entidades patronais.
+
+“Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 3 de Junho de -1959. — AmÉérICO Deus RoprIGUES THOMAZ — António de Oliveira Salazar — Pedro Theotónio Pereira — Júlio Carlos Alves Dias Botelho Moniz — Arnaldo. Schulz — João de Matos Antunes Varela — António Manuel - Pinto Barbosa — Afonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — Marcello Gonçalves Nunes Duarte Mathias — Eduardo de Arantes e Oliveira — Vasco Lopes Alves — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Dias Júnior — Carlos Gomes da Silva Ribeiro — Henrique Veiga de Macedo —— Henrique de Miranda Vasconcelos Martins de Carvalho.
+
+Para ser presente à Assembleia Nacional.

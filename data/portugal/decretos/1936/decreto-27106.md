@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27106-1936-322567
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27106-1936-322567
+  content_url: https://files.diariodarepublica.pt/1s/1936/10/24300/13031303.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:25:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eca9ad343a73a4b265c6fd1148fc0de71e4a932554fecf8d8a7d08d94516048e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:25:57Z'
+  checked_at: '2026-12-23T14:48:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27106
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/10/24300/13031303.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/10/24300/13031303.pdf)
+
+Com fundamento nas disposições da alínea b) do artigo 35.º do decreto n.º 18:381, de 24 de Maio de 1930, e de harmonia com o artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Educação Nacional, um crédito especial da quantia de 6.100$00, destinado a reforçar as dotações a seguir designadas do orçamento do segundo dos referidos Ministérios para. o ano económico de 1936.
+
+CAPÍTULO 4.º
+
+Direcção Geral do Ensino Secundário
+
+Instrução secundária
+
+Liceu de Maria Amália Vaz de Carvalho
+
+Despesas com o material:
+
+Artigo 615.º — Despesas de conservação e aproveitamento do material:
+
+1) De imóveis:
+
+db) Prédios rústicos. . ... 600300
+
+2) De móveis :
+
+6) Mobiliário . . ..... 1500800 . q. 100400 Pagamento de serviços: .
+
+Artigo 617.º — Despesas de higiene, saúde e confôrto:
+
+1) Luz, aquecimento, água, lavagem, ete. ... 4.000$00
+
+6.100$00 Art. 2.º É anulada a importância de 6.100$, na alínea c) do n.º 1) do artigo 831.º, capítulo 6.º, do orçamento do Ministério da Educação Nacional para o ano económico de 1936.
+
+Êste crédito foi registado na.Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 16 de Outubro de 1986 — Anróxio Oscar DE Fragoso CARMONA — Antório de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Armindo Rodrigues Monteiro — Joaquim Josê de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

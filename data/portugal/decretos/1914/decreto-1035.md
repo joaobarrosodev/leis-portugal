@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1035-1914-485938
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1035-1914-485938
+  content_url: https://files.diariodarepublica.pt/1s/1914/11/20900/11881188.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:28:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1fa7847db05a31f6eaf830f4d4b7bc707dd4567bfb07d1b2b1012ce0f3aae14a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:28:46Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1035
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/20900/11881188.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/20900/11881188.pdf)
+
+Tornando-se necessário reforçar, no orçamento da despesa do Ministério do Fomento, relativo ao presente afo econômico de 1914-1915, a verba 'destinada a rendas de propriedades, c havendo disponibilidades na dotação consignada para salários, materiais e outras despesas : hei por bem, sob proposta do Ministro do Fomento, com fun-' damento no n.º 5.º do artigo 25.º da lei de 9 de Setem-.. bro de 1908, e onvido o Conselho de Ministros, decretar que seja transferida do artigo 41.º para o artigo 40.º, capítulo 3.º, do referido orçamento, a quantia de 508; devendo no respectivo desenvolvimento, sob a rubrica «Direcções dos Serviços Pecuários», ser adicionada à verba de 3008 para pagamento da renda da casã da Direcção do Norte'e deduzida da de 19.900$ destinada a material e diversas despesas.
+
+Este decreto será, antes de publicado no Diário do Govêrno, registado na Dirécção Geral da Contabilidade Pública, em harmonia com o preccituado no mesmo.n.º 5.º do artigo 25.º da citada lei.
+
+- O Presidente do Ministério e Ministro do Interior c os Ministros das demais Repartições assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República em 24 de Outubro, e publicado em 9 de Novembro de 1914. == Manuel de Arriaga = Bernardino Ma- , chado = Eduardo Augusto de Sousa -Monteiro == António dos Santos Lucas = Antônio Júlio da Costa Pereira de Eça= Augusto Eduardo Neuparth== A. Freire de Andrade == João Maria de Almeida Lima= Alfredo Augusto Lisboa de Lima==José de Matos Sobral Cid.
+
+(Registado na Direcção Geral da Contabilidade Pública, em 6 de Novembro de 1914).

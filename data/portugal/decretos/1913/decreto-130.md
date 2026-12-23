@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/130-1913-623182
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/130-1913-623182
+  content_url: https://files.diariodarepublica.pt/1s/1913/09/21300/34643464.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:18:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8ff08470fad99a5b43ae053307ef871474a26ce86147d7a910e8cc7943cc7b90
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:18:33Z'
+  checked_at: '2026-12-23T14:47:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 130
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/09/21300/34643464.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/09/21300/34643464.pdf)
+
+Convindo dar inteira execução as disposto no n.º 7.º do artigo 27.º do decreto, com fórga de lei, de 18 de Março de 1911; ”
+
+Tendo em vista o que me representou o inspector das Bibliotecas Eruditas e Arquivos, no sentido de promover a organização e o inventário das colecções arquivadas: nos diferentes Ministérios ; .
+
+Sob proposta do Ministro de Instrução Pública: hei por bem decretar o seguinte:
+
+Artigo 1.º Ao pessoal, a cujo cargo se encoritram du venham a encontrar-se todos os arquivos que directa ou indirectamente dependam das Secretarias Gerais dos Ministérios do Interior, Justiça, Finanças, Marinha, Estrangeiros, Fomento, Colônias e Instrução Pública, é facultada a freguência-dum curso prático na sede da Inspoc-“ção das Bibliotecas Eruditas e Arquivos.
+
+§ único. Os indivíduos habilitados com êste curso terão preferência no provimento dos lugares de arquivistas dependentes dos diferentes Ministérios.
+
+— Art. 2.º Para o efeito do artigo. antecedente, o inspec-“tor das Bibliotecas Eruditas e Arquivos organizará e fixará as condições dêsse curso de especialização, que começará em Outubro próximo, devendo terminar em Junho de 1914.
+
+§ único. Os funcionários que leccionarem neste curso não tem direito a qualquer rêmuneração por êsse serviço.
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, e publicado. em 11 de Setombro de 1913.== Manuel de Arriaga == Afonso Costa = Rodrigo José Rodrigues = Álvaro de Castro= João Pereira Bastos=José de Freitas Ribeiro== António Macieira == António Maria da Silva= Artur À. de Almeida Ribeiro == Antônio Joaquim de Sousa Jinior. le:

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/455-1915-416263
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/455-1915-416263
+  content_url: https://files.diariodarepublica.pt/1s/1915/08/16600/08390839.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:13:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d6b8ef933894f2f03d91400367743dc673f1c345fd71989df58029a9ba293f41
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:13:12Z'
+  checked_at: '2026-12-23T14:49:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 455
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/08/16600/08390839.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/08/16600/08390839.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da, Marinha, que'os oficiais e praças com o curso de especialização para o serviço de, subinersíveis usem o distintivo conforme o-desenhó junto, sendo bordado a encarnado para" as praças de pré de. graduação inferior a sargentos e equiparados, e bordado a canotilho de ouro para os oficiais e para os sargentos e equiparados. A colocação dêste distintivo será, tanto para oficiais como para sargentos e praças, na fólha externa da manga direita, cinco centímetros abaixo da linha' do cotovêlo.
+
+Dada nos Paços do Governo da República, e publicada em-21 de Agosto de 1915. — O Ministro da Marinha, José de Castro. -
+
+Distintivo a que se refere a portaria fupra, .

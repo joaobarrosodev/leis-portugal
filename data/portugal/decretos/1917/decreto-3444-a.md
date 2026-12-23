@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3444-a-1917-321533
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3444-a-1917-321533
+  content_url: https://files.diariodarepublica.pt/1s/1917/10/17303/994C994C.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:24:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c48710de0dddb715614fdcf5a17f50c83e9c7d0dcbaed86b3b3317c32cc252c7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:24:20Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3444-A
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/17303/994C994C.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/10/17303/994C994C.pdf)
+
+Tendo o Ministro de Instrução Pública solicitado a cedência do prédio da Rua do Qnelhas, 6, de Lisboa, ao
+
+Instituto Superior do Comércio, da mesma cidade, para melhoria das suas instalações, mas sem prejuízo da instalação do arquivo das congregações religiosas existentes naquele prédio ;
+
+Atendendo a que é de toda a vantagem a ampliação das instalações, daquele Instituto, para o desenvolvimento dum tam importante estabelecimento de ensino ;
+
+Atendendo às propostas dos Ministros de Instrução Pública e da Justiça e parecer da Comissão Jurisdicional dos Bens das Extintas Congregações Religiosas :
+
+Hei Er bem decretar o seguinte:
+
+1.º O prédio da extinta residência dos jesuitas, da Rua do Quelhas, 6, de Lisboa, é cedido, a título precário, ao Instituto Superior do Comércio, da mesma cidade;
+
+2.º O arquivo das Congregações Religiosas existentes no edifício da Rua do Quelhas, 6, continuará ali instalado emquanto não puder ser transferido para onde fique em melhores condições ; .
+
+8.º O Instituto Superior de Comércio não poderá fazer obras que modifiquem ou alterem a estrutura do prédio cedido.
+
+Os Ministros da Justiça e de Instrução Pública assim o tenham entendido e faça executar. Paços do Govêrno da República, 8 de Outubro de 1917. -—BERNARDINO MacHaDo — Alexandre Braga — José Maria Vilhena Barbosa de Magalhães.
+
+Este suplemento é distribuído com o «Diário do Govêrno» de 43 de Outubro de 14947.
+
+VD A A DLL SDS SSIS DL DDS SDL AS rd

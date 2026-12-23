@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/lei/92-1913-625404
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/lei/92-1913-625404
+  content_url: https://files.diariodarepublica.pt/1s/1913/12/29500/47644764.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:02:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 88a5e6a927398f92183dc42f438b1532a9a2ed887549a6994bfe3e971247494c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:02:44Z'
+  checked_at: '2026-12-23T14:46:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Lei n.º 92
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/12/29500/47644764.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/12/29500/47644764.pdf)
+
+"Em nome da Nação, o Congresso da República decreta, e eu promulgo, a lei seguinte:
+
+Artigo 1.º É criada na Escola Industrial Afonso Domingues, a Rabregas, a 5.º disciplina:
+
+-a) Coreografia e história pátria;
+
+b) Geografia geral, de ensino técnico elementar, dependente do Ministério do Fomento. -
+
+Art. 2.º O lugar de professor da disciplina criada no artigo 1.º será preenchido por um dos professores da mesma 5.º disciplina, existentes no quadro do pessoal da Escola Industrial Machado de Castro, o qual transitará para a Escola Afonso Domingues juntamente com a verba que lhe está atribuída no artigo 55.º do capítulo 4.º, da tabela de distribuição de despesas de corrente ano, para o citado Ministério.
+
+Art. 3.º Fica revogada à legislação em contrário.
+
+O Ministro de Instrução Pública a faça imprimir, publicar e correr. Dada nos Paços do Govêrno da República, e publicada em 18 de Dezembro de 1913. ==Manuel de Arriaga== António Joaquim de Sousa Júnior.
+
+Repartição da Instrução Primária e Normal

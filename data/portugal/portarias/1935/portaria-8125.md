@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8125-1935-576130
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8125-1935-576130
+  content_url: https://files.diariodarepublica.pt/1s/1935/06/12600/08140814.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:48:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 86e7bf2f6f69ab343d032b9e7bb143d63df8c6aba77d71f7eb7b42842fdda588
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:48:57Z'
+  checked_at: '2026-12-23T14:48:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8125
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/12600/08140814.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/12600/08140814.pdf)
+
+Tendo a Emprêsa das Águas Medicinais de Caldelas, sociedade anónima de responsabilidade limitada, domiciliada na cidade do Pôrto e com escritório na Galeria do Paris, 20, da mesma cidade, pedido autorização para emitir 1:200 obrigações do valor nominal de 1.000$, ao juro de 6 por cento ao ano, amortizáveis dentro do vinte anos, por sorteio, ao par, ou por compra no mercado, no dia 1 de Outubro de cada ano, data do veneimento dos respectivos juros, a começar em 1 de Outubro de 1936;
+
+Cumpridos os preceitos legais exigidos no artigo 7.º do regulamento da lei de 3 de Abril de 1896, aprovado por decreto de 27 de Agosto do mesmo ano;
+
+Observado o disposto no decreto n.º 9:602, de 17 de Abril de 1924:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, que seja autorizada a Emprêsa das Aguas Medicinais de Caldelas, sociedade anónima do responsabilidade limitada, com sede no Pórto e escritório na Galeria de Paris, 20, da mesma cidade, a emitir 1:200 acções de 1.000$ cada uma, ao juro de 6 por cento ao ano, amortizáveis dentro de vinte anos, por sorteio, ao par, ou por compra no mercado, no dia 1 de Outubro de cada âno, data do vencimento dos respectivos juros, a começar em 1 de Outubro de 1936.
+
+Esta autorização é concedida ras seguintes condições: 1.º Que da emissão nenhuma responsabilidade de qualquer natureza ou espécie resultará para o Estado;
+
+2.º Que a emissão só poderá efectivar-se depois de darem entrada na Inspecção do Comércio Bancário: o documento comprovativo de tor sido efectuado o competente registo na Conservatória Comércial, como dispõe o artigo 49.º do Código Comercial, e um exemplar do Diário do Govêrno em que a sociedade tenha feito publicar o respectivo plano de amortização;
+
+3.º Fica à responsabilidade da sociedade o pagamento dos impostos que competem aos portadores destas obrigações, que serão calculados sempro em referência à importância do juro iliquido;
+
+4.º A autorização concedida é válida polo prazo de noventa dias, contados da data da publicação uo Diário do Govêrno.
+
+Ministério das Finanças, 3 de Junho de 1925. — Pelo Ministro das Finanças, João Pinto da Costa Leite, Sub-Secretário de Estado das Finanças.

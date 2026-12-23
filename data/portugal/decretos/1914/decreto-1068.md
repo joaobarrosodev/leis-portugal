@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1068-1914-485441
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1068-1914-485441
+  content_url: https://files.diariodarepublica.pt/1s/1914/11/21600/12561257.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:27:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4564d86aea4e7a50ce2cabacc8cfd6a7df1639b56188c5da346a1e5aec27e875
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:27:46Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1068
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/21600/12561257.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/21600/12561257.pdf)
+
+. Atendendo aos bons serviços prestados pela Associação do Vintêm das Escolas, do Porto, em favor da educação popular, mantendo vários cursos de aperfeiçoamento e de analfabetos, e, .convindo auxiliar esta benemérita instituição na sua patriótica missão de diminuir quanto possível o analfabetismo nesta cidade;
+
+. Atendendo tambêm a que a Liga de Instrução, de Viana do Castelo, manteve durante o ano lectivo findo, com bom aproveitamento, cursos de aperfeiçoamento e de adultos analfabetos, que é mester também auxiliar:
+
+- Hei por bem .decretar que, pela verba consignada no artigo 29.º, capitulo 3.º, da lei orçamental de 30 de Junho, e despacho ministerial de 17 de Setembro último,
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

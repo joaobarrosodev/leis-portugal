@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18989-1930-658387
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18989-1930-658387
+  content_url: https://files.diariodarepublica.pt/1s/1930/10/25400/22262226.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:02:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f211b934dc7dc19d0940ed9b8b8017be37e004427fbd019832505b99b5c505a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:02:45Z'
+  checked_at: '2026-12-23T14:48:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18989
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/10/25400/22262226.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/10/25400/22262226.pdf)
+
+| A lei n.º 1:152, de 23 de Abril de 1921, e o seu regulamento aprovado pelo decreto n.º 10:057, de 30 de - Agosto de 1924, não são suficienterhente claros quanto à forma por que devem ser organizados os orçamentos das comissões de iniciativa, donde resulta, por parte destas, a adopção de diferentes critérios para a organização dos mesmos.
+
+Tornando-se necessário modificar êste estado de cousas de modo a facilitar o exame -dos orçamentos e contas das comissões de iniciativa às entidades que as devem aprovar, estabelece-se pelo presente decreto que os orçamentos das comissões de iniciativa devem ser organizados por anos económicos.
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Mi-“ nistros de todas as Repartições: “
+
+Hei por bem decretar, para valer como lei, o seguinte : Artigo 1.º As comissões de iniciativa criadas de harmonia com a lei n.º 1:152, de 23 de Abril de 1921, e respectivo regulamento de 30 de Agosto de 1924, aprovado pelo decreto n.º 10:057, da mesma data, deverão organizar Os seus orçamentos por anos econômicos, remetendo, “até 81 de Maio de cada ano, ao Conselho Nacional de Turismo o projecto do orçamento que deverá entrar em vigor em Julho seguinte.
+
+co Art. 2.º isto decreto entra imediatamente em vigor e revoga a legislação em contrário.
+
+'Determina-se portanto a todas as autoridades a quem -o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam camprir e guardar tam inteiramente como nêle se contém.
+
+“ Os Ministros de todas as Repartições o façam impri- mir, publicar e correr. Dado nos Paços do Govêrno da
+
+República, em 25 de Outubro de 1930. — António Os-“CAR DE FRAGoso CARMONA — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — Luis Maria "Lopes da Fonseca — António de Oliveira Salazar — João Namorado de Aguiar — Luis Antônio de Magalhães Correia— Fernando Augusto Branco — João Antunes Guimarães — Eduardo Augusto Marques — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.
+
+: ci E DE mer

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3603-1917-512465
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3603-1917-512465
+  content_url: https://files.diariodarepublica.pt/1s/1917/11/20700/12041204.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:55:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 24f11131ca8fd6bf9a7356d9991ca061ab89cd371c2a6af5955b203574084d8c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:55:27Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3603
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20700/12041204.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20700/12041204.pdf)
+
+Sob. proposta do Ministro das Finanças, baseada na consulta n.º 77 do Conselho do Serviço Técnico Aduaneiro, que julgou omissos na pauta dos direitos de importação os relójios de uso pessoal destinados a ser trazidos nos pulsos: hei por bem, nos termos do n.º 6.º do artigo 1.º do decreto n.º 1 de 27 de Maio de 1911, determinar que seja modificada a redacção dos artigos 398.º e 399,º do mencionado diploma, nos termos que seguem:
+
+Artigo 398.º Relójios de algibeira e todos os mais de uso pessoal, não especificados, com caixa de ouro — um 28. '
+
+Artigo 399.º Relójios de algibeira e todos os mais não especificados, com caixa de prata ou doutra qualquer matéria — um 18.
+
+Bem assim, que sejam oportunamente inseridos na pauta geral das alfândegas dois novos artigos com os seguintes dizeres:
+
+Relójios de uso pessoal com pulseira, abraçadeira ou acessório, inseparáveis, de ouro ou platina—um 38;: não podendo o direito ser inferior ao do artigo 191 da pauta; .
+
+Relójios de uso pessoal com pulseira, abraçadeira ou acessório, inseparáveis, de prata-— um 1850, não podendo o direito ser inferior ao do artigo 1983 da pauta.
+
+Paços do Govêrno da República, 26 de Novembro de 1917. — BERNARDINO MACHADO — Artur BR. de Almeida Ribeiro.
+
+MIKISRRIO DA MATEÇIA

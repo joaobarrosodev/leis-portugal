@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4639-1918-244534
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4639-1918-244534
+  content_url: https://files.diariodarepublica.pt/1s/1918/07/15701/12891289.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:56:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 80b398df99dab82496235f53dbe6d473dde642aae60fef4c852f745ea95d4e67
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:56:28Z'
+  checked_at: '2026-12-23T14:47:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4639
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15701/12891289.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15701/12891289.pdf)
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, o cu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É extinta a Secretaria de Estado das Subsistências e Transportes.
+
+Art. 2.º Tica o Govêrno autorizado a organizar, como fôr mais conveniente, os serviços das subsistências e transportes. .
+
+Art. 3.º Todo o pessoal dêste Ministério passa provisóriamente à situação de adido e fica à disposição do Govêrno para ser chamado ao serviço quando se julgar necessário.
+
+Art. 4.º. 0 serviço que estava a cargo da Direcção Geral das Subsistências transita para a Secretaria de Estado do Interior e será dividido nos dois serviços seguintes:
+
+1.º Serviço dos abastecimentos ;
+
+2.º Serviço das exportações.
+
+Art. 5.º O serviço que estava a cargo da Direeção Geral dos Transportes Marítimos transita para a Secretaria do Estado das Colónias.
+
+Art. 6.º O serviço que estava a cargo da Direcção Geral de Transportes Terrestres transita para a Secretaria de Estado do Comércio.
+
+Art. 7.º O Govêrno designará oportunamente as pessoas que devem organizar e dirigir estes serviços.
+
+Art. 8.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto - com força de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Secretários de Estado de todas as Repartições o façam publicar. Paços do Govêrno da República, 14 de Julho de 1918. — Sipóxio Pars — João Tamagnini de Sousa Barbosa — Alberto Osório de Castro — Joaguim Mendes do Amaral — Amilcar de Castro Abreu e Mota — Joaquim do Espirito Santo Lima — Alexandre José Botelho de Vasconcelos e Sá — José Alfredo Mendes de Magalhites — Henrique Forbes de Bessa — Eduardo Fernandes de Oliveira.

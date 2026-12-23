@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12129-1926-162166
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12129-1926-162166
+  content_url: https://files.diariodarepublica.pt/1s/1926/08/18000/10311032.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:01:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d368db712a300fcec913c9019cfa2e020c611b4a3ca56a3599291e89f06ff9f2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:01:00Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12129
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/18000/10311032.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/18000/10311032.pdf)
+
+Considerando que os delegados distritais do extinto Ministério dos Abastecimentos e Transportes foram injustamente considerados pelo decreto n.º 5:787--G, de 10 de Maio de 1919, em situação incompatível com a sua categoria e as responsabilidades inerentes ao cargo que desempenhavam ;
+
+Considerando que o artigo 14.º da lei n.º 882, de 17 de Setembro de 1919, garantiu aos funcionários, que ficaram fazendo parto dos quadros especiais, as categorias e respectivos vencimentos dos lugares que desempenhavam antes da promulgação daquele decreto ;
+
+Considerando que os referidos funcionários se achavam abrangidos pelo artigo 9.º da citada lei n.º 882, fazendo parte do quadro especial do Ministério da Agricultura, o que se verifica pelo oaçamento dêste Ministério;
+
+Considerando que os vencimentos atribuídos a estes funcionários, como delegados distritais, foram legalizados pelo Conselho Superior de Finanças;
+
+Considerando, finalmente, que os delegados distritais, pelas funções que lhes eram impostas pelos decretos com fórça de lei n.º 4:637 e 4:638, de 13 de Julho de 1918, estão em pé de igualdade, em direitos e deveres, com os funcionários a quem presentemente é atribuída a categoria de chefe do secção:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º É reconhecida, nos termos do artigo 14.º da lei n.º 882, do 17 ce Setembro de 1919, desde a data das suas nomeações, a categoria de delegado distrital do Ministério dos Abastecimentos e Transportes aos actuais terceiros oficiais do quadro especial do Ministério da Agricultura que desempenhavam naquele Ministério as funções inerentes àquele cargo, ingressando, desde já, nos quadros do pessoal administrativo dos diversos Ministérios onde actualmente prestem serviço, ficando adidos com a categoria de chefe de secção, considerando-se nesta categoria desde a data dos diplomas que os nomearam delegados distritais.
+
+& único. Os encargos provenientes do presente diploma serão custeados pelas respectivas verbas de melhorias do actual ano económico até a sua inclusão nos orçamentos. . -
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertoncer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da 032:
+
+República, em 13 de Agosto de 1926. — António Óscar de Fragoso Carmona — José Ribeiro Castanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Abilio Augusto Valdês de Passos e Sousa — João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa.

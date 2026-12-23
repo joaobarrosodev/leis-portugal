@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34871-1945-522020
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34871-1945-522020
+  content_url: https://files.diariodarepublica.pt/1s/1945/08/19100/06940694.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:58:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2d0cc65162aa17440c4ad72f9bea489d8ad56a8c34d85feae03294d4051a6c96
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:58:06Z'
+  checked_at: '2026-12-23T14:48:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34871
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/08/19100/06940694.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/08/19100/06940694.pdf)
+
+As secas dos últimos anos têm determinado uma escassez das espécies cinegéticas indígenas. E, por tal motivo, as criações, designadamente das perdizes, foram êsto ano muito prejudicadas. ”
+
+Dêste modo, impõe-se restringir o período venatório, como medida protectora de uma riqueza. pública que é do ter em consideração. E ôste, também, o parecer dos organismos venatórios e representativos dos caçadores. - Dado que as circunstâncias podem modificar-se em sentido favorável, adoptam-se medidas para vigorar sômento durante o próximo período de caça.
+
+Não pareceu quo se devesso ir já sto ano para à alteração da data de início da época, e, assim, O encurtamento obtém-se inicamente pela redução do período nal.
+
+Aproveita-se a ocasião para alterar a data do encerramento da caça à lebre a cavalo e a corricão, que pela sua natureza só se pode realizar nos meses de inverno. Trata-se, afinal, de estabelecer a título permanente uma medida que vem sendo adoptada excepcionalmente em cada ano.
+
+Nestes termos, e ao abrigo do disposto no artigo 11.º do decreto-lei n.º 23:460, de 17 de Janeiro de 1934;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govôrno decreta e eu pro: mulgo o seguinte:
+
+Artigo 1.º A época geral da. caça no continente durante o período venatório de 1945-1946 principia em 15 de Setembro e termina no 1.º domingo de Janeiro seguinte, inclusive. .
+
+Art. 2.º A caça à lebre a cavalo e à corricão é permitida até ao 2.º domingo de Fevereiro, inclusive.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 25 de Agosto de 1945. AxTÓNIO ÓSCAR DE Fragoso CARMONA — António de Oliveira Salazar — Clotário Luiz Supico Ribeiro Pinto.

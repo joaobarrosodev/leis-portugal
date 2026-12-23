@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4793-1927-252427
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4793-1927-252427
+  content_url: https://files.diariodarepublica.pt/1s/1927/01/00100/00040005.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:02:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c7f377e3334faea55713922b82ab4e593e28c4da1aeffffbe451d8573a0fe623
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,122 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:02:47Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4793
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/01/00100/00040005.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/01/00100/00040005.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, aprovar a seguinte lotação para a estação à terra da Esquadrilha de Submersíveis :
+
+Oficiais
+
+(a) Oficial superior de marinha, comandante da
+
+“esquadrilha . . . ....ccc.o.s
+
+(a) Oficiais de marinha. .
+
+Oficial médico naval . ...
+
+(a) Oficial engenheiro maquinista . .
+
+- Oficial da administração naval. ..
+
+| Oficial do secretariado naval ou auxiliar torpedeiro. ...ccccccc cio.
+
+(a) Oficial auxiliar torpedeiro ou sargento ajudanto torpedeiro. . . .. cc...
+
+(a) Oficial auxiliar torpedeiro ou sargento ajudante artífice torpedeiro. . .,. ..
+
+(à) Oficial maquinista condutor ou sargento ajudante condator de máquinas." . .
+
+Guarda-marinha ou aspirante da administração naval. . . cc ccc cc. 12
+
+“Sargentos e praças
+
+- Brigada de marinheiros: -
+
+“Sargento enfermeiro . .....ccc.
+
+Sargentos artífices carpinteiros (sendo um de moldes) +... .. cc...
+
+Cabos ou marinheiros de manobra ...
+
+Marinheiros de manobra ou equiparados.
+
+Marinheiro de manobra ou equiparado (dactilógrafo). . cc cccccc cc
+
+Grumetes de manobra ., .....cs apro ww m nO Despenseiros a. o... .
+
+" Cozinheiros de 1.º classe . +... cc.
+
+Cozinheiros de 2.º classe (podendo um ser reformado) . . . 2... cu.
+
+Criados de câmara. . . cce cc...
+
+Marinheiro elarim . «wc rca.
+
+Brigada de artilheiros:
+
+Primeiros ou segundos sargentos artilheiros 4 Marinheiros artilheiros . . . .....0. 2 6
+
+Brigada de mecânicos:
+
+(a) Sargentos artífices torpedeiros . . - .
+
+(a) Sargento condutor de máquinas . . .
+
+(a) Sargentos torpedeiros . ......
+
+(a) Sargento fogueiro ou cabo fogueiro. .
+
+Sargento artífice serralheiro . . .. fd CS Jo ford fed OO DO (a) Cabo ou marinheiro telegrafista . .
+
+(a) Cabos ou marinheiros fogueiros.. . ...
+
+Cabos ou marinheiros fogueiros (chaufeurs)
+
+(a) Cabos marinheiros torpedeiros (sendo um mergulhador) . . . 2... cc cc.
+
+Marinheiros fogueiros. +. . . cc...
+
+Grumetes torpedeiros. . . cc vc... jmá
+
+Pessoal diverso
+
+(b) Operários montadores de máquinas .
+
+(b) Operários serralheiros mecânicos. .
+
+(b) Operários caldeireiros de cobre . .
+
+db) Operário torneiro . ....c<.. o... .. .. . s e . e . º . OO GO poa od quê fa fd O b) Operário fundidor . +... cc...
+
+(b) Operário de instrumentos de precisão .
+
+(c) Operário pedreiro . +... . «cc.
+
+(c) Servente de pedreiro . . . ..... 13
+
+Total +. «. «ca .. I2i Nota :
+
+(a) Pessoal especializado.
+
+Q Pessoal operário do Arsenal da Marinha.
+
+e) Pessoal operário contratado.
+
+Pagos do Govêrno da República, 3 de Janeiro de 1927. — O Ministro da Marinha, Jaime Afreixo.

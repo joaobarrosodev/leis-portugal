@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3803-1918-404921
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3803-1918-404921
+  content_url: https://files.diariodarepublica.pt/1s/1918/02/02300/00710072.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:05:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a4863c8ff45bcf2f72fb385d6f97e7699e58f2a23670e1a886c7b4dac640c6d6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:05:50Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3803
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02300/00710072.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02300/00710072.pdf)
+
+O decreto de 27 de Novembro de 1914 alterando o sistema de administração dos Hospitais Civis de Lisboa, substituíu o respectivo director por uma comissão constituída pelos directores dos diversos Hospitais Civis e am administrador adjunto, que seria o secretário dessa comissão.
+
+Motivos de ordem diversa obstaram a que essa comissão funcionasse duma maneira seguida e eficaz, e nos períodos em que a sua acção se exerceu demonstrou a experiência o errado ponto de vista de semelhante reforma, não tanto no seu objectivo técnico, como no administrativo, ao qual em absoluto faltava aquela unidade de acção e de fiscalização de todo o ponto indispensáveis em estabelecimentos da magnitude e alcance dos referidos Hospitais Civis.
+
+Cumpre portanto repor a situação administrativa dos mesmos Hospitais no seu estado anterior, que aliás tem a justificá-la uma vantajosa é diuturna prática. Assim pois:
+
+O Governo da República Portuguesa decreta, para valer como lei, q seguinte:
+
+Artigo 1.º É restabelecida uma direeção única para a gerência técnica e administrativa dos Hospitais Civis de Lisboa, nos termos e com as faculdades que ao director do Hospital de S. José o Anexos cabiam anteriormente ao decreto de 27 de Novembro de 1914.
+
+“Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto que, todas as autoridades, a quem o conhecimento e a execução do presentê decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Governo da República, 2 de Fevereiro de 1918. — Sidônio Pais — António Maria de Azevedo Machado Santos — Alberto de Moura Pinto — Antônio dos Santos Viegas — Antônio Aresta Branco — Francisco Xavier Esteves — João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior.

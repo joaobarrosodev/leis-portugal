@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15512-1955-236946
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15512-1955-236946
+  content_url: https://files.diariodarepublica.pt/1s/1955/08/18600/07610762.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:49:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a7519266f841ed3de154d1907d9cf2ce85100d82a167558300a08ac1efd417d9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,106 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:49:09Z'
+  checked_at: '2026-12-23T14:49:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15512
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/08/18600/07610762.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/08/18600/07610762.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, aumentar ao efectivo dos navios da Armada, em 15 de Agosto de 1955, na situação de armamento normal, um draga-minas oceânico, com a designação de Graciosa e a seguinte lotação :
+
+Oficiais
+
+Capitio-tenento. . .....ccccccc. 1 Primeiro-tenente cce. 1 Segundos-tenentes ce (a)2 Segundo-tenente maquinista naval. . dl 5
+
+Sargentos e praças do Corpo de Marinheiros
+
+|.º brigada
+
+Cabo artilheiro . O | Marinheiros artilheiros. . ......... 2 Grumetes artilheiros .....ccccc. te) 6 [111] DDD ——————————
+
+2.º brigada
+
+Primeiró-sargento artífice electricista «(b)1 Primeiros- sargentos artífices condutores de máquinas .
+
+Segundos-sar gentos artífices condutores de máquinas .. Cera e ea
+
+Cabo fogueiro motorista . ...
+
+Marinheiros fogueiros motoristas
+
+Grumetes fogueiros motoristas
+
+Cabo radiotelegrafista . .
+
+Marinheiros radiotelegrafistas .
+
+Grumete Tadiotelegratista
+
+Cabo radarista . .
+
+Marinheiro radarista
+
+Cabo electricista .
+
+Marinheiros electricistas .
+
+Grumetes electricistas . ..
+
+Marinheiros torpedeiros detectores
+
+Grumetes tórpedeiros detectores PRP
+
+Cabo carpinteiro . . cc cc.
+
+3." brigada
+
+Primeiro-sargento de manobra Nana”
+
+Cabo de manobra. .
+
+Marinheiros de manobra .
+
+Grumetes de manobra . o
+
+Cabo sinaleiro .
+
+Marinheiros sinaleiros .
+
+Grumete sinaleiro .
+
+Segundo-sargento enfermeiro .
+
+Segundo- despenseiro OD ja pa ps ua ps pd fá O a 7 q fa Primeiro-cozinheiro .
+
+Segundo-cozinheiro .
+
+Primeiro-eriado .
+
+Segundo-criado .
+
+Segundo-sargento eseritarário
+
+Marinheiro escriturário
+
+1/19 (a) Um dos segundos-tenentes deve ser aperfeiçoado em electrotecnia.
+
+(b) Devem ter o curso de rocegas.
+
+(c) Até 50 por cento podem ser substituídos por segundos-grumetes (ITE).
+
+Ministério da Marinha, 23 de Agosto de 1955. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.
+
+MINISTÉRIO DOS NEGÓCIOS ESTRANGEIROS

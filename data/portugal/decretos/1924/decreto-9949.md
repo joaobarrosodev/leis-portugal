@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9949-1924-547626
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9949-1924-547626
+  content_url: https://files.diariodarepublica.pt/1s/1924/07/17100/10311032.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:39:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 475a7929779f9e44fa4c0467981e154d47b54e6459ecfc7eb2b45f72e31f8274
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:39:11Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9949
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/17100/10311032.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/17100/10311032.pdf)
+
+Considerando que da execução da tabela aprovada pelo decreto n.º 6:421, de 27 de Fevereiro de 1920, elevando os emolumentos devidos pelos actos do registo civil, resultou como natural consegiiência o aumento do produto da percentagem que, nos termos do artigo 8.º do decreto n.º 4:078, de 6 de Abril, e artigo 2.º do decreto n.º 4:809, de 11 de Setembro de 1918, tem de ser distribuída pelas câmaras municipais do país, reconhecendo-se que no semestre de Julho a Dezembro de 1923 a importância cobrada e respeitante à aludida percentagem se elevou a 43.627$23;
+
+Considerando que a despesa orçada para fazer face a êsse encargo é apenas de 25.000$, havendo, portanto, já no 1.º semestre do ano económico de 1923-1924 um excesso de receita sôbre a despesa orçada de 31.127$23;
+
+Considerando que o mapa da receita cobrada no 2.º semestre do ano económico de 1923-1924 só muito depois de terminado êste período financeiro pode ser organizado, e sendo necessário facultar ao Govêrno os meios | indispensáveis para satisfazer às câmaras municipais as percentagens a que por lei têm direito em referência ao mencionado ano económico ;
+
+Considerando que, pela sua natureza, a receita de que se trata tende a um aumento constante;
+
+Considerando que a distribuição a fazer pelas câmaras municipais tem de ser limitada à importância da receita efectivamente cobrada:
+
+Hei por bem, sob proposta do Ministro da Justiça e dos Cultos, e tendo ouvido o Conselho de Ministros, e com fundamento no & único do artigo 3.º do decreto n.º 5:519, de 8 de Maio de 1919, decretar o seguinte:
+
+aberto no Ministério das Finanças, a favor do Ministéório da Justiça e dos Cultos, um crédito especial de 75.000$, destinado a reforçar a verba de 25.000$ consignada no capítulo 4.º, artigo 10.º, do orçamento da despesa do referido Ministério da Justiça e dos Cultos no ano econômico de 1923-1924 e com aplicação a percentagens a distribuir pelas câmaras municipais do país, nos termos do artigo 8.º do decreto n.º 4:078, de 6 de Abril, e artigo 2.º do decreto n.º 4:809, de 11 de Setembro de 1918, não podendo, porém, distribuir-se im-* portância superior àquela que efectivamente fôr cobrada.
+
+Igual .quantia deverá ser adicionada à verba descrita | no orçamento das receitas do mesmo ano económico, no capítulo 8.º, artigo 137.º, «Emolumentos do registo civil».
+
+Êste crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 do Dezembro de 1894, e examinado e visado ma a pelo Conselho Superior de Finanças, nos da alínea a) do n.º 2.º do artigo 10.º do decrete n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido o façam executar. Paços do Govêrno da República, 30 de Julho de 1924, — ManveL TEIXEIRA GO-MES — Alfredo Rodrigues Gaspar — Jode Cutanho de Meneses — Daniel José Rodrigues — Ernesto Maria Vieira da Kocha — Fernando Augusto Pereira da Silva — Pitorino Ilenriques Godinho — Henrique Sátiro Lopes Pires Monteiro— Álvaro António de Bulhão Pato— ântónio de Abranches Ferrão —Rodolfo Xavier da Silva-— António Alberto Torres Garcia.
+
+RICCO e DEDICADOS

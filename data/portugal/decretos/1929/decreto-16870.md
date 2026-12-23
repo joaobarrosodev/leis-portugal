@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16870-1929-296602
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16870-1929-296602
+  content_url: https://files.diariodarepublica.pt/1s/1929/05/11400/12141214.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:06:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d21e615effd3240eba04ddc1f5fe8379d07b962e6315a4de86102bf79d9a83bc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:06:04Z'
+  checked_at: '2026-12-23T14:48:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16870
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/05/11400/12141214.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/05/11400/12141214.pdf)
+
+Estabelecendo o artigo 25.º do decreto n.º 11:638, de 4 de Maio de 1926, que o professor provido numa escola não poderá concorrer a outra emquanto não prestar um ano de bom e efectivo serviço na sua escola;
+
+« Considerando que o serviço dos professores só pode ser classificado no:fim do ano lectivos
+
+Considerando que de tal: preceito resulta, na-aplicação daquela doutrina, que muitos professores providos numa escola só podem concorrer a outra muito depois de naquela completarem um ano de bom e efectivo serviço, o que não é justo nem equitativo ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Ministro da Instrução Pública:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º Os inspectores chefes das regiões escolares deverão classificar o serviço dos professores no decorrer do ano lectivo únicamente para o efeito do disposto no artigo 25.º do decreto n.º 11:638, desde que isso lhes seja requerido.
+
+.§ único. A prova da qualidade e efectividade de serviço nesse ano lectivo será feita por certidão passada pelo inspector chefe da região escolar.
+
+Art. 2.º A qualificação do serviço nos termos do artigo anterior respeita únicamente a êsses meses decorridos no ano lectivo, não influindo na qualificação final do serviço a que se refere o artigo 96.º do decreto n.º 6:137.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Governo da República, 22 de Maio de 1929. — AntTÓNIO ÔsCAR DE FRAGOSO CarMoNA — Gustavo Cordeiro Ramos.

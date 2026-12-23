@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2380-1916-620128
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2380-1916-620128
+  content_url: https://files.diariodarepublica.pt/1s/1916/05/09100/04210421.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:16:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fcb0b5fec5822a250ad24b67a33ea91fa91c8f91820bd5ad2973c638ea518701
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:16:02Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2380
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/05/09100/04210421.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/05/09100/04210421.pdf)
+
+Sob proposta do Ministro da Justica e dos Cultos, o nos termos do artigo 104.º do decreto com fôrea de lei de 1911: hei por bem decretar que à Junta de Paróquia da freguesia de Lapela, do conceiho de Monsão, distrito de Viana do Castelo, seja cedido, a título de arrendamento, o presbitério com o quintal anexo da mesma freguesia, a fim de nele se estabelecer a escola oficial de ensino primário, mediante a renda anual de 108, que será entregue à Comissão Central de execução da citada lei, por intermédio da sua delegada no referido concelho, obrigando-se também a cessionária a fazer de sua conta todas as despesas de adaptação, conservação e seguro do prédio cedido, assim como o pagamento das contribuições que nele incidam.
+
+Paços do Govêrno da República, 11 de Maiv de 1916. — Bernardino Machado — Luis de Mesquita Carvalho.

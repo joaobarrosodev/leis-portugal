@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13672-1927-687187
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13672-1927-687187
+  content_url: https://files.diariodarepublica.pt/1s/1927/05/10800/08500851.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:30:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6474126714a0d5c8a554596ed83f923ee05569a3ba18690710878b313031d54e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +85,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:30:23Z'
+  checked_at: '2026-12-23T14:47:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13672
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/10800/08500851.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/10800/08500851.pdf)
+
+Tendo-se reconhecido que o artigo 1.º do deereton.º 13:498, de 22 de Abril de 1927, não está devidamente claro e sendo necessário dar-lhe nova redacção de maneira a torná-lo mais explícito ;
+
+Usando da faculdade que me confere o n.º 2.º do. artigo 2.º do decreto n.º 12:740, de 26 de Novembro de —— mw ttos 1926, sob proposta dos Ministros de todas as Reparti-“ções: :
+
+Hei por bem decretar, para valer como lei, o se- guinte: .
+
+Artigo 1.º O artigo 1.º do decreto n.º 18:498, de 22 | de Abril de 1927, passa a ter a seguinte redacção:
+
+Artigo 1.º As condições literárias exigidas pela Escola Náutica para a admissão à matrícula no 1.º ano do curso elementar de pilotagem, ou para a admissão ao exame do 1.º ano do curso elemen-. tar dos alunos externos, são as seguintes:
+
+a) Ter aprovação no exame de passagem ao segundo ciclo do curso dos liceus, ou o curso da antiga segunda secção dos liceus, ou o curso de uma escola preparatória do comércio, ou ainda 0 curso de qualquer outro estabel:cimento de ensino oficial considerado equivalente pela Escola Náântica.
+
+b) Ter a aprovação num exame de admissão ao curso clomentar de pilotagem mediante um programa publicado no primeiro trimestre de cada ano pela Escola Náutica.
+
+Art. 2.º Fica revogada a legislação cm contrário.
+
+Determina-se portanto a todas as autoridades a quem 9 conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Gorôrno da República, em 24 de Maio de 1927. — AxTÓxIO ÔsCAR DE Fragoso Carmoxa— Adriano da Costa Macedo — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abitio Augusto Valdês de Passos e Sousa — Jaime Afreixo— António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira — Judo Belo — José Alfredo Mendes de Magalhães — Felisberto .lves Pedrosa.

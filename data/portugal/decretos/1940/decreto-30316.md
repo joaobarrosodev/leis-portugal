@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30316-1940-194820
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30316-1940-194820
+  content_url: https://files.diariodarepublica.pt/1s/1940/03/06100/03970397.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:41:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ffabb5a12273a461d3ac126c00f75bdee1563dc1027e4cecb9ad0c597b4ebb50
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:41:51Z'
+  checked_at: '2026-12-23T14:48:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30316
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/03/06100/03970397.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/03/06100/03970397.pdf)
+
+Em execução do decreto-lei n.º 27:279, de 24 de Novembro de 1936, estabeleceu-se no decreto n.º 97 :888, de 21 de Julho de 1937, que a elaboração do texto para o livro único do ensino primário elementar se fizesse por meio de concurso público entre escritores portugueses, e fixaram-se os prémios a atribuir aos originais que merecessem aprovação.
+
+Aberto o concurso, foram recebidos bastantes originais, mas nenhum se julgou digno de ser aprovado.
+
+Porque urge resolver êste problema fundamental, para melhor se assegurar a formação da mocidade escolar dentro dos princípios constitucionais, impõe-se a adopção de novas providências: a elaboração dos textos e a sua ilustração colorida são contiadas a uma comissão de técnicos, escolhidos de entre os de reconhecido mérito pedagógico, literário e artístico.
+
+Dêste modo, e até com sensível economia, fica garantida a realização, em curto prazo, de um objectivo que mais vem contribuir para o fortalecimento da unidade e da coesão nacional pela uniformidade e inteiro saneamento dos livros do ensino.
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o Ministro da Educação Nacional a nomear, ouvida a Junta Nacional da Educação, uma comissão de pedagogos e de artistas, escolhidos de entro os de reconhecido mérito, para a elaboração e ilustração dos textos do livro único destinado 40 ensino primário elementar.
+
+§ único. Aos nomeados será atribuída uma gratificação determinada por despacho ministerial, a qual, na sua: totalidade, não poderá exceder a importância global dos primeiros prémios, ém relação a cada ano das três classes, estabelecidos no artigo 5.º do decreto n.º 27:882, de 21 de Julho de 1937.
+
+Art. 2.º Os encargos previstos no artigo anterior serão satisfeitos pela dotação do orçamento do Ministério da Educação Nacional destinada ao livro único do ensino primário elementar.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 14 de Março de 1940. — Axtóxio Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — António Faria Carneiro Pacheco.

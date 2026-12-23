@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11019-1925-212051
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11019-1925-212051
+  content_url: https://files.diariodarepublica.pt/1s/1925/08/17800/09480948.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:21:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a7b1e03c97bbecf66177b08da15fae6456e2f8e2b04490ebcede875060d09999
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:21:06Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11019
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/08/17800/09480948.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/08/17800/09480948.pdf)
+
+Tendo-se reconhecido a conveniência que há em se proceder à conferição numa época afastada do período normal das aferições;
+
+Considerando que algumas câmaras municipais, e entre elas a de Lisboa, assim o solicitaram, visto não se harmonizar com as recessidades e conveniências dos serviços a época que foi estabelecida pelo artigo 3.º do decreto-de 1 de Julho de 1911; .
+
+Atendendo a que, ao abrigo do artigo 8.º do regulamento da Inspecção e Fiscalização Metrológica, de 23 de Março de 1869, deram as câmaras municipais suficiente indicação dos prazos mais convenientes para a referida conferição;
+
+Ouvida a Inspecção de Pesos e Medidas:
+
+Hei por bem, sob proposta do Ministro do Trabalho e nos termos do n.º 3.º do artigo 4.º da Constituição Política da República Portuguesa, decretar o seguinte:
+
+Artigo 1.º O periodo normal da conferição é durante o mês de Novembro, podendo prolôngar-se por mais um mês para as povoações fora das sedes dos respectivos concelhos, e para o Município de Lisboa é de três meses, que decorrem de Outubro a Dezembro.
+
+§ único. A conferição é feita apenas para as medidas de capacidade e as taxas respectivas continuam a ser metade das da aferição.
+
+art. 2.º Na conferição passar-se há a usar também um punção com a letra designada em cada ano para a aferição. ,
+
+§ único. Na aferição é empregada a letra maiúscula emquento que na conferição é empregada a letra minúscula.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro do Trabalho assim o tenha entendido e faça executar. Paços do Govêrno da República, 12 de Agesto de 1925. — ManuEL TrixeIRA GOMES — Francisco Alberto da Costa Cabral.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30848-1940-201191
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30848-1940-201191
+  content_url: https://files.diariodarepublica.pt/1s/1940/11/25600/12621262.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:46:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 696e1fedbb166ec2a9bef339ebc1e2494c1bf41c42dd1b4ae406dc500e93f4e7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:46:43Z'
+  checked_at: '2026-12-23T14:48:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30848
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/25600/12621262.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/25600/12621262.pdf)
+
+Com fundamento nas disposições do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1985, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Economia, um crédito especial da quantia de 18.000$, destinado a ocorrer a diversas despesas da, Direcção Geral dos Serviços Agricolas, devendo a mesma importância ser adicionada às dotações seguintes do capítulo 3.º do orçamento do extinto Ministério da Agricultura como segue:
+
+Artigo 30,º — Outros encargos:
+
+3) Subsídios a cofres ou organizações metropolitanas, coloniais ou estrangeiras:
+
+d) (novo) Para arranque de vinha, nos termos do decreto n.º 25:27), de
+
+18 de Abril de 1935 . ..... 6.000$00 12) (rovo) Bónus aos produtores de sementes seleccionadas. . ......ccc cc... 12.000$00
+
+18.000$00 Art. 2.º Nos mesmos capitulo e orçamento é anulada a importância de 18.000$ nas dotações seguintes:
+
+Artigo 28.º — Encargos das instalações:
+
+2) Seguros das propriedades . ........ 8.000$00 Artigo 29.º — Encargos administrativos :
+
+1) Publicidade e propaganda :
+
+a) Exposições e concursos agricolas . . 5:000$00 Artigo 30.º — Outros encargos:
+
+5) Despesas com a comparticipação do Estado na construção de silos, nitreiras e estábulos 5.000$00
+
+18.000$00 Este cródito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 4 de Novembro de 1940. — Antônio Óscar DE Fragoso CARMONA — Antônio de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Pigueiredo —- Rafuel da Silva Neses Duque.

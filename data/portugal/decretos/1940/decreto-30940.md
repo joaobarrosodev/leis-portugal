@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30940-1940-200614
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30940-1940-200614
+  content_url: https://files.diariodarepublica.pt/1s/1940/12/28300/13851386.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:45:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 71426cd39bfce3511279c83400604ade0dd162e368e6f14ee5ab6ba256511af0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:45:47Z'
+  checked_at: '2026-12-23T14:48:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30940
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/12/28300/13851386.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/12/28300/13851386.pdf)
+
+Considerando que, em virtude do concurso em hasta pública a que se procedeu, há que adjudicar a L. Dargent, Limitada, a empreitada de construção de um hangar para embarcações, destinado ao Grupo de Defesa Submarina da Costa, em Paço de Arcos, pela importância da sua proposta de 804.350$ ;
+
+Considerando que, pelas cláusulas do respectivo caderno de encargos, o prazo de execução da empreitada, de duzentos dias, vai além do corrente ano económico e que o seu final cumprimento deverá verificar-se, portanto, no ano económico de 1941; ,
+
+Com fundamento no disposto no & único do artigo 4.º do decreto-lei n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o Ministório das Obras Públicas e Comunicações, por intermédio dá Comissão de Obras da Base Naval de Lisboa, a celebrar com L. Dargent, Limitada, o contrato da empreitada de construção de um hangar para embarcações, destinado ao Grupo de Defesa Submarina da Costa, em Paço de Arcos, pela quantia de 804.350$.
+
+Art. 2.º O encargo total dêste contrato será pago da. seguinte forma: até à quantia de 100.000$ no ano económico corronto e o restante no ano económico de 1941.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govôrno da República, 6 de Dezembro de 1940. — AnTÓNIO OscaR DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14674-1927-678839
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14674-1927-678839
+  content_url: https://files.diariodarepublica.pt/1s/1927/12/26900/23032304.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:21:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4fe2157468282c737dde9a4f203db94a449f44d77328c8fa01e6fea196b92e78
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:21:45Z'
+  checked_at: '2026-12-23T14:47:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14674
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/26900/23032304.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/26900/23032304.pdf)
+
+Atendendo à necessidade inadiável de prover de momento à falta de marinheiros fogueiros que actuulmento existe para o serviço da armada e que pela legislação em vigor não é possível remediar ;
+
+Usando da faenldade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro da Marinha:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º São suspensas desde já, provisvóriamente, todas as disposições do regulamento geral orgânico das brigadas da armada relativas ao curso do 1.º grau de especialização de fogueiros.
+
+Art. 2.º A instrução dos grumetes fogueiros para a promoção a marinheiros fogueiros é ministrada prâticamente a bordo pelo pessoal da respectiva especialidade, segundo o programa aprovado pela nortaria n.º d:410, de 26 de Maio de 1925.
+
+Art. 3.º São submetidos ao respectivo exame prático, na segunda quinzena de Janeiro e Julho de cada ano, todos os grumetes fogueiros que os comandantes dos navios, unidades o serviços onde êles se encontrem julguom habilitados, nos termos do referido programa, desde quo contem trinta dias de navegação em navios de motor próprio e não estejam na 3.º classe de comportamente à data do exame.
+
+Art. 4.º Os cxames dos grumetes fogueiros que se encontrem no continente serão feitos navegando em navio com motor próprio, que para tal fim sorá pôsto à disposição do comando da brigada de mecânicos, e perante um júri composto de três oficiais da mesma brigada, nomeados pelo conselho escolar.
+
+Os exames dos grumetes fogueiros que se acharem “fora do continente serão feitos navegando em navio com motor próprio e perante um júri constituído por três oficiais, um dos quais, pelo menos, será da classe dos engenheiros maquinistas navais.
+
+“Art. 5.º Do resultado dêssos «exames lavrar-se hão actas que, por cópia, serão enviadas ao comando da bri-'gada de mecânicos, sendo os examinandos classificados em números inteiros representativos de valores, pola escala de: O a 4, mau; 5 a 9, medíocre; 10 a lá, suficiente; 15 a 19, bom; e 20, muito bom, considerando-se aprovados apenas aqueles que obtenham classificação superior a 10 valores.
+
+Art. 6.º A promoção dos grumetes fogueiros a marinheiros fogueiras será feita pelo comando da brigada de mecânicos, nas épocas legais, quando haja vagas no respectivo quadro e segundo a escala formulada pelo conselho escolar, tendo por base a classificação obtida no exame e em atenção o comportamento e demais ha- bilitações, com preforência para os grumetes provenientes dos primeiros alunos e para os que saibam ler, escrerer e contar, circunstância esta que terá de ser verificada pelos respectivos júris e mencionada na acta.
+
+Art. 7.º É novamente posta em vigor a doutrina do decreto n.º 11:060, de 11 de Novembro de 1925, que foi mandada cessar pelo decreto n.º 12:127, de Agosto de 1926, mas tam sómente para a readmissão de marinheiros fogueiros que satisfaçam às condições estabelecidas no mesmo decreto.
+
+Art. 8.º Fica revogada a legislação em contrário.
+
+O Ministro da Marinha assim o tenha entendido e faça executar. Paços do Govêrne da República, 6 de Dezembro de 1927. — AnTÓNIO OSCAR DE FRAGOSO CARMONA— ÀÁgnelo Portela.
+
+ADE CLOCK ER DEN TAI, DEDE CTA Tia TA

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4931-1927-688594
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4931-1927-688594
+  content_url: https://files.diariodarepublica.pt/1s/1927/07/14300/12911291.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:31:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0135dec4f8c1b8f319f31759cc9a55aa27210e7508ab0ab92275d17fdcb26763
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:31:40Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4931
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/14300/12911291.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/14300/12911291.pdf)
+
+Manda o Govêrno da República Portaguesa, pelo Ministro do Comércio e Comunicações, que, ao abrigo do disposto no n.º 4.º do artigo 31.º da organização dos serviços postais, telegráficos, telefónicos e da fiscalizasão das indústrias eléctricas, em vigor, seja aberta ao serviço público a cabine telefônica de Tábua, e que às suas conversações telofónicas, por períodos indivisíveis “de três minutos, sejam aplicadas as taxas seguintes:
+
+Entre Tábua e, ou vice-versa:
+
+Poiares . . cc. cccc cc... 2800 Coimbra, Buarcos, Curia, Condeixa, Figueira da Foz, Góis, Lousã, Luso e Quiaios . . 2550
+
+Entre Tábua e outras rôdes ou cabines telefónicas, as mesmas taxas indicadas para Coimbra.
+
+Paços do Govêrno da República, 8 de Julho de 1927. — O Ministro do Comércio e Comunicações, Júlio César de Carvalho Teixeira.
+
+(Para o engenheiro administrador geral dos correios e telógrafos).

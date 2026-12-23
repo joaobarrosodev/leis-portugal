@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28200-1937-343664
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28200-1937-343664
+  content_url: https://files.diariodarepublica.pt/1s/1937/11/27101/12741275.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:46:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9ffbb6482b9e24571aeb07f3b8e3b55efd4929890ab761d161f269384b0e195e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:46:34Z'
+  checked_at: '2026-12-23T14:48:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28200
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/11/27101/12741275.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/11/27101/12741275.pdf)
+
+Estando concluídos os trabalhos de apuramento dos saldos das contas inter-coloniais relativos a 30 de Junho de 1933, a que se refere o artigo 2.º do decreto-lei n.º 22:950, de 4 de Agosto do mesmo ano, e sendo necessário dar seguimento a êsses trabalhos e providenciar quanto a idêntico apuramento relativo ao período de 1 de Julho de 1933 a 31 de Dezembro de 1937 e quanto às contas inter-coloniais a partir de 1 de Janeiro de 1938;
+
+Reconhecendo-se que é absolutamente necessário fixar as normas que de futuro devem regular a liquidação e o efectivo pagamento das dívidas inter-coloniais de proveniência idêntica à daquelas que motivaram as providências tomadas pelo referido decreto-lei n.º 22:950;
+
+Em harmonia com o parecer da 2.º Conferência dos Governadores Coloniais;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+Usando da faculdade conferida pelo n.º 4.º do 8 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º Para o efeito do disposto no artigo 3.º do decreto-lei n.º 22:950, de 4 de Agosto de 1933, a Direcção Geral de Fazenda das Colónias, pela sua 2.º Repartição, fará comunicação a cada colónia, dentro de trinta dias após a publicação dêste decreto, dos saldos das contas inter-coloniais anteriores a 30 de Junho do mesmo ano apurados em execução do disposto no artigo 2.º do mesmo decreto.
+
+8 1.º Os referidos saldos serão justificados com todos os elementos que se tenham por necessários para cada colónia avaliar a forma por que foram determinados.
+
+8 2.º Os documentos a que êste artigo se refere poderão compreender originais, e neste caso deverão êles seguir numerados e rubricados pelo chefe da referida 2.2 Repartição e acompanharão obrigatoriamente as reclamações a que se refere o artigo 2.º
+
+Art. 2.º Quando qualquer das colónias tiver de reclamar do apuramento a que se refere o artigo 1.º, deverá fazê-lo, comprovada e justificadamente, no prazo de noventa dias, contados da data em que tiver recebido a comunicação e os elementos mencionados no mesmo artigo.
+
+§ único. A falta de reclamações dentro do prazo fixado no presente artigo equivale à aceitação definitiva dos saldos a que se refere o artigo 1.º
+
+Art. 3.º Logo que sejam fixados definitivamente os saldos a que se refere o artigo 1.º, proceder-se-á ao apuramento dos saldos das contas inter-coloniais posteriores a 1 de Julho de 1933 até 31 de Dezembro de 1937.
+
+Art. 4.º O apuramento dos saldos das contas inter-
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

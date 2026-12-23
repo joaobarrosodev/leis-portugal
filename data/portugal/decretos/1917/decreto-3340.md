@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3340-1917-498166
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3340-1917-498166
+  content_url: https://files.diariodarepublica.pt/1s/1917/09/15200/07810781.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:40:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7bcece0aafe04bf7b924e6865e76dd9679e4b5aca358def25924461ad5f0ba22
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:40:32Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3340
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/15200/07810781.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/15200/07810781.pdf)
+
+Considerando que na lei n.º 84, de 25 de Julho de 1913, que determinou a organização na província de Angola de uma missão médica destinada a combater a hipnoso, e hem assim nos decretos de 1913 que criaram idônticas missdus na Ilha do Principe e regularam os respectivos trabalhos, não ficou consignado o princípio estabelecido pelo decreto n.º 2:514$, de 31 de Julho do ano findo, actualmente em vigor na província de Angola, o qual concede o direito à contagem do tempo de serviço aos funcionários fazendo parto das respectivas missões, como sendo prestado em campanha, e: .
+
+Atendendo.a que os trabalhos e os serviços prestados são essencialmente os mesmos, quer na província de Angola, quer na Ilha do Principe, e que por princípio de equidade 6 justo que uma tal regalia lhes seja igualmente aplicada;
+
+Ouvido o Conselho de Ministros, e usando da faculdade concedida ao Govêvno pelo artigo 87.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar o seguinte:
+
+Artigo 1.º O tempo de serviço prestado no' combate contra a propagação da doença do sono, tanto na província do Angola como na Ilha do Principe, pelos funcionários que serviram ao abrigo da lei n.º 84, de 25 de Julho de 1913, e decretos de 1911 e 7 de Junho de 1915, será considerado de campanha para efeito da contagem do tempo de serviço. . na
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 6 de Setembro de 1917. — BekxarDINO MACHADO — Ernesto Jardim de Vilhena. "

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40132-1955-541014
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40132-1955-541014
+  content_url: https://files.diariodarepublica.pt/1s/1955/04/08500/03320332.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:31:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3bdb757b498c150e8f257558b8daa8de888787cc3e4010e73968ac1c05414e02
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:31:28Z'
+  checked_at: '2026-12-23T14:47:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40132
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/04/08500/03320332.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/04/08500/03320332.pdf)
+
+Por despacho de 10 do Novembro de 1954 o Conselho de Ministros autorizou a execução, com dispensa de concurso público e de contrato escrito, dos trabalhos de dragagem de aprofundamento do canal da barra do porto de Setúbal, bem como o pagamento respectivo, ató à importância de 3:250.00075.
+
+Considerando que o prazo fixado para o pagamento destes trabalhos abrange vários anos económicos, e em presença do disposto no § único do artigo 4.º do Decreto-Lei n.º 27 563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte :
+
+Artigo 1.º É autorizado o Ministério das Comunicações, por intermédio da Junta Autónoma do Porto de Setúbal, a fazer executar pela Direcção-Geral dos Serviços Hidráulicos, do Ministério das Obras Públicas, os trabalhos de dragagem de aprofundamento do canal da barra do porto de Setúbal, até à importância de 3:250.000$ e num volume avaliado em cerca de 500 000 m? de dragados, pelo preço de 6850 por metro cúbico medido em porão.
+
+Art. 2.º Seja qual for o valor dos trabalhos, não poderá a Junta Autónoma do Porto de Setúbal despender com.os respectivos pagamentos, no ano de 1955, mais de 2:000.000$, dos quais 400.000$ poderão ser destinados à aquisição do carvão necessário à execução das dragagens. :
+
+Os restantes 1:250.000$, ou o que se apurar como saldo, serão despendidos em 1956.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 19 de Abril de 1955.— Fraxcersco HrGINO CRAVEIRO LOPES — António de Oliveira Salazar — Artur Águed de Oliveira — Eduardo de Arantes e Oliveira — Munuel Gomes de Araújo.

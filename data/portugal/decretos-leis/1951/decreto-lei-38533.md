@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (5 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38533-1951-593366
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38533-1951-593366
+  content_url: https://files.diariodarepublica.pt/1s/1951/11/24600/10281032.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:43:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c2e7595e00ea774692fd019ce1d0f19dcbae71579ad2224112cec23a7f019eff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -94,18 +97,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:43:49Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38533
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/11/24600/10281032.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/11/24600/10281032.pdf)
+
+Determinou a Lei n.º 2:045, de 23 de Dezembro de 1950, no seu artigo 12º, a efectivação pelo Governo dos estudos necessários à adopção nos serviços públicos de métodos que permitam obter melhor rendimento com o menor dispêndio.
+
+Fixadas há cerca de três anos pelo Decreto-Lei n.º 36:976, de 20 de Julho de 1948, as actuais dotações do pessoal dos quadros da Administração-Geral do Porto de Lisboa oferecem em determinados casos, mediante adequada reforma da organização dos serviços, possibilidade de redução, diminuindo-se assim as despesas certas orçamentais daquele organismo público.
+
+Com este objectivo, o presente diploma extingue nuns casos e reduz noutros determinados serviços, integrando as respectivas funções noutros serviços de natureza afim.
+
+Aproveita-se também o ensejo para rever determinadas disposições do citado Decreto-Lei n.º 36:976, que a experiência demonstrou carecerem de alteração.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A Administração-Geral do Porto de Lisboa abrange os seguintes serviços:
+
+I — Serviços de administração:
+
+a) 1.º Repartição — Secretaria-Geral. (S.-G.):
+
+º 1.º Secção — Expediente geral.

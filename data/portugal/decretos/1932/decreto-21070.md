@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21070-1932-524188
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21070-1932-524188
+  content_url: https://files.diariodarepublica.pt/1s/1932/04/08300/05830583.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:03:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c958774ddf8d281d52f83f1643f27cfadc0da3c1e5d170de7588365d8e764478
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:03:49Z'
+  checked_at: '2026-12-23T14:46:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21070
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/04/08300/05830583.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/04/08300/05830583.pdf)
+
+Atendondo à grande freqiiência de alunos na secção de ciências pedagógicas das Faculdades do Letras ;
+
+Tendo-se reconhecido que, sem prejuízo do ensino, se pode reduzir o número de professores catedráticos do 4,º grupo (ciôncias históricas) das mesmas Faculdades ;
+
+Não subsistindo razões para manter em vigor a doutrina do artigo 54.º do decreto com fôrça de lei n.º 18:003, de 25 de Fevereiro de 1930, e sendo conveniente regular a prestação de provas de doutoramento dos indivíduos a que se refere o artigo 56.º do mesmo decreto ;
+
+Usando da facnldade que me confere o n.º 2.º do artixzo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:: À
+
+Artigo 1.º E cxtinto um lugar de professor catedrático do 4.º grupo (ciências históricas) das Faculdades de Letras. : |
+
+Art. 2.º 1 criado um lugar de professor auxiliar do 7.º grupo (ciências pedagógicas) das mesmas Faculdados.
+
+Art. 3.º O lugar de professor auxiliar de que trata o artigo anterior será provido, nos termos do disposto no artigo 81.º e seguintes do regulamento da Faculdade de Letras da Universidade de Lisboa, aprovado por decreto n.º 20:860, de 4 de Fevereiro do ano corrente, por concurso de provas públicas, a que poderão concorrer os professores auxiliares das Faculdades universitárias, professores efoctivos dos licous e doutores por qualquer das referidas Faculdades universitárias.
+
+Art. 4.º As provas de doutoramento dos professores auxiliares a que soe refere o artigo 56.º do decreto n.º 18:003, de 25 de Fevereiro de 1930, serão prestadas segundo a legislação em vigor à data da publicação do mesmo decreto.
+
+Art. 5.º Fica revogada a legislação em contrário e em especial o artigo 54.º do decreto n.º 18:003, de 25 de Fevereiro de 1930, bem como o disposto no & 1.º do artigo 5.º do decreto n.º 18:973, de 28 de Outubro de 1980, rectificado e novamente publicado no Diário do Govêrno n.º 273, 1.º sério, de 22 de Novembro do mesmo ano.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução de presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da -República, em 19 de Março de 1932.— ANTÓNIO USCAR DE Fragoso CARMONA Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa-— José de Almetda Eusébio — António de Oliveira Salazar — António Lopes Mateus — Luiz António de Magalhãis Correta—- João Antunes Guimarãis — Armindo Rodrigues Monteiro — Gus-: tavo Cordeiro Ramos — Henrique Linhares de Lima.

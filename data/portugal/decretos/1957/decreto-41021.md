@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41021-1957-652914
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41021-1957-652914
+  content_url: https://files.diariodarepublica.pt/1s/1957/02/04600/01950196.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:54:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f42958b0b981993d69a29365160d6ef8e336820bec27119512d7b1ebeec599a7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:54:01Z'
+  checked_at: '2026-12-23T14:49:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41021
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/02/04600/01950196.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/02/04600/01950196.pdf)
+
+Para participação no financiamento do objectivo «Aproveitamento de recursos e povoamento — 2.º fase do aproveitamento hidroeléctrico do rio Revuê», constante do Plano de Fomento, o Conselho Económico, ao abrigo da competência que lhe confere a Lei n.º 2077, de 27 de Maio de 1955, autorizou a província de Mocambique a subscrever as quantias de 3:000.000$ de acções e de 16:875.000$ de obrigações da Sociedade Hidroeléctrica do Revuê.
+
+Torna-se, por isso, indispensável disposição legal que permita essa participação no financiamento estabelecido.
+
+Nestes termos, e tendo em vista o & 1.º do artigo 150.º da Constituição, por motivo de urgência fundada na circunstância de se vencer ainda este mês a primeira prestação da emissão autorizada pelo Ministro das Finanças em 18 de Janeiro findo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º do mesmo diploma, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º Fica o governador-geral de Moçambique autorizado a subscrever as importâncias de 3:000.000$ de acções e de 16:875.000$ de obrigações da Sociedade Hidroeléctrica do Revuê.
+
+Art. 2.º Para fazer face ao encargo criado pelo artigo anterior é autorizada a abertura dum crédito especial de 19:875.000$, tomando como contrapartida os saldos das contas de exercícios findos.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 27 de Fevereiro de 1957. — Francisco Hraixo CRavEIRO LorEs — António de Oliveira Salazar — Raul Jorge Rodrigues Ventura,
+
+Para ser publicado no Boletim Oficial de Moçambique.— É. Ventura.

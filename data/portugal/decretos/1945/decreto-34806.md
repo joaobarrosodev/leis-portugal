@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34806-1945-521388
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34806-1945-521388
+  content_url: https://files.diariodarepublica.pt/1s/1945/08/17200/06450645.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:57:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9ed278f17656a9db04b80a94481afc955cd5348a49ea7b3f78e96c6574cee2a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:57:05Z'
+  checked_at: '2026-12-23T14:48:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34806
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/08/17200/06450645.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/08/17200/06450645.pdf)
+
+Considerando que a tabela a que se refere o artigo 1.º do decreto n.º 34:372, de 9 de Janeiro de 1945, carece de alteração na parte respeitante às praças da armada;
+
+Usando da faculdado conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte :
+
+Artigo 1.º A tabela a que se refere o artigo 1.º do decreto n.º 34:372, de 9 de Janeiro de 1945, anexa ao mesmo decreto, é substituída pela seguinte:
+
+Importâncias a abonar por cada dia
+
+. de ajudas do custo
+
+1.º grupo 2.º grupo 3.º grupo Oficiais generais e comodoros 80500 70800 60800 Oficiais superiores. . +... 60800 55309 50800 Oficiais subalternos e guardas-
+
+-marinhas. +... .. cc. 45800 42350 40800 Cadetes e sargentos ajudantes 40800 4ORUO 35800 Primeiros e seguhdos sargentos .| 35800 -| 35500 30gU0 Praças do grupo A e praças da | taifa . cc... “o | 25800 | 25800 25400 Art. 2.º A importância da ajuda de custo para as praças do grupo B é estabelecida anualmente no orçamento, sendo fixada no presente ano em 154.
+
+Publique-se e compra-se como nêle se contém.
+
+Paços do Gtovêrno. da República, 2 de Agosto de 1945. — AxróxiIO ÓSCAR DE Fragoso CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Américo Deus Rodrigues Tomaz.
+
+e nd
+
+Superintendência dos Serviços da Armada

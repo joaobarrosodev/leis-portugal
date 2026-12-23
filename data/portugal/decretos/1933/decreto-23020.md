@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23020-1933-330411
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23020-1933-330411
+  content_url: https://files.diariodarepublica.pt/1s/1933/09/20200/16071609.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:33:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 791583dcd5430aa2d810c95b3546d30ee5f044b8f3560f09a3cd5cb09d201c05
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:33:54Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23020
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/09/20200/16071609.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/09/20200/16071609.pdf)
+
+Tendo-so reconhecido a vantagem de modificar os impressos a fornecer aos concessionários de carreiras de * serviço público, para satisfação das disposições contidas no docreto n.º 22:718, de 22 de Junho de 1933;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 108.º da Constituição, o Govêrno decreta é eu promulgo o seguinte:
+
+Artigo 1.º Os modelos de impressos dos mapas a enviar às repartições do finanças, dos títulos de concessão e de licenças de carreiras de serviço público, são os que vão anexos ao presente decreto sob as rubricas A, . Bec.
+
+.8 único. Os modelos de licenças de carreira de serviço público mencionados neste artigo substituem os certificados a que se refere o artigo 30.º do decreto " n.º 22:718, de 22 de Junho do corrente ano.
+
+Art. 2.º É anulado o modelo de impressos do título do concessão de carreiras anexo ao decreto n.º 22:718 de 22 de Junho de 1933, o qual é substituído pelos que vão indicados no presente decreto. no
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 6 de Setembro de 1933. — Axtóxio Óscar DE FRAGOSO CARMONA — An. tônio de Oliveira Salazar — Duarte Pacheco.
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

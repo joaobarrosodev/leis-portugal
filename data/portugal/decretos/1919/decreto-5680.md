@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5680-1919-271633
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5680-1919-271633
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09809/10771078.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:36:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 986793ba8c4ec8c03737cf054a8a7f709979f6e01c06fd6244395ca288ea6092
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:36:12Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5680
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10771078.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10771078.pdf)
+
+"Tendo o regulamento das Escolas Normais Primárias, saido de 10 de Fevereiro de 1916, autorizado os professores primários efectivos a freghentarem como alunos as mesmas escolas sem perda da colocação que tiverem e do .
+
+respectivo vencimento ;
+
+Considerando que assim quis a loi dar acessibilidade de freguência nos estabelecimentos superiores do ensino primário a quem se presuma melhormente habilitado ;
+
+Considerando que-o mesmo ospírito e orientação devem subsistir em faco das Escolas Normais Superioros; é .
+
+* Atendendo a que nenhuma razão existo para isentar das regalias conforidas aos professores que frequentam as Escolas Normais Primárias os professores quo froquentam ou venham a freghentar as Escolas Normais
+
+Superiores: .
+
+m nome da Nação, o Govêrno da República Portaguesa decreta, e eu promulgo, para valer como loi, o seguinte: -
+
+Artigo 1.º Tornam-se extensivas aos professores primários efectivos, matriculados ou que venham a matricular-se nas Escolas Normais Superiores, em cursos Cxclusivamente respeitantes ao ensino primário, as disposições do artigo 35.º do rogulamento das Escolas Normais Primárias, de 10 de Fevereiro de 1916. .
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto quo todas as autoridades, a quem o conhecimento e a execução do presente decreto com fórça de lei pertencer, o cumpram e façam cumprir é guardar tam inteiramente como nele so contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 10 de Maio de 1919. — JoÃo no Canto E CastRO SILVA ANTUNES — Domingos Leite Pereira — Antônio Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baptista — Vitor José de Deus de Macedo Pinto — Xavier da Silva Júnior — Júlio do Patrocinio Martins — João Lopes Soares — Leonardo José Coimbra — Jorge de Vasconcelos Nunes — Luis de Brito Guimarães.

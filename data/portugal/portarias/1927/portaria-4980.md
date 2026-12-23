@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4980-1927-690449
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4980-1927-690449
+  content_url: https://files.diariodarepublica.pt/1s/1927/08/17000/15921592.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:33:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 66498343e71eb5d180298e2474f49dda4b0d82f846bf5de1f513787fb41b006a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:33:32Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4980
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/17000/15921592.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/17000/15921592.pdf)
+
+A corporação encarregada do culto católico na fregue- sia de S. Miguel de Lobrigos, concelho de Santa Marta de Penaguião, pediu a entrega de vários bens destinados ao culto, nos termos dos artigos 10.º e 11.º do decreto n.º 11:887.
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que à referida corporação sejam cedidos em uso e administração, nos termos, para os fins e ofeitos dos artigos 10.º e 11.º do decreto n.º 11:887, os bens seguintes :
+
+A igreja paroquial da freguesia de S. Miguel de Lobrigos, suas dependências, paramentos, alfaias e demais objectos mobiliários destinados ao culto e que se encontram oficialmente arrolados; as capelas da Senhora da Guia e de Santa Marta.
+
+Estes bens devem ser entregues pela junta de freguesia, com a assistência do administrador do concelho, observando-se rigorosamente o disposto na portaria n.º 1:244, de 4 de Março de 1918, devendo a cessionária tomar o encargo das despesas de conservação, reparação e seguro dos bens cedidos.
+
+Esta cedência caducará desde que se dêem quaisquer das hipóteses previstas no § 2.º do axtigo 11.º e artigo 183.º do decreto n.º 11:887.
+
+Paços do Govêrno da República, 3 de Agosto de 1927. — O Ministro da Justiça e dos Cultos, Manuel Rodrigues Júnior.

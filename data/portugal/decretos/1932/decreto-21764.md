@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21764-1932-599158
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21764-1932-599158
+  content_url: https://files.diariodarepublica.pt/1s/1932/10/24900/20682069.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:54:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e43e2b2fec7db046522bca8bf6bfba384f9a6949d4697d67449a8b6eb8e32970
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,68 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:54:59Z'
+  checked_at: '2026-12-23T14:48:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21764
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/24900/20682069.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/24900/20682069.pdf)
+
+Tendo -a experiência demonstrado a necessidade de alterar as disposições do decreto n.º 19:936, de 24 de Junho de 1931; '
+
+Usando da faculdade que me confere o-n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º O decreto n.º 19:936, de 24 de Junho de 1931, passa a ter a seguinte redacção:
+
+Artigo 1.º. +... 0... ul. a. o ,s Arm. 2 clic ea Art. 3.º Quando não haja praças habilitadas para aqueles cargos com as graduações exigidas, deverão aquelas que apresentarem documentos cor:provativos das aptidões especiais exigidas, e que sejam nomeadas para aqueles lugares, ser gradua-
+
+DE OUTUBRO DE 1932 das nos postos de primeiro sargento e segundo sargento, desde que satisfaçam às seguintes condições:
+
+a) Para preparador (primeiro sargento graduado):
+
+1.º Ser segundo sargento enfermeiro;
+
+2.º Ter o curso prático de habilitação para primeiro sargento.
+
+b) Para ajudante de preparador (segundo sargento graduado):
+
+1.º Ser primeiro cabo enfermeiro;
+
+2.º Satisfazer às condições de admissão à concurso para o pôsto imediato.
+
+c) Às praças graduadas, nos termos do presente artigo, podem ser promovidas aos postos em que forem graduadas desde que satisfaçam às condições exigidas no respectivo regulamento, sendo lhes concedidas as seguintes dispensas para admissão a concurso:
+
+1.2 Para segundo sargento:
+
+À condição 5.º do artigo 128.º do regulamento para a promoção aos postos inferiores do exército, modificada pelo § 3.º do mesmo artigo, e condições 9.º e 10.º do referido artigo.
+
+2.º Para primeiro sargento:
+
+A condição 5.º do artigo 200.º do regulamento para a promoção aos postos inferiores do oxército, modificada pelo & 3.º do mesmo artigo, e condições 9.º e 10.º do referido artigo.
+
+§ único. Às graduações serão feitas sob proposta dos directores dos respectivos hospitais, baseada nas informações o parecer do chefe dos serviços laboratoriais respectivos.
+
+Art. 4.º As praças graduadas, nos termos do artigo 8.º, têm direito aos mesmos vencimentos o gratificações dos seus camaradas de igual pôsto efectivo, tanto em serviço activo como na reforma, mas voltam ao pôsto que tinham antes de serem graduadas se deixarem o serviço próprio de preparador ou ajudante de preparador por qualquer. razão que não seja passagem à situação de reforma.
+
+Art. 5.º (transitório). Aos primeiros cabos que em 24 de Junho de 1931 já desempenhavam serviços de laboratório e a quem falte alguma das condições para a promoção ao pôsto imediato poderá essa condição ser dispensada desde que tenham mais de quinze anos de serviço militar, com bom comportamento, e mais de dez de boa prática nos ' mesmos serviços laboratoriais, confirmada pelos respectivos chefes.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 24 de Outubro de 1932. — AnTóNIO ÓsCAK DE Fragoso CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Dantel Rodrigues de Sousa-— Anibal de Mesquita Guimaráis — César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.
+
+Por ter saido com inexactidões, novamente so publica o seguinto:

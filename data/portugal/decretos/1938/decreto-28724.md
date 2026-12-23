@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28724-1938-366810
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28724-1938-366810
+  content_url: https://files.diariodarepublica.pt/1s/1938/05/12400/09270928.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:31:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 32ec49a6b50186b501a780339208cb24d294dc30f1f27b6a8c3db49669efcff1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -88,18 +91,46 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:31:59Z'
+  checked_at: '2026-12-23T14:47:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28724
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/12400/09270928.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/12400/09270928.pdf)
+
+O primeiro ano e meio de funcionamento da Junta Nacional dos Resinosos aconselha que se modifiquem algumas das disposições do diploma que a instituín. Aproveitam-se assim os ensinamentos colhidos da experiência realizada, quer com aquela Junta Nacional quer com os restantes organismos de coordenação económica.
+
+Por outro lado, parece conveniente colocar o problema das receitas da Junta Nacional dos Resinosos e dos organismos corporativos das actividades dela dependentes em termos de se conseguir uma solução que, de uma forma prática, assegure possibilidades de vida àqueles organismos sem acréscimo de encargos para as emprêsas que se dedicam à produção e comércio de resinosos.
+
+Nestes termos:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Fica revogado o disposto no artigo 10.º do decreto n.º 237:001, de 12 de Setembro de 1936.
+
+Art. 2.º Os artigos 25.º e 28.º do decreto n.º 27:01, de 123 de Setembro de 1936, passam a ter a seguinte redacção:
+
+Artigo 25.º O não cumprimento das obrigações impostas por êste decreto, regulamentos e instruções dará lugar à aplicação das penalidades previstas no artigo 10.º do decreto-lei n.º 26:757, de 8 de Julho de 1936. :
+
+Artigo 28.º No caso de aplicação de multa superior a 5.000$ ou das penalidades previstas nas alíneas d) e e) do § 2.º do artigo 10.º do decreto-lei n.º 26:757, de 8 de Julho de 1936, é admitido recurso para o Ministro do Comércio e Indústria, que resolverá em última instância.
+
+o Art. 3.º O Ministro do Comércio e Indústria poderá determinar por portaria, ouvida a Junta Nacional dos Resinosos, que uma parte das taxas cobradas por êste organismo, nos termos do disposto no artigo 16.º do decreto n.º 27:001, de 12 de Setembro de 1936, passe a constituir receita do Grémio dos Exportadores ou do Grémio dos Industriais de Produtos Resinosos, quando constituído.
+
+§ 1.º A Junta Nacional dos Resinosos depositará RR AAA sn — desde já na Caixa Geral de Depósitos, Crédito e Preridência, à ordem do Grémio dos Exportadores de Produtos Resinosos e a fim de prover às suas despesas de instalação, 10 por cento das taxas cobradas desde 1 de Janeiro do corrente ano até à data da publicação do presente decreto. |
+
+§ 2.º Nos termos do disposto no corpo dêste artigo, passam à constituir receita do Grémio dos Exportadores de Produtos Resinosos 15 por cento das taxas cobradas pela Junta, a partir da publicação do presente decreto.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 31 de Maio de 1938.— AxtónIO ÓscAR DE FRaGoso CARMONA — Antónto de Oliveira Salazar — João Pinto da Costa Leite.
