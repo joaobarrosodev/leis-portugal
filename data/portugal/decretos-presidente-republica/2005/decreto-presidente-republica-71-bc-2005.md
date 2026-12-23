@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:597538:por
 title: Decreto do Presidente da República n.º 71-BC/2005
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Carlos Alberto de Sousa Almeida
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Carlos Alberto de Sousa Almeida, de 39 anos de idade, no processo n.º 162/97, da 3.ª Vara Criminal do Círculo do Porto, é reduzida, por indulto, em 1 ano de prisão, por razões de socialização.
+A pena residual de prisão aplicada a [nome], de 39 anos de idade, no processo n.º [número], da 3.ª Vara Criminal do Círculo do Porto, é reduzida, por indulto, em 1 ano de prisão, por razões de socialização.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

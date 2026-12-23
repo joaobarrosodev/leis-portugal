@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1994353:por
 title: Edital n.º 3/2014
 short_title: null
-summary: Torna pública a suspensão da inscrição na Ordem dos Advogados da Dr.ª Sara Vinagre Rodrigues
+summary: Torna pública a suspensão da inscrição na Ordem dos Advogados da Dr.ª [nome]
 jurisdiction: portugal
 territory: null
 document_type: edital
@@ -86,7 +86,7 @@ validation:
 
 # Edital n.º 3/2014
 
-Rui Santos, Presidente do Conselho de Deontologia de Lisboa faz saber, nos termos do artigo 195.º do Estatuto da Ordem dos Advogados ([Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462) de 26 de janeiro) que, no âmbito dos autos de processo disciplinar n.º 595/2009-L/D e apensos, que correram termos por este Conselho e nos quais é arguida a Senhora Dra. Sara Vinagre Rodrigues, portadora da cédula profissional n.º 14919L, foi determinada a suspensão por tempo indeterminado da inscrição da referida Senhora Advogada arguida, em razão do incumprimento da pena em que foi condenada e por aplicação da alínea c) do artigo 138.º do mesmo diploma legal. Tal medida de suspensão foi notificada à Senhora Advogada arguida em 08/10/2013. A presente medida de suspensão terá início no dia seguinte ao levantamento da suspensão da inscrição, situação em que presentemente se encontra.
+Rui Santos, Presidente do Conselho de Deontologia de Lisboa faz saber, nos termos do artigo 195.º do Estatuto da Ordem dos Advogados ([Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462) de 26 de janeiro) que, no âmbito dos autos de processo disciplinar n.º [número] e apensos, que correram termos por este Conselho e nos quais é arguida a Senhora Dra. [nome], portadora da cédula profissional n.º [número], foi determinada a suspensão por tempo indeterminado da inscrição da referida Senhora Advogada arguida, em razão do incumprimento da pena em que foi condenada e por aplicação da alínea c) do artigo 138.º do mesmo diploma legal. Tal medida de suspensão foi notificada à Senhora Advogada arguida em 08/10/2013. A presente medida de suspensão terá início no dia seguinte ao levantamento da suspensão da inscrição, situação em que presentemente se encontra.
 
 14 de novembro de 2013. - O Presidente do Conselho de Deontologia de Lisboa da Ordem dos Advogados, Rui Santos.
 

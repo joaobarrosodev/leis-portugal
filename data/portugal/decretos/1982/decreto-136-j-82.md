@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:676673:por
 title: Decreto n.º 136-J/82
 short_title: null
-summary: Comuta a pena residual de prisão maior aplicada a José de Jesus Oliveira
+summary: Comuta a pena residual de prisão maior aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena residual de 9 anos, 4 meses e 12 dias de prisão maior, aplicada a José de Jesus Oliveira pelo acórdão do Tribunal Judicial da Comarca de Oliveira de Azeméis proferido no processo n.º 524/76, para a pena de 8 anos, 4 meses e 12 dias de prisão maior.
+É comutada a pena residual de 9 anos, 4 meses e 12 dias de prisão maior, aplicada a [nome] pelo acórdão do Tribunal Judicial da Comarca de Oliveira de Azeméis proferido no processo n.º [número], para a pena de 8 anos, 4 meses e 12 dias de prisão maior.
 
 Assinado em 22 de Dezembro de 1982.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:478805:por
 title: Decreto do Presidente da República n.º 81-O/94
 short_title: null
-summary: Reduz, por indulto, em três anos de prisão, por razões humanitárias, a pena residual de prisão aplicada a Alexandrino
-  dos Santos no processo n.º 10/88 do Tribunal Judicial da Comarca de Tabuaço
+summary: Reduz, por indulto, em três anos de prisão, por razões humanitárias, a pena residual de prisão aplicada a [nome]
+  no processo n.º [número] do Tribunal Judicial da Comarca de Tabuaço
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Alexandrino dos Santos, de 80 anos de idade, no processo n.º 10/88 do Tribunal Judicial da Comarca de Tabuaço é reduzida, por indulto, em três anos de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 80 anos de idade, no processo n.º [número] do Tribunal Judicial da Comarca de Tabuaço é reduzida, por indulto, em três anos de prisão, por razões humanitárias.
 
 Assinado em 22 de Dezembro de 1994.
 

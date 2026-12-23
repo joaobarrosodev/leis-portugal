@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:554422:por
 title: Decreto n.º 165/78
 short_title: null
-summary: Comuta a pena de prisão maior ainda subsistente a Bernardo Sequeira de Sousa
+summary: Comuta a pena de prisão maior ainda subsistente a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -87,7 +87,7 @@ de 29 de Dezembro
 
 O Presidente da República decreta, nos termos da alínea e) do n.º 1 do artigo 137.º da Constituição, o seguinte:
 
-É comutada a pena de um mês e seis dias de prisão maior ainda subsistente e imposta por sentença de 14 de Dezembro de 1965 a Bernardo Sequeira de Sousa no 1.º Juízo Criminal da Comarca de Lisboa para a pena de um mês e seis dias de multa, à razão de 60$00 por dia.
+É comutada a pena de um mês e seis dias de prisão maior ainda subsistente e imposta por sentença de 14 de Dezembro de 1965 a [nome] no 1.º Juízo Criminal da Comarca de Lisboa para a pena de um mês e seis dias de multa, à razão de 60$00 por dia.
 
 Assinado em 22 de Dezembro de 1978.
 

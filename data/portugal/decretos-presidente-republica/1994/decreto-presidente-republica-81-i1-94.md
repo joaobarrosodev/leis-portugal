@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:478827:por
 title: Decreto do Presidente da República n.º 81-I1/94
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Mavinga Matundu no processo comum n.º 78/94
-  do Tribunal Judicial da Comarca de Pinhel
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome] no processo comum n.º [número] do Tribunal
+  Judicial da Comarca de Pinhel
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Mavinga Matundu, de 26 anos de idade, no processo comum n.º 78/94 do Tribunal Judicial da Comarca de Pinhel é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 26 anos de idade, no processo comum n.º [número] do Tribunal Judicial da Comarca de Pinhel é revogada, por indulto.
 
 Assinado em 22 de Dezembro de 1994.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:189904:por
 title: Decreto do Presidente da República n.º 76-BO/97
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Vítor Flávio Pinheiro Lemos Catarino
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Vítor Flávio Pinheiro Lemos Catarino, de 25 anos de idade, no processo n.º 678/93 do 4.º Juízo Criminal do Tribunal Judicial de Cascais é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 25 anos de idade, no processo n.º [número] do 4.º Juízo Criminal do Tribunal Judicial de Cascais é revogada, por indulto.
 
 Assinado em 22 de Dezembro de 1997.
 

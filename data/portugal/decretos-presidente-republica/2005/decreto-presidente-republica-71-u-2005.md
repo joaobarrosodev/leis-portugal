@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:597563:por
 title: Decreto do Presidente da República n.º 71-U/2005
 short_title: null
-summary: Indulta as penas aplicadas a Artur Pereira Ribeiro
+summary: Indulta as penas aplicadas a Artur [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-São indultadas as penas aplicadas a Artur Pereira Ribeiro, de 41 anos de idade, no processo n.º 25/00.6TBFAF, do 2.º Juízo do Tribunal Judicial de Fafe, por razões humanitárias.
+São indultadas as penas aplicadas a Artur [nome], de 41 anos de idade, no processo n.º [número], do 2.º Juízo do Tribunal Judicial de Fafe, por razões humanitárias.
 
 Assinado em 22 de Dezembro de 2005.
 

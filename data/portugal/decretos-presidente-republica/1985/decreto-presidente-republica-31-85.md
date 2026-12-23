@@ -4,7 +4,7 @@ id: pt:dre:326953:por
 title: Decreto do Presidente da República n.º 31/85
 short_title: null
 summary: Reduz, por indulto, a pena residual que, após o benefício do perdão concedido pelas Leis n.os 3/81, de 13 de Março,
-  e 17/82, de 2 de Julho, se encontra fixada para Amadeu dos Santos Frade
+  e 17/82, de 2 de Julho, se encontra fixada para [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -96,7 +96,7 @@ de 22 de Março
 
 O Presidente da República decreta, nos termos da alínea e) do artigo 137.º da Constituição, o seguinte:
 
-A pena residual que após o benefício do perdão concedido pelas Leis n.os [3/81](https://diariodarepublica.pt/dr/detalhe/lei/3-1981-388068), de 13 de Março, e [17/82](https://diariodarepublica.pt/dr/detalhe/lei/17-1982-394696), de 2 de Julho, se encontra fixada para Amadeu dos Santos Frade, de 48 anos de idade, no processo n.º 615/80 da 1.ª Secção do Tribunal Judicial da Comarca de Bragança, é reduzida, por indulto, em 2 anos de prisão.
+A pena residual que após o benefício do perdão concedido pelas Leis n.os [3/81](https://diariodarepublica.pt/dr/detalhe/lei/3-1981-388068), de 13 de Março, e [17/82](https://diariodarepublica.pt/dr/detalhe/lei/17-1982-394696), de 2 de Julho, se encontra fixada para [nome], de 48 anos de idade, no processo n.º [número] da 1.ª Secção do Tribunal Judicial da Comarca de Bragança, é reduzida, por indulto, em 2 anos de prisão.
 
 Assinado em 22 de Fevereiro de 1985.
 

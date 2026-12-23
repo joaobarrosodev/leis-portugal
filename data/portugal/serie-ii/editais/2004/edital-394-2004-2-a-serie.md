@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 394/2004 (2.ª série)
 
-Edital n.º 394/2004 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 22 de Janeiro de 2004, é dada sem efeito a suspensão da inscrição do Dr. Fernando Eiras (cédula profissional n.º 17 375-L), que consta no edital n.º 235/2004, publicado no Diário da República, 2.ª série, n.º 41, de 18 de Fevereiro de 2004, tendo sido nesta data efectuados todos os averbamentos e comunicações.
+Edital n.º 394/2004 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 22 de Janeiro de 2004, é dada sem efeito a suspensão da inscrição do Dr. [nome] (cédula profissional n.º [número]), que consta no edital n.º 235/2004, publicado no Diário da República, 2.ª série, n.º 41, de 18 de Fevereiro de 2004, tendo sido nesta data efectuados todos os averbamentos e comunicações.
 
 19 de Fevereiro de 2004. - O Bastonário, José Miguel Júdice.

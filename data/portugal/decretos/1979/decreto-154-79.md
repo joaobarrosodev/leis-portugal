@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:157006:por
 title: Decreto n.º 154/79
 short_title: null
-summary: Comuta a pena de quinze anos de prisão maior imposta a António Rego Covelo
+summary: Comuta a pena de quinze anos de prisão maior imposta a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -88,7 +88,7 @@ de 29 de Dezembro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de quinze anos de prisão maior imposta a António Rego Covelo por Acórdão de 8 de Novembro de 1977 do Tribunal da Comarca de Oliveira de Azeméis (processo n.º 1106/76), que é reduzida para dez anos de prisão maior.
+É comutada a pena de quinze anos de prisão maior imposta a [nome] por Acórdão de 8 de Novembro de 1977 do Tribunal da Comarca de Oliveira de Azeméis (processo n.º [número], que é reduzida para dez anos de prisão maior.
 
 Assinado em 22 de Dezembro de 1979.
 

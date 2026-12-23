@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 784/2002 (2.ª série)
 
-Edital n.º 784/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo Conselho de Deontologia e Lisboa, no processo disciplinar 57/D/2000, foi aplicada ao Dr. Carlos Agostinho de Melo Vieira Rodrigues, que também usa o nome Carlos Agostinho de M. Rodrigues, titular da cédula profissional 17764 L, a pena disciplinar de oito anos de suspensão, por violação do disposto nos artigos 79.º, alínea a), 164.º, n.os 1 e 2, alínea b), 104.º, n.º 5, e 101.º, n.º 1, alínea e), todos do Estatuto da Ordem dos Advogados.
+Edital n.º 784/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo Conselho de Deontologia e Lisboa, no processo disciplinar [número], foi aplicada ao Dr. [nome], que também usa o nome [nome], titular da cédula profissional [número], a pena disciplinar de oito anos de suspensão, por violação do disposto nos artigos 79.º, alínea a), 164.º, n.os 1 e 2, alínea b), 104.º, n.º 5, e 101.º, n.º 1, alínea e), todos do Estatuto da Ordem dos Advogados.
 
 A contagem da pena teve início a 11 de Abril de 2002.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:1997394:por
 title: Edital n.º 6/2010
 short_title: null
-summary: Torna pública a suspensão por tempo indeterminado da inscrição na Ordem dos Advogados do Dr. João Mendes Gago, titular
-  da cédula profissional n.º 6820L
+summary: Torna pública a suspensão por tempo indeterminado da inscrição na Ordem dos Advogados do Dr. [nome], titular da cédula
+  profissional n.º [número]
 jurisdiction: portugal
 territory: null
 document_type: edital
@@ -87,8 +87,8 @@ validation:
 
 # Edital n.º 6/2010
 
-Pedro Raposo, Presidente do Conselho de Deontologia de Lisboa da Ordem dos Advogados, faz saber, nos termos do artigo 195.º do Estatuto da Ordem dos Advogados ([Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de Janeiro), que, no âmbito dos autos de Processo Disciplinar n.º 1619/2006-L/D, que correram termos por este Conselho e nos quais é arguido o Senhor Dr. João Mendes Gago, portador da Cédula Profissional n.º 6820L, foi determinada a suspensão por tempo indeterminado da inscrição do referido Senhor Advogado arguido, em razão do incumprimento da pena disciplinar em que foi condenado e por aplicação da alínea b) do artigo 138.º do mesmo diploma legal. Tal medida de suspensão produzirá os seus efeitos após o levantamento da suspensão da inscrição por incumprimento da pena aplicada no âmbito do Processo Disciplinar n.º 791/2005-L/D.
+Pedro Raposo, Presidente do Conselho de Deontologia de Lisboa da Ordem dos Advogados, faz saber, nos termos do artigo 195.º do Estatuto da Ordem dos Advogados ([Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de Janeiro), que, no âmbito dos autos de Processo Disciplinar n.º [número], que correram termos por este Conselho e nos quais é arguido o Senhor Dr. [nome], portador da Cédula Profissional n.º [número], foi determinada a suspensão por tempo indeterminado da inscrição do referido Senhor Advogado arguido, em razão do incumprimento da pena disciplinar em que foi condenado e por aplicação da alínea b) do artigo 138.º do mesmo diploma legal. Tal medida de suspensão produzirá os seus efeitos após o levantamento da suspensão da inscrição por incumprimento da pena aplicada no âmbito do Processo Disciplinar n.º [número].
 
-Data: 21 de Dezembro de 2009. - Nome: Pedro Raposo. Cargo: Presidente do Conselho de Deontologia de Lisboa da Ordem dos Advogados.
+Data: 21 de Dezembro de 2009. - Nome: [nome]: Presidente do Conselho de Deontologia de Lisboa da Ordem dos Advogados.
 
 202738192

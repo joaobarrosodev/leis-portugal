@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:493546:por
 title: Decreto do Presidente da República n.º 35/99
 short_title: null
-summary: Reduz, por indulto, em dois anos de prisão, a pena residual de prisão aplicada a Maria Graciete da Silva Pinheiro
+summary: Reduz, por indulto, em dois anos de prisão, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 6 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Maria Graciete da Silva Pinheiro, de 31 anos de idade, no processo n.º 3/94 do 2.º Juízo do Tribunal de Círculo de Leiria é reduzida, por indulto, em dois anos de prisão.
+A pena residual de prisão aplicada a [nome], de 31 anos de idade, no processo n.º [número] do 2.º Juízo do Tribunal de Círculo de Leiria é reduzida, por indulto, em dois anos de prisão.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

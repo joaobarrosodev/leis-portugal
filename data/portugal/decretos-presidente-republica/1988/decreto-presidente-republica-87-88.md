@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:672856:por
 title: Decreto do Presidente da República n.º 87/88
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a João Francisco Silva no processo n.º 104/87
-  da 2.ª Secção do 3.º Juízo do Tribunal judicial do Comarca de Oeiras
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome] no processo n.º [número] da 2.ª Secção
+  do 3.º Juízo do Tribunal judicial do Comarca de Oeiras
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a João Francisco Silva, de 29 anos de idade, no processo n.º 104/87 da 2.ª Secção do 3.º Juízo do Tribunal Judicial da Comarca de Oeiras é revogada por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 29 anos de idade, no processo n.º [número] da 2.ª Secção do 3.º Juízo do Tribunal Judicial da Comarca de Oeiras é revogada por indulto.
 
 Assinado em 22 de Dezembro de 1988.
 

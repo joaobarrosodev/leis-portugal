@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 986/2003 (2.ª série)
 
-Edital n.º 986/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo Conselho de Deontologia de Coimbra no processo disciplinar n.º 61/2000, foi aplicada ao Dr. Vítor Manuel Ribeiro Correia Umbelino, que também usa Vítor Umbelino, titular da cédula profissional n.º 2257 C, a pena disciplinar de censura com publicidade, prevista nos artigos 101.º, n.º 1, alínea b), e 111.º, n.º 1, do Estatuto da Ordem dos Advogados, por infracção do disposto nos artigos 76.º, n.º 1, 78.º, alínea b), e 79.º, alínea c), do mesmo Estatuto.
+Edital n.º 986/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo Conselho de Deontologia de Coimbra no processo disciplinar n.º [número], foi aplicada ao Dr. [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena disciplinar de censura com publicidade, prevista nos artigos 101.º, n.º 1, alínea b), e 111.º, n.º 1, do Estatuto da Ordem dos Advogados, por infracção do disposto nos artigos 76.º, n.º 1, 78.º, alínea b), e 79.º, alínea c), do mesmo Estatuto.
 
 18 de Setembro de 2003. - O Bastonário, José Miguel Júdice.

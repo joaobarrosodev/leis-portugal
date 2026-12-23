@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:205199892:por
 title: Decreto do Presidente da República n.º 176-A/2022
 short_title: null
-summary: É indultado da pena acessória de expulsão do território nacional, aplicada a Antonino Carlos Pereira Gomes no processo
-  n.º 3103/15.3TDLSB do Tribunal Judicial da Comarca de Lisboa Oeste, Juízo Central Criminal de Sintra, por razões humanitárias
+summary: É indultado da pena acessória de expulsão do território nacional, aplicada a [nome] no processo n.º [número] do Tribunal
+  Judicial da Comarca de Lisboa Oeste, Juízo Central Criminal de Sintra, por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -89,7 +89,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultado da pena acessória de expulsão do território nacional, aplicada a Antonino Carlos Pereira Gomes no processo n.º 3103/15.3TDLSB do Tribunal Judicial da Comarca de Lisboa Oeste, Juízo Central Criminal de Sintra, por razões humanitárias.
+É indultado da pena acessória de expulsão do território nacional, aplicada a [nome] no processo n.º [número] do Tribunal Judicial da Comarca de Lisboa Oeste, Juízo Central Criminal de Sintra, por razões humanitárias.
 
 Assinado em 22 de dezembro de 2022.
 

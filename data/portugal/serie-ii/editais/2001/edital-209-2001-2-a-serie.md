@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 209/2001 (2.ª série)
 
-Edital n.º 209/2001 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por Acórdão do pleno do Conselho Distrital de Lisboa de 15 de Novembro de 2000 e nos termos do disposto no artigo 107.º, n.os 1 e 3, no processo disciplinar n.º 149/D/97, foi aplicada à Dr.ª Ana Cristina Martins Coelho da Silva Ferreira, que usa o nome profissional de Ana Coelho, com domicílio conhecido na Rua do Marquês de Fronteira, 117, 4.º, direito, em Lisboa, a pena disciplinar de quatro meses de suspensão da sua inscrição, por violação do disposto nos artigos 76.º, n.os 1 e 3, 78.º, alínea b), e 79.º, alínea a), todos do Estatuto da Ordem dos Advogados.
+Edital n.º 209/2001 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por Acórdão do pleno do Conselho Distrital de Lisboa de 15 de Novembro de 2000 e nos termos do disposto no artigo 107.º, n.os 1 e 3, no processo disciplinar n.º [número], foi aplicada à Dr.ª [nome], que usa o nome profissional de [nome], com domicílio conhecido na [morada], a pena disciplinar de quatro meses de suspensão da sua inscrição, por violação do disposto nos artigos 76.º, n.os 1 e 3, 78.º, alínea b), e 79.º, alínea a), todos do Estatuto da Ordem dos Advogados.
 
 O cumprimento da pena aplicada teve início em 7 de Março de 2001.
 

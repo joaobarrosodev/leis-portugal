@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 186/2003 (2.ª série)
 
-Edital n.º 186/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz-se saber que, por acórdão proferido pela 4.ª Secção do Conselho de Deontologia de Lisboa no processo disciplinar n.º 01/D/2001, transitado em julgado, foi aplicada à Dr.ª Idília Maria Nunes Seixas, que também usa Idília Seixas, titular da cédula profissional n.º 12 726-L, a pena disciplinar de dois meses de suspensão da inscrição [alínea e) do n.º 1 do artigo 101.º] por violação do disposto nos artigos 83.º, n.º 1, alíneas c), d) e g) e 76.º, n.º 3, todos do Estatuto da Ordem dos Advogados.
+Edital n.º 186/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz-se saber que, por acórdão proferido pela 4.ª Secção do Conselho de Deontologia de Lisboa no processo disciplinar n.º [número], transitado em julgado, foi aplicada à Dr.ª [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena disciplinar de dois meses de suspensão da inscrição [alínea e) do n.º 1 do artigo 101.º] por violação do disposto nos artigos 83.º, n.º 1, alíneas c), d) e g) e 76.º, n.º 3, todos do Estatuto da Ordem dos Advogados.
 
 O início da contagem desta pena teve início no dia 21 de Junho de 2002, que foi o dia seguinte ao da notificação à arguida.
 

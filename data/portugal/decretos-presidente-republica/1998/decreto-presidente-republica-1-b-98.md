@@ -96,7 +96,7 @@ validation:
 
 de 7 de Janeiro
 
-Tendo em consideração que no momento da concessão do indulto a Dilton Carlos Salomoni se desconhecia a existência de elementos essenciais à formação da vontade do Presidente da República;
+Tendo em consideração que no momento da concessão do indulto a [nome] se desconhecia a existência de elementos essenciais à formação da vontade do Presidente da República;
 
 Tornando-se, assim, necessário proceder à rectificação da anterior decisão:
 

@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 208/2001 (2.ª série)
 
-Edital n.º 208/2001 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por acórdão do Conselho Distrital de Évora, no processo disciplinar n.º 7/D/2000 e apensos n.os 8/D/2000 e 9/D/2000, foi aplicada ao Dr. José Rodrigues de Oliveira, que usa o nome abreviado de José Oliveira, portador da cédula profissional n.º 370-E, a pena de suspensão preventiva por três meses, nos termos do artigo 116.º do Estatuto da Ordem dos Advogados.
+Edital n.º 208/2001 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por acórdão do Conselho Distrital de Évora, no processo disciplinar n.º [número] e apensos n.os 8/D/2000 e [número], foi aplicada ao Dr. [nome], que usa o nome abreviado de [nome], portador da cédula profissional n.º [número], a pena de suspensão preventiva por três meses, nos termos do artigo 116.º do Estatuto da Ordem dos Advogados.
 
 O cumprimento desta pena tem início no dia 12 de Março de 2001.
 

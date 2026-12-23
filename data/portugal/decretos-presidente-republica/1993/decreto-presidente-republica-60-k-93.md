@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:426516:por
 title: Decreto do Presidente da República n.º 60-K/93
 short_title: null
-summary: Reduz, por indulto, em sete meses de prisão a pena residual de prisão aplicada a Maria Helena Russo Dias Santos Poço
-  no processo n.º 289/90 da 2.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Barcelos
+summary: Reduz, por indulto, em sete meses de prisão a pena residual de prisão aplicada a [nome] no processo n.º [número]
+  da 2.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Barcelos
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Maria Helena Russo Dias Santos Poço, de 49 anos de idade, no processo n.º 289/90 da 2.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Barcelos é reduzida, por indulto, em sete meses de prisão.
+A pena residual de prisão aplicada a [nome], de 49 anos de idade, no processo n.º [número] da 2.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Barcelos é reduzida, por indulto, em sete meses de prisão.
 
 Assinado em 22 de Dezembro de 1993.
 

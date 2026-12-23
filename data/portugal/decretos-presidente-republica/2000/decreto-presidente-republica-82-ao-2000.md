@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:516949:por
 title: Decreto do Presidente da República n.º 82-AO/2000
 short_title: null
-summary: Indulta, na parte não cumprida, a pena de prisão aplicada a João Assunção Alves Parreira
+summary: Indulta, na parte não cumprida, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a João Assunção Alves Parreira, de 26 anos de idade, no processo n.º 78/97 da 1.ª Secção da 2.ª Vara Criminal de Lisboa.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 26 anos de idade, no processo n.º [número] da 1.ª Secção da 2.ª Vara Criminal de Lisboa.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

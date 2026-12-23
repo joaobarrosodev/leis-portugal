@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:283732:por
 title: Decreto do Presidente da República n.º 28-T/83
 short_title: null
-summary: É extinta, por indulto, a pena residual de prisão aplicada a Joaquim Sequeira Cabrita
+summary: É extinta, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-A pena residual de 10 meses de prisão aplicada a Joaquim Sequeira Cabrita no processo n.º 17/74 da 2.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca do Funchal é extinta, por indulto.
+A pena residual de 10 meses de prisão aplicada a [nome] no processo n.º [número] da 2.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca do Funchal é extinta, por indulto.
 
 Assinado em 22 de Dezembro de 1983.
 

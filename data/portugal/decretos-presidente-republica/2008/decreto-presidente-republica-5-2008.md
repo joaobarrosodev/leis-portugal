@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:386855:por
 title: Decreto do Presidente da República n.º 5/2008
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Manuel Magro
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 9 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Manuel Magro, de 85 anos de idade, no processo n.º 133/99.4TBIDN, da Secção Única do Tribunal da Comarca de Idanha-a-Nova, é reduzida, por indulto, em 3 anos de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 85 anos de idade, no processo n.º [número], da Secção Única do Tribunal da Comarca de Idanha-a-Nova, é reduzida, por indulto, em 3 anos de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 92/2000 (2.ª série)
 
-Edital n.º 92/2000 (2.ª série). - Para os devidos efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 21 de Janeiro de 2000, é dada sem efeito a suspensão do Dr. José Manuel Canelas, publicada no Diário da República, 2.ª série, n.º 26, de 1 de Fevereiro de 1999, editais n.os 70 e 71, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 92/2000 (2.ª série). - Para os devidos efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 21 de Janeiro de 2000, é dada sem efeito a suspensão do Dr. [nome], publicada no Diário da República, 2.ª série, n.º 26, de 1 de Fevereiro de 1999, editais n.os 70 e 71, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 21 de Janeiro de 2000. - O Bastonário, António Pires de Lima.

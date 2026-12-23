@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:380698:por
 title: Decreto do Presidente da República n.º 235-M/99
 short_title: null
-summary: Reduz, por indulto, em dois anos de prisão, por razões humanitárias, a pena residual de prisão aplicada a Joana d'Arc
-  Deus Campos
+summary: Reduz, por indulto, em dois anos de prisão, por razões humanitárias, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Joana d'Arc Deus Campos, de 45 anos de idade, no processo n.º 96/97 da 4.ª Vara Criminal do Círculo do Porto é reduzida, por indulto, em dois anos de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 45 anos de idade, no processo n.º [número] da 4.ª Vara Criminal do Círculo do Porto é reduzida, por indulto, em dois anos de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

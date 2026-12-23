@@ -4,7 +4,7 @@ id: pt:dre:374020:por
 title: Decreto do Presidente da República n.º 62-AD/2001
 short_title: null
 summary: Reduz, por indulto, em três anos e seis meses de prisão, por razões humanitárias, a pena residual de prisão aplicada
-  a José Joaquim
+  a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 21 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a José Joaquim, de 81 anos de idade, no processo n.º 438/99 do 2.º Juízo Criminal do Tribunal Judicial da Comarca de Vila Nova de Famalicão é reduzida, por indulto, em três anos e seis meses de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 81 anos de idade, no processo n.º [número] do 2.º Juízo Criminal do Tribunal Judicial da Comarca de Vila Nova de Famalicão é reduzida, por indulto, em três anos e seis meses de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

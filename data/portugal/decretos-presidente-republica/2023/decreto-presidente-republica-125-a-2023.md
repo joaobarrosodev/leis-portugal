@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:835663450:por
 title: Decreto do Presidente da República n.º 125-A/2023
 short_title: null
-summary: É indultado de metade da pena de 6 anos e 6 meses de prisão, aplicada a Carlos Sanches Cardoso no processo n.º 55/05.5PBOLH
-  do Tribunal Judicial de Olhão, 1.º Juízo, por razões humanitárias
+summary: É indultado de metade da pena de 6 anos e 6 meses de prisão, aplicada a [nome] no processo n.º [número] do Tribunal
+  Judicial de Olhão, 1.º Juízo, por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -89,7 +89,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultado de metade da pena de 6 anos e 6 meses de prisão, aplicada a Carlos Sanches Cardoso no processo n.º 55/05.5PBOLH do Tribunal Judicial de Olhão, 1.º Juízo, por razões humanitárias.
+É indultado de metade da pena de 6 anos e 6 meses de prisão, aplicada a [nome] no processo n.º [número] do Tribunal Judicial de Olhão, 1.º Juízo, por razões humanitárias.
 
 Assinado em 22 de dezembro de 2023.
 

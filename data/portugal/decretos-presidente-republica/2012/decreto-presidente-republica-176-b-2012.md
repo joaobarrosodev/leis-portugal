@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:448166:por
 title: Decreto do Presidente da República n.º 176-B/2012
 short_title: null
-summary: Extingue, por indulto, a pena acessória de expulsão do País aplicada a Samila Jamila Mohammed
+summary: Extingue, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 21 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Samila Jamila Mohammed, de 42 anos de idade, no Procº nº 218/10.8JELSB, da 2ª Vara Criminal de Lisboa, é extinta, por indulto, por razões humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 42 anos de idade, no Procº nº [número], da 2ª Vara Criminal de Lisboa, é extinta, por indulto, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

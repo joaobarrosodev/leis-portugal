@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:172573:por
 title: Decreto do Presidente da República n.º 32/86
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Marcos Mendes no processo n.º 39/82 da 1.ª Sessão
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome] no processo n.º [número] da 1.ª Sessão
   do 2.º Juízo Criminal da Comarca de Lisboa
 jurisdiction: portugal
 territory: null
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Marcos Mendes, de 30 anos de idade, no processo n.º 39/82 da 1.ª Secção do 2.º Juízo Criminal da Comarca de Lisboa é revogada por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 30 anos de idade, no processo n.º [número] da 1.ª Secção do 2.º Juízo Criminal da Comarca de Lisboa é revogada por indulto.
 
 Assinado em 22 de Dezembro de 1986.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:426522:por
 title: Decreto do Presidente da República n.º 60-Q/93
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Maria do Carmo da Veiga Alves no processo n.º
-  6052/91 da 1.ª Secção do 1.º Juízo do Tribunal Criminal da Comarca de Lisboa
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome] no processo n.º [número] da 1.ª Secção
+  do 1.º Juízo do Tribunal Criminal da Comarca de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Maria do Carmo da Veiga Alves, de 38 anos de idade, no processo n.º 6052/91 da 1.ª Secção do 1.º Juízo do Tribunal Criminal da Comarca de Lisboa é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 38 anos de idade, no processo n.º [número] da 1.ª Secção do 1.º Juízo do Tribunal Criminal da Comarca de Lisboa é revogada, por indulto.
 
 Assinado em 22 de Dezembro de 1993.
 

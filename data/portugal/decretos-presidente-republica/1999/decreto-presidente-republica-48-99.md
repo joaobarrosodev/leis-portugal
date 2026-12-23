@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:493556:por
 title: Decreto do Presidente da República n.º 48/99
 short_title: null
-summary: Reduz, por indulto, em um ano de prisão, por razões humanitárias, a pena residual de prisão aplicada a Francisco
-  Oliveira Lopes
+summary: Reduz, por indulto, em um ano de prisão, por razões humanitárias, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 6 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Francisco Oliveira Lopes, de 63 anos de idade, no processo n.º 1026/96 do 3.º Juízo Criminal do Tribunal Judicial de Guimarães é reduzida, por indulto, em um ano de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 63 anos de idade, no processo n.º [número] do 3.º Juízo Criminal do Tribunal Judicial de Guimarães é reduzida, por indulto, em um ano de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

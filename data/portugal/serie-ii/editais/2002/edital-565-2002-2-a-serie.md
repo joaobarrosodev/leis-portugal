@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 565/2002 (2.ª série)
 
-Edital n.º 565/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pela 3.ª Secção do Conselho Distrital de Lisboa de 10 de Maio de 2000, proferido no processo disciplinar n.º 157/D/98, confirmado pelo Conselho Superior por Acórdão de 23 de Março de 2001, foi aplicada à Dr.ª Isabel Cavaleiro Umbelino dos Santos Quinaz, que usa profissionalmente Isabel Umbelino (CP 8465 L), advogada, inscrita pela comarca de Lisboa, a pena disciplinar de suspensão da actividade de advocacia, por um ano, por violação do disposto nos n.os 1, 2 e 3 do artigo 76.º, no n.º 1 do artigo 79.º e nas alíneas d) e h) do n.º 1 do artigo 83.º do Estatuto da Ordem dos Advogados.
+Edital n.º 565/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pela 3.ª Secção do Conselho Distrital de Lisboa de 10 de Maio de 2000, proferido no processo disciplinar n.º [número], confirmado pelo Conselho Superior por Acórdão de 23 de Março de 2001, foi aplicada à Dr.ª [nome], que usa profissionalmente [nome] (CP [número]), advogada, inscrita pela comarca de Lisboa, a pena disciplinar de suspensão da actividade de advocacia, por um ano, por violação do disposto nos n.os 1, 2 e 3 do artigo 76.º, no n.º 1 do artigo 79.º e nas alíneas d) e h) do n.º 1 do artigo 83.º do Estatuto da Ordem dos Advogados.
 
 O cumprimento da pena teve início a 1 de Fevereiro de 2002.
 

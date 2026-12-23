@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:205694735:por
 title: Edital n.º 8/2023
 short_title: null
-summary: Determina a suspensão por tempo indeterminado da inscrição na Ordem dos Advogados do Dr. Nuno Filipe Carvalho, cédula
-  profissional n.º 45146L
+summary: Determina a suspensão por tempo indeterminado da inscrição na Ordem dos Advogados do Dr. [nome], cédula profissional
+  n.º [número]
 jurisdiction: portugal
 territory: null
 document_type: edital
@@ -87,7 +87,7 @@ validation:
 
 # Edital n.º 8/2023
 
-Alexandra Bordalo Gonçalves, Presidente do Conselho de Deontologia de Lisboa da Ordem dos Advogados, faz saber, nos termos do artigo 202.º do Estatuto da Ordem dos Advogados ([Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273) de 9 de setembro) que, no âmbito dos autos de processo disciplinar n.º 509/2016-L/D, que correram termos por este Conselho de Deontologia e nos quais é arguido o Senhor Dr. Nuno Filipe Carvalho, com inscrição suspensa, que era titular da cédula profissional n.º 45146L, foi determinada a suspensão por tempo indeterminado da inscrição do arguido, em razão do incumprimento da sanção de multa em que foi condenado e por aplicação da alínea b) do artigo 143.º do mesmo diploma legal. Tal medida de suspensão iniciará a produção dos seus efeitos após o levantamento da suspensão em que se encontra, e manter-se-á até ao pagamento integral da multa.
+Alexandra Bordalo Gonçalves, Presidente do Conselho de Deontologia de Lisboa da Ordem dos Advogados, faz saber, nos termos do artigo 202.º do Estatuto da Ordem dos Advogados ([Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273) de 9 de setembro) que, no âmbito dos autos de processo disciplinar n.º [número], que correram termos por este Conselho de Deontologia e nos quais é arguido o Senhor Dr. [nome], com inscrição suspensa, que era titular da cédula profissional n.º [número], foi determinada a suspensão por tempo indeterminado da inscrição do arguido, em razão do incumprimento da sanção de multa em que foi condenado e por aplicação da alínea b) do artigo 143.º do mesmo diploma legal. Tal medida de suspensão iniciará a produção dos seus efeitos após o levantamento da suspensão em que se encontra, e manter-se-á até ao pagamento integral da multa.
 
 16 de dezembro de 2022. - A Presidente do Conselho de Deontologia de Lisboa, Alexandra Bordalo Gonçalves.
 

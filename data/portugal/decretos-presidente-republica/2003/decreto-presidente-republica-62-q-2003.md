@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:638348:por
 title: Decreto do Presidente da República n.º 62-Q/2003
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Agostinho Fernando Pinho Fonseca
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Agostinho Fernando Pinho Fonseca, de 29 anos de idade, no processo n.º 135/02.5TCLSB, da 3.ª Secção da 5.ª Vara Criminal de Lisboa, é reduzida, por indulto, em 1 ano de prisão, pelo esforço desenvolvido na reinserção social por via do estudo e da recuperação da toxicodependência.
+A pena residual de prisão aplicada a [nome], de 29 anos de idade, no processo n.º [número], da 3.ª Secção da 5.ª Vara Criminal de Lisboa, é reduzida, por indulto, em 1 ano de prisão, pelo esforço desenvolvido na reinserção social por via do estudo e da recuperação da toxicodependência.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

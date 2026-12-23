@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:245081:por
 title: Decreto do Presidente da República n.º 89/89
 short_title: null
-summary: Reduz, por indulto, em dois anos e dois meses de prisão a pena residual de prisão aplicada a João da Silva Ikochy
-  no processo n.º 53/81 da Secção P do Tribunal Judicial da Comarca de Vila Real de Santo António
+summary: Reduz, por indulto, em dois anos e dois meses de prisão a pena residual de prisão aplicada a [nome] no processo n.º
+  [número] da Secção P do Tribunal Judicial da Comarca de Vila Real de Santo António
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a João da Silva Ikochy, de 78 anos de idade, no processo n.º 53/81 da Secção P do Tribunal Judicial da Comarca de Vila Real de Santo António é reduzida, por indulto, em dois anos e dois meses de prisão.
+A pena residual de prisão aplicada a [nome], de 78 anos de idade, no processo n.º [número] da Secção P do Tribunal Judicial da Comarca de Vila Real de Santo António é reduzida, por indulto, em dois anos e dois meses de prisão.
 
 Assinado em 22 de Dezembro de 1989.
 

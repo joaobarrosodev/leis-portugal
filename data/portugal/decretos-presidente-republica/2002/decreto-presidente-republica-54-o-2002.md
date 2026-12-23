@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:668372:por
 title: Decreto do Presidente da República n.º 54-O/2002
 short_title: null
-summary: Reduz, por indulto, em dois anos de prisão, por razões humanitárias, a pena residual de prisão aplicada a Aurora
-  Mendes Guerreiro
+summary: Reduz, por indulto, em dois anos de prisão, por razões humanitárias, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Aurora Mendes Guerreiro, de 46 anos de idade, no processo n.º 55/1999 (1/96.1SCLSB) da 2.ª Secção da 3.ª Vara Criminal de Lisboa é reduzida, por indulto, em dois anos de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 46 anos de idade, no processo n.º [número] (1/96.1SCLSB) da 2.ª Secção da 3.ª Vara Criminal de Lisboa é reduzida, por indulto, em dois anos de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

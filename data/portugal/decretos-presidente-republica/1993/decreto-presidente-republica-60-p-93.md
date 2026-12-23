@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:426521:por
 title: Decreto do Presidente da República n.º 60-P/93
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Lídia Amélia Gonçalves no processo n.º 14/92
-  da 2.ª Secção do 2.º Juízo do Tribunal Criminal da Comarca de Lisboa
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome] no processo n.º [número] da 2.ª Secção
+  do 2.º Juízo do Tribunal Criminal da Comarca de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Lídia Amélia Gonçalves, de 40 anos de idade, no processo n.º 14/92 da 2.ª Secção do 2.º Juízo do Tribunal Criminal da Comarca de Lisboa é revogada, por indulto, dado que a requerente tem a nacionalidade portuguesa.
+A pena acessória de expulsão do País aplicada a [nome], de 40 anos de idade, no processo n.º [número] da 2.ª Secção do 2.º Juízo do Tribunal Criminal da Comarca de Lisboa é revogada, por indulto, dado que a requerente tem a nacionalidade portuguesa.
 
 Assinado em 22 de Dezembro de 1993.
 

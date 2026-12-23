@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 638/2001 (2.ª série)
 
-Edital n.º 638/2001 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 16 de Agosto de 2001, é dada sem efeito a suspensão do Dr. António Abreu Taipas, publicada no Diário da República, 2.ª série, n.º 143, de 24 de Junho de 1997, edital n.º 153/97, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 638/2001 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 16 de Agosto de 2001, é dada sem efeito a suspensão do Dr. [nome], publicada no Diário da República, 2.ª série, n.º 143, de 24 de Junho de 1997, edital n.º 153/97, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 27 de Agosto de 2001. - O Vice-Presidente, Germano Marques da Silva.

@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 676/2000 (2.ª série)
 
-Edital n.º 676/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por despacho do presidente do Conselho Distrital de Lisboa de 26 de Julho de 2000, nos termos do artigo 143.º do Estatuto da Ordem dos Advogados, foi levantada a suspensão da inscrição do advogado Dr. J. F. Pereira, com efeitos a partir de 12 de Maio de 1999, por ter cumprido a pena aplicada no processo disciplinar n.º 204/D/96.
+Edital n.º 676/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por despacho do presidente do Conselho Distrital de Lisboa de 26 de Julho de 2000, nos termos do artigo 143.º do Estatuto da Ordem dos Advogados, foi levantada a suspensão da inscrição do advogado Dr. [nome], com efeitos a partir de 12 de Maio de 1999, por ter cumprido a pena aplicada no processo disciplinar n.º [número].
 
 23 de Agosto de 2000. - O Bastonário, António Pires de Lima.

@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 618/2002 (2.ª série)
 
-Edital n.º 618/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão e 23 de Março de 2001 do conselho Distrital de Coimbra, que transitou em julgado, proferido nos autos do processo disciplinar n.º 5/95, foi aplicada ao Dr. Manuel Pereira São Bento, que usa profissionalmente Pereira São Bento (CP 1351 C), advogado, inscrito pela comarca de Coimbra, a pena disciplinar de suspensão da actividade de advogacia por três anos e seis meses (artigo 103.º), por violação do disposto no n.º 1 do artigo 76.º e no n.º 1, alínea g), do artigo 83.º do Estatuto da Ordem dos Advogados.
+Edital n.º 618/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão e 23 de Março de 2001 do conselho Distrital de Coimbra, que transitou em julgado, proferido nos autos do processo disciplinar n.º [número], foi aplicada ao Dr. [nome], que usa profissionalmente [nome] (CP [número]), advogado, inscrito pela comarca de Coimbra, a pena disciplinar de suspensão da actividade de advogacia por três anos e seis meses (artigo 103.º), por violação do disposto no n.º 1 do artigo 76.º e no n.º 1, alínea g), do artigo 83.º do Estatuto da Ordem dos Advogados.
 
 O cumprimento da pena teve início a 1 de Março de 2002.
 

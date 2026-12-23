@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:672839:por
 title: Decreto do Presidente da República n.º 86/88
 short_title: null
-summary: Reduz, por indulto, em um ano de prisão a pena residual de prisão aplicada a Ernesto de Sousa no processo n.º 101/84
-  da 2.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Paredes
+summary: Reduz, por indulto, em um ano de prisão a pena residual de prisão aplicada a [nome] no processo n.º [número] da 2.ª
+  Secção do 2.º Juízo do Tribunal Judicial da Comarca de Paredes
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Ernesto de Sousa, de 44 anos de idade, no processo n.º 101/84 da 2.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Paredes é reduzida, por indulto, em um ano de prisão.
+A pena residual de prisão aplicada a [nome], de 44 anos de idade, no processo n.º [número] da 2.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Paredes é reduzida, por indulto, em um ano de prisão.
 
 Assinado em 22 de Dezembro de 1988.
 

@@ -4,7 +4,7 @@ id: pt:dre:127442551:por
 title: Decreto do Presidente da República n.º 86-B/2019
 short_title: null
 summary: É indultado da pena acessória de proibição de conduzir veículos motorizados pelo período de seis meses, aplicada
-  a Artur Jorge Velhinho Palma no Proc.º n.º 117/18.5PCAMD, por razões humanitárias
+  a Artur [nome] no Proc.º n.º [número], por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 20 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultado da pena acessória de proibição de conduzir veículos motorizados pelo período de seis meses, aplicada a Artur Jorge Velhinho Palma no Proc.º n.º 117/18.5PCAMD, por razões humanitárias.
+É indultado da pena acessória de proibição de conduzir veículos motorizados pelo período de seis meses, aplicada a Artur [nome] no Proc.º n.º [número], por razões humanitárias.
 
 Assinado em 20 de dezembro de 2019.
 

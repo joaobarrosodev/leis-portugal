@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 16/2004 (2.ª série)
 
-Edital n.º 16/2004 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 19 de Novembro de 2003, é dada sem efeito a suspensão da inscrição do Dr. Francisco Barbosa (cédula profissional n.º 15 304-L) que consta do edital n.º 1107/2003 (2.ª série), publicado no Diário da República, 2.ª série, n.º 249, de 27 de Outubro de 2003, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
+Edital n.º 16/2004 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 19 de Novembro de 2003, é dada sem efeito a suspensão da inscrição do Dr. [nome] (cédula profissional n.º [número]) que consta do edital n.º 1107/2003 (2.ª série), publicado no Diário da República, 2.ª série, n.º 249, de 27 de Outubro de 2003, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
 
 16 de Dezembro de 2003. - O Bastonário, José Miguel Júdice.

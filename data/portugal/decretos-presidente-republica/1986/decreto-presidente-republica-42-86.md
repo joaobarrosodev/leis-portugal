@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:172563:por
 title: Decreto do Presidente da República n.º 42/86
 short_title: null
-summary: Reduz, por indulto, em dezasseis meses de prisão a pena residual de prisão aplicada a Domingos da Florência Silvério
-  no processo n.º 215/84 do Tribunal Judicial da Comarca de Peniche
+summary: Reduz, por indulto, em dezasseis meses de prisão a pena residual de prisão aplicada a [nome] no processo n.º [número]
+  do Tribunal Judicial da Comarca de Peniche
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Domingos da Florência Silvério, de 74 anos de idade, no processo n.º 215/84 do Tribunal Judicial da Comarca de Peniche é reduzida, por indulto, em dezasseis meses de prisão.
+A pena residual de prisão aplicada a [nome], de 74 anos de idade, no processo n.º [número] do Tribunal Judicial da Comarca de Peniche é reduzida, por indulto, em dezasseis meses de prisão.
 
 Assinado em 22 de Dezembro de 1986.
 

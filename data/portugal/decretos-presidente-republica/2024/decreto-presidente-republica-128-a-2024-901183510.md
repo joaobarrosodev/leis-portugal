@@ -4,7 +4,7 @@ id: pt:dre:901183510:por
 title: Decreto do Presidente da República n.º 128-A/2024
 short_title: null
 summary: É indultado parcialmente do remanescente da pena de prisão, tendo por referência o meio da pena em 26 de junho de
-  2028, aplicada a João Manuel Mendão Gonçalo, por razões humanitárias.
+  2028, aplicada a [nome], por razões humanitárias.
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -102,4 +102,4 @@ de 23 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultado parcialmente do remanescente da pena de prisão, com efeitos a 26 de junho de 2028, aplicada a João Manuel Mendão Gonçalo, por razões humanitárias.
+É indultado parcialmente do remanescente da pena de prisão, com efeitos a 26 de junho de 2028, aplicada a [nome], por razões humanitárias.

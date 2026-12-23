@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:672835:por
 title: Decreto do Presidente da República n.º 69/88
 short_title: null
-summary: Reduz, por indulto, em dezoito meses de prisão a pena residual de prisão aplicada a Maria de Jesus Bastos no processo
-  n.º 1068/83 da 3.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca de Albergaria-a-Velha
+summary: Reduz, por indulto, em dezoito meses de prisão a pena residual de prisão aplicada a [nome] no processo n.º [número]
+  da 3.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca de Albergaria-a-Velha
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, seguinte:
 
-A pena residual de prisão aplicada a Maria de Jesus Bastos, de 65 anos de idade, no processo n.º 1068/83 da 3.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca de Albergaria-a-Velha é reduzida, por indulto, em dezoito meses de prisão.
+A pena residual de prisão aplicada a [nome], de 65 anos de idade, no processo n.º [número] da 3.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca de Albergaria-a-Velha é reduzida, por indulto, em dezoito meses de prisão.
 
 Assinado em 22 de Dezembro de 1988.
 

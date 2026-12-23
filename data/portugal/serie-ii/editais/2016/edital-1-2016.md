@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:72991366:por
 title: Edital n.º 1/2016
 short_title: null
-summary: Torna pública a suspensão da inscrição na Ordem dos Advogados do senhor Dr. José Martins
+summary: Torna pública a suspensão da inscrição na Ordem dos Advogados do senhor Dr. [nome]
 jurisdiction: portugal
 territory: null
 document_type: edital
@@ -86,7 +86,7 @@ validation:
 
 # Edital n.º 1/2016
 
-Rui Santos, Presidente do Conselho de Deontologia de Lisboa faz saber, nos termos do artigo 202.º do Estatuto da Ordem dos Advogados ([Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273) de 09 de setembro) que, no âmbito dos autos de processo disciplinar n.º 674/2006-L/D e apensos, que correram termos por este Conselho e nos quais é arguido o Senhor Dr. José Martins, com a cédula profissional n.º 7996L, foi determinada a suspensão por tempo indeterminado da inscrição do referido Senhor Advogado arguido, em razão do incumprimento das penas acessórias em que foi condenado e por aplicação das alíneas c) do artigo 143.º do mesmo diploma legal. A presente medida de suspensão terá início no dia seguinte ao levantamento da suspensão da inscrição, situação em que presentemente se encontra.
+Rui Santos, Presidente do Conselho de Deontologia de Lisboa faz saber, nos termos do artigo 202.º do Estatuto da Ordem dos Advogados ([Lei n.º 145/2015](https://diariodarepublica.pt/dr/detalhe/lei/145-2015-70236273) de 09 de setembro) que, no âmbito dos autos de processo disciplinar n.º [número] e apensos, que correram termos por este Conselho e nos quais é arguido o Senhor Dr. [nome], com a cédula profissional n.º [número], foi determinada a suspensão por tempo indeterminado da inscrição do referido Senhor Advogado arguido, em razão do incumprimento das penas acessórias em que foi condenado e por aplicação das alíneas c) do artigo 143.º do mesmo diploma legal. A presente medida de suspensão terá início no dia seguinte ao levantamento da suspensão da inscrição, situação em que presentemente se encontra.
 
 15 de dezembro de 2015. - O Presidente do Conselho de Deontologia de Lisboa da Ordem dos Advogados, Rui Santos.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:672832:por
 title: Decreto do Presidente da República n.º 94/88
 short_title: null
-summary: Reduz, por indulto, em seis meses de prisão a pena residual de prisão aplicada a Maria Paula Moreira da Conceição
-  Santos Cotrim no processo n.º 2083/87 da 1.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Sintra
+summary: Reduz, por indulto, em seis meses de prisão a pena residual de prisão aplicada a [nome] no processo n.º [número]
+  da 1.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Sintra
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Maria Paula Moreira da Conceição Santos Cotrim, de 36 anos de idade, no processo n.º 2083/87 da 1.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Sintra é reduzida, por indulto, em seis meses de prisão.
+A pena residual de prisão aplicada a [nome], de 36 anos de idade, no processo n.º [número] da 1.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Sintra é reduzida, por indulto, em seis meses de prisão.
 
 Assinado em 22 de Dezembro de 1988.
 

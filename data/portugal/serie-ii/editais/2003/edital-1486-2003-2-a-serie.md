@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 1486/2003 (2.ª série)
 
-Edital n.º 1486/2003 (2.ª série). - Para os devidos efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 4 de Dezembro de 2003, é dada sem efeito a suspensão da inscrição do Dr. Francisco Rodrigues (CP 2223-L), que consta no edital n.º 1160/2003, publicado no Diário da República, 2.ª série, n.º 164, de 30 de Outubro de 2003, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
+Edital n.º 1486/2003 (2.ª série). - Para os devidos efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 4 de Dezembro de 2003, é dada sem efeito a suspensão da inscrição do Dr. [nome] (CP [número]), que consta no edital n.º 1160/2003, publicado no Diário da República, 2.ª série, n.º 164, de 30 de Outubro de 2003, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
 
 4 de Dezembro de 2003. - O Bastonário, José Miguel Júdice.

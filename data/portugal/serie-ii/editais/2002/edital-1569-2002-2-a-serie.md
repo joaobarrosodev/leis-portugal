@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 1569/2002 (2.ª série)
 
-Edital n.º 1569/2002 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 22 de Maio de 1997, é dada sem efeito a suspensão do Dr. António Torres, publicada no Diário da República, 2.ª série, n.º 142, de 23 de Junho de 1997, edital n.º 130/97, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 1569/2002 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 22 de Maio de 1997, é dada sem efeito a suspensão do Dr. [nome], publicada no Diário da República, 2.ª série, n.º 142, de 23 de Junho de 1997, edital n.º 130/97, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 22 de Novembro de 2002. - O Bastonário, José Miguel Júdice.

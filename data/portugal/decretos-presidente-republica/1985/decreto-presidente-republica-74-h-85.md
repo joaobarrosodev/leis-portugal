@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:226252:por
 title: Decreto do Presidente da República n.º 74-H/85
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Manuel Francisco Pereira
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Manuel Francisco Pereira, de 28 anos de idade, no processo n.º 39/82 da 1.ª Secção do 1.º Juízo Criminal da Comarca do Porto, é reduzida, por indulto, em 6 meses de prisão.
+A pena residual de prisão aplicada a [nome], de 28 anos de idade, no processo n.º [número] da 1.ª Secção do 1.º Juízo Criminal da Comarca do Porto, é reduzida, por indulto, em 6 meses de prisão.
 
 Assinado em 21 de Dezembro de 1985.
 

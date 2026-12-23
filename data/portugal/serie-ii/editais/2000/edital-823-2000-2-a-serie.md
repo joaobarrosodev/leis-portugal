@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 823/2000 (2.ª série)
 
-Edital n.º 823/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por acórdão do Conselho Distrital do Porto, confirmado pelo conselho superior em acórdão proferido em 20 de Junho de 2000, foi aplicada ao Dr. José Portela da Silva, advogado, inscrito pela comarca de Vila Nova de Famalicão, a pena de suspensão da actividade de advocacia por um ano, em conformidade com o disposto na alínea e) do artigo 103.º do Estatuto da Ordem dos Advogados, por violação do disposto nos n.os 1 e 3 do artigo 76.º, nas alíneas a) e c) do artigo 79.º e nas alíneas g) e h) do artigo 83.º do Estatuto da Ordem dos Advogados.
+Edital n.º 823/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por acórdão do Conselho Distrital do Porto, confirmado pelo conselho superior em acórdão proferido em 20 de Junho de 2000, foi aplicada ao Dr. [nome], advogado, inscrito pela comarca de Vila Nova de Famalicão, a pena de suspensão da actividade de advocacia por um ano, em conformidade com o disposto na alínea e) do artigo 103.º do Estatuto da Ordem dos Advogados, por violação do disposto nos n.os 1 e 3 do artigo 76.º, nas alíneas a) e c) do artigo 79.º e nas alíneas g) e h) do artigo 83.º do Estatuto da Ordem dos Advogados.
 
 O cumprimento da pena teve início a 25 de Novembro de 2000.
 

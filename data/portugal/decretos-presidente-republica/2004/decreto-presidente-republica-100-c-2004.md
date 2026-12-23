@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:292705:por
 title: Decreto do Presidente da República n.º 100-C/2004
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a José Luís Gutierrez Hernandez
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a José Luís Gutierrez Hernandez, de 38 anos de idade, no processo n.º 950/02.0SKLSB, da 2.ª Secção da 8.ª Vara Criminal de Lisboa, é revogada, por indulto, por razões humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 38 anos de idade, no processo n.º [número], da 2.ª Secção da 8.ª Vara Criminal de Lisboa, é revogada, por indulto, por razões humanitárias.
 
 Assinado em 22 de Dezembro de 2004.
 

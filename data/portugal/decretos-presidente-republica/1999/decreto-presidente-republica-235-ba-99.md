@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:380688:por
 title: Decreto do Presidente da República n.º 235-BA/99
 short_title: null
-summary: Reduz, por indulto, em três meses de prisão a pena residual de prisão aplicada a Eduardo Moreira do Espírito Santo
+summary: Reduz, por indulto, em três meses de prisão a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Eduardo Moreira do Espírito Santo, de 37 anos de idade, no processo n.º 37/C/26/G/94 do Supremo Tribunal Militar é reduzida, por indulto, em três meses de prisão.
+A pena residual de prisão aplicada a [nome], de 37 anos de idade, no processo n.º [número] do Supremo Tribunal Militar é reduzida, por indulto, em três meses de prisão.
 
 Assinado em 15 de Dezembro de 1999.
 

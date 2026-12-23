@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:676668:por
 title: Decreto n.º 136-E/82
 short_title: null
-summary: Comuta a pena residual aplicada a José Manuel Pinto
+summary: Comuta a pena residual aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena residual de 13 anos, 7 meses e 6 dias, aplicada a José Manuel Pinto pelo Acórdão de 23 de Novembro de 1979 do Tribunal Judicial da Comarca de Vila Nova de Famalicão, proferido no processo n.º 566/78, para a pena de 9 anos, 1 mês e 6 dias de prisão maior.
+É comutada a pena residual de 13 anos, 7 meses e 6 dias, aplicada a [nome] pelo Acórdão de 23 de Novembro de 1979 do Tribunal Judicial da Comarca de Vila Nova de Famalicão, proferido no processo n.º [número], para a pena de 9 anos, 1 mês e 6 dias de prisão maior.
 
 Assinado em 22 de Dezembro de 1982.
 

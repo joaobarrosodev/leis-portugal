@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:660769:por
 title: Decreto do Presidente da República n.º 25/84
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a José dos Santos Nogueira
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 25 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos da alínea e) do n.º 1 do artigo 137.º da Constituição, o seguinte:
 
-A pena residual de 10 anos, 10 meses e 6 dias de prisão aplicada a José dos Santos Nogueira no processo n.º 169/80 da 1.ª Secção do 3.º Juízo Criminal de Lisboa é reduzida, por indulto, em 2 anos de prisão.
+A pena residual de 10 anos, 10 meses e 6 dias de prisão aplicada a [nome] no processo n.º [número] da 1.ª Secção do 3.º Juízo Criminal de Lisboa é reduzida, por indulto, em 2 anos de prisão.
 
 Assinado em 22 de Dezembro de 1983.
 

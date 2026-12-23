@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:668481:por
 title: Decreto do Presidente da República n.º 54-Z/2002
 short_title: null
-summary: Revoga, por indulto, por razões humanitárias, a pena acessória de expulsão do País aplicada a Maricela Haydee Perez
-  Alvarado
+summary: Revoga, por indulto, por razões humanitárias, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Maricela Haydee Perez Alvarado, de 28 anos de idade, no processo n.º 3/2000 da 1.ª Secção da 4.ª Vara Criminal de Lisboa é revogada, por indulto, por razões humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 28 anos de idade, no processo n.º [número] da 1.ª Secção da 4.ª Vara Criminal de Lisboa é revogada, por indulto, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

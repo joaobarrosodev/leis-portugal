@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:374041:por
 title: Decreto do Presidente da República n.º 62-J/2001
 short_title: null
-summary: Reduz, por indulto, em três anos de prisão, por razões humanitárias, a pena residual de prisão aplicada a Joaquim
-  Correia
+summary: Reduz, por indulto, em três anos de prisão, por razões humanitárias, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 21 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Joaquim Correia, de 83 anos de idade, no processo n.º 404/98.7GAALQ do 1.º Juízo do Tribunal Judicial da Comarca de Alenquer é reduzida, por indulto, em três anos de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 83 anos de idade, no processo n.º [número] do 1.º Juízo do Tribunal Judicial da Comarca de Alenquer é reduzida, por indulto, em três anos de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

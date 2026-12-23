@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:416793:por
 title: Decreto do Presidente da República n.º 120-A/2009
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Fernando Monteiro Tavares
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Fernando Monteiro Tavares, de 46 anos de idade, no processo n.º 1677/04.3PAPTM, do 2.º Juízo Competência Criminal do Tribunal de Família e Menores e de Comarca de Portimão, é revogada, por indulto, por razões humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 46 anos de idade, no processo n.º [número], do 2.º Juízo Competência Criminal do Tribunal de Família e Menores e de Comarca de Portimão, é revogada, por indulto, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

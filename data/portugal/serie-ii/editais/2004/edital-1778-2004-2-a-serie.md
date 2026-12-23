@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 1778/2004 (2.ª série)
 
-Edital n.º 1778/2004 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 17 de Setembro de 2004, é dada sem efeito a suspensão da inscrição do Dr. Correia de Almeida (cédula profissional n.º 9296-L) que consta do edital n.º 858/2004, publicado no Diário da República, 2.ª série, n.º 163, de 13 de Julho de 2004, tendo sido, neste data, efectuados todos os averbamentos e comunicações.
+Edital n.º 1778/2004 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 17 de Setembro de 2004, é dada sem efeito a suspensão da inscrição do Dr. [nome] (cédula profissional n.º [número]) que consta do edital n.º 858/2004, publicado no Diário da República, 2.ª série, n.º 163, de 13 de Julho de 2004, tendo sido, neste data, efectuados todos os averbamentos e comunicações.
 
 17 de Setembro de 2004. - O Bastonário, José Miguel Júdice.

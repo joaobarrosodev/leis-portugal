@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 840/2000 (2.ª série)
 
-Edital n.º 840/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por acórdão do Conselho Distrital do Porto, no processo disciplinar n.º 128/96, foi aplicada ao Dr. Manuel Cunha Lima, advogado inscrito pela comarca do Porto, a pena de suspensão da actividade de advocacia por um ano, em conformidade com o disposto na alínea e) do artigo 103.º do Estatuto da Ordem dos Advogados, por violação do disposto nos n.os 1 e 3 do artigo 76.º, da alínea a) do artigo 79.º e das alíneas g) e h) do artigo 83.º do Estatuto da Ordem dos Advogados. O cumprimento da pena teve início a 12 de Dezembro de 2000.
+Edital n.º 840/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por acórdão do Conselho Distrital do Porto, no processo disciplinar n.º [número], foi aplicada ao Dr. [nome], advogado inscrito pela comarca do Porto, a pena de suspensão da actividade de advocacia por um ano, em conformidade com o disposto na alínea e) do artigo 103.º do Estatuto da Ordem dos Advogados, por violação do disposto nos n.os 1 e 3 do artigo 76.º, da alínea a) do artigo 79.º e das alíneas g) e h) do artigo 83.º do Estatuto da Ordem dos Advogados. O cumprimento da pena teve início a 12 de Dezembro de 2000.
 
 15 de Dezembro de 2000. - O Bastonário, António Pires de Lima.

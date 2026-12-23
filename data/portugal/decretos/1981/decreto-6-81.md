@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:570350:por
 title: Decreto n.º 6/81
 short_title: null
-summary: Comuta a pena de oito anos de prisão maior imposta a José Dias de Oliveira
+summary: Comuta a pena de oito anos de prisão maior imposta a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -88,7 +88,7 @@ de 9 de Janeiro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de oito anos de prisão maior imposta a José Dias de Oliveira pelo Acórdão de 24 de Fevereiro de 1979 do Supremo Tribunal de Justiça (processo n.º 306/77 do 4.º Juízo Criminal de Lisboa) para a pena de seis anos de prisão maior.
+É comutada a pena de oito anos de prisão maior imposta a [nome] pelo Acórdão de 24 de Fevereiro de 1979 do Supremo Tribunal de Justiça (processo n.º [número] do 4.º Juízo Criminal de Lisboa) para a pena de seis anos de prisão maior.
 
 Assinado em 22 de Dezembro de 1980.
 

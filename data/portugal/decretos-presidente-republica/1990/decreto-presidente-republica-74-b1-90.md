@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:237843:por
 title: Decreto do Presidente da República n.º 74-B1/90
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Cassimo Teixeira
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Cassimo Teixeira, de 33 anos de idade, no processo n.º 381/89 da 2.ª Secção do 4.º Juízo do Tribunal Judicial da Comarca de Loures é revogada por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 33 anos de idade, no processo n.º [número] da 2.ª Secção do 4.º Juízo do Tribunal Judicial da Comarca de Loures é revogada por indulto.
 
 Assinado em 22 de Dezembro de 1990.
 

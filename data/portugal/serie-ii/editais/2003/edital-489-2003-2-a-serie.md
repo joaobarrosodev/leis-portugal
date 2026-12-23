@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 489/2003 (2.ª série)
 
-Edital n.º 489/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por despacho do presidente do conselho distrital de Coimbra, de 1 de Junho de 1999, foi levantada a suspensão da inscrição do advogado Dr. Óscar Santos, com efeitos a partir de 1 de Junho de 1999, por ter cumprido a pena aplicada no processo disciplinar n.º 13/D/95.
+Edital n.º 489/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por despacho do presidente do conselho distrital de Coimbra, de 1 de Junho de 1999, foi levantada a suspensão da inscrição do advogado Dr. [nome], com efeitos a partir de 1 de Junho de 1999, por ter cumprido a pena aplicada no processo disciplinar n.º [número].
 
 24 de Março de 2003. - O Bastonário, José Miguel Júdice.

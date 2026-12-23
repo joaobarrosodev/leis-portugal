@@ -4,7 +4,7 @@ id: pt:dre:374033:por
 title: Decreto do Presidente da República n.º 62-B/2001
 short_title: null
 summary: Reduz, por indulto, em três anos e dois meses de prisão, por razões humanitárias, a pena residual de prisão aplicada
-  a Doroteia Semedo da Lomba
+  a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 21 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Doroteia Semedo da Lomba, de 45 anos de idade, no processo n.º 290/99 (NUIPC 543/99.7GLSB) da 3.ª Secção da 6.ª Vara Criminal de Lisboa é reduzida, por indulto, em três anos e dois meses de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 45 anos de idade, no processo n.º [número] (NUIPC 543/99.7GLSB) da 3.ª Secção da 6.ª Vara Criminal de Lisboa é reduzida, por indulto, em três anos e dois meses de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

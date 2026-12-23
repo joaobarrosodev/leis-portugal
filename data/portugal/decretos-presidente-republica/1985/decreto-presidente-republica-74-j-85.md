@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:226254:por
 title: Decreto do Presidente da República n.º 74-J/85
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a António Cássio Nunes
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a António Cássio Nunes, de 25 anos de idade, no processo n.º 135/80 do Tribunal Judicial da Comarca de São Vicente, é reduzida, por indulto, em 4 meses e 7 dias.
+A pena residual de prisão aplicada a [nome], de 25 anos de idade, no processo n.º [número] do Tribunal Judicial da Comarca de São Vicente, é reduzida, por indulto, em 4 meses e 7 dias.
 
 Assinado em 21 de Dezembro de 1985.
 
