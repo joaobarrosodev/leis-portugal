@@ -12,6 +12,7 @@ Só o que está em aberto. O que já foi feito saiu daqui a 7/12/2026: fica no h
 ## Opus 5.6: passa a ser o modelo da aplicação (decisão do João, 23/12)
 
 - **Decidido depois de medido** (n = 110 com fonte e 10 sem resposta, três juízes às cegas): 74 certas nos dois; não certas, 7 no 5.5 e 4 no 5.6. O 5.6 não ficou pior. As ressalvas estão no `rag/README.md`.
+- **O Fable 5.2 também foi medido** nas mesmas perguntas, com os três modelos julgados de novo (n = 110 com fonte): certas / não certas, 70 / 7, contra 74 / 4 do 5.6 e 73 / 8 do 5.5. Custa o dobro por token. O João fica com o 5.6 para já (23/12).
 - **Só chega às pessoas na próxima versão da aplicação.** Quem já gravou o modelo nas Definições fica com o que escolheu.
 - **Os resultados publicados (cerca de 95%) continuam a ser do Opus 5.5** e dizem-no; não foram refeitos com o 5.6.
 - **Retenção:** o 5.6 exige que a conta aceite guardar os pedidos 30 dias. Quem não aceita escolhe o 5.5, que continua ativo pelo menos até 22/9/2027.
