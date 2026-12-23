@@ -32,6 +32,23 @@ Ressalvas:
 - os textos ingleses até meados dos anos 80 vêm em maiúsculas, como estão no CELLAR;
 - as tabelas ficam com uma célula por linha.
 
+## O que se recolheu
+
+Acórdãos, recolha completa de 23/12/2026 (o catálogo também traz sumários e resumos com o mesmo tipo, que ficam de fora):
+
+| Tribunal | Acórdãos | Em português | Só em inglês | Só noutra língua | Sem ficheiro no CELLAR |
+|---|--:|--:|--:|--:|--:|
+| Tribunal de Justiça | 15.534 | 12.706 | 2.076 | 752 | 0 |
+| Tribunal Geral | 10.058 | 4.383 | 1.880 | 2.482 | 1.313 |
+| Tribunal da Função Pública | 720 | 243 | 56 | 420 | 1 |
+| **Total** | **26.312** | **17.332** | **4.012** | **3.654** | **1.314** |
+
+- Dos 17.332 em português, 1.036 são abreviados: nenhuma das línguas vistas traz a fundamentação.
+- Dos 3.654 só noutra língua, 1.701 estão em francês.
+- Em 1.142 dos que ficaram noutra língua há um texto oficial português abreviado, guardado em `resumo_pt`.
+- Por traduzir: 7.666 acórdãos, 327,5 milhões de caracteres (62,6 milhões do Tribunal de Justiça).
+- O CELLAR responde HTTP 202 sem dados quando recebe pedidos a mais. O coletor espera e repete, e para ao fim de três listagens recusadas seguidas.
+
 ## O que falta
 
 - A limpeza de nomes, contactos e identificadores (`leis-portugal anonimizar`) e a medição do que escapa. Os acórdãos trazem nomes de pessoas singulares, sobretudo os mais antigos. Nada se publica antes disso e do sim do João.
