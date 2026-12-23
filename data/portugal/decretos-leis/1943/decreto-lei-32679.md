@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32679-1943-594104
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32679-1943-594104
+  content_url: https://files.diariodarepublica.pt/1s/1943/02/04100/01300130.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:44:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 07f8664b497fd2e902f91d80a202f44600d0a138e7209ee1792d6e922269fdca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,52 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:44:29Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32679
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/02/04100/01300130.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/02/04100/01300130.pdf)
+
+Usando da: faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreia e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Quando a nomeação para qualquer cargo do Estado ou dos corpos administrativos recaia em indivíduo que se encontre prestando serviço militar, considerar-se-á preenchida 2a respectiva vaga, devendo ao nomeado dar-se posse logo que regresse daquele serviço se à sua apresentação se fizer no prazo de trinta dias a contar do licenciamento.
+
+Art. 2.º Se a qualquer funcionário do Estado ou dos corpos administrativos couber ser promovido emquanto se encontrar prestando serviço militar, ser-lhe-á dada posse do novo cargo quando se verificar a sua apresentação de regresso daquele serviço, fazendo-se a declaração, no auto, de que a antiguidade se conta a partir da data da publicação do diploma de promoção.
+
+Art. 3.º Quando o funcionário chamado obrigatôriamente a prestar serviço militar não possa comparecer a prestar provas em concurso para promoção,: prestará essas provas em seguida à cessação do serviço militar, e, conforme a sua classificação, irá ocupar o lugar que lhe competir na escala.
+
+§ 1.º Reconhecendo-se que o funcionário, pela altura em que ingressa na escala, já devia ter sido promovido, far-se-á imediatamente a sua promoção, indo ocupar o lugar que lhe pertença, mas sem o preenchimento da vaga aberta na anterior categoria.
+
+§ 2.º Em execução do disposto no parágrafo anterior, considerar-se-á o respectivo quadro transitôriamente alterado pela forma ali indicada, até que se dê a primeira vaga em lugar da categoria daquela em que se fez a promoção. |
+
+§ 3.º A diferença de vencimento, no ano em que se fizer à promoção, será paga pelas sobras da respectiva verba ou, não as havendo, por refôrço da mesma.
+
+“2 Art. 4.º Se fôr absolutamente necessário admitir pessoal para suprir a falta de funcionários do Estado ou dos corpos administrativos que se encontrem prestando serviço militar, e se não se tratar de caso previsto no decreto-lei n.º 32:394, de 17 de Novembro de 1942, fuv-se-ão nomeações provisórias para os lugares de entrada dos respectivos quadros, adoptundo-se a seguinte ordem de preferência:
+
+a) Candidatos habilitados em concurso, pela ordem de classificação, que reúnam todas as condições;
+
+d) Quaisquer indivíduos estranhos, com as habilitações necessárias.
+
+§ único. Os correspondentes vencimentos serão abonados em conta das respectivas dotações orçamentais. + Art. 5.º Às nomeações provisórias feitas ao abrigo do disposto no artigo anterior caducam imediatamente à entrada ou ao regresso ao serviço do funcionário substituído ou quando se reconheça que o nomeado provisôriamente não convém ao serviço, mas mantêm-se, no caso de vagarem os cargos cujos titulares estavam substituídos, até ao preenchimento das respectivas vacaturas.
+
+Art. 6.º Os indivíduos nomeados provisôriamente de entre os designados na alínea a) do artigo 4.º poderão vir a ocupar vagas das respectivas categorias no mesmo serviço mediante proposta fundamentada do seu director ou chefe e despacho do Ministro competente.
+
+Publique-se € cumpra-se com nêle se contém.
+
+Paços do Govêrno da República, 20 de Fevereiro de 1943. — ANTÓNIO ÓSCAR DE FraGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra— João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.
+
+————DCR—————
+
+Direcção Geral das Contribuições e Impostos

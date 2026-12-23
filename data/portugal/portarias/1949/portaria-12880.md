@@ -24,9 +24,21 @@ publication:
   pages: 472 - 472
   pdf_url: https://files.diariodarepublica.pt/1s/1949/06/14000/04720472.pdf
 entry_into_force_dates: []
+entry_into_force:
+  date: null
+  rule: em 1 de Julho próximo
+  method: clausula
+  article: n-4
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +57,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12880-1949-260974
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12880-1949-260974
+  content_url: https://files.diariodarepublica.pt/1s/1949/06/14000/04720472.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:10:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: af4952a273fdbdbf7ba52c6628237eb42818f90dc6e8190b03a356bf8fbc79ce
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +82,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:10:52Z'
+  checked_at: '2026-12-23T14:49:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12880
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/06/14000/04720472.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/06/14000/04720472.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Economia, o seguinte:
+
+1.º O diferencial de 341(7; a que se refere o n.º 3.º do despacho publicado no Diário do Governo, 1.º série, de 9 do corrente, é elevado para 542(9).
+
+2.º É reduzido para 816(9) o diferencial a receber do Fundo de abastecimento pelas companhias distribuidoras de petróleo por cada litro entregue ao consumo.
+
+3.º O diferencial de 806(3) a entregar ao Fundo de abastecimento, por cada litro de gasóleo entregue ao consumo, é alterado para 515(9).
+
+4.º A presente portaria entra em vigor em 1 de Julho próximo.
+
+Ministério da Economia, 29 de Junho de 1949. — O Ministro da Economia, António Júlio de Castro Fernandes.

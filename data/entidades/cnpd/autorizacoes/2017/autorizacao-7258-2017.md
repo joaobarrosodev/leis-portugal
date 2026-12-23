@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:107161
 title: Autorização da CNPD n.º 7258/2017
 short_title: null
-summary: Hugo Duarte Alves da Costa Ferreira — Investigação clínica - Procalcitonin in Cardiac Surgery
+summary: '[nome] — Investigação clínica - Procalcitonin in Cardiac Surgery'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Hugo Duarte Alves da Costa Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 7258 12017
 I. Pedido
-Hugo Duarte Alves da Costa Ferreira notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo clínico sem intervenção intitulado ® Procalcitonin in Cardiac Surgery".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo clínico sem intervenção intitulado ® Procalcitonin in Cardiac Surgery".
 O responsável declarou que os participantes não serão identificados por um código criado especialmente para este estudo, mas pelo número do processo clínico.
 As categorias de dados que o responsável pretende recolher são as seguintes: género; dados antropométricos; dados da história clínica; dados de exame físico; dados de exames complementares de diagnóstico; dados de medicamentação prévia e concomitante; dados relativos de qualidade de vida/efeitos psicológicos e eventos adversos.
 É recolhido o consentimento expresso do participante ou do seu representante legal.
@@ -127,7 +127,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 Processo n.º 8884/2017 2v.
 condições e limites fixados na referida Deliberação n.° 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda da condição acima referida, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Hugo Duarte Alves da Costa Ferreira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo clínico sem intervenção intitulado "Procalcitonin in Cardiac Surgery";
 Categoria de Dados pessoais tratados: código de participante; género; dados antropométricos; dados da história clínica; dados de exame físico; dados de exames complementares de diagnóstico; dados de medicamentação prévia e concomitante; dados relativos de qualidade de vida/efeitos psicológicos e eventos adversos;
 Entidades a quem podem ser comunicados: Não há;

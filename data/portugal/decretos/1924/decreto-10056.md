@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10056-1924-546830
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10056-1924-546830
+  content_url: https://files.diariodarepublica.pt/1s/1924/08/19600/11731173.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:38:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dd260f89ce7560e2b3642629da16a095802e2c562077078b62a54fa4d635ef0b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:38:09Z'
+  checked_at: '2026-12-23T14:46:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10056
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/19600/11731173.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/19600/11731173.pdf)
+
+Considerando que se torna indispensável elaborar o relatório da sindicância determinada pelo decreton.º 7:814, de 17 de Novembro de 1921, já realizada aos Transportes Marítimos do Estado, sem. prejuízo da sua continuação, nos termos da lei; |
+
+Considerando que ao juiz sindicante, nomeado por decreto de 22 de Novembro de 1921, não foi possível elaborar êsse relatório, como se constata da inspecção judicial feita aos trabalhos efectuados pelo referido magistrado; '
+
+Considerando que o Conselho Superior Judiciário, no acórdão de 20 de Junho findo, proferido sôbre a referida inspecção, é de parecer que ao magistrado sindicante deveria ser concedido um prazo não inferior a dois meses para organizar o respectivo relatório:
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, tendo ouvido o Conselho de Ministros, decretar o seguinte: '
+
+Artigo 1.º É concedido ao juiz sindicante aos Transportes Marítimos do Estado, nomeado por decreto de 22 de Novembro de 1921, o prazo até 15 de Novembro próximo para elaborar e apresentar o relatório da mesma sindicância, sem prejuízo das suas funções na Procuradoria Geral da República e sem direito à gratificação a que se refere o citado decreto.
+
+Art. 2.º Ao referido magistrado serão facultados, para exame e extracção dos necessários elementos, todos os processos por êle instaurados, sem prejuízo, quanto aos pendentes, do sou regular andamento.
+
+Art. 3.º Todas as despesas a fazer com o relatório serão pagas pelos fundos dos Transportes Marítimos do Estado, nos termos do $& único do artigo 3.º do decreto n.º 7:814, de 17 do Novembro de 1921,
+
+Art. 4.º Ficam revogadas todas as disposições em contrário.
+
+O Prasidente do Ministério e Ministro do Interior e os Ministros da Justiça e dos Cultos, da Guerra, da Marinhã e do Comércio e Comunicações assim o tennam entendido e façam executar. Paços do Govôêrno da República, 30 de Agosto de 1924.— MANUEL TEIXEIRA Go-MES — Alfredo Rodrigues Gaspar — João Catanho de Meneses — Ernesto Maria Vieira da Rocha — Fernando Augusto Pereira da Silva— Henrique Sátiro Lopes Pires Monteiro. DES
+
+| Administração Geral das Estradas e Turismo

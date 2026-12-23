@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14854-1928-263969
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14854-1928-263969
+  content_url: https://files.diariodarepublica.pt/1s/1928/01/00600/00600060.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:19:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bc4e78b804c3a08dc4d02b08b09906495c914c71c4504a1953c865dbd0255d46
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:19:22Z'
+  checked_at: '2026-12-23T14:47:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14854
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/00600/00600060.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/00600/00600060.pdf)
+
+Considerando que o artigo 8.º do decreto n.º 13:868, de 29 de Junho do corrente ano, preceitua que as provas de cultura geral do concurso para inspectores de círculos escolares devem ser apreciadas pelo júri sómente depois de as haverem terminado todos os candidatos ;
+
+Considerando que do disposto no artigo 19.º do mesmo decreto pode inferir-se que não a todos os candidatos quo se submeterem ao exame de cultura geral, mas ape-. nas aos que nêle forem aprovados, serão relevadas as faltas que derem ao serviço nas suas escolas por motivo da prestação de provas, e que só estes terão direito a todos os vencimentos e subsídios ;
+
+Considerando porém que todos os candidatos têm de acompanhar os trabalhos do concurso até se proceder ao apuramento das referidas provas de cultura geral, não sendo justo que só aos apurados nessas provas sejam relevadas as respectivas faltas;
+
+Sendo indispensável portanto esclarecer o que dispõe o decreto n.º 13:863, no seu citado artigo 19.º;
+
+Usando da faculdade que me contere o n.º 2.º do artio, 2.º do decreto n.º 12:740, de 26 de Novembro de
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte:
+
+Artigo 1.º É aplicável a todos os candidatos que prestarem as provas de cultura geral do concurso para inspectores de círculo a doutrina do artigo 19.º do decreto n.º 13:863, de 29 de Junho de 1927.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 9 de Janeiro de 1928. — AntTÓNIO OÓscar DE FRAGOSO. Carmona — José Alfredo Mendes de Magalhães.
+
+Impemnsa Nacronar DE LISROA

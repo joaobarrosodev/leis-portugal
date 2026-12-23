@@ -136,7 +136,7 @@ Dados Pessoais:
 
 Nome: Ana Cláudia Feio Ferro de Carvalho.
 
-Data de nascimento: 12 de julho de 1973.
+Data de nascimento: [data].
 
 Nacionalidade: Portuguesa.
 
@@ -170,7 +170,7 @@ Dados Pessoais:
 
 Nome: Maria Margarida Lima da Silva Mata.
 
-Data de nascimento: 17 de outubro de 1964.
+Data de nascimento: [data].
 
 Nacionalidade: Portuguesa.
 
@@ -200,7 +200,7 @@ Dados Pessoais:
 
 Nome: Nuno Pedro de Brito Palma.
 
-Data de nascimento: 3 de dezembro de 1969.
+Data de nascimento: [data].
 
 Nacionalidade: Portuguesa.
 
@@ -236,7 +236,7 @@ Dados pessoais:
 
 Nome: Teresa Michele Dias Loureiro Cambraia Branco.
 
-Data de nascimento: 3 de outubro de 1972.
+Data de nascimento: [data].
 
 Nacionalidade: Portuguesa.
 
@@ -272,7 +272,7 @@ Dados Pessoais:
 
 Nome: Ana Luísa Antunes Pinto Machado.
 
-Data de nascimento: 18 de junho de 1968.
+Data de nascimento: [data].
 
 Nacionalidade: Portuguesa.
 
@@ -300,7 +300,7 @@ Dados Pessoais:
 
 Nome: Maria João Andrade de Almeida Dias Ferreira.
 
-Data de nascimento: 14 de julho de 1955.
+Data de nascimento: [data].
 
 Nacionalidade: Portuguesa.
 
@@ -344,7 +344,7 @@ Dados pessoais:
 
 Nome: Susana Cristina Gamito Fernandes Baptista.
 
-Data de nascimento: 6 de julho de 1977.
+Data de nascimento: [data].
 
 Nacionalidade: Portuguesa.
 

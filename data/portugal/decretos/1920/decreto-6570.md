@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6570-1920-630832
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6570-1920-630832
+  content_url: https://files.diariodarepublica.pt/1s/1920/04/08600/06260626.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:28:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 885c1d002fd978bdf8062388bfb13944e2cd85b84e0217d310c62ebb9e18d1db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:28:13Z'
+  checked_at: '2026-12-23T14:47:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6570
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/04/08600/06260626.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/04/08600/06260626.pdf)
+
+Tendo os industriais téxteis do norte do país e os respectivos comerciantes representado ao Govêrno sôbre os prejuizos que causava a execução imediata do decreto n.º 6:467; .
+
+E reconhecendo-se que algumas das mercadorias destinadas a exportação se encontravam já na fronteira;
+
+Atendendo a que o Govêrno tem a peito obtemperar por todos os meios à carestia da vida, opondo portanto embaraços a que o país fique privado de recursos ou produtos que lhe são preciosos e indispensáveis, não pretende porêm embaraçar o comércio e a indústria, criando-lhes dificuldades imprevistas, ou causando-lhes súbitamente perturbações às suas legitimas operações;
+
+Considerando tambêm que alguns produtos que, embora devam considerar-se tecidos, por consumirem quantidades limitadíssimas de matéria prima, não fazem falta à economia do país, e estão substituindo em determinados mercados estrangeiros axtefactos de proveniência alemã, com vantagem para a indústria e comércio nacionais:
+
+Hei por bem, sob. proposta do Ministro das Finanças e do Comércio e Comunicações, e usando das atribuições que são conferidas ao Govêrno pela lei n.º 933, de 9 de Fevereiro de 1920, decretar o seguinte:
+
+Artigo 1.º E permitida transitóriamente a saída do pais das fazendas tecidas ou de malha que estavam a despacho na data do decreto n.º 6:467.
+
+8 único. Os interessados que quiserem aproveitar-se da disposição dêste artigo terão de fazer a prova perante a Direcção Geral do Comércio e Indústria de que essas fazendas estão nas condições aqui estabelecidas, mediante requerimento acompanhado dos documentos bastantes.
+
+Art. 2.º Emquanto os preços por que são oferecidas ao gúblico no pais as fitas para puxadeiras de calçado, as fitas de nastro e as torcidas para candeeiros não subirem a ponto de que o Govêrno julgue conveniente recusar a licença para a sua exportação, consideram-se exceptuados das disposições do decreto n.º 6:467 os artefactos acima citados.
+
+O Ministro das Finanças e do Comércio e Comunicações assim o tenham entendido e façam executar. Paços do Governo da República, 24 de Abril de 1920. — Ax-TONIO JOSÉ DE ALMEIDA — Francisco de Pina Esteves Lopes — Anibal Lúcio de Azevedo.
+
+as = SOR
+
+8.º Nnepartição da Direcção Geral da Contabilidade Pública

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:69184
 title: Autorização da CNPD n.º 8844/2014
 short_title: null
-summary: 'Paulo Ricardo Machado Magalhães — Estudo "Avaliação Farmacométrica do Impacto Clínico de Polimorfismos Genéticos
-  do Citocromo P450 e da Glicoproteína-P na Farmacodinamia de antidepressivos: Fluoxetina, Paroxetina e Venlafaxina".'
+summary: '[nome] — Estudo "Avaliação Farmacométrica do Impacto Clínico de Polimorfismos Genéticos do Citocromo P450 e da Glicoproteína-P
+  na Farmacodinamia de antidepressivos: Fluoxetina, Paroxetina e Venlafaxina".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Paulo Ricardo Machado Magalhães'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 9844 12014
 I. Pedido
-Paulo Ricardo Machado Magalhães notificou à Comissão Nacional de Proteção de
+[nome] notificou à Comissão Nacional de Proteção de
 Dados (CNPD) um tratamento de dados pessoais, no âmbito da sua Tese de
 Doutoramento em Ciências Farmacêuticas, com a finalidade de elaborar um estudo clínico intitulado "Avaliação Farmacométrica do Impacto Clínico de Polimorfismos
 Genéticos do Citocromo P450 e da Glicoproteína-P na Farmacodinamia de
@@ -141,7 +141,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.º1 do artigo 27.
 °, al. a) do n.º 1 do artigo 28.° e artigo 30.º da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo, consignando-se o seguinte:
-Responsável pelo tratamento: Paulo Ricardo Machado Magalhães;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo "Avaliação Farmacométrica do Impacto Clínico de Polimorfismos
 Genéticos do Citocromo P450 e da Glicoproteína-P na Farmacodinamia de
 Antidepressivos: Fluoxetina, Paroxetina e Venlafaxina";

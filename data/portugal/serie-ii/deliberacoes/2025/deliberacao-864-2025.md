@@ -103,7 +103,7 @@ Nota curricular
 
 Nome: Ana Sofia Borrego Soares dos Santos Silva Dores.
 
-Naturalidade e data de nascimento: Lisboa, 29/01/1972
+Naturalidade e data de nascimento: Lisboa, [data]
 
 Formação Académica:
 

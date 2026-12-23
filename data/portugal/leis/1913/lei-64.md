@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/lei/64-1913-590919
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/lei/64-1913-590919
+  content_url: https://files.diariodarepublica.pt/1s/1913/07/16500/26502650.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:57:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8c9fc8f23817dbbbdd48b96009b5e762dea221beb5eef0e6b8f7462994422c53
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +78,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:57:22Z'
+  checked_at: '2026-12-23T14:46:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Lei n.º 64
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/16500/26502650.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/07/16500/26502650.pdf)
+
+Em nome da Nação, o Congresso da República decreta, e eu promulgó, a lei seguinte:
+
+Artigo 1.º Fica autorizada a Câmara Municipal do concelho de Serpa a municipalizar os serviços de abastecimento de água e luz, por meiú de electricidade na sua sede, bem como à construir um edifício destinado aos Pagos do Concelho, cadeia civil e demais repartições públicas a seu cargo, '
+
+Art. 2.º Para os fins consignados no artigo anterior é a câmara autorizada a contrair um empréstimo de 45.000$, cujo juro anual pão exceda a 6 por conto o amortizável em vinto e cinco antldades.
+
+§ único. O aludido empréstimo podcrá ser amortizado em prazo inforior ao determinado noste artigo, se os rendimentos municipais o permitirem,
+
+- Art. 3.º fésto empréstimo poderá ser contraído com a Caixa Geral do Depósitos e Instituições do Providência, qualquer banco, sociedades do crédito ou por acções, conformo melhor convier aos interôssos do município.
+
+Art. 4.º O mesmo empréstimo sorá exclusivamento dostinado: . " a) À instalação duma fábrica de electricidade que for-. neça encrgia para clevação da água a um roservatório ou resorvatórios distribuldoros, bem como para iluminação pública ou particular e ainda para aplicações industriais, quando dêstos usos resultem yendimentos compensadores para o município ; b) A conelusão dos trabalhos para abastecimento de água, construção de chafarizes e marcos fontenários de uso público ;
+
+c) À construção dum edifício aplicado a Paços de Concelho, cadeia civil e consoquentes expropriações que serão consideradas para os devidos cfeitos como expropriações por utilidades pública. . , ,
+
+Art. 5.º Os rendimentos dos foros e adicionais às contribuições directas do Estado serão consignados como garantia dos encargos do empróstimo na parte nocessária a ôsto fim.
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+O Ministro do Interior a faça imprimir, publicar e correr. Dada nos Paços do Góvêrno da República, e publicada em 17 de Julho de 1913. = Manuel de Arriaga == Rodrigo José Rodrigues,

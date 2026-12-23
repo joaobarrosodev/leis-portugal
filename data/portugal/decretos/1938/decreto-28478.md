@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28478-1938-230512
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28478-1938-230512
+  content_url: https://files.diariodarepublica.pt/1s/1938/02/04000/04800481.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:42:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ca65e0dee7878f48e105b0149cf5cefc610b35f09bfa824e8fc94804da35052f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,58 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:42:00Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28478
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/02/04000/04800481.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/02/04000/04800481.pdf)
+
+No serviço telefónico do nosso País quem pretender uma comunicação para pessoa determinada dum grande estabelecimento (sanatório, hotel, fábrica, ete.) necessita -18 DE: FEVEREIRO DE 1938 pedir ao indivíduo que responder à chamada. para mandar avisar essa pessoa. .
+
+- Entretanto a linha está ocupada inútilmento, e o peticionário tem de pagar o tempo de espera como se o tivesse utilizado, encarecendo assim o custo da comunicacão efectuada. : : - Para obviar a êste inconveniento estabeleceu-se: no serviço internacional, e bem assim no serviço interno de quási todos os países, o serviço de preavisos, . Ê
+
+O preaviso tom por fim prevenir o pôsto telefónico pedido de que o pôsto que pede a comunicação deseja efectuar a sua conversação com uma designada pessoa ou com um, determinado pôsto suplementar.
+
+Pelo presente decreto estabelece-se também o serviço de preavisos no serviço interno do nosso País, cuja necessidade .se vinha fazendo sentir e se acentuou com o estabelecimento do serviço radiotelefónico com os Açôres, em virtude de ser relativamente elevada a taxa da conversação respectiva.
+
+Com fundamento no disposto na base v da lei n.º 1:959, de 3 de Agosto de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: E
+
+Artigo 1.º É criado o serviço de preavisos no serviço telefónico nacional.
+
+Art. 2.º Nas comunicações com preaviso cobrar-se-ão, além da taxa da respectiva .conversação, as seguintes sobretaxas pelo preaviso :
+
+a) 850 para as comunicações cuja taxa unitária fôr de 690;
+
+b) 18 para as comunicações cuja taxa unitária estiver compreendida entre 18 e 2595;
+
+c) 1850 para as comunicações cuja taxa unitária estiver compreendida entre 38 e 4995;
+
+- -d) 28 para as comunicações cuja taxa unitária estiver compreendida entre 53 e 7595; .
+
+e) 2850 para as comunicações cuja taxa unitária fôr igual ou superior a 88;
+
+f) */; da taxa de três minutos para as comunicações . realizadas entre o continente e as ilhas adjacentes.
+
+S§ único. A sobretaxa do preaviso nas comunicações entre o continente e as ilhas adjacentes só se cobrará quando a conversação se não efectue por motivos estranhos ao serviço telefónico. .. a
+
+A sobretaxa dos preavisos no serviço com as ilhas adjacentes será partilhada pela Administração Geral dos C. T. T..e pela Companhia Portuguesa Rádio Marconi naàs proporções, respectivamente, de 10 e 90 por cento.
+
+Art. 3.º A sobretaxa dos avisos de chamadas no serviço entre o continente e as ilhas adjacentes é igual à dos preavisos, com a mesma repartição pela Administração Geral dos O. T. T. e pela Companhia Portuguesa “Rádio Marconi. , NR
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 18 de Fevereiro de 1938. — António Oscar DE Fragoso CARMONA — Antómio de Oliveira: Salazar — Joaquim José de Andrade e Silva Abranches. '

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30557-1940-189540
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30557-1940-189540
+  content_url: https://files.diariodarepublica.pt/1s/1940/06/14900/07200720.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:36:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: df2bbc3217885bab8324182b087a720e40f4ac84d8cc3cb40909cad6745e1470
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:36:27Z'
+  checked_at: '2026-12-23T14:48:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30557
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/06/14900/07200720.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/06/14900/07200720.pdf)
+
+O decreto n.º 29:780, de 26 de Julho de 1939, que contém a tabela de taxas telegráficas metropolitanas, prevê o estabelecimento nas principais estações dos O. T. T. de um serviço especial de telegramas com impressos de luxo, para troca de saiidações e cumprimentos.
+
+Sendo oportuno iniciar-se êste serviço no ano das comemorações centenárias, com um motivo alusivo às datas que se celebram e a preços reduzidos que 0 popularizem, ao abrigo do determinado no artigo 23.º do decreto n.º 24:890, de 9 de Janeiro de 1935, e nas bases v e vi da lei n.º 1:959, de 3 de Agosto de 1937, e usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É a Administração Geral dos O. T. T. autorizada a estabelecer no ano corrente um serviço especial de telegramas com impresso de luxo (Serviço LUX) alusivo às comemorações centenárias.
+
+Art. 2.º Ésste serviço fica restringido, tanto na aceitação como na entrega, às cidides de Lisboa e Pôrto e às localidades servidas por estações de 1.º classe.
+
+§ 1.º Além do serviço ordinário para transmissão telegráfica é criada uma modalidade de telegramas «autógrafos» para aceitação e entrega no recinto da Exposição do Mundo Português e na cidade de Lisboa.
+
+8 2.º O texto dos telegramas «autógrafos» referidos no parágrafo anterior deverá ser constituído por cumprimentos, saiidações ou louvores relacionados com as comemorações centenárias. -
+
+Art. 3.º A sobretaxa de 25 pelo impresso de luxo constante da tabela de taxas anexa ao decreto n.º 29:780, de 26 de Julho de 1939, é reduzida a 850 por telegrama.
+
+§ 1.º Para os telegramas «autógrafos» vigorará a taxa de 13 por telegrama, sem limite de palavras, já estabelecida para o serviço análogo de telegramas de saiidações do Natal e da Páscoa.
+
+8 2.º Para os telegramas permutados entre as estações previstas no artigo 2.º dêste decreto nos regimes cinterinsular» e do «triângulo O. A. M.» vigorarão as taxas dos serviços BF e PAX, constantes do referido decreto n.º 29:780, sendo porém sempre cobrada a sobretaxa relativa ao impresso de luxo.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govârno da República, 29 de Junho de 1940. — Axróxio Oscar DE Fragoso CarmoxA — António de Oliveira Salazar — Duarte Pacheco.

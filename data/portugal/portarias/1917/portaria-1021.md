@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1021-1917-499983
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1021-1917-499983
+  content_url: https://files.diariodarepublica.pt/1s/1917/07/11700/05340534.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:58:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7161d02d98dda2ce022cc54fbcb9d1066bd89024b7ed2e0443f52f826bf4d139
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:58:06Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1021
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/11700/05340534.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/11700/05340534.pdf)
+
+Atendondo a que já expirou o prazo determinado na portaria n.º 967, de 18 de Maio do corrente ano, que prorrogou o indicado no n.º 1.º da portaria n.º 919, de 29 de Março findo;
+
+Atendendo a que as associações patronais não escolheram os delegados que as deviam representar nas assembleas em que se havia de proceder às eleições dos vogais dos Conselhos Superiores do Trabalho e do de Previdência Social;
+
+Atendendo a que apenas o fizeram duas associações operárias e um reduzido número das de socorros mútuos ; , .
+
+Atendendo a que há toda a conveniência em que o mesmos Conselhos se constituam, procurando, por todos os meios, que neles se façam representar todas as classes interessadas ;
+
+Atendendo a que, pelo exposto, impossível se torna que aqueles Conselhos se encontrem completamente constituídos no próximo dia 1 de Janeiro;
+
+Atendendo a que preferível é que os mesmos se venham a reúnir mais tarde, a não se constituírem, ou, organizando-se, neles não se representem todas as classes que tem direito a essa representação:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho e Previdência, Social, que, para as primeiras eleições dos vogais do Conselho Superior do Trabalho e de Previdência Social, sejam adiadas respectivamente para 31 de Agosto, 25 de Setembro e 30 de Setembro de 1917 c 15 de Março de 1918 as datas a que se referem os n,º 1.º, 2.º e 15.º da portaria n.º 919, de 29 de Março último, e para o segundo domingo de Janeiro de 1918 aquela a que faz referência o n.º 5.º da mesma portaria, mantendo-se inalteráveis todos os prazos consignados na mesma e devendo os mandatos dos vogais eleitos começar no dia 1 de Abril de 1918 e terminar em 31 de Dezembro de 1920. A
+
+Paços do Govêrno da República, 20 de Julho de 1917. — Pelo Ministro, o Sub-Secretário de Estado do Trabalho e Previdência Social, Ernesto Júlio Navarro.
+
+CPR DE ASDLIS LDL SPD AO 0 a ma da da a

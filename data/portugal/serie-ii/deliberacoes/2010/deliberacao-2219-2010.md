@@ -121,7 +121,7 @@ I - Dados pessoais
 
 Nome: José Manuel Gomes Pereira Martins
 
-Data de nascimento: 11-04-1952
+Data de nascimento: [data]
 
 II - Habilitações Literárias: Licenciatura em Engenharia Mecânica, IST-1976
 

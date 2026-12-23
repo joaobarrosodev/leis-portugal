@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12952-1949-265756
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12952-1949-265756
+  content_url: https://files.diariodarepublica.pt/1s/1949/09/21200/06970697.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:13:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fdb2225030f2c18b78ac4a94edf250e3b764f3c9fd7f69027c3185fa71b6dc03
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:13:18Z'
+  checked_at: '2026-12-23T14:49:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12952
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/09/21200/06970697.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/09/21200/06970697.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, abrir os seguintes créditos especiais:
+
+1) No Jardim Colonial é Museu Agricola Colonial
+
+Nos termos do § 1.º do artigo 4.º do Decreto-Lei n.º 28:326, de 27 de Dezembro de 1937:
+
+a) Um de 14.250$, destinado a reforçar as seguintes verbas da tabela de despesa do seu orçamento privativo, aprovado pela Portaria n.º 12:670, de 7 de Dezembro de 1948:
+
+Artigó' 6.º, n.º 2) «Material de consumo corrente — Combustivel, lubrificantes e sobresselentes» . cc cccccc 4.000$00 Artigo 6.º, n.º 6) «Material de consumo corrente— Diversos não especificados, incluindo artigos de expediente e outro material» 10.250$00
+
+Soma. ..... 14.250$00 por transferência de igual quantia a sair das disponibilidades existentes na verba do artigo 6.º, n.º 4) «Material de consumo corrente — Pequenas reparações eventuaiss, da mesma tabela de despesa.
+
+2) Na Agência-Geral das Colônias
+
+Nos termos do artigo 5.º do citado Decreto-Lei n.º 28:396:
+
+a) Um de 2.000$, destinado a reforçar a verba do artigo 14.º «Despesas de anos económicos findos» da tabela de despesa do seu orçamento privativo, aprovado pela Portaria n.º 12:670, de 7 de Dezembro de 1948, com contrapartida no saldo de exercícios findos.
+
+b) Um de 18.000$, destinado a reforçar as seguintes verbas da tabela de despesa do orçamento privativo, aprovado pela citada Portaria n.º 12:670, atribuídas à Casa da Metrópole em Lourenço Marques :
+
+CAPÍTULO 3.º
+
+Artigo 30.º, n.º 1) «Pagamento de serviços —
+
+Despesas de comunicações — Portes de correio e telégrafov. +. ... cc... 5.000$00 Artigo 35.º «Diversos encargos — Suplemento de vencimentos». .....c.ccc... 13.000$00
+
+Soma. cc. 18.000$00 com contrapartida de igual importância a sair das seguintes verbas da mesma tabela de despesa:
+
+CAPÍTULO 3.º
+
+Artigo 31.º, n.º 1), alinea a) «Pagamento de serviços — Diversos serviços — Publicidade e propaganda — Organização de conferências, pequenas feiras, publicações, anúncios e outras despesas de propaganda». . ... 13.000$00 Artigo 34º «Diversos encargos — Abonos de , familia» ...cclclccs cc. 5.000$00
+
+Soma. «cc cre. 18.000$00 - Ministério das Colónias, 29 de Setembro de 1949. — O Ministro das Colónias, Teófilo Duarte.

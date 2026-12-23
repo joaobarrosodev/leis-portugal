@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9733-1924-543543
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9733-1924-543543
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/11700/07610761.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:34:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 446552f6253d6595dac5c6074af0b7d706bb8a84f6ab7b0f736830ce0b1a9ca4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:34:49Z'
+  checked_at: '2026-12-23T14:46:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9733
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11700/07610761.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11700/07610761.pdf)
+
+Tendo pelo artigo 10.º do decreto n.º 9:251, de 14 de Novembro de 1923, sido criada a classe de aprendizes de música da banda da armada; e
+
+Convindo determinar o uniforme e distintivos que à classe de aprendizes de música compete:
+
+Hei por bem, sob proposta do Ministro da Marinha, decretar o seguinte:
+
+Artigo 1.º;,0 uniforme dos aprendizes de música é igual ao dos músicos, sem divisas.
+
+Art. 2.º O distintivo profissional para os aprendizes de música de 2.º classe será, no uniforme azul, uma lira de torçal encarnado colocada no braço esquerdo, e para os de 1.º classe lira igual' colocada no braco direito e uma divisa de pano encarnado em cada braço.
+
+y Art. 3.º Para o uniforme branco as divisas e liras serão de côr azul, usando-sé as liras nas platinas do dólman, direita ou esquerda conforme torem os aprendizes de 1.º ou 2.º classe.
+
+Paços do Govêrno da República, 27 de Maio de 1924. — MANUEL TEIXEIRA GtoMES — Fernando Augusto Pereira da Silva.
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12164-1926-162616
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12164-1926-162616
+  content_url: https://files.diariodarepublica.pt/1s/1926/08/18400/11211121.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:02:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ff2f6128f2641762a95d143770b8fb72f9c92f25f91dc92ccc431a1dd3116a6a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:02:01Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12164
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/18400/11211121.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/18400/11211121.pdf)
+
+Sendo necessário fixar a gratificação de comando ou comissão a abonar pelo exercício dos cargos criados pelo decreto com fôrea de lei n.º 11:856, de 5 de Julho último, emquanto não fôr publicada a tabela definitiva:
+
+O Govêrno da República Portuguesa, sob proposta do Ministro da Guerra, decreta O seguinte:
+
+Artigo 1.º As gratificações das alíneas a) e d) do decreto n.º 9:246 passam a ser as seguintes:
+
+1.º Directores gorais do Ministério da Guerra, inspector superior da administração do exército, governadores anilitares, comandantes das regiões militares, directores das armas. . . . 270500
+
+2.º Directores dos serviços e coronéis tirocinados considerados com pôsto intermédio entro coronel e general. +... .. cc. 0... . 230300
+
+3.º Sub-directores das armas e serviço de administração militar +. . ... + 150800
+
+Art. 2.º O abono mensal de 1005, de que trata o artigo 9.º do deereto n.º 5:570, de 10 de Maio de 1919, modificado pela lei n.º 1:039, de 28 do Agosto de 1920, passa a ser feito ao governador militar de Lisboa e ao comandante da 1.º região militar; c o do 505, a que alude o mesmo artigo, aos governadores militares dos Açõres e Madeira.
+
+Art. 3.º Aos chefes de repartição das Direcções Gerais do Ministério da Guerra e das direcções das armas e serviços será abonada a gratificação de comissão, fixada no referido decreto n.º 9:246, para os chefes do repartição das extintas Direcções Gerais da Secretaria da Guerra (alínea 4).
+
+Art. 4.º E suprimida a alínca 1) do decreto n º 9:246. Art. 5.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério o Ministro da Guerra e o Ministro das Finanças assim o tenham entendido e façam executar. Paços do (Govêrno da República, 21 de Agosto de 1926. — cintónio Oscar de Fragoso Carmona — João José Sinel de Cordes.

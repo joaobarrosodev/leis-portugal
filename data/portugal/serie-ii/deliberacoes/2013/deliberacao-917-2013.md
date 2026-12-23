@@ -115,7 +115,7 @@ Identificação:
 
 Nome: Ana Margarida Moura Soares Bandeira
 
-Data de nascimento: 12 de dezembro de 1965
+Data de nascimento: [data]
 
 Formação Académica:
 

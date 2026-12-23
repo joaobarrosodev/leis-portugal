@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:79853
 title: Autorização da CNPD n.º 7052/2015
 short_title: null
-summary: Maria Otília Caires Barreto — Estudo
+summary: '[nome] — Estudo'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Otília Caires Barreto'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON. 7052 12015
 I. Pedido
-Maria Otília Caires Barreto, no âmbito de Doutoramento em Enfermagem na
+[nome], no âmbito de Doutoramento em Enfermagem na
 Universidade de Lisboa, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Cuidar da Pessoa Adulta com Doença Oncológica e da sua Família:
 Avaliação de um Programa de Intervenção Psicoeducativo".
 O objetivo central do estudo consiste em promover a adaptação da pessoa com doença oncológica e da sua família à doença e modelar um programa de intervenção psicoeducativo a ser aplicado ao doente e à sua família.
@@ -132,7 +132,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo N. ° 2722/2015 | 4
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS fundamentam esta decisão, autoriza-se o tratamento de dados pessoais, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Otília Caires Barreto;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo no âmbito de tese de Doutoramento intitulado iCuidar da Pessoa
 Adulta com Doença Oncológica e da sua Família: Avaliação de um Programa de
 Intervenção Psicoeducativo";

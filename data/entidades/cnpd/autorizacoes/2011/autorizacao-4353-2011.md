@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:31021
 title: Autorização da CNPD n.º 4353/2011
 short_title: null
-summary: Selma Patrícia Henriques de Freitas — Criação e comercialização de kit com dados pessoais de menores para uso em
-  caso do seu desaparecimento…
+summary: '[nome] — Criação e comercialização de kit com dados pessoais de menores para uso em caso do seu desaparecimento…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Selma Patrícia Henriques de Freitas'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 1351/2011
 AUTORIZAÇÃO N° 1353 12011 1. Do Pedido
-Selma Patrícia Henriques de Freitas notificou à CNPD um tratamento de dados pessoais com a finalidade de criação e comercialização de kit com dados pessoais de menores para uso em caso do seu desaparecimento.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de criação e comercialização de kit com dados pessoais de menores para uso em caso do seu desaparecimento.
 Os dados pessoais objecto de recolha são os seguintes:
 - dos menores: nome, sexo, data de nascimento, peso, altura, tipo sanguíneo, cor do cabelo, cor dos olhos, morada, características físicas, informações médicas, molde dentário, fotografia e impressões digitais;
 - dos representantes legais: nome, morada, telefone e e-mail.
@@ -116,7 +115,7 @@ Os dados serão conservados até à entrega do kit aos clientes.
 Deverão ser adoptadas as medidas de segurança adequadas, atenta a natureza sensível dos dados objecto de tratamento, e no que respeita aos dados de saúde o responsável deve adoptar medidas técnicas e organizativas adequadas a proteger os dados pessoais, as quais devem atestar um nível de segurança adequado em relação aos riscos que o tratamento apresenta e a natureza dos dados a proteger.
 3. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos dos artigos 7° nº2, 28 nº1, alínea a), e 30.° n°1 da Lei n.º 67/98, de 26.10, consignando-se o seguinte:
-Responsável pelo tratamento: Selma Patrícia Henriques de Freitas
+Responsável pelo tratamento: [nome]
 Finalidade: Criação e comercialização de kit com dados pessoais de menores para uso em caso do seu desaparecimento.
 Categoria de Dados pessoais tratados:
 - dos menores: nome, sexo, data de nascimento, peso, altura, tipo sanguíneo, cor do cabelo, cor dos olhos, morada, características físicas, informações médicas, molde dentário, fotografia e impressões digitais;

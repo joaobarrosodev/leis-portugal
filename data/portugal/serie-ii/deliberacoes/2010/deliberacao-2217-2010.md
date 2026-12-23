@@ -121,7 +121,7 @@ Nota Curricular
 
 Nome - José Pedro Rodrigues Pinheiro;
 
-Data de nascimento - 19 de Maio de 1956;
+Data de nascimento - [data];
 
 Nacionalidade - Portuguesa.
 

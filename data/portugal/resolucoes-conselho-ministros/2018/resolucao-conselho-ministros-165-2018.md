@@ -120,7 +120,7 @@ Dados pessoais:
 
 Nome: Maria Teresa Filipe de Moraes Sarmento.
 
-Data de nascimento: 18 de outubro de 1957.
+Data de nascimento: [data].
 
 Naturalidade: Lisboa.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:67281
 title: Autorização da CNPD n.º 6965/2014
 short_title: null
-summary: Susana Natália Barata Teixeira — SAÚDE
+summary: '[nome] — SAÚDE'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Susana Natália Barata Teixeira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 6965 12014
 I. Pedido
-Susana Natália Barata Teixeira notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo no âmbito da sua tese de doutoramento denominado "Programa de Exercício
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo no âmbito da sua tese de doutoramento denominado "Programa de Exercício
 Físico para Prevenção e Recuperação de Lesões Musculo-esqueléticas em Contexto
 Laboral"
 O objectivo principal do estudo consiste em avaliar o impacto de um programa de exercícios físicos direccionados para a prevenção e/ou recuperação da lesão musculo-esquelética em contexto laboral, independentemente da área corporal ou das características específicas da ocupação laboral, na indústria automóvel.
@@ -131,7 +131,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Susana Natália Barata Teixeira;
+Responsável pelo tratamento: [nome];
 Finalidade: "Programa de Exercício Físico para Prevenção e Recuperação de Lesões
 Musculo-esqueléticas em Contexto Laboral";
 Rua de São Bento, 148-3° • 1200-821 LISBOA

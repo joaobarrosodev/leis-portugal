@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18288-1930-224830
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18288-1930-224830
+  content_url: https://files.diariodarepublica.pt/1s/1930/05/10300/08180818.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:36:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 73c41599ad9617eff9cc93b960d15a2cb9a6b8821d12dcc1549b5fc31fab2f3c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:36:48Z'
+  checked_at: '2026-12-23T14:48:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18288
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/05/10300/08180818.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/05/10300/08180818.pdf)
+
+Considerando que pelo decreto com força de lei n.º 15:149, que dá uia nova redacção à lei n.º 1:815, de 20 de Agosto de 1925, que criou o Montepio dos Sargentos de Terra e Mar, c por determinação da mesma lei o Estado lhe deve fornecer instalação apropriada para a sna sede;
+
+Cousiderando que o referido Montepio dos Sargentos de Terra o Mar já se oncontra instalado no prédio da Rua da Graça, n.º 31 (antigo edifício dos Franciscanos), desde Novembro de 1925, onde já tem os seus muitos serviços montados ;
+
+Considerando que a sua transferência para outro edifício acarretaria grandes prejuízos para os serviços de todas as suas sois secções, em pleno desenvolvimento, u que o actual cdifício se presta perfcitamento ao funcionamento dos mesmos serviços ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º O prédio da Rua da Graça, 31 (antigo edifício dos Franciscanos) é cedido ao Montepio dos Sargentos do Terra e Mar para instalação da sua sede.
+
+Art. 2.º Fica rovogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e oxecução do presento decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Governo da República, em 25 do Abril de 1930. —AxtTóNIO ÚscaR DE IRacoso CarmoNa — Domingos Augusto Alves da Costa Úliveira — António Lopes Mateus — Luís Maria Lopes da Fonseca — António de Oliveira Salazar — João Namorado de Aguiar — Luts António de Magalhães Correia — Fernando Augusto Branco — João Antunes Guimarães — Gustavo Cordeiro Ramos — Ilenrique Linhares de Lima.

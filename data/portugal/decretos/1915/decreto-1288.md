@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1288-1915-284494
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1288-1915-284494
+  content_url: https://files.diariodarepublica.pt/1s/1915/01/01500/01130114.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:44:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8be4e79553015a1af52caed08120997d063f18dad8338d9cd5f6b2eadff33b04
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:44:04Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1288
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/01/01500/01130114.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/01/01500/01130114.pdf)
+
+Considerando que a lei n.º 233, de 7 de Julho último, contêm uma disposição transitória, em virtude da qual é permitida a matrícula nas acturis escolas de ensino nor-=D" —""——— mamae en mal o do habilitação pura o magistério primário, durante os trós próximos anos loctivos ;
+
+CGonsidorando quo 6 de toda a vantagem regular desdo já 08 oxamos de admissão ma próxima ópoca ;
+
+Considorando que o ensino normal exige uma preparacão mínima que se aproxime do gra de instrução atingida no 3.º amo do curso dos licous :
+
+Sob proposta do Ministro de Instrução Pública:
+
+Hoi por bem decretar o seguinte:
+
+1.º Os oxamos de admissão às escolas normais e de habilitação para o magistério primário realizar-se hão em todas as oscolas actnalmento oxistentos.
+
+2.º Os alunos quo pretendorem fazor exumo do admissão poderko roquorólo até o dia 30 do Setembro corronto,
+
+3.º Entos exames compreenderão as provas escritas orais e de lavores, que constam do regulamento e pros gramas de 11 de Agosto de 1911, que duverão ser apli. cados com todo o rigor, sem exelusão da prova de francôs.
+
+4." Os candidatos que obtiverem, na maioria das pro vas escritas, médias inferiores a dez valores, não serão admitidos às provas orais.
+
+5.º Em tudo que não estiver regulado neste decr obsorvar-se há a legislação vigente.
+
+O Ministro de Instrução Pública assim o tenha entendido e faça executar. Dado nos Paços do Governo da República, e publicado em 20 de Janeiro de 1915. — Manuel de Arriaga — Frederico António Ferreira de Simas.
+
+PME ND ND SP PAS SNS PA PA 8 a

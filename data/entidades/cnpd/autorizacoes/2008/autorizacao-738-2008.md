@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:3616
 title: Autorização da CNPD n.º 738/2008
 short_title: null
-summary: ANA VITÓRIA MADEIRA TEIXEIRA BAPTISTA — Tese de Mestrado
+summary: '[nome] — Tese de Mestrado'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA VITÓRIA MADEIRA TEIXEIRA BAPTISTA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n° 1538/08
 AUTORIZAÇÃO N° 738 / 2008 1. O Pedido
-Ana Vitória Madeira Teixeira Baptista vem notificar a Comissão Nacional de
+[nome] vem notificar a Comissão Nacional de
 Protecção de Dados (CNPD) de um tratamento de dados pessoais, no âmbito da sua tese de mestrado, relativo a um estudo sobre os estudantes "maiores de 23" que entraram na Universidade de Aveiro no ano lectivo 2006/2007", que tem por finalidade caracterizar os "estudantes adultos não-tradicionais" 2. Metodologia
 A investigadora pretende aceder aos processos individuais dos alunos que, no ano lectivo de 2006/2007, se matricularam na Universidade de Aveiro ao abrigo do programa "maiores de 23". Nos processos individuais destes alunos, constam "elementos relativos à situação profissional actual, percurso e experiência profissional, formação obtida e respectivas classificações, experiências pessoais e carta de intenções, onde são explanados os motivos da sua candidatura". Declara a responsável que o objectivo é a "caracterização social, profissional, académica e motivacional" destes estudantes.
 3. Dados objecto de recolha
@@ -101,7 +101,7 @@ No primeiro caso, a Universidade terá que garantir que o estudante consente que
 No segundo caso, a Universidade terá, previamente à sua disponibilização à investigadora, de expurgar os dados passíveis de identificar o titular. Nesta circunstancia, não sendo possível identificar directa ou indirectamente os estudantes, não estaremos perante um tratamento de dados pessoais.
 III - Da decisão
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º 1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na presente Autorização, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Ana Vitória Madeira Teixeira Baptista
+Responsável pelo tratamento: [nome]
 Finalidade: estudo académico para caracterizar os "estudantes adultos não-tradicionais".
 Categoria de Dados pessoais tratados: Idade, sexo, concelho de residência, nacionalidade, percurso e situação profissional actualizada, habilitações académicas e respectivas classificações finais, curso que frequenta na UA, plano curricular do curso, notas obtidas e cartas de intenção.
 Entidades a quem podem ser comunicados: Não há.

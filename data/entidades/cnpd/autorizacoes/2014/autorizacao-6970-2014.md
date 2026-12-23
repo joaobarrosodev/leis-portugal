@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:67276
 title: Autorização da CNPD n.º 6970/2014
 short_title: null
-summary: João Carlos Araújo Morais — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: João Carlos Araújo Morais'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 6970 12014
 I. Do Pedido
-João Carlos Araújo Morais notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional prospetivo de avaliação das diferenças de género na abordagem dos lípidos (DISGEN-LIPID).
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional prospetivo de avaliação das diferenças de género na abordagem dos lípidos (DISGEN-LIPID).
 Este é um estudo observacional, prospetivo.
 A Key Point - Consultoria Científica, Lda é a entidade subcontratada para o processamento da informação, com quem o responsável estabeleceu o contrato previsto no artigo 14.° da Lei n.° 67/98, de 26 de outubro.
 O objetivo principal é comparar a abordagem dos lípidos entre homens e mulheres com disfunção lipídica documentada, relativamente ao valor basal de colesterol total.
@@ -119,7 +119,7 @@ Proc. N.º 5020/2014 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Termos do tratamento
-Responsável pelo tratamento: João Carlos Araújo Morais
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional estudo observacional prospetivo de avaliação das diferenças de género na abordagem dos lípidos (DISGEN-LIPID)
 Categoria de Dados pessoais tratados: código do participante, dados sociodemográficos (género, idade, escolaridade), dados antropométricos (altura, peso, perímetro da cintura, pressão arterial, frequência cardíaca), comorbilidades e história clínica familiar (hipertensão arterial, diabetes mellitus, doença cardíaca isquémica, doença cerebrovascular, insuficiência cardíaca, doença arterial periférica, doença renal crónica, história familiar de 1° grau de doença cardiovascular prematura), hábitos de vida (hábitos tabágicos, atividade física, hábitos de alcoolémia), dados dos exames laboratoriais, terapêutica anterior e atual e registo de eventos (síndrome coronária aguda, acidente vascular cerebral, intervenção vascular coronária, intervenção vascular carotideacarotídea, intervenção vascular periférica, outras hospitalizações e morte).
 Entidades a quem podem ser comunicados: Não há.

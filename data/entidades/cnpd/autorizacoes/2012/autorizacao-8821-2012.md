@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:48942
 title: Autorização da CNPD n.º 8821/2012
 short_title: null
-summary: Carla Maria Gerardo Henriques da Cunha Marques — Investigação
+summary: '[nome] — Investigação'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carla Maria Gerardo Henriques da Cunha Marques'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 8821 12012
 I. Do Pedido
-Carla Maria Gerardo Henriques da Cunha Marques notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a produção oral em contexto escolar em Portugal.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a produção oral em contexto escolar em Portugal.
 O estudo consiste na gravação áudio de textos produzidos por alunos dos 3.°, 5.°, 7.° e 10.° anos de escolaridade, de turmas de zonas rurais (região de Carregal do Sal) e de turmas da cidade (cidade de Coimbra), com o intuito de se poder realizar uma comparação dos resultados obtidos, avaliando a importância do contexto sociocultural, bem como de alunos do ensino universitário da Universidade de Coimbra.
 Após a transcrição dos textos orais recolhidos, a investigadora tentará definir a estrutura prototípica de alguns tipos de textos solicitados em contexto escolar/universitário e de descrever características sintático-semânticas das produções orais.
 Os dados são recolhidos de forma direta pela investigadora.
@@ -114,7 +114,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do nº2 do artigo 7°, da alínea a) do nº1 do art. 28.° e do n.º 1 do art. 30.º da Lei n.º 67/98, de 26.10, consignando-se o seguinte:
-Responsável pelo tratamento: Carla Maria Gerardo Henriques da Cunha Marques
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a produção oral em contexto escolar em
 Portugal.
 Categoria de Dados pessoais tratados: código de participante, sexo, idade, local de habitação, local da escola, ano de escolaridade, profissão e habilitações dos pais/encarregados de educação, hábitos de leitura, atividades extracurriculares, léxico, estruturas sintáticas, organização de texto, material linguístico e gravações áudio da

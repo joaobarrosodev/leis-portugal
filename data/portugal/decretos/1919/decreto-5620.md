@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5620-1919-271460
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5620-1919-271460
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09805/09770977.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:35:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4c88c6b9211fbd59090f0c16c01a920fecc77c4b5e7e8b498d3d312b66968080
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:35:06Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5620
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09805/09770977.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09805/09770977.pdf)
+
+Atendendo ao que representou a Direcção da Casa Pia de Lisboa no sentido de serem melhorados os vencimentos dos professores da secção de surdos-mudos do mesmo estabelecimento :
+
+Em nome da Nação, o Govêrmo da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte: , )
+
+“ Artigo 1.º É elevado a 7805 anuais o vencimento dos professores efectivos da secção masculina de surdos-mudos da Casa Pia de Lisboa.
+
+Art. 2.º A estes professores é concedida a diuturnidade de serviço por períodos de cinco em cinco anos com o aumento de 808 anuais, cada uma, é até atingirem O limite de 1.100$ anuais.
+
+Art. 8.º O vencimento da professora efectiva da secção feminina do mesmo estabelecimento de ensino que fôr encarregada da direcção dos serviços de educação doméstica é do ensino pelo método oral será equiparado ao dos professores primários da capital, fixado por decreto n.º 5:322, de 22 de Março último; e o da que fôr encarregada do ensino de desenho, trabalhos manuais, costura e corte será equiparado ao dos professores de ensino especial do estabelecimento, 6005; continuando a garantir-se a uma e outra as comedorias, casa e luz. .
+
+Art. 4.º ()s vencimentos dos professores auxiliares, tanto da seccão masculina como da feminina, passam a ser de 4808 anuais, devendo estes professores passar à efectividade logo que atinjam três anos de bom:e efectivo serviço devidamente comprovado. .
+
+Art. 5.º Fica revogada a legislação cm contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente deernto . com força de lei pertencer, o cumpram é façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Gorvêrno da República, 10 de Maio de 1919. — João po Caxto E CAsTRO SILVA AsTUNES— Domingos Leite Pereira António Joaquim Giranjo — Amilcar da Silva Rumade Curto— António JMuria Baptista — Vitor José de Deus de Macedo Pinto — Xavier da Silva Jánior— Júlio do Putrocínio Murtins—. João Lopes Soares — Leonardo José Coimbra — Jorge de Vasconcelos Nunes — Luis de Brito Guimarães.

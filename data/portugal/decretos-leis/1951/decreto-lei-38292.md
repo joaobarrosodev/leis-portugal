@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38292-1951-625592
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38292-1951-625592
+  content_url: https://files.diariodarepublica.pt/1s/1951/06/11500/04000400.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:51:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c8a578aa6365f7907803ddc9913fc4bc7cc7df14ad8a13d1b03f377364b92e8c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,52 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:51:02Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38292
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/06/11500/04000400.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/06/11500/04000400.pdf)
+
+As exigências próprias do transporte aeronáutico impõem que as companhias de navegação aérea e as companhias abastecedoras de combustíveis para aeronaves. instalem serviços privativos nos aeródromos civis.
+
+É também necessário que ali se permita o estabelecimento de actividades comerciais e industriais, algu- ” mas indispensáveis, como os restaurantes nos aeródromos terminais e os hotéis nos aeródromos de escala, e outras que, até sob o aspecto de propaganda turística, interessa que existam nas aerogares.
+
+Nestes termos :
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, nos termos do &§ 2.º do seu artigo 80.º, para valer como lei, o seguinte:
+
+Artigo 1.º Fica o Ministro das Comunicações autorizado a conceder licenças de ocupação de terrenos e instalações dos aeródromos civis. |
+
+Art. 2.º Às licenças a que se refere o artigo ante-. rior não poderão ser dadas por prazo superior a cinco anos, sem prejuízo de sucessivas prorrogações, e serão a todo o tempo revogáveis quando se verifique perturbação causada pela actividade exercida nos terrenos ou instalações ocupados.
+
+§ único. O prazo da licença poderá elevar-se até vinte anos quando for autorizada a construção de edificações nos terrenos ocupados, revertendo estas gratuitamente para o aeródromo no termo daquele prazo e sendo os respectivos proprietários indemnizados no caso da revogação prevista no corpo deste artigo.
+
+Art. 3.º Pela ocupação dos terrenos e instalações mencionados no artigo 1.º será devido o pagamento das taxas que, para cada aeródromio, forem fixadas em por-. taria do Ministro das Comunicações. |
+
+Art. 4.º O produto das taxas devidas pela ocupação de terrenos e instalações dos aeródromos civis constitui receita do Estado, dando entrada, mediante guias, no” Banco de Portugal, como caixa geral do Tesouro.
+
+1.º Exceptuam-se as taxas devidas pela ocupação de terrenos e instalações do Aeroporto de Lisboa, que constituirão receita deste Aeroporto e darão entrada na sua tesouraria.
+
+2.º O produto das taxas devidas pela ocupação de terrenos e instalações do Aeroporto do Sal, sem prejuizo do estabelecido no corpo deste artigo e no artigo 11.º do Decreto-Lei n.º 37:700, de 29 de Dezembro de 1949, poderá ser cobrado na secretaria do mesmo Aeroporto. |
+
+Art. 5.º Quando o pagamento das taxas se não comprovar no prazo que for determinado na portaria que as fixar, será ordenada pelo director-geral da Aeronáutica Civil a sua cobrança coerciva, bem como à remessa dos respectivos autos ao tribunal,
+
+§ único. Para a cobrança coerciva referida no corpo deste artigo terão força executiva, nos termos e' para os efeitos do Código das Execuções Fiscais, as certidões passadas pelas secretarias dos aeródromos, extraídas dos livros ou documentos donde constarem as importâncias em dívida. .
+
+Art. 6.º Este decreto-lei entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 8 de Junho de 1951. — ANTÓNIO DE OrIvEIRA SALAZAR — João Pinto da Costa Leite— Fernando dos Santos Costa — Joaquim Trigo de Negreiros — Manuel Gonçalves Cavaleiro de Ferreira — Artur Aqguedo de Oliveira— Adolfo do Amaral Abranches Pinto — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich — Manuel Maria Sarmento Rodrigues — Fernando Án-. drade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

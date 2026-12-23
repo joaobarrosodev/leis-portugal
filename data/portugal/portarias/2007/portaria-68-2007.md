@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:262152:por
 title: Portaria n.º 68/2007
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a José Tadeu Sebastião Figueiras de Freitas a zona de caça turística da Herdade
-  dos Fojos, englobando vários prédios rústicos sitos na freguesia de São Barnabé, município de Almodôvar (processo n.º 4519-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade dos Fojos, englobando vários prédios
+  rústicos sitos na freguesia de São Barnabé, município de Almodôvar (processo n.º 4519-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -113,7 +113,7 @@ Ouvido o Conselho Cinegético Municipal de Almodôvar:
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por dois períodos iguais, a José Tadeu Sebastião Figueiras de Freitas, com o número de pessoa colectiva 192158457 e sede na Urbanização Xanabus, lote 11, 8150-046 São Brás de Alportel, a zona de caça turística da Herdade dos Fojos (processo n.º 4519-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de São Barnabé, município de Almodôvar, com a área de 425 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por dois períodos iguais, a [nome], com o número de pessoa colectiva [número] e sede na [morada], a zona de caça turística da Herdade dos Fojos (processo n.º 4519-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de São Barnabé, município de Almodôvar, com a área de 425 ha.
 
 2.º A concessão de alguns terrenos incluídos em áreas classificadas poderá terminar sem direito a indemnização sempre que sejam introduzidas novas condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética com a conservação da natureza, até um máximo de 10% da área total da zona de caça.
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17506-1959-441960
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17506-1959-441960
+  content_url: https://files.diariodarepublica.pt/1s/1959/12/29800/20942094.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:35:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 367b992c4ddf51d2eed4dbbcaee61c06954513f449b0a34a115050e73a43a5a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:35:19Z'
+  checked_at: '2026-12-23T14:47:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17506
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/29800/20942094.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/29800/20942094.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Defesa Nacional, que 'nos termos do 8 4.º do artigo 48.º do Decreto-Lei n.º 40 949, de 28 de Dezembro de 1956, alterado para § 5.º pelo Decreto-Lei n.º 41 758, de 25 de Julho de 1958, os conselhos administrativos das unidades e estabelecimentos da Força Aérea a seguir indicados sejam autorizados a sacar.em conta do capítulo 7.º do orçamento ordinário dos encargos gerais da Nação, em vigor, as importâncias que lhes vão designadas:
+
+Artigo 129.º, n.º 3), alínea o):
+
+Base aérea n.º LL... 12000... 129.832$50 Artigo 129.º, n.º 8), alínea d):
+
+Base aérea n.º Ba... 6.052$40 Grupo de detecção, alerta e conduta da intercepção N.º 1... 00. 10.462$$10 Aeródromo-base n.º 1... 0.0.0.0. 0... 1.909$50 Artigo 182.º, n.º 2), alínea a):
+
+Base aérea Nº 4.100. AAA 72.505$$00 Artigo 1385.º, n.º 2):
+
+Base aérea n.º DLL ce. 2.925$60 Base aérea n.º 3.1.0.0. 5.579$90 Artigo 138.º, n.º 2):
+
+Base nérea n.º DLL. AAA. 650$00 Base aérea n.º 6. ..... Vo - 16.620$00 * Presidência do Conselho, 29 de Dezembro de 1959. — Pelo Ministro da Defesa Nacional, Kaulza Oliveira de Arriaga, Subsecretário de Estado da Aeronáutica.

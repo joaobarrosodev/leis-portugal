@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30993-1940-202199
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30993-1940-202199
+  content_url: https://files.diariodarepublica.pt/1s/1940/12/29700/14971498.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:48:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bd5be88fd041769121f73e9219c080addcea4d088be6474211d45b7872190632
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:48:18Z'
+  checked_at: '2026-12-23T14:48:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30993
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/12/29700/14971498.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/12/29700/14971498.pdf)
+
+Convindo regular a forma de proceder ao pagamento das despesas de transportes feitas pelos agentes do 8.º Recenseamento Geral dz População a que se referem os artigos 2.º e 18.º do decreto n.º 30:110;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promalgo o seguinte:
+
+Artigo único. Fica o Ministro das Finanças autorizado, em casos especiais propostos pelo Instituto Nacional de Estatística, a mandar satisfazer pela verba orçamental inscrita sôbre a rubrica «Transportes em serviço do censo» as despesas de transporte efectuadas pelos agentes do 8.º Recenseamento Geral da População a que se referem os artigos 2.º e 18.º do decreto n.º 30:110, de 6 de Dezembro de 1939.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Dezembro de 1940. — Axtóxio Oscar DE Fragoso CARMONA — Antómo de Oliveira Salazar — João Pinto da Costa Leite.

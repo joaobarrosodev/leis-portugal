@@ -271,7 +271,7 @@ O arguido recorreu da decisão que indeferiu o pedido de adiamento apresentado e
 
 “[…]
 
-Decorre da factualidade elencada em supra (n.º 3), que a sessão de julgamento de 18 de maio foi adiada para o dia 19 de maio, por via do prazo de 24 horas concedido ao Ex. Sr. Dr. Nuno Coelho para preparação da defesa, tendo o Tribunal o cuidado de referir que aquele adiamento permitira a presença da Sr.ª Dr.ª Sandra Reis.
+Decorre da factualidade elencada em supra (n.º 3), que a sessão de julgamento de 18 de maio foi adiada para o dia 19 de maio, por via do prazo de 24 horas concedido ao Ex. Sr. Dr. Nuno Coelho para preparação da defesa, tendo o Tribunal o cuidado de referir que aquele adiamento permitira a presença da Sr.ª Dr.ª [nome].
 
 O mesmo é dizer que, embora, com fundamentos diferentes dos alegados pelo Recorrente, o Tribunal adiou a sessão de julgamento para o dia seguinte, possibilitando a presença da ilustre mandatária para garantir a defesa do arguido, como, de facto, veio a acontecer.
 
@@ -301,7 +301,7 @@ No que toca ao motivo, invoca o recorrente que a ausência da sua ilustre mandat
 
 Porém, em relação a estes factos, nenhuma prova foi produzida.
 
-É que se atentarmos ao teor da declaração médica – a Ex.ª Sr.ª Dr.ª Sandra Reis «por razões de ordem clínica, não pode ausentar-se do domicílio nos próximos três dias» – é evidente a falta da menção ao tipo de doença que impediu a Senhora advogada de sair de casa.
+É que se atentarmos ao teor da declaração médica – a Ex.ª Sr.ª Dr.ª [nome] «por razões de ordem clínica, não pode ausentar-se do domicílio nos próximos três dias» – é evidente a falta da menção ao tipo de doença que impediu a Senhora advogada de sair de casa.
 
 O conceito de razões de ordem clínica, pela sua amplitude, abrange inúmeras situações de doença, podendo, inclusivamente, respeitar a um estado clínico de diagnóstico preexistente com possível intervenção calendarizada. Basta pensar numa pequena cirurgia devidamente planeada e programada a exigir do paciente alguns cuidados de resguardo dentro de casa, por três dias, que não constituirá doença súbita nem imprevisível.
 
@@ -309,9 +309,9 @@ De igual modo, a impossibilidade de sair do domicílio por três dias, embora po
 
 Reitere-se que, desconhecendo-se a causa pela qual a Senhora Advogada não podia sair de casa, fica, por demonstrar que a mesma se deveu a qualquer causa fortuita, de força maior e imprevisível.
 
-A declaração médica junta aos autos não se pronuncia sobre a doença que impossibilitou a Sr.ª Dr.ª Sandra Reis de sair de casa, durante três dias, não a qualificando como súbita ou imprevisível, sendo manifestamente insuficiente para se aquilatar se a Sr.ª Dr.ª Sandra Reis estava absolutamente impedida de comparecer em audiência, por doença súbita e imprevisível e impossibilitada de substabelecer com reserva noutro Colega.
+A declaração médica junta aos autos não se pronuncia sobre a doença que impossibilitou a Sr.ª Dr.ª [nome] de sair de casa, durante três dias, não a qualificando como súbita ou imprevisível, sendo manifestamente insuficiente para se aquilatar se a Sr.ª Dr.ª [nome] estava absolutamente impedida de comparecer em audiência, por doença súbita e imprevisível e impossibilitada de substabelecer com reserva noutro Colega.
 
-Por outro lado, perante os inúmeros meios tecnológicos atualmente existentes, facilitadores da comunicação à distância, não se descortina por que razão a Sr.ª Dr.ª Sandra Reis estava impedida de substabelecer num outro colega, designadamente na Sr.ª Dr.ª Mónica Tanganho Costa, sua colaboradora aceite pelo Recorrente, quer na procuração junta aos autos, quer como mandatária substabelecida presente em alguns autos de reconhecimento presencial, o meio de prova contra o qual se insurgiu o recorrente empenhada e veemente.
+Por outro lado, perante os inúmeros meios tecnológicos atualmente existentes, facilitadores da comunicação à distância, não se descortina por que razão a Sr.ª Dr.ª [nome] estava impedida de substabelecer num outro colega, designadamente na Sr.ª Dr.ª Mónica Tanganho Costa, sua colaboradora aceite pelo Recorrente, quer na procuração junta aos autos, quer como mandatária substabelecida presente em alguns autos de reconhecimento presencial, o meio de prova contra o qual se insurgiu o recorrente empenhada e veemente.
 
 Donde, não estando comprovados os factos subjacentes ao conceito de impedimento absoluto e de impossibilidade de substabelecer com reserva para aquele ato, noutro Colega, não podem servir de fundamento para aferir da absoluta necessidade do adiamento.
 
@@ -327,13 +327,13 @@ O Sr. Dr. Nuno Coelho, por seu turno entendeu que possuía todas as condições 
 
 Neste contexto, não se poderá concluir que o adiamento da sessão de julgamento era absolutamente necessário, tendo sido assegurados os direitos de defesa do arguido com a intervenção e assistência do Sr. Dr. Nuno Coelho.
 
-E, nem se diga como faz o recorrente, que esta substituição encurtou o seu direito de defesa, na medida em que o requerimento de adiamento da audiência foi acompanhado por uma declaração do arguido no sentido de não consentir na substituição do defensor e de pretender que a defesa fosse assegurada somente pela Sr.ª Dr.ª Sandra Reis (Conclusão n.º 23).
+E, nem se diga como faz o recorrente, que esta substituição encurtou o seu direito de defesa, na medida em que o requerimento de adiamento da audiência foi acompanhado por uma declaração do arguido no sentido de não consentir na substituição do defensor e de pretender que a defesa fosse assegurada somente pela Sr.ª Dr.ª [nome] (Conclusão n.º 23).
 
-É que, com a cópia do requerimento apresentado, a fls. 2377 a 2378 (o original está a fls. 2395 e 2396, remetido via postal a 25 de maio de 2017), não foi entregue qualquer declaração do arguido no sentido apontado no final da Conclusão n.º 23, nem o Recorrente, presente na sessão do dia 25 de maio de 2017, deduziu oposição à substituição da Sr.ª Dr.ª Sandra Reis pelo Sr. Dr. Nuno Coelho.
+É que, com a cópia do requerimento apresentado, a fls. 2377 a 2378 (o original está a fls. 2395 e 2396, remetido via postal a 25 de maio de 2017), não foi entregue qualquer declaração do arguido no sentido apontado no final da Conclusão n.º 23, nem o Recorrente, presente na sessão do dia 25 de maio de 2017, deduziu oposição à substituição da Sr.ª Dr.ª [nome] pelo Sr. Dr. Nuno Coelho.
 
 O adiamento da audiência não se mostrou absolutamente necessário, posto que não se comprovou, de um lado, a doença súbita e imprevisível da Sr.ª Advogada constituída pelo arguido que a impediu de comparecer em audiência, e de outro, porque foi possível proceder-se à nomeação de um defensor que se considerou em condições de assegurar a defesa do arguido, com a simples interrupção da audiência até às 14H00.
 
-Em suma, a substituição da Sr.ª Dr.ª Sandra Reis pelo Sr. Dr. Nuno Coelho, com o prosseguimento da audiência da sessão de 25 de maio de 2017, não integra a nulidade prevista no artigo 119.º, n.º 1, alínea c), do Código de Processo Penal, nem violou, o disposto nos invocados artigos 61.º, n.º 1, alíneas e) e f), 62.º, n.º 1, 64.º, n.º 1, alínea c), 67.º, n.º, 3, e 330.º, n.º 1, do mesmo diploma.
+Em suma, a substituição da Sr.ª Dr.ª [nome] pelo Sr. Dr. Nuno Coelho, com o prosseguimento da audiência da sessão de 25 de maio de 2017, não integra a nulidade prevista no artigo 119.º, n.º 1, alínea c), do Código de Processo Penal, nem violou, o disposto nos invocados artigos 61.º, n.º 1, alíneas e) e f), 62.º, n.º 1, 64.º, n.º 1, alínea c), 67.º, n.º, 3, e 330.º, n.º 1, do mesmo diploma.
 
 […]” (sublinhados acrescentados).
 
@@ -387,7 +387,7 @@ O recurso foi apreciado e improcedeu com os fundamentos seguintes, que se podem 
 
 2. Delimitação do objeto do recurso
 
-Na sessão de 30 de junho de 2017 da audiência de discussão e julgamento, requereu o arguido, A., no decurso da inquirição da testemunha, Luís Pereira: (…).
+Na sessão de 30 de junho de 2017 da audiência de discussão e julgamento, requereu o arguido, A., no decurso da inquirição da testemunha, [nome]: (…).
 
 O recorrente formula o pedido de visualização das filmagens e dos CD’s relativos à videovigilância da agência bancária de Pombal, com três fundamentos concretos: a) as imagens do referido DVD constam como meio de prova da acusação, b) o sr. Inspetor diz que essa gravação consta do processo, e c) os arguidos têm o direito ao contraditório quanto a toda a prova que existe no processo.
 
@@ -395,9 +395,9 @@ Porém, na Motivação e Conclusões de Recurso, o recorrente ultrapassa aquela 
 
 Com efeito, a defesa não requereu ao Tribunal a quo a , «a visualização de todas as gravações relativamente às quais a testemunha afirmou estarem juntas aos autos, a visualização das gravações que efetivamente se encontram juntas aos autos, bem como os CD onde constam a gravação dos referidos fotogramas», mas tão só as imagens referentes ao sistema de videovigilância do BANIF de Pombal, não tendo colocado em causa a validade de todos os fotogramas, desacompanhados dos CD’S/DVD’S de onde foram extraídos.
 
-Tal resulta, não só do requerimento apresentado, mas também, do segmento das declarações prestadas por Luís Pereira transcritas na peça recursiva, quando a ilustre mandatária do Recorrente, questionada pelo tribunal sobre qual a filmagem que quer ver, afirma que se referia, à agência bancária BANIF de Pombal no dia 11 de dezembro de 2015, pelas 9.00 da manhã (15:11.45).
+Tal resulta, não só do requerimento apresentado, mas também, do segmento das declarações prestadas por [nome] transcritas na peça recursiva, quando a ilustre mandatária do Recorrente, questionada pelo tribunal sobre qual a filmagem que quer ver, afirma que se referia, à agência bancária BANIF de Pombal no dia 11 de dezembro de 2015, pelas 9.00 da manhã (15:11.45).
 
-É certo que depois da apresentação do requerimento, a ilustre mandatária do Recorrente faz alusão às imagens recolhidas pelas câmaras exteriores da agência bancária da CCA de Óbidos do dia 12 de maio de 2016, e que tinha referido todos Cd’s, mas não é menos certo que, de seguida, a Sra. Dra. Sandra Reis, retirou então o que disse, salientando que se reportava apenas à agência de Pombal (15:14.24 – 0.55) e interpôs recurso, fazendo menção apenas ao assalto de Pombal praticado no dia 11-12-2015.
+É certo que depois da apresentação do requerimento, a ilustre mandatária do Recorrente faz alusão às imagens recolhidas pelas câmaras exteriores da agência bancária da CCA de Óbidos do dia 12 de maio de 2016, e que tinha referido todos Cd’s, mas não é menos certo que, de seguida, a Sra. Dra. [nome], retirou então o que disse, salientando que se reportava apenas à agência de Pombal (15:14.24 – 0.55) e interpôs recurso, fazendo menção apenas ao assalto de Pombal praticado no dia 11-12-2015.
 
 O objeto do presente recurso centra-se, assim, na questão de saber se o indeferimento da visualização do CD que contém as imagens de videovigilância do BANIF de Pombal de onde foram retirados os fotogramas juntos aos autos consubstancia a nulidade processual prevista no artigo 119.º, n.º 1, alínea c), do Código de Processo Penal.
 
@@ -405,15 +405,15 @@ As questões suscitadas sobre os demais fotogramas foram colocadas pela primeira
 
 3. Apreciação do Recurso
 
-Antes de mais, importa referir que todas as Conclusões do Recorrente – assentes no facto de Luís Pereira, enquanto inspetor da PJ e inspetor que esteve à frente de toda a investigação, ter referido e garantido que foi ele quem recolheu os fotogramas e vídeos vigilância na agência do BANIF de Pombal e os juntou aos autos - estão em manifesta contradição com os fundamentos que o mesmo Recorrente alega na Motivação.
+Antes de mais, importa referir que todas as Conclusões do Recorrente – assentes no facto de [nome], enquanto inspetor da PJ e inspetor que esteve à frente de toda a investigação, ter referido e garantido que foi ele quem recolheu os fotogramas e vídeos vigilância na agência do BANIF de Pombal e os juntou aos autos - estão em manifesta contradição com os fundamentos que o mesmo Recorrente alega na Motivação.
 
-Como resulta de fls. 2713 a 2715, Luís Pereira deixou claro que não foi ele quem recolheu ou recebeu os fotogramas ou as filmagens dos sistemas de videovigilância do BANIF de Pombal e as juntou aos autos.
+Como resulta de fls. 2713 a 2715, [nome] deixou claro que não foi ele quem recolheu ou recebeu os fotogramas ou as filmagens dos sistemas de videovigilância do BANIF de Pombal e as juntou aos autos.
 
 (…)
 
 O mesmo é dizer que, em 11 de maio de 2017, sabia o Recorrente que o Tribunal não tinha localizado o CD com as imagens recolhidas pelo sistema de videovigilância do BANIF, vindo, depois, na sessão de 30 junho, requerer, mais uma vez a visualização daquelas mesmas imagens, afirmando o Tribunal recorrido que desconhecia se as mesmas se encontram ou não juntas aos autos.
 
-Mal andou, aqui, o Coletivo de Leiria, pois demonstra descuido e desatenção ao processado, se considerarmos que a questão já tinha sido suscitada em 11 de maio de 2017 e ainda ao depoimento de Luís Pereira, que, pelo menos duas vezes, esclareceu que se aqueles não estavam ali processo, tinha de estar no local dos objetos apreendidos.
+Mal andou, aqui, o Coletivo de Leiria, pois demonstra descuido e desatenção ao processado, se considerarmos que a questão já tinha sido suscitada em 11 de maio de 2017 e ainda ao depoimento de [nome], que, pelo menos duas vezes, esclareceu que se aqueles não estavam ali processo, tinha de estar no local dos objetos apreendidos.
 
 A partir daqui o recorrente constrói toda a sua defesa, na violação do princípio do contraditório assente na suposta inexistência dos filmes, de onde foram extraídos os respetivos fotogramas.
 
@@ -441,9 +441,9 @@ Chegados aqui estamos em condições de concluir que, não se trata de violaçã
 
 […]
 
-O inspetor Aníbal Gatões foi acompanhado da Especialista Adjunta; Maria José Quadros (fls. 23) que, com interesse forense, recolheu as fotografias de fls. 38 e 39.
+O inspetor [nome] foi acompanhado da Especialista Adjunta; Maria José Quadros (fls. 23) que, com interesse forense, recolheu as fotografias de fls. 38 e 39.
 
-Não subsistem, assim, dúvidas que os fotogramas foram recolhidos do sistema de videovigilância do BANIF de Pombal e juntos aos autos pelo inspetor Aníbal Gatões.
+Não subsistem, assim, dúvidas que os fotogramas foram recolhidos do sistema de videovigilância do BANIF de Pombal e juntos aos autos pelo inspetor [nome].
 
 Saliente-se, ainda, que, na contestação, o recorrente indica como meio de prova os fotogramas, desacompanhado do filme original, não suscitando qualquer dúvida sobre a conformidade dos fotogramas com o vídeo de onde foram retirados.
 

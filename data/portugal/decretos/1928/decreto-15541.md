@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15541-1928-589481
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15541-1928-589481
+  content_url: https://files.diariodarepublica.pt/1s/1928/06/12600/13121313.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:33:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e1ebb1dea4ad3d5e218d009547d69f03f1c649fd86e729314531995df21abb3f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:33:35Z'
+  checked_at: '2026-12-23T14:48:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15541
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/12600/13121313.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/12600/13121313.pdf)
+
+Considerando que o artigo 9.º (transitório) do decreto n.º 15:453, de 8 do corrente, determina que no actual. . 1313 CO DN AA AAA DDD >>> ano lectivo haja uma segunda época de exames, que “deve im proterivelmente terminar no dia 4 de Outubro;
+
+Considerando que, nos termós do & 2.º do mesmo artigo, os Conselhos das Faculdades Universitárias podem fizar a data do seu início, a partir de 1 de Setembro, de modo a estarem todos os exames concluídos no prazo marçado ;
+
+Considerando que, para regularidade do serviço, 6 conveniente que as respectivas Faculdades conheçam, o mais aproximadamente possível, o número de exames a . realizar na segunda época;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Mi-“nistro da Instração Pública:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º Os alunos das Universidades que pretenam fazer exames na segunda época do presente ano lectivo e que não hajam requerido exame na primeira devem requerê-los perante as Reitorias das Universidades, até o dia 11 de Junho. :
+
+Art. 2.º São autorizados os Conselhos Escolares das Faculdades a reduzir no actual ano lectivo, para oito dias, o intervalo mínimo que deve separar as duas chamadas da primeira época.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 2 de Junho de 1928. — António ÓSCAR DE FRAGOSO CARMONA — Duarte Pacheco.

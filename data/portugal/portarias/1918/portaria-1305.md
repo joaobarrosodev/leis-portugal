@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1305-1918-404144
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1305-1918-404144
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/07900/04010401.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:04:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c204cf5a7cefa5ec1b785c6558f54ca2c96fcc7b22541854f10e8dd0427832cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:04:08Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1305
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/07900/04010401.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/07900/04010401.pdf)
+
+Sendo indispensável reúnir elementos para conhecer as existências de folha de Flandres e de estahho, pára acudir às exigências inadiáveis da indústria: manda o Govêrno da República Portuguesa, pelo Ministro das Subsistências e 'Fransportes, que se proceda imediatamente ao manifesto dessas matérias primas nas condições seguintes :
+
+1.º Todos os actuais detentores, importadores, industriais, intermediários ou particulares que possuam mais do que uma caixa de fôlha de Flandres, e 25 quilogramas de estanho são obrigados a manifestar as suas existências até o dia 30 de Abril do corrente ano;
+
+2.º O manifesto deverá indicar a quantidade de fôlha, de estanho, dimensões é qualidade, o lugar “onde se encontra, qual a sua proveniência e pretenso destino, data, e o preço de aquisição comprovado pela factura. No caso de já não existir armazenada a quantidade a que se Tefrança fere a factura, o manifestante comprovará qual o destino que teve a quantidade que faltar;
+
+3.º Em Lisboa o manifesto será feito por meio de declaração em duplicado entregue na Secretaria Cteral do Ministério das Subsistências e Transportes, devendo o original ser remetido à 3.º Repartição, e o duplicado entregue ao manifestante, depois de visado pelo chefe da Secretaria Geral ou seu substituto;
+
+d.º Nas outras localidades do país o manifesto será feito por meio de declaração em triplicado, entregues na administração do bairro ou concelho, devendo o original ser remetido oficialmente para a Secretaria Geral do Ministério das Subsistências e Transportes, o duplicado fica arquivado na administração, o triplicado deve ser entregue ao manifestante depois de visado pelo secretário da administração ou seu substituto;
+
+5.º As declarações originais dos manifestantes das várias localidades deverão ser remetidas pelo Ministério das Subsistências e Transportes até o dia 5 de Maio, inclusive, do corrente ano;
+
+6.º Manifestada a matéria prima, os seus proprietários ou detentores, industriais ou comerciantes, poderão com ela continuar a exercer a sua indústria ou comércio, ficando, todavia, obrigado quinzenalmente a participar por escrito às mesmas entidades a que se referem as condições 3.º e 4.º o destino dado à fôlha e a quantidade empregada;
+
+7.º Qualquer quantidade encontrada de fólha ou de estanho, que, devendo-o ser, não tenha sido manifestada, 'embora o seu: detentor prove tê-la comprado depois de "terminado o prazo para o manifesto, ou que tenha sido manifestada irregularmente, será apreendida para 0 Estadó sem que o seu proprietário tenha direito a qualquer indemnização.
+
+Paços do Governo da República, 14 de Abril de 1918. — O" Ministro das Subsistências e Transportes, António Maria de Azevedo Machado Santos.

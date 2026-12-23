@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18840
 title: Autorização da CNPD n.º 4115/2009
 short_title: null
-summary: JOSÉ M. GONÇALVES GUERREIRO - RESTAURANTE A NORA — Videovigilância - Loja
+summary: '[nome] - RESTAURANTE A NORA — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ M. GONÇALVES GUERREIRO - RESTAURANTE A NORA'
+- 'Entidade: [nome] - RESTAURANTE A NORA'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 1037//08
-AUTORIZAÇÃO N.° 411S 12009 1. José M- Gonçalves Guerreiro - Restaurante «A Nora» veio notificar os tratamentos de videovigilância. (Estrada 269 - Sobrado - Algoz)
+AUTORIZAÇÃO N.° 411S 12009 1. [nome] - Restaurante «A Nora» veio notificar os tratamentos de videovigilância. (Estrada 269 - Sobrado - Algoz)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na zona e saída do recinto, zona de mesas, balcão e zona de estacionamento.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -97,7 +97,7 @@ DE PROTECÇAO DE DADOS 2. Verifica-se que a utilização do sistema agora notifi
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.° n.º 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (*).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n." 2 e 28." n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - José M- Gonçalves Guerreiro - Restaurante «A
+1. Responsável pelo tratamento - [nome] - Restaurante «A
 Nora»
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.

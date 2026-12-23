@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13951-1952-598969
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13951-1952-598969
+  content_url: https://files.diariodarepublica.pt/1s/1952/04/09400/05410541.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:17:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b79d496b6fabd4ef01e405728d389bac14954448647df9890a584b1bedfd2192
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,24 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:17:13Z'
+  checked_at: '2026-12-23T14:47:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13951
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/04/09400/05410541.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/04/09400/05410541.pdf)
+
+Manda o Governo da República Portuguesa, pelo M1nistro do Interior, sobre proposta da Direcção-Creral de Saúde, nos termos do n.º 1.º da base 1X da Lei n.º 2:036, de 9 de Agosto de 1949, ouvido o Conselho Superior de Higiene e Assistência Social, incluir, com o n.º 28, a raiva na tabela das doenças contagiosas de declaração obrigatória, aprovada pela Portaria n.º 13:031, de 5 de Janeiro de 1950.
+
+“Ministério do Interior, 30 de Abril de 1952.— Pelo Ministro do Interior, Alberto Ribeiro Queirós, Subsecretário de Estado da Assistência Social.

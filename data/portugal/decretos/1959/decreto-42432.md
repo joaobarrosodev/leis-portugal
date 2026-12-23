@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42432-1959-431652
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42432-1959-431652
+  content_url: https://files.diariodarepublica.pt/1s/1959/08/17700/08970897.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:30:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c5d985ad12b6c00f75f7e624e74aaf7d0aa6d701493a13acf11baad4c3d05654
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:30:07Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42432
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/17700/08970897.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/08/17700/08970897.pdf)
+
+No sentido de se promover a melhor adaptação do funcionamento dos dois primeiros anos do ensino complementar de aprendizagem nas escolas de ensino profissional do ultramar às condições da vida local;
+
+De acordo com o parecer da Direcção-Geral do: Ensino Técnico Profissional do Ministério da Educação Nacional; = '
+
+Ouvido o Conselho Ultramarino; .
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo único. Nas escolas de ensino profissional em que no ensino de aperfeiçoamento se yerifique acentuada frequência podem os governadores das províncias ultramarinas, ouvidas as comissões centrais de patronato, autorizar que os dois primeiros anos dos cursos complementares de aprendizagem funcionem segundo os planos do respectivo ensino de aperfeiçoamento e, nc caso de o número de alunos inscritos para os referidos anos de aprendizagem não justificar a constituição de turmas privativas, autorizar, mediante a mesma formalidade, que eles sigam o correspondente ensino de aperfeiçoamento com dispensa da idade mínima.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 4 de Agosto de 1959. — Américo Deus RopriguEs THoMaz — António de Oliveira Salazar — Vasco Lopes Alves.
+
+Para ser publicado no Boletim Oficial de Cabo
+
+Verde, Guiné, Angola, Moçambique e Estado da Índia. — Vasco Lopes Alves.

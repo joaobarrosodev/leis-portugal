@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12241-1926-164779
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12241-1926-164779
+  content_url: https://files.diariodarepublica.pt/1s/1926/09/19300/11951195.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:07:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0d3e2be26906ba370cf9c8fff5f65070d947e35a966118b1c36f5e3d1db441ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:07:07Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12241
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/19300/11951195.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/19300/11951195.pdf)
+
+Sob proposta do Ministro das Finanças com fundamento no artigo 11.º e seus parágrafos do decreto n.º 5:519, de 8 de Maio de 1919, mantido em pleno vi-1924, e de harmonia com os artigos 5.º e 6.º da lei n.º 1:376, de 6 de Setembro de 1922, publicada em 14 de Março de 1928:
+
+Havemos por bem, de conformidade cóm a resolução tomada em Conselho de Ministros, decretar o seguinte:
+
+É transferida da verba de 23.351$27, inscrita nos ter mos do decreto n.º 11:046, de 29 de Agosto de 1925, no capitulo 26.”, artigo 98.º, da despesa extraordinária do Ministério das Finanças para 1925-1926, reforçada com as importâncias de 500.000$ e 250.000$, respectivamente por decreto n.º 11:198, do 29 de Outubro de 1925, e lei n.º 1:839, de 13 de Fevereiro de 1926, a quantia de 800.120$52, a inscrever no orçamento do mesmo Ministério para 1926-1927, em novo capítulo e artigos numerados respectivamente 30.º e 113.º, sob a rubrica de «Indemnizações», para pagamento de todas as despesas a que se refero a lei n.º 968, de 10 de Maio de 1920.
+
+O Presidente do Ministério o os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 1 de Setembro de 1926. — António Oscar de Fragoso Carmona — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — Antônio Maria de Bettencourt Rodrigues — Abilio Augusto Valdes de Passos e Sousa — João Belo —- Artur Ricardo Jorge — Felisberto Alves Pedrosa.

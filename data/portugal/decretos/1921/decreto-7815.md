@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7815-1921-578489
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7815-1921-578489
+  content_url: https://files.diariodarepublica.pt/1s/1921/11/23200/13611361.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:16:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1f7c25d42e0c2571e86b99343f6a0cede92c829bde3c0f588e205f90d9872eaa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:16:57Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7815
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/23200/13611361.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/23200/13611361.pdf)
+
+Tendo a prática demonstrado que os serviços da Ins: pecção do Registo Civil têm sido desempenhados por um inspector e dois sub-inspectores com todo o zêlo e assuduidade e aprovação completa das instâncias superiores, já defendendo aquela instituição com as constantes e permanentes visitas às várias repartições do país, já aplide 31 de Agosto de 1921 (compressão de despesas), determinado que qualquer nomeação a fazer só o poderia ser proveniente de deliberação do Conselho de Ministros e com o visto do Ministro das Finanças; é
+
+Atendendo a que, ainda que tendo o carácter da interinidade essas nomeações, não é presumível que alguém, com os requisitos exarados na lei, requeresse êste lugar;
+
+Atendendo mais que o decreto com fôrça de lei n.º 4:078, de 6 de Abril de 1918, e o decreto n.º 5:230, de 12 de Março de 1919, não revogando o artigo 375.º do Código do Registo Civil, podem em casos extraordinários e dentro das verbas destinadas ao serviço da Inspecção permitir inspecções extraordinárias para um ou outro caso especial com pessoal escolhido de entre os funcionários superiores da Conservatória Geral do Registo Civil, sem que essas nomeações acarretem o mais pequeno aumento de despesa;
+
+Atendendo a que em vista das razões expostas não há o menor inconveniente nem qualquer prejuízo resulta para o serviço da supressão de um dos lugares de inspector do Registo Civil:
+
+Hei por bem, sob proposta do Ministro da Justiça e dos Cultos, e nos termos do n.º 3.º do artigo 47.º da Constituição Política da República Portugucsa e da lei n.º 891, de 22 de Setembro de 1919, decretar que seja suprimido um dos lugares de inspector do Registo Civil, criado pelo decreto com fôrça de lei n.º 4:078, de 6 de Abril de 1918.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 18 de Novembro de 1921. — AnTónIO JOSÉ DE ALMEI-DA— Vasco Guedes de Vasconcelos.
+
+DTD TDT DT OTA

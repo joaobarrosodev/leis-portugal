@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20687-1931-513225
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20687-1931-513225
+  content_url: https://files.diariodarepublica.pt/1s/1931/12/30000/27762777.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:56:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ff652801a812fe6e4a97f13e385d51c40377d292324f8840f3eb570540727e41
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:56:07Z'
+  checked_at: '2026-12-23T14:48:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20687
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/12/30000/27762777.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/12/30000/27762777.pdf)
+
+Verificando-se” que a actual gratificação de risco de vôo a abonar ao pessoal especializado da arma de aeronáutica e mais pessoal que execute vôos se acha subordinada ao quantitativo das ajudas de custo da tabela n.º 1; ,
+
+Considerando que convém fixar a referida gratificação de risco de vôo no montante que actualmente está sendo - abonado, para que não sofra as oscilações a que as ajudas de custo estão sujeitas, nos termos da legislação vigente;
+
+Considerando a necessidade de se estabelecerem normas que regulem o abono da gratificação de risco de vôo; :
+
+Considerando ainda a conveniência de regular a contagem do tempo estabelecido para a concessão das diuturnidades a que se refere o artigo 15.º do decreto , n.º 11:279, de 26 de Novembro de 1925;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte : :
+
+Artigo 1.º À gratificação diária de risco de vôo a abonar ao pessoal especializado da aeronáutica militar, engenheiros aeronáuticos, pilotos aviadores, observadores aeronáuticos, pilotos aerosteiros e mecânicos é fixada nos seguintes quantitativos: ,
+
+Generais. . cc cccclccc 50800 Oficiais superiores . . . .... 45800 Capitáis cc cc cc... 40500 -Subalternos e aspirantes a oficial. - 35500 Mecânicos de qualquer graduação, quando habilitados com o respectivo curso . . . 8800 Art. 2.º À gratificação permanente de risco de vôo a que so refere o artigo antecedente será abonada ao pessoal especializado da arma de aeronáutica em serviço efectivo na Escola Militar de Aeronáutica e unidades da arma sempre que o mesmo pessoal execute as próvas e exercícios aéreos constantes do programa de trabalhos elaborados para a instrução de cada unidade ou escola, e.bem assim ao pessoal especializado da mesma arma que faça parte do quadro orgânico da respectiva direecão, desde que execute os vôos de treino segundo programa elaborado pelo director da arma.
+
+Art. 3.º Ao restante pessoal especializado da arma de aeronáutica que não esteja nas situações previstas no artigo anterior, e com o fim de manterem os seus “treinos, será abonada a gratificação de risco de vôo nos dias em que o executem segundo um programa elaborado pela Direcção da Arma de Aeronáutica e aprovado pelo Ministro. :
+
+§ único. Os alunos da Escola Militar de Aeronántica serão, para efeito de abono da gratificação de risco de vôo, considerados pessoal especializado durante os períodos de instrução.
+
+Art. 4.º Têm direito ao abono de gratificação de risco de vôo os oficiais superiores que exerçam funções de comando ou direcção superior na aeronáutica militar e que não possuam o curso da especialidade, sômente nos dias em que efectuem vôo ou ascensão por motivo de serviço. .
+
+Art. 5.º Para efeito de abono das diuturnidades a conceder ao pessoal navegante da aeronáutica militar a quem se refere o artigo 15.º do decreto n.º 11:979, de 26 de Novembro de 1925, só é contado o tempo de serviço-efectivo prestado pelo mesmo pessoal nas unidades ou serviços próprios da arma de aeronáutica.
+
+Art. 6.º Cessa a partir de 1 de Janeiro de 1982 o abono da gratificação de risco de vôo aos militares quando, has sitiações de reserva ou refórina, sé encontrem ao abrigo do Código de Inválidos.
+
+«Art. 7.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o campram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 30 de Dezembro de 1981. — António Ôs-CAR DE FRAGOSO Carmona — Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa — José de Almeida Eusébio — António de Oliveira Salazar — António Lopes Mateus-— Luiz António de Magalhãis Correia — Fernando Augusto Branco — João Antunes Quimardis — Armindo Rodrigues Monteiro Gustavo Cordeiro Ramos — Henrique Linhares de Lima.

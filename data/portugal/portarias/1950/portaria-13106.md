@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13106-1950-658937
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13106-1950-658937
+  content_url: https://files.diariodarepublica.pt/1s/1950/03/05900/01960196.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:15:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d166ffc5dafea4ee50550696c01fd18e80460c82e7c178a837f4864500fbe250
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:15:23Z'
+  checked_at: '2026-12-23T14:49:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13106
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/03/05900/01960196.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/03/05900/01960196.pdf)
+
+As comissões venatórias concelhias abaixo indicadas não estão em condições legais de efectuar despesas em virtude de não terem submetido à aprovação em tempo competente os seus orçamentos ou por estes não terem merecido aprovação do respectivo governador civil.
+
+Para que nesses concelhos não deixe de ser exercida a necessária acção de defesa e fomento de caça:
+
+- Manda o Governo da República Portuguesa, pelo Ministro da Economia, que, nos termos do artigo 2.º do Decreto n.º 30:335, de 29 de Março de 1940, e para os tins do § único do mesmo artigo, sejam autorizadas as transferências para a Comissão Venatória Regional do, Norte das quantias depositadas nos termos do mesmo decreto e de todas as que se destinam ao Fundo especial das Comissões Venatórias dos concelhos de Arouca, Barcelos, Caminha, Guimarães, Lamego, Meda, Mesão" Frio, Montalegre, Paredes de Coura, Penedono, Peso da Régua, Ponte de Lima, Resende, Santa Marta de Penaguião, S. João da Madeira, S. João da Pesqueira e Vieira do Minho.
+
+à Comissão Venatória Regional do Norte só poderá aplicar as quantias referidas depois da aprovação do orcamento, que deve ser elaborado de acordo com as disposições legais.
+
+Ministério da Economia, 23 de Março de 1950. — Pelo Ministro da Economia, José Garcês Pereira Caldas, Subsecretário de Estado da Agricultura.

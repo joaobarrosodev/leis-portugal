@@ -114,7 +114,7 @@ Nome: Sílvia Miranda Ferreira
 
 Nacionalidade: Portuguesa
 
-Data de Nascimento: 16/06/1977
+Data de Nascimento: [data]
 
 Habilitações Académicas:
 

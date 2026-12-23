@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34676-1945-530236
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34676-1945-530236
+  content_url: https://files.diariodarepublica.pt/1s/1945/06/13400/05270528.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:16:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5dcd8735413e93f1b179846668d2e932d00db90a0e7427cc060d68ce7e8bd0d1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:16:07Z'
+  checked_at: '2026-12-23T14:48:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34676
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/06/13400/05270528.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/06/13400/05270528.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Os artigos 29.º, 45.º, 67.º e 68.º do decreto n.º 34:646, de 4 de Junho de 1945, passam a ter a seguinte redacção :
+
+Artigo 29.º A duração das provas escritas será de noventa minutos, a das práticas de duas horas. aa a ter reter eee mm ————— e — e TT ——+—— em
+
+Artigo 45.º Considera-se aprovado em qualquer disciplina, com dispensa de prova oral, o examinando que nas provas escritas é práticas respectivas obtiver média não inferior a 14 valores.
+
+g 1.º A classificação dêstos examinandos poderá ser melhorada tendo em consideração as notas obtidas no ensino por sessões e os antecedentes do aluno.
+
+§ 2.º Poderá o examinando que se encontrar nas condições dêste artigo ser admitido à prova oral, se quer alunos, independentemente das condições de idade.
+
+S único. Só serão admitidos os candidatos que apresentarem a certidão de exame de admissão aos liceus, a de instrução primária do 2.º grau ou a de qualquer exame já feito no liceu.
+
+Artigo 68.º O aluno devorá indicar no boletim a disciplina e o ano em que deseja fazer exame, podendo êste ser o 6.º ou o 7.º, independentemente de aprovação nos exames dos anos anteriores.
+
+assim o requerer, efectuando o pagamento de nova . Publique-se e cumpra-se como nêle se contém.
+
+propina de exame. Paços do CGovêrno da República, 18 de Junho de
+
+Artigo 67.º Aos exames singulares das discipli- 1945. — AxtóxiIO Óscar DE FRAGOSO CARMONA — Antónas do 3.º, 6.º ou 7.º anos serão admitidos quais- nto de Oliveira Salazar — José Caeiro da Mata.

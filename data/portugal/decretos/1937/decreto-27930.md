@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27930-1937-427625
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27930-1937-427625
+  content_url: https://files.diariodarepublica.pt/1s/1937/08/18200/08000800.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:26:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0d66c6f5d2e3af2374ed7a971b31da9dbc27c0c2619092a6a4e490b82fb61bbb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:26:06Z'
+  checked_at: '2026-12-23T14:48:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27930
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/08/18200/08000800.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/08/18200/08000800.pdf)
+
+Atendendo ao que expôs a Companhia Beira Works, Limited, sociedade anónima de responsabilidade limitada, com sede em Londres, sôbre a conveniência de as obrigações, no montante de £ 1.000:000, de que trata o decreto n.º 27:689, terem o valor nominal de £ 100, £ 500 e £ 1:000;
+
+Considerando que esta modalidade não altera essencialmente a autorização jà concedida ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. As obrigações da Beira Works, Limited, cuja emissão foi autorizada pelo decreto n.º 27:689, de 11 de Maio do ano corrente, serão do valor nominal de £ 100, £ 500 e £ 1:000.
+
+§ único. Em tudo o mais a emissão das obrigações a que se refere êste artigo será regulada pelas disposições do mencionado decreto n.º 27:089.
+
+Publique-se e cumpra-se como nêle se contem.
+
+Para ser publicado no «Boletim Oficial» da colónia de Moçambique.
+
+Paços do Govôrno da República, 6 de Agosto de 1987. — AxróxiOo OscAR DE Fragoso CARMONA — Jlntónio de Oliveira Salazar — Francisco José Vieira Machado.

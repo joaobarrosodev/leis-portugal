@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7807-1934-673249
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7807-1934-673249
+  content_url: https://files.diariodarepublica.pt/1s/1934/04/08400/04550455.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:23:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 083d839e314e8dce883ab8720a9ae40ec1ea5c702acaac281bd02045844c8037
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:23:37Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7807
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/04/08400/04550455.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/04/08400/04550455.pdf)
+
+Reconhecendo-se que o espaço reservado para o enderêgço nos bilhetos postais, destinados às comunicações internas, é pequeno, dando lugar a que êle se torne pouco, legível, dificultando a manipulação;
+
+Sendo outrossim frequento que o público exceda a parte reservada, na frente dos mesmos postais, para a correspondência, infringindo os regulamentos em vigor, o que conduz à aplicação de multas, que convém evitar;
+
+Sendo também conveniente actualizar as disposições regulamentares relativas às dimensões dos bilhetes postais, adaptando-as às estabelecidas na Convenção Postal
+
+Internacional, e fixando tolerâncias razoáveis:
+
+Manda o Govêrno da Ropública Portuguesa; pelo Ministro das Obras Públicas e Comunicações, nos termos do artigo 4.º do decreto-lei n.º 28:440, de 4 de Janeiro de 1934:
+
+a) Que se crie e ponha em circulação uma nova emissão de bilhetes postais, destinados às comunicações internas, da taxa de 825, cuja frente seja reservada únicamente para o enderêço, medindo 14. centimetros de comprimento por 9 centímetros de largura;
+
+b) Que as dimensões dos bilhetes postais de indústria particular, destinados às comunicações internas, estejam compreendidas entre o máximo de 14,5 de comprimento por 10 centímetros de largura, e o mínimo de 10º”,5 de
+
+ImpRrENsa NACIONAL DE LISBOA comprimento por 7,5 de largura, com a tolerância de mais ou menos 5 milímetros nestas dimensões.
+
+Ministério das Obras Públicas e Comunicações, 11 de Abril de 1934. — O Ministro das Obras Públicas e Comaunicações, Duarte Pacheco.
+
+DCD DDD DLL

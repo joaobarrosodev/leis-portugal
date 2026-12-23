@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:42765
 title: Autorização da CNPD n.º 2528/2012
 short_title: null
-summary: Vera Lúcia Domingues Gonçalves de Almeida — estudo observaciponal sobre "obesidade na infância e adolescência...
+summary: '[nome] — estudo observaciponal sobre "obesidade na infância e adolescência...'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Vera Lúcia Domingues Gonçalves de Almeida'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 519/2012
 AUTORIZAÇÃO N.° 2528 /2012
 I. Do Pedido
-Vera Lúcia Domingues Gonçalves de Almeida, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre "Obesidade na infância e adolescência: o papel o papel da condição crónica e da sintomatologia psicopatológica na qualidade de vida e no aproveitamento escolar".
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre "Obesidade na infância e adolescência: o papel o papel da condição crónica e da sintomatologia psicopatológica na qualidade de vida e no aproveitamento escolar".
 Serão incluídos no estudo todos os indivíduos entre os dez e os dezoito anos com sobrepeso e obesidade, assim como crianças e adolescentes saudáveis, enquanto grupo de controlo, cuja condição de saúde se verifique há pelo menos um ano e que frequentem as escolas dos concelhos de Oliveira de Frades, S. Pedro do Sul e Vouzela. Será também constituído um subgrupo composto por crianças e adolescentes com sobrepeso ou obesidade, que estejam a ser acompanhados e em tratamento pelos Centros de Saúde de Oliveira de Frades, S. Pedro do Sul e Vouzela.
 A participação no estudo consiste no preenchimento de um questionário, um exame físico efectuado por um médico e na colheita de sangue para avaliação laboratorial da doença e realização de estudos genéticos.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração será conservada no processo clínico do doente.
@@ -107,7 +107,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.° 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Vera Lúcia Domingues Gonçalves de Almeida
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

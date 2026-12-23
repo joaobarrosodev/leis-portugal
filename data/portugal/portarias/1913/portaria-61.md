@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/61-1913-624593
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/61-1913-624593
+  content_url: https://files.diariodarepublica.pt/1s/1913/10/24800/39573957.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:35:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1d19a076ca88cf05c6f3e96c76240648df607dcfd796f0bceca8f1a47788255c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:35:21Z'
+  checked_at: '2026-12-23T14:49:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 61
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/10/24800/39573957.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/10/24800/39573957.pdf)
+
+Tendo, nos termos do artigo 12.º do decreto com fôr: de lei de 20 de Fevereiro de 1894, que aprovou o regimento da administração de justiça nas províncias ultramarinas, sido revogada toda a legislação anterior que recair sôbre matérias abrangidas pelo mesmo regimento; e . Considerando que nele 6 em diversos diplomas posteriores foram estabelecidos vencimentos e o direito de aposentação para alguns funcionários judiciais, mas em nada foi alterada a situação doutros, que continuaram, como anteriormente, a não perceber outra remuneração alêm dos emolumentos ou salários pelos actos do respectivo cargo; :
+
+Considerando, portanto, que só com respeito àqueles e não a estes funcionários judiciais deixou de ter aplicação a lei de 11 de Setembro de 1861, tornada extensiva ao ultramar pela de 2 de Abril de 1868, relativa à concessão de licença para se fazerem substituir por ajudante, quando impedidos de exercer todas as suas funções;
+
+O Govêrno da República Portuguesa, atendendo à conveniência de ser regularmente verificada a subsistência dos impedimentos justificativos da aludida substitulção por parte dos empregados de justiça, para os quais ainda vigora a citada lei,-manda, pelo Ministro das Colônias, que os governadores das províncias ultramarinas providenciem pór forma que, no caso de impedimento temporário, o respectivo exame se repita, pelo menos, de seis em seis meses, entendendo-se que renuncia ao emprêgo aquele que faltar a êsse exame, sem motivo justificado, dentro dos dez dias imediatos; e, mesmo no caso de impedimento permanente, façam repetir o exame, sob a mesma cominação, quando chegarem ao seu conhecimento alguns factos indicativos da conveniência de assim se proceder. .
+
+Dada-nos Paços do Govêrno da República, c publicada em 23 de Outubro de 1913.=-0 Ministro das Colônias, Artur R. de Almeida Ribeiro. .

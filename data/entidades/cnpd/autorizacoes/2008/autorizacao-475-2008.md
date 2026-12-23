@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1569
 title: Autorização da CNPD n.º 475/2008
 short_title: null
-summary: SÓNIA RAQUEL DOS SANTOS GOÍS — trabalho de investigação
+summary: '[nome] — trabalho de investigação'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SÓNIA RAQUEL DOS SANTOS GOÍS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n° 3399/07
-AUTORIZAÇÃO N° 475/2008 1 - Sónia Raquel dos Santos Góis vem notificar à Comissão Nacional de Protecção de
+AUTORIZAÇÃO N° 475/2008 1 [nome] vem notificar à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais que se propõe levar a efeito com a finalidade de realizar um trabalho de investigação subordinado ao tema " A avaliação da qualidade em jardim-de-infância", no âmbito de um mestrado em Activação do
 Desenvolvimento Psicológico a decorrer no departamento de Ciências da Educação da
 Universidade de Aveiro.
@@ -113,7 +113,7 @@ Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fa
 
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS 3 - Pelo exposto, a Comissão Nacional de Protecção de Dados autoriza a realização do tratamento de dados notificado, consignando-se, nos termos dos artigos 28° e 29° da Lei 67/98, de 26.10, o seguinte:
-Responsável pelo tratamento: Sónia Raquel dos Santos Góis
+Responsável pelo tratamento: [nome]
 Finalidade do tratamento: tese de mestrado subordinada ao tema iA avaliação da qualidade em jardim-de-infância"
 Categoria de Dados: Dados das crianças que frequentam o jardim-de-infância - nome, idade, sexo, profissão do pai/mãe, situação profissional do pai/mãe (patrão, por conta própria, por conta de outrem), resultado da observação do envolvimento da criança;
 Dados do educador de infância e do auxiliar/assistente de acção educativa - nome, habilitações, categoria profissional.

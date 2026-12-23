@@ -117,7 +117,7 @@ Nota curricular
 
 Nome: Maria Isabel Dias Gomes Cunha.
 
-Data de nascimento: 29/06/1981.
+Data de nascimento: [data].
 
 Formação académica:
 

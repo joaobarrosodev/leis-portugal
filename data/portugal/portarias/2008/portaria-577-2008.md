@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:456491:por
 title: Portaria n.º 577/2008
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Pedro de Melo e Faro Maldonado Passanha a zona de caça turística da Herdade
-  da Malhada e Altavasca, englobando vários prédios rústicos sitos na freguesia de Figueira de Cavaleiros, município de Ferreira
-  do Alentejo (processo n.º 4841-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade da Malhada e Altavasca, englobando
+  vários prédios rústicos sitos na freguesia de Figueira de Cavaleiros, município de Ferreira do Alentejo (processo n.º 4841-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -123,7 +122,7 @@ Ouvido o Conselho Cinegético Municipal de Ferreira do Alentejo:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente, a Pedro de Melo e Faro Maldonado Passanha, com o número de identificação fiscal 140057008 e sede no Monte da Malhada Velha, Figueira de Cavaleiros, 7900 Ferreira do Alentejo, a zona de caça turística da Herdade da Malhada e Altavasca (processo n.º 4841-DGRF), englobando vários prédios rústicos sitos na freguesia de Figueira de Cavaleiros, município de Ferreira do Alentejo, com a área de 914 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente, a [nome], com o número de identificação fiscal [número] e sede no [morada], a zona de caça turística da Herdade da Malhada e Altavasca (processo n.º 4841-DGRF), englobando vários prédios rústicos sitos na freguesia de Figueira de Cavaleiros, município de Ferreira do Alentejo, com a área de 914 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

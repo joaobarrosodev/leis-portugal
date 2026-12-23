@@ -116,7 +116,7 @@ Nota Curricular
 
 Ana Maria Marques de Oliveira Mesquita
 
-Data de nascimento: 04/10/1965.
+Data de nascimento: [data].
 
 Formação académica:
 

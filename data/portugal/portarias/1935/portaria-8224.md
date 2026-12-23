@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8224-1935-535857
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8224-1935-535857
+  content_url: https://files.diariodarepublica.pt/1s/1935/09/21300/13611362.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:21:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3c7386f205d429cf75635eced16219b30e4e11683d60166784b0ca8ed1070fb5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:21:40Z'
+  checked_at: '2026-12-23T14:49:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8224
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/09/21300/13611362.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/09/21300/13611362.pdf)
+
+Tendo, pelo diploma legislativo de Angola n.º 601, de 23 de Junho de 19314, sido desanexado do concelho de Caconda, comarea de Nova-Lisboa, a que pertencia, o pósto de Chicuma, para ser encorporado na circunscrição administrativa da Ganda, da comarca de Benguela, e sustitando-so dúvidas entro os juízes das referidas comarcas acôrca da competente jurisdição sôbre os povos do mencionado pôsto civil;
+
+Considerando que o artigo 6.º da Reforma Administrutiva Ultramarina, aprovada pelo decreto n.º 23:229, do 15 de Novembro do 1933, dá competência aos governadores das colónias para criar ou suprimir circunscrições ou concelhus o postos administrativos e marcar os seus limites, tendo sido no uso dessa competôucia que se publicou o citado diploma legislativo ;
+
+Considerando que no & 1º do artigo 3.º da Organização Judiciária das Colónias, aprovada pelo decreto n.º 14:453, de 20 de Outubro de 1927, se estabelece que o número e a área dos julgados correspondem aos das circunscrições administrativas existentes e os das fregues sias aos das sub-divisões destas, fazendo assim coincidir a divisão judicial com a divisão administrativa;
+
+Considerando que a conjunção das mencionadas disposições esclarece as dúvidas suscitadas sôbre o assunto:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, esclarecer o seguinte:
+
+1.º O pôsto civil de Chicuma pertenco à comarca de
+
+Benguela desde que, pelo diploma legislativo de Angola n.º 601, de 23 de Junho do 1931, foi encorporado na circunscrição administrativa da Ganda;
+
+lipaensa NACIONAL DE LisBO4
+
+2.º De futuro, sempro que os governadores modifiquem a divisão administrativa, no uso da competência que lhes é conferida pelo artigo 6.º-da Reforma Administrativa Ultramarina, cunsiderar-se-á simultâneamente altorada a divisão judicial, por aplicação do § 1.º do artigo 3.º da Organização Judiciária das Colónias, aprovada pelo decreto n.º 14:453, do 20 de Outubro de 1927.
+
+Para ser publicada nos «Boletins Oficiais» de todas as colónias. , Ministério das Colónias, 13 de Setembro de 1935. — O Ministro das Colônias, José Silvestre Ferreira Bossa.

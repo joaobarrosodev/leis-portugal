@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1976-1915-418674
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1976-1915-418674
+  content_url: https://files.diariodarepublica.pt/1s/1915/10/21300/11581158.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:19:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6e6a4b878a6b57d71162c4d2be66f19849186e0f8e3cf78c397fcecfa397a6cf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:19:02Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1976
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/10/21300/11581158.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/10/21300/11581158.pdf)
+
+Usando da faculdade que mc confere o artigo 87.º da Constituição Politica da República Portuguesa, e tendo ouvido o Conselho de Ministros: -hci por bem, sob proposta do Ministro das Colónias, decretar o seguinte:
+
+Artigo 1.º 1º anulado o artigo 49.º do regulamento da Repartição do Expediente Sínico de Macau, aprovado pelo decreto com fôrça de lei n.º 1:118, de 30 de Novembro de 1914.
+
+Art. 2.º Fica revogada à legislação em contrário.
+
+O Ministro das Colônias assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República, é publicado em 20 de Setembro de 1915. — Bernardino Machado — Alfredo Rodrigues Gaspar,

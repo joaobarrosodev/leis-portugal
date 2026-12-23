@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:57335
 title: Autorização da CNPD n.º 6455/2013
 short_title: null
-summary: 'ARTUR de OLIVEIRA MENDES — Finalidade Protecção de Pessoas e Bens Instalado em: NONINHA-ALVARENGA Formulário de
-  Video Genérica Processo VideoVigilância - criado electrónicamente pelos formulários…'
+summary: '[nome] — Finalidade Protecção de Pessoas e Bens Instalado em: NONINHA-ALVARENGA Formulário de Video Genérica Processo
+  VideoVigilância - criado electrónicamente pelos formulários…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ARTUR de OLIVEIRA MENDES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Processo 11°8386/13|1
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° 645Í 12013
-Artur de Oliveira Mendes veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Casa do Rossão - Noninha - Alvarenga Arouca, 4540-039 Noninha
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações. ([morada]
 - Alvarenga).
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 1 câmaras na placa de cobertura do edifício.
@@ -91,7 +91,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (').
 Considera-se, por isso, legítimo o tratamento - (artigo 7.°, n.° 2 e 28.°, n.° 1, al. a), da
 LPD) - que se autoriza nas seguintes condições:
-1. Responsável pelo tratamento - Artur de Oliveira Mendes.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Categorias de dados pessoais tratados - Imagens captadas pelo sistema.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
@@ -103,7 +103,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 Processo n° 8386/13 2
 COMISSÃO NACIONAL
-DE PROTECÇAO DE DADOS 4. Forma de exercício do direito de acesso - Por solicitação escrita ao responsável no seguinte endereço: Rua de S. Romão, 125, 4470-365 Maia.
+DE PROTECÇAO DE DADOS 4. Forma de exercício do direito de acesso - Por solicitação escrita ao responsável no seguinte endereço: [morada].
 5. Comunicação de imagens - As imagens só podem ser tratadas nos termos da lei processual penal. Detetada a eventual infração penal, o responsável, juntamente com a participação, enviar à autoridade judiciária ou ao órgão da polícia criminal competentes as imagens recolhidas. Noutras situações em que as autoridades solicitem acesso às imagens, tal só poderá ocorrer, no âmbito de processo judicial devidamente identificado, em cumprimento do despacho fundamentado da autoridade judiciária competente. Fora destas condições não pode o responsável comunicar as imagens.
 6. Interconexões - Não há 7. Fluxo transfronteiriço para países terceiros - Não há.
 8. Conservação de dados - 30 dias.

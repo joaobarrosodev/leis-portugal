@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2830-1921-512020
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2830-1921-512020
+  content_url: https://files.diariodarepublica.pt/1s/1921/07/14300/09590959.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:04:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bcff861ed9f5851bd1224bbe19c5e2e711bfcf326f72f50e82591346767ddeab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:04:06Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2830
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/14300/09590959.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/14300/09590959.pdf)
+
+Tendo a Confraria do Santíssimo Sacramento da froguesia do Beiriz, concelho da Póvoa de Varzim, distrito do Pórto, pedido autorização para proceder a obras na igreja paroquial da mesma freguesia: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que seja autorizada a Confraria do Santíssimo Sacramento da freguesia de Beiriz a proceder a obras e reparações na igreja paroquial em que está erecta, sob a fiscalização da respectiva Junta de Freguesia, na certeza que nenhuns direitos ficarão pertencendo àquela corporação pelas bcmfeitorias que realizar no aludido tem-Plo, o qual continua na posse e propriedade do Estado, embora afecto ao culto católico emquanto se verificarem as condições legais do seu exercício.
+
+Esta autorização é, porém, concedida sem prejuízo do pedido de antorização, à estação tutelar competente, para ser despendida nas obras a efectuar a importância constante do orçamento junto ao respectivo processo.
+
+Paços do Govêrno da República, 15 de Julho de 1921. O Ministro da Justiça e dos Cultos, José do Vale de Matos Cid.

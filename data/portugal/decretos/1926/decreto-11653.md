@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11653-1926-206233
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11653-1926-206233
+  content_url: https://files.diariodarepublica.pt/1s/1926/05/09900/04890490.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:03:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 31d2a6372d935edff847583e2c2078ba7641e4806524681e9cae0a775962b133
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:03:02Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11653
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/09900/04890490.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/09900/04890490.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos e nos termos do artigo 104.º da lei de 20 de Abril de 1911: hei por bem decretar que à Câmara Municipal do concelho de Amares, distrito de Braga, sejam definitivamente cedidos os materiais é terreno, incluindo o respectivo adro, da antiga igreja, em ruínas, da sede da: freguesia de Amares, desaiectada do exercício do culto pela portaria n.º 4:638, de 6 de Março de 1925, para regularização do largo em que se encontra situado aquele edifício. À entidade cessionária pagará à Comissão Central de Execução da Lei da Separação, por intermédio da sua delegada no concelho de Amares, no “490 fera a e tear remote mm eta prazo máximo de um ano, à indemnização única, para os efeitos do citado artigo, de 1.50058; e se aos bens cedidos não fôr dada a aplicação consignada, a cedência caducará, sem que a Câmara cessionária tenha direito a qualquer indemnização.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Governo da República, 8 de Maio de 1926. — BERNARDINO. MACHADO — João Catanho de Meneses.
+
+SDS CDC DESSA
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

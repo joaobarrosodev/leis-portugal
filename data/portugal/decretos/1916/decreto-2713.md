@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2713-1916-590936
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2713-1916-590936
+  content_url: https://files.diariodarepublica.pt/1s/1916/10/21802/09830983.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:37:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 43c71f7276dee7af55cb78e033c0e1f8506642d8a70b50e0352eb5b998d20661
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:37:05Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2713
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/10/21802/09830983.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/10/21802/09830983.pdf)
+
+Sendo a jurisprudência do Supremo Tribunal Administrativo no sentido de não serem obrigatórias as declarações de candidaturas nas eleições administrativas, jurisprudência possivelmente manutenível não obstante a disposição do artigo 18.º da lei n.º 314, de 1 de Junho de 1915, aplicável conforme o decreto n.º 2:687, de 21 do corrente, e podendo suceder que, por falta de declaração de candidaturas, não haja delegados para constituirem a mesa ou, embora tendo-a havido, êles se não apresentem, tornando-se, por isso, necessário providenciar a tal respeito;
+
+Levantando-se ainda reclamações aecêrca da interpretação lata das disposições do artigo 43.º e n.º 2.º do artigo 40.º do Código Eleitoral de 3 de Junho de 1913, segundo o qual os delegados eleitorais votam sempre, dao A PADADDDADISI SID DO DADA embora sejam estranhos à circunscrição administrativa, de cuja eleição se trate, e não devendo isso observar-se com tal latitude, visto que o princípio da generalidade de interêsse ligado às eleições legislativas não é aplicável às administrativas, que são de exclusivo e imediato interêsse das respectivas circunstrições;
+
+Suscitando-se também dúvidas acêrca do último dia do prazo para a apresentação da declaração de candidaturas, e tendo em vista o disposto no artigo 10.º da lei já referida n.º 314:
+
+Hei por bem, sob proposta do Ministro do Interior, no uso da faculdade que me conferem os artigos 26.º, n.º 24.º, § único, e 47.º, n.º 3.º, da Constituição Política da República, decretar o seguinte:
+
+1.º Quando por falta de declaração de candidaturas, nas eleições administrativas, não haja delegados eleitorais para a constituição da mesa eleitoral, ou quando, tendo-a havido, es delegados nomeados e seus substitutos não compareçam, proceder-se há à constituição da mesa pela forma prescrita no artigo 278.º e $$ 1.º a 4.º do Código Administrativo de 1878.
+
+2.º Os delegados eleitorais que se não acharem recenseados pela cireuserição administrativa dc cuja cleição se trate não votam.
+
+3.º Nas actuais eleições, o último dia de prazo para à apresentação de candidaturas, nos termos do artigo 1U.º, da lei n.º 314, de 1 de Junho de 1914, 6 o dia 30 do corrente. ,
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 28 de Outubro de 1916. — BerxaRDISO MacHADO — Brág Mousinho de Albuquerque.

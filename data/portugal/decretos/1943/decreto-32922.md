@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32922-1943-398979
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32922-1943-398979
+  content_url: https://files.diariodarepublica.pt/1s/1943/07/15300/04720472.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:56:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4ced3ac9aba2a1cd36e2a76dd963f68af2029ed6799c3ef14d6fe8d0d2836293
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:56:32Z'
+  checked_at: '2026-12-23T14:48:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32922
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/07/15300/04720472.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/07/15300/04720472.pdf)
+
+Com fundamento nas disposições do artigo 2.º do do-5 creto-lei n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta ê eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Economia, um crédito espocial da quantia de 25.000$, destinado à Direcção Geral dos Serviços Florestais e Aquícolas, para ocorrer a encargos provenientes de serviços de sindicância e investigações policiais, devendo a mesma importância sor adicionada à seguinto dotação do vigente orçamento do segundo dos mencionados Ministérios :
+
+CAPÍTULO 5.º
+
+Direeção Geral dos Serviços Florestais e Aqiícolas
+
+Artigo 102.º — Encargos administrativos:
+
+2) Serviços de sindicâneias e investigações policlas. ..cccclccc 25.000$00 Art. 2.º Nos mesmos capítulo e orçamento é anulada a importância de 25.000$ como segue :
+
+Artigo 98.º — Material de consumo corrente :
+
+7) Plantas e sementes +... cc... 20.000$00 Artigo 108.º — Outros encargos :
+
+3) Despesas com serviços prestados na defesa preventiva contra fogos e extinção de incêndios ...cccllc Ls. 5.000$00
+
+. 25.000$00 Êste crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presonte decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Covêrno da República, 23 de Julho de 1943. — António Óscar DE Fragoso CarMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de, Figueiredo — Rafael da Silva Neves Duque.

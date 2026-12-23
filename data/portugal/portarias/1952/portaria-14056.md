@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14056-1952-668744
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14056-1952-668744
+  content_url: https://files.diariodarepublica.pt/1s/1952/08/18300/08340834.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:19:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 72548b19db89ad748352bafe0b39f7a772b7fec402236919e344b6c673ce4801
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:19:40Z'
+  checked_at: '2026-12-23T14:49:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14056
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/08/18300/08340834.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/08/18300/08340834.pdf)
+
+O montante das inscrições a admitir anualmente para a produção de cevada dístiça, com garantia oficial, está dependente das necessidades de abastecimento da indústria.
+
+Por outro lado, a produção dessa cevada sômente no ano agrícola seguinte será utilizada pela indústria.
+
+Deste modo, ao abrigo do artigo 6.º do Decreto-Lei n.º 38:153, de 18 de Janeiro de 1951: manda o Governo da República Portuguesa, pelo Ministro da Economia, que:
+
+1.º As malteries e outras empresas ou entidades interessadas indicarão à Direcção-Geral dos Serviços Agricolas, até ló de Agosto de cada ano, as quantidades prováveis de cevada dística ou malte de que venham a necessitar para a campanha que tem início em 15 de Agosto do ano seguinte.
+
+2.º Fica assim alterado o n.º 14.º da Portaria n.º 13:483, de 24 de Março de 1951.
+
+Ministério da Economia, 20 de Agosto de 1952. — Pelo Ministro da Economia, Domingos Rosado Victoria Pires, Subsecretário de Estado da Agricultura.

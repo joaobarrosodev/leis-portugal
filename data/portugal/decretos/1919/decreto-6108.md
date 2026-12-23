@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6108-1919-359943
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6108-1919-359943
+  content_url: https://files.diariodarepublica.pt/1s/1919/09/18700/19831983.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:18:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 14dd9ade22a7cd13fbe8f13f40b6b90fdb4d44290bae3348e3eb3a947bbace82
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:18:44Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6108
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/09/18700/19831983.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/09/18700/19831983.pdf)
+
+Considerando que a Faculdade de Medicina da Universidade do Pôrto não possui instalações próprias para o ensino da Ginecologia, que está sendo feito por um encarregado de curso, numa sala do hospital de Santo
+
+António, o que está longe de poder considerar-se um servigo regular daquela especialidade ;
+
+Atendendo a que, pelo contrário, a mesma Faculdade de Medicina tem para o ensino da Bacteriologia e Parasitologia um laboratório montado expressamente, alêm da secção bacteriológica do Laboratório Nobre e do Laboratório do Bomfim, que lhe está anexado pedagógicamente;
+
+Atendendo a que a proposta da Faculdade de Medicina foi aprovada pelo respectivo Senado Universitário;
+
+Tendo em vista o disposto no n.º 3.º do artigo 13.º do decreto n.º 4:554, de 6 de Julho de 1918 eno n.º 2.º do artigo 57.º do decreto n.º 4:652, de 12 de Julho do mesmo ano; .
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º “da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro da Instrução
+
+Pública, decretar que seja transformada em curso a cadeira de Ginecologia da Faculdade de Medicina da Uni-
+
+DONO DD O NI NINA DO SO NS AL versidade do Pôrto e criada em sua substituição a cadeira de Bacteriologia e Parasitologia.
+
+O Ministro da Instrução Pública assim' o tenha entendido e faça executar.
+
+Paços do (Govêrno da República, 16 de Setembro de 1919. — João po Canto E CASTRO SILVA ANTUNES. — Joaquim José de Oliveira.
+
+DOSEGDCSSDSS GO SS SSGSGSCASO SOS SS co

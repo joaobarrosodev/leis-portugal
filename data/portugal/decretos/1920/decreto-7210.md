@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7210-1920-395548
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7210-1920-395548
+  content_url: https://files.diariodarepublica.pt/1s/1920/12/26400/17631763.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:54:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 70dd7038da4f355c8bc862ee27287326370ed3a6b7cec5e4f49bddd2c101c927
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:54:26Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7210
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/12/26400/17631763.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/12/26400/17631763.pdf)
+
+Determinando o decreto n.º 7:070, de 26 de Outubro último, que à Manutenção Militar incumbe o estabeleeimento de armazêns reguladores de preços de géneros e artigos de primeira necessidade nos locais que mais convenha ao serviço público;
+
+Considerando que o artigo 7.º do citado decreto manda pôr à disposição da mesma Manutenção Militar, para o aludido serviço, a quantia de 10:000.000$, a sair pela verba de 30:000.000$, . destinada a acudir à crisc económica, a que se refero a Join.º 1:023, do 28 do Agosto último; .
+
+Usando das autorizações concedidas ao Govêrno pelas leis n.º* 1:000 e 1:023, de 7 c 20 de Agosto de 1920:
+
+O Govêrno da República Portuguesa decreta, e eu pro-“mulgo, o seguinte:
+
+É autorizada, no Ministério das Finaneas, a abertura de um crédito pela quantia de 8:000.000$, a favor do Ministério da Agricultura, a sair da verba de 30:000.000$, a que se referc o artigo 1.º da lei n.º 1:023, quantia que reforçará o capítulo 16.º, artigo 39.º «Crise Económica», da proposta orçamental do segundo dos referidos Ministérios para o actual ano económico de 1920-1921, e que será posta à disposição da Manutenção Militar, conforme o artigo 7.º do referido decreto n.º 7:070, de 26 de Outubro último.
+
+Êste crédito foi registado na Direcção Geral da Contabilidado Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselhó Superior de Finanças, de conformidade com as disposições da alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de '28 de Maio de 1919.
+
+O Presidente do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam “executar. Paços do Governo da República, 28 de Dezembro de 1920. — AxtÓxIO José DE ALMEIDA — Liberato Damião Ribeiro Pinto — Artur Alberto Camacho Lopes Curdoso— Francisco Pinto da Cunha Lial — Alvaro Xuvier de Castro — Júlio do Patrocinio Martins — Domingos Leite Pereira — Antônio Joaquim Ferrei a da Fonseca — António Paixa Gomes — Angusto Pereira Nobre — José Domingues dos Santos — João Gonçalves:
+
+nas em APAPAPREDO PPISPDINTIR A A A dede, 2

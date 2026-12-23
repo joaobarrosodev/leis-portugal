@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23866-1934-463575
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23866-1934-463575
+  content_url: https://files.diariodarepublica.pt/1s/1934/05/11400/06270628.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:09:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4ef5fdd4c1389bbe1a212dd9312e5838886e94dbd2640b43b8e60a895f77e678
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:09:02Z'
+  checked_at: '2026-12-23T14:48:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23866
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/05/11400/06270628.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/05/11400/06270628.pdf)
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte;
+
+Artigo 1.º A Tobis Portuguesa, sociedade anónima de responsabilidade limitada, para utilizar o benefício de isonção de direitos «le importação concedido pelo artigo 1.º do decreto n.º 22:966, de 14 de Agosto de 1933, apresentará na Direcção Geral das Alfândogas os respectivos pedidos de isenção, acompanhados de relações om triplicado com a descrição detalhada do material a importar.
+
+Art. 2.º A Direcção Geral das Alfândegas, recebidos que sejam os pedidos a que faz referência o artigo 1.º dêste decreto, enviará um dos exomplaros das relações à Direcção Geral das Indústrias, a fim de esta se pronunciar sôbre se o material a importar tem realmente aplicação na indústria de filmagem.
+
+Art. 3.º A mesma companhia deverá rosponsabilizar-se perante a Alfândega de Lisboa, por meio de têrmo, a não dar aos objectos importados ao abrigo do decreto n.º 22:966 utilização diversa da que'constitue emprêgo oxelusivo na sua indústria.
+
+Art. 4.º Quando ao material importado com isenção de direitos, conforme. o decreto n.º 22:966, venha a ser dada aplicação diferente da consignada no mesmo diploma, será o facto considerado como descaminho de direitos.
+
+Publique-se e cumpra-se como nêle se contém. .
+
+Paços do Govêrno da República, 17 de Maio de 1934. —- AnTÓNIO ÔsCAR DE Fragoso CARMONA — António de Oliveira Salazar.
+
+COSSSCOESOOCEDLAIS- DOCA IA

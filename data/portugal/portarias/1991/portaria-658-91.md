@@ -162,9 +162,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade do Azinhal», «Herdade de Joanas do Barranco» e «Herdade do Carvalhal», sitos na freguesia de Azinheira dos Barros, concelho de Grândola, com uma área de 887,4750 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a Pedro Cabral Duarte da Silveira, entidade equiparada a pessoa colectiva com o n.º 806828056, com sede no Largo das Alterações, 14, Évora, a zona de caça turística do Azinhal (processo n.º 700 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número], com sede no [morada], a zona de caça turística do Azinhal (processo n.º 700 da Direcção-Geral das Florestas).
 
-3.º Pedro Cabral Duarte da Silveira, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

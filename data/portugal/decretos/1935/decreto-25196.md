@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25196-1935-378102
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25196-1935-378102
+  content_url: https://files.diariodarepublica.pt/1s/1935/03/07300/04540454.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:44:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fba039ed1286b457aa5df76c1c1c995e08e6eeec8bb8b07b292538bff8d7291e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:44:56Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25196
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/07300/04540454.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/07300/04540454.pdf)
+
+Tendo-se reconhecido, pela natureza do programa do concurso para a admissão aos lugares de terceiros oficiais do quadro privativo da Secretaria Geral do Ministério, que lhes é exigido o conhecimento de toda a legislação que diz respeito aos diversos organismos do Ministério ;
+
+Considerando que os classificados no último concurso para terceiros oficiais do referido quadro se encontram por êste motivo suficientemente habilitados a desempenharem cabalmente aquelas funções nos diferentes serviços do Ministério ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta o eu promulgo o seguinte :
+
+Artigo 1.º Até 6 de Agosto de 1936 todas as vagas de terceiros oficiais existentes ou que venham a ocorrer em qualquer dos organismos dependentes do Ministério das Obras Públicas e Comunicações serão providas pelos indivíduos classificados no último concurso para terceiros oficiais realizado na Secretaria Geral do Ministério, sem prejuízo dos direitos dos indivíduos aprovados em concursos abertos perante os mesmos organismos até à data da publicação dêste decreto.
+
+Art. 2.º Para preenchimento dessas vagas serão nomeados a título definitivo ou por contrato, em harmonia com as respectivas organizações, os candidatos aprovados naquele concurso por ordem da sua classificação.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 30 de Março de 1935. — António Oscar DE Fragoso Carmoxs — Duarte Pacheco.

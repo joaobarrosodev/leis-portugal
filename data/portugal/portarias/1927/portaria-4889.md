@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4889-1927-689458
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4889-1927-689458
+  content_url: https://files.diariodarepublica.pt/1s/1927/05/11100/08660866.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:32:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b2112c3d56a74016f77ed9249ebc8f5c48865e558ff35694171aa963a7b8ddd5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:32:21Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4889
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/11100/08660866.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/11100/08660866.pdf)
+
+Atendendo à dificuldade de apreciação do valor comercial dos veleiros da pesca do bacalhau;
+
+Atendendo porém à necessidade de obtenção de um valor que sirva de base aos empréstimos previstos no decreto n.º 13:441, de 8 de Abril de 1927, valor êsse que, embora não seja o valor real, provenha, no emtanto, da aplicação uniforme de um mesmo critério a todos os navios, critério que deve ser suficientemente práticô de forma a evitar, na medida do possível, contestações que neste momento só poderiam trazer prejuízos e demoras a muitos dos navios efectivamente já prontos a partir para os bancos da Terra Nova:
+
+. Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que a Direcção da Marinha Mercante faça a confirmação dos valores dos navios da pesca do bacalhau, declarados pelos armadores em harmonia com: o n.º 1.º do artigo 10.º do decreto n.º 13:441, de 8 de Abril de 1927, por meio de um «valor oficial» escolhido entre o maior dos valores obtidos pelas seguintes fórmulas:
+
+WTA—)” em que v:... 6 0 valor inicial constante do certificado do registo de propriedade, expresso em libras, fazendo-se a. conversão, quando necessária, ao câmbio do dia da escritura;
+
+a... número de anos decorridos dosde a data da aquisição do navio;
+
+m .. . número de anos decorridos desde a data da construção ;
+
+t... 6 uma taxa a estabelecer, caso por caso, pela Direcção da Marinha Mercante, atendendo, principalmente à qualidade das madeiras empregadas. Os valores de t não poderão, em geral, ser superiores a 0,05 no caso de pinho nacional, nem inferiores a 0,015 no caso de teca;
+
+T... é a tonelagem bruta de arqueação.
+
+Paços do Govêrno da República, 31 de Maio de 1927.—. O Ministro da Marinha, Jaime Afreixo.
+
+ECHO SE RECESSO TDS a

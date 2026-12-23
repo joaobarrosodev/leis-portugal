@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:82
 title: Autorização da CNPD n.º 2481/2007
 short_title: null
-summary: JOSÉ ADELINO MESQUITA BASTOS — Teste doutoramento
+summary: '[nome] — Teste doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ ADELINO MESQUITA BASTOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n° 1981/07
-AUTORIZAÇÃO N° 24 82|07 1 - José Adelino Mesquita Bastos, médico cardiologista, vem notificar à Comissão
+AUTORIZAÇÃO N° 24 82|07 1 [nome], médico cardiologista, vem notificar à Comissão
 Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais que se propõe levar a efeito no âmbito de uma tese de doutoramento a realizar na Universidade de Aveiro - Ciências da Saúde, com o objectivo de correlacionar os valores basais da
 MAPA (médias diurnas, nocturnas e de 24 horas, descida nocturna, subida matinal, variabilidade da PA sistólica, média, diferencial e diastólica) e outros indicadores de risco cardiovascular, com a morbilidade e mortalidade cardiovascular e não cardiovascular ocorrida nos 10 anos seguintes ao registo da primeira avaliação.
 O estudo refere-se a utentes hipertensos que foram submetidos a MAPA no Hospital
@@ -120,7 +120,7 @@ DE PROTECÇÃO DE DADOS 227/2007, nada obsta à admissão do tratamento sem cons
 A informação tratada é recolhida de forma lícita (artigo 5° n.º1 alínea a) da Lei 67/98), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo) e a informação recolhida não é excessiva.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.°1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na
 Deliberação n° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais notificado, consignando-se o seguinte:
-Responsável pelo tratamento: José Adelino Mesquita Bastos
+Responsável pelo tratamento: [nome]
 Finalidade do tratamento: Tese de doutoramento com o objectivo de correlacionar os valores basais da MAPA (médias diurnas, nocturnas e de 24 horas, descida nocturna, subida matinal, variabilidade da PA sistólica, média, diferencial e diastólica) e outros indicadores de risco cardiovascular, com a morbilidade e mortalidade cardiovascular e não cardiovascular ocorrida nos 10 anos seguintes ao registo da primeira avaliação.
 Categoria de Dados: causa da morte dos utentes submetidos a MAPA no Hospital
 Infante D. Pedro, em Aveiro, no período compreendido entre 1994 e 1998, informação recolhida através de consulta dos certificados médicos de óbito.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:31704
 title: Autorização da CNPD n.º 5041/2011
 short_title: null
-summary: João Paulo Pereira Pinto da Costa — estudo observacional
+summary: '[nome] — estudo observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: João Paulo Pereira Pinto da Costa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 1369/2011
 AUTORIZAÇÃO N.º SOU \ /2011
-João Paulo Pereira Pinto da Costa, no âmbito da sua tese de Doutoramento, notificou à
+[nome], no âmbito da sua tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar o trabalho colectivo do departamento de Educação Física e a qualidade da gestão da ecologia das aulas: a integração da agenda social dos alunos nas decisões de planeamento e acção do professor.
 Neste estudo serão utilizadas metodologias indutivo-interpretativas (entrevista centrada, análise documental e de conteúdo e observação de filmagens) e de cariz dedutivo (questionário fechado).
 O estudo será aplicado a todos os professores de Educação Física da Escola Secundária de
@@ -105,7 +105,7 @@ A informação tratada é recolhida de forma lícita (art.° 5°, n.°1 al. a) d
 O fundamento de legitimidade será o consentimento expresso do titular dos dados. Porque haverá recolha de dados de menores, terá de haver consentimento a prestar pelos legais representantes. Impõe-se, ainda, que a criança seja ouvida e em função da idade, nos termos da lei, ela própria preste a sua anuência à recolha de dados pessoais para participação no estudo. O estudo deve ter em conta o superior interesse da criança.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: João Paulo Pereira Pinto da Costa
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional para avaliar o trabalho colectivo do departamento de
 Educação Física e a qualidade da gestão da ecologia das aulas; a integração da agenda social dos alunos nas decisões de planeamento e acção do professor
 Categoria de Dados pessoais tratados: imagens recolhidas nas aulas de Educação Física, nomes dos Professores-estagiários, anos que leccionam, escolas de formação inicial, experiência anterior de leccionação.

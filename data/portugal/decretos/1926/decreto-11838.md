@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11838-1926-154393
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11838-1926-154393
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/14200/06830683.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:50:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: be9571c196c9dd270569a5c2db3d9d1c3754cd3d81ce4c39dd6b48c2f16eea00
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:50:38Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11838
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/14200/06830683.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/14200/06830683.pdf)
+
+Considerando que se não justificam as razões alega-«das no decreto n.º 11:697, de 26 de Maio último, para a transferência dos serviços de fiscalização comercial dos produtos agrícolas do Ministério da Agricultura para o inistério do Interior ;
+
+Considerando o inconveniente de ficarem dependentes «de dois Ministérios serviços da mesma natureza; e
+
+Tendo-se reconhecido que, pelo contrário, é da máxima vantagem concentrar num único organismo técnico serviços que pela sua natureza devem depender duma só entidade orientadora, como sucede com os serviços de fiscalização dos produtos agricolas dependentes da Bôlsa. Agricola;
+
+Tendo em vista o disposto na lei n.º 1:344, de 26 de Agosto do 1922, e no artigo 1.º da lei n.º 1:648, de 11 de Agosto de 1924, e em conformidade com o disposto na alínea d) do artigo 21.º e da alinea 10.º do artigo 23.º do regulamento da Bôlsa Agrícola, aprovado pelo decreto n.º 10:837, de 8 de Junho de 1925:
+
+Em nome da Nação, o Govêrno da República Portnguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Até resolução ulterior fica declarado nulo e de nenhnm efeito o decreto n.º 11:697, de 26 de Maio de 1926, continuando em vigor as disposições do decreto n.º 10:805, de 28 de Maio de 1925, e do decreto n.º 10:837, de 8 de Junho de 1925, que aprovou o regulamento da Bôlsa Agrícola.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecifhento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém. '
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 3 de Julho de 1926. — Manuel de Oliveira Gomes da Costa — António Claro — Manuel Rodrigues Júnior— Filomeno da Câmara Melo Cabral — Juime Afreixo— António Óscar de Fragoso Carmona — Abilio Augusto Valdês de Passos e Sousa — Armando Humberto da Gama Ochoa— Artur Ricardo Jorge — Felisberto AIves Pedrosa,
+
+Iurrosoa Nsoromar PE Liszoa

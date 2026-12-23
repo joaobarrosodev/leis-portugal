@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52728
 title: Autorização da CNPD n.º 2239/2013
 short_title: null
-summary: ANTÓNIO EDUARDO CONDINHO SOARES — Videovigilância - Instalações -Rua do Ajube nº 11 - Ponta Delgada
+summary: '[nome] — Videovigilância - Instalações -[morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO EDUARDO CONDINHO SOARES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processos n° 6912/08 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 2239 12013
-António Eduardo Condinho Soares veio notificar um tratamento de dados de videovigilância. (Rua do Ajube n°11, 9500-018 Ponta Delgada)
+[nome] veio notificar um tratamento de dados de videovigilância. ([morada])
 A entidade declara que não há comissão de trabalhadores.
 Pretende-se a colocação de 1 câmara na área do bar.
 Através da deliberação n.° 61/2004, de 19 de abril(1), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -102,7 +102,7 @@ DE PROTECÇAO DE DADOS
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Não se autoriza a recolha de imagens ma zona de mesas, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede aqueles locais, pelo que a câmara deve ser recolocada para que se capte apenas o balcão de atendimento.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - António Eduardo Condinho Soares.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.
@@ -124,7 +124,7 @@ DE PROTECÇAO DE DADOS as imagens de terceiros. Quando estiverem em causa imagen
 11. Não é autorizada a recolha de imagens na zona de mesas, pois essa captação de imagens mostra-se desnecessária e excessiva para os direitos dos titulares, face à finalidade prosseguida pelo presente tratamento, pelo que as câmaras, aí instaladas, devem ser recolocadas para que se capte apenas o balcão de atendimento.
 Notificada a entidade responsável para se pronunciar nos termos dos artigos 100.° e 101.° do CPA, e a mesma nada tendo dito, determina-se converter o projeto de autorização de 22 de janeiro de 2013 na presente autorização.
 Lisboa, 12 março de 2013
-Ana Roque, Carlos Lobo, Helena António (Relatora), Vasco Almeida, Luís Paiva de
+Ana Roque, Carlos Lobo, Helena [nome] (Relatora), Vasco Almeida, Luís Paiva de
 Andrade, Luís Barroso,
 Filipa Calvão (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA

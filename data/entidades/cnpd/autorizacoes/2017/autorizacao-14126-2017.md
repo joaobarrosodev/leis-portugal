@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:113919
 title: Autorização da CNPD n.º 14126/2017
 short_title: null
-summary: Marcelo Brites Pereira — Finalidade Investigação clínica
+summary: '[nome] — Finalidade Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Marcelo Brites Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N°J14 126/2017
 I. Do Pedido
-Marcelo Brites Pereira, no âmbito da Tese de Doutoramento, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo observacional com a finalidade de aferir o nível cognitivo e físico de idosos institucionalizados.
+[nome], no âmbito da Tese de Doutoramento, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo observacional com a finalidade de aferir o nível cognitivo e físico de idosos institucionalizados.
 O estudo pretende incluir idosos institucionalizados e a participação consistirá na recolha direta, junto dos titulares dos dados, mediante o preenchimento de questionários, de entrevista e de atividades que serão gravadas em formato audiovisual. Através dos questionários são recolhidas as seguintes categorias dados: demográficos (género e idade);
 escolaridade; atividade profissional; número de filhos; e respostas para aferir nível cognitivo e físico dos participantes. Haverá registo audiovisual das respostas.
 A recolha de dados ocorrerá durante dois anos letivos, registando-se as mudanças ocorridas na adaptação das crianças às instituições relacionando-o com a qualidade do ambiente e a qualidade da interação estabelecida com o cuidador.
@@ -104,7 +104,7 @@ Nos questionários deve ser identificada o participante por um código de modo a
 Da Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º2 do artigo 7.°, da alínea a) do n.º°1 do artigo 28.° e do n.º 1 do artigo 30.° da
 LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Marcelo Brites Pereira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre estado cognitivo e físico de idosos institucionalizados
 Categoria de Dados pessoais tratados: demográficos (género e idade); escolaridade;
 atividade profissional; número de filhos; e respostas para aferir nível cognitivo e físico dos participantes. Haverá registo audiovisual das respostas.

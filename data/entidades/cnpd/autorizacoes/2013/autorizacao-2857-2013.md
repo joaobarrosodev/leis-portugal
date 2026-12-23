@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:53239
 title: Autorização da CNPD n.º 2857/2013
 short_title: null
-summary: CAFÉ SNACK-BAR ROYAR DE MARIA EMÍLIA MOREIRA — Videovigilância - Instalações - Avª Zeferino de Oliveira, 39/41 Penafiel
+summary: CAFÉ SNACK-BAR ROYAR DE [nome] — Videovigilância - Instalações - [morada]
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CAFÉ SNACK-BAR ROYAR DE MARIA EMÍLIA MOREIRA'
+- 'Entidade: CAFÉ SNACK-BAR ROYAR DE [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processos n° 8549/08 1 /
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 2 857 12013
-Café Snack Bar Royal de Maria Emília Moreira veio notificar um tratamento de dados de videovigilância. (Av. Zeferino de Oliveira, 39/41, 4560-494 Penafiel)
+[nome] veio notificar um tratamento de dados de videovigilância. ([morada])
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 5 câmaras na entrada, copa e salas de refeições.
 Através da deliberação n.º 61/2004, de 19 de abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -101,7 +101,7 @@ DE PROTECÇAO DE DADOS
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2), pelo que não se autoriza a recolha de imagens na copa.
 De igual modo, não se autoriza a recolha de imagens nas salas de refeições, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Café Snack Bar Royal de Maria Emilia Moreira.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

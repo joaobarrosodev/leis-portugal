@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:41881
 title: Autorização da CNPD n.º 1676/2012
 short_title: null
-summary: Cláudia Raquel Fernandes Milhinhos — estudo observacional para avaliar os custos económicos associados à consulta
-  de interrupção voluntária da gravidez em duas instituições de saúde em Portugal…
+summary: '[nome] — estudo observacional para avaliar os custos económicos associados à consulta de interrupção voluntária
+  da gravidez em duas instituições de saúde em Portugal…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Cláudia Raquel Fernandes Milhinhos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 209/2012
 Deliberação n.° 1676 / 2012
-Cláudia Raquel Fernandes Milhinhos notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar os custos económicos associados à consulta de interrupção voluntária da gravidez em duas instituições de saúde em
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar os custos económicos associados à consulta de interrupção voluntária da gravidez em duas instituições de saúde em
 Portugal.
 Trata-se de um estudo retrospectivo a realizar no Departamento de Obstetrícia, Ginecologia e
 Medicina da Reprodução do Centro Hospitalar Lisboa Norte e numa instituição privada de

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19218-1931-425757
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19218-1931-425757
+  content_url: https://files.diariodarepublica.pt/1s/1931/01/00700/00520052.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:24:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d21cf383333427f4fbf27f4578385ffab81eb62e19b50eeac3c78e3d156cd463
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:24:29Z'
+  checked_at: '2026-12-23T14:48:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19218
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/01/00700/00520052.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/01/00700/00520052.pdf)
+
+Atendendo a que o decreto n.º 12:346, de 15 de Setembro de 1926, não esclarece suficientemente quais sejam as instituições de piedade e assistência por êke abranidas; :
+
+é Considerando que por êsso facto alguns estabelecimentos beneficentes podem julgar-se fora da acção das suas disposições; e
+
+Convindo que a dontrina do diploma citado se torne extensiva a todos os organismos de natureza particular que se dedicam à serviços de assistência;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926. por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: .
+
+Artigo 1.º A autorização concedida ao Govêrno polo decreto n.º 12:346, de 15 de Setembro de 1926, torna-se extensiva não só às corporações e estabelecimentos de assistôncia subordinados à tutela administrativa, por intermédio dos governadores civis, mas a todas as demais institaições de assistência particular subsidiadas pelo Estado, seja qual fôr a sua organização; e nestes termos fica o Ministro do Interior autorizado a demitir e nomear os seus corpos directivos o conselhos fiscais inde. pendentemente de qualquer formalidade ou indicação das assembleas gerais respectivas.
+
+§ único. As comissões administrativas e conselhos fiscais nomeados pelo Ministro do Interior ao abrigo do disposto neste decreto é reconhecida a mesma competência e atribuições que pertencem aos membros dos corpos eleitos, cabendo-lhes além disso a faculdade de assumir, para a prática dos actos que são da competência das assembleas gerais, as atribuições destas mesmas assembleas, desde que previamente justifiquem perante o Govêrno, por intermédio da Direcção Geral de Assistência, a necessidade da sua efectivação.
+
+Art..2.º Ficam suspensas as funções das assembleas gorais em todos os estabelecimentos de assistência ou piedade que, de harmonia com o artigo anterior on do disposto no decreto n.º 12:346, estejam sendo dirigidos e fiscalizados por comissões nomeadas pelo Ministro do Interior.
+
+Art. 8.º As comissões administrativas e fiscalizadoras a que se refere o presente diploma serão compostas pelo número de vogais quo o Ministro julgar conveniente.
+
+Art, 4.º fiste decreto entra imediatamente em.vigor e revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros do todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 6 de Janeiro de 1981. — Anróxio Ôs-CAR DE FRAGOSO CARMONA— Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — Luis Maria Lopes da Fonseca — António de Oliveira Salazar — João Namorado de Aguiar — Luts António de Magalhães Correta— Fernando Augusto Branco— João Antunes Guimarães — Eduardo Augusto Marques — Gustavo Cordetr: Ramos — Henrique Linhares de Lima,
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

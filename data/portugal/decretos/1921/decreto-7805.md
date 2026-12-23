@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7805-1921-573944
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7805-1921-573944
+  content_url: https://files.diariodarepublica.pt/1s/1921/11/22900/13541354.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:13:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cc5a1c9c46ffb90bf87b2711b9fc753c07895259ae1b896864b232601008418f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:13:11Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7805
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/22900/13541354.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/22900/13541354.pdf)
+
+Considerando que apesar de criadas há bastante tempo as Escolas Primárias Superiores de Ancião, Figucira da Foz, Macedo de Cavaleiros, Pombal e Tôrre de Moncorvo ainda não foram abertas ao ensino;
+
+Considerando que se torna necessário definir a situação do seu pessoal perante a legislação em vigor;
+
+Usando da faculdade que me confere o n.º 8.º do artigo 47.º da Constituição Política da República Portuguesa: .
+
+Hei por bem decretar, sob proposta do Ministro da Instrução Pública, o seguinte: o
+
+Artigo 1.º São extintas as Escolas Primárias Superiores de Ancião, Figueira da Foz, Macedo de Cavaleiros, Pombal e Tôrre de Moncorvo.
+
+§ único. Os funcionários das escolas mencionadas neste artigo ficam na situação prevista pelo artigo 7.º do deereto n.º 7:802, de 14 de Novembro de 1921.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 15 de Novembro de 1921. — AnrtóNio José DE ALMEI-DA— Francisco Alberto da Costa Cabral.
+
+POP career ia a PO INPE PPS SIS 0 ração

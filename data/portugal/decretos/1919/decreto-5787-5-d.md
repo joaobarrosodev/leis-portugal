@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-5d-1919-274672
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-5d-1919-274672
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09826/13468Z13468Z.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:43:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dbe31eb86c64d6b54043f42297ea4838478f1f5fa7aa8dab294868cbb920314d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:43:03Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5787-5 D
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09826/13468Z13468Z.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09826/13468Z13468Z.pdf)
+
+* Devendo os estabelecimentos produtores de administração militar ser quanto possível regidos por regulamentos similares o
+
+* Em nome da Nação, o Governo da República Portoguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É eriado o lugar de sub-director do Depósito Central -de Fardamentos, que será excreido por um oficial superior do serviço de administração militar.
+
+Art. 2.º Emquanto não fôr publicado o novo regulamento do Depósito Central de Fardamentos é-lhe aplicável na parte excybível o regulamento da Manutenção Militar, de 19 do Agosto de 1911, e, no que respeita a aquisição de matérias primas e artefactos, a lei de. 20 de Julho de 1912.
+
+Art. 3.º Fiea revogada a legislação em contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fórça de lei pertencer, o cumpram o façam cumprir .º guardar tam inteiramente como nele se contêm.
+
+O Ministró da Guerra o faça publicar. Paços do Go- vêrno da República, 10 de Maio de 1919.— João Do Oanto E Castro SrLva AxtuxEs — Domingos Leite Pereira — Antônio Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baptista Vitor José de Deus de Mueedo Pinto— Xavier da Silva Jintor— Júlio do Patrocinio Martins — João Lopes Soares — Leonardo José Coimbra — Jorge de Vasconcelos Niunes— Luir de Brito Guimarães. . “

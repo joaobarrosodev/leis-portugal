@@ -111,7 +111,7 @@ I - Dados pessoais
 
 Nome: Ana Isabel Rodrigues Antunes Milhano
 
-Data de nascimento: 03-01-1973
+Data de nascimento: [data]
 
 II - Formação académica e Profissional:
 

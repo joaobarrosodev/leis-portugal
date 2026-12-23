@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:50570
 title: Autorização da CNPD n.º 355/2013
 short_title: null
-summary: Daniela Margarida Fonseca de Freitas — estudo observacional sobre a "Resiliência perante situações de violência social"
+summary: '[nome] — estudo observacional sobre a "Resiliência perante situações de violência social"'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Daniela Margarida Fonseca de Freitas'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 3SS 12013
 I. Do Pedido
-Daniela Margarida Fonseca de Freitas, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a "Resiliência perante situações de violência social".
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a "Resiliência perante situações de violência social".
 O estudo pretende compreender quais os mecanismos ao nível individual e familiar que promovem a resiliência em situações de discriminação e de violência entre pares, junto de adolescentes e jovens.
 Serão incluídos no estudo alunos do 3.º Ciclo do Ensino Básico e do Ensino
 Secundário de escolas em Portugal.
@@ -139,7 +139,7 @@ Porque haverá recolha de dados de menores, terá de haver consentimento a prest
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do art. 27°, al. a) do n.º 1 do art. 28.° e art. 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Daniela Margarida Fonseca de Freitas
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

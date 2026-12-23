@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5847-d-1919-657376
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5847-d-1919-657376
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/10501/1426OO1426QQ.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:00:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 99edef2646f94370d6a4f6374ff47ebb89b8c48af030d32109a85cff86c5a426
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:00:31Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5847-D
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10501/1426OO1426QQ.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10501/1426OO1426QQ.pdf)
+
+Sendo necessário «providenciar sôbre.a situação dos agentos de civilização em seu estado de doença que.demande tratamento na metrópole, e bem assim prepará-Jos convenientemente para uma eficaz resistência à acção do clima e dos trabalhos que o exercício.da sua árdua missão lhe impõe, e ainda habilitá-los a prestar à missão e às raças africanas os socorros médicos que são um dos meios da sua acção civilizadora;
+
+Sendo tambêm conveniente dispor sôbre a sua distribuição pelas missões, conforme.as suas diversas aptidões, de forma a rehnir em cada uma delas indivíduos de diversa especialização de conhecimentos, e assim, -a tornar mais útil e fácil a acção dessas missões, fornecendo-lhe ao mesmo tempo os meios de bem exercerem os seus conhecimentos ; -
+
+-1426-Q0 — emo
+
+E sebdo além disão necessário regular 'as condições do existência do Instituto de Missões Coloniais perante as novas atribuições e encargos que lhe resultam do decreto com força de lei n.º G:7T3, de 10 do corrente mês:
+
+Hei por bem, no uso das atribuições que me confere o artigo 47.º, n.º 8.º, da Constituição Política da Repúbliea Portuguesa, e sob proposta dos Miuistros das Colónias e da Instrução, decretar o seguinte:
+
+Artigo 1.º Os agentes de civilização, antigos alunos do Colégio das Missões Coloniais Ultramarinas e do Instituto de Missões Coloniais, quando venham à metrópole por motivo e em estado de doença poderio recolher-se ao referido Instituto para seu tratamento, gratuitamente. ainda mesmo em estado de convalescença ou em caso de repouso, pelo tempo e conforme a prescrição médica do inspector sanitário do referido estabelecimonto..
+
+Art. 2.º Na bagagem dos alunos, 20 partirem para a fundação dalguma missão, ineluir-se hão sempro medicamentos e demais artigos, farmacêuticos de aplicação mais vulgar, para seu uso próptio e primeiras necessidades da sua missão.
+
+Art. 8.º Se o inspector sanitário ou a junta médica no acto da inspecção entenderem que o aluno careca dalgum tempo do descanso e tratamento, antes de partir para as missões sorá o cumprimento dessa prescrição aiuda encargo do Instituto. ,
+
+Art. 4.º Durante o seu curso escolar se procurará pelos "meios modernos de higieno e gimnástica e educação física, promover e assegurar a boa constituição e robustez dos alunos, em ordem a prepari-los com as necessárias condições da resistôncia para 0 exercício da vida a que se destinam;'e portanto haverá no Instituto um gimnásio convenientemente dotado de material gimnástico.
+
+Art. 5.º Para boa execução da disposição do artigo 1.º construir-se hão no referido Instituto duas enfermarias e um sanatório, destinadas aquelas não sómente a tratamento dos agentes de civilização, mas também para o dos alunos e demais pessoal e outros doentes, como exemplares de estudo nas aulas práticas das cadeiras do 1.º grapo do curso complementar.
+
+8 único. Para estas obras e para aquisição do necessário material hospitalar e artigos farmacêuticos é posta desde já à disposição do Instituto, da verba destinada ao serviço das missões pelo artigo 13.º do decreto n.º 5:778, à quantia de 25.000$ e de 10.000$ para a construção do gimnásio e aquisição de material de educação fisica.
+
+Art. 6.º Na sua proposta de distribuição de alunos pelas missões civilizadores, o director do Instituto procurará, sempre que a cada uma delas sejam destinados alunos com aptidões diversas, de forma a haver em cada uma delas agentes de civilização com conhecimentos de medicina, de fotografia, de preparações zoológicas e botânicas, de minerologia, de tolegrafia, de agricultura e outras quaisquer especialidades, alôm de artistas, que poderá contratar, e à todos 8sses indivíduos serão fornecidos, como fazendo parte da sua bagagem, utensílios, material o instrumentos para aplicação e prática dos seus conhecimentos especiais.
+
+Art. 7.º É da obrigação do Instituto das Missões Coloniais, pela verba destinada a missões pelo artigo 13.º do decreto n.º 5:778, fornecer a todos os seus alunos nomeados agentes de civilização o seu vestuário e demais artigos que devam constituir a sua bagagem.
+
+Art. 8.º O trabalho de expediente e organização das missões o demais actos preparatórios e Serviços de oticinas e enfermarias, nos termos dêste decreto e do de 10 de Maio, ficam sendo encargo e atribuições do pessoal do Instituto, cada um na esfera das suas atribulções

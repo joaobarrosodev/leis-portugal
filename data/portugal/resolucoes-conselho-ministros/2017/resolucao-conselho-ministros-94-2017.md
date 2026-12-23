@@ -123,7 +123,7 @@ Presidência do Conselho de Ministros, 22 de junho de 2017. - Pelo Primeiro-Mini
 
 Henrique Manuel Gil Martins.
 
-Data de nascimento: 24 de setembro de 1976.
+Data de nascimento: [data].
 
 I - Percurso académico: Licenciatura em Medicina, Faculdade de Ciências Médicas de Lisboa, Universidade Nova de Lisboa (2000); Pós-Graduação em Gestão de Unidades de Saúde, Católica Lisbon School of Business and Economics - Universidade Católica Portuguesa (2002); Internato Geral, Hospital Professor Doutor Fernando Fonseca (HFF) (2002); Mestrado - MPhil in Management Studies - tese: "Management Education for Medical Students: Perspectives from the UK and Portugal". Judge Business School, University of Cambridge (2003); Doutoramento - PhD in Management Studies, tese: "The use of Mobile Information Communication Technology in Clinical Settings", Judge Business School, University of Cambridge; Mestrado - Master en HIV/SIDA) tese: "Late presenters, unnoticed presenters and unsuspicious presenters: heath and economic impacts of anticipated HIV diagnosis". Faculdade de Medicina da Universidade de Barcelona (2009); Grau de Especialista em Medicina Interna - HFF (2011); Pós-Graduação em Direito da Contratação Pública - Direito Internacional e Europeu, Direito Nacional e Concorrência - Faculdade de Direito de Lisboa (2015); Programa de Alta Direção de Empresas - PADE - 41.ª Edição - AESE - Escola de Direção e Negócios - AESE Business School - IESE (2016);
 
@@ -131,7 +131,7 @@ II - Percurso profissional: Médico estagiário do Internato geral no Hospital P
 
 Artur Manuel Trindade Mimoso.
 
-Data de nascimento: 23 de dezembro de 1971.
+Data de nascimento: [data].
 
 Campo Maior - Alentejo.
 

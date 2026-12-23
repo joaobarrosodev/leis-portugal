@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16517-1929-357972
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16517-1929-357972
+  content_url: https://files.diariodarepublica.pt/1s/1929/02/04300/05510552.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:14:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 069364765184e897ffc18454d78c408ba984ff45e72b736369fb87d2b731b4ab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:14:44Z'
+  checked_at: '2026-12-23T14:48:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16517
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/02/04300/05510552.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/02/04300/05510552.pdf)
+
+Considerando que o enfermeiro-mor dos Hospitais Civis de Lisboa, no acto solene da entrega das lusignias da comenda da Tôrre e Espada aos mesmos Hospitais, em 830 de Janeiro do corrente ano, solicitou do Govêrno ums providência de que resultasse ficarem sem efeito e como inexistentes certas penalidades disciplinares até a data aplicadas ou aplicáveis a um reduzido número do empregados hospitalares;
+
+Considerando que um acto de clemência de tal ordem, quando oportunamente usado, longe do tomentar a indisciplina é motivo de incentivo para o bom proceder dos que uma vez hajam incorrido cm falta;
+
+Considerando que é o enfermeiro-mor dos Hospitais Civis de Lisboa prudente juiz dessa oportunidade, especialmento por ser ôie a quem compete o exercício da faculdade disciplinar na aplicação das penas que o mesmo acto de clemência abrange;
+
+Por proposta do Ministro do Interior e dos Ministros de todas as Repartições; :
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 13:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Ficam do nulo efeito as ponas disciplinares dos n.º 1.º a 4.º, inclusive, do artigo 6.º do regulamento aprovado por decreto de 22 de Fevereiro de 1913, ou as equivalentes na graduação, constantes de outros dipiomas, que tenham sido aplicadas a empregados dos Hospitais Civis de Lisboa até a data de 30 do Janeiro de 1929. ”
+
+§ único. Ao cnfermeiro-mor dos Hospitais Civis do Lisboa compete estabelecer essa equivalência, resolvendo as dúvidas que surjam na sua definição.
+
+Art. 2.º Os processos disciplinares instaurados até a data de 30 de Janeiro de 1929 prosseguirão, mas as penas que por êles vierom a ser aplicadas ficarão de nenhum efeito se forem idênticas às que se referem no artigo anterior.
+
+Art. 3.º Fica rovrogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento c execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir o guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam impri. mir, publicar e correr. Paços do Govêrno da República, 22 de Fevereiro de 1929. — AxtóxiIO Oscar DE FRAGOso Carmona — José Vicente de Freitas— Mário de Figueiredo— António de Oliveira Salazar—Júlio Ernesto de Morais Sarmento— Anibal de Mesquita Guimardes— Manuel Carlos Quintão Meireles-—José Bacelar Bebiano— Gustavo Cordeiro Ramos—Pedro de Castro Pinto Bravo. DEDOS DDS TOLO DOTADO ADA

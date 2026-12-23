@@ -119,7 +119,7 @@ Nota curricular
 
 1 - Dados Pessoais:
 
-Fernando Alberto Lopes Gomes, nascido a 12 de fevereiro 1974, natural de Pernes - Santarém.
+Fernando Alberto Lopes Gomes, nascido a [data], natural de Pernes - Santarém.
 
 2 - Formação Académica:
 

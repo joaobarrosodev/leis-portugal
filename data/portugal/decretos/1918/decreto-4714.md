@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4714-1918-170137
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4714-1918-170137
+  content_url: https://files.diariodarepublica.pt/1s/1918/08/17200/15231523.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:15:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0437b41b04f080fb449b03d78ee871052022dbb8cb8eb5d0017b54d5ec913d4f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:15:04Z'
+  checked_at: '2026-12-23T14:47:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4714
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/08/17200/15231523.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/08/17200/15231523.pdf)
+
+Sob proposta do Secretário de Estado, interino, das Finanças e de acôrdo com a consulta n.º 84 do Conselho do Serviço Técnico Aduaneiro, que julgou omissas na pauta dos direitos de importação tiras do tecidos de algudio impregnadas de cauchu e outros produtos e próprias para servirem como matéria isolante no fabrico de fios e cabos eléctricos: hei por bem decretar, nos termos do que dispõe o n.º 6.º do artigo 1.º do decreto n.º 1 de 27 de Maio de 1911, que para suprir a indicada omissão seja oportunamento inscrito na referida pauta dos direitos de importação um novo artigo com os seguintes dizeres:
+
+Tecidos de algodão em tiras, impregnadas de cauchu, guta-percha ou doutras matérias, para isolamentos eléctricos, quilograma 520.
+
+O Secretário de Estado, interino, das Finanças o faça publicar. Paços do Govêrno da República, 31 de Julho de 1918. - Sipónio Pais — Jouqguim Mendes do Amaral.

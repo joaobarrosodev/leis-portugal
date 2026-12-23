@@ -40,15 +40,23 @@ _LAWYER = [
     rf"\b(?:[Ss]enhor(?:a)?|[Ss]r\.?[ªa]?)?\s*\bD(?:r|R)\.?[ªºa]?\.?(?:\(a\))?\s+(?P<n>{_NAME})",
 ]
 _SIGNATURE = re.compile(
-    rf"(?:Presidente|Baston[áa]ri[oa]|Primeiro-Ministro|Ministr[oa]|Vogal|Secret[áa]ri[oa](?:-Geral)?|Relator[a]?|Vice-Presidente|Conselheir[oa])\b[^.;]{{0,140}}?,\s+(?:(?:em\s+exerc[íi]cio|por\s+delega[çc][ãa]o),\s+)?(?:Dr\.?[ªa]?\s+)?(?P<n>{_NAME})"
+    rf"(?:Presidente|Baston[áa]ri[oa]|Primeiro-Ministro|Ministr[oa]|Vogal|Secret[áa]ri[oa](?:-Geral)?|Relator[a]?|Vereador[a]?|Dire(?:c)?tor[a]?(?:-Geral)?|Chefe|Vice-Presidente|Conselheir[oa])\b[^.;]{{0,140}}?,\s+(?:(?:em\s+exerc[íi]cio|por\s+delega[çc][ãa]o),\s+)?(?:Dr\.?[ªa]?\s+)?(?P<n>{_NAME})"
 )
-_SIGNER_FIRST = re.compile(rf"(?P<n>{_NAME})\s*,\s+(?:[Vv]ice\s?-\s?)?(?:[Pp]resident[ea]|[Bb]aston[áa]ri[oa]|[Vv]ogal|[Ss]ecret[áa]ri[oa])\b")
+_SIGNER_FIRST = re.compile(
+    rf"(?P<n>{_NAME})\s*,\s+(?:[Vv]ice\s?-\s?)?(?:[Pp]resident[ea]|[Bb]aston[áa]ri[oa]|[Vv]ogal|[Ss]ecret[áa]ri[oa]|[Vv]ereador[a]?|[Dd]ire(?:c)?tor[a]?|[Cc]hefe|[Mm]inistr[oa]|[Jj]u[ií]za?|[Cc]argo)\b"
+)
 _NUMBERS = [
-    re.compile(rf"(?i)(\b(?:processos?|procs?\.?(?:[º°o]s?)?|autos)(?:\s+(?:disciplinar(?:es)?|comum|comuns|sum[áa]rio|sumar[íi]ssimo|abreviado|de\s+querela|de\s+execu[çc][ãa]o|especial|correcional|de\s+transgress[ãa]o|de\s+\w+)){{0,4}}{_NUMBER})(\d[\w./()º-]*(?:\s*(?:,|e)\s*\d[\w./-]*(?:/|-)[\w./-]+)*(?:-?[A-Z]+/[A-Z]+)?)"),
-    re.compile(rf"(?i)(\b(?:c[ée]dulas?(?:\s+profissiona(?:l|is))?|C\.?\s?P\.?|portador[a]?\s+d[oa]){_NUMBER})(\d[\d. ]*\d(?:\s*-?\s*[A-Z]\b)?|\d+\s*-?\s*[A-Z]?\b)"),
+    re.compile(
+        rf"(?i)(\b(?:processos?|procs?\.?(?:[º°o]s?)?|autos)(?:\s+(?:disciplinar(?:es)?|comum|comuns|sum[áa]rio|sumar[íi]ssimo|abreviado|de\s+querela|de\s+execu[çc][ãa]o|especial|correcional|de\s+transgress[ãa]o|de\s+\w+)){{0,4}}{_NUMBER})(\d[\w./()º-]*(?:\s*(?:,|e)\s*\d[\w./-]*(?:/|-)[\w./-]+)*(?:-?[A-Z]+/[A-Z]+)?)"
+    ),
+    re.compile(
+        rf"(?i)(\b(?:c[ée]dulas?(?:\s+profissiona(?:l|is))?|C\.?\s?P\.?|portador[a]?\s+d[oa]){_NUMBER})(\d[\d. ]*\d(?:\s*-?\s*[A-Z]\b)?|\d+\s*-?\s*[A-Z]?\b)"
+    ),
 ]
 # Processos dos tribunais administrativos e apensos disciplinares, mesmo sem a palavra «processo» antes.
-_CASES = re.compile(r"(\bn\.?\s?[º°]\s*|\be\s+(?:apensos?\s+)?|\bapensos?\s+|,\s+|\()(\d+(?:/[A-Z]{1,2}/|-[A-Z]{1,2}-)\d{2,4}(?:-?[A-Z]+/[A-Z]+)?|\d+/\d{2}\.\d[A-Z]{3,7}(?:-[A-Z])?)")
+_CASES = re.compile(
+    r"(\bn\.?\s?[º°]\s*|\be\s+(?:apensos?\s+)?|\bapensos?\s+|,\s+|\()(\d+(?:/[A-Z]{1,2}/|-[A-Z]{1,2}-)\d{2,4}(?:-?[A-Z]+/[A-Z]+)?|\d+/\d{2}\.\d[A-Z]{3,7}(?:-[A-Z])?)"
+)
 _ATTACHED = re.compile(r"(\b)(\d+/\d{4}-[A-Z]{1,2}/[A-Z]{1,2})\b")
 _SUSPENDED = re.compile(r"(?i)(\b(?:profissional|suspensa|c[ée]dula)\s+(?:suspensa\s+)?n\.?\s?[º°ªo]\.?\s*)(\d[\d. ]*\s*-?\s*[A-Z]?\b)")
 # O domicílio vai até à vírgula onde o edital continua: a pena, a cédula, os efeitos.
@@ -61,18 +69,24 @@ _ADDRESS = re.compile(
     re.S,
 )
 # Onde começa a assinatura do ato: daí para a frente estão os titulares de cargos.
-_CLOSING = re.compile(
-    r"Assinad[oa]\s+em|Publique-se|Visto\s+e\s+aprovado|Paços\s+do\s+Governo|Promulgad[oa]\s+em"
-)
-_CLOSING_DATE = re.compile(r"\d{4}\s*\.?\s*[-–—]\s*(?:O|A|Pel[oa])\s|\d{4}\.\s+O\s+(?:Presidente|Baston)")
+_CLOSING = re.compile(r"Assinad[oa]\s+em|Publique-se|Visto\s+e\s+aprovado|Paços\s+do\s+Governo|Promulgad[oa]\s+em")
+_CLOSING_DATE = re.compile(r"\d{4}\s*\.?\s*[-–—]\s*(?:O|A|Pel[oa]|Por|Nome:)\s|\d{4}\.\s+O\s+(?:Presidente|Baston)")
 _PLACE_BEFORE = re.compile(
     r"(?i)\b(?:comarcas?|concelho|freguesia|cidade|vila|distrito|c[íi]rculo|tribuna(?:l|is)|prov[íi]ncias?|rua|r\.|av\.?|avenida|pra[çc]a|praceta|largo|travessa|funda[çc][ãa]o|escola|hospital|"
     r"general)\s+(?:d[eoa]s?\s+)?$"
 )
 _INSTITUTION = re.compile(
-    r"(?i)\b(?:tribunal|ju[íi]zo|vara|sec[çc][ãa]o|comarca|c[íi]rculo|conselho|ordem|estatuto|minist[ée]rio|rua|r|av|avenida|pra[çc]a|praceta|pct|largo|travessa|funda[çc][ãa]o|escola|hospital|s|são|santa|santo|vila|"
-    r"alf[âa]ndega|sociedade|lda|presidente|baston[áa]ri[oa]|ministro|regulamento|universidade|instituto|general|cruz|cabo|louren[çc]o\s+marques)\b"
+    r"(?i)\b(?:tribunal|ju[íi]zo|vara|sec[çc][ãa]o|comarca|c[íi]rculo|conselho|ordem|estatuto|minist[ée]rio|rua|r|av|avenida|pra[çc]a|praceta|pct|largo|travessa|funda[çc][ãa]o|escola|hospital|"
+    r"alf[âa]ndega|sociedade|lda|herdades?|associa[çc][ãa]o|agrupamento|unidade|safaris|munic[íi]pio|municipal|cruz\s+vermelha|vera\s+cruz|quinta|zona|(?:ferreira|viana)\s+do\s+alentejo|presidente|baston[áa]ri[oa]|ministro|regulamento|universidade|instituto|general|louren[çc]o\s+marques)\b"
 )
+_PLACE_START = re.compile(r"(?i)^(?:s\.?|são|santa|santo|vila|cruz|cabo|arquivo|esp[óo]lio|n[úu]cleo|monte)\s")
+
+
+def is_place(name: str) -> bool:
+    """Diz se uma sequência de palavras com maiúscula é uma entidade ou um lugar, e não uma pessoa."""
+    return bool(_INSTITUTION.search(name) or _PLACE_START.search(name))
+
+
 # Palavras com maiúscula que as regras apanham e que não são de uma pessoa.
 _NOT_PERSON = re.compile(
     r"(?i)^(?:ordem|conselho|tribunal|estatuto|lei|decreto|regulamento|comarca|ju[íi]zo|vara|sec[çc][ãa]o|advogad\w*|solicitador\w*|"
@@ -83,7 +97,9 @@ _NOT_PERSON = re.compile(
 
 
 # «Dr. A. [nome]»: o que ficou de um nome já cortado.
-_HALF_CUT = re.compile(rf"(?<=Dr\. )(?:[{_UP}][\w'’-]*\.?\s+){{1,3}}\[nome\]|(?<=\bDr\.[ªº] )(?:[{_UP}][\w'’-]*\.?\s+){{1,3}}\[nome\]|\[nome\](?:\s+(?:d[aeo]s?\s+)?\[nome\])+")
+_HALF_CUT = re.compile(
+    rf"(?<=Dr\. )(?:[{_UP}][\w'’-]*\.?\s+){{1,3}}\[nome\]|(?<=\bDr\.[ªº] )(?:[{_UP}][\w'’-]*\.?\s+){{1,3}}\[nome\]|\[nome\](?:\s+(?:d[aeo]s?\s+)?\[nome\])+"
+)
 
 
 @dataclass
@@ -128,7 +144,7 @@ def _left_over(text: str, first_names: Collection[str]) -> list[str]:
     plain = plain[: closing.start()] if closing else plain
     found: dict[str, None] = {}
     for match in re.finditer(rf"(?<!\w){_NAME}", plain):
-        if _INSTITUTION.search(match[0]) or _PLACE_BEFORE.search(plain[max(0, match.start() - 40) : match.start()]):
+        if is_place(match[0]) or match[0].startswith("Prof") or _PLACE_BEFORE.search(plain[max(0, match.start() - 40) : match.start()]):
             continue
         name = _trim(" ".join(match[0].split()))
         words = name.split()
@@ -190,13 +206,39 @@ def tipo_de_ato(record: LegalRecord, body: str) -> str | None:
 _BREAK = "\n\n\x1e\n\n"
 
 
-def limpar_registo(record: LegalRecord, body: str, nomes_proprios: Collection[str]) -> tuple[str, Resultado | None]:
-    """Corta os particulares do registo inteiro (título, sumário, notas e texto), se for de um tipo com regra."""
-    kind = tipo_de_ato(record, body)
-    if kind is None:
+def _limpar_cnpd(text: str, notes: Collection[str], nomes_proprios: Collection[str], apelidos: Collection[str]) -> Resultado:
+    from leis_portugal.infrastructure.entidades_cnpd import ENTIDADE, limpar_entidade, pessoa  # usa este módulo
+
+    entity = next((note.removeprefix(ENTIDADE) for note in notes if note.startswith(ENTIDADE)), "")
+    name = pessoa(entity, nomes_proprios, apelidos) if entity else None
+    return limpar_entidade(text, name) if name else Resultado(text)
+
+
+def _limpar_texto(text: str, kind: str | None, nomes_proprios: Collection[str], decisao: bool) -> Resultado:
+    from leis_portugal.infrastructure.identificadores import cortar_identificadores  # usa este módulo
+
+    result = limpar(text, kind, nomes_proprios) if kind else Resultado(text)
+    more = cortar_identificadores(result.texto, nomes_proprios, decisao=decisao)
+    return Resultado(more.texto, result.cortes + more.cortes, result.por_rever)
+
+
+def limpar_registo(
+    record: LegalRecord, body: str, nomes_proprios: Collection[str], apelidos: Collection[str] = ()
+) -> tuple[str, Resultado | None]:
+    """Corta os particulares do registo inteiro (título, sumário, notas e texto). Devolve None se nada houver a cortar.
+
+    Os atos da União Europeia ficam de fora: os que identificam pessoas são sanções, que só valem com a identificação."""
+    if record.jurisdiction == "european_union":
         return body, None
+    kind = tipo_de_ato(record, body)
     parts = [record.title, record.summary or "", *record.notes, body]
-    result = limpar(_BREAK.join(parts), kind, nomes_proprios)
+    text = _BREAK.join(parts)
+    first = _limpar_cnpd(text, record.notes, nomes_proprios, apelidos) if record.document_type.endswith("-cnpd") else Resultado(text)
+    decision = record.document_type.startswith(("acordao", "decisao-sumaria", "assento"))
+    result = _limpar_texto(first.texto, kind, nomes_proprios, decision)
+    result.cortes[:0] = first.cortes
+    if not result.cortes:
+        return body, None if kind is None else result
     clean = result.texto.split(_BREAK)
     if len(clean) != len(parts):
         raise ValueError(f"{record.id}: o corte apanhou a separação entre o sumário e o texto")
@@ -206,7 +248,7 @@ def limpar_registo(record: LegalRecord, body: str, nomes_proprios: Collection[st
     return body, result
 
 
-_MARK = re.compile(r"\[(?:nome|número|morada)\]")
+_MARK = re.compile(r"\[(?:nome|número|morada|data)\]")
 _MAX_CUT = 250
 
 
@@ -233,6 +275,8 @@ def repor_cortes(served: str, clean: str) -> str | None:
     também das outras linhas. Assim não é preciso guardar em lado nenhum a lista do que se cortou."""
     if not _MARK.search(clean):
         return served
+    if len(_MARK.findall(served)) >= len(_MARK.findall(clean)):
+        return served  # não vem da fonte: é o texto já cortado, com mais cortes
     lines = served.split("\n")
     known = set(lines)
     removed: set[tuple[str, str]] = set()

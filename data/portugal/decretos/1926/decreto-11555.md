@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11555-1926-206986
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11555-1926-206986
+  content_url: https://files.diariodarepublica.pt/1s/1926/04/06800/02970297.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:05:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cb80c94e959a2126eb95e99bfc950b5771219ae5a5123c0cbece3fa7e48bceaa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:05:43Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11555
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/04/06800/02970297.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/04/06800/02970297.pdf)
+
+Não tendo sido ainda definida a área sôbre a qual a comissão de iniciativa da estância termal das Taipas deve exercer jurisdição;
+
+“Tornando-se necessário determinar a área daquela estância, classificada pelo decreto n.º 8:894, de 5 de Junho de 19283;
+
+"Sob proposta do Ministro do Comércio e Comaunicações, tendo ouvido a comissão de iniciativa da estância termal das Taipas o o administrador geral das estradas e turismo:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º À área de jurisdição da comissão de iniciativa da estância termal das Taipas é composta das seguintes freguesias : Caldelas, Sande (S. Martinho), Sande (S. Lourenço), Sande (S. Clemente), Sande (Vila Nova), Longos, Baluzar, Briteiros (Santa Leocádia), Briteiros (S. Salvador), Briteiros (Santo Estêvão), Donim, Gondomar, Barco, Figueiredo, Oleiros, Leitões. Airão (Santa Maria), Airão (S. João), Brito, Ponte, Prazins (Santa Eufémia), Prazins (Santo Tirso), Corvite, Souto (Santa Maria), Souto (S. Salvador), todas compreendidas no concelho de Guimarães.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro do Comércio e Comunições assim o tenha entendido e faça executar. Paços do Govêrno da República, 1 de Abril de 1926. — BERNARDINO MACHADO — Manuel Gaspar de Lemos.

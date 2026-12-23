@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20347-1931-503473
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20347-1931-503473
+  content_url: https://files.diariodarepublica.pt/1s/1931/09/22100/21082108.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:44:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6a9a4e2c5acdd236608cf4548f3758105c8a9e6fe633fd1d7bfb2f8ba13f775e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:44:08Z'
+  checked_at: '2026-12-23T14:48:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20347
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/09/22100/21082108.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/09/22100/21082108.pdf)
+
+Não tendo sido cobradas até 14 de Agosto findo as rendas a que se refere o artigo 3.º do decreto n.º 20:158, de 29 de Julho último, e não havendo verba inscrita no orgamento aprovado para O ano econômico de 1931-1932 por onde se possa ocorrer ao seu pagamento ;
+
+Usando da faculdade que me confere o n.º 2.º do ar-: tigo 2.º do decreto n.º 12:740, de 26:de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+“Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É inscrita a verba de 951.549$09 no orcamento do Ministério da Guerra, aprovado para o ano econômico de 1931-1932, no capítulo 23.º «Despesas de anos económicos findos», artigo 369.º «Encargos de anos económicos findos», com o n.º 3) e a rubrica de - «Para pagamento das rendas da propriedade onde estáinstalada a Coudelaria Militar de Alter do Chão, em dívida até 30 de Junho de 1931».
+
+Art. 2.º Nas verbas abaixo indicadas, inscritas no aludido orçamento, são, como compensação, anuladas as importâncias a seguir mencionadas :
+
+Verba de 388.702$05, do capítulo 10.º, artigo 140.º, n.º 1). + cc so. 200.000$00 . Verba de 3830.0858, do capítulo 12.º, artigo 188.º, n.º 1). «cc. 0... + 220.000$00 Verba de 1:543.000$, do capítulo 18.º, artigo 279.º, n.º 1), alinea a) +... 531.549$09
+
+951.549$09 Art. 3.º O pagamento da despesa a que se refere o presente decreto poderá ser efectuado com dispensa do cumprimento das formalidades estabelecidas nos 88 1.º e 2.º do artigo 11.º do decreto n.º 18:381, de 24 de Maio. de 1930.
+
+Art. 4.º Este decreto entra imediatamente em vigor é revoga a legislação em contrário.
+
+Determina:se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o. façam imprimir, publicar o correr. Dado nos Paços do Govêrno da República, em 24 de Setembro de 1931. — António .Os-CAR DE FRAGoso CarMoNA — Domingos Augusto Alves da Costa Oliveira— Antônio Lopes Mateus —José de Almeida Eusébio — António de Oliveira Salazar — Luis António de Magalhiis Correia — Fernando Augusto Branco — João Antunes Guimaráis — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.

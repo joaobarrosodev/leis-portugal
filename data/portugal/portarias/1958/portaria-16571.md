@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16571-1958-304082
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16571-1958-304082
+  content_url: https://files.diariodarepublica.pt/1s/1958/02/02100/00520052.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:42:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: adee16a98d025db60909c39d5bb54809ccab78d3115f2a908c2e8d0645f4ea34
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:42:10Z'
+  checked_at: '2026-12-23T14:49:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16571
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/02/02100/00520052.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/02/02100/00520052.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do artigo 11.º, alinea k), e artigo 16.º do Decreto n.º 35 770, de 29 de Julho de 1946, que o Governo-Geral da província de Angola abra um crédito especial de 578.742$90, a inscrever em artigo adicional à tabela de despesa ordinária do orçamento geral de 1957, para pagamento ao Banco de Angola da comissão de 4/4 por cento sobre o saldo devedor, acusado em 31 de Dezembro daquele ano, da conta de antecipação de transferências, nos termos do n.º 4 da convenção celebrada em 27 de Janeiro de 1956, tomando como contrapartida as disponibilidades existentes na verba do capítulo 1.º, artigo 6.º, n.º 3) «Dívida pública — Anuidades — Fundo de Fomento Nacional Para pagamento de juros correspondentes às importâncias já entregues e a entregar na caixa do Tesouro da provincia, em Lisboa, por conta do empréstimo de 103:000.000$ contraído com o Fundo de Fomento Nacional, ao juro de + por cento ao ano, a liquidar durante o período de utilização em 30 de Junho e 30 de Dezembro de cada ano, conforme contrato celebrado em 21 de Dezembro de 1955, para continuação do caminho de ferro de Moçâmedes, incluindo a ponte sobre o Cunene», da mesma tabela de despesa.
+
+Ministério do Ultramar, 3 de Fevereiro de 1958. — Pelo Ministro do Ultramar, Carlos Krus Abecusis, Subsecretário de Estado do Ultramar.
+
+- Para ser publicada no Boletim Oficial de Angola. — Carlos Abecasis.

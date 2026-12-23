@@ -167,7 +167,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 Joaquim Manuel Araújo Barbosa
 
-Data de nascimento: 12 de junho de 1965, a Freguesia de Viatodos, Concelho de Barcelos.
+Data de nascimento: [data], a Freguesia de Viatodos, Concelho de Barcelos.
 
 Formação Académica
 
@@ -185,7 +185,7 @@ Desempenha, desde 1999, de diversos cargos de gestão intermédia hospitalar, de
 
 Maria José Correia Simões
 
-Data de nascimento: 24 de outubro de 1955, Barcelos.
+Data de nascimento: [data], Barcelos.
 
 Formação Académica
 
@@ -229,7 +229,7 @@ Membro do Conselho Diretivo da Faculdade de Medicina da Universidade de Coimbra.
 
 Manuel Joaquim de Brito Passos
 
-Data de nascimento: 9 de março de 1964, Friestas-Valença.
+Data de nascimento: [data], Friestas-Valença.
 
 Formação Académica
 

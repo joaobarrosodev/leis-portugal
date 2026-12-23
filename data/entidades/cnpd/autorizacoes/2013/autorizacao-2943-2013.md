@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:53253
 title: Autorização da CNPD n.º 2943/2013
 short_title: null
-summary: Paula Susana Miranda Mendes — Investigação
+summary: '[nome] — Investigação'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Paula Susana Miranda Mendes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.9: 2134/2013 1 F
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N° 2943 12013 1. Do Pedido
-Paula Susana Miranda Mendes, no âmbito da sua Tese de Mestrado, notificou à
+[nome], no âmbito da sua Tese de Mestrado, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realizar um estudo observacional sobre "A música nas dificuldades de linguagem, atenção e memória de uma jovem com necessidades educativas especiais de caráter permanente".
 O estudo pretende recolher informações sobre uma aluna com necessidades educativas especiais, para o que será entrevistada a sua professora de Expressão
 Corporal, Dramática e Musical, bem como a sua encarregada de educação.
@@ -121,7 +121,7 @@ Dado que a investigadora pretende fazer observações em contexto de turma, ter�
 Independentemente das medidas de segurança adotadas pela responsável pelo tratamento, e a esta que cabe garantir o resultado da efetiva segurança da informação.
 Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Paula Susana Miranda Mendes
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre "A música nas dificuldades de linguagem, atenção, memória de uma jovem com necessidade educativas especiais de caráter permanente".
 Categoria de Dados pessoais tratados:
 Rua de São Bento, 148-3° • 1200-821 LISBOA

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14073-1927-690576
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14073-1927-690576
+  content_url: https://files.diariodarepublica.pt/1s/1927/08/17100/16011601.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:38:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b41f5e009320bf3ce92a34dac59ee9dfee0349b5e806857230a381a4aa9e160f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:38:46Z'
+  checked_at: '2026-12-23T14:47:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14073
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/17100/16011601.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/17100/16011601.pdf)
+
+Considerando que pela recente organização da guarda nacional republicana deixam de existir em várias localidades postos da mesma guarda, pelo que se torna necessário designar as autoridades que devem substituir nas funções a que alude o decreto n.º 8:535, de 14 de Dezembro de 1922, o pessoal da mesma guarda;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, e nos termos do § único do artigo 2.º do decreto n.º 4:560, de 8 de Julho de 1918:
+
+Hei por bem decretar o seguinte:
+
+- Artigo 1.º As funções atribuidas pelos artigos 10.º, 11.º, 12.º, 13.º, 14.º e 15.º do decreto n.º 8:535, de 1d de Dezembro de 1922, aos postos da guarda nacional republicana, em localidades onde não existam postos fiscais ou da citada guarda, passam a ser da competência das autoridades administrativas dos respectivos concelhos.
+
+Art. 2.º As autoridades administrativas podem ser apreensores e participantes dos delitos e transgressões a que se refere o citado decreto n.º 8:535 e mais legislação sôbre êste assunto.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+Os Ministros do Interior, Finanças e Agricultura assim o tenham entendido e façam executar. Paços do Govêrno da República, 31 de Julho de 1927. — Axtó-NIO Óscar DE Fragoso CarxONA— Adriano da Costa Macedo — João .José Sinel de Cordes — Felisberto Alves

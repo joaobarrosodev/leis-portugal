@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:92398
 title: Autorização da CNPD n.º 6313/2016
 short_title: null
-summary: 'Catarina Isabel Cova Fernandes — Estudo intitulado " Viés Atencional para a Ameaça na Primeira Infância: Epifenómeno
-  ou fator de vulnerabilidade para a Ansiedade Social?"…'
+summary: '[nome] — Estudo intitulado " Viés Atencional para a Ameaça na Primeira Infância: Epifenómeno ou fator de vulnerabilidade
+  para a Ansiedade Social?"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Catarina Isabel Cova Fernandes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 6313 12016
 I. Pedido
-Catarina Isabel Cova Fernandes, no âmbito de Doutoramento em Psicologia pela
+[nome], no âmbito de Doutoramento em Psicologia pela
 Universidade do Algarve, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Viés Atencional para a Ameaça na Primeira Infância: Epifenómeno ou fator de vulnerabilidade para Ansiedade Social?".
 Trata-se de investigação destinada a contribuir para uma melhor compreensão do temperamento inibido e da Ansiedade Social em crianças em idade pré-escolar (dos 3 aos 6 anos). Alguns modelos cognitivos da ansiedade social sugerem o papel do viés atencional (AB) em direção a ameaça na Ansiedade Social (SA), mas ainda não está claro quando se estabelece este viés pela primeira vez durante a infância e qual o seu papel no desenvolvimento e manutenção dos sintomas de ansiedade ao longo do tempo.
 Assim, este estudo adaptará os procedimentos de avaliação à idade das crianças, utilizando técnicas de eletroencefalograma e eyetracking, bem como os métodos tradicionais (self-report, técnicas de observação e programas de modificação cognitivos). Também será considerado o papel moderador de fatores individuais, como temperamento, regulação emocional e influência dos pais na relação entre AB e o desenvolvimento de sintomas SA.
@@ -139,7 +139,7 @@ do mesmo artigo) e não é excessiva.
 Conclusão
 Em face do exposto, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de
 Dados Pessoais, que se dão aqui por reproduzidos e que fundamentam esta decisão, a CNPD autoriza o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Catarina Isabel Cova Fernandes;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Viés Atencional para a Ameaça na Primeira Infância:
 Epifenómeno ou fator de vulnerabilidade para Ansiedade Social?";
 Categoria de dados pessoais tratados: código de participação; data de nascimento;

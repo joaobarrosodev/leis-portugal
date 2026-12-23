@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8353-1922-167035
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8353-1922-167035
+  content_url: https://files.diariodarepublica.pt/1s/1922/08/17800/09070907.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:10:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5790647a5a3bf228a8bad4f2f7c99f1e76e76603203845ba56df3ad167618970
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:10:07Z'
+  checked_at: '2026-12-23T14:46:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8353
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/08/17800/09070907.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/08/17800/09070907.pdf)
+
+Havendo o decreto n.º 7:917, de 14 de Dezembro de 1921, aumentado o abono de gratificação por servico extraordinário desempenhado em diferentes serviços depengentes da Administração Geral dos Correios e Telégraos; e
+
+Considerando que, por lapso, não foi aumentado o mesmo abono aos instrutores da Escola de Correios e Telégrafos, por serviço de ensino, de que trata o artigo 116.º do regulamento do ensino profissional da referida Administração Geral, ficando, portanto, estes funcionários em desigualdade de circunstâncias com relação a outros:
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, decretar o seguinte:
+
+Artigo 1.º O artigo 116.º do regulamento do ensino profissional da Administração Geral dos Correios e Telégrafos, de 14 de Dezembro de 1920, fica assim redigido:
+
+«Os instrutores serão abrangidos até vinte e quatro horas de servico semanal. Pela prestação de serviço, além destas horas, terão direito a uma gratificação de 14 por cada hora de serviço extraordiná-Fio».
+
+Art. 2.º O abono nas condições do artigo anterior deve ser feito desde a data em que entrou em vigor o decreto n.º 7:917, do 14 de Dezembro de 1921.
+
+Art. 3.º Fica revogada a logislação em contrário. Paços do Govêrno da República, 25 de Agosto de 1922. — AxwtTÓNIO JOSÉ DE ALMEIDA— Eduardo Alberto Lima Basto. —4, ECT ———

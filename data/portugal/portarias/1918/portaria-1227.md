@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1227-1918-404931
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1227-1918-404931
+  content_url: https://files.diariodarepublica.pt/1s/1918/02/02900/01100110.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:05:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f1467456025a2fccd5df52abdc5f6b8f4b29c3740d5a33e691f46aeffe3bf9a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:05:15Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1227
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02900/01100110.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02900/01100110.pdf)
+
+- Tendo uma comissão de habitantes da freguesia de Vila Cha, do concelho de Vila do Conde, distrito do Pórto, solicitado a competente autorização para ser reconstruída a expensas suas, isto é, pelo produto duma subscrição que os próprios fregueses se impuseram, a igreja paroquial da mencionada freguesia, declarando renunciar, por êles e por todos os habitantés da mesma, a qualquer direito sôbre a restaurada ou reconstruída igreja, que continuará pertencendo ao Estado ;
+
+Constando, pelas informações havidas, que a igreja de que se trata ameaça ruína, sendo a sua reconstrução, que é de grande vantagem para o Estado, de urgente necessidade; e
+
+' Tendo sido ouvida a Comissão Central de execucão da lei de 20 de Abril de 1911, que emitiu parecer favorável ao deferimento dessa pretensão :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que seja concedida a au; “torização necessária para a pedida reconstrução da igreja paroquial da supramencionada freguesia de Vila Chã, na certeza de que os ditos habitantes renunciam, por les e or todos a qualquer direito que possam ter à igréja ou emfeitorias a realizar, continuando ela a ser, como é, do Estado, devendo as obras permitidas ser fiscalizadas pela respcetiva Comissão concelhia.
+
+Paços do Govêrno da República, 13 de Fevereiro de 1918.— O Ministro da Justiça e dos Cultos, Alberto de Moura Pinto.
+
+CEL TG ITIOS DDS SGD

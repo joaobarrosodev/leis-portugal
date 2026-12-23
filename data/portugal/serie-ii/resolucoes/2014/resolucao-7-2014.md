@@ -174,7 +174,7 @@ Faculdade de Medicina da Universidade de Coimbra: 2008 a 2011 - Proferiu as aula
 
 Faculdade de Medicina da Universidade Nova de Lisboa; 2011 - Convidado como palestrante no Curso Pós Graduado de Especialização em Anestesia Regional.
 
-António Pedro Araújo Lopes, nascido no Porto em 04 de dezembro de 1954.
+António Pedro Araújo Lopes, nascido no Porto em [data].
 
 Formação Académica - Licenciado em Direito, no ramo de Ciências Jurídicas, pela Faculdade de Direito da Universidade de Coimbra, no ano letivo de 1979/1980; Pós-Graduação em Administração Hospitalar, ENSP/Lisboa, no ano de 1985; Curso de Engenharia Industrial aplicada aos hospitais das Universidades de Boston e Vermont (USA).
 
@@ -194,7 +194,7 @@ Cargos Em Associações - Presidente do Conselho Fiscal da Associação Portugue
 
 Outras Atividades - Presidente do Conselho Fiscal do Serviço de Utilização Comum dos Hospitais (SUCH) e Vogal da Assembleia Geral do SUCH.
 
-Pedro José Duarte Roldão, nascido na Marinha Grande em 11 de setembro de 1960.
+Pedro José Duarte Roldão, nascido na Marinha Grande em [data].
 
 Habilitações Literárias: Licenciado em Sociologia pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa, em outubro de 1984.
 
@@ -226,7 +226,7 @@ Hospitais da Universidade de Coimbra, EPE - (de setembro de 2008 até novembro d
 
 Centro Hospitalar e Universitário de Coimbra, EPE - (de dezembro de 2011 até ao presente): Vogal Executivo
 
-José Pedro Henriques de Figueiredo, nasceu a 03/10/1961, no Concelho de Coimbra.
+José Pedro Henriques de Figueiredo, nasceu a [data], no Concelho de Coimbra.
 
 Licenciado em Medicina pela Faculdade de Medicina da Universidade de Coimbra.
 
@@ -268,7 +268,7 @@ Vogal Efetivo de Júris de Exame Final do Internato Complementar de Estomatologi
 
 Diretor Clínico - vogal do Conselho de Administração do Centro Hospitalar e Universitário de Coimbra desde 13/12/2011.
 
-António Manuel Marques, nascido em 1964/3/22, em Portugal, Coimbra, Freguesia da Sé Nova.
+António Manuel Marques, nascido em [data], em Portugal, Coimbra, Freguesia da Sé Nova.
 
 Habilitações: Licenciado em Enfermagem e Especialista em Enfermagem de Saúde Infantil e Pediátrica pela Escola Superior de Enfermagem Ângelo da Fonseca, Mestre em Gestão e Economia da Saúde, pela Faculdade de Economia da Universidade de Coimbra.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:14532
 title: Autorização da CNPD n.º 677/2009
 short_title: null
-summary: JOÃO PAULO WAIMING LEE — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO PAULO WAIMING LEE'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 4904/08
 AUTORIZAÇÃO N.º 677 12009
-João Paulo Waiming Lee veio notificar o tratamento de videovigilância no seu estabelecimento sito na Rua da Atalaia, n.°3, em Lisboa (Bar Majong).
+[nome] veio notificar o tratamento de videovigilância no seu estabelecimento sito na [morada]).
 O responsável pelo tratamento declara que não tem comissão de trabalhadores.
 Pretende-se colocar 4 câmaras que abrangem o interior do espaço, balcão de atendimento e acesso às instalações sanitárias.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -101,7 +101,7 @@ No entanto, as imagens não podem servir para controlo do desempenho profissiona
 No entanto, considera a CNPD que a colocação de câmaras no acesso às instalações sanitárias se apresenta como desproporcionada e excessiva, uma vez que permite uma intromissão desproporcionada nos movimentos dos clientes no interior das instalações.
 A dissuasão que se pretende fazer através do tratamento de imagens não deve sobrepor-se aos direitos dos titulares dos dados, pelo que, deve a referida câmara ser retirada.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - João Paulo Waiming Lee 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

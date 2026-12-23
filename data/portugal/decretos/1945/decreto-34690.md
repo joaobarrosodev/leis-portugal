@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34690-1945-530179
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34690-1945-530179
+  content_url: https://files.diariodarepublica.pt/1s/1945/06/13900/05440544.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:15:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2a50a972a357129a9d75362a2fed2ddb0e36f749e63dca018ccc6b8cc8663a79
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:15:47Z'
+  checked_at: '2026-12-23T14:48:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34690
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/06/13900/05440544.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/06/13900/05440544.pdf)
+
+Reconhece-se que as receitas resultantes da aplicação das tarifas em vigor para as docas sôcas do estaleiro naval da Administração Geral do Pôrto de Lisboa são hoje insuficientes para fazer face aos encargos com os navios que nelas entram para reparação ou beneficiação de fundo, em consequencia do aumento constante do custo dos salários do pessoal, da energia eléctrica e dos materiais de laboração.
+
+Justifica-se assim que se alterem as actuais tarifas no sentido, não de aumentar lucro da exploração daqueles importantes instrumentos de trabalho, mas de cobrir únicamente o prejuízo que estão dando.
+
+Nestes termos, atendendo ao que expõe o conselho de administração do pôrto de Lisboa;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição. o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. As taxas do artigo 138.º e do seu § 4.º do regulamento de tarifas da Administração Geral do Pôrto de Lisboa, aprovado pelo decreto n.º 24:831, de 31 de Dezembro de 1934, passam a ser as seguintes:
+
+a) Quanto ao corpo do artigo :
+
+Doca n.º 1:
+
+Pelo primeiro dia. . ..... 66 00 + 1,2 T Por cada dia seguinte. . +... 00 + 0,55 7
+
+Doca n.º 2:
+
+Pelo primeiro dia. . . ..
+
+Por cada dia seguinte .
+
+Doca n.º 3:
+
+Pelo primeiro dia. +... .. 1:540 1434 T Por cada dia seguinte . . 2204-0,7 T
+
+Doca n.º 4:
+
+Pelo primeiro dia. .. 1100 144 T Por cada dia seguinte. . .... 160 + 0,8 7
+
+Docan.º 5:'
+
+Pelo primeiro dia. .. 400
+
+Por cada dia seguinte . 220 b) Quanto ao & 4.º:
+
+Quando a colocação ou desmontagem das escoras so efectue fora das horas normais dos dias úteis ou durante as horas normais de domingo serão as taxas do primeiro dia aumentadas. respectivamente, do 7 !/a por cento e 5 por cento. Os aumentos correspondentes, quando aqueles trabalhos se executarem fora das horas normais de domingo ou nos dias feriados, são, respectivamente, de 15 e 10 por cento. Publiquo-se e cumprá-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Junho de 1945. — Axróxio Oscar DE Fragoso CakMONA — António de Oliveira Salazar — Augusto Cancela de Abreu.

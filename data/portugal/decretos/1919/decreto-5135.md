@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5135-1919-207812
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5135-1919-207812
+  content_url: https://files.diariodarepublica.pt/1s/1919/02/02300/01760176.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:08:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cd09ac894bedf4fa41b4b518d89e8d25ef17b5ac01a1acc0ab32ab4f601f66e5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:08:51Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5135
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/02/02300/01760176.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/02/02300/01760176.pdf)
+
+Tendo sido estraordináriamente agravada & situação financeira das numerosas associações mutualistas que fazem funerais e dão subsídios de luto, pelo grande aumento da mortalidade resultante da última epidemia e ainda pela elevação dos preços dos artefactos emprega- . dos nos funerais, em virtude da crise econômica resultante da guerra, é de justica que o Estado auxilie estas associações à semelhança do que fez com as que socorrem na doença. .
+
+Portanto, usando das faculdades conferidas pelas leis n.º 378, de 2 do Setembro de 1915, 480, de 7 do Fevereiro de 1916, o 491, de 12 de Março de 1916:
+
+- Hei por bem decretar o seguinte:
+
+Artigo 1.º É autorizado o Ministério do Trabalho a distribuir pelas associações mutualistas mais necossitadas, que fazem funerais o dão sabsídios de luto, a quantia de 20.000$, a sair do orçamento das despesas excepcionais resultantes da guerra para o corrente ano económico. “
+
+Axt. 2.º Serão contempladas em primeiro lugar com esta distribuição às associações que não estão abrangidas nos decretos n.º 4:803 e 4:962, e o remanescente poderá ser distribuído pelas associações a que se referem estes decretos.
+
+Art. 3.º Ag associações que pretendam a concessão do subsídio dirigirão o seu requerimento ao Ministro do Trabalho, acompanhado dos relatórios de contas relativas a 1914 e 1917, ficando também obrigadas a apresentar apenas estos documentos as associações que requerem subsídios nos termos dos decretos n.ºº 4:803 e 4:962.
+
+Art. 4.º Tanto og documentos a que se reivre o artigo anterior como os mencionados no artigo 2.º do decreto n.º 4:803 são isentos do imposto do sêlo.
+
+“Art. 5.º Fica revogada a legislação em contrário.
+
+Os Ministros do Trabalho e das Finanças assim q tenham entendido e façam executar. Paços do Govêrno da República, 21 de Janeiro de 1919. — João po Canto » Castro Siva ANTUNES — Jodo Tamagnini de Sousa Barbosa — Ventura Malheiro Reimão — Eurico Máximo Cameira Coelho e Sousa — Francisco Joaquim Fernandes — José. Alberto da Silva Basto — José Dionísio Carneiro de Sousa e Faro — João Alberto Pereira de Azevedo Neves — Alfredo Baptista Coelho — José João Pinto da Cruz Azevedo. — eee

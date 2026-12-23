@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:23401
 title: Autorização da CNPD n.º 2558/2010
 short_title: null
-summary: MARIA ISABEL BEXIGA AFONSO — Tese de Doutoramento em "O Papel do Manual de História no Desenvolvimento de Competências
-  Históricas nos alunos do Ensino Secundário"…
+summary: '[nome] — Tese de Doutoramento em "O Papel do Manual de História no Desenvolvimento de Competências Históricas nos
+  alunos do Ensino Secundário"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA ISABEL BEXIGA AFONSO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 Processo 419/10
 AUTORIZAÇÃO NºOSS8/2010
 I RELATÓRIO
-MARIA ISABEL BEXIGA AFONSO, Professora do ensino Secundário, veio notificar um tratamento de dados pessoais respeitante à tese de doutoramento em "O Papel do Manual de História no Desenvolvimento de
+[nome], Professora do ensino Secundário, veio notificar um tratamento de dados pessoais respeitante à tese de doutoramento em "O Papel do Manual de História no Desenvolvimento de
 Competências Históricas nos Alunos do Ensino Secundário", que está a preparar no âmbito da Universidade do Minho;
 Esse estudo consiste em recolher dados sobre a utilização que alunos e professores do Ensino Secundário fazem do Manual de História e do respectivo Caderno de Actividades, ideias de uns e de outros sobre as actividades aí propostas e a sua relação com o desenvolvimento das competências históricas enunciadas no programa oficial;
 Para tal serão feitas entrevistas áudio-gravadas, a professores e alunos, as quais serão depois transcritas, atribuindo-se um código aos registos em papel.
@@ -142,7 +142,7 @@ De todo o modo, tem sentido adoptar ainda outras duas, a saber:
 .A destruição física das gravações.
 III) DECISÃO
 A CNPD nos termos dos normativos combinados dos arts° 4°/nºs 1 e 3 al.a), 5°, 7/nº2, 28° e 30° da Lei nº67/98 de 26 de Outubro AUTORIZA o tratamento de dados declarado, nas seguintes condições:
-Responsável: MARIA ISABEL BEXIGA AFONSO;
+Responsável: [nome];
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39 4

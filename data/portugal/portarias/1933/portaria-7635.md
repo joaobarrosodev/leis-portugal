@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7635-1933-317930
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7635-1933-317930
+  content_url: https://files.diariodarepublica.pt/1s/1933/07/15800/13871388.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:51:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bb25b7b79a88c479f25c4f92051adc6cfa35e6dfd1c58f876dd793958663e25b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:51:09Z'
+  checked_at: '2026-12-23T14:49:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7635
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/15800/13871388.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/15800/13871388.pdf)
+
+Tendo-se reconhecido a necessidade de ampliar o tempo de validade' do concurso para o pôsto de primeiro sargento do secretariado militar, devido ao pequeno movimento que tem êste quadro e a que dessa medida resulta uma apreciável economia para o Estado porque se evita que todos os anos se façam deslocações dos candidatos e portanto as correspondentes despesas com transportes, ajudas de custo e respectivo expediente: manda o Govêrno da República Portuguesa, pelo Ministro da Guerra, que os artigos em seguida designados do regulamento para a promoção aos postos inferiores do exército, aprovado pela portaria n.º 6:972, de 26 de Novembro de 1930, passem a ter a seguinte redacção:
+
+* SECÇÃO VII
+
+Concurso para o pôsto de primeiro sargento do secretariado militar
+
+Artigo 557.º No secretariado militar realiza-se de dois em dois anos um concurso entre todos os candidatos dessa classe para preenchimento das vagas de primeiro sargento, que devam ser preenchidas por promoção, ocorridas durante o prazo de validade do concurso no respectivo quadro.
+
+Artigo 559.º O prazo de validade do concurso a que se refere o artigo 557.º dêste regulamento será de dois anos, contados de 1 de Janeiro do ano imediato àquele em que foi aberto ôsse concurso.
+
+Disposição transitória
+
+As alterações a que se refere esta portaria entram imediatamente em vigor e são aplicáveis aos candidatos aprovados no último concurso, cuja validade, por êste motivo, passa a ser de 1 de Janeiro de 1933 a 31 de Dezembro de 1934.
+
+Ministério da Guerra, 15 de Julho de 1933. —0 Ministro da Guerra, Luiz Alberto de Oliveira.
+
+rr eme
+
+Estado Maior do Exército

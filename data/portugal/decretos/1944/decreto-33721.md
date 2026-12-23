@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33721-1944-550195
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33721-1944-550195
+  content_url: https://files.diariodarepublica.pt/1s/1944/06/13000/05170518.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:41:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d33c635ee2e161e25ad525f83e12c619bb45ac84563b489f69f1fe1714f4b353
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:41:57Z'
+  checked_at: '2026-12-23T14:48:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33721
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/06/13000/05170518.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/06/13000/05170518.pdf)
+
+Com fundamento nas disposições do artigo 2.º do decreto n.º 24:914, de 10 de Janeiro de 1935, depois de ouvido o Ministro das Finanças, nos termos do mesmo artigo; A
+
+Usando da facnldade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e cn promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do das Obras Públicas o Comunicações, um crédito especial da quantia de 2.500$, destinada a reforçar as seguintes dotações do capítulo 2.º do orçamento do segundo dos referidos Ministérios actualmente em vigor:
+
+Artigo 45.º,0.º 1)... 50L5CO Artigo 46.º, n.º 1), alinea a) 2.000$00 Art. 2.º Nos referidos orçamento e capítulo é roduzida da importância de 2.500$ a dotação do n.º 2) do artigo 19.º
+
+Esto crédito foi registado na Direcção Geral da Contabilidado Pública e a minata do presente decroto foi oxaminada o visada pelo Tribunal de Contas, como preccitaa o § único do artigo 36.º do decreto n.º 18:38], de 24 do Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 19 de Junho de 1944. — António Oscar DE Fragoso CsrMoNA — Am tónio de Oliveira Salazar —- Mário Pais de Sousa -— Adriano Pais da Silva Vaz Serra— João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Frâncisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3547-1917-496150
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3547-1917-496150
+  content_url: https://files.diariodarepublica.pt/1s/1917/11/19800/11231123.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:38:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 402e3e24bfc8d8b02867ecac93043a18c29e56d31dbb9971d25f1884bea821d4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:38:19Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3547
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/19800/11231123.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/19800/11231123.pdf)
+
+Atendendo ao que me representou o Ministro da Guerra e usando da autorização concedida pelas leis n.º* 373, de 2 de Setembro de. 1915, e 491, de 12 de Março de 1916, hei par bem decretar o seguinte: .. e
+
+Artigo. 1.º As praças necessárias aos serviços privati-. vos da Escola de Guerra, e autorizadas pela lei orçamental, constituirão o pessoal permanente. da mesma Escola, sendo abatidas ao efectivo das unidades a que pertenciam e transferidas para aquele pessoal.
+
+§ único. As praças que excederem o quadro do refe- . rido pessoal permanente, exigidas pelo aumento do nú-' mero de alunos, determinado pelo decreto n.º 2:362, de 2 de Maio de 1916, .ou por qualquer outro diploma legal, serão igualmente abatidas ao efectivo das unidades a que pertenciam, ficando porêm supranumerárias no mesmo quadro. . A ne o
+
+Art. 2.º Quando qualquer das praças à que se referem . o artigo antecente e seu parágrafo não convier ao serviço da Escola será solicitada ao Ministério da Guerra a sua substituição, devendo as praças substituídas terem passagem às unidades a que pertenciam.
+
+8 1.º Quando às mesmas praças pertencer o licenciamento ou passagem à reserva, serão transferidas para as unidades a que pertenciam, onde serão licenciadas, ou terão passagem à reserva conforme os casos, devendo a iscola fazer a competente comunicação ao Ministério da Guerra a fim de ordenar a sua substituição.
+
+8 2.º No caso de mobilização geral, em que a Escola tenha de ser encerrada, todas as praças serão transferidas para as unidades a que pertenciam.
+
+Art. 3.º As praças referidas procurarão satisfazer às condições de promoção aos-diversos postos nas unidades da guarnição de Lisboa que pelo Ministério da Guerra forem indicadas. Quando aprovadas em concurso, serão pro- movidas na altura da classificação que obtiverem, procedendo-se sempre de modo a não causar prejuizos ao serviço da Escola.
+
+Art. 4.º Ficam revogadas as disposições em contrário.
+
+O Ministro da Guerra assim o tenha entendido e faça executar. Paços do Govêrno da República, 14 de Novempro de 1917. — BEeRNARDINO MACHADO — José Mendes Ribeiro Norton de Matos.

@@ -111,7 +111,7 @@ Dados pessoais:
 
 Nome: Filomena Maria Jesus Cabral
 
-Data de nascimento: 01 de janeiro de 1973
+Data de nascimento: [data]
 
 Naturalidade: Aveiro
 

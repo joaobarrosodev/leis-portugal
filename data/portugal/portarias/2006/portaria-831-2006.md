@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:538816:por
 title: Portaria n.º 831/2006
 short_title: null
-summary: Transfere para Eduard Henri Emma de Meester e renova, por um período de 12 anos, a concessão da zona de caça turística
-  do Monte Negro e outras, abrangendo vários prédios rústicos sitos na freguesia de Monte Trigo, município de Portel (processo
-  n.º 694-DGRF)
+summary: Transfere para [nome] e renova, por um período de 12 anos, a concessão da zona de caça turística do Monte Negro e
+  outras, abrangendo vários prédios rústicos sitos na freguesia de Monte Trigo, município de Portel (processo n.º 694-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -119,15 +118,15 @@ validation:
 
 de 17 de Agosto
 
-Pela [Portaria n.º 698/91](https://diariodarepublica.pt/dr/detalhe/portaria/698-1991-663562), de 15 de Julho, alterada pelas Portarias n.os [736-B/93](https://diariodarepublica.pt/dr/detalhe/portaria/736-b-1993-227017), e [352/2001](https://diariodarepublica.pt/dr/detalhe/portaria/352-2001-354540), respectivamente de 13 de Agosto e de 9 de Abril, foi concessionada a Orlando Ferreira Reis a zona de caça turística do Monte Negro e outras (processo n.º 694-DGRF), situada no município de Portel, com a área de 1682 ha, e não de 1692 ha, como é referido na [Portaria n.º 352/2001](https://diariodarepublica.pt/dr/detalhe/portaria/352-2001-354540), de 9 de Abril, válida até 15 de Julho de 2006.
+Pela [Portaria n.º 698/91](https://diariodarepublica.pt/dr/detalhe/portaria/698-1991-663562), de 15 de Julho, alterada pelas Portarias n.os [736-B/93](https://diariodarepublica.pt/dr/detalhe/portaria/736-b-1993-227017), e [352/2001](https://diariodarepublica.pt/dr/detalhe/portaria/352-2001-354540), respectivamente de 13 de Agosto e de 9 de Abril, foi concessionada a [nome] a zona de caça turística do Monte Negro e outras (processo n.º 694-DGRF), situada no município de Portel, com a área de 1682 ha, e não de 1692 ha, como é referido na [Portaria n.º 352/2001](https://diariodarepublica.pt/dr/detalhe/portaria/352-2001-354540), de 9 de Abril, válida até 15 de Julho de 2006.
 
-Vem agora Eduard Henri Emma de Meester requerer a mudança de concessionário da zona de caça atrás citada e ao mesmo tempo a sua renovação.
+Vem agora [nome] requerer a mudança de concessionário da zona de caça atrás citada e ao mesmo tempo a sua renovação.
 
 Cumpridos os preceitos legais, com fundamento no disposto nos artigos 45.º e 48.º, em conjugação com o estipulado na alínea a) do artigo 40.º e no n.º 2 do artigo 164.º, do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, com as alterações introduzidas pelo [Decreto-Lei n.º 201/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), de 24 de Novembro:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria a zona de caça turística do Monte Negro e outras (processo n.º 694-DGRF) é transferida para Eduard Henri Emma de Meester, com o número de identificação fiscal 214216748 e sede no Monte da Pecena, 7220 Monte Trigo.
+1.º Pela presente portaria a zona de caça turística do Monte Negro e outras (processo n.º 694-DGRF) é transferida para [nome], com o número de identificação fiscal [número] e sede no [morada].
 
 2.º Pela presente portaria é renovada, por um período de 12 anos, renovável automaticamente por um período igual, a concessão da zona de caça turística do Monte Negro e outras (processo n.º 694-DGRF), abrangendo vários prédios rústicos sitos na freguesia de Monte Trigo, município de Portel, com a área de 1682 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 

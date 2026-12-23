@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18555
 title: Autorização da CNPD n.º 3830/2009
 short_title: null
-summary: Maria Adelina Soares Cruz Morgado — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Adelina Soares Cruz Morgado'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 5065/07
 AUTORIZAÇÃO N.º 3830/2009
-Maria Adelina Soares da Cruz Morgado veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Estrada de Mem Martins, 67, em
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Mem Martins.
 A responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se colocar 4 câmaras que abrangem as seguintes áreas: balcão de atendimento, caixa registadora e interior da sala do café/restaurante.
@@ -101,7 +101,7 @@ Verifica-se que a utilização do sistema agora notificado se destina a assegura
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.° n.° 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (?).
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.° 2 e 28.° n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Adelina Soares da Cruz Morgado 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11. da Lei 67/98.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de imagem com os seguintes dizeres: Para sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

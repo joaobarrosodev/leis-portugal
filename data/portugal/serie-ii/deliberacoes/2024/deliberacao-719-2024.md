@@ -95,7 +95,7 @@ Nota relativa ao currículo académico e profissional da designada
 
 Nome: Clara Margarida dos Santos Tomás
 
-Data de Nascimento: 24/07/1968
+Data de Nascimento: [data]
 
 Naturalidade: Leiria
 

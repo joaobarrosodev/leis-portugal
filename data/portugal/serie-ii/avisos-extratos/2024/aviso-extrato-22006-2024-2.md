@@ -103,7 +103,7 @@ Identificação:
 
 Nome: Maria João Lino Silva Gomes.
 
-Data de Nascimento: 24 de dezembro de 1966.
+Data de Nascimento: [data].
 
 Naturalidade: Ponta Delgada - São Miguel Açores.
 

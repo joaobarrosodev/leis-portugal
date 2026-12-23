@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31198-1941-416829
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31198-1941-416829
+  content_url: https://files.diariodarepublica.pt/1s/1941/03/07300/03030303.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:15:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 133783222764c8e73893148a76490eb4783339badecc64b849fea281fba57401
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:15:23Z'
+  checked_at: '2026-12-23T14:48:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31198
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/03/07300/03030303.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/03/07300/03030303.pdf)
+
+A solidariedade que une os portugueses de todo o Império sempre se renova e mais se exalta quando uma calamidado aflige a Pátria.
+
+A angústia que oprimiu Portugal inteiro no dia 15 de Fevereiro dêôste ano foi igualmente sentida pelos portugneses que residem nas províncias ultramarinas e que prontamente pretendem responder ao apêlo lançado pelo Govêrno e pela imprensa a favor de quantos mais rudemente sentiram os efeitos da catástrofe perdendo o amparo dos seus chefes de familia ou os elementos do seu trabalho.
+
+Não faria por isso sentido que o Estado, pela cobrança de direitos ou quaisquer imposições advaneiras, dificultasse a utilização das mercadorias que para essas vítimas do ciclone, os portugueses de além mar generosamente oferecem. |
+
+Neste termos;
+
+Usando da faculdade conforida pelo artigo 2.º do decrcto-lei n.º 24:920, de 10 de Janeiro do 1935, e pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta o eu promulgo o seguinte:
+
+Artigo único. São isentas de direitos e do quaisquer impostos cobrados pelas alfândegas, durante três mescs, as mercadorias importadas das colónias e oferceidas à Comissão Nacional de Socorros com destino aos sinistrados do recente ciclono e sejam pedidas a despacho pela referida Comissão.
+
+S único. A Comissão Nacional de Socorros enviará à Direcção Geral das Alfândegas listas em duplicado donde constem a quantidade e qualidade dos géneros cuja isenção se pretende, nos termos dêste decreto, indicando-se o nome do navio transportador.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Govêrno da República, 29 de Marco de 1941, — AxtTóxiO Óscar DE Fragoso CARMONA — António de Oliveira Salazar — João Pinto da Costu Leite.

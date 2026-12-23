@@ -210,7 +210,7 @@ Assim,
 
 A. Da recorribilidade da decisão
 
-51. Com data de 23/12/2023, o arguido Mota Rodrigue arguiu a nulidade insanável do Acórdão proferido neste Tribunal da Relação, datado de 13/09/2021, com a Ref: 7690326.
+51. Com data de 23/12/2023, o arguido [nome] arguiu a nulidade insanável do Acórdão proferido neste Tribunal da Relação, datado de 13/09/2021, com a Ref: 7690326.
 
 52. Nesse incidente suscitou a inconstitucionalidade do art. 419º, do CPP – na versão ulterior a 2007 e anterior à revisão que operou alterações na composição das Conferências (Lei 13/2022) – e, a consequente nulidade daquele Acórdão que ainda não transitou em julgado.
 

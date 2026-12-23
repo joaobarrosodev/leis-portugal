@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8829-1923-316686
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8829-1923-316686
+  content_url: https://files.diariodarepublica.pt/1s/1923/05/10200/05290530.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:16:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 491ed46e1f78060ea50c10da61014594b5da219bc0be7efe26db96149403728f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:16:33Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8829
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/10200/05290530.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/10200/05290530.pdf)
+
+Sendo necessário regulamentar a execução do disposto no § 2.º do artigo 10%.º da tabela dos emolumentos jubro de 1922, estabelecendo as normas mais adequadas à arrecadação da receita e à ordenação e pagamento das despesas a que êle se refere: hei por bem, usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, decretar o seguinte:
+
+- Artigo 1.º Os distribuidores, ou quem suas vezes fizer, do Supremo Tribunal de Justiça, das Relações, dos juízos civeis, comerciais, criminais, de transgressões e execuções, municipais e de paz, do continente e ilhas adjacentes, depositarão impreterivelmente na Caixa Geral de Depósitos, até o dia 5 dos meses de Janeiro, Abril, Julho e Outubro de cada ano, a importância da receita a que se refere o & 2.º do artigo 107.º do decreto n.º 8:436, de 21 de Outubro de 1922, cobrada no trimestre anterior, considerando-se a falta de cumprimento desta obrigação como grave falta disciplinar, independentemente da responsabilidade de outra natureza que porventara caiba,
+
+§ 1.º Os distribaoidores, ou quem suas vezes fizer, escriturarão em livro especial a receita a que se refere ôste artigo, sendo gratuitos e isentos de sêlo todos os serviços quo a ela respeitarem.
+
+§ 2.º O duplicado da guia com o respectivo recibo será entregue ao juiz presidente do respectivo tribunal, que o remeterá ao Conselho Superior Judiciário até o dia 10 dos meses em que é feito o depósito.
+
+Art. 2.º Em face dos duplicados das guias enviadas, as quantias depositadas serão escrituradas em livro especial da secretaria do Conselho Superior Judiciário e só serão levantadas, ao passo que fôr necessário, por meio de cheques assinados. pelo presidente do mesmo Conselho ou por quem o substituir.
+
+Art. 3.º A receita arrecadada é especialmente destinada!
+
+a) Ao pagamento de todas as despesas concernentes aos serviços de inspecções, inquéritos ou sindicâncias, ordenados pelo Conselho Superior Judiciário ;
+
+db) Ao pagamento das despesas de expediente, material e diversas da secretaria do Conselho, quando fôr insuficiente a respectiva dotação consignada no orçamento do Ministério da Justiça e dos Cultos;
+
+c) Ao pagamento do subsídio necessário à cobertura do deficit com a publicação do Boletim Oficial do Ministério da Justiça e dos Cultos, quando houver sobras dos . pagamentos consignados nas alíneas anteriores.
+
+- Árt. 4.º A 4.º Repartição da Direcção Geral da Contabilidade Pública expedirá mensalmente, a favor do presidente do Conselho Superior Judiciário, uma ordem de pagamento do duodécimo da verba a que se refere o ar-. tigo 29.º do decreto n.º 3:968, de 22 de Março de 1918, a qual será escriturada, juntamente com as quantias depositadas, no livro designado no artigo 2.º do presente decreto.
+
+Art. 5.º No mês de Janeiro de cada ano o Conselho Superior Judiciário fará o apuramento das contas referentes ao ano anterior e enviará o processo ao exame e aprovação do Conselho Superior do Finanças, transitando o saldo que fôr julgado definitivo para o ano seguinte, a cujas cantas acrescerá.
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+Os Ministros da Justiça e dos Cultos e das Finanças assim o tenham entendido e façam executar. Paços do “Governo da República, 16 ds Muio de 1928. — AnTÓxIO José DE ALMEIDA— António Abranches Ferrão — Fito- rino Máximo de Corvalho Guimarães.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13989-1927-691583
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13989-1927-691583
+  content_url: https://files.diariodarepublica.pt/1s/1927/07/15800/14781478.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:41:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e5c3b0a81a81322b042ae2d27ff5fda267d45c15918ceb00ae0be9ecea8d6fcc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:41:11Z'
+  checked_at: '2026-12-23T14:47:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13989
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/15800/14781478.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/15800/14781478.pdf)
+
+Atendendo aos motivos expostos pelo director de finanças do distrito do Pôrto acêrca da impossibilidade de vencer nas horas regulamentares os serviços a cargo da respectiva repartição de finanças distrital, principalmonte nos primeiros três meses do ano económico, em que o expediente é considerâvelmonte avolumado com os servigos anuais de vorificação e encerramento de contas, organização de tabelas, mapas estatísticos, conferência de contas a expedir ao Conselho Snperior de Finanças das diversas tesourarias do distrito é a organização para o mesmo efeito da conta da Caixa Filial do Banco de Por. . tugal;
+
+Atendendo a que a referida repartição é excepcionalmente sobrecarregada com outros serviços especiais que lho foram cometidos, sem que para tal tenha sido dotada com o correspondente aumento de pessoal; e
+
+Atendendo a que pelos mesmos motivos foram antorizados nos anos anteriores trabalhos extraordinários na referida repartição, nos termos do artigo 17.º da lei n.º 1:452, de 20 de Julho de 1923;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926. sob proposta do Ministro das Finanças e tendo ouvido o Conselho de Ministros :
+
+Hei por bem decretar, de conformidade com o disposto no & 5.º.do artigo 6.º do decreto-lei n.º 13:782, de 1 de Julho do corrente ano, que sejam autorizados trabalhosextragrdinários.na Repartição de Finanças do distrito do Pórto durante três meses do: presente ano económico,. retribuídos nos termos da mencionada disposição legal.:
+
+O. Ministro das Finanças assim o tenha entendido e faça executar. Pagos do Govêrno da República; 23 de Julho de 1927. — Awrório' Oscir DE FRAgoso CAR-MONA — João José Sinel de Cordes.

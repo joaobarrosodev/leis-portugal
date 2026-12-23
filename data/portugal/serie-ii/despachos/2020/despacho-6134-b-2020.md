@@ -155,7 +155,7 @@ Assim, nos termos e para os efeitos previstos nos artigos 10.º e 12.º do [Decr
 
 Nome: Maria Manuela Pinto Soares Pastor Fernandes Arraios Faria.
 
-Data de nascimento: 11 de abril de 1959.
+Data de nascimento: [data].
 
 Habilitações literárias:
 
@@ -181,7 +181,7 @@ Jurista na Direção Regional de Educação de Lisboa e Vale do Tejo (de 1 de se
 
 Nota curricular
 
-Maria Eugénia Melo de Almeida Pires, nascida a 11 de junho de 1951, natural de Lisboa.
+Maria Eugénia Melo de Almeida Pires, nascida a [data], natural de Lisboa.
 
 Habilitações literárias:
 
@@ -197,7 +197,7 @@ Atividade docente: Tutora do curso Macroeconomic Models and Policies do Msc in F
 
 Nota curricular
 
-Eugénio Óscar Garcia da Rosa, nasceu em S. Roque, ilha do Pico, Açores, em 21 de agosto de 1941.
+Eugénio Óscar Garcia da Rosa, nasceu em S. Roque, ilha do Pico, Açores, em [data].
 
 Habilitações literárias:
 

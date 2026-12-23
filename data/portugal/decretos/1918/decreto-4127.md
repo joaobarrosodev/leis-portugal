@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4127-1918-404331
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4127-1918-404331
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/08500/04430444.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:04:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9f37449b5c11c31e7f241f04cef624647c3d3a1e887a1c9dda8ab0da0478e97d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:04:02Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4127
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08500/04430444.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08500/04430444.pdf)
+
+Considerando que das disposições do 8 1.º do artigo 29.º da lei de 30 de Junho de 1913 e das do 8 1.º do artigo 17.º da lei n.º 220, de 30 de Junho de 1914, na parto que mandam: descrever nas receitas e despesas do orçamento as quantias que pertencem aos apreensores na partilha das multas e produto de venda de mercadorias a que se refere o artigo 147.º do decreto n.º 2 do 27 de Setembro de 1894, tem resultado prejuízo para aqueles indivíduos sem vantagens para o Estado.
+
+O Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º As autoridades instrutoras do processos do contencioso fiscal procederão, de futuro, à distribuição, pelos indivíduos interessados, das quantias que a estes pertencerem na distribuição das multas e produto de tomadias a que sc refere o artigo 147.º do decreto n.º 2 de 27 de Setembro de 1894, pela forma como procediam à data da lei de 30 de Junho de 1913, dando às demais quantias o devido destino pela forma actualmente em vigor.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-so portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir q guardar tam inteiramente como nele se contêm.
+
+O Ministro das Finanças o.faça publicar. Paços do Governo da República, 13 de Abril de 1918. — Sidónio Pais — Henrique Forbes de Bessa — Martinho Nobre de Melo — Francisco Xavier Esteves — José Carlos da Maia— Manuel José Pinto Osório— João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior — Eduardo Fernandes de Oliveira — Antônio Maria de Azevedo Machado Santos,

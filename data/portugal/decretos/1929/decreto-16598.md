@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16598-1929-354134
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16598-1929-354134
+  content_url: https://files.diariodarepublica.pt/1s/1929/03/05800/06400640.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:07:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 23ef4aac1b147c86c13dbec33209f1f6e17730891af1d0ae8a7072871ddab32c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:07:43Z'
+  checked_at: '2026-12-23T14:48:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16598
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/05800/06400640.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/05800/06400640.pdf)
+
+Tornando-se necessário regularizar a situação sôbre vencimentos dos oficiais dos extintos quadros militares dás colónias, em virtude do disposto no decreto n.º 16:209, de 10 de Dezembro de 1928, que mandou regressar ao Ministério das Colônias os oficiais do extinto quadro privativo das fôrças coloniais;
+
+Considerando que pela passagem dos referidos oficiais ao Ministério da Guerra, determinada pelo decreto n.º 12:560, de 27 de Outubro de 1926, passaram os mesmos oficiais, tanto na metrópole como nas colónias, a ter vencimentos iguais aos que percebem os oficiais de infantaria do exército metropolitano, o que levou os governos coloniais a incluir nos respectivos orçamentos a verba necessária para tal fim;
+
+Considerando que não é justo qne os aludidos oficiais passem a perceber menor vencimento, em virtude de ter sido alterada a sua situação; mas
+
+Considerando que é necessário estimalar a ida e pormanência dos oficiais do exército metropolitano no serviço das colónias, continuando-se a abonar-lhes a percentagem de 20 por cento sôbre o sôldc e patente a que de TOfero o artigo 9.º do decreto de 14 de Novembro de
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, e sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o' seguinte:
+
+Artigo 1.º Os oficiais dos extintos quadros coloniais, em serviço activo nas colónias, naturais do continente da República, e os naturais das colónias quando sirvam em colónia diferente da da sua nataralidade, terão os mesmos vencimentos que os oficiais de infantaria do exército da metrópole servindo em comissão militar nas colónias, com excepção do aumento de 20 por cento sôbre o soldo e patente a que se refere o artigo 9.º do decroto de 14 de Novembro de 1901.
+
+Art. 2.º Os oficiais dos referidos quadros, naturais das colónias, servindo na colônia da sua naturalidade, continuam a perceber os vencimentos que lhe eram abonados à data da promulgação do decreto n.º 12:560, de 27 de Outubro de 1926.
+
+Art. 3.º O disposto nos artigos anteriores é aplicável aos oficiais dos quadros de saúde das colónias que optaram pelos vencimentos militares.
+
+§ único. Aos médicos, mesmo em serviço na colónia da sua naturalidade, será abonada a gratificação diferencial,
+
+Art. 4.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com Ífórça de lei pertencer o cumpram e façam cumprir e guardar tam intoiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr.
+
+Para ser publicado nos «Boletins Oficiais» de todas as eolónias.
+
+Dado nos Paços do Govêrno da República, em 13 de Março de 1929. — António Óscar DE FRAGoso CARMO-NA —José Vicente de Freitas— Mário de' Figutiredo — António de Oliveira Salazar — Júlio Ernesto de Morais Sarmento — Anibal de Mesquita Guimarães — Manuel Carlos Quintão Meireles -— José Bacelar Bebiano — Qua: tuvo Cordeiro Ramos — Pedro de Castro Pinto Bravo.

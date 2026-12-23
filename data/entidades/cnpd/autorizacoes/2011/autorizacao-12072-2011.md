@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:39010
 title: Autorização da CNPD n.º 12072/2011
 short_title: null
-summary: JOSÉ SERAFIM OLIVEIRA ARAÚJO — Videovigilância - Instalações Rua Agostinho Teixeira - Barca Maia
+summary: '[nome] — Videovigilância - Instalações [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ SERAFIM OLIVEIRA ARAÚJO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 8311/08
 AUTORIZAÇÃO N.° 1ZO7 2/2011
 I. O Pedido
-José Serafim Oliveira Araújo veio notificar o tratamento de videovigilância a realizar nas suas instalações na Rua Agostinho Teixeira, 405 na Barca Maia.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações na [morada].
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se colocar 4 câmaras que abrangem as seguintes áreas: balcão de atendimento e armazéns.
 II. Análise
@@ -103,7 +103,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 Face ao exposto, a CNPD considera que se apresenta como excessiva - por violar a «liberdade de movimentos» dos clientes e trabalhadores - a colocação de câmaras no interior e balcão de atendimento. Assim, as câmaras colocadas neste local devem ser direccionadas apenas para a caixa de pagamento ou acesso ao café sem incidir nos trabalhadores e nos clientes que se encontram a tomar as suas refeições. Pretende-se desta forma, proteger os direitos dos titulares dos dados, dissuadindo, no entanto, da prática de actos ilícitos por terceiros estranhos às instalações.
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - José Serafim Oliveira Araújo 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

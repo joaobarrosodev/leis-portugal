@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2550-b-1916-316917
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2550-b-1916-316917
+  content_url: https://files.diariodarepublica.pt/1s/1916/08/15401/766A766A.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:16:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c9083d895d0103283c3bb96877c04502845bbac0ce259c80843e4d36c66f4405
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:16:47Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2550-B
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/08/15401/766A766A.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/08/15401/766A766A.pdf)
+
+Sob proposta do Ministro das Finanças e usando da faculdade que ao Govêrno é concedida em o n.º 5.º do artigo 25.º da terceira das cartas de lei de 9 de Setembro de 1908, e de harmonia com o 8 2.º do artigo 12.º do decreto n.º 2:511, de 15 de Julho de 1916: Hei por bem, tendo ouvido o Conselho de Ministros, decretar que de cada uma das verbas inseritas correspondentemente para ajudas de custo ao ágente financeiro e secretário da, Agência Finaneial no Rio de Janeiro, no artigo 36.º do eapitulo 8.º do orçamento das despesas do Ministério das Finanças, aprovado para o ano econômico de 1916-1917, sejam transferidas as quantias de 1008 para o artigo 31.º do referido capitúlo para refórço das verbas do pessoal do quadro, distribuídas, respectivamente, como complementos dos vencimentos de categoria do agente financeiro e do do secretário da mesma Agência.
+
+O Presidente do Ministério e Ministro das Cólônias e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 3 de Agosto de 1916. — BerxaRDINO MACHADO — António José de Almeida — Brás Mousinho de Albuquer-. que — Luis de Mesquita Carvalho — José Mendes Ribeiro Norton de Matos —Vitor Hugo de Azevedo Coutinho —-Franeisco José Fernandes Costa— Joaquim Pedro Martins — Antônio Maria da Silva.

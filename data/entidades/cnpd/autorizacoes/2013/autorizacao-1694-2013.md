@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51972
 title: Autorização da CNPD n.º 1694/2013
 short_title: null
-summary: Maria do Céu Teixeira Salvador — Investigação no âmbito da saúde mental, através da passagem de questionários de
-  auto-resposta
+summary: '[nome] — Investigação no âmbito da saúde mental, através da passagem de questionários de auto-resposta'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria do Céu Teixeira Salvador'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ Proc. N.9: 1076/2013 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃONO 1694 12013 1. Do Pedido
-Maria do Céu Teixeira Salvador notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Ansiedade Social em adolescentes".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Ansiedade Social em adolescentes".
 O estudo pretende incluir aproximadamente novecentos alunos com idades compreendidas entre os catorze e os dezoito anos, que frequentem as escolas que queiram participar.
 A participação no estudo consistira no preenchimento, em contexto escolar, de questionários em papel pelos alunos sobre ansiedade e fobia social em dois momentos temporais.
 Os diretores de turma, investigadoras no estudo ou psicólogos dos Serviços de
@@ -118,7 +117,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º2 do artigo 7.°, da alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.º da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Maria do Céu Teixeira Salvador
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a "Ansiedade Social em adolescentes".
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (género, mês e ano de nascimento, idade, turma e ano de escolaridade, escola, n.° de reprovações, concelho e distrito de residência), profissão dos pais, acompanhamento psicológico e o seu fundamento, escala de experiência de vergonha, escala de traço meta-humoral para adolescentes, escala de vergonha interna, escala de vergonha externa, escala de impacto das experiências de vergonha, escala de ansiedade, depressão e stress -21, escala de ansiedade social para adolescentes, reação aos testes, escala de satisfação com a vida, escala de auto-compaixão, escala de dificuldade na regulação, escala de ansiedade social para adolescentes e escala multidimensional de ansiedade para crianças.
 Entidades a quem podem ser comunicados: Não há.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15706-1956-306068
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15706-1956-306068
+  content_url: https://files.diariodarepublica.pt/1s/1956/01/02100/01910191.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7b3dd0b0f294dc789041cd3683ad69a9313ffe1d78c7ad629cb2180d0157fc44
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,60 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:37Z'
+  checked_at: '2026-12-23T14:47:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15706
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/01/02100/01910191.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/01/02100/01910191.pdf)
+
+Nos termos do disposto no artigo 1.º e seu § 2.º do Decreto-Lei n.º 31 913, de 12 de Março de 19429, e artigo 170.º do Decreto-Lei n.º 35 108, de 7 de Novembro de 1945: manda o Governo da República Portuguesa, pelos Ministros do Interior e das Finanças, que o quadro do pessoal de direcção e chefia do Instituto de Assistência aos Leprosos e do Hospital-Colónia Rovisco Pais passe a ter a seguinte constituição :
+
+32 Vencimento o segundo o
+
+E Categorias º artigo 12. Ce to 4 ê Decreto-Lei o n.º 26 115
+
+7 FF | > | — Instituto de Assistência aos Leprosos
+
+1 iDirector(a). ....... - 1.500$00 1 |Chefe da secretaria . . . .
+
+11 — Hospital-Colónia Rovisco Pais
+
+1 Director 1.1.1.1 12 120.0... D
+
+1 Administrador. . ........ G
+
+1 | Chefe dos serviços clínicos . ... H
+
+1 | Chefe dos serviços de laboratório H
+
+1 |Chefe da secretaria... .... K
+
+1 | Chefe da contabilidade . . L
+
+1 | Tesoureiro (b). 1.1.0.0... N
+
+(a) E exercido pelo inspector superior de saúde que tiver a seu cargo a profilaxia das doenças infecciosas e sociais, nos tormos do artigo 26.º do Decreto-Lei n.º 36450, de 2 de Agosto de 1947, não sendo & gratificação abrangida pela revisão prevista no Decreto-Lei n.º 39 842, de 7 de Outubro de 1954.
+
+(5) É abonado mensalmente de 2500 para falhas.
+
+Observações
+
+1) Ao pessoal que estiver em contacto diário com os leprosos poderão ser atribuídas gratificações especiais, não excedentes a 25 por cento do vencimento, a fixar pelo Ministro do Interior, tendo em atenção o risco de contágio e a remuneração que aufere.
+
+2) No prazo de vinte dias far-se-á, por despacho do Ministro do Interior, a distribuição do pessoal actualmente ao serviço pelos lugares previstos nesta portaria, na categoria quanto possível correspondente à que lhe competia e à função que já exercia. « 3) O pessoal que em virtude desta distribuição for colocado em cargos de categoria ou remuneração (vencimento ou gratificação) inferiores aos que desempenhava manterá, para todos os efeitos, incluindo os de aposentação, a categoria e a remuneração que tem presentemente.
+
+4) Esta portaria considera-se em vigor a partir do dia 1 de Janeiro de 1956.
+
+Ministério do Interior, 28 de Janeiro de 1956,.— O Ministro do Interior, Joaquim. Trigo de Negreiros.— O Ministro das Finanças, António Manuel Pinto Barbosa.

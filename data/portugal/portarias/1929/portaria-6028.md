@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6028-1929-354497
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6028-1929-354497
+  content_url: https://files.diariodarepublica.pt/1s/1929/03/06400/06870687.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:24:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1f5164c961ab902bbb1f0f4c949c0481d6d1b0d71f5243ed989a421020c2c4d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:24:50Z'
+  checked_at: '2026-12-23T14:49:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6028
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/06400/06870687.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/06400/06870687.pdf)
+
+Tendo-se verificado que, para o manifesto de gado bovino leiteiro da zona abastecedora de Lisboa, determinado pelu artigo 2.º do decreto n.º 16:341, e apesar da larga tiragem de impressos para declarações, que se fez, ôles aiuda faltaram nalgumas freguesias, o que prejudicou o resultado do respectivo arrulamento:
+
+Manda o Govêrno da República Portuguesa, pelos Ministros do Interior e da Agricultura que, por intermédio dos respectivos administradores de concelho, sejam fornecidos mais exemplares de declarações aos regedores das ditas freguesias, para um manifesto suplementar do referido gado bovino leiteiro, a efectuar no prazo de dez dias, a começar em 22 do corrente mês, e-apenas para os cidadãos que, por falta de impressos, deixaram de manifestar no prazo marcado no decreto n.º lo:341.
+
+Neste serviço serão observadas todas as disposições aplicáveis do mesmo decreto.
+
+Paços do Grovêrno da República, 19 de Março de 1929. — O Presidente do Ministério e Ministro do Interior, José Vicente de Freitas— O Ministro da Agricultura, Pedro de Castro Pinto Bravo.

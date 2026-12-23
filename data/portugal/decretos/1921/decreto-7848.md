@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7848-1921-578958
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7848-1921-578958
+  content_url: https://files.diariodarepublica.pt/1s/1921/11/24200/14171417.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:17:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d1bfffdfa69019b0e3795cee3aa054772842798455d48b0bd87d1491297ce508
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:17:37Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7848
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/24200/14171417.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/24200/14171417.pdf)
+
+Considerando que a supressão de armazenagem nas elfândegas insulares às mercadorias nacionais é nacionalizadas de procedência continental ou insular, conforme o artigo n.º 877 do decreto n.º 4:560, traz prejuizos ao Estado e ao comércio local;
+
+faz o tráfego e comércio de cabotagem entre o continente da República e as ilhas adjacentes não indicam a concessão de prazos de gratuitidade de armazenagens:
+
+Hei por bem, ouvido o Ministro das Finanças e conforme o disposto no § único do artigo 2.º do decreto D.º 4:560, de 8 de Julho de 1918, decretar o seguinte:
+
+Artigo 1.º Nas alfândegas das ilhas adjacentes será concedida armazenagem às mercadorias nacionais ou nacionalizadas de procedência continental.ou insular, excluindo-se as mercadorias mencionadas nos n.º 1.º, 4.º e 5.º do artigo n.º 877 do decreto n.º 4:560, de 8 de Julho de 1918.
+
+Art. 2.º As mercadorias armazenadas nas condições do artigo 1.º pagarão a taxa de um milavo por quilograma e por mês, não havendo prazo de gratuitidade.
+
+Art. 3.º O prazo de permanência máxima para mercadorias nestas condições 6 fizado em trinta dias.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 30 de Novembro de 1921. António José DE ALMEIDA— Francisca Xavier Peres Trancoso.
+
+CISIGOSSSOSSSSDSS IDG SSSD SOS

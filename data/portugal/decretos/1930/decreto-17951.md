@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17951-1930-531648
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17951-1930-531648
+  content_url: https://files.diariodarepublica.pt/1s/1930/02/03400/02740275.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:20:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 55913c7738fa92f417f7cef023ee5f2ff8980a3ff26dc08a7cd763dddce6b03a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -87,18 +90,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:20:34Z'
+  checked_at: '2026-12-23T14:46:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17951
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/02/03400/02740275.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/02/03400/02740275.pdf)
+
+Tendo-se reconhecido que em determinadas cirenns tâncias, e no maior interêsse do Estado, convirá suspender as execuções instuuradas nos juízos das exocuções fiscais por dívidas à Caixa Geral de Depósitos, Crédito e Previdência, ou admitir que por elas se façam pagamentos parciais, em execução doe acordos ou contratos ulteriores;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, do 26 de Novembro do 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Mi. nistros de todas as Repartições:
+
+Hci por bem decrotar, para valer como lei, o soguinte:
+
+Artigo 1.º A administração da Caixa Geral do Depósitos, Crédito o Previdência, quundo o dovedor protenda regularizar à sua situação para com a Caixa, poderá solicitar do juízo das execuções fiscais respectivo a suspensão dos termvus da execução. :
+
+S§ único. A administração da Caixa fará acompanhar o pedido de suspensão de uma nota da importância e respectivos juros que o devedor terá de satisfuzor para à regularização do seu débito.
+
+Art. 2.º Recebido o ofício solicitando a suspensão da execução, será lavrado, precedendo despacho do juiz, o competente têrmo.
+
+Art. 3.º Antes de assinado o têrmo referido no artigo anterior irá o processo à conta, a fim de ser liquidada a importância que o dovedor terá de pagar, conforme a nota reforida no & único do artigo 1.º, e bem assim os solos e custas correspondentes àquela importância. Apurado o débito, nos termos deste artigo, efectuar-se há o respectivo pagamento no prazo de cinco dias, sob pena de n execução prosseguir pela totalidade da quantia exoquenda.
+
+Art. 4.º Quando para n execução tenha sido oxpedida carta precatória, o haja sido solicitada n suspensão nos termos dos artigos anteriores, o juízo deprecanto roquisitará a devolução, no estado em que à reforida carta precatória se encontrar.
+
+Art, 5.º Às exccuções assim suspensos prossoguirão os seus termos logo qua a administrução dn Caixa Goral de Depósitos, Crédito a Previdência o solicito, enviando para isso no juízo fiscal a nota da importância por que deve continuar à execução.
+
+Art. 6.º Este decreto entra: imediatamente em vigor. Dotermina-so portanto à todas nº autoridades n quem o conhecimento à execução do presente decreto: com fórça dae lei pertencer o cumpram o façam cumprir o guardar tam inteiramente como nôle ae contém.
+
+Os Ministros de todas às Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da NENE NOS OS e A República, em 41 de Fovereiro de 1930.— AxtóxiOo Ós-CAR DE Fracoso CarMONA— Domingos Augusto Alves da Costa Oliveirvra— António Lopes Mateus — Luís Maria Lopes da lonseca— António de Oliveiva Salazar — João Namorado de Aguiar — Luís António de Magalhães Correia — Fernando Augusto Branco— João Antunes Guimardes — Gustavo Cordeiro Ramos — Ilenrique Linhares de Lima.

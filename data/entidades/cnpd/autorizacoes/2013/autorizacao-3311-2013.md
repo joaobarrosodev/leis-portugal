@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:53637
 title: Autorização da CNPD n.º 3311/2013
 short_title: null
-summary: José António Pereira da Silva — Estudo observacional , sobre Osteoporose e Saúde Músculo-Esquelética na população
-  de Santo António dos Olivais (Estudo SAOL)…
+summary: '[nome] — Estudo observacional , sobre Osteoporose e Saúde Músculo-Esquelética na população de Santo António dos
+  Olivais (Estudo SAOL)…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José António Pereira da Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,8 +81,8 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 3311 12013
 I. Do Pedido
-José António Pereira da Silva notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre Osteoporose e Saúde
-Músculo-Esquelética na população de Santo António dos Olivais (Estudo SAOL).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre Osteoporose e Saúde
+Músculo-Esquelética na população de Santo [nome] dos Olivais (Estudo SAOL).
 Seriam incluídos no estudo indivíduos com a patologia que, há cerca de 10 anos, participaram na primeira fase do mesmo. Pretendia-se ainda o alargamento da amostra através do recrutamento de indivíduos residentes na Freguesia de Santo
 António dos Olivais, aleatoriamente pelo n.º de eleitor.
 Pretendia ainda o responsável pelo tratamento recolher informações, junto dos familiares dos participantes na fase anterior do estudo que tenham entretanto falecido.
@@ -149,7 +149,7 @@ Comissão.
 Da Conclusão
 Assim, nos termos conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, pretende-se autorizar o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: José António Pereira da Silva
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre Osteoporose e Saúde Músculo-Esquelética na população de Santo António dos Olivais (Estudo SAOL).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

@@ -123,7 +123,7 @@ Presidência do Conselho de Ministros, 6 de julho de 2017. - Pelo Primeiro-Minis
 
 ## ANEXO — Notas curriculares
 
-Victor Emanuel Marnoto Herdeiro, nascido a 18-08-1969, licenciado em Direito pela Faculdade de Direito da Universidade de Coimbra, pós-graduado em Direito da Medicina ministrado na Faculdade de Direito da Universidade de Coimbra e com especialização em Administração Hospitalar pela Escola de Saúde Pública da Universidade Nova de Lisboa.
+Victor Emanuel Marnoto Herdeiro, nascido a [data], licenciado em Direito pela Faculdade de Direito da Universidade de Coimbra, pós-graduado em Direito da Medicina ministrado na Faculdade de Direito da Universidade de Coimbra e com especialização em Administração Hospitalar pela Escola de Saúde Pública da Universidade Nova de Lisboa.
 
 Frequentou várias formações complementares, das quais se destacam: Programa Manage - Modelos Aplicados de Economia, Epidemiologia, Gestão e Direito em Saúde (Escola Nacional de Saúde Pública, Universidade Nova de Lisboa); Programa de Alta Direção de Instituições de Saúde (AESE - Escola de Direção e Negócios); Balanced Scorecard (Porto Business School da Universidade do Porto); Finanças, Contabilidade e Controlo de Gestão (AESE - Escola de Direção e Negócios); Programa Avançado de Logística Hospitalar (INdeg Business School. ISCTE-Escola de Gestão. Lisboa); Negociação Integral - Projeto de Negociação de Harvard; entre outras na área de negociação, decisão, liderança e logística.
 
@@ -171,7 +171,7 @@ Organizou ou coorganizou 8 congressos internacionais e venceu 4 prémios de mér
 
 As áreas de maior dedicação são a cirurgia hepatobiliar e pancreática (com estágios de transplantação de fígado em Rennes, França) e a cirurgia endócrina.
 
-Maria Beatriz Silva Duarte Vieira Borges, de nacionalidade Portuguesa, nascida a 8 de fevereiro de 1981.
+Maria Beatriz Silva Duarte Vieira Borges, de nacionalidade Portuguesa, nascida a [data].
 
 Habilitações Literárias: Licenciatura em Gestão de Empresas pela Faculdade de Economia e Gestão, da Universidade Católica Portuguesa, com média final de 17 valores (2004).
 
@@ -195,7 +195,7 @@ Outras Atividades: Uma das 5 finalistas da 1.ª Edição do Prémio Primus Inter
 
 Palestrante em diversas conferências com os temas de Balanced Scorecard, Codificação Clínica, Revenue Assurance, entre outros.
 
-Teresa Cristina Vaz Fernandes, de nacionalidade Portuguesa, nascida a 6 de abril de 1972.
+Teresa Cristina Vaz Fernandes, de nacionalidade Portuguesa, nascida a [data].
 
 Habilitações Literárias: pós-graduação em Gestão e Administração Hospitalar, pela Universidade Portucalense Infante D. Henrique (2003).
 
@@ -223,7 +223,7 @@ Assessora do Diretor de Produção na Cockburn Smithes, entre julho e dezembro d
 
 Outras Atividades: palestrante em diversas conferências na área da Saúde, participação em projetos na área das TIC a convite da Escola Superior de Biotecnologia do Porto, participação no livro Política da Saúde, membro do CCA, Auditora Interna da Qualidade, participação no projeto Boas Práticas da Governação e na definição de Centros de Custo dos ACES.
 
-Carlos Manuel Amorim da Mouta, natural de Matosinhos, nascido a 28 de setembro de 1982.
+Carlos Manuel Amorim da Mouta, natural de Matosinhos, nascido a [data].
 
 Formação Académica
 
@@ -261,7 +261,7 @@ Colaborou em diversos projetos nacionais no setor do turismo de saúde;
 
 Secretário da Mesa da Assembleia Geral da Associação de Turismo do Porto.
 
-Maria Margarida Leitão Filipe, nascida a 01/11/61 no Sabugal.
+Maria Margarida Leitão Filipe, nascida a [data] no Sabugal.
 
 Formação Académica:
 

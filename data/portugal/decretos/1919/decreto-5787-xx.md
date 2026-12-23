@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-xx-1919-274623
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5787-xx-1919-274623
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09821/1346HHH1346HHH.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:38:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 125e4a7d3ef3332c23426a715a698f2f260789d248fc072c5ebeec497045a57d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:38:54Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5787-XX
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09821/1346HHH1346HHH.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09821/1346HHH1346HHH.pdf)
+
+Atendendo a que se torna urgente prover do escolas de ensino industrial e comercial as localidades que têm instado por justos motivos a posse de escolas desta natureza;
+
+Tendo em vista o disposto nos artigos 13.º e 178.º do decreto com fôrça de lei n.º 5:029, de 1 de Dezembro ndo :
+
+O Govêrno da República Portuguesa decreta, para va-. ler como lei, o seguinte:
+
+Artigo 1.º É criada uma aula comercial nas Caldas da Rainha. -
+
+Art. 2.º É criada uma escola de rendeiras em Vila do Conde com o seguinte quadro do pessoal:
+
+1 Professor de desenho.
+
+1 Mestra.
+
+Art. 8.º É eriada uma escola de carpintaria e serralharia em Mirandela com o seguinte quadro do pessoal:
+
+1 Profossor de desenho.
+
+2 Mestres.
+
+Art. 4.º Fica autorizado o Govêrno a abrir os créditos necessários para ocorrer às despesas resultantes da eriação das escolas a que se referem os artigos 1.º, 2.º e 3.º, nos termos do artigo 296.º do decreto com força do lei, n.º 5:029, de 1 de Dezembro findo. |.
+
+Art. 5.º Fica revogada toda a legislação em contário. Determina-se portanto a todas as antoridades, a quem o conhecimento 'e a execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramento como nelo sc contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do CGovêrno da República, 10 de Maio do 1919. — João po Canto E CastRO SILVA ANTUNES — Domingos Leite Pereira — António Joaquim Granjo — Amilcar da Silva Ramada Curto — Antônio Maria Baptista — Vitor José de Deus de Macedo Pinto — Xavier da Silva Júnior — Júlio do Patrocínio Martins — .João Lopes Soares — Leonardo .José Coimbra — Jorge de Vasconcelos Nunes — Luis de Brito Guimarães. )

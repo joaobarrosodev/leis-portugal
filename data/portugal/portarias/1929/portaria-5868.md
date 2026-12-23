@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5868-1929-356705
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5868-1929-356705
+  content_url: https://files.diariodarepublica.pt/1s/1929/01/01800/01440144.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:27:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7f55541cffd2dc0f514bc827af5dcaa89fc7a2fb1a0542082fa472932376c4f9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:27:25Z'
+  checked_at: '2026-12-23T14:49:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5868
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/01800/01440144.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/01800/01440144.pdf)
+
+Tendo-se levantado dúvidas sóbre se nas disposições . do artigo 5.º do decreto n.º 16:304, de 28 de Dezembro de 1928, que aprovou a nova tabela geral do imposto do sêlo, está incluído o selo devido pelas fólhas dos processos forenses judiciais, e ainda sôbre se o sêlo de recibos devido pelos juízes o demais funcionários é pago por estos ou pelas partes em virtude das disposições constantes do artigo 141.º da mesma tabela, que manda pagar o sêlo pela pessoa que tiver do satisfazer o preço da transacção ou de serviço prestado: manda o Govêrno da República Portuguesa, pelos Ministros da Justiça é das Finanças, esclarecer quanto à primeira dúvida que realmente so compreendo nas disposições do artigo 5.º do decreto n.º 16:304 o papel das fôlhas dos processos forenses judiciais, o quanto à segunda que o sêlo dos recibos dos emolumentos dos juízes o demais funcionários judiciais é pago por estes, visto não se tratar de prestatação de serviço da qualidade daqueles a que o mesmo , artigo 141.º se refere.
+
+Paços do Govêrno da República, 18 de Janeiro de 1929. — O Ministro da Justiça e dos Cultos, Mário de Figueiredo. — O Ministro das Finanças, Antônio de Oliveira Salazar,

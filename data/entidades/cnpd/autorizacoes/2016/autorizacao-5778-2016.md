@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:91830
 title: Autorização da CNPD n.º 5778/2016
 short_title: null
-summary: António Manuel Silva Duarte de Araújo — Estudos clínicos observacionais (não intervent)
+summary: '[nome] — Estudos clínicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António Manuel Silva Duarte de Araújo'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 57 78 12016
 I. Pedido
-António Manuel Silva Duarte de Araújo notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo de fatores condicionantes de sucesso terapêutico na doença pulmonar obstrutiva crónica.
 Trata-se de um estudo observacional prospetivo que tem como objetivo a «identificação de fatores que pela sua correção se possam traduzir em melhoria dos cuidados de saúde prestados aos doentes com DPOC que frequentam a consulta de pneumologia do hospital da Senhora da Oliveira, Guimarães (HG)».
 A população alvo do estudo serão pessoas, maiores de 40 anos, com diagnóstico de
@@ -108,7 +108,7 @@ Os titulares dos dados, previamente ao consentimento (que deve ser informado, li
 III. Decisão
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28.°, n.º1, alínea a), e 30.° da LPDP, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: António Manuel Silva Duarte de Araújo;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo de fatores condicionantes de sucesso terapêutico na doença pulmonar obstrutiva crónica;
 Categoria de Dados pessoais tratados: n.º do participante no estudo, sexo, idade, sintomas e doenças respiratórias, medicamentos usados e adesão à medicação;
 Entidades a quem podem ser comunicados: Não há;

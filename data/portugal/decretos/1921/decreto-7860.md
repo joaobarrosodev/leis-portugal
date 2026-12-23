@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7860-1921-579148
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7860-1921-579148
+  content_url: https://files.diariodarepublica.pt/1s/1921/12/24300/14361436.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:17:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a217fc1fc0e8abdfb83a97b44ef6d5b02fd101c58a4f4774294ba49595eb0684
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:17:57Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7860
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/24300/14361436.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/12/24300/14361436.pdf)
+
+Tendo em vista os altos interôsses do ensino;
+
+Considerando que é necessária a fiscalização do ensino primário superior sob o ponto de vista pedagógico administrativo e disciplinar;
+
+Ouvido o Conselho de Ministros:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É criada a Inspecção do Ensino Primário * Superior, tendo por especial objeetivo efectivar a acção disciplinar e pedagógica e promover o desenvolvimento e aperfeiçoamento do mesmo ensino.
+
+Art. 2.º As funções de inspecção são exercidas por dois inspectores nomeados pelo Govêrno de entre os professores do ensino primário superior.
+
+Art. 3.º Os inspectores são directamento subordinados à Direcção Geral do Ensino Primário e Normal e têm para todos os efeitos a categoria e os direitos dos chefes de Repartição do Ministério da Instrução Pública.
+
+Art. 4.º O Govêrno publicará em diploma especial o regulamento dos serviços de inspecção do ensino primário superior. '
+
+Art. 5.º Êiste decreto entra imediatamente em vigor e revoga a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da Repúbiica, 2 do Dezembro de 1921. AntTÓxIO José DE ÀL-MEIDA — Carlos Henrique da Silva Maia Pinto -— Vasco Guedes de Vasconcelos — Francisco Xavier Peres Trancoso— João E. Pinto de Magalhães — João Manuel de Carvalho — Alberto da Veiga Simões — Vasco Borges — Tomás Fernandes — Francisco Alberio da Oosta Cabral — " Antão Fernandes de Carvalho.

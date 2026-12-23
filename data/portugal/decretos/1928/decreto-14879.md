@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14879-1928-651565
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14879-1928-651565
+  content_url: https://files.diariodarepublica.pt/1s/1928/01/01000/01000100.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:51:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3b435bda46b78352671407711f04d05856cca90d3cf7f02b08f3305509181f84
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:51:00Z'
+  checked_at: '2026-12-23T14:47:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14879
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/01000/01000100.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/01000/01000100.pdf)
+
+Considerando a urgente necessidade de contratar veterinários para o serviço das unidades e estabelecimen-
+
+“| SÉRIB — NOMERO 10 tos militares, na falta, ausência ou impedimento dos respectivos oficiais veterinários, em vista da manifesta insuficiôncia do quadro permanente;
+
+Considerando que é necessário fixar a remuneração dêsse serviço, dentro de limites que evitem a falta de concorrentes, como sacede actualmente, visto o honorário a que se refere o decreto n.º 9:096, de 1 de Setembro de 1923, não estar em harmonia com as condições de vida do tempo presente;
+
+E atendendo a que por motivo da exigiidade de remuneração arbitrada aos veterinários civis contratados não tem sido possível realizar os precisos contratos:
+
+Hei por bem, sob proposta do Ministro da Guerra, usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, decretar o seguinte:
+
+Artigo 1.º Os veterinários civis que forem contratados para prestar serviço em qualquer unidade ou estabeleeimento militar serão remunerados com a quantia de 208 por cada dia de serviço, paga para 8sse fim inserita anualmente no orçamento do Ministério da Guerra.
+
+§ único. O Ministério da Guerra reserva-se o direito de rescindir estes contratos quando o julgue necessário ou conveniente para O serviço.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros das Finanças e da Guerra assim O tenham entendido e façam executar. Paços do Goyêrno da. República, 13 de Janeiro de 1928, — ANTÓNIO ÓSCAR DE | Fragoso Carmona — João José Sinel de Cordes — Abílio Augusto Valdês de Passos e Sousa.

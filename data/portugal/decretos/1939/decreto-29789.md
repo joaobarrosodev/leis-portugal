@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29789-1939-202391
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29789-1939-202391
+  content_url: https://files.diariodarepublica.pt/1s/1939/07/17500/07940795.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:48:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e395ca3e899daa7197f8f736ff5a50de3e645790cbd44092b83a7db9dfea880a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:48:39Z'
+  checked_at: '2026-12-23T14:48:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29789
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/07/17500/07940795.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/07/17500/07940795.pdf)
+
+Considerando que a Sociedade Nacional de Indústria Mineira, Limitada, concessionária da mina de chumbo denominada Delegada, situada na freguesia de S. Lourençgo de Riba Pinhão, concelho de Sabrosa, distrito de Vila Real, requereu que a referida mina fôsse também considerada de volfrâmio ;
+
+Visto o disposto no artigo 43.º do decreto-lei n.º 18:718, - de 1 de Agosto de 1930;
+
+Visto o parecer do Conselho Superior de Minas e Serviços Geológicos n.º 876, de 3 de Julho de 1939;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, o seguinte:
+
+Artigo 1.º A mina: de chumbo denominada Delegada, situada na freguesia de S. Lourenço de Riba Pinhão, concelho de Sabrosa, distrito de Vila Real, é considerada de chumbo e volfrâmio.
+
+Art. 2.º Fica por esta forma alterada a classificação constante do alvará publicado no Diário do Govêrno, 2.º série, de 20 de Janeiro de 1939.
+
+Publique-se e cumnpra-se como nêle se contém.
+
+Paços do Govêrno da República, 28 de Julho de 1939. — Axtóxio DE OLiveIBA SALAZAR — João Pinto da Costa Leite.

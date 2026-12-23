@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16743-1929-355549
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16743-1929-355549
+  content_url: https://files.diariodarepublica.pt/1s/1929/04/08600/09720972.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:09:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d85b694b0c49594b77c984501e5af6c066d95127e48a4c7003e13c66a9416515
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:09:42Z'
+  checked_at: '2026-12-23T14:48:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16743
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/04/08600/09720972.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/04/08600/09720972.pdf)
+
+Ouvido o Conselho do Serviço Técnico Aduaneiro, constituido em comissão revisora de pautas;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:321, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º São criados na pauta de importação os seguintes artigos:
+
+Artigo 690: À — Aluminio e suas ligas, em tubos:
+
+Pauta minima Quilograma $01 Pauta máxima +. cc... Quilograma 802 Artigo 736-A — Obras não especificadas de cartão, papel, papelão, gelatina, celulóide e produtos semelhantes, com dizeres, não incluindo as taras de uso habitual:
+
+Pauta mínima +... ... ... Quilograma 880 Pauta máxima +... .. co. Quilograma 1860 Art. 2.º Passa a ser assim redigido o artigo 582-A da pauta de importação:
+
+Artigo 582-A — Pnlverizadores para usos agricolas, pesando até 10 quilogramas cada um.
+
+Art. 3.º Ao artigo 520 da panta de importação são acrescentadas as seguintes palavras: «e pulverizadores para usos agrícolas, pesando mais de 10 quilogramas cada um».
+
+Art. 4.º Passam a ser os seguintes os dizeres e taxas do artigo 727 da pauta de importação :
+
+Artigo 727 — Impressos avulsos em cartão, papel, papelão, gelatina, celulóide e produtos semelhantes :
+
+Pauta minima +... cc. Quilograma 880 Pauta máxima . . cc... Quilograma 1360 Art. 5.º É criada a seguinte nota aos artigos 727 e 726-A da pauta de importação:
+
+Nota — Não se compreendem neste artigo os artefactos com uma +imples indicação de origem ou com breves dizeres que não constituam reclame ou anúncio.
+
+Art. 6.º Fica revogada a legislação em contrário. Determina-se portanto-a todas as autoridudes a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govérno da República, em 17 de Abril de 1929. — AnTÓNIO Oscar pe Fragoso Carmoxa — José Vicente de Freitas — dário de Figueiredo — António de Oliveira Salazar — Júlio Ernesto de Morais Surmento — Anibal de Mesquita Guimarães — Manuel Carlos Quintão Meireles — José Bacelar Bebiano — Gustavo Cordeiro Ramos — Pedro de Castro Pinto Bravo.
+
+DE CDMA SOGO
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

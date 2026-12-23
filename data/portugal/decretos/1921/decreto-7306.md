@@ -30,6 +30,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7306-1921-362920
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7306-1921-362920
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/02900/00970097.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:25:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6a33386a9a101cd818aab1e190ab8a7f173241c7b05a396d5c8c3c7376430223
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:25:32Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7306
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/02900/00970097.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/02900/00970097.pdf)
+
+Considerando que os actuais professores-de ensino primário geral não possuem, na sua grande maioria, 05: CO» nhecimentos de sciências fisico-naturais, nem das suas: mais importantes aplicações, necessárias para poderem ministrar aos seus alunos as noções práticas indispensáveis aos nsos cotidiaios da vida social;
+
+Considerando que não é possível chamar todos êsses professores à frequência de novos cursos, tanto pela desorganização que isso traria àquele grau dé ênsino, como pela elevada. despesa quo representariam os subsídios de transporte e deslotação de residência dalguns milhares de professores ;
+
+- Considerando que êsses incoriveniontes podem, porém, remover-se so em vez dos próprios professores forem chamados a fregiientar um curso especial de aperfeiçoamento os inspectores escolares, que depois aproveitarão às visitas de inspéeção para fornecer aos professores do seu círculo os conhecimentos adquiridos naquele curso; : Usando: da faculdade que me confere o n.º 3:º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919, que alterou a Constituição Políttca da República Portuguesa :
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte: |
+
+Artigo 1.º Nas Faculdades de Sciências das três Uni versidados da República: é criado um. cúrso de aperfeicoamento destinado aos inspectores escoláres; o qual será constituído por aulas práticas de física, química, botânica, zoologia, geologia e mineralogia, ministradas nos respectivos gabinetes, laboratórios e museus.
+
+§ único. Os inspectores escolares frequentarão também, nas Faculdades do Farmácia, as aulas práticas de bromatologia, a fim de adquirirem as noções necessárias para a análise sumária da água, leite, vinho, vinagre, manteiga e azeite.
+
+Art. 2.º As Faculdades de Sciências organizarão os programas dêste curso, submetendo-os à aprovação do Govêrno.
+
+Art. 3.º O curso terá a duração de quatro meses, de 1 de Março a 30 de Junho. No final do curso, a todos os inspectores que o tenham freqientado com regularidade, será passado um certificado de seu aproveitamento.
+
+Art. 4.º As propinas a satisfazer pelos inspectores escolares são as propinas correspondentes às aulas práticas que frequentarem.
+
+Art. 5.º Também podem matricular-se neste curso os professores de ensino primário geral das escolas situadas nas sédes das três Universidades. Poderá também ser-lhes passado o certificado a que se refere o artigo 3.º
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido. o faça executar. Paços do Govêrno da República, 11 de Fevereiro de 1921. — ANTÓNIO JOSÉ DE ÁLMEIDA — Augusto Pereira Nobre.

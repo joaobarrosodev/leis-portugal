@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10623-1925-437387
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10623-1925-437387
+  content_url: https://files.diariodarepublica.pt/1s/1925/03/05800/02990300.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:40:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 27ed23965122ff445ea8169b3c3cb6000e3aed7a3b912726f718cf38fb998efe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:40:22Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10623
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/05800/02990300.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/05800/02990300.pdf)
+
+Sob proposta do Ministro das Colónias, com fundamento na alinea a) do artigo 2.º da lei n.º 1:663, de 30 de Agosto de 1924: hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte: , aberto no Ministério das Finanças, a favor do das Colónias, um crédito especial da quantia de 11.036$70, a fim de esta importância reforçar a verba de 24.000$, inscrita no capítulo 4.º, artigo 53.º, do orçamento do segundo dos referidos Ministérios relativo .ao ano econó-“mico de 1928-1924, sob a rubrica de «Despesas eventuais — Despesas com o automóvel do serviço do Ministérior. , '
+
+Éste crédito foi registado na Direcção Geral de Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado é visado pelo Conselho Superior de Finanças, nas da alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de '8 de Maio de 1919. | .
+
+4
+
+O Presidente do Ministério, Ministro do Interior e interino da Marinha e os Ministros. das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 14 de Fevereiro de 1925.— Ma-NUEL TEIXEIRA Gomes —.José Domingues dos Santos — Pedro Augusto Pereira de “Castro -— Manuel Gregório Pestana Júnior — Helder Armando dos Santos Ribeiro — Jodo de Barros — Plínio Octávio de Sant' Ana e Silva — Cúrlos Eugénio de Vasconcelos — António Joaquim de Sousa Júnior — João de Deus Ramos — Ezequiel de Campos.

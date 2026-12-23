@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6136-1919-359161
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6136-1919-359161
+  content_url: https://files.diariodarepublica.pt/1s/1919/09/19800/20652065.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:17:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cd05128344657f80e6415b58214861fd2bca425fa79e1bafebf717fb5ba4c8cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:17:13Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6136
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/09/19800/20652065.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/09/19800/20652065.pdf)
+
+Sob proposta do Ministro dos Negócios Estrangeiroscom fundamento no artigo 11.º e seus parágrafos do de, creto com fórça de lei n.º 5:519, de 8 de Maio de 1919, nário de 70.000$ aberto por decreto n.º 5:182, de 13 de Fevereiro do mesmo ano, a favor do Ministério dos Negócios Estrangeiros, para ocorrer a «Despesas ocasionadas pela insurreição monárquica de 1919» e mandado adicionar ao orçamento do ano econômico de 1918-1919, seja transferido para o do ano económico de 1919-1920, inscrevendo-se sob a mesma rubrica no desenvolvimento da respectiva despesa extraordinária com classificação: capítulo 10.º, artigo 34.º '
+
+O presente decreto será publicado no Diário do G'ovêrno depois de registado na Direcção Geral da Contabilidade Pública.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 29 de Setembro de 1919. — João po CAnTO E Castro Siva ANTUNES — 4lfredo Ernesto de Sá Cardoso — Artur Alberto Camacho Lopes Cardoso —- Francisco da Cunha Rêgo Chaves — Helder Armando dos Santos Ribeiro — Silvério Ribeiro da Rocha e Cunha — João Curlos de Melo Barreto — Ernesto Júlio Navarro — Alfredo Rodrigues Gaspar — Joaquim José de Oliveira — José Domingues dos Santos — César Justino de Lima Al-

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1819-1919-363477
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1819-1919-363477
+  content_url: https://files.diariodarepublica.pt/1s/1919/06/10600/14311431.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:38:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a7e846d1ddb2e9224dee86f3e835c4ef24e236ed40b8634f327c5574a8c35714
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:38:03Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1819
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/10600/14311431.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/06/10600/14311431.pdf)
+
+Tendo a Companhia de Ressegaros O Resseguro, com sede em Lisboa, requerido autorização para explorar os ramos de seguros: fôgo, furto ou roubo, agrícola e cristais, incluindo os riscos de greves, tumultos e guerra: manda o Govêrno da República Portuguesa, de harmonia com o parecer favorável do Conselho de Seguros, autorizar a Companhia de Resseguros O Resseguro, com sede em Lisboa, a explorar os ramos de seguro: fógo, “furto ou roubo, agricola e cristais, incluindo os riscos de greves, tumultos e guerra, em conformidade com os documentos que apresentou e ficam arquivados na Direcção dos Serviços de Seguros Industriais. ,
+
+Paços do Govêrno da República, 2 de Junho de 1919. — O Ministro, interino, do Trabalho, Jorge de Vasconcelos

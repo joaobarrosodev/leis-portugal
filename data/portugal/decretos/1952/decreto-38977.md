@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38977-1952-670346
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38977-1952-670346
+  content_url: https://files.diariodarepublica.pt/1s/1952/11/24800/11141114.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:12:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 328a42aac117545b77333f0e9446bcdc1415e617da61784def4e7cfa0c189fce
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:12:00Z'
+  checked_at: '2026-12-23T14:49:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38977
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/11/24800/11141114.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/11/24800/11141114.pdf)
+
+Tornando-se necessário facilitar a importação e a saida dos veiculos automóveis que transportem os viajantes que entrem no Estado da India durante o período das festas do IV Centenário de 8. Francisco Xavier, a realizar no corrente ano na cidade de Goa;
+
+Convindo regular a importação para consumo dos objectos e mostruários que hajam figurado nas exposições a realizar na mesma cidade, quando sejam oferecidos a quaisquer entidades, tanto oficiais como particulares ;
+
+Tendo em vista o § 1.º do artigo 150.º da Constituição, por motivo de urgência;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º do mesmo diploma, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º Ficam isentas do pagamento de quaisquer imposições aduaneiras a importação temporária e areexportação dos veículos automóveis procedentes de qualquer país estrangeiro ou de território nacional, não registados no Estado da Índia, que entrem no seu território durante o período das festas comemorativas do IV Centenário de 8. Francisco Xavier.
+
+8 1.º A permanência dos referidos veículos no território aduaneiro do Estado da Índia não deverá exceder noventa dias e utilizar-se-á na entrada e. saída dos mesmos, quando os seus detentores não estejam munidos de cadernetas de passagem nas alfândegas, a licença do modelo prescrito no artigo 4.º do Decreto n.º 35 636, de 11 de Maio de 1946.
+
+§ 2.º Fica dispensada a prestação da caução exigida nos artigos .10.º e 14.º do Decreto n.º 32 113; de 1 de Julho de 1942, para a importação temporária dos veiculos de que trata o corpo deste artigo durante o período mencionado no parágrafo anterior.
+
+, Art. 2.º Poderá o governador-geral do Estado da Índia autorizar a isenção de direitos e de outras imposições aduaneiras, com excepção do imposto do selo do despacho, para os objectos e mostruários que, tendo figurado nas exposições a realizar no corrente ano na cidade de Goa por ocasião das festas comemorativas do IV Centenário de 8. Francisco Xavier, sejam oferecidos a quaisquer entidades, desde que se não destinem à especulação comercial.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 5 de Novembro de 1952. — Fraxcisco Hreixo Craveiro Lopes — António de Oliveira Salazar — Manuel Maria Sarmento Rodrigues.
+
+Para ser publicado no Boletim Oficial do Estado da Índia. — Xl. M. Sarmento Rodrigues.

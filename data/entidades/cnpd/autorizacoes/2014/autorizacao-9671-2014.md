@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:70021
 title: Autorização da CNPD n.º 9671/2014
 short_title: null
-summary: Rita Alexandra Lopes Rosa — Trabalho de investigação para obtenção do grau de Doutor no âmbito do Doutoramento em
-  Educação.
+summary: '[nome] — Trabalho de investigação para obtenção do grau de Doutor no âmbito do Doutoramento em Educação.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rita Alexandra Lopes Rosa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ Proc. N.9: 2655/2014 1 f
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON.º 967| 12014 1. Pedido
-Rita Alexandra Lopes Rosa, no âmbito do seu doutoramento em Educação, notificou à
+[nome], no âmbito do seu doutoramento em Educação, notificou à
 Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo relativo à educação sexual em meio escolar na adolescência.
 Através deste estudo pretende-se definir quais são as necessidades, opiniões e expetativas dos adolescentes no que respeita à educação sexual no seu meio, atendendo às variáveis do género e da classe social.
 Os alunos do 9.º° ano são convidados a preencher um formulário e a participar numa entrevista em grupo constituído por 10 a 12 elementos com a duração de 60 a 90 minutos.
@@ -118,7 +117,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Rita Alexandra Lopes Rosa;
+Responsável pelo tratamento: [nome];
 Finalidade: trabalho de investigação para obtenção do grau de Doutor no âmbito do
 Doutoramento em Educação;
 Categoria de dados pessoais tratados: voz (conteúdo das entrevistas) e questionários preenchidos sobre tipo de casa onde habitam, rendimentos dos familiares, profissão e habilitações académicas dos familiares com quem os jovens vivem.

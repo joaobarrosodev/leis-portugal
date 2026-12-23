@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15054-1954-678611
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15054-1954-678611
+  content_url: https://files.diariodarepublica.pt/1s/1954/09/21600/11151116.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:26:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 96da40fed1b8fd603b17d93598eb5664c4256c2fc603866b620501fdb70df323
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,30 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:26:43Z'
+  checked_at: '2026-12-23T14:49:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15054
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/09/21600/11151116.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/09/21600/11151116.pdf)
+
+Tornando-se conveniente oficializar a existência das cantinas instaladas a bordo dos navios e em outras unidades e serviços da Armada e estabelecer preceitos uniformes reguladores da sua criação, funcionaménto e extinção: manda o Governo da República Portuguesa, pelo Ministro da Marinha, o seguinte:
+
+1.º Nos navios e outras unidades e serviços da Armada podem funcionar cantinas, quando devidamente autorizadas, destinadas a facilitar ao pessoal militar e civil do Ministério da Marinha e respectivos agregados familiares a aquisição de artigos de reconhecida utilidade e consumo imediato, tabacos e refrigerantes. | 2º A partir da data da promulgação desta portaria não se poderão instalar cantinas sem prévia autorização do Ministro da Marinha, obtida por intermédio da Inspeeção da Marinha.
+
+3.º Quando se verifique a extinção duma cantina, cobradas as dívidas activas e satisfeito o passivo, será o remanescente entregue na Acção Social da Armada, constituindo receita dessa instituição.
+
+4.º O funcionamento de todas as cantinas será regulamentado em despacho ministerial.
+
+Ministério da Marinha, 28 de Setembro de 1954. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

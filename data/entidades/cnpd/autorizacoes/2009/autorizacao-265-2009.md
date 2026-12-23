@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:13986
 title: Autorização da CNPD n.º 265/2009
 short_title: null
-summary: ALEXANDRA GISBERT SEQUEIRA — Videovigilância - Discoteca
+summary: '[nome] — Videovigilância - Discoteca'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ALEXANDRA GISBERT SEQUEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

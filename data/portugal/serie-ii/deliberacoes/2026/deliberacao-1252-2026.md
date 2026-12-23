@@ -125,7 +125,7 @@ Nota curricular
 
 Nome: Cristina Faria dos Santos
 
-Data de nascimento: 26 de abril de 1973
+Data de nascimento: [data]
 
 2 - Habilitações Académicas e Formação Complementar
 

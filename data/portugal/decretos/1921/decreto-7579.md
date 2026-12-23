@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7579-1921-512599
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7579-1921-512599
+  content_url: https://files.diariodarepublica.pt/1s/1921/07/13400/09210922.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:55:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 18e5fee3c6e503c12db68ca7511d7d6e7759759517029fdfba28130372edfa51
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:55:40Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7579
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/13400/09210922.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/13400/09210922.pdf)
+
+Reconhecendo-se a necessidade de regular as substituições dos comandos das tropas aeronáuticas, em harmonia com as exigências de ordem tática c técnica das uuidades, formações e estabelecimentos das mesmas tropas : hei por bem, sob proposta do Ministro da Guerra, mandar pôr em execução as seguintes alterações uu parte Il do regulamento geral do serviço do exército (decreto de 6 de Junho de 1914).
+
+O Ministro da Guerra o faça publicar. Paços do Covêrno da Repúbliea, 4 de Julho de 1921. AnTÓNIO Josk DE ALMEIDA — Alberto Carlos da Silveira.
+
+Alterações na parte Il do regulamento geral do serviço do exército Artigo 197.º... '
+
+§ único. Nas unidades de aviação e na Escola Militar de Aviação o comandante é substituído pelo oficial piloto militar imediato em graduação ou antiguidade; no parque de material aeronáutico o director 6 substitnído pelo oficial engenheiro aeronauta imediato-em graduação ou antiguidade.
+
+Artigo 202,º...
+
+& único. Passa a § 1.º
+
+S 2.º Nas unidades de aviação o comandante de esquadrilha é substituído no comando pelos pilotos aviadores militares por ordem sucessiva de graduação militar ou antiguidade e só na falta dêstes pelo piloto aviador militar mais graduado ou antigo das outras esquadrilhas que se encontrem na mesma localidade.
+
+Paços do Govêrno da República, 4 de Julho de 1921. — O Ministro da Guerra, Alberto Carlos da Silveira.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2482-a-1916-513849
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2482-a-1916-513849
+  content_url: https://files.diariodarepublica.pt/1s/1916/06/12901/642A642A.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:56:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 626bfc52fa04b3f8da97459b2418578f31480083dfd05543ea67b5a8306c4f49
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:56:30Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2482-A
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/12901/642A642A.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/12901/642A642A.pdf)
+
+Sendo insuficiente a verba consignada no artigo 13.º do capítulo 3.º do orçamento vigente do Ministério do
+
+Interior pars ocorrer ao pagamento da cota parte das pensões arbitradas aos oficiais do exército na situação de reserva ou reformados, nos termos do artigo 470.º do decreto de 25 de Maio de 1911 e lei de 28 de Dezembro de 1912, e apurando-se a existência de disponibilidades nas dotações destinadas a vencimentos do «Pessoal do quadro» da polícia cívica do país no artigo 7.º do mesmo capítulo :- hei por bem; tendo ouvido o Conselho de Ministros, sob proposta do Ministro do Interior, e usando da faculdade concedida ao Govêrno no n.º 5.º do artigo 25.º da lei de 9 de Setembro de 1908, decretar que do mencionado artigo 7.º seja transferida para o referido artigo 13.º a quantia de 4008.
+
+O presente decreto será publicado no Diário do Govêrno depois de registado na Direcção Geral da Contabilidade Pública.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 28 de Junho de 1916. — Bernardino Machado — António José de Almeida — Brás Mousinho de Albuquerque — Luis de Mesquita Carvalho — José Mendes Ribeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho — Francisco José Fernandes Costa — Joaquim Pedro Martins— António Maria da Silva,
+
+Êste suplementó 6 distribuído com o «Diário dó Govérnô» de 30 de Jiinho de 1946,
+
+PRAIA AS AAA AA AD Ar

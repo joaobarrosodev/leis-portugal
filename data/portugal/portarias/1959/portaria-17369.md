@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17369-1959-429836
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17369-1959-429836
+  content_url: https://files.diariodarepublica.pt/1s/1959/09/22200/11771178.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:22:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8608e6a62157f27c660256b1b0f40f0e9b87368f97790380a846755f2cf57d18
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:22:53Z'
+  checked_at: '2026-12-23T14:49:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17369
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/22200/11771178.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/09/22200/11771178.pdf)
+
+Nos termos do disposto no artigo 3.º do Decreto-Lei n.º 31913, de 12 de Março de 1942, e no artigo 170.º e seu § 1.º do Decreto-Lei n.º 35 108, de 7 de Novembro de 1945:
+
+Manda o Governo da República Portuguesa, pelos Ministros das Finanças o da Saúde e Assistência, que o pessoal não compreendido no quadro de direcção e chefia do Dispensário de Higiene Social de Coimbra seja distribuído pelo seguinte mapa:
+
+Voncimento
+
+8 segundo
+
+E o artigo 12,º es do
+
+&s Categorias Decreto Loi Gratificação Pa ê e o artigo 1.º o do q Decreto-Lei n.º 42048
+
+1 | Primeiro-assistente. . ...... — 2.300$00 1 | Segundo-assistente. . ...... — 1.900$00 1 | Médico. ....c...... . — 1.000$00 1 | Assistente de laboratório (a) . .. — 1.000$00 1 | Preparador +. ...c.c... R -1 | Visitadora sanitária ou enfermeira-
+
+-visitadora ..... PR U -1 | Visitadora sanitária da brigada móvel de profilaxia da tinha. ... U -1 | Enfermeira da brigada móvel de profilaxia da tinha. . ..... U -1 | Enfermeira de 1.º classe ..... VU -1 | Auziliar de radiologia da brigada móvel de profilaxia da tinha X -(4) Acrescido de 50 por cento da receita dos serviços laboratoriais remunerados. Observação. — Esta portaria considera-se em vigor a partir da data da sua publicação no Diário do Governo.
+
+Ministérios das Finanças e da Saúde e Assistência, 26 de Setembro de 1959. — O Ministro das Finanças, Antônio Manuel - Pinto Barbosa. — O Ministro da Saúde e Assistôncia, Henrique de Miranda Vasconcelos Martins de Carvalho.

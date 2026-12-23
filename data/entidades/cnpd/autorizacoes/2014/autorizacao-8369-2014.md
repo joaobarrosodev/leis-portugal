@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:68695
 title: Autorização da CNPD n.º 8369/2014
 short_title: null
-summary: Maria de Jesus Canelas Candeias — Investigação científica em psicologia.
+summary: '[nome] — Investigação científica em psicologia.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria de Jesus Canelas Candeias'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 9369 12014
 I. Pedido
-Maria de Jesus Canelas Candeias, no âmbito do Programa Doutoral em Psicologia do
+[nome], no âmbito do Programa Doutoral em Psicologia do
 ISCTE - Instituto Universitário de Lisboa, notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "inBully - Programa de Intervenção Destinado a Bullies, Bully-vítimas e Vítimas."
 O estudo pretende investigar as representações dos jovens em relação ao bullying, assim como recolher a sua opinião sobre possíveis estratégias para prevenir estes comportamentos em contexto escolar. A informação recolhida será posteriormente essencial para o desenvolvimento de um protótipo de videojogo que terá por objetivo modificar comportamentos dos jovens envolvidos em bullying.
 Para uma percepção geral sobre o bullying, após assinatura de declaração de consentimento informado pelos representantes legais, serão selecionados 24 alunos para participação em focus groups .
@@ -119,7 +119,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legitimas (ctr. alinea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Maria de Jesus Canelas Candeias;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo "inBully - programa de Intervenção Destinado a Bullies, Bully-vítimas e Vitimas";
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

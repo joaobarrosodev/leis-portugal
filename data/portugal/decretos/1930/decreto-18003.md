@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (8 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18003-1930-532624
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18003-1930-532624
+  content_url: https://files.diariodarepublica.pt/1s/1930/02/04600/03630370.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:22:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 688f0c8fd288356ec4e783320ba05a532fa26473825d75d763b5ddcbd75e4c23
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -93,18 +96,70 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:22:54Z'
+  checked_at: '2026-12-23T14:46:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18003
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/02/04600/03630370.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/02/04600/03630370.pdf)
+
+Pelo presente decreto são revistas as disposições do decreto n.º 17:063, de 3 de Julho doe 1929, depois de ouvidos os Conselhos das Faculdades de Letras, de harmonia com o disposto no artigo 2.º do decreto n.º 17:305 de 5 de Setembro do mesmo ano.
+
+As modificações introduzidas no Estatuto Universitário pelo decreto n.º 16:623, de 18 de Março de 1929, implicam lôgicamente a revisão das leis orgânicas das várias Faculdades, em vista da adaptação ao que naquele diploma se estabelece.
+
+Por outro lado, do progresso e nova orientação de alguns ramos de ensino resultaram condições novas que por sua vez demandam legisl=ção adequada. |
+
+É o que so pretende efectivar, pelo que respeita às Faculdades de Letras, com o decreto que hoje sai à lume.
+
+Não se trata a rigor do uma reforma, cuja necessidade aliás se reconhecer, particularmente no sentido de. promover que o professor de ensino superior possa dar-se a uma maior concentração de estudos e à uma especialização mais efectiva. dos seus trabalhos, não tendo de curar senão do ensino e da sciência.
+
+O problema, porém, tem de ser resolvido para todo o ensino universitário e só quando as condições económicas e financeiras do País permitam a adopção de medidas que neste momento seriam inoportunas.
+
+Entre as alterações introduzidas na lei orgânica das Faculdades de Letras pelo presente diploma figuram as que dizem respeito ao programa das disciplinas de algu mas licenciaturas, que a experiência docente demonstrou ecarcerem de romodelação.
+
+Até agora à cultura ministrada nas cadeiras que compunham a licenciatura em sciências histórico-geográficas era quási exclusivamente humanística, embora os.estudos geográficos, por se torem elevado à categoria de organização scientífica autónoma,, constituindo com a geologia uma das sciências da Terra; já de há muito se tivêssem libertado da estreitoeza em que os confinava o imodesto papel de meros auxiliares da história; que a tradição docente lhes tinha outorgado: i
+
+— Pela organização que veste decieto Se estabelece, a licenciatura em sciências geográficas torna-se ihdepen: dente, assumindo, quer pela composição do seu quadro de disciplinas quer pela preparação que exige aos alunos respectivos, a feição scientifica acomodada ao estado actual dos conhecimentos neste ramo de saber.
+
+- Na organização do quadro de estudos da licenciatura em sciências histórico-filosóficas. introduziram-se também modificações no sentido de tornar mais estreita a aliança entre os dois grupos de sciências que a compõem e. mais equilibrada a sua acção recíproca. |
+
+Para atingir estes. fins, concentrando e intensificando o trabalho da cultura histórico-filosófica, eliminaram-se do quadro das suas disciplinas algumas cadeiras dos grupos das sciências filológicas que nêle figuravam e substituíram-se algumas cadeiras do grupo de sciências históricas, que já se encontravam desmesurádamente representadas nho plãno de licenciatura, por dutras do grupo de sciências filósóficas, cuja composição erá demasiadamente modesta.
+
+Se pelo presente decreto se suprimem algumas..cadeiras julgadas menos necessárias no grupo das sciências históricas, procura-se em compensação garantir uma mais sólida aprendizagem da históriá, utilizando os principais arquivos e bibliotecas de Lisboa e Coimbra: para iniciação dos futuros licenciados nas delicadas operações da reconstituição do passado- pelo contacto com o documento vivo dos factos e das tradições. O decreto actual procura dar singular relôêvo-e impóôrtância a êssés estabelecimentos, que poderão ser fonte de trabalhos interessantes para a história nacional. |
+
+Modifica-se ainda o regime de frequência dos alunos ordinários e voluntários, estabelecendo entre estas duas categorias de alunos uma destrinça que até agóra se não fixara com nitidez e quê em muito poderá contribuir para tornar mais proveitosa .a.acção magistral das Fac culdades de Letras.
+
+O regime dos exames finais de cada ano lectivo foi também profundamente alterado. À organização. vigente dêste serviço era complicada, dispendiosá e pouco pro: fícna. Pela nova técnica dêstes serviços os exames revestem a forma de trabalhos escritos, organizados no sentido de facilitar tanto a verificação do aproveitamento obtido durante o áno lectivo como a evidência das aptidões que os examinandos possuam para a elaboração de trabalhos de cunho pessoal.
+
+Sôbre os processos de recrutamento do professorado também se legislou no sentido de garantir meios de selecção mais conformes .-com as necessidades do magistério superior.
+
+Pelo presente decreto limitou-se para os alunos, quanto possível; a obrigação de frequência em cada secção às cádeiras da especiálidade, abrindo excepção apenas pará as que são consideradas de cultura nacional.
+
+' de deséjar- que o ênsino das Faculdades de Letras se oriente no sentido da intensificação dos trabalhos prás ticos, promovendo nesse intuito a assiduidade aos institutos e laboratórios como focos de concentração erudita e bibliográfica & o contacto permanente cóm os arquivos, especialmente para os alunos da secção de história.
+
+Em vista. do que, usando da faculdade que me confere o n.º 3º do àártigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça-do disposto no artigo 1.º do decreto n.º 15:331, de O de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Organização. das Faculdades de Letras
+
+CAPÍTULO 1
+
+Missão das Faculdades de Letras
+
+Quadro dos seus estudos
+
+Artigo 1.º A missão das Faculdades de Letras é múltipla; sendo desempenhada por professores catedráticos, coadjuvados por professores auxiliares e professores práticos; tia cátedra, nos trabalhos práticos e de investigação e em publicações.
+
+Art; 2.º O quadro geral das disciplinás professadas nas Faculdades de Letrás distribui-se por três secções, desdobradas em seis grupos:

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35560-1946-339634
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35560-1946-339634
+  content_url: https://files.diariodarepublica.pt/1s/1946/03/06600/01920192.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:41:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 70d26b3cd89b9b840198b8405b793567adb4d5b3b769a207587dba889f6a766b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:41:31Z'
+  checked_at: '2026-12-23T14:48:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35560
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/06600/01920192.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/06600/01920192.pdf)
+
+Com fundamento nas disposições do artigo 3.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte; . .
+
+Artigo único. E autorizada a 6.º Repartição da Direeção Geral da Contabilidade Pública a mandar satisfazer, em conta da verba inscrita no artigo 283.º «Despesas de anos econômicos findos», capítulo 12.º, do orçamento do Ministério da Marinha para o actual ano económico, a quantia de 636530, respeitante a despesas com a manutenção do serviço do adido naval em Washington nos meses de Outubro e Novembro de 1945.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 28 de Março de 1946. — Antóxio Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz — Augusto Cancella de Abreu — Marcello José das Neves Alves Caetano — José Caeiro da Matta — Clotário Luiz Supico Ribeiro Pinto.

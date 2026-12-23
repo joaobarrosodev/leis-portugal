@@ -153,7 +153,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-José Rianço Josué, nascido a 20/01/1954, natural de Colos, Concelho de Odemira, Distrito de Beja.
+José Rianço Josué, nascido a [data], natural de Colos, Concelho de Odemira, Distrito de Beja.
 
 Habilitações literárias: Licenciatura em Economia (ISE) 1978
 
@@ -179,7 +179,7 @@ Outras Experiências relevantes:
 
 Como docente convidado lecionou: 1990 a 1994 Cursos de Administração Hospitalar de ENSP na disciplina de Aprovisionamento e Gestão de Materiais; 2001 a 2003 Cursos de Pós-Graduação em Administração de Serviço de Saúde no módulo da Análise Estatística e Controlo de Gestão (U. Moderna); 2010 Curso de Pós-Graduação em Administração e Gestão de Instituições de Saúde no módulo de Administração, Sistemas e Políticas de Saúde (U. Internacional).
 
-João Maria Roxo Vaz Rico, nascido em 07/05/1961, residente na Rua Infante D. Jorge, n.º 19, 1.º, 2200-089.
+João Maria Roxo Vaz Rico, nascido em [data], residente na [morada].
 
 Habilitações literárias: Licenciatura em Direito pela Faculdade de Direito da Universidade Clássica de Lisboa, na vertente de Ciências Jurídicas - Curso 1979/1984.
 
@@ -247,7 +247,7 @@ Outras competências:
 
 Docente do Instituto Politécnico de Santarém, na Escola Superior de Saúde; Integrou vários júris de concursos públicos para os diferentes graus da carreira médica.
 
-Ilda Ferreira Baptista Marmelo da Silva Veiga, natural de Benfica de Ribatejo, Almeirim, nascida em 16 de fevereiro de 1959, casada e residente em Santarém.
+Ilda Ferreira Baptista Marmelo da Silva Veiga, natural de Benfica de Ribatejo, Almeirim, nascida em [data], casada e residente em Santarém.
 
 Enfermeira-Diretora e Vogal do Conselho de Administração do Hospital Distrital de Santarém, SA de julho 2005 até 31 de dezembro de 2005;
 

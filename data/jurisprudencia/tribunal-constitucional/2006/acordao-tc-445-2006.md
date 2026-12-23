@@ -103,9 +103,9 @@ Nas alegações que então apresentou, o arguido formulou as seguintes conclusõ
 
 5 – Inexistem factos concretos imputados de forma certa, de que tenha atentado contra a vida dos agentes.
 
-6 – Um dos disparos assim desfechados atingiu o agente Cordas de Deus – facto 19p – não se descortinando quem efectuou esse disparo, que provocou ferimentos médios …
+6 – Um dos disparos assim desfechados atingiu o agente [nome] – facto 19p – não se descortinando quem efectuou esse disparo, que provocou ferimentos médios …
 
-7 – Inexiste prova factual de ferimentos e, ou, que alguma bala tivesse atingido o agente Paulo Santos. O que se verificaram foram ferimentos com gravidade média nos soldados Cordas de Deus e Paulo Santos o que integra a prática do crime p. e p. pelo art.º 144.º Cód. Penal.
+7 – Inexiste prova factual de ferimentos e, ou, que alguma bala tivesse atingido o agente [nome]. O que se verificaram foram ferimentos com gravidade média nos soldados [nome] e [nome] o que integra a prática do crime p. e p. pelo art.º 144.º Cód. Penal.
 
 8 – Foram violados os art.ºs 131.º, 132.º e 144.º do Cód. Penal. Verifica-se o vício do art.º 410.º, n.º 2, a), CPP.
 
@@ -121,7 +121,7 @@ Nas alegações que então apresentou, o arguido formulou as seguintes conclusõ
 
 14 – A pena de 20 anos é desajustada: não visa a reinserção social e reintegração do agente na sociedade como impõe o artigo 40.º do Cód. Penal.
 
-15 – O arguido foi condenado em 6 anos e em 10 anos de prisão por crimes de homicídio, tentado, sem que os factos 19p e 15p tenham caracterizado a conduta como subsumida aos tipos legais e sem que se tenha apurado a autoria do disparo que atingiu o Ag. Cordas de Deus.
+15 – O arguido foi condenado em 6 anos e em 10 anos de prisão por crimes de homicídio, tentado, sem que os factos 19p e 15p tenham caracterizado a conduta como subsumida aos tipos legais e sem que se tenha apurado a autoria do disparo que atingiu o Ag. [nome].
 
 16 – A pena de 20 anos viola os art.ºs 40.º, 131.º, 132.º, 204.º, 210.º e 275.º do Código Penal e o art.º 30.º, n.º 1, da Lei Fundamental.
 

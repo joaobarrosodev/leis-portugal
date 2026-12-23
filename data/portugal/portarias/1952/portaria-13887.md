@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13887-1952-598682
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13887-1952-598682
+  content_url: https://files.diariodarepublica.pt/1s/1952/03/06000/04110411.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:16:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 64558a95b17c34cb2bd02891370d18f35f4989037eb0923212fddb3085ef21ec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:16:38Z'
+  checked_at: '2026-12-23T14:49:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13887
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/03/06000/04110411.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/03/06000/04110411.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do 8 2.º do artigo 91.º da Carta Orgânica do Ultramar Português, que seja aplicada às províncias ultramarinas de Angola e Moçam-“bique a Portaria n.º 13:800, do Ministério da Educação
+
+Nacional, de 12 de Janeiro de 1952, que aprova os programas do ensino profissional industrial e comercial, devendo ser atendidas as seguintes regras:
+
+1.º Sem quebra da uniformidade do objectivo próprio deste ramo de ensino, cumpre às autoridades e conselhos escolares velar por que, especialmente nas disciplinas e matérias cuja didáctica assenta na observação e experimentação, bem como nas de aquisição de técnicas profissionais, se prefiram acentuadamente os elementos e interesses, e assim as matérias-primas que pode proporcionar a província ultramarina em que decorre a acção docente, e tendo em vista quanto possível ag condições locais do exercício da profissão;
+
+"2.º Na disciplina de Língua e História Pátria do ciclo preparatório e de Português e História de Portugal dos cursos complementares de aprendizagem devem figurar com especial relevo lições dedicadas aos factos históricos ocorridos na província ultramarina, conquanto integrados na linha geral dos acontecimentos da História Pátria.
+
+Na disciplina de História Geral e Pátria do Curso Geral do Comércio (3.º ano) e na de História das secções preparatórias para os institutos industriais e escolas de belas-artes também haverá lições obrigatórias do género das anteriores, em cada ano. Ministério do Ultramar, 15 de Março de 1952. — O Ministro do Ultramar, Manuel Maria Sarmento Rodrigues.
+
+Para ser publicada no Boletim Oficial de Angola e Moçambique. — M. M. Sarmento Rodrigues.

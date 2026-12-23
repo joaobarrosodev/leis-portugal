@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:32643
 title: Autorização da CNPD n.º 5963/2011
 short_title: null
-summary: Isabel Maria Gomes Garcia de Matos — Tese de Doutoramento
+summary: '[nome] — Tese de Doutoramento'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Isabel Maria Gomes Garcia de Matos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 4916/2011
 AUTORIZAÇÃO N.° 5963 12011
 Do Pedido
-Isabel Maria Gomes Garcia de Matos, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a influência da expressão musical no desenvolvimento da consciência fonológica para a aprendizagem da leitura no pré-escolar.
 Serão incluídas no estudo aproximadamente 40 crianças com idades compreendidas entre os cinco anos e um mês e seis anos e dois meses, de turmas de duas instituições de Educação
 Pré-Escolar. Numa das turmas será aplicado um programa de consciência fonológica, sendo realizados testes antes e após a aplicação do programa. A outra turma será grupo de controlo, sendo apenas realizados os testes sem a aplicação do programa de desenvolvimento tonológico.
@@ -114,7 +114,7 @@ Dias úteis das 10 às 13 h 2 duvidas@cnpd.pt
 
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-Responsável pelo tratamento: Isabel Maria Gomes Garcia de Matos
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar a influência da expressão musical no desenvolvimento da consciência fonológica para a aprendizagem da leitura no pré-escolar.
 Categoria de Dados pessoais tratados: nome, idade, sexo, habilitações académicas dos pais, profissão dos pais, resultados do pré teste e do pós-teste, entrevistas aos pais (quadro emocional na entrada da criança para a escola, experiência de aprendizagem de leitura e escrita, gostos e hábitos de leitura do entrevistado para o seu filho.
 Entidades a quem podem ser comunicados: Não há.

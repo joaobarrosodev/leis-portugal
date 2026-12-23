@@ -128,7 +128,7 @@ Membro da equipa da Comissão da Qualidade e Segurança (CQS) do Agrupamento de 
 
 Nota curricular
 
-Edite da Rocha Carvalho Pinto, nascida em 4 de setembro de 1975, em Montbrison - França.
+Edite da Rocha Carvalho Pinto, nascida em [data], em Montbrison - França.
 
 Enfermeira Especialista em Saúde Comunitária.
 
@@ -192,7 +192,7 @@ Experiência Profissional:
 
 Nota curricular
 
-Catarina Isabel Almeida Domingos, nascida em 12 de agosto de 1997, natural do Porto.
+Catarina Isabel Almeida Domingos, nascida em [data], natural do Porto.
 
 Categoria Profissional: Técnico Superior de Diagnóstico e Terapêutica
 

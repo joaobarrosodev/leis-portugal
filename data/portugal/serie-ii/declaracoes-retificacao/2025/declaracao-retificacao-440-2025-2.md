@@ -87,7 +87,7 @@ validation:
 
 # Declaração de Retificação n.º 440/2025/2
 
-Por ter sido publicado com inexatidão o [Aviso n.º 10173/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/10173-2025-915098818), no Diário da República, 2.ª série, n.º 74, de 15 de abril de 2025, retifica-se o referido aviso. Assim, onde se lê «Data de nascimento: 23-07-1978» deve ler-se «Data de nascimento: 23-07-1976».
+Por ter sido publicado com inexatidão o [Aviso n.º 10173/2025/2](https://diariodarepublica.pt/dr/detalhe/aviso/10173-2025-915098818), no Diário da República, 2.ª série, n.º 74, de 15 de abril de 2025, retifica-se o referido aviso. Assim, onde se lê «Data de nascimento: [data]» deve ler-se «Data de nascimento: [data]».
 
 21 de abril de 2025. - A Diretora dos Recursos Humanos, Financeiros e Patrimoniais, Ana Rita Lopes Mendes Aleluia.
 

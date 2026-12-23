@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:19893
 title: Autorização da CNPD n.º 4919/2009
 short_title: null
-summary: NAZARÉ SANTOS — estudo para avaliar e caracterizar uma coorte de doentes adolescentes com depressão major e minor,
-  distemia ou perturbações de de ansiedade...
+summary: '[nome] — estudo para avaliar e caracterizar uma coorte de doentes adolescentes com depressão major e minor, distemia
+  ou perturbações de de ansiedade...'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: NAZARÉ SANTOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 7983/2009
 AUTORIZAÇÃO N.º 4919 12009
-Nazaré Santos notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para avaliar e caracterizar uma coorte de doentes adolescentes com depressão major e minor, distemia ou perturbações de ansiedade [fobia social; perturbação da ansiedade generalizada (GAD), distúrbio obsessivo compulsivo (OCD), ataques de pânico), bem como a segurança da compliance e a eficácia da terapêutica implementada (Estudo retrospectivo de caracterização de doentes adolescentes com perturbações depressivas e de ansiedade).
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para avaliar e caracterizar uma coorte de doentes adolescentes com depressão major e minor, distemia ou perturbações de ansiedade [fobia social; perturbação da ansiedade generalizada (GAD), distúrbio obsessivo compulsivo (OCD), ataques de pânico), bem como a segurança da compliance e a eficácia da terapêutica implementada (Estudo retrospectivo de caracterização de doentes adolescentes com perturbações depressivas e de ansiedade).
 A entidade encarregue do processamento é a KeyPoint, Consultoria Científica, Lda.
 Serão incluídos no estudo os doentes com as patologias seguidos no departamento psiquiátrico do Hospital de Santa Maria. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
 Os dados serão recolhidos num caderno de recolha de dados em formato papel.
@@ -102,7 +102,7 @@ A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) d
 O fundamento de legitimidade será o consentimento expresso do titular dos dados. Porque haverá recolha de dados de menores, terá de haver consentimento a prestar pelos legais representantes. Impõe-se, ainda, que a criança seja ouvida e em função da idade, nos termos da lei, ela própria preste a sua anuência à recolha de dados pessoais para participação no estudo. O estudo deve ter em conta o superior interesse da criança. No entanto, dada a natureza da patologia dos doentes objecto do estudo, o médico investigador deverá aferir as condições concretas de capacidade do doente no momento da prestação do direito de informação e obtenção do consentimento.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Nazaré Santos
+Responsável pelo tratamento: [nome]
 Finalidade: estudo para avaliar e caracterizar uma coorte de doentes adolescentes com depressão major e minor, distemia ou perturbações de ansiedade [fobia social; perturbação da ansiedade generalizada (GAD), distúrbio obsessivo compulsivo (OCD), ataques de pânico), bem como a segurança da compliance e a eficácia da terapêutica implementada (Estudo retrospectivo de caracterização de doentes adolescentes com perturbações depressivas e de ansiedade).
 Categoria de Dados pessoais tratados: código do doente, número do caderno de recolha de dados (CRF), dados demográficos (data de nascimento, sexo e estado civil), escolaridade, profissão, peso e altura, dados clínicos (diagnóstico, data do diagnóstico, co-morbilidades,
 Rua de São Bento, 148-3° • 1200-821 LISBOA

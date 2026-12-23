@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26476-1936-689792
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26476-1936-689792
+  content_url: https://files.diariodarepublica.pt/1s/1936/03/07400/03590359.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:37:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f4c632417b3a6d447a363827e87c4e2d97e6f14e854bf793927409281df99ff0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,62 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:37:02Z'
+  checked_at: '2026-12-23T14:48:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26476
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/07400/03590359.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/07400/03590359.pdf)
+
+Sendo-me presente o projecto de alteração dos estatutos do Banco de Portugal, aprovado pela assemblea geral extraordinária reiúnida nos dias 12 e 16 do corrente mês, tendo ouvido sôbre êle o Procurador Geral da República;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constitaição, o Govêrno decreta e eu promulgo o seguinte: .
+
+Artigo 1.º É aprovada a mencionada alteração dos estatutos, que vai assiúada pelo Ministro das Finanças e a qual faz parte integrante dêste decreto.
+
+Art. 2.º fiste decreto entra imediatamente em vigor. Publique-se e cumpra-se como nêle se contém,
+
+Paços do Govêrno da República, 30 de Março de 1936. — António Oscar DE Fragoso CARMONA — António de Oliveira Salazar.
+
+Alteração dos estatutos do Banco de Portugal, aprovada pela respectiva assemblea geral extraordinária reúnida nos dias 12 e 16 de Março de 1936.
+
+1.º No artigo 27.º, § 3.º, substituir o «prazo de dez anos» pelo aprazo de vinte anos», cóntados a partir de 29 de Junho de 1931.
+
+2.º No artigo 30.º, n.º 2.º, acrescentar:
+
+c) Titulos do Estado Português.
+
+3.º:
+
+Artigo 32.º À importância total destinada às operações referidas na alínea c) dos n.º 1.º, 2.º 6 3.º do artigo 30.º não poderá exceder o capital do Banco. 4.º Suprimir o 8 3.º do artigo 46.º e o § único do artigo 47.º
+
+5.º Substituir o artigo 59.º e seus parágrafos pelo seguinte:
+
+Artigo 59.º As vagas que ocorrerem no conselho de administração deverão ser providas, até que a primeira assemblea geral ordinária as preencha definitivamente, em accionistas designados pelo conselho geral do Banco.
+
+S§ único. De igual modo se deverá proceder no caso de impedimento por mais de sessenta dias de qualquer administrador, sem prejuízo do prazo de validade do mandato do administrador impedido. 6.º Sabstituir o artigo 62.º pelo seguinte:
+
+Artigo 62.º As disposições do artigo 59.º são aplicáveis ao conselho fiscal.
+
+§ único. Ficam prorrogados até à primeira assemblea geral ordinária os mandatos conferidos aos vogais substitutos actualmente em exercício.
+
+7.º Suprimir no artigo 57.º as palavras: «efectivo ou substituto».
+
+8.º Suprimir no artigo 60.º as palavras: «efectivo ou substituto».
+
+9.º Suprimir no n.º 12.º do artigo 68.º a referência aos artigos 59.º, 8 2.º, e 62.º
+
+10.º Suprimir no n.º 4.º do artigo 100.º as palavras «ou substitutos».
+
+Ministério das Finanças, 30 de Março de 1936. — O Ministro das Finanças, António de Oliveira Salazar. EESC CLASSICOS

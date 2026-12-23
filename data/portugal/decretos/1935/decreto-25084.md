@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25084-1935-375073
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25084-1935-375073
+  content_url: https://files.diariodarepublica.pt/1s/1935/02/04700/03190320.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:41:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 895950e5948312d898975ee4484b3c771dd7313c69e92b3dceda95a04556b4ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:41:45Z'
+  checked_at: '2026-12-23T14:48:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25084
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/02/04700/03190320.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/02/04700/03190320.pdf)
+
+Com fundamento nas disposições do artigo 2.º do decroto-lei n.º 24:914, do 10 do Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade contérida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Instrução Pública, um crédito especial da quantia de 24.000$, destinada a ocorrer ao pagamento dos vencimentos nos meses de Março a Maio do corrente ano a um professor contratado da Faculdade de Direito da Universidade de Coimbra, inscrevendo so aquela importância no orçamento do segundo dos roferidos Ministórios para o ano económico de 1934-1935, nos termos seguintes:
+
+CAPÍTULO 3.º
+
+Direcção Geral do Ensino Superior e das Belas Artos
+
+Instrnção universitária
+
+Universidade de Coimbra
+
+Faculdade de Direito
+
+Artigo 85.º — Remunerações certas ao pessoal em exercício:
+
+2) Pessoal contratado :
+
+Para pagamento dos vencimentos nos meses de Março à Maio 3 um professor cuntratado. cc crcrll cc, 214.000$00
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

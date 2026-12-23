@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51134
 title: Autorização da CNPD n.º 883/2013
 short_title: null
-summary: Clínica de Medicina Dentária Drª Graça Fernandes — Gestão de processos clínicos e prescrição medicamentosa eletrónica
+summary: Clínica de Medicina Dentária Drª [nome] — Gestão de processos clínicos e prescrição medicamentosa eletrónica
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Clínica de Medicina Dentária Drª Graça Fernandes'
+- 'Entidade: Clínica de Medicina Dentária Drª [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 883
 / 2013 1. Pedido de autorização
-A Clínica de Medicina Dentária Dra.® Graça Fernandes, Lda. notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
+A Clínica de Medicina Dentária Dra.® [nome], Lda. notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita eletrónica;
 c) Gestão de consultas;
@@ -139,7 +139,7 @@ DE PROTECÇAO DE DADOS (logs), para garantir que os acessos à informação se e
 III. Decisão
 Deste modo, a CNPD autoriza o tratamento de dados - cf. n.° 2 e n.° 4 do artigo 7.°, alínea a) do n.º 1 do artigo 28.°, alínea b) do n.° 1 do 23.° e artigo 30.° da LPD - com as condições acima referidas.
 Termos do tratamento:
-1. Responsável: Clínica de Medicina Dentária Dra.ª Graça Fernandes, Lda.
+1. Responsável: Clínica de Medicina Dentária Dra.ª [nome], Lda.
 2. Categorias de dados pessoais tratados: n.º de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.º de
 BI/Passaporte/Carta de Condução, NIF, n.° de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita - renovável/ não renovável - notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados de marcação de consultas e de faturação.
 3. Finalidade: Gestão do processo clínico e prescrição medicamentosa eletrónica.

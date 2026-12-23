@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11938-1926-164026
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11938-1926-164026
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/15800/08490849.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:06:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fd92eedaffd3972db81133942ef53a13f0c7c091219b8a2e93dff61ebb3f5cca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:06:22Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11938
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/15800/08490849.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/15800/08490849.pdf)
+
+Considerando a indispensabilidade da redução das despesas públicas e havendo estabelecimentos oficiais de agricultura, conquanto necessários, que ainda não foram instalados :
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Até que as condições do Tesouro o permitam fica suspensa a instalação dos Postos Agrários da Figueira da Foz, do Mondego e de Entre Minho e Douro, criados respectivamente pelos decretos n.º 11:368, 11:369 e 11:370, de 18 de Dezembro de 1925, bem como a instalação de um pôsto agrário em Sotavento da província do Algarve, a que se refere a lei n.º 1:801, de 16 de Julho de 1925.
+
+& único. E declarado sem efeito o decreto n.º 11:575, de 14 de Abril de 1926, que manda ecpropriar a Cêrea dos Frades, em Amarante, para a instalação do referido Pôsto Agrário de Entre Minho e Douro.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execnção do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da. República, em 22 de Julho de 1926. — António Óscar de Fragoso Carmona — Joeé Ribeiro Castanho — Manuel Rodrigues Júnior — Jodo José Sinel de Cordes — Jaime Afreixo— António Maria de Bettencourt Rodrigues — Abilio Augusto Valdês de Passos e Sousa — João Belo— Ariur Ricardo Jorge — Felisberto Alves Pedrosa.
+
+Divisão de Estatistica Agricola

@@ -145,7 +145,7 @@ I. Relatório
 
 23. E com a devida consideração, não há dúvidas que a presente ação tem de ser considerada procedente.
 
-Nestes termos deverá a presente impugnação ser considerada totalmente procedente e na sua consequência serem anuladas a eleição da Mesa da VI Convenção Nacional do CHEGA e a eleição dos órgãos nacionais, nomeadamente: Presidente da Direção Nacional, Direção Nacional, Conselho Nacional, Mesa da Convenção e do Conselho Nacional e Conselho de Jurisdição Nacional, ocorridas na VI Convenção Nacional do Partido, de 12,13 e 14 de janeiro de 2024, em Viana do Castelo, no Centro Cultural de Viana do Castelo, com morada em Praça Marques Júnior, 4900-344 Viana do Castelo, por tudo o acima exposto e com o devido enquadramento legal.
+Nestes termos deverá a presente impugnação ser considerada totalmente procedente e na sua consequência serem anuladas a eleição da Mesa da VI Convenção Nacional do CHEGA e a eleição dos órgãos nacionais, nomeadamente: Presidente da Direção Nacional, Direção Nacional, Conselho Nacional, Mesa da Convenção e do Conselho Nacional e Conselho de Jurisdição Nacional, ocorridas na VI Convenção Nacional do Partido, de 12,13 e 14 de janeiro de 2024, em Viana do Castelo, no Centro Cultural de Viana do Castelo, com morada em [morada], por tudo o acima exposto e com o devido enquadramento legal.
 
 […]».
 

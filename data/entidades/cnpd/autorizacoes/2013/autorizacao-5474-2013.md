@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:55853
 title: Autorização da CNPD n.º 5474/2013
 short_title: null
-summary: António Filipe Amaral de Jesus Cristóvão — Estudo Observacional para avaliação da Eficácia do autocuidado na gestão
-  do regime terapêutico em pessoas com insuficiência renal crónica em hemodiálise"…
+summary: '[nome] — Estudo Observacional para avaliação da Eficácia do autocuidado na gestão do regime terapêutico em pessoas
+  com insuficiência renal crónica em hemodiálise"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António Filipe Amaral de Jesus Cristóvão'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO NO 3474 12013
 I. Do Pedido
-António Filipe Amaral de Jesus Cristóvão, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação da "Eficácia do autocuidado na gestão do regime terapêutico em pessoas com insuficiência renal crónica em hemodiálise".
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação da "Eficácia do autocuidado na gestão do regime terapêutico em pessoas com insuficiência renal crónica em hemodiálise".
 Serão incluídos no estudo aproximadamente quatrocentos indivíduos, maiores de idade, diagnosticados com doença renal em estádio 5 e tratados há mais de um ano em hemodiálise em centros extra hospitalares NephroCare - Fresenius Medical Care da região de Lisboa e Vale do Tejo.
 A participação no estudo consiste na recolha de informação do processo clinico e na resposta a um inquérito sobre a forma como enfrentam as restrições hídricas e dietéticas devido à hemodiálise.
 O preenchimento do inquérito terá lugar numa sessão de hemodiálise e será realizado pelo investigador, que não pertence à clínica onde é feito o tratamento. Já a recolha de dados do processo clínico será realizada por um técnico a designar pela unidade de tratamento, de preferência sob a supervisão do enfermeiro-chefe.
@@ -118,7 +118,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Proc. N.º: 6490/2013 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável pelo tratamento: António Filipe Amaral de Jesus Cristóvão
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação da "Eficácia do autocuidado na gestão do regime terapêutico em pessoas com insuficiência renal crónica em hemodiálise".
 Categoria de Dados pessoais tratados: código da participante, dados sociodemográficos (idade, género e composição do agregado familiar), tempo de tratamento em hemodiálise, quem prepara as refeições, foi fumador no último ano, a vida/trabalho obriga a comer fora, dados do processo clínico (diabetes mellitus, prescrição de IECA, peso, medidas de tratamento e resultados de análises laboratoriais), estratégias de autocuidado para controlar líquidos e para controlar a dieta.
 Entidades a quem podem ser comunicados: Não há.

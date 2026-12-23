@@ -142,9 +142,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades de Vale da Lagem, Aranha de Cima, Granja e Estrada», sitos na freguesia de Vimieiro, município de Arraiolos, com uma área de 193,3750 ha, e na freguesia de Évora Monte, município de Estremoz, com uma área de 41,3750 ha, perfazendo uma área de 234,75 ha, conforme planta anexa ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada pelo período de 10 anos a Raul Julião da Silva, entidade equiparada a pessoa colectiva com o n.º 805003762 e sede na Estrada de Mem Martins, 101, Mem Martins, a zona de caça turística da Herdade de Vale da Lagem e outras (processo n.º 1864 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada pelo período de 10 anos a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Herdade de Vale da Lagem e outras (processo n.º 1864 do Instituto Florestal).
 
-3.º Raul Julião da Silva, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

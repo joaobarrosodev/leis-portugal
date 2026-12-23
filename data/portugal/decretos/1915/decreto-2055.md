@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2055-1915-417997
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2055-1915-417997
+  content_url: https://files.diariodarepublica.pt/1s/1915/11/23700/12731273.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:17:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 64dd005d88cd0d79b51ea17746783bb60eb290b268beee12ab1c366302c52ca8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:17:14Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2055
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/23700/12731273.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/23700/12731273.pdf)
+
+Sob proposta do Ministro da Justiça e dos" Cultos, c "nos: termos do artigo 104." do devreto com fórça de lei de 20 de Abril de 1911: hei por bem decretar que .à Câmara Municipal do Pôrto seja cedido, a titulo de arrendamento, o edifício do antigo Paço Episcopal, da mesma cidade, mediante a renda anual de 3005, que se-rãô pagos à Comissão delegada da Comissão Central do º ) 1273 Execução da Lei da Separação, no'bairro oriental, e pelo tempo sómente que durar a projectada construção dos novos Paços do Município, a fim de, entretanto, naquele so instalarem, provisóriamente, a respectiva Secretaria e Repartições.
+
+À cargo do corpo administrativo cessionário ficarão as duspesas com a conservação q adaptacão conveniente do edifício, e bem assim da sua conta as respectivas contribuições de seguro, compensador e proporcional ao valor venal do edificio, sem que à Câmara tique direito a qualquer indemnização.
+
+Dado nos Pacos do Gavêrno «da República em 13, € publicado cem 18 de Novembro de 1915. — Bernardino Machudo — João Catanho de Meneses.

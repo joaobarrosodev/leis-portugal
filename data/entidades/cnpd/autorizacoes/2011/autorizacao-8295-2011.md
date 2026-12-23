@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:34977
 title: Autorização da CNPD n.º 8295/2011
 short_title: null
-summary: ANTÓNIO MANUEL LOPES RAMOS MARIEIRO — Gestão de processo clínico e prescrição medicamentosa electrónica
+summary: '[nome] — Gestão de processo clínico e prescrição medicamentosa electrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO MANUEL LOPES RAMOS MARIEIRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n. 10925/2011
 AUTORIZAÇÃO N° 8295 / 2011 1. O pedido
-António Manuel Lopes Ramos Marieiro notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação da
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico electrónico, utilizando a aplicação da
 MedicineOne®, de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes acções em todos os sectores e etapas de atendimento do utente, nas quais se incluem:
 1. Registo dos dados administrativos do utente;
 2. Registo da actividade clínica relacionada com cada episódio;
@@ -164,7 +164,7 @@ A CNPD determina, ao abrigo do n.º 4 do artigo 15° da LPD, que a circulação 
 Independentemente das medidas de segurança adoptadas pela entidade responsável pelo tratamento, é a esta que cabe assegurar o resultado da efectiva segurança da informação e dos dados tratados.
 III. Decisão
 Assim, tendo em atenção o disposto nas disposições combinadas dos n.°s 1 e 4 do art. 27.°, alínea a) do art. 28.° e 30.° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites supra fixados, regista-se o tratamento de dados pessoais nos seguintes termos:
-1. Responsável: António Manuel Lopes Ramos Marieiro 2. Categorias de dados pessoais tratados: Nome, n.º do processo, n.º de utente, subsistema de saúde, médico assistente, contactos, naturalidade, filiação, BI, sexo, data de nascimento, estrutura familiar, parentesco, data de inscrição, regime de isenção, marcações de consultas, episódios, dados antropométricos, história clínica, diagnóstico, prognóstico, referenciação a especialidades, baixas, actos de enfermagem, dados dos MCDT's, dados sobre os
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: Nome, n.º do processo, n.º de utente, subsistema de saúde, médico assistente, contactos, naturalidade, filiação, BI, sexo, data de nascimento, estrutura familiar, parentesco, data de inscrição, regime de isenção, marcações de consultas, episódios, dados antropométricos, história clínica, diagnóstico, prognóstico, referenciação a especialidades, baixas, actos de enfermagem, dados dos MCDT's, dados sobre os
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral(@cnpd.pt www.enpd.pt 21 393 00 39

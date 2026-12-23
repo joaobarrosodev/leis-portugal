@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12310-1926-160103
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12310-1926-160103
+  content_url: https://files.diariodarepublica.pt/1s/1926/09/20400/13151315.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:55:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5cb0087af350009e18d8f9dbb21fa73666edd979c0b6f63919beef7bc793196f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:55:44Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12310
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/20400/13151315.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/20400/13151315.pdf)
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valor como lei, o seguinte:
+
+Artigo 1.º As eleições dos vogais do Conselho Superior das Colónias, a que se refere o § 5.º do artigo 3.º do decreto n.º 12:110, de 13 de Agosto de 1926, serão feitas pela forma e nas condições em que na respectiva colânia são eleitos os corpos administrativos, devendo as operações do apuramento geral ser efectuadas na câmara municipal ou comissão administrativa da capital da colónia e pertencendo a verificação de poderes e o julgamento das eleições aos vogais de nomeação e natos do referido Conselho.
+
+§ único. 1 facultada, relativamente às primeiras, eleições, a apresentação das candidaturas no Ministério das Colónias, que, verificada a elegibilidade dos candidatos, dela dará conhecimento à colônia.
+
+Art. 2.º Quando as conveniências do serviço o determinarem poderá ser elevado até quatro o número de. vogais natos que, no Conselho Superior das Colônias, constituem a secção especialmente encarregada do contencioso administrativo, fiscal e de contas.
+
+Art. 3.º A gratificação mensal de 853, estabelecida no artigo 23.º do decreto n.º 12:110, será multiplicada pelo coeficiente de carestia de vida que estiver em vigor para os funcionários da metrópole.
+
+Art. 4.º Fica por esta forma interpretado o & 5.º do artigo 3.º do decreto n.º 12:110, de 13 de Agosto de 1926, modificados o § 1.º do artigo 22.º 6 0 artigo 28.º do mesmo decreto e revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem | o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Dado nos Paços do Govêrno da República, em 14 de Setembro de 1926. — António Oscar de Fragoso Carmona — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — Abilio Augusto Valdês de Passos e Sousa — João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa.

@@ -94,7 +94,7 @@ Nota curricular
 
 Nome - João Maria dos Santos Baptista Machado.
 
-Nascido em Lisboa em 7 de Junho de 1950.
+Nascido em Lisboa em [data].
 
 Licenciado em Economia, pelo Instituto Superior de Economia, UTL, Lisboa - 1975.
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28680-1938-367404
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28680-1938-367404
+  content_url: https://files.diariodarepublica.pt/1s/1938/05/11700/08510851.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:32:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4207f8823cb5e36bf8ef8eaab0a0b600677da8a02d21d4e43a11a918a0d6c7a8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:32:55Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28680
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/11700/08510851.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/11700/08510851.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É cedido, a título de arrendamento, nos termos do artigo 104.º do decreto com fôrça de lei de 20 de Abril de 1911, à Casa do Povo da vila do Torrão, do concelho de Alcácer do Sal, o prédio urbano sito na praça daquela vila, antiga igreja do Espírito Santo, para ali ser instalada a sua sede, imediante o pagamento da renda mensal de 808, o qual deverá ser feito à Comissão Jurisdicional dos Bens Cultuais, por intermédio da comissão administrativa dos bens cultuais do concelho de Alcácer do Sal, ficando a entidade cessionária obrigada a fazer à sua custa todas as despesas com as obras necessárias de adaptação e reparação do edifício e respectivo seguro, não podendo a mesma dar “ao prédio cedido destino diferente do que fica indicado.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Maio de 1988. — Axrôxio Óscar DE FRagoso CaRMONA— Ántonio de Oliveira Salazar -— Manuel Rodrigues Júnior. EEE E mim UR SIDO

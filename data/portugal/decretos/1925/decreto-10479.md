@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10479-1925-436435
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10479-1925-436435
+  content_url: https://files.diariodarepublica.pt/1s/1925/01/01400/00770077.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:37:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7dfc6837b5f91e6e9c3090e4cfdad26a4549090da8108a7b3178de2d09676109
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:37:41Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10479
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/01400/00770077.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/01/01400/00770077.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos é nos termos do artigo 104:º. da lei de 20 de Abril de. 1911: hei por bem decretar que à Junta de Freguesia de Águas Santas, concelho de Maia, distrito do Pôrto, sejam definitivamente cedidos os materiais de construção . -e terreno da capela de S. Miguel o Anjo, já em ruínas, sita no lugar do Mosteiro, da referida freguesia, para construir um edifício escolar, mediante a indemnização única, para os efeitos do citado artigo, de 1.500$, que a cessionária pagará à Comissão Central de Execução da Lei da Separação, por intermédio da comissão sua delegada no concelho de Maia, logo após a publicação dêste - decreto.
+
+A entidade cessionária não poderá aplicar o terreno e materiais agora cedidos a fins diferentes dos consignados e fica obrigada a começar e concluir à construção do edifício no prazo, respectivamente, de um é dois anos, contados da publicação do presente diploma, sob pena de &ste ser declarado sem efeito e sem que a cessionária tenha direito a qualquer indemnização.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 19 de Janeiro de 1925.— ManvEL TErIxEmA Go-MES — Pedro Augusto Pereira de Castro.

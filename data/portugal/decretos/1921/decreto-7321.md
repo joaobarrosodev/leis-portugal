@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7321-1921-361759
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7321-1921-361759
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/03300/01230124.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:22:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b89d5d7cc89e8a5c4dd856f0833106ef28c7b8f0da494e2289baa18e9c8be406
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:22:59Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7321
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03300/01230124.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/03300/01230124.pdf)
+
+Usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919: hei por bem, sob proposta do Ministro da Agricultura, decretar o seguinte: =
+
+Artigo 1.º Todos os industriais e comerciantes de adubos e de matérias primas para o fabrico dêstes são obrigados a declarar, até o dia 5 de cada mês, perante a Direcção Geral da Economia o Estatística Agrícola, as quantidades e qualidades de adubos minerais, orgânicos e químico-orgânicos, fabricados, preparados e importados. o
+
+Art. 2.º Sãoaplicáveis aos industriais e comerciantes referidos que não camprirem as disposições .dêste deereto as penalidades consignadas nos n.8 1.º a 3.º do artigo 81.º do Regulamento dos Serviços de Estatística “Agricola, aprovado por decreto, com fôrça de lei, n.º 4:634, devendo os autos das infracções ser levantados nos termos do artigo 88.º do citado regulamento.
+
+Art-3.º Fica revogada a legislação em contrários O Ministro da Agricultura assim 0 tenha enténdido é faça executar. Paços do Govêrno da República, 16 de Fevereiro de 1921. — AntTÓxIO JOSÉ DE ALMEIDA — Jodo Gonçalves.
+
+cce una a O DPI E PD o O

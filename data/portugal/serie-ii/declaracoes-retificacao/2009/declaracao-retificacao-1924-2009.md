@@ -96,7 +96,7 @@ Nota Curricular
 
 Nome: Maria Teresa Lemos Spencer Salomão
 
-Data de nascimento: 19 de Dezembro de 1969
+Data de nascimento: [data]
 
 2 - Habilitações Literárias
 

@@ -125,9 +125,9 @@ O recurso prosseguiu os seus termos, tendo os recorrentes apresentado alegaçõe
 
 10. Foi o que aconteceu no caso dos presentes autos.
 
-11. O Tribunal a quo olvidou que os ora Recorrentes efetivamente pediram a correção de uma parte da fundamentação da matéria de facto dada como provada, mas a qual imputava aos ora Recorrentes (e não a um qualquer outro arguido do processo) factos que, na sua opinião, teriam (tendo em conta a prova produzida em sede de julgamento) que ser imputados a um outro arguido — o tal arguido Luís Angelino.
+11. O Tribunal a quo olvidou que os ora Recorrentes efetivamente pediram a correção de uma parte da fundamentação da matéria de facto dada como provada, mas a qual imputava aos ora Recorrentes (e não a um qualquer outro arguido do processo) factos que, na sua opinião, teriam (tendo em conta a prova produzida em sede de julgamento) que ser imputados a um outro arguido — o tal arguido [nome].
 
-12. O lapso foi corrigido, e em consequência, deixou de constar da fundamentação da matéria de facto que tais factos foram praticados pelos ora Recorrentes e passou a constar que tais factos tinham sido praticados por outro arguido - Luís Angelino.
+12. O lapso foi corrigido, e em consequência, deixou de constar da fundamentação da matéria de facto que tais factos foram praticados pelos ora Recorrentes e passou a constar que tais factos tinham sido praticados por outro arguido - [nome].
 
 13. Tal realidade diz respeito aos ora recorrentes: estavam-lhes a ser imputados factos que deveriam ser imputados a outro arguido!
 

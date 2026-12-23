@@ -168,7 +168,7 @@ Presidente da Sociedade Portuguesa de Medicina Interna. Presidente da Sociedade 
 
 17 prémios de mérito científico.Honorary Fellow of the European Society of Internal Medicine.Honorary Fellow of the American College of Physicians. Sócio Honorário da Sociedade Portuguesa de Medicina Interna. Membro da Academia Nacional de Medicina.
 
-Maria Susana Ferreira Magalhães, nascida a 21 de dezembro de 1976, natural de Mujães, concelho e distrito de Viana do Castelo.
+Maria Susana Ferreira Magalhães, nascida a [data], natural de Mujães, concelho e distrito de Viana do Castelo.
 
 Licenciada em Medicina pela Faculdade de Medicina da Universidade de Coimbra (1994-2000). Internato Geral no Hospital Distrital da Figueira da Foz (HDFF EPE) (2001-2002). Internato Complementar de Medicina Interna no Serviço de Medicina do HDFF EPE (2003-2009). Assistente Hospitalar de Medicina Interna desde 2009. Corresponsável pela Unidade de Cuidados Intermédios de Medicina/Internamento de Curta Duração do HDFF EPE desde 2014. Procedimento Concursal Nacional para Habilitação ao Grau de Consultor em 2015. Pós-Graduação em Medicina do Doente Crítico (2017-2018).
 
@@ -184,7 +184,7 @@ Vogal de Júri de Avaliação Final de Internato Médico e membro de Júris de E
 
 Autora e coautora de inúmeros pósteres e comunicações orais, no âmbito da Medicina Interna, com trabalhos publicados e distinguidos com prémio. Palestrante e moderadora de mesas em reuniões do âmbito da Medicina Interna. Atividade formativa em diferentes cursos, seminários e reuniões.
 
-Ana Raquel Farias Correia dos Santos Andrade, nascida a 4 de agosto de 1982, natural da cidade da Guarda.
+Ana Raquel Farias Correia dos Santos Andrade, nascida a [data], natural da cidade da Guarda.
 
 [2017] Programa de Alta Direção de Instituições de Saúde (PADIS), pela Escola de Direção e Negócios da AESE; [2014] Mestrado em Gestão (Fase Letiva), pela Universidade da Beira Interior; [2009] Curso de Especialização em Administração Hospitalar, pela Escola Nacional de Saúde Pública da Universidade Nova de Lisboa; [2006] Licenciatura em Direito, pela Faculdade de Direito da Universidade de Coimbra.
 

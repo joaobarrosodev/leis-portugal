@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5785-1919-275224
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5785-1919-275224
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09816/12881288.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 19f254ad7c0403612b8bc1cb00cc7619368a4b8fdeac2cfee6f2d9da318a98f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,80 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:04Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5785
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09816/12881288.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09816/12881288.pdf)
+
+Tendo sido pelo decreto n.º 5:116, de 11 de Janeiro último, cedida pelo Ministério da Justiça ao Ministério da Agricultura a Quinta da Mitra, em Santo Antão do
+
+Tojal, [concelho de Loures, para nela ser instalado o
+
+Pôsto Zovotécnico de Lisboa, atualmente na cêrea da
+
+Casa Pia, em Belêm, sob as condições exsradas no mesmo decreto; -
+
+Considerando que é indispensável proceder a obras importantes na referida propriedade do Estado, Quinta da Mitra, tanto na parte rústica como na urbana, para
+
+2 sua conveniente adaptação às necessidades do Posto
+
+Zootécnica de Lisboa;
+
+E atendendo a que é preciso ocorrer à despesa a fa-
+
+DEAL ADADO PIPIDO 08 O APPA D IPPAR O namo zer com a transferência de gados e material, de Belém para a Quinta da Mitra;
+
+Em nome da Nação, o Govêrno da República Portnguesa decreta, é eu promulgo, para valer como lei, o seguinte: , .
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Agricultura, um crédito especial de 10.000$, cuja importância será inscrita no orçamento do Ministério da Agricultura, para o corrente ano económico, pela seguinte forma:
+
+Despesa ordinária
+
+CAPÍTULO 2.º
+
+Serviços internos e externos
+
+Artigo 10.º
+
+Despesas diversas dos serviços de administração antónoma
+
+Pôsto Zootécnico de Lisboa
+
+Para pagamento à Comissão Central de Execução da
+
+Lei da Separação do Estado das Igrejas, nor termos a condição 1. do deereto n.º 5:116, de 11 de Janeiro timo
+
+Despesa extraordinária
+
+CAPÍTULO 10.º'
+
+Despesas de instalação e construção
+
+Artigo 31.º
+
+Dospesa» de instalação e constíução relativas a serviços dependentes do Ministéria da Agricultura
+
+Pôsto Zootécnico de Lisboa
+
+.- Para ocorrer às rimeiras despesas à efectuar com a transferência do Pôsto, de Belêm para a Quinta da
+
+Mitra, e para à adaptação de algumas edificações. . 8.000$00
+
+Totál. .... “+ + + 10.000$00 Art. 2.º Fica Tevogada a legislação em contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fórça de lei pertencer, o cumpram é façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Presidente do Ministério e os Ministros de todas as Repartições o façam publicar. Paços do Governo da República, 10 de Maio de 1919. — Joo no Gasto E (as-TRO SILVA ANTUNES — Domingos Leite Pereira: António Joaquim Granjo — Amilcar da Silva Rainada ('urto — Antônio Maria Baptista Vitor José de Deus de Macedo Pinto — Xavier da Silva Júnior — Júlio do Patrocínio Martins — Jodo Lopes Soares — Leonardo José Coimbra — Jorge de Vasconcelos Nunes — Luis de Brito Guimarães.

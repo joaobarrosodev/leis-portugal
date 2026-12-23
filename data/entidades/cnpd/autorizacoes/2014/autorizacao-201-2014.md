@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:60415
 title: Autorização da CNPD n.º 201/2014
 short_title: null
-summary: Rodrigo Romão Nazário Leão — estudo observacional para definir a utilidade da cardiografia de impedância na avaliação
-  de disfunção diastólica do ventrículo esquerdo em doentes com hipertensão arterial.
+summary: '[nome] — estudo observacional para definir a utilidade da cardiografia de impedância na avaliação de disfunção diastólica
+  do ventrículo esquerdo em doentes com hipertensão arterial.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rodrigo Romão Nazário Leão'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Proc. N.º: 12499/2013 | 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON.º 201 12014 1. Do Pedido
-Rodrigo Romão Nazário Leão notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para definir a utilidade da cardiografia de impedância na avaliação de disfunção diastólica do ventrículo esquerdo em doentes com hipertensão arterial.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para definir a utilidade da cardiografia de impedância na avaliação de disfunção diastólica do ventrículo esquerdo em doentes com hipertensão arterial.
 Serão incluídos no estudo os doentes seguidos na consulta de hipertensão arterial do
 Hospital de Santa Marta e na consulta de risco vascular do Hospital de São José, entre os dezoito e os setenta e cinco anos de idade.
 A participação no estudo, com a duração de doze meses, consiste na recolha de variáveis sociodemográficas, clínicas, laboratoriais e terapêuticas do processo clínico pelo médico assistente.
@@ -107,7 +107,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27.°, alinea a) do n.º 1 do artigo 28.° e artigo 30.º da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Rodrigo Romão Nazário Leão
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para definir a utilidade da cardiografia de impedância na avaliação de disfunção diastólica do ventrículo esquerdo em doentes com hipertensão arterial.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

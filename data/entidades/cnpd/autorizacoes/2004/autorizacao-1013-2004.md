@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8265
 title: Autorização da CNPD n.º 1013/2004
 short_title: null
-summary: TRIBUNAL DE FAMÍLIA E MENORES DE SETÚBAL — Videovigilância, tribunal
+summary: TRIBUNAL DE [nome] — Videovigilância, tribunal
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: TRIBUNAL DE FAMÍLIA E MENORES DE SETÚBAL'
+- 'Entidade: TRIBUNAL DE [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 1474/03
-AUTORIZAÇÃO N° 10 13 12004 1. O Tribunal de Família e Menores de Setúbal veio notificar os tratamentos de videovigilância.
+AUTORIZAÇÃO N° 10 13 12004 1. O [nome] veio notificar os tratamentos de videovigilância.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.º n.º 1 al. c) da Lei 67/98, de 26 de Outubro), condições de legitimidade (artigos 7.° e 8.° n.º 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.
 Efectivamente, justifica-se que sejam utilizados estes meios de prevenção nos Tribunais no âmbito da protecção de pessoas e bens na medida em que se pretende assegurar o «bom e normal funcionamento da actividade judicial», a prevenção de situações de conflitualidade ou de violência, a segurança das instalações, das pessoas que frequentam o tribunal e a segurança dos próprios processos justificam a utilização de meios electrónicos de controlo. As cameras funcionam como factor de dissuasão.

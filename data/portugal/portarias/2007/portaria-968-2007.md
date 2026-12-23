@@ -4,8 +4,8 @@ id: pt:dre:640670:por
 title: Portaria n.º 968/2007
 short_title: null
 summary: Extingue a zona de caça municipal de Idanha-a-Velha (processo n.º 2657-DGRF) e concessiona, pelo período de seis
-  anos, a Maria da Graça Sampaio Marrocos Vital a zona de caça turística de Idanha-a-Velha, englobando vários prédios rústicos
-  sitos nas freguesias de Idanha-a-Velha e Monsanto, município de Idanha-a-Nova (processo n.º 4657-DGRF)
+  anos, a [nome] a zona de caça turística de Idanha-a-Velha, englobando vários prédios rústicos sitos nas freguesias de Idanha-a-Velha
+  e Monsanto, município de Idanha-a-Nova (processo n.º 4657-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -129,7 +129,7 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º É extinta a zona de caça municipal de Idanha-a-Velha (processo n.º 2657-DGRF) na parte respeitante aos prédios rústicos que, de acordo com o número seguinte, passam a integrar a zona de caça turística de Idanha-a-Velha.
 
-2.º Pela presente portaria é concessionada, pelo período de seis anos, a Maria da Graça Sampaio Marrocos Vital, com o número de identificação fiscal 159725267, com sede na Granja de São Pedro, 6060 Alcafozes, a zona de caça turística de Idanha-a-Velha (processo n.º 4657-DGRF), englobando vários prédios rústicos sitos nas freguesias de Idanha-a-Velha e Monsanto, município de Idanha-a-Nova, com a área de 1792 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+2.º Pela presente portaria é concessionada, pelo período de seis anos, a [nome], com o número de identificação fiscal [número], com sede na [morada], a zona de caça turística de Idanha-a-Velha (processo n.º 4657-DGRF), englobando vários prédios rústicos sitos nas freguesias de Idanha-a-Velha e Monsanto, município de Idanha-a-Nova, com a área de 1792 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 3.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

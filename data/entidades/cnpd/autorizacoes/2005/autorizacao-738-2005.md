@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6664
 title: Autorização da CNPD n.º 738/2005
 short_title: null
-summary: ANTÓNIO ANTUNES FRAGA — Video-porteiro
+summary: '[nome] — Video-porteiro'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO ANTUNES FRAGA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc.° n.° 136254/16905
 Autorização n. 1392005
-António Antunes Fraga, vem notificar à CNPD a recolha de imagens com vista à segurança das suas instalações e protecção de pessoas e bens. As imagens são recolhidas por uma câmara numa actividade definida como de vídeo-porteiro. Através de uma câmara, o requerente e a mulher pretendem ter acesso à entrada do prédio, quando se toque à campainha. De acordo com informação do requerente, só há activação da imagem ao toque da campainha. Não há gravação e o monitor encontra-se na residência do requerente.
+[nome], vem notificar à CNPD a recolha de imagens com vista à segurança das suas instalações e protecção de pessoas e bens. As imagens são recolhidas por uma câmara numa actividade definida como de vídeo-porteiro. Através de uma câmara, o requerente e a mulher pretendem ter acesso à entrada do prédio, quando se toque à campainha. De acordo com informação do requerente, só há activação da imagem ao toque da campainha. Não há gravação e o monitor encontra-se na residência do requerente.
 É afixado na portada entrada do prédio o aviso informativo de que o 2.º direito efectua captação de imagem através de uma câmara.
 I - Apreciando e Decidindo:
 Através da Deliberação n° 61/2004, de 19 de Abril (), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.
@@ -111,7 +111,7 @@ Em termos de proporcionalidade, a utilização destes meios de videovigilância 
 O alcance da câmara, demonstrado através de imagens juntas aos autos vai, contudo, muito além da entrada do prédio devendo neste capítulo ser limitado.
 Em Conclusão:
 Face ao que antecede, decide-se considerar como legítimo o tratamento, autorizando-se, por consequência, a recolha de dados (art°s 8°, n° 2 e 28°, n° 1, al a), da Lei 67/98), devendo ser observadas, ainda, as seguintes condições:
-1. Responsável: António Antunes Fraga.
+1. Responsável: [nome].
 2. Finalidade: Protecção de pessoas e bens.
 3. Direito de Informação: Deverá ser afixado, em local bem visível, um aviso que informe as pessoas sobre a recolha de som e imagem.
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832

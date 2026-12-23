@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:84702
 title: Autorização da CNPD n.º 11551/2015
 short_title: null
-summary: 'Dionísia Freitas Tavares — Projeto de investigação intitulado "A influência do controlo atencional e da regulação
-  emocional na Experiência Ótima da vida diária de adolescentes: um estudo longitudinal".'
+summary: '[nome] — Projeto de investigação intitulado "A influência do controlo atencional e da regulação emocional na Experiência
+  Ótima da vida diária de adolescentes: um estudo longitudinal".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Dionísia Freitas Tavares'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° |/55| 12015
 I. Pedido
-Dionísia Freitas Tavares notificou à Comissão Nacional de Protecção de Dados um tratamento de dados pessoais com a finalidade de realização de um projeto de investigação intitulado "A influência do controlo atencional e da regulação emocional na Experiência Ótima da vida diária de adolescentes: um estudo longitudinal".
+[nome] notificou à Comissão Nacional de Protecção de Dados um tratamento de dados pessoais com a finalidade de realização de um projeto de investigação intitulado "A influência do controlo atencional e da regulação emocional na Experiência Ótima da vida diária de adolescentes: um estudo longitudinal".
 A investigação divide-se em dois estudos: um estudo para validação para a população portuguesa de instrumento Attentional Control Scale, que será utilizado no estudo principal, que tem como objetivo verificar a forma como o controlo atencional e as estratégias de regulação emocional contribuem para a Experiência Ótima na vida diária dos adolescentes. Além disso, pretende-se verificar de que forma outras variáveis da experiência da vida diária, tais como as atividades nas quais os adolescentes se envolvem, os lugares que frequentam, as relações que estabelecem (variáveis externas), os seus pensamentos, emoções e motivações (variáveis internas)
 interferem na relação entre essas duas variáveis (o controlo atencional e a regulação emocional) e a Experiência Ótima.
 A população alvo do estudo é uma população composta por adolescentes com idades compreendidas entre os 15 e os 18 anos (inclusive), que frequentam o ensino secundário (10°, 11° e 12° anos de escolaridade). Refira-se que não são os mesmos adolescentes que participam no estudo preliminar e no estudo principal. Um total de cerca de 250 adolescentes participarão no estudo Para o estudo 2, será necessário recrutar cerca de 100 adolescentes.
@@ -131,7 +131,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.° 1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.° 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Dionísia Freitas Tavares;
+Responsável pelo tratamento: [nome];
 Finalidade: projeto de investigação intitulado "A influência do controlo atencional e da regulação emocional na Experiência Otima da vida diária de adolescentes: um estudo longitudinal";
 Categoria de dados pessoais tratados: dados sociodemográficos (código identificador, sexo, idade, escola e ano que frequenta - rendimento académico - abaixo da média, média, acima da média-, nacionalidade, - concelho, nível de vida - abaixo da média,
 Rua de São Bento, 148-3° • 1200-821 LISBOA

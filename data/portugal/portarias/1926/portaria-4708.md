@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4708-1926-160082
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4708-1926-160082
+  content_url: https://files.diariodarepublica.pt/1s/1926/09/20700/13281328.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:51:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ceb1762c7adb4998dc91abca5a16736b05261b36fbdc4d0e29d7a4aca0c9563f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:51:39Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4708
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/20700/13281328.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/20700/13281328.pdf)
+
+Tendo-se levantado dúvidas sôbre a interpretação do artigo 7.º do decreto n.º 11:887, de 6 de Julho de 1926:
+
+Considerando que o referido artigo dispõe que as corporações encarregadas do culto poderão pedir a posse judicial dos bens detidos pela anterior corporação ;
+
+Cousiderando que o artigo 10.º do citado decreto dispõe expressamente que as igrejas ou quaisquer edifícios destinados ao culto, e bem assim todos os outros imobiliários nesse artigo referidos, em poder do Estado e ainda não destinados ou aplicados a serviços de utilidade pública, serão entregues em uso e administração às corporações encarregadas do culto católico que forem as competentes ;
+
+Considerando que, nos termos claros e expressos do artigo 11.º do mesmo decreto, a entrega dos bens mencionados no artigo 10.º terá de ser feita pelo Ministério das Finanças ou pelo da Justiça e dos Cultos, conforme tenham ou não sido encorporados nos Próprios da Fazenda Nacional; e assim: -
+
+Considerando que o citado decreto faz clara, nítida e expressamente distinção entre beng detidos por uma anterior corporação encarregada do culto e bens ainda na posse do Estado, e que sômente quanto a0s primeiros a lei determina que as corporações encarregadas do culto poderão pedir a posse judicial de tais bens;
+
+Considerando que, quanto aos bens da 2.” eategoria, não é lícito pedir sumâriamente a sua posse judicial, nem os juízes de direito a poço ordenar, visto que a * lei faz depender a entrega despacho ministerial e as disposições dos 88 1.º e 2.º do artigo 7.º não são, nem em hermenêutica poderiam ser, aplicáveis ao preceito do artigo 10.º, que regula uma hipótese inteiramente diversa; .
+
+Considerando que, com manifesta preterição de formalidades substanciais estabelecidas em preceitos expressos de lei, se têm organizado alguns processos de entrega de bens a corporações: encarregadas do culto, dltimamente constituídas, criando-se assim situações de facto, que não podem nem devem:manter-se, pelos prejuízos e perturbações de toda a ordem que ocasionam e pela insofismável preterição de direitos que envolvem:
+
+Manda o (Ctovêrno da: República Portuguesa, pelo Ministro da Justiça e dos Cultos, se declare que o artigo 7.º do decreto n.º 11:887 só é aplicável quando uma corporação encarregada do culto— irmandade ou corporação constituídas nos termos do artigo 3.º — vier substituir uma outra corporação ou irmandade, anteriormente organizada, e em relação aos bens que a estas já houverem sido entregues, nos termos do artigo 10.º, ou que elas hajam adquirido, e que todos os outros bens não serão entregues sem despacho do Ministro da Justiça e dos Cultos ou do Ministro das Finanças, conforme o caso, devendo ser revistos pelas magistrados judiciais, que forem os competentes, todos os processos já nesta data porventura organizados, a fim de que tenha integral cumprimento e execução o que fica preceituado é está claramente expresso na lei.
+
+Paços do Govêrno da República, 15 de Setembro de 1926. —- O Ministro da Justiça e dos Cultos, Manuel Rodrigues Júnior.
+
+DOSSCOSSSSSS SS SESDEC SOCOS ODODEa: :

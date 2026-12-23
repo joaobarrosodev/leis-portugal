@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:45947
 title: Autorização da CNPD n.º 5647/2012
 short_title: null
-summary: CRISTINA MARIA GIL GOUVEIA SOUSA — Videovigilância - Instalações - Avª Canto e Castro - Amadora
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CRISTINA MARIA GIL GOUVEIA SOUSA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 9793/08
-AUTORIZAÇÃO Nº 5647 12012 1. Cristina Maria Gil Gouveia Sousa veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Av. Canto e Castro, Lote 40, Loja 2, 2700-748 Amadora)
+AUTORIZAÇÃO Nº 5647 12012 1. [nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações. ([morada])
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na zona de entrada, zona de caixa registadora, zonas de espera e áreas de trabalho.
 Através da deliberação n° 61/2004, de 19 de Abril(*), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -110,7 +110,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.º n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Cristina Maria Gil Gouveia Sousa.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou a autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

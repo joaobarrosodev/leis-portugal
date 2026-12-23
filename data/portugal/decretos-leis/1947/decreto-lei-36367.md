@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36367-1947-183975
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36367-1947-183975
+  content_url: https://files.diariodarepublica.pt/1s/1947/06/14200/05890590.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:39:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2ef34871b001338f604f5e31cd76f20dcda8f2bef873dec5957c69c2feeccaff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -83,18 +86,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:39:11Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36367
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/06/14200/05890590.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/06/14200/05890590.pdf)
+
+Através de toda a legislação mineira tem-se visto sempre o cuidado do legislador em cercar de todas as cautelas os actos jurídicos que tenham por objecto concessões mineiras, fazendo expressamente preceder de autorização do Governo todos os contratos que sobre essas concessões se pretendam celebrar. Lógico é que assim seja, atenta a natureza dominial do direito de propriedade dos depósitos ou jazigos das substâncias minerais úteis.
+
+Mas, apesar dos cuidados em focar todas as hipóteses, é manifesto que não encarou os efeitos das transformações das sociedades concessionárias de minas e não há dúvida de que tais transformações são capazes de modificar .profundamente as condições em que a lavra mineira se deva fazer, conforme as prescrições impostas — assente que, normalmente, das transformações jurídicas das sociedades não resulta a transmissão das concessões que lhes estejam afectas.
+
+Procura-se, portanto, pelo presente diploma manter o princípio estabelecido na legislação mineira da intervenção do Governo em todos os actos que possam alterar a segurança da lavra de minas.
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A transformação de sociedades concessio: nárias de minas só pode realizar-se com autorização do - Ministro da Economia e fica sujeita à sua homologação para produzir efeitos.
+
+§ único. No caso de transformação resultante de acordo de credores, nos termos dos artigos 1286.º e seguintes do Código de Processo Civil, é dispensada a homologação ministerial.
+
+Art. 2.º O requerimento pedindo a autorização deve ser instruído com certidão da deliberação que aprovou a transformação, ou com o título do acordo dos credores e ainda com os documentos indicados nos n.º 4.º, 5.º, 6.º, 7.º e 9.º do artigo 30.º do decreto-lei n.º 18:713, 85890 de 1 de Agosto de 1930, que a requerente pretenda substituir por terem perdido a actualidade ou por não concordar com os existentes.
+
+Ouvido o Conselho Superior de Minas e Serviços G-eológicos, o Ministro da Economia resolverá, publicando-se em portaria, nos quinze dias seguintes, a autorização concedida, sem a qual não poderá reduzir-se a escritura pública a transformação nem obter se a homologação Judicial do acordo de credores.
+
+No prazo de trinta dias, a contar da publicação da portaria no Diário do Governo, será entregue na Direcção Geral de Minas e Serviços Cleológicos certidão de escritura, que, com a informação do Conselho Superior de Minas e Serviços Gleológicos, será presente ao Ministro da Economia para homologação.
+
+Art. 3.º A transformação será averbada no alvará de concessão e publicada no Diário do Governo no prazo de oito dias, a contar da homologação.
+
+Publique-se e cumpra se como nele se contém.
+
+Paços do Governo da República, 23 de Junho de 1947. — AnTÓNIO. ÓscaR DE FraGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de 4 breu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa— Américo Deus Rodrigues Thomaz— José Caeiro da Matta— José Krederico do Casal Ribeiro Ulrich— Teófilo Duarte — Fernando Andrade Pires de Lima -— Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

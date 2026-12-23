@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9693-1924-544095
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9693-1924-544095
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/11000/06740674.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:35:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8f161635b1cedb8c23323595c3b7c5451e07a36b751f8ab2836a0ee9df66ba2c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:35:53Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9693
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11000/06740674.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11000/06740674.pdf)
+
+Tendo a. prática demonstrado ser insuficiente o aumento de 1 por cento em muitos artigos e géneros da cantina da guarda fiscal, a que se refere o artigo 4.º do decreto com fôrça do lei n.º 4:940, de 9 de Agosto de 1918, tornando-se por isso necessária a modificação de tal disposição:
+
+Usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei constitucional n.º 891, de 22 de Setembro de 1919:
+
+Hei por bem, sob proposta do Ministro das Finanças, decretar que o referido artigo 4.º seja substituido pelo que se segue:
+
+Artigo 4.º Os artigos e géneros fornecidos pela cantina serão vendidos pelo preço do seu custo, acrescido das despesas inerentes e de uma percentagem, não só para atenuar as quebras prováveis de alguns géneros, mas também para ser destinada ao fundo da cantina, de modo que os artigos e géneros sejum vendidos pelo menor preço possível e sempre inferior ao do mercado corrente.
+
+O Ministro das Finanças o faça publicar. Paços do Govêrno da República, 19 de Maio de 1924. — MANUEL Teixeira Gomes — Alvaro Xavier de Castro.

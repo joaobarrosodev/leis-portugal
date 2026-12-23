@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13031-1950-445080
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13031-1950-445080
+  content_url: https://files.diariodarepublica.pt/1s/1950/01/00400/00070007.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:37:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8dbcd88c0189540d3b1bc3417d6452c7e693bd1fccf7dffa54fcff8df4486edf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +85,80 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:37:35Z'
+  checked_at: '2026-12-23T14:47:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13031
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/01/00400/00070007.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/01/00400/00070007.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Interior, aprovar, sobre proposta da Direcção-Geral de Saúde, nos termos do n.º 1.º da base rx da Lei n.º 2:036, de 9 de Agosto do corrente ano, ouvido o Conselho Superior de Higiene e Assistência Social, a seguinte tabela das doenças contagiosas de declaração obrigatória, que substitui a tabela constante da Portaria n.º 10:169, de 22 de Agosto de 1942:
+
+1 — Anquilostomiase.
+
+2 — Bilharziose.
+
+3 — Bruceloses (febres ondulantes).
+
+4 — Carbúnculo.
+
+5 — Cólera.
+
+6 — Difteria.
+
+7 — Disenterias bacilar e amibiana.
+
+8 — Encefalite letárgica.
+
+9 — Escarlatina.
+
+10 — Espiroquetose ictero-hemorrágica.
+
+11 — Febre amarela.
+
+12 — Febres recorrentes.
+
+13 — Febres tifóide e paratifóides.
+
+14 — Hepatite epidémica.
+
+15 — Kala-azar.
+
+16 — Lepra.
+
+17 — Meningite cerebrospinal.
+
+18 — Peste.
+
+19 — Poliomielite.
+
+20 — Psitacose humana.
+
+21 — Sezonismo.
+
+22 — Sodoku.
+
+23 — Tifo exantemático e outras Ricketsioses.
+
+24 — Tosse convulsa.
+
+25 — Tracoma.
+
+26 — Variola (ou variolóide) e alastrim.
+
+27 — Doenças venéreas em período de contágio:
+
+sífilis, blenorragia, canero mole, linfogranuloma (doença de Nicolas-Favre).
+
+Ministério do Interior, 5 de Janeiro de 1950. — Pelo Ministro do Interior, Joaquim Trigo de Negreiros, Subsecretário de Estado da Assistência Social.

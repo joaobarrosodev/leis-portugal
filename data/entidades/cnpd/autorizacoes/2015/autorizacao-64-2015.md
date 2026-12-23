@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:72600
 title: Autorização da CNPD n.º 64/2015
 short_title: null
-summary: 'Maria Anabela Ferreira dos Santos — Estudo intitulado "Experiência da maternidade depois dos trinta e cinco anos:
-  um estudo qualitativo".'
+summary: '[nome] — Estudo intitulado "Experiência da maternidade depois dos trinta e cinco anos: um estudo qualitativo".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Anabela Ferreira dos Santos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ Processo n.° 6055/2014 1 /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 64 12015 1. Pedido
-Maria Anabela Ferreira dos Santos notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais, no âmbito de Doutoramento em
 Enfermagem, com a finalidade de realização de um estudo intitulado "Experiência da
 Maternidade depois dos Trinta e Cinco Anos: um Estudo Qualitativo.i
@@ -123,7 +122,7 @@ A informação tratada é recolhida de forma lícita (cfr. alínea a) do n.° 1 
 LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.° 2 do artigo 7.°, da alínea a) do n.° 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Anabela Ferreira dos Santos;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo intitulado "Experiência da Maternidade depois dos Trinta e Cinco
 Anos: um Estudo Qualitativo";
 Categoria de Dados pessoais tratados: idade; profissão; escolaridade; estado civil;

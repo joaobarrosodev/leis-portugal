@@ -119,7 +119,7 @@ I - Dados pessoais
 
 Nome: Francisco Manuel Peraboa Mendes
 
-Data de Nascimento: 15 de junho de 1971, Covilhã, freguesia de S. Martinho, distrito de Castelo Branco
+Data de Nascimento: [data], Covilhã, freguesia de S. Martinho, distrito de Castelo Branco
 
 II - Formação académica
 

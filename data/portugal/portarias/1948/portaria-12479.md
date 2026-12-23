@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12479-1948-386274
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12479-1948-386274
+  content_url: https://files.diariodarepublica.pt/1s/1948/07/15600/06210622.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:55:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7d7b98b7a00f4fbbb93bd1cb7f0383e8db33ef7c696d22c145c6dc317ac802f2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:55:39Z'
+  checked_at: '2026-12-23T14:49:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12479
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/07/15600/06210622.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/07/15600/06210622.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, nos termos estabelecidos pela regra n.º 3 da Portaria n.º 12:238, de 9 de Janeiro de 1948, que as habilitações conferidas pelo Instituto Liceal de D. Gonçalo da Silveira, fundado na cidade da Beira, da colónia de Moçambique, pelas missões católicas, ao abrigo do artigo 75.º do Estatuto Missionário (Decreto-Lei n.º 31:207, de 5 de Abril de 1941), em cooperação com o Governo da colónia 6 com a Câmara Municipal ' daquela cidade, sejam consideradas oficiais, mediante as seguintes condições :
+
+1.2 O Instituto destinar-se-i exclusivamente ao sexo masculino e poderá funcionar como internato ou externato, ou ter cumulativamente as duas modalidades, devendo ser estabelecidos com acordo do Governo-Geral os limites mâximos das respectivas frequências ;
+
+2.º Será ministrado o ensino do 1.º e 2.º cielos dos liceus, com execução rigorosa do plano, programa e demais prescrições que regularem o funcionamento daquele curso na colónia, o que todavia não impedirá que se ministrem aos alunos outras disciplinas, além das que comporta aquele plano, em vrdem a cursos práticos ;
+
+3.º A direcção pedagógica será exercida por indivíduo de nacionalidade portuguesa designado pelo prelado, de acordo com 0 (toverno-Greral ; ,
+
++* Poderão realizar-se no Instituto, e terão validade oficial, os seguintes exames :
+
+a) De admissão, a que se refere o artigo 258.º do. Estatuto do Ensino Liceal;
+
+b) De ciclo (2.º e 5.º anos);
+
+c) Singulares, do 2.º e 5.º anos;
+
+5.º Terão igualmente validade oficial as, passagens por média dos alunos do Instituto ;
+
+6.2 Os júris de exames e de provas de passagem serão constituídos por professores do Instituto, sob a presidência do chefe da Repartição de Instrução Pública da província de Manica e Sofala, no caso de ser diplomado com curso superior, ou de um professor efectivo do Liceu de Salazar, designado pelo governador-geral ;
+
+7.º Os termos de exames e de passagens por média serão lavrados em livros devidamente autenticados, fornecidos para esse efeito pela Repartição Central de Tnstrução Pública, os quais serio arrecadados no Liceu de Salazar, de Lourenço Marques, a cuja secretaria competirá passar as respectivas certidões e diplomas como se os actos nele se honvessem realizado ;
+
+8.º Competirá aos serviços oficiais de inspecção do ensino, com a colaboração especializada de funcionários dos serviços de instrução da colónia, promover as necessárias e oportunas inspecções ao Instituto ;
+
+9.º O Governo-Geral adoptará, dentro da sua competência legislativa e de acordo com o prelado, as providências regulamentares que julgue convenientes para a execução da presente portaria e bem assim dos preceitos do Estatuto do Ensino Liceal em vigor na colónia.
+
+Para ser publicata no «Boletim Oficial» de todas as colónias.
+
+Ministério das Colónias, 7 de Julho de 1948. — O Ministro das Colónias, Teófilo Duarte.
+
+DOC
+
+Junta das Missões Geográficas e de Investigações

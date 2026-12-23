@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4765-1926-161291
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4765-1926-161291
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/26600/20872088.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:52:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 52947813319f5d4b896c414efd81a5b43f3b6422275998133c64e638a0997d91
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,62 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:52:25Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4765
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/26600/20872088.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/26600/20872088.pdf)
+
+Manda o Govêrno da República Pertaguesa, pelo Ministro da Marinha, que o cruzador Chrvalho Araújo passe ao estado do meio armamento, com a seguinte lotação : . a Oficiais
+
+Capitão de fragata, encarregado de comando. - 1 Primeiros ou Segundos tementes. . cv. 2. Capitão-tenente-ou primeiro tenente engenheiro maquinista. «cc. cccrcccre. 1 “Oficial da administração naval . ...... 1 5
+
+Sargentos e praças
+
+Brigada de marinheiros:
+
+Primeiro sargento de manobra . ...... 1 Primeiros ou segundos sargentos de manobra 3 Sargento enfermeiro. . ......... 1 Sargento artífice earpinteiro . ....... 1 Cabo demanobra. ............ 4 Marinheiros de manobra. crer. T Grumetos de manobra. .. cc. 12 Marinheiros sinaleiros . .. cervc..s 2 Desponseiros. .....cc.... .2 Segundos cozinheiros . .......... 2 Criados de câmara . ........... 2 34
+
+Brigada de artilheiros :
+
+Primeiros ou segundos sargentos artilheiros. . 3 Cabo artilheiro. ......c.c.c.c..c. 41 Marinheiros artilheiros. +... ...... 16 20
+
+Brigada de mecânicos:
+
+Sargento ajudante condutor de máquinas. ! Primeiros sargentos condutores de máquinas 2 Segundo sargento condutor de máquinas +... 1
+
+Sargento telegrafista. . .......... 1
+
+Sargento artífice serralheiro . . ..... 1
+
+Sargento torpedeiro electricista. . ..... 1
+
+Cabos fogueiros .........cc... 2
+
+Cabo torpedeiro .............a
+
+Marinheiro telegrafista. . ......... 1
+
+Marinheiros torpedeiros . . ........ 2
+
+Marinheiros fogueiros . .......... 8
+
+Grumetes fogueiros . . .......,.. 8 29
+
+Total. ....... 88. Paços do Govêrno da República, 23 de Novembro de 1926. O Ministro da Marinha, Jaime Afreixo.
+
+DDD
+
+MINISTÉRIO DO COMERCIO E COMUNICAÇÕES

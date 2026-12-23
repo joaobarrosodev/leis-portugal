@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4330-1918-167426
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4330-1918-167426
+  content_url: https://files.diariodarepublica.pt/1s/1918/05/11900/08480849.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:10:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c77f3f7ec25ef695ed244c381fcbf6dfd91a2e6714821845b470622b8abea3dd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:10:28Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4330
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/11900/08480849.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/11900/08480849.pdf)
+
+Considerando que os oficiais da armada reformados que tenham prestado serviço, no activo, em Ministérios estranhos ao da Marinha, recebem a sua pensão de reforma, dividida em cotas-partes; por êsses Ministérios 'é pelo Ministério da Marinha em virtude da lei de & de Julho de 1913 e da portaria de 4 de Dezembro de 1913, o que constitui para aqueles oficiais dificuldades em re; ceber os vencimentos, que não têm razão de existir:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Ficam revogados o artigo 3.º da lei de 8 de Julho de 1913 e a portaria de 4 de Dezembro do mesmo ano, -
+
+Art. 2.º Os oficiais da armada reformados receberão rela Secretaria de Estado da Marinha a totalidade da pensão de reforma que lhes tenha sido atribuída pelo decreto que os reformou.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execnção do presente decreto com fórça do lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+ÔÓ Secretário de Estado da Marinha o faça publicar. "81 DE MAIO DE 1918
+
+Paços do Govêrno. da República, 24.de Maio de 1918. — Smónio Pars— João Tamagnini de Sousa Barbosa — Alberto Osório de Castro — Francisco Xavier Esteves — Amilcar Castro de Abreu e Mota —José Carlos dai Maia — Joaquim do Espírito Santo Lima — Joaquim Mendes do Amaral — Alexandre José Botelho de Vasconcelos e Sa— José Alfredo Mendes de Magalhães — Henrique Forbes de Bessa — Eduardo Fernandes de Oliveira — António Maria de Azevedo Machado Santos.

@@ -136,11 +136,11 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Vale de Gato e Escadas», sitos na freguesia do Couço, município de Coruche, com uma área de 1388,9750 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada pelo período de 12 anos a Emílio Infante da Câmara, entidade equiparada a pessoa colectiva com o n.º 803975937 e sede na Quinta de Santo Isidro, Vale Figueira, a zona de caça turística do Vale do Gato (processo n.º 1967 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada pelo período de 12 anos a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística do Vale do Gato (processo n.º 1967 da Direcção-Geral das Florestas).
 
-3.º Emílio Infante da Câmara, como entidade gestora da zona de caça turística concedida pela presente portaria, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe foram aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pela presente portaria, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe foram aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
-4.º Emílio Infante da Câmara fica ainda obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, designadamente a apresentar na Direcção-Geral do Turismo, no prazo de seis meses, o projecto de recuperação do pavilhão de caça, devidamente equipado, cuja execução deverá estar concluída no prazo de dois anos. Deverá ainda ser legalizado o alojamento existente.
+4.º [nome] fica ainda obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, designadamente a apresentar na Direcção-Geral do Turismo, no prazo de seis meses, o projecto de recuperação do pavilhão de caça, devidamente equipado, cuja execução deverá estar concluída no prazo de dois anos. Deverá ainda ser legalizado o alojamento existente.
 
 5.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

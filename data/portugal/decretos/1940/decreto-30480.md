@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30480-1940-180238
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30480-1940-180238
+  content_url: https://files.diariodarepublica.pt/1s/1940/05/12400/06450645.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:25:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4e09e9f3da610c412aaae4011389f71c3bf51f889eba84dbb94931d26cf9f22b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:25:38Z'
+  checked_at: '2026-12-23T14:48:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30480
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/05/12400/06450645.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/05/12400/06450645.pdf)
+
+Considerando que alguns contratos de concessão de serviços públicos celebrados quer pelo Estado quer pelos conpos administrativos contêm cláusulas em que se estipulam obrigações respeitantes à criação, manutenção e regime orgânico de instituições de previdência destinadas a beneficiar o pessoal das emprêsas concessio- | nárias;
+
+Considerando que êsses contratos foram, na quási totalidade, celebrados em época anterior à generalização das bases técnicas presentemente adoptadas para a organização das instituições de previdência social;
+
+“Considerando a necessidade de integrar as instituições assim criadas na disciplina jurídica e nos preceitos actuariais impostos pela lei n.º 1:884, de 16 de Março de 1935, e pelo decreto n.º 28:321, de 27 de Dezembro de 1937, e de evitar que as modificações deterlidoras do contrato de concessão.
+
+Nestes termos:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Compete ao Sub-Secretariado das Corporações e Previdência Social regular equitativamente, por despacho para cada caso, os termos em que as emprêsas concessionárias de serviços públicos deverão dar cumprimento às cláusulas dos contratos de concessão relativas às instituições de previdência criadas em benefício do respectivo pessoal, podendo os direitos e deveres dos reformados ou pensionistas, contribuintes e bene-. ficiários, aguardando ou não aposentação, ser modificalos de harmonia com a legislação vigente e na medida que o exija a regularização técnica das instituições já existenies.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêmo da República, 29 de ' Maio de 1940. — Anvónio Óscar nx Hragoso CARMONA — Antório de Oliveira Salazar.
+
+ELDDDDD DADA DD DDS

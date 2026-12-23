@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/30478-1940-180243
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/30478-1940-180243
+  content_url: https://files.diariodarepublica.pt/1s/1940/05/12300/06430643.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:25:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5f2b824e1c002d32cbc24719369a190269ca1d2e1846481fd90117372bb22081
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:25:38Z'
+  checked_at: '2026-12-23T14:48:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 30478
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/05/12300/06430643.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/05/12300/06430643.pdf)
+
+Reconhecendo-se a necessidade de criar mais alguns tipos de anúncios e modificar algumas das taxas fixadas pelo decreto n.º 29:838, de 18 de Agosto de 1939, para exploração, pela Administração Geral dos Correios, Telégrafos e Telefones, dos serviços de anúncios nas listas dos assinantes dos telefones e nas máquinas de inutilização de selos ;
+
+Com fundamento no disposto na base v da lei n.º 1:959, de 3 de Agosto de 19837, e no artigo 2.º do decreto n.º 28:256, de 6 de Dezembro de 19837;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º As taxas dos anúncios nas listas dos telefones serão, para uma tiragem de 10:000 listas, as estabelecidas no artigo 1.º do decreto n.º 29:838; para uma tiragem de 20:000 listas aquelas taxas acrescidas de 20 por cento; em 30:000 listas mais 30 por cento; em 40:000 listas mais 40 por cento, e assim sucessivamente, isto é, por cada grupo a mais de 10:000 listas a percentagem subirá de 10 por cento.
+
+§ único. À taxa para os marcadores das listas dos telefones será de 1504 em 10:000 listas, aplicando-se também aps marcadores as percentagens estabelecidas no corpo dêste artigo.
+
+Art. 2.º E permitido utilizar as máquinas de carimbar correspondência para fins de propaganda mediante o pagamento da taxa de 5008 por cada máquina de uma estação e por um período de sessenta dias.
+
+8 1.º A despesa com a aquisição, por parte da Administração Geral dos Correios, Telégrafos e Telefones, do rôlo com o motivo de propaganda é de conta do interessado.
+
+8 2.º Todo o motivo de propaganda fica sujeito à aprovação do administrador geral.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 28 de Maio de 1940. — António Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Duarte Pacheco.
+
+DCD DDD DDD DDS DCD

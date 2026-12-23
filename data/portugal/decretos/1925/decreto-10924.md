@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10924-1925-211274
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10924-1925-211274
+  content_url: https://files.diariodarepublica.pt/1s/1925/07/15600/07830783.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:18:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1c6c59d1a0c9f139182015b332b32e17d2f391983252eb0217a804e9d8004ac2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:18:05Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10924
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/15600/07830783.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/15600/07830783.pdf)
+
+Tendo a Comissão Venatória Regional do Sal, no uso da faculdado quo lhe confere o artigo 25.º da lei n.º 15, de 7 do Julho de 1913, solicitado do Govêrno a suspensão temporária. do direito de caçar a .caça indígena nos seu iminente esgotamento e por proposta das respectivas comissões venatórias concelhias: hei por bem, usando da faculdade que me confere o n.º 3º do artigo 47.º da Constituição Política da República Portuguesa, decretar o seguinte: .
+
+Artigo 1.º É proibido caçar caça indígena no concelho de Fronteira durante o mês de Setembro do corrente ano, e é igualmente proibida a mesma caça no concelho ag TO desde 1 do referido mês até 15 de Fevereiro de 1926. -
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 15 de Julho de 1925.— MAnvEL TEIXEIRA GoMEs — Germano Lopes Martins.

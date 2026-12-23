@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5563-1919-204023
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5563-1919-204023
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09800/08100811.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:54:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4b88507a032ef11918dfe37b7b17b6e11be5a0315c8917c9868a45105bb2c6dc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:54:26Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5563
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09800/08100811.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09800/08100811.pdf)
+
+Usando da faculdade conferida ao Goygrno: pela ars tigo 45.º do decreto com fórça de lei n.º .5:336; de. 24 de Março de .1919, que. organizoy o serviço das Estolas Móveis ;
+
+Sob proposta do Ministério da Instrução Pública, cumpridas as disposições do § 3.º do art. 34.º da lei de 9 de Setembro de 1908, tendo ouvido o Conselho de Ministros : )
+
+Hei por bem decretar que no Ministério das Finanças seja aberto, a favor do Ministério da Instiução Pública, um crédito especial da quantia de 15.100$, destinado a ocorrer ao pagamento dos vencimentos do pessoal dos quadros das Escolas Móveis, ajudas de custo e despesas e transporte dos inspectores das mesmag escolas, durante o ano económico de 1918-1919.
+
+A referida importância será inscrita no capitulo 3.º do orçamento da despesa ordinária do Ministério da Instrução Pública, autorizado pelo decreto com fôrça de lei n.º 4:601, de 14 de Julho do 1918, nos artigos adianto designados e sob as rubricas. respectivamente indicadas, adicionando-se ao referido crédito a quantia de 13.400$. que, das dotações no mesmo orçamento consignadas com aplicação ao serviço das Escolas Móveis, transita para constituição das dotações aplicáveis ao pagamento dos encargos resultantes .da reorganização das mesmas escolas, porfazondo assim a dotação dos novos serviços a importância de 28.500$, descrita nos termos seguintes :
+
+Escolas Móreis fDecroto com fôrça de lei n:º 5:895$, de 24 de Março de 191!)
+
+Artigo 16.º — Pessoal : Vencimentos do pessoal dus qua-
+
+) ros 24400800 Artigo 16.º-A — Abonos variáveis: “ajudas de custo é Vo.
+
+. despesas de transporte dos inspectores das mesmas escolas. . . .'. .. £00 Artigo 18.º — Material o despesas diversas. . ....
+
+* Das dotações inicialmente inscritas no orçamento do corrente any económico. com aplicação ao serviço das Escolas Móveis são transferidas, para dotação dos novos serviços, as quantias seguintes : ”
+
+Do artigo 16.º — Vencimentos 9.500$00
+
+Do artigo 17.º . 2... 2... 00800
+
+Do artigo 18.º — Despesas de expediente, ete.. . .'. - - 3.600$00
+
+O Conselhó Superior da Administração Financeira do Estado julgou 6ste crédito nos termos, legais de ser decretado. o .
+
+O Presidente do Ministério e os Ministros. de todas as Repartições assim o tenham entendido e façam execn-! tar. Paços do Governo da República, 10 dg Maio de 1919. — João po Canro E Castro SILVA ANTUNES — Domingos Leite Pereira — António Joaquim Crânio — Amilcar da Silva Ramada Curto — António Maria Bap-. tista— Vitor José de Deus: de Macedo Pinto — Xavier da Silva Júnior — Júlio do Patrocinio Martins — João Lopes Soares — Leonardo José Coimbra — Jorge de Vasconcelos: Nunes — Luis de Brito Guimarães. -
+
+EXPEDITO COCO

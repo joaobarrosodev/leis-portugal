@@ -87,7 +87,7 @@ Acordam no Tribunal Constitucional:
 
 I — Enquadramento da questão
 
-1 — A., L.da, sociedade comercial por quotas de res­ponsabilidade limitada, com sede na …, …, …, Vila do Conde, instaurou no Tribunal Judicial da Comarca de Vila do Conde, contra B., residente na Rua …, …, Póvoa do Varzim, e C., resi­dente na Rua …, Murtosa, Estarreja, execução sumária para pagamento de quantia certa, titulada por uma letra de câmbio emitida e pagável em território português, na qual foi desatendido um requerimento complementar da exequente em que se pedia a aplicação do disposto na Portaria n.º 581/83, de 18 de Maio, por força do preceituado no artigo 4.º do Decreto-Lei n.º 262/83, de 16 de Junho, pois que se houve este último normativo como violador do texto constitucional.
+1 — A., L.da, sociedade comercial por quotas de res­ponsabilidade limitada, com sede na …, …, …, Vila do Conde, instaurou no Tribunal Judicial da Comarca de Vila do Conde, contra B., residente na [morada], e C., resi­dente na Rua …, Murtosa, Estarreja, execução sumária para pagamento de quantia certa, titulada por uma letra de câmbio emitida e pagável em território português, na qual foi desatendido um requerimento complementar da exequente em que se pedia a aplicação do disposto na Portaria n.º 581/83, de 18 de Maio, por força do preceituado no artigo 4.º do Decreto-Lei n.º 262/83, de 16 de Junho, pois que se houve este último normativo como violador do texto constitucional.
 
 O despacho em causa ateve-se, além de outras, às seguintes considerações:
 

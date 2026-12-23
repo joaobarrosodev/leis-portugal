@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8375-1936-686632
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8375-1936-686632
+  content_url: https://files.diariodarepublica.pt/1s/1936/03/05000/02670267.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:30:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1f886ba72b7712af5902778b70d0f31d24241f13ef811943309c94c65ba84e63
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:30:45Z'
+  checked_at: '2026-12-23T14:48:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8375
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/05000/02670267.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/03/05000/02670267.pdf)
+
+Atendendo ao que foi solicitado pela Camara Municipal do concelho de Montemor-o-Velho e tendo em consideração o parecer da comissão de heráldica da Associação dos Arqueólogos Portugueses: manda o Govêrno da República Portaguesa, pelo Ministro do Interior, que a constituição heráldica da bandeira, armas e sêlo do referido Município seja como segue:
+
+Bandeira: esquartelada de amarelo e negro. Cordões e borlas de ouro e de negro. Hasta e lança douradas.
+
+Armas: de púrpura com um castelo de ouro aberto e iluminado de negro. À tôrre central carregada por uma quina de Portugal antigo. O castelo acompanhado por duas flores de lis, de ouro. Em contrachefe três faixas ondadas, duas de prata o uma de azul. Coroa mural de prata de quatro tórres. Listel branco com os dizeres «Vila do Montemor-o-Velho», de negro.
+
+Selo : circular, tendo ao centro as peças das armas, sem indicação dos esmaltes. Em volta, dentro de círculos concêntricos, os dizeros «Câmara Municipal de Montemor-o-Velho».
+
+Ministério do Interior, 2 de Março de 1986. — O Minisiro do Interior, Mário Pais de Sousa.

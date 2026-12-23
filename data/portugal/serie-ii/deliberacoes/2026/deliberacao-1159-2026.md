@@ -108,7 +108,7 @@ Síntese curricular
 
 Nome: José Alberto Neto Paulino.
 
-Data de nascimento: 03/09/1967.
+Data de nascimento: [data].
 
 Nacionalidade: portuguesa.
 

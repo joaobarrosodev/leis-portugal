@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32358-1942-343895
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32358-1942-343895
+  content_url: https://files.diariodarepublica.pt/1s/1942/11/25500/13651366.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:46:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 80c2f91272a1950aa10ae4060d9960be22237dbc5aae006e3c62476755dcd884
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:46:42Z'
+  checked_at: '2026-12-23T14:48:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32358
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/11/25500/13651366.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/11/25500/13651366.pdf)
+
+Com fundamento nas disposições do artigo 35.º e sua alínea c) do decreto n.º 18:381, de 24 de Maio de 1930, depois de ouvido o Ministro das Finanças, nos termos do n.º 1) do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1933;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu pro-“mulgo o seguinte:
+
+Artigo 1.º E aberto no Ministério das Finanças, a favor do mesmo Ministério, um crédito especial da quantia de 50.000$, destinado a reforçar a verba de 300.000$ inscrita no n.º 3) do artigo 247.º, capítulo 13.º, do orçamento respeitante ao corrente ano económico do referido Ministério. ,
+
+Art. 2.º E anulada a importância de 50.000$ na verba de 2:600.000$ descrita no n.º 1) do artigo 166.º, capítulo 10.º, do orçamento do Ministério das Finanças aprovado para O ano econômico corrente.
+
+ste crédito foi registado na Direcção Geral da Con- tabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nôle se contém.
+
+Paços do Govêrno da República, 4 de Novembro de 1949. — ANTÓNIO ÓsCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite.

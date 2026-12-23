@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:15669
 title: Autorização da CNPD n.º 1729/2009
 short_title: null
-summary: PAULO SÉRGIO DOS REIS SARAIVA PINA — Estudo clinico/ experimental, não controlado, envolvendo doentes consecutivos
-  com cancro e dor oncológica.
+summary: '[nome] — Estudo clinico/ experimental, não controlado, envolvendo doentes consecutivos com cancro e dor oncológica.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PAULO SÉRGIO DOS REIS SARAIVA PINA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 886/09
 AUTORIZAÇÃO N.º 1729/2009
-Paulo Sérgio dos Reis Saraiva Pina notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional retrospectivo designado "A complexidade do tratamento da dor oncológica: a intensidade da dor como factor preditivo".
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional retrospectivo designado "A complexidade do tratamento da dor oncológica: a intensidade da dor como factor preditivo".
 Os dados serão recolhidos através do acesso ao processo clínico do doente.
 Aos doentes que reúnam os critérios de inclusão no estudo, será solicitado, pelo seu médico assistente participante, no âmbito da consulta, o consentimento para a sua participação no estudo e consequente recolha de dados pessoais.
 As declarações de consentimento são guardadas pelo médico assistente.
@@ -97,7 +96,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Paulo Sérgio dos Reis Saraiva Pina
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional retrospectivo designado "A complexidade do tratamento da dor oncológica: a intensidade da dor como factor preditivo".
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (idade, sexo, estado civil, n° de filhos, co-habitação, cuidador, profissão, escolaridade e rendimentos -superior ou inferior ao salário mínimo), co-mobilidades, função cognitiva, stress psicológico, dependências, características do cancro e características do tratamento.
 Entidades a quem podem ser comunicados: Não há.

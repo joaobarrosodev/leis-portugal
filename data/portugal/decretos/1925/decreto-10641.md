@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10641-1925-437021
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10641-1925-437021
+  content_url: https://files.diariodarepublica.pt/1s/1925/03/06600/03330333.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:39:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1b9cd52c3bf93414ad5484fad08073c232b7da3edeece0a214578548cccf4b2f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:39:12Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10641
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/06600/03330333.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/06600/03330333.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos e nos termos do artigo 104.º da lei de 20 de Abril de 191i: hei por bem. decretar que à Câmara Municipal do concelho do Oeiras, distrito de Lisboa, seja detinitivamente cedido, para aí construir um telheiro destinado à recolha das carroças do município, um pequeno guintal com a área de 63 metros quadrados, anexo à capela de Nossa Senhora da Lapa, no lugar da Porcaihota, freguesia da Amadora. *
+
+.A entidade cessionária pagará à Comissão Central de Execução da Tei da Separação, por intermédio da sua de mais de duas páginas 830 por cada dnas páginas t de 24-1x-1924, tôm 40 por cento de abatimento.
+
+detegada no concelho de Oeiras 6 logo após a publicação deste diploma, para os efeitos do citado artigo 104.º, a indemnização única de 2005, caducando a cedência se ao terreno cedido fôr dada aplicação diversa, sem que a cessionária tenha direito a qualquer indemnização ou restituição.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do CGovêrno da República, 26 de Março de 1925. — MANUEL TEIXEIRA Goxes — Adolfo Augusto de Oliveira Coutinho.

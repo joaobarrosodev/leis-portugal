@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12089-1947-638929
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12089-1947-638929
+  content_url: https://files.diariodarepublica.pt/1s/1947/10/24900/10701070.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:48:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bc1c6c70e8f89774d4d759580447670052ed885570acfe485926f0b50c6903c4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:48:08Z'
+  checked_at: '2026-12-23T14:48:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12089
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/10/24900/10701070.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/10/24900/10701070.pdf)
+
+Considerando o proposto pela Comissão-de Viticultura da Região dos Vinhos Verdes e pela Junta Nacional do Vinho : manda o-Governo da República Portuguesa, pelo Ministro da Economia, ao abrigo do disposto no artigo 3.º do decreto-lei n.º 31:665, de 10 de Outubro de 194], na alínea e) do artigo 14.º e no artigo 22.º ambos do deereto-lei n.º 35:846, de 2 de Setembro de 1946, o seguinte : -
+
+1.º São autorizados, a partir da data da publicação desta portaria, a compra e venda e o trânsito de vinhos verdes na área de acção da Comissão de Viticultura da Região dos Vinhos Verdes e a exportação desses mesmos “vinhos.
+
+2.º São autorizados, a partir do dia 1 de Novembro de 1947, a compra e venda e o trânsito de vinhos comuns ou de pasto, por-grosso ou a retalho, simples ou misturados, nas restantes regiões do País.
+
+3.º As graduações alcoólicas mínimas dos vinhos comúns maduros, de pasto ou de consumo, a vender ou a expor à venda directamente ao público na campanha vinícola que se inicia no dia 1 de Novembro de 1947 serão:
+
+a) 12 graus centesimais nos distritos de Leiria, Castelo, Branco, Beja, Evora, Portalegre, Setúbal, Lisboa, Santarém e Faro;
+
+b) 11,5 graus centesimais na área da delegação do Grémio dos Armazenistas de Vinhos na cidade do Porto;
+
+c) 11 graus centesimais nos distritos de Vila Real, Bragança, Guarda e Coimbra e nos concelhos de Anadia, Mealhada e Oliveira do Bairro, do distrito de Aveiro;
+
+d) 10 graus centesimais na parte do distrito de Viseu não incluída na área da Federação dos Vinicultores do Dão e nos concelhos do distrito de Aveiro não mencionados na alinea c).
+
+4.º A partir de 1 de Novembro: de 1947 os limites mfnimos do extracto correcto, por litro, dos vinhos de consumo a vender ou a expor à venda directamente ao público, e ainda dos armazenados 'em estabelecimentos de venda directa ao público, serão de 17, 19 e 21 gramas, respectivamente para os vinhos brancos, palhetes e tintos.
+
+Ministério da Economia, 27 de Outubro de 1947. Pelo Ministro da Economia, José Augusto Correia de Barros, Subsecretário de Estado do Comércio e Indústria.

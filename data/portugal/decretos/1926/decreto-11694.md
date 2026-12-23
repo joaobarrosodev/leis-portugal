@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o número do diploma que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11694-1926-153502
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11694-1926-153502
+  content_url: https://files.diariodarepublica.pt/1s/1926/05/11200/05380539.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:47:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bd2935282dd1e8e36b15218b459a291eebc29ab8d1cea87409748c2c74159dd7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:47:37Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11694
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/11200/05380539.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/05/11200/05380539.pdf)
+
+Tendo sido restabelecido pelo decreto com fôrça de lei n:º 5:699, de 10 de Maio de 1919, o lugar de segundos comandantes de regimento, pela necessidade que a prática demonstrou da existência desta função;
+
+Considerando que o decreto n.º 9:674, de 13 de Maio de 1924, que extinguiu os quadros permanentes das unidades de reserva, passando para as unidades activas os serviços correspondentes àquelas, atribufu aos oficiais superiores imediatos aos comandantes a direcção daqueles serviços e não teve em vista o decreto n.º 5:699, que determinava que para os lugares de segundos comandaates fóssem nomeados os oficiais que excedessem os respectivos quadros ;
+
+Considerando que é contra a orgânica militar que no quadro de qualquer arma ou serviço haja maior número de oficiais num pôsto do que no imediatamente inferior, o que se dá presentemente na arma de infantaria, depois da promulgação do decreto supramencionado ;
+
+Considerando que, tendo sido criados serviços durante e depois da guerra que esta mostrou serem necessários e imprescindíveis, não é lógico que se reduzam quadros emquanto por uma nova reorganização do exército se não fixem outros em harmonia com essa organização :
+
+Hei por bem, sob proposta do Ministro da Guerra, decretar -o seguinte:
+
+Artigo 1.º Não tem aplicação, até que sejam revistos os quadros dos oficiais, a disposição do artigo 2.º do decreto n.º.9:674, de 13 de Maio de 1924, na parte respeitante aos tenentes-coronéis da arma de infantaria, cujo quadro continuará a ser de 54, conforme o disposto no artigo 1.º da lei de 28 de Junho de 1912.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Guerra o faça publicar. Paços do Govêrno da República, 25 de Maio de 1926. — BERNARDINO MacHaDO — José Esteves da Conceição Mascarenhas.
+
+Direcção Geral dos Serviços Administrativos do Exército
+
+' 2,* Repartição

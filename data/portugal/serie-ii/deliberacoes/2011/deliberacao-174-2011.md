@@ -101,7 +101,7 @@ Nos termos e para os efeitos do disposto no artigo 13.º-B do [Decreto-Lei n.º 
 
 1 - Senhor João Pedro Cortez Moraes Rodrigues - Presidente não Executivo
 
-Data de nascimento: 17/12/1970
+Data de nascimento: [data]
 
 Elementos Curriculares
 
@@ -121,7 +121,7 @@ Remunerações totais, ilíquidas anuais previstas no contrato de gestão: Não 
 
 2 - Miguel Augusto Salgueiro da Silva Ferreira - Vogal Executivo
 
-Data de nascimento: 17/01/1970
+Data de nascimento: [data]
 
 Elementos Curriculares
 
@@ -139,7 +139,7 @@ Remunerações totais, ilíquidas anuais previstas no contrato de gestão: 91.25
 
 3 - Senhor José Manuel Reis Catalão Mil-Homens - Vogal Executivo
 
-Data de nascimento: 17/12/1951
+Data de nascimento: [data]
 
 Elementos Curriculares
 
@@ -157,7 +157,7 @@ Remunerações totais, ilíquidas anuais previstas no contrato de gestão: 91.25
 
 4 - Senhor António Edmundo Freire Ribeiro - Vogal Não Executivo
 
-Data de nascimento: 30/08/1964
+Data de nascimento: [data]
 
 Elementos Curriculares
 
@@ -175,7 +175,7 @@ Foi eleito Presidente da Câmara Municipal de Figueira de Castelo Rodrigo em 9 d
 
 5 - Senhor Amândio Manuel Ferreira Melo - Vogal Não Executivo
 
-Data de nascimento: 06/11/1951
+Data de nascimento: [data]
 
 Elementos Curriculares/ Distinções Honoríficas
 

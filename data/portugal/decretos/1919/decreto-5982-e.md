@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5982-e-1919-333786
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5982-e-1919-333786
+  content_url: https://files.diariodarepublica.pt/1s/1919/07/15001/1840B1840C.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:36:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 53331a00f9388224807f88eed9fca735dd30305e7ca3f09d7c46bfe27398618a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:36:40Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5982-E
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/15001/1840B1840C.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/15001/1840B1840C.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no artigo 15.º da lei de 30 de Junho de 1913, e de harmonia com o artigo 4.º da lei de 29 de Abril do mesmo ano: hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+aberto no Ministério das Finanças, e a seu favor, um crédito especial da quantia de 3.301$75 destinada a reforçar a verba de 3.000$ descrita no orçamento decretado para o ano econômico de 1918-1919, no capítulo 5.º «Subsídios e compensações», artigo 22.º «Subsídios variáveis»— «a Junta Autónoma do Rio Lis», a fim de se ocorrer ao pagamento, à aludida Junta, daquela importância, devendo, no orçamento da receita para o mesmo ano económico, deserever-se quantia igual à do presente crédito, visto já ter sido arrecadada.
+
+meto
+
+Êste crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2, de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Snperior de Finanças, nos da alínea a) do D.º 2.º do artigo 13.º do regimento do mesmo Conselho, de 17 de Agosto de 1915.
+
+O Presidente do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do CGrovêrno da República, 30 de Julho de 1919. — João po Caxto E CAsTRO SILVA ANTUNES— Alfredo Ernesto de Sá Cardoso — Artur Alberto Camacho Lopes Cardoso— Francisco da Cunhk Rêgo Chaves — Helder Armando dos Santos Ribeiro — Silvério Ribeiro da Rocha e Cunha — João Carlos de Melo Barreto — Ernesto Júlio Navarro — Alfredo Rodrigues Gaspar-—-Joaquim José de Oliveira — Jos é Domingues dos Santos — Cê. , sar Justino de Lima Alves.

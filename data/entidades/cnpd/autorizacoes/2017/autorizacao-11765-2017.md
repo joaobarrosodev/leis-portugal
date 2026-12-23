@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:111537
 title: Autorização da CNPD n.º 11765/2017
 short_title: null
-summary: Ana Cristina Fontes da Costa — Estudo Clínico
+summary: '[nome] — Estudo Clínico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Cristina Fontes da Costa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 11765
 /2017
 I. Pedido
-Ana Cristina Fontes da Costa, no âmbito de projeto de investigação de pós-Doutoramento em
+[nome], no âmbito de projeto de investigação de pós-Doutoramento em
 Psicologia na Faculdade Psicologia e de Ciências da Educação da Universidade do Porto, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais para realização de um estudo intitulado "Dinâmicas das Teorias Implícitas da
 Inteligência Emocional e do Rendimento Académico: um estudo longitudinal no ensino secundário".
 Trata-se de projeto de investigação cujo objetivo consiste em compreender o impacto das teorias implícitas de inteligência Emocional (IE) e de inteligência Geral (IG) na IE dos alunos e no seu desempenho académico no ensino secundário português.
@@ -119,7 +119,7 @@ Com esta exceção, considera-se que a informação tratada é recolhida de form
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da
 LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Cristina Fontes da Costa;
+Responsável pelo tratamento: [nome];
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976832 www.cnpd.pt 21 393 00 39

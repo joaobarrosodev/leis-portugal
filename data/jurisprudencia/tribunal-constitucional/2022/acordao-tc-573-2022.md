@@ -261,7 +261,7 @@ Efetivamente, os depositantes e aqui reclamantes - através do aqui 2.ºA., Arqu
 
 18.
 
-Este reconhecimento foi confirmado pela arguida Nathalie Cabral [11] que em sede de inquérito invocou em os depositantes solicitaram um cartão «PARA ATIVAR A "VIA VERDE"» (cf. pág. 6 do despacho de arquivamento, e ponto 2.1.27. do Acórdão do TRL de 12-05-2021).
+Este reconhecimento foi confirmado pela arguida [nome] [11] que em sede de inquérito invocou em os depositantes solicitaram um cartão «PARA ATIVAR A "VIA VERDE"» (cf. pág. 6 do despacho de arquivamento, e ponto 2.1.27. do Acórdão do TRL de 12-05-2021).
 
 19.
 

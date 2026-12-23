@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31609-1941-369377
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31609-1941-369377
+  content_url: https://files.diariodarepublica.pt/1s/1941/11/25500/09650966.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:36:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 050981998397babba6fe99be149792d54f192ae8ef1f6fdd960cb3e6e6390b0e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:36:37Z'
+  checked_at: '2026-12-23T14:48:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31609
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/11/25500/09650966.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/11/25500/09650966.pdf)
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial;
+
+Usando da faculdade conferida pelo artigo 10.º da Carta Orgânica do Império: Colonial Português, e nos termos do § 2.º do mesmo artigo e do § 4.º do artigo 91.º, o Govêrno decreta é eu promulgo o seguinte:
+
+Artigo único. O artigo 87.º da organização dos serviços dos correios e telégrafos das colónias, aprovada por decrato n.º 15:490, de 18 de Maio de 1928, passa a ter a seguinte redacção :
+
+Artigo 87.º As taxas de juros das operações da Caixa Económica Postal serão fixadas, mediante proposta da comissão administrativa, pelo govêrno da colónia, que as comunicará ao Ministro das Colónias, justificando todas as alterações adoptadas.
+
+§ 1.º Os juros das importâncias depositadas nà Caixa Económica Postal começam a contar-so desde o dia 1 do mês imediato à realização do depósito o findarão com o último dia do mês anterior ao da data do saque.
+
+8 2.º Os juros capitalizados no dia 31 do Dezembro do cada ano começam a vencer juros desde osta data.
+
+8 3.º As fracções dos depósitos inforiores a 805 ouro não vencem juros.
+
+5 4.º As fracções que, nos tormos do parágrafo anterior, não vencom juros tôm direito a êles, quando completadas com depósito ultorior, desdo o dia primeiro do mês imediato àquelo em quo o forem. Deixa semelhantemento de vencer juros qualquer fracção desdo o último dia do mês anterior a qualquer saque quando por saldo dêste cla fique existindo.
+
+Led
+
+Publique-so e cumpra-se como nêlo so contém.
+
+Para ser publicado no «Boletim Oficial» de todas as colónias.
+
+Paços do Govôrno da República, 1 de Novembro de 1941. — AxTÔNIO Óscar DE FkaGoso CARMONA — António de Oliveira Salazar — Francisco José Vieira Machado.

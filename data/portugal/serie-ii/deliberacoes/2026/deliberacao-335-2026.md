@@ -102,7 +102,7 @@ Identificação:
 
 Nome: Cecília Pedro Gomes
 
-Data de nascimento: 4 de novembro de 1974
+Data de nascimento: [data]
 
 Formação Académica: Licenciatura em História da Arte
 

@@ -4,8 +4,8 @@ id: pt:dre:494496:por
 title: Portaria n.º 618/2009
 short_title: null
 summary: Extingue a zona de caça associativa do Monte Pereiral (processo n.º 3225-AFN) e concessiona, pelo período de seis
-  anos, a Celeste Maria Manso Vilela Pires a zona de caça turística do Pereiral, englobando vários prédios rústicos sitos
-  na freguesia de Monforte da Beira, município de Castelo Branco (processo n.º 5243-AFN)
+  anos, a [nome] a zona de caça turística do Pereiral, englobando vários prédios rústicos sitos na freguesia de Monforte da
+  Beira, município de Castelo Branco (processo n.º 5243-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -114,7 +114,7 @@ Apesar de a portaria acima referida prever a renovação automática da zona de 
 
 Considerando que, na sequência daquela denúncia, a concessão da zona de caça não pode ser renovada e que, nos termos da alínea d) do n.º 1 do artigo 50.º da legislação acima referida, tal facto implica a sua extinção por caducidade;
 
-Considerando que para os terrenos abrangidos pela mencionada zona de caça foi, entretanto, requerida a concessão de uma zona de caça turística a favor de Celeste Maria Manso Vilela Pires;
+Considerando que para os terrenos abrangidos pela mencionada zona de caça foi, entretanto, requerida a concessão de uma zona de caça turística a favor de [nome];
 
 Considerando que, nos termos do n.º 2 do artigo 50.º da citada legislação, a extinção de uma zona de caça é determinada por portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas:
 
@@ -124,7 +124,7 @@ Com base no disposto no artigo 46.º do [Decreto-Lei n.º 202/2004](https://diar
 
 1.º É extinta a zona de caça associativa do Monte Pereiral (processo n.º 3225-AFN).
 
-2.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente, a Celeste Maria Manso Vilela Pires, com o número de identificação fiscal 171927877 e sede na Cruz de Montalvão, Rua B, lote 18, 6000 Castelo Branco, a zona de caça turística do Pereiral (processo n.º 5243-AFN), englobando vários prédios rústicos, sitos na freguesia de Monforte da Beira, município de Castelo Branco, com a área de 691 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+2.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística do Pereiral (processo n.º 5243-AFN), englobando vários prédios rústicos, sitos na freguesia de Monforte da Beira, município de Castelo Branco, com a área de 691 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 3.º A concessão de terrenos incluídos em áreas classificadas poderá terminar, sem direito a indemnização, sempre que sejam introduzidas novas condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética com a conservação da natureza, até ao máximo de 10 % da área total da zona de caça.
 

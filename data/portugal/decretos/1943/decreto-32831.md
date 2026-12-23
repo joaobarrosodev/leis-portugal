@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32831-1943-397729
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32831-1943-397729
+  content_url: https://files.diariodarepublica.pt/1s/1943/06/11600/03500350.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:55:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: de5c9b74e4e56a335c8016eceb06a034ac4d8666e7c4631e50b6088bd4ec6354
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:55:30Z'
+  checked_at: '2026-12-23T14:48:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32831
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/06/11600/03500350.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/06/11600/03500350.pdf)
+
+Tendo em vista o artigo 28.º do Acto Colonial;
+
+Usando da faculdade conferida pelo artigo 10.º, § 1.º, n.º 1.º, da Carta Orgânica do Império Colonial, e nos termos do seu § 2.º, por motivo de urgência, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Nenhum funcionário do Estado ou dos corpos administrativos, civil ou militar, pode acumular o exercício do seu cargo ou função com o de quaisquer lugares nos organismos corporativos ou de coordenação económica, tanto coloniais como imperiais.
+
+§ 1.º Podem contudo os organismos a que se Tefere o corpo do artigo, mediante prévia autorização do Ministro das Colónias ou do governador da colónia (conforme o organismo abranja mais de uma colónia ou apenas uma), atribuir gratificações especiais a técnicos dn Estado ou dos corpos administrativos quando a sua intervenção fôr indispensável à realização dos fins ou dos deveres que a lei lhes impõe.
+
+§ 2.º Quando o governador der a autorização a que se refere o parágrafo anterior dará imediatamente conhecimento ao Ministro das Colónias, indicando o organismo que concedeu a gratificação, nome e categoria do funcionário que'a recebeu e circunstâncias que justificaram o procedimento havido.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 5-de Junho de 1943. — Antóxio Óscar DE Fragoso CARMONA — António de Oliveira Salazar — Francisco José Vieira Machado.
+
+luprknsa NACIONAL DE LisBoA

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7996-1922-569917
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7996-1922-569917
+  content_url: https://files.diariodarepublica.pt/1s/1922/01/02100/00810082.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:11:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2be2a27db3efacbd6773e784246a1d0db0f5324925fe1869ce9bb6493883980f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:11:25Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7996
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/01/02100/00810082.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/01/02100/00810082.pdf)
+
+Usando da faculdade que me confere o artigo 14.º da lei n.º 683, de 12 de Maio de 1917, 0 0 n.º 3.º do ar-—e II] ]— mm ima — tigo 47.º da Constituição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro das Finanças, decretar o seguinte: -
+
+Artigo 1.º É suprimido nm lugar, actualmente vago, de escrivão do Tribunal das Execuções Fiscais de Lis- boa.
+
+" § único. Da percentagem 'nas custas a que êsse funcionário tinha diroito, nos tormos do artigo 76.º do Código das, Execuções: Fiscais, ficam: pertencendo 1 por cento aos escrivães, 1 por cento mais àquele que fôr o chefe da Secretaria e 3 por cento aos ajudantes dos escrivãos. o
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govôrno da República, 28 de Janeiro de 1922. -— ANTÓNIO JOSÉ DE ALMEIDA — Vitorino Máximo de Carvalho Guimarães.

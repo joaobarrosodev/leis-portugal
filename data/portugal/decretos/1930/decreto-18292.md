@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18292-1930-224775
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18292-1930-224775
+  content_url: https://files.diariodarepublica.pt/1s/1930/05/10400/08250826.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:36:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0a25c0281a9ac50dd7af79ef004180a5523d79030e92ec4ae471a2a86dffae7b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:36:18Z'
+  checked_at: '2026-12-23T14:48:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18292
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/05/10400/08250826.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/05/10400/08250826.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto D.º 12:740, de 26 de Novembro do 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, do 9 de Abril de 1928, sob proposta do Ministro da Justiça e dos Cultos: hei por bem decretar, nos termos do artigo 104.º da lei de 20 de Abril de 1911, que à Junta de Freguesia do Vila Nova da Oliveirinha, concelho de Tábua, distrito de Coimbra, seja denitivamente cedida uma faixa de terreno contigaa à antiga residência paroquial da fregnesia, com um barracio em ruínas nessa faixa existente, à fim de aturço uma rua da povoação, alinhando-a com à Avenida de Antônio da Pádua, mediante a indemnização única, para os - efeitos do .eitado artigo 104.º, de 1008, a pagar à. Comissão Jurisdicional dos Bens Cultnáis, por intermédio da comissão sua delegada no concelho de Tábua, logo após a publicação deste diploma, que fica sem efeito se outro destino fôr dado ao prédio cedido ou se a demolição. das ruínos do barracão e o alargamento dá rua não ostiverem concluídos no prazo de seis meses, contados desta data, .
+
+'O Ministro da Justiça o dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno dai Repáblica, 2 de Maio de 1930. — ANTÓNIO OsCAR DE FRAcgoso CARMONA — Luis Maria Lopes da Fonseca.

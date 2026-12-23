@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28283-1937-436037
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28283-1937-436037
+  content_url: https://files.diariodarepublica.pt/1s/1937/12/29500/14761476.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:36:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bee1d6109102ed83ff8e467c0c09e97c76de7713696eaccebec6bf8477118cae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:36:25Z'
+  checked_at: '2026-12-23T14:48:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28283
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/12/29500/14761476.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/12/29500/14761476.pdf)
+
+Com fundamento nas disposições do artigo 3.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo; -
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É autorizada a 6.º Repartição da Direcção Geral da Contabilidade Pública a mandar satisfazer, sem dependência de quaisquer formalidades, em conta da verba de 300.000$ inscrita no artigo 283.º «Despesas de anos económicos findos», capitulo 9.º, do orçamento do Ministério da Marinha para o ano económico de 1937, a quantia de 1.816$13, correspondente a 2:421,50 francos ao câmbio de 875, e respeitante ao fornecimento de gasolina feito em 29 de Outubro de 1936 pela Base Aeronáutica de Brest ao hidro-avião Shark 74 quando êste aparelho foi a Inglaterra em missão do Ministério dos Negócios Estrangeiros.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 20 de Dezembro de 1987. — Axtónio Óscar DE Fragoso CagMoNA — dntónio de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaguim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheca — Pedro Teotónio Pereira — Rafael da Silva Neves Duque.

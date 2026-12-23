@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8903
 title: Autorização da CNPD n.º 650/2004
 short_title: null
-summary: TELES E PEREIRA, CONSULTADORIA EM TECNOLOGIAS DE INFORMAÇÃO — Biometria, assiduidade, impressão digital
+summary: '[nome], CONSULTADORIA EM TECNOLOGIAS DE INFORMAÇÃO — Biometria, assiduidade, impressão digital'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: TELES E PEREIRA, CONSULTADORIA EM TECNOLOGIAS DE INFORMAÇÃO'
+- 'Entidade: [nome], CONSULTADORIA EM TECNOLOGIAS DE INFORMAÇÃO'
 - 'Texto obtido por OCR em 7 de 7 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. 823/04
 AUTORIZAÇÃO N.° 650 /2004
-I - 1. Teles e Pereira, Ldª veio notificar à CNPD um tratamento de dados biométricos - impressão digital - que tem como finalidade o «registo de entradas e saídas dos trabalhadores», para o controlo de acessos e de assiduidade.
+[nome], Ldª veio notificar à CNPD um tratamento de dados biométricos - impressão digital - que tem como finalidade o «registo de entradas e saídas dos trabalhadores», para o controlo de acessos e de assiduidade.
 2. O tratamento notificado processa os seguintes dados: nome, registo das horas de entrada e saída de cada pessoa, e o template da impressão digital.
 Esta informação é enviada para a base de dados de gestão de pessoal que serve de suporte ao controlo de assiduidade e ao processamento de salários.
 3. As razões aduzidas para a implantação do sistema prendem-se apenas com as do registo e controlo do acesso e assiduidade dos funcionários.

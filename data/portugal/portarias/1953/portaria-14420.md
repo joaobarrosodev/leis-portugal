@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14420-1953-640108
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14420-1953-640108
+  content_url: https://files.diariodarepublica.pt/1s/1953/06/12400/08340834.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:50:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: defa70a26439fb59c1bd76b781a67d74f4563bb8a7ad0de2a6b3e5d478c58df9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:50:23Z'
+  checked_at: '2026-12-23T14:49:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14420
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/06/12400/08340834.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/06/12400/08340834.pdf)
+
+Considerando que os fundamentos que determinaram a publicação da Portaria n.º 13 060, de 2 de Fevereiro de 1950, justificam que se dê satisfação ao que foi últimamente solicitado pelos armadores da pesca de arrasto da zona norte: manda o Governo da República Portuguesa, pelo Ministro da Marinha, ao abrigo da faculdade conferida pelo artigo 7.º do Decreto n.º 36 615, de 24 de Novembro de 1947, que a suspensão permitida pela Portaria n.º 13 060, de 2 de Fevereiro de 1950, durante os meses de Julho a Dezembro, seja extensiva a todo o ano.
+
+Ministério da Marinha, 15 de Junho de 1953. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

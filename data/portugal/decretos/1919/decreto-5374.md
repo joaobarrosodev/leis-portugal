@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5374-1919-204661
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5374-1919-204661
+  content_url: https://files.diariodarepublica.pt/1s/1919/04/07400/06030603.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:56:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 43f76afec696cf459dfa5c114f9f899d860a0edbd109e5b87b3027eadfbb8ca2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:56:57Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5374
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/07400/06030603.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/04/07400/06030603.pdf)
+
+Atendendo a que se torna urgente remodelar e regular a constituição, funcionamento e serviço da Comissão de Reforma Penal e Prisional, criada pela lei de 29 de Janeiro de 1913, pois que a prática tem mostrado que a sua actual organização não satisfaz ao fim que se tove em vista;
+
+Atendendo a que não é o grande número de vogais das comissões o melhor factor para que essas comissões produzam trabalho útil e proveitoso, convindo, por isso, reduzir êsse número; . .
+
+Atendendo a que é necessário dar ôxecução ao disposto no artigo 50.º e seas parágrafos do decreto n.º 5:021, de 29 de Novembro de 1918;
+
+Usando da autorização concedida pelo artigo 51.º do mencionado decreto n.º 5:021 e artigo 1.º do decreto n.º 5:254, de 15 do Março de 1919:
+
+Hei por bem, sob proposta do Ministro da Justiça e dos Cuitos, decretar que a constituição, fancionamento e serviços -da Comissão de Reforma Penal e Prisional sejam remodelados e regulados pela forma seguinte: |
+
+1.º A Comissão será constituída por um magistrado judicial, um magistrado do Ministério Público ou um advogado, um professor de qualquer das Faculdades de Direito e o superintendente das escolas de reforma ou O director de um dos estabelecimentos prisionais de Lisboa, tendo dois vogais substitutos tirados livremente das DO GOVERNO Bomestro +... 12850 À O preço dos auâncios é de $%á a linha, acres
+
+. 0.» 6800 || clio de $01(5) de sêlo por cada um, devendo vir : re no. siea acompanhados das respectivas importância. As publicações Jiterárias de que se recebam 2 exempiares saunciam-se gratuitamento.
+
+mesmas classes. Em casos excepcionais, como os de elaboração de projectos de códigos, reforma dêstes ou de quaisquer importantes serviços prisiouais ou correccionais, poderá o Governo nomear, para tais fins, quaisquer vogais agregados, «que contudo não bencficiarão do disposto nos 8$ 1.º e 4.º do artigo 50.º do citado decreto de 29 ds Novembro do 1918.
+
+2.º À Comissão compete o desempenho das funções que lhe são atribuídas pelas leis vigentos o especialmente pela lei do 29 de Janeiro de 1913 e & 3.º do artigo 8.º da lei de 31 do Maio de 1913, na parte em que estiver ainda em vigor.
+
+3.º A Comissão realizará até quatro sessões cm cada mês, e u correspondência será dirigida ao presidento e por êle assinada, podendo, porêm, delegar no vogal nato à assinatura desta correspondência.
+
+4.º Ao secretário competo assistir às sessões, prestar os devidos esclarecimentos e informes, tomar apontamentos para as respectivas actas, lavrar estas c ostabelecer a ligação de serviços da Comissão com os da sua Repartição, promovendo nesta o cumprimento das deliberações e pareceres sujeitos a despacho do Ministro, o incumbindo, quando necessário, aos funcionário seus subordinados o desempenho é cooperação nos serviços a cargo da Comissão. |
+
+O Ministro da Justiça e dos Cultos o faça publicar. Paços do Govêrno da República, 31 de Março de 1919. — João DO Canto E CAsTRO SILVA ANTUNES — António Joaquim Grarjo.
+
+TCHECO EDIT IT

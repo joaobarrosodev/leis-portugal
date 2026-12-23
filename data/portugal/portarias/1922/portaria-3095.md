@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3095-1922-569355
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3095-1922-569355
+  content_url: https://files.diariodarepublica.pt/1s/1922/02/04100/01770178.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:46:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 726fcf2f360b83a633e9068b79fbf5fb45e7a05867e2c52334be3b275b09396c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:46:48Z'
+  checked_at: '2026-12-23T14:49:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3095
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/04100/01770178.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/04100/01770178.pdf)
+
+Não constando de diploma algum oficial a lotação completa da Repartição de Material de Guerra de Marinha da Provedoria da Armada e convindo fixar definitivamente a lotação do pessoal militar da referida Repartição: manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que a iotação da mesma Repar-, tição seja a seguinte:
+
+Estado maior
+
+Chofe da Repartição, oficial “superior de marinha 1 Sub-chefe da Repartição, oficial superior da marinha... cccecrc errar. 1 Adjuntos, oficiais de marinha, sendo um o encarregado das oficinas de Vale de Zebro e o mais moderno secretário da Comissão Técnica de Artilharia Naval +. .cccc cc Greve.
+
+Oficial da administração naval, encarregado da conta caixa +... cc. cr o 0. Oficial da administração naval, encarregado da conta materinl . cc cc SO) SR RR o o O Oficial do secretariado naval (proventento da 1.º brigada), em activo serviço ou reformado . . . ..
+
+Oficial do secretariado naval (proveniente da 1.º brigada). cce ce ce a ar aa
+
+Corpo de marinheiros
+
+1.º brigada
+
+Primeiros ou segundos sargentos +. . «cc... 5 Cabos. «cc cc cessa A Primeiros ou segundos artilheiros. . . . .... 30
+
+3.º brigada
+
+Primeiros ou segundos sargentos (podendo um ser reformado) . ..ccccrrcccca cc A Primeiros ou segundos marinheiros, ou grumetes. . 12
+
+5.º brigada
+
+Cozinheiro de 2.º classe. . . cc cccac. 1
+
+Totul . cc. 64 ——w—-—ND—D-—>—————— O TT MT ATT
+
+Na falta de artilheiros, poderão 6, dos 30 da lotação, ser substituídos por 6 praças da 3.º brigada. +
+
+Prestará serviço na Repartição, como agrogado, o pessoal reformado da armada que as necessidades do gerviço indiquem.
+
+Paços do Governo da: República, 25 de Fevereiro de 1922. — O Ministro da Marinha, Vítor Hugo de Azevedo Coutinho.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:16343
 title: Autorização da CNPD n.º 2236/2009
 short_title: null
-summary: VÍTOR MANUEL RAMOS MARCELINO — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: VÍTOR MANUEL RAMOS MARCELINO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 347/09
 Autorização n.° Z236/2009
-I - Pedido 1. Vítor Manuel Ramos Marcelino veio notificar, junto da Comissão Nacional de Protecção de Dados (CNPD), o tratamento de dados de videovigilância a colocar no seu estabelecimento comercial. (Estrada do Farol lote 53, Praia do Carvoeiro, Lagoa)
+[nome] veio notificar, junto da Comissão Nacional de Protecção de Dados (CNPD), o tratamento de dados de videovigilância a colocar no seu estabelecimento comercial. (Estrada do Farol lote 53, Praia do Carvoeiro, Lagoa)
 2. Pretende-se a colocação de 14 câmaras na zona da porta, entrada, balcão salão, mesas, zonas de dança, corredores e palco.
 3. Não existe Comissão de Trabalhadores.
 4. Declarou o responsável pelo tratamento que o estabelecimento tem capacidade de 40 lugares.
@@ -129,7 +129,7 @@ DE PROTECÇAO DE DADOS 14. Face as disposições citadas, entende a CNPD que o r
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.° 2, e 28.°, n.º 1, alínea a), da Lei n.° 67/98 e
 Decreto-Lei n.° 101/2008, de 16 de Junho) - devendo ser observadas as seguintes condições:
-A. Responsável pelo tratamento - Vitor Manuel Ramos Marcelino.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 C. Categoria de dados pessoais tratados: imagens e som.
 D. Transmissão de dados pessoais: Os dados só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.

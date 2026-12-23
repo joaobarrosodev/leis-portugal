@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15946-1956-232305
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15946-1956-232305
+  content_url: https://files.diariodarepublica.pt/1s/1956/08/17600/13011301.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:45:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bc496662a1cd885ccd5ee31084a4dfaed98bcc28ef1f7bdcbf81fe5f4ca8f3a0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:45:27Z'
+  checked_at: '2026-12-23T14:49:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15946
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/08/17600/13011301.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/08/17600/13011301.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Interior, tendo em vista a entrada em funcio-Mirandela, que o mapa do pessoal dos dispensários concelhios da zona norte, classe B, constante da Portaria n.º 15 282, de 5 de Março de 1955, que aprovou a distribuição do pessoal não compreendido no quadro de direcção e chefia do Instituto de Assistência Nacional aos Tubereculosos, suas delegações, subdelegações e estabelecimentos do mesmo. dependentes, passe a ter a seguinte constituição :
+
+II — Delegação da zona norte
+
+9) Dispensários concelhios da zona norte amena rr rem Nê- Vencimento o Categorias o artigo 12. Gratificafuncio- Decroto-l oi são nários n.º 96 115
+
+Classe À
+
+Classe B |.
+
+Alijó, Amarante, Barcelos, Chaves, Macedo de Cavaleiros,
+
+Matosinhos, Póvoa de Varzim,
+
+Vila do Conde, Vila Nova de
+
+Famalicão e Mirandela:
+
+10 | Médicos directores. . . ..... - 1.140$00 5 | Médicos ausiliares . . +. ..... — 760800 9 | Auxiliares de dispensário . . . . |(a) Z
+
+10 |Criados ou criadas. +... .... (5) 860500
+
+(a) Quando possuírem um dos cursos de enfermagem geral, de visitadora sanitária ou de auxiliar social auferem o vencimento correspondente à letra X. Quando possuírem o curso de auxiliar de enfermagem ou sejam enfermeiras apenas com prática registada auferem o vencimento correspondente à Jetra Y.
+
+(5) Salário mensal,
+
+Nota. — Os directores dos dispensários que, nos termos do & 2.º do artigo 145.º do Decreto-Lei n.º 35 108, prestem assistência elínica em enfermarias, pavilhões ou abrigos exclusivamente destinados a tuberculosos e pertencentes a alguma instituição local receberão as gratificações estabelecidas no presente mapa aumentadas da seguinte forma:
+
+“Por cada grupo de dez doentes . ..... 200500 Quando 'o número de doentes for igual ou superior acinquenta. ...c.crscc.. o. 1.000$00 Ministério do Interior, 21 de Agosto de 1956. — O Subsecretário de Estado da Assistência Social, José Guilherme de Melo e Castro.

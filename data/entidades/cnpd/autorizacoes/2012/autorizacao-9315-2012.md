@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:49506
 title: Autorização da CNPD n.º 9315/2012
 short_title: null
-summary: José Maria Tallón Padial — Prescrição Eletrónica
+summary: '[nome] — Prescrição Eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: José Maria Tallón Padial'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -79,7 +79,7 @@ COMISSA-ONACIONAL
 DEPROTECçAO DEDADOS
 AUTORIZAÇÃO N° 93/jrI 2012
 I.Pedidodeautorização
-José Maria Tallón Padial notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico com toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores eetapas deatendimento do utente, nasquais se incluem:
+[nome] notificou à CNPD um tratamento de dados pessoais decorrente do registo da informação no processo clínico eletrónico com toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores eetapas deatendimento do utente, nasquais se incluem:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita eletrónica;
 c) Gestão deconsultas d) Faturação.
@@ -155,7 +155,7 @@ III.Decisão
 Deste modo, aCNPD autoriza otratamento dedados- cf. artigos 7.°n.04,28.° n.o1aI.
 a), 23.°n.o1aI.b) e 30°da Lein.o67/98, de26deOutubro - com as condições acima referidas.
 Termos dotratamento:
-1.Responsável: José MariaTallón Padial 2. Categorias de dados pessoais tratados: n.Ode processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.o de
+1.Responsável: [nome] 2. Categorias de dados pessoais tratados: n.Ode processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.o de
 SI/Passaporte/Carta deCondução, NIF,n.ode utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, fotografia do utente, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico,
 MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos
 Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita - renovável/ não renovável - notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados demarcação deconsultas edefaturação.

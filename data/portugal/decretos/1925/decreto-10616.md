@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10616-1925-437266
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10616-1925-437266
+  content_url: https://files.diariodarepublica.pt/1s/1925/03/05500/02900290.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:40:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c746b37b8f11cbe739c976e5add7f60f1d5d1afff7bbd7af587d8a9fd4471d43
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:40:12Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10616
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/05500/02900290.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/05500/02900290.pdf)
+
+Tendo-se reconhecido quo haverá manifesta vantagem para o ensino na Escola Industrial da Marinha Grande o confiar a regência da língua pátria e língua francesa a dois professores, eomo é norma que tem sido sempre . seguida em quási todas as escolas industriais ;
+
+Considerando que as vantagens que daí advêm justificam plenamente o acrescentar-se o quadro daquela Escola fizado pelo decreto n.º 10:286, de 12 de Novembro de 1924, e que é mínima a despesa que daqui resulta ;
+
+Tendo em vista o disposto no artigo 162.º do decreto com fôrça de lei n.º 5:029, de 1 de Dezembro de 1918;
+
+Usando da faculdade que me .confere o n.º 3.º do artigo dt. º da Constituição Política da República Portuguesa:”
+
+Hei por bem, sob proposta do Ministro do Comércio e Comunicações, decretar o seguinto:”
+
+Artigo 1.º A Escola Industrial da Marinha Grande terá o seguinte quadro do pessoal docente:

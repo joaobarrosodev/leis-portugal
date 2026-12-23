@@ -129,7 +129,7 @@ O agora recorrente integrava a lista de candidatos efetivos do PPD/PSD às elei�
 
 2.°
 
-Antes da entrega das listas às eleições supracitadas, um colaborador da lista de cidadãos eleitores denominada União é Progresso candidata à Assembleia de freguesia da União de Freguesias de Geraz do Lima (Santa Maria, Santa Leocádia e Moreira) e Deão, do concelho de Viana do Castelo, Senhor Vítor Manuel Ribeiro de Sousa Viana-eleitor D-1176, residente na Estrada da Gândara, 4095-253, solicitou-me para assinar uma declaração de propositura e que seria o Senhor Armindo Dias Fernandes o cabeça de lista.
+Antes da entrega das listas às eleições supracitadas, um colaborador da lista de cidadãos eleitores denominada União é Progresso candidata à Assembleia de freguesia da União de Freguesias de Geraz do Lima (Santa Maria, Santa Leocádia e Moreira) e Deão, do concelho de Viana do Castelo, Senhor Vítor Manuel Ribeiro de Sousa Viana-eleitor D-1176, residente na [morada], solicitou-me para assinar uma declaração de propositura e que seria o Senhor Armindo Dias Fernandes o cabeça de lista.
 
 3.°
 
@@ -273,7 +273,7 @@ Assim, não obstante na declaração de propositura os proponentes declarem, por
 
 13.º
 
-Sabe-se que foi assim, porque não só o candidato, do PPD/PSD Manuel Ricardo Ribeiro e Costa (Cartão de Cidadão 08022590OZZ6) vivenciou esta situação de assinar uma declaração de propositura irregular (nem se encontra assinada pelo 1.º proponente, como não lhe foi apresentada nem divulgada a composição da Lista apelidada União é Progresso, apesar do mesmo a solicitar), como outros subscritores o referiram em locais públicos, tais como é o caso, entre outros, de Maria Celeste Carreiras Montes Carvalho (eleitor D-184), residente na Estrada de Deão, 4905-254 Deão, Nuno Rafael Montes de Carvalho (eleitor D- 1218), residente no Caminho da Laboreira, 4905-255 Deão. Também estes eleitores assinaram sem terem conhecimento da lista.
+Sabe-se que foi assim, porque não só o candidato, do PPD/PSD Manuel Ricardo Ribeiro e Costa (Cartão de Cidadão [número]OZZ6) vivenciou esta situação de assinar uma declaração de propositura irregular (nem se encontra assinada pelo 1.º proponente, como não lhe foi apresentada nem divulgada a composição da Lista apelidada União é Progresso, apesar do mesmo a solicitar), como outros subscritores o referiram em locais públicos, tais como é o caso, entre outros, de Maria Celeste Carreiras Montes Carvalho (eleitor D-184), residente na [morada]), residente no [morada]. Também estes eleitores assinaram sem terem conhecimento da lista.
 
 14.º
 

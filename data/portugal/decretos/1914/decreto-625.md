@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/625-1914-479407
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/625-1914-479407
+  content_url: https://files.diariodarepublica.pt/1s/1914/07/10900/04500450.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:22:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dcbbac0e013c5d57746ee026ae68b11c6445f54993a681ec97174a8e267d271b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:22:03Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 625
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/07/10900/04500450.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/07/10900/04500450.pdf)
+
+Sendo da maior conveniência que seja concedida autonomia administrativa aos estabelecimentos de ensino que, pelo grau de cultura que fornecem e pela instrução que ministram, se tornem dignos de lhes ser confiado o seu próprio govêrno pedagógico e económico ;
+
+Considerando que entre êsses estabelecimentos devem figurar as Escolas de Arte de Representar e de Música, que constituem o Conservatório de Lisboa, não só por fornecerem uma cultura artística superior, como ainda por demandarem uma administração especial, mas tambem por serem tão especiais e mutáveis as suas necesgidades materiais, tornando-se impossível designá-las detalhada e especificadamente nas verbas orçamentais ;
+
+Usando das atribuições que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa: hei por bem decretar : .
+
+Artigo 1.º A administração económica das Escolas de Arte de Representar e de Música será confiada, em cada uma dessas escolas, a um conselho administrativo constituído pelo respectivo director, que será o presidente, e por dois vogais eleitos pelo corpo docente.
+
+Art. 2.º À dotação orçamental de cada escola ser-lhe há entregue por duódecimos, mediante requisição do director à Repartição de Contabilidade do Ministério de Instrução Pública. .
+
+§ único. Excepeionalmente, mediante despacho ministerial, sob proposta fundamentada pelo director da es-«cola, poderá ser-lhe entregue uma importância superior "a duodêcimo. .
+
+Art. 8.º As escolas escriturarão regularmente e por anos económicos as suas receitas e as suas despesas. No fim de cada ano económico organizarão a conta de gerência, enviando-a ao Conselho Superior da Administracão Financeira do Estado e em duplicado ao Ministério de Instrução Pública até 30 de Setembro.
+
+Art. 4.º O Ministro de Instrução Pública poderá mandar inspeccionar e fiscalizar a administração das escolas sempre que o julgar necessário ou convenicnto.
+
+O Ministro de Instrução Pública assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República, e publicado em 4 de Julho de 1914. = Manuel de Arriaga == José de Matos Sobral Cid.
+
+aaa PPA APAE AA NAN NANA AA Aa O rea

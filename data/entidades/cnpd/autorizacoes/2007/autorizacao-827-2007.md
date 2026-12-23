@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:2637
 title: Autorização da CNPD n.º 827/2007
 short_title: null
-summary: MARIA JOAQUINA DA SILVA MESTRE BATISTA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA JOAQUINA DA SILVA MESTRE BATISTA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 1518/06
-AUTORIZAÇÃO N.°827/2007 1. Maria Joaquina da Silva Mestre Batista veio notificar o tratamento de videovigilância a realizar nas instalações na Casa de Repouso "Maria Helena".
+AUTORIZAÇÃO N.°827/2007 1. [nome] veio notificar o tratamento de videovigilância a realizar nas instalações na [morada]
 Pretende-se colocar câmaras na sala de convívio, sala de refeições, corredores interiores e exteriores de acesso aos quartos, cozinha e sala de estar.
 Através da deliberação n° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação dar condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n°. 1 al. c) da Lei 67/98, de 26 de
@@ -99,7 +99,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 A recolha de imagens deve confinar-se aos espaços interiores do estabelecimento e não pode envolver a recolha de imagens na via pública ou espaços exteriores ao perímetro da casa de repouso.
 Porém, a CNPD não autoriza a recolha de imagens na zona de sala de convívio, sala de refeições, corredores interiores e exteriores de acesso aos quartos, cozinha e sala de estar, por entender que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentação dos utentes da casa de repouso.
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Joaquina da Silva Mestre Batista.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada (2) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148 - 3.° - 1200-821 LISBOA - Telefone: 213 928 400 - Fax: 213 976 832

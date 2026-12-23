@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6259-1919-350517
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6259-1919-350517
+  content_url: https://files.diariodarepublica.pt/1s/1919/11/24400/24482448.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:01:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6daab0c904ea156f2b7f12d954db9c007ca710f30d66833cb763d87e796248c0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:01:04Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6259
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/24400/24482448.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/24400/24482448.pdf)
+
+Tendo começado a funcionar o farol da Ponta da Ribeirinha, Los Acçõres, e devendo começar brevemento a funcionar o farol de Cabo Carvociro, do Algarve, e no ano económico de 1920-1921 os faróis de rotação de Vila Rial de Santo António, Cabo Mondego, ambos no continente, e Ponta do Arbanaz, nos Açõres;
+
+Sendo os actuais quadros insuficientes para se-completarem as-lotações dêsses faróis:
+
+Hei por bem, no uso da faculdade que me confere 0 artigo 1.º da lei n.º 891, do 22 de Setembro de 1919, quo “alterou a Constituição Política da República Portaguesa, o em conformidade com o § 1.º do artigo 25.º do “decreto com fórça do lei n.º 5:754, do 10 do Maio do corrênte ano, decretar o seguinte:
+
+“Art. 1.º À partir de 1 de Julho de 1920 os quadros dos faroleiros do continente e dos Açóres são aumentados:
+
+O do continente com:
+
+2 primeiros faroleiros.
+
+O segundos faroleiros.
+
+1 farolciro auxiliar. -
+
+O dos Açóres com:
+
+3 primeiros faroleiros.
+
+4 segundos faroleiros.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros das Finanças e da Marinha assim o te-“nham entendido e façam exceutar. Paços do Govérno da República, 29 de Novembro do 1919. — Axtóxio José DE ALMEIDA-- Silvério Ribeiro da Rocha e Cunha — Francisco da Cunha Rêgo Chaves.
+
+e
+
+Dara PCS DNA Come o
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES
+
+Repa rtição Central

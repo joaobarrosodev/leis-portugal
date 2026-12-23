@@ -115,7 +115,7 @@ Identificação:
 
 Nome: Carla Sofia de Matos Albuquerque
 
-Data de nascimento: 20 de setembro de 1970
+Data de nascimento: [data]
 
 Formação Académica:
 

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40337-1955-245531
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/40337-1955-245531
+  content_url: https://files.diariodarepublica.pt/1s/1955/10/22500/08890890.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:05:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e0ffd93ff0949b83c1e71066e0075d6de2b39224b49300b7354a0dfd77ce7860
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:05:29Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 40337
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/10/22500/08890890.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/10/22500/08890890.pdf)
+
+Convindo esclarecer dúvidas suscitadas acerca do alcance de certas disposições do Estatuto da Cruz Vermelha Portuguesa, promulgado pelo Decreto-Lei n.º 36 612, de 24 de Novembro de 1947, a fim de se evitarem interpretações contrárias ao espírito que as informou;
+
+Mantendo-se as razões determinantes do amparo do Estado à prestimosa colectividade, que ao País e à sociedade tem prestado assinalados serviços;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º O artigo 2.º, as alineas c) e d) do artigo 4.º e a alínea d) do artigo 5.º do Estatuto da Cruz Vermelha Portuguesa, promulgado pelo Decreto-Lei n.º 36 612, de 24 de Novembro de 1917, passam a ter a seguinte redacção:
+
+Art. 2.º A Cruz Vermelha Portuguesa exerce a sua missão e estende a sua actividade a todo o território nacional, na metrópole e nas províncias ultramarinas, e goza dos privilégios legais concedidos à Misericórdia de Lisboa ou a quaisquer outras fundações ou associações de benemerência legalmente estabelecidas.
+
+Arb do c) Isenção de pagamento de direitos, impostos, ou quaisquer outras taxas e imposições em relação aos seus bens, mesmo quando se trate de doações ou de importações do estrangeiro, isenção esta extensiva a qualquer actividade que exerça ou rendimento que usufírua;
+
+d) Faculdade de dispor livremente dos seus bens móveis e imóveis, de fazer cessar o arrendamento destes, findos os períodos de contrato, de utilizar em seu benefício o direito de requisição militar e de expropriação de propriedades em caso de urgente necessidade pública, nos termos da legislação aplicável às instalações hospitalares, e ainda de despejar os arrendatários dos seus prédios, nos termos do Decreto n.º 23465, de 18 de Janeiro de 1934, quando, em caso de guerra ou de grave emergência, os prédios arrendados sejam necessários à realização directa dos fins indicados no artigo 1.º do presente estatuto.
+
+Art de A. d) Organizar e promover o funcionamento dos cursos de enfermagem, de auxiliares de enfermagem e puericultura para senhoras, bem como manter o corpo de enfermagem e o pessoal das formações sanitárias perfeitamente adestrado para o exercício das suas funções em tempo de paz e em tempo de guerra.
+
+Art. 2.º Ao artigo 5.º do mesmo estatuto é adicionado um § único, com a redacção seguinte:
+
+§ único. Os cursos previstos na alinea d) são equiparados aos ministrados nas escolas oficiais ou particulares de enfermagem devidamente autorizadas. À partir da data do presente diploma os regulamentos e programas dos mesmos cursos carecem de aprovação prévia dos Ministros da Defesa e do Interior.
+
+Árt. 3.º As disposições dos artigos e das alíneas anteriores consideram-se interpretativas para todos os efei tos legais.
+
+Art. 4.º À Cruz Vermelha Portuguesa passa a exercer a sua acção e a depender directamente da Presidência do Conselho, por intermédio do departamento da Defesa Nacional. Passam para as atribuições do Ministro da Defesa Nacional todas as que no estatuto da mesma instituição, aprovado pelo Decreto-Lei n.º 36 612, de 24 RD AAA a a aeee de Novembro de 1947, estão consignadas ao Ministro da Guerra.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 17 de Outubro de 1955. — Francisco HIrGINO CraveIRO LorES — António de Oliveira Salazar — Marcello Caetano — Fer-, nando dos Santos Costa — Joaquim Trigo de Negrer ros — João de Matos Antunes Varela— António Manuel Pinto. Barbosa — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — Eduardo de Arantes e Oliveira — Raul Jorge Rodrigues Ventura — Francisco de Paula Leite Pinto— Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — Henrique Veiga de Macedo.

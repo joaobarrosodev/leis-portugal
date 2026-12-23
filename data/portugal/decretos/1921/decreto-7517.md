@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7517-1921-513208
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7517-1921-513208
+  content_url: https://files.diariodarepublica.pt/1s/1921/05/10700/07620762.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:55:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 84a6e077a8bd6a4968435aa75839ddab4e77e22a55bd04f491b80cd410d2068a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:55:57Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7517
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/05/10700/07620762.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/05/10700/07620762.pdf)
+
+Não sendo o regulamento de segurança de montagem de instalações eléctricas com correntes fortes e regras práticas para a sua execução, aprovado por decreto de 23 de Junho.de 1913, explícito acêrea do limite máximo da tensão eléctrica admissível nas instalações particulares destinadas a iluminação eléctrica, salvo quando se trata de instalações em casas de espectáculos;
+
+Considerando que convém remediar quanto antes a deficiência notada naquele regulamento, porque é de simples intuição o perigo que, permanentemente; constituem as instalações eléctricas, quando submetidas a alto potencial;
+
+Considerando que o regulamento acima eitado deve ser completado com disposições do regulamento do Board of Trade em tudo o que aquele fôr omisso ou estatua doutrina contrária ou dale divirja manifestamente ;
+
+Considerando ainda que o regulamento do Board of Trade estabelece determinantemente que as instalações em referência não devem ser submetidas a pressões superiores a 250 vóltios:
+
+Hei por bem, usando da faculdade que me confere o n.º 8.º do artigo 474.º da organização dos serviços postais, telegráficos, telefónicos, semafóricos e da fiscalização das indústrias eléctricas, de 10 de Maio de 1919, decretar :
+
+Artigo 1.º Nas instalações eléctricas particulares, destinadas a iluminação, não são permitidas tensões de serviço superiores às seguintes:
+
+a) 250 vóltios, entre condutores, tanto para correntes continuas, como para correntes alternativas;
+
+b) 250 vóltios e 150 vóltios, entre os condutores o a terra, respectivamente para correntes contínuas e correntes alternativas.
+
+Art, 2.º As disposições do regulamento do Board o Trade serão adoptadas sempre que seja omisso .o regulamento de segurança de montagem de instalações eléctricas com correntes fortes e regras práticas para a sua execução, de 23 de Junho de 1913, e nos casos em que aquele estatua doutrina contrária ou dêste divirja manifestamente.
+
+Art. 3.º Este decreto entra imediatamente em vigo e terá execução até a publicação do novo regulamento citado no n.º 8.º do artigo 474.º da organização dos serviços postais, telegráficos, telefónicos, semafóricos e da fiscalização das indústrias eléctricas, do 10 de Maio de 1919, em substituição do regulamento de 23 de Junho de 1913, referido no artigo 2.º
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça executar. Paços do Governo da República, 23 de Maio de 1921. — AnróxiO José DE AL-MEIDA — António Joaquim Ferreira da Fonseca.

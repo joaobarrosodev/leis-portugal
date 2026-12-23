@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:77380
 title: Autorização da CNPD n.º 4686/2015
 short_title: null
-summary: Filomena Maria Fernandes do Carmo — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Filomena Maria Fernandes do Carmo'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 Processo n.º 7008/ 2015
 AUTORIZAÇÃO N.º 4686/ 2015
-Filomena Maria Fernandes do Carmo, proprietária de ourivesaria/joalharia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Mena Joias - Ourivesaria e endereço Rua
-Rebelo da Silva nº63 8000-417 Faro
+[nome], proprietária de ourivesaria/joalharia, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Mena Joias - Ourivesaria e endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Locais de atendimento ao público/ Balcão/ Armazém/ Zonas de exposição de artigos/ Montras/
 Zonas da caixa/
@@ -95,11 +94,11 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 
 vida privada, previsto no artigo 7º, n.º 2, da LPD. O artigo 8.º, n.º3 e o artigo 31.º da Lei n.º 34/2013, de 16 de maio, constituem o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Filomena Maria Fernandes do Carmo
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: Avenida Heróis da Pátria Lote 3 R/C Dto 8005-103 Faro
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

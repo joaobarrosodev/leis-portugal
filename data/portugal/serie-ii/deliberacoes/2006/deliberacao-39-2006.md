@@ -104,7 +104,7 @@ Determina-se o seguinte, ao abrigo das disposições conjugadas dos artigos 20.�
 
 Sinopse curricular
 
-Dados pessoais - Maria Helena Ferreira Rosa e Moura, nascida em 20 de Abril de 1953, no concelho de Leiria, casada, residente em Lisboa.
+Dados pessoais - Maria Helena Ferreira Rosa e Moura, nascida em [data], no concelho de Leiria, casada, residente em Lisboa.
 
 Habilitações académicas - licenciatura em Engenharia Química Industrial (Instituto Superior Técnico, 1978).
 

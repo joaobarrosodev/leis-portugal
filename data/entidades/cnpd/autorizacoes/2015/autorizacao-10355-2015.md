@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:83511
 title: Autorização da CNPD n.º 10355/2015
 short_title: null
-summary: Angela Fernanda Santos Neves — Estudo intitulado "Conhecer a Diabetes - Melhorar para Intervir".
+summary: '[nome] — Estudo intitulado "Conhecer a Diabetes - Melhorar para Intervir".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Angela Fernanda Santos Neves'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo N. 588/2015 1 /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° / 0355/2015 1. Pedido
-Ângela Fernanda Santos Neves notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Conhecer a Diabetes - Melhorar para Intervir".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Conhecer a Diabetes - Melhorar para Intervir".
 O objetivo do estudo consiste em procurar conhecer variáveis que influenciem o controlo metabólico dos doentes com diabetes, bem como a sua adesão à terapêutica.
 O estudo terá lugar nas Unidades de saúde Familiar e Unidades de Cuidados de
 Saúde PERSONALIZADOS do Agrupamento de centros de Saúde do Baixo Mondego, prevendo-se a participação de aproximadamente 1000 utentes. Os participantes serão utentes diagnosticados com diabetes tipo Il que recorram à consulta específica de diabetes das unidades de saude.
@@ -120,7 +120,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Ângela Fernanda Santos Neves;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Conhecer a Diabetes - Melhorar para Intervir";
 Categoria de Dados pessoais tratados: género; idade; formação académica; tipo de população (rural, urbana ou semiurbana); "vive sozinho?"; tempo da evolução da diabetes; peso; altura; tensão arterial; adesão à terapêutica; conhecimento da
 Diabetes (Diabetes knowledge test); qualidade de vida; empoderamento terapêutico (Diabetes empowerment scale); valores sanguíneos da HbA1c e glicémia.

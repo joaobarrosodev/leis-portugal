@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:50531
 title: Autorização da CNPD n.º 219/2013
 short_title: null
-summary: CARLOS MANUEL CARREIRA GABRIEL — Videovigilância - Instalações - Rua Jacinta Marta - Fátima
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLOS MANUEL CARREIRA GABRIEL'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 6134/08 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 219 12012
-Carlos Manuel Carreira Gabriel veio notificar o tratamento de videovigilância a realizar nas suas instalações (Rua Jacinta Marta, Edifício João Paulo II, n° 35, 2495-450 Fátima)
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações ([morada])
 A entidade declara que não há comissão de trabalhadores.
 Pretende-se a colocação de 8 câmaras na zona de entrada e área comercial.
 Através da deliberação n° 61/2004, de 19 de Abril(1), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -102,7 +102,7 @@ c) da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infração.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.° n.° 2 e 28 n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Carlos Manuel Carreira Gabriel.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
@@ -124,7 +124,7 @@ Lei 67/98 (prevenção ou investigação criminal), razão pela qual os pedidos 
 9. As câmaras não devem estar direcionadas para os terminais de pagamento (POS), sendo proibida a captação de imagens relativas à digitação dos "códigos" associados aos cartões de débito.
 10. A recolha de imagens deve confinar-se ao perímetro da propriedade e as câmaras não podem incidir sobre as zonas limítrofes ou a via pública.
 Lishoa, 3 de fineiro de 2013
-Ana Roque, Carlos Lobo, Helena António, Vasco Almeida (Relator), Luís Paiva de
+Ana Roque, [nome] Lobo, Helena António, Vasco Almeida (Relator), Luís Paiva de
 Andrade, Luis Barroso,
 Filipa Calvão (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA

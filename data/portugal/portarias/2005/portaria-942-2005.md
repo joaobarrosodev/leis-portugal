@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:149671:por
 title: Portaria n.º 942/2005
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Francisco António Madeira Valagão Barreira a zona de caça turística da Lagoa
-  do Soeiro (processo n.º 4088-DGRF), englobando vários prédios rústicos denominados «Lagoa do Soeiro» e «Palmeira», sitos
-  na freguesia e município de Almodôvar
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Lagoa do Soeiro (processo n.º 4088-DGRF),
+  englobando vários prédios rústicos denominados «Lagoa do Soeiro» e «Palmeira», sitos na freguesia e município de Almodôvar
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -117,7 +116,7 @@ Ouvido o Conselho Cinegético Municipal de Almodôvar:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, a Francisco António Madeira Valagão Barreira, com o número de identificação fiscal 139159657, e sede na Rua de Filipe Folque, 28, rés-do-chão, 1050 Lisboa, a zona de caça turística da Lagoa do Soeiro (processo n.º 4088-DGRF), englobando os prédios rústicos denominados «Lagoa do Soeiro» e «Palmeira», sitos na freguesia e município de Almodôvar, com a área de 676 ha, conforme a planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], com o número de identificação fiscal [número], e sede na [morada], a zona de caça turística da Lagoa do Soeiro (processo n.º 4088-DGRF), englobando os prédios rústicos denominados «Lagoa do Soeiro» e «Palmeira», sitos na freguesia e município de Almodôvar, com a área de 676 ha, conforme a planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

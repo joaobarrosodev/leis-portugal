@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11905-1926-163852
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11905-1926-163852
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/15500/08220822.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:05:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9c81e28093c206a481be899b470d5997ea23beddeeab536cfd44ec030fd7babe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:05:47Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11905
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/15500/08220822.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/15500/08220822.pdf)
+
+Em vista das reclamações apresentadas e do parecer do Conselho de Ministros:
+
+Em nome da Nação, o Govêrno da República Portaguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º J declarado sem efeito o decreto n.º 11:742, de 17 de Junho último, devendo considerar-se legais todas as nomeações anteriores à vigência das leis n.º 971, des de Maio de 1920, e 1:344, de 26 de Agosto de 1922.
+
+Art. 2.º Para as vagas de cargos em que houver adidos, serão estes nomeados, independentemente de concurso, dentro de cada distrito.
+
+Art. 8.º Para as restantes vagas ilegalmente preenchidas por nomeação ou transferência deverá desde já abrir-se concurso, devendo ser preferidos para o preenchimento dessas vagas os funcionários que tenham pelo menos um ano de bom o efectivo serviço no exercício dos ditos cargos.
+
+Art. 4.º De futuro ninguém poderá tomar posse de | qualquer cargo para que tenha sido nomeado pela aatoridade administrativa sem que a nomeação seja precedida de concurso e confirmada pelo Ministro.
+
+Art. 5.º Os funcionários que estejam exercendo algum. lugar para que tenham sido nomeados sem concurso e que dêste forem excluídos por não possuírem as habilitações logais voltam à situação anterior, sendo dispensados do serviço os que não eram funcionários.
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+Determina-so portanto a todas as autoridades a quem o conhecimento o execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 19 de Julho de 1926. - António Oscar de . Fragoso Carmona —José Ribeiro Custanho —Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — Antônio Muria de Bettencourt Rodrigues — Abilio Augusto Valdês de Passos e Sousa— João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrcsa.

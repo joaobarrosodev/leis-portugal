@@ -179,7 +179,7 @@ Com efeito, apenas a Recorrente tinha os meios necessários para bombear água n
 
 No dia 24-05-2016, cerca das 9:40 horas, foi dada indicação ao terminal petrolífero da Recorrente por elementos da B. que podia dar início à bombagem de água para a lavagem do …” [al. gg) dos factos provados],
 
-O ..” continha uma mistura de fuel óleo com gasóleo pertencente á Recorrente - Francisco Costa [al. hh) dos factos provados].
+O ..” continha uma mistura de fuel óleo com gasóleo pertencente á Recorrente - [nome] [al. hh) dos factos provados].
 
 A abertura da válvula e bombagem de água por pressão realizada a partir do terminal petrolífero do Porto de Leixões foi efectuada por funcionários da Recorrente [al. ii) dos factos provados].
 

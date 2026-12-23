@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9439-1940-190267
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9439-1940-190267
+  content_url: https://files.diariodarepublica.pt/1s/1940/01/01500/00830083.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:14:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 97c71e1b181f6ed05b21695b2e9462d2735d6608b69c8c2ccbd106fee93380fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:14:20Z'
+  checked_at: '2026-12-23T14:49:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9439
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/01/01500/00830083.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/01/01500/00830083.pdf)
+
+Considerada a circunstância de a maior parte dos estabelecimentos, firmas e sociedades comerciais não encerrar no mês de Janeiro as suas contas do ano anterior: manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 25.º do decreto n.º 30:117, de 8 de Dezembro de 1939:
+
+1.º Que o n.º 1.º da portaria n.º 9:399, de 8 de Dezembro de 1939, tenha a seguinte redacção:
+
+1.º Para efeito do disposto nos artigos 21.º a 24.º do decreto n.º 80:117, de 8 de Dezembro de 1939, os contribuintes sujeitos ao imposto de defesa de- . verão apresentar nas respectivas repartições e delegações de Fazenda, durante o mês de Maio de cada ano, a começar em 1940, uma declaração exacta dos vencimentos recebidos e do rendimento obtido no ano a que a colecta respeitar.
+
+§ 1.º As declarações apresentadas serão enviadas no primeiro dia útil de Junho por aquelas repartições e delegações à comissão competente das mencionadas no n.º 4.º
+
+§ 2.º Nas colónias de Cabo Verde e S. Tomé é Príncipe a remessa das declarações à comissão competente far-se-á sempre pelo primeiro transporte que houver a contar do último dia do prazo para a apresentação.
+
+2.º .E que ao n.º 4.º da mesma portaria seja adicionado o seguinte parágrafo:
+
+§ único. O funcionário dos serviços de administração civil a que se refere a alínea b) dêste número pode ser substituído por um funcionário de outros serviços, exceptuados os da Fazenda.
+
+Doll E ERAS PS TDT ANE a A REA ONE E fadada dd a dhad FEV MIS LOLÊETLO Nel PURA ERA tro dO Ul . todas as colónias.
+
+Ministério das Colónias, 18 de Janeiro de 1940. — O Ministro das Colónias, Francisco José Vieira Ma-

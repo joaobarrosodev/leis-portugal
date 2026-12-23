@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (8 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39497-1953-650349
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39497-1953-650349
+  content_url: https://files.diariodarepublica.pt/1s/1953/12/29000/16501657.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:58:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 378fb821d754a04d2ce3e153a975593b71021b49320f87b1c0bb48141b8a1114
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -315,18 +318,66 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:58:56Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 39497
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/12/29000/16501657.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/12/29000/16501657.pdf)
+
+Na elaboração do presente diploma considerou-se, por um lado, à importância da Polícia de Segurança Pública no quadro das instituições que têm a seu caTtgo a defesa da ordem, com a missão de assegurar a prevenção e a repressão da criminalidade e, por outro, a — necessidade de não agravar o encargo do Estado com a sua manutenção.
+
+Não se trata, prôpriamente, de uma reforma — permanecem intactos os princípios relativos às atribuições e competência da Polícia de Segurança Pública e subsiste a estrutura que progressivamente se foi criando, desenvolvendo e aperfeiçoando durante anos—, mas de simples reorganização, com vista ao aperfeiçoamento dos serviços. :
+
+Por isso este diploma constitui, essencialmente, a consolidação e consagração da experiência adquirida e O progresso que assinala reside na unidade do texto, que se substitui! às disposições dispersas e fragmentárias por que se regia o organismo.
+
+Esta codificação teve ainda em vista a integração de regras de funcionamento que a prática havia elaborado, mas que não tinham ainda obtido a consagração na lei.
+
+Assim, da revisão prudente a que se procedeu e da reorganização constante deste diploma é lícito esperar não só a maior certeza do direito aplicável, como a melhoria de rendimento dos serviços a cargo da Polícia de Segurança Pública.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+CAPÍTULO 1
+
+Da organização da Polícia de Segurança Pública
+
+Secção x
+
+Disposições prelimínares
+
+Artigo 1.º É reorganizada por este diploma a Polícia de Segurança Pública, que constitui um oíganismo militarizado, dependente do Ministério do Imterior. i
+
+Art. 2.º À Polícia de Segurança Pública tem por fim assegurar, de um modo geral, a ordem e a tranquilidade públicas e a prevenção e a repressão da criminalidade.
+
+Art. 3.º Compete especialmente à Polícia de Segurança Pública:
+
+1.º Exercer o policiamento das ruas e dos lugares públicos, bem como de todas as festas, espectáculos e reuniões públicas;
+
+2.º Exercer a fiscalização sobre a viação e trânsito . e a mais que lhe for confiada;
+
+3.º Proteger os fracos e os indefesos e promover a prestação de socorros aos doentes e sinistrados;
+
+4.º Impedir a prática de crimes, transgressões e actos contrários aos bons costumes e à moral e decência públicas;
+
+5.º Reprimir a mendicidade;
+
+6.º Vigiar os vadios, rufiões, homossexuais, prostitutas, proxenetas, receptadores e, de um modo geral, todos os indivíduos suspeitos ou perigosos, propondo aos tribunais competentes as medidas de segurança que lhes forem aplicáveis;
+
+7.º Vigiar e fiscalizar as actividades e locais favo-Táveis à preparação ou execução de crimes, à exploração dos seus resultados ou à ocultação dos criminosos, tais como tabernas, casas de prostituição e de jogos, estabelecimentos hoteleiros e de diversões, e bem assim as estações e meios de transporte;
+
+8.º Vigiar as casas de penhores e fiscalizar as agências de informações;
+
+9.º Exercer a acção penal relativamente às infracções que devem ser julgadas em processo sumário e proce-

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9520-1924-651893
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9520-1924-651893
+  content_url: https://files.diariodarepublica.pt/1s/1924/03/06300/04190419.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:51:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7aab4e7c739d1e43997caaa24c6d1a97b0874b84282d1352b2087b8b0eaae34a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:51:15Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9520
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/03/06300/04190419.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/03/06300/04190419.pdf)
+
+Considerando que, segundo o disposto no n.º 8.º da base 1x do decreto n.º 2 de 27 de Maio de 1911, reproduzido no artigo 3.º do decreto de 30 de Novembro de 1912 e no artigo 37.º do decreto n.º 4:560, de 8 de Julho de 1918, da importância das multas impostas por transgressão dos regulamentos fiscais, quando o participante seja empregado aduaneiro, pertencem ao Estado 30 por cento, sendo os restantes 7Ó por cento receita do Montepio das Alfâandegas;
+
+ções citadas, os fancionários das alfândegas não participam das mesmas multas, não obstante serem os participantes das transgressões alndidas ;
+
+Considerando que a experiência de tal prática, que alterou a estabelecida até então, vem demonstrando a conveniência do regresso ao regime anterior, dando-se assim aos funcionários um maior incentivo e a justa compensação do seu zêlo pelo serviço: |
+
+Hei por bem decretar, sob proposta do Ministro das Finanças, e com fandamento no § único do artigo 2.º do decreto n.º 4:560, de 8 de Julho de 1918, o segumte:
+
+Artigo único. É revogada a disposição do artigo 37.º do decreto n.º 4:560, de 8 de Julho de 1918, devendo a distribuição das multas por transgressão dos regulamentos fiscais, nos processos em que sejam' participantes os empregados aduaneiros, ser feita de conformidade com o estabelecido no artigo 6.º do decreto n.º 6:586, de 28 de “Abril de 1920.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 21 de Março de 1924. — ManuEL TEIXEIRA GOMES — Álvaro Navier de Castro. ot

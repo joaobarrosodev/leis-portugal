@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14962-1928-650746
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14962-1928-650746
+  content_url: https://files.diariodarepublica.pt/1s/1928/01/02200/02180218.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:48:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0871823bc2eee3b35bd66c9c624a89cc80e6134e31e054fb675624d83a2be5a8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:48:29Z'
+  checked_at: '2026-12-23T14:47:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14962
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/02200/02180218.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/02200/02180218.pdf)
+
+Atendendo às justas considerações expostas pelo Conselho de Instrução da Escola Militar na sua consulta de 30 de Novembro de 1927;
+
+Considerando da maior necessidade e estabelecimento de um critério de absoluta equidade para as preferências a estabelecer para os candidatos aos concursos de admissão à Escola Militar; .
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º Fica substituído o artigo 32.º do regulamento aprovado pelo decreto n.º 12:745, de 12 de Novembro de 1926, pelo seguinte :
+
+Artigo 32.º Eim igualdade de cota, o júri tomará para base de classificação as seguintes razões de preferência :
+
+1.º Os que tiverem maior tempo de serviço de campanha.
+
+2.º Os que tiverem maior soma de valores nas habilitações exigidas como curso superior preparatório, sendo aplicável aos valores adquiridos nos exames dessas cadeiras o disposto no artigo 30.º e seu S 1.º, atribuindo-se ao exame das disciplinas sôbre cuja aplicação não versem os problemas os seguintes coeficientes :
+
+Geometria descritiva e estereotomia, mineralogia e geologia e economia política 2 Desenho. ....ccsvccccc.. 41 Esta razão de preferência não é aplicável aos candidatos à matrícula no curso de administração militar.
+
+3.º Os filhos dos oficiais do exército ou da armada, ocupando neste grupo os primeiros números os órfãos de pai, preferindo ainda, entre Ostes, os de mortos em campanha ou de ferimentos recebidos em campanha, ou os falecidos em conseqiiência de moléstias endémicas adquiridas em expedição colonial. .
+
+4.º Os que tiverem o curso completo do Colégio Militar, quando candidatos a qualquer arma, e 08 que tiverem o curso médio do comércio professado no Instituto Profissional dos Paopilos do Exército, quando candidatos à administração militar.
+
+5.º Os que tiverem mais e melhores habilitações literárias além das exigidas como curso preparatório para a admissão à matrícula.
+
+6.º Os que tiverem mais tempo de serviço efectivo nas tropas, com boas informações dos comandantes dos corpos onde serviram acêrca da sua aptidão para o serviço militar.
+
+Art. 2.º Fica revogada a legislação em contrário e em especial o'decreto n.º 14:386, de 28 de Setembro de
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 26 de Janeiro de 1928. — AnTÓNIO ÓSCAR DE Fragoso CARMONA — José Vicente de Freitas — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Agnelo Portela— Antóniu Maria de Bettencourt Rodrigues — Alfredo Augusto de Oliveira Machado e Costa — Artur Ivens Ferraz— José Alfredo Mendes de Magalhdes — Felisberto Alves Pedrosa.
+
+Por ter saído com inexactidões novamente se publica o seguinte:

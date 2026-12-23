@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:68073
 title: Autorização da CNPD n.º 7750/2014
 short_title: null
-summary: Joana Maria Tinoco da Silva Torres — Finalidade Estudos clinicos observacionais (não intervent) Estudo intitulado
-  "O Microbioma Feca
+summary: '[nome] — Finalidade Estudos clinicos observacionais (não intervent) Estudo intitulado "O Microbioma Feca'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Joana Maria Tinoco da Silva Torres'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 7750 12014
 I. Pedido
-Joana Maria Tinoco da Silva Torres notificou à Comissão Nacional de Proteção de
+[nome] notificou à Comissão Nacional de Proteção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "O Microbioma Fecal, a Dieta e o Metabolismo dos Sais Biliares na
 Doença Inflamatória do Intestino (DII) e em Populações Especiais com DII -
 Explorando Interacções que Podem Predispor para Fenótipos Especiais ".
@@ -122,7 +121,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.
 ° 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Joana Maria Tinoco da Silva Torres;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo intitulado iO Microbioma Fecal, a Dieta e o Metabolismo dos Sais
 Biliares na Doença Inflamatória do Intestino (DII) e em Populações Especiais com DII -
 Explorando Interacções que Podem Predispor para Fenótipos Especiais";

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23705-1934-672465
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23705-1934-672465
+  content_url: https://files.diariodarepublica.pt/1s/1934/03/07000/03820382.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:13:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1e4b58e944f8ac817293a0adf1c58a6c43a1d1115de00bf97c360241ff21ab82
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:13:19Z'
+  checked_at: '2026-12-23T14:48:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23705
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/03/07000/03820382.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/03/07000/03820382.pdf)
+
+Atendendo ao que requoreu a Companhia Minoira, do " Lobito, no sentido de ser ampliadá a área de que trata o diploma legislativo n.º 73, de 16 de Maio de 1929, limitada ao norte pelo paralelo 11º S.; a sul pelo tracado actual do caminho de ferro de Behgucla; a leste pelo meridiano: 15º E. Gr.; a oesto polo Oceano, destinada ao exclusivo das suas pesquisas mineiras;
+
+Tendo ouvido o governador geral do Angola e 0s-Consolhos Superior de Obras Públicas e Minas o Superior das Colônias; e
+
+Usando da faculdade conferida pelo artigo 10.º da Carta Orgânica do Império Colonial Português, o Ministro das Colônias decrota e eu promulgo o seguinte:
+
+Artigo 1.º É concedido à Companhia Mineira do Lobito o alargamento da área da concessão quo lhe foi foita pelo diploma legislativo n.º 73, do Alto Comissariado da República em Angola, de 16 de Maio de 1929, a, qual passará a ser limitada ao norte à leste pelo rio Cuanza, e seu afluonte Cutato, ao sul pelo 'caminho de ferro de” Benguela o a oeste pelo Oceano Atlântico, devendo o exclusivo de pesquisas mineiras em toda a área terminar em 17 de Maio de 1934, de conformidade com o disposto no artigo 3.º do citado diploma legislativo n.º 73, de 16 de Maio de 1929, salvo prorrogação nos termos legais. Nr O e
+
+Art. 2.º O exclusivo do pesquisas poderá abranger todos os minerais, incluindo o carvão e produtos similares, com excepção apenas do “petróleo em toda a área da concessão, e dos diamantes na parto que excede a primitiva concessão Íeita pelo mesmo diplomã-legisla-tivo n.º 73.
+
+Art. 8.º A concessionária deverá clevar a Ags. 80.000,00, no prazo de sessenta dias a contar desta data, o depósito a que alude 0 artigo 7.º do mencionado diploma legislativo de 16 de Maio de 1929.
+
+Art. 4.º São extonsivas à nova área concedida as con-. dições constantes dos artigos 4.º, 5.ºe 6.º do referido diploma legislativo n.º 73, além: da demais legislação em vigor. o o
+
+“Art. 5.º A importância das despesas. a efoctuar na parte nova da concessão, em trabalhos exclusivamente: de pesquisas ou de pesquisas e exploração, é fixada num mínimo de Ags. 400.000,00, necessário pára ser permitido o levantamento do novo depósito quo a mesma Companhia 6 obrigada a efectuar agora, de harmonia com o estatuído no artigo 3.º dêste diploma.
+
+Art. 6.º E vedado à Companhia Mineira do Lobito fazer sub-concossões na área do seu exclusivo a outras emprêsas, do harmonia com o disposto no n.º 3.º do artigo 12.º do “Acto Colonial, aprovado pelo decreto-lei n.º 22:465, de 11. do Abril de 1983. a
+
+Publique-se e cumpra-so como nêle so contém.
+
+Pará ser publicado no «Boletim Oficial» da coló-.
+
+nia de Angola, Vo Paços do Govêrno da República, 26 de Março do 1934. — AxTÓNIO 'OsCaR DE FRAGOSO CARMONA — Artónio de Oliveira Salazar — Armindo Rodrigues Mon-

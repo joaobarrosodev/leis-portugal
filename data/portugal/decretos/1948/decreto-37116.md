@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37116-1948-371859
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37116-1948-371859
+  content_url: https://files.diariodarepublica.pt/1s/1948/10/24900/11961197.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:39:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0d556bec04c50b1da34318b8f13c2f6e0508f92ab67695cd0b8c248dfefdef57
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,72 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:39:08Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37116
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/10/24900/11961197.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/10/24900/11961197.pdf)
+
+Com fundamento nos artigos 24.º e 25.º do Decreto-Lei n.º 37:115;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º São reforçadas com as quantias adiante designadas as verbas atribuídas actualmente a subsídio eventual no orçamento vigente dos seguintes Ministérios :
+
+Ministério das Flnanças
+
+Capítulo 22.º, artigo 891.º +... cc cas 4:500.000$00
+
+Ministério do Interior
+
+Capítulo 9.º, artigo 165.0... cnc rss 3:860.000$00
+
+Ministério da Justiça
+
+Capítulo 10.º, artigo 424.0... cc 1:400.000$00
+
+Ministério da Marinha
+
+Capítulo 10.º, artigo 231.º Cc ra 4:150.€00300
+
+Ministério dos Negócios Estrangeiros
+
+Capitulo 6.º, artigo 48.0 +. «cc cc cas 170.000$00
+
+Ministério das Obras Públicas
+
+Capitulo 10.º, artigo 121.0... cc 1:650.000$00
+
+Ministério das Colónias
+
+Capitulo 13.9, artigo 110.º +... cc. 120.000$00
+
+Ministério da Educação Nacional
+
+Capitulo 9.º, artigo 896.0... cc. o 17:000.000$00
+
+Ministério da Economia
+
+Capítulo 18.º, artigo 328.0... ... . 1:000.000:800
+
+Ministério das Comunicações
+
+Capitulo 11.º, artigo 146º . Lc... cc... 1:150.000$00
+
+85:000.000$00 Art. 2.º Para contrapartida dos reforços referidos no artigo anterior é adicionada a quantia de 35:000.00U8 à epigrafo do artigo 1.º «Contribuição industrial», capitulo 1.º, do orçamento das receitas do Estado em vigor.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 26 de Outubro de 1948. — AxTÓxIO ÓSCAR DE FRAGUSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite.

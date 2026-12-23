@@ -420,7 +420,7 @@ Ex-membro do conselho directivo do ISCTE.
 
 Abel Cubal Tavares de Almeida.
 
-Data de nascimento - 5 de Setembro de 1955.
+Data de nascimento - [data].
 
 Habilitações literárias - licenciatura em Economia pela Universidade do Porto, 1977.
 
@@ -458,7 +458,7 @@ Consultadoria.
 
 António Braz dos Santos Costa.
 
-Data de nascimento - 24 de Dezembro de 1962.
+Data de nascimento - [data].
 
 Habilitações literárias - 1989 - licenciatura em Engenharia Metalomecânica pela UMinho.
 
@@ -548,7 +548,7 @@ Formação - participação em diversos cursos e seminários especializados, em 
 
 Maria Clara de Carvalho Rosa Braga da Costa.
 
-Data de nascimento - 28 de Fevereiro de 1959.
+Data de nascimento - [data].
 
 Habilitações literárias:
 
@@ -628,11 +628,11 @@ Fez publicações diversas de estudos e outros artigos na área da economia.
 
 Nome - Orlando Pinto Madeira Carrasco.
 
-Data de nascimento - 20 de Junho de 1950.
+Data de nascimento - [data].
 
 Estado civil - casado.
 
-Residência - Praça da Rainha Santa, 1, 5.º, esquerdo, 1600-687 Lisboa.
+Residência - [morada].
 
 Habilitações:
 
@@ -706,7 +706,7 @@ Técnica do secretariado técnico da Presidência do Conselho (actual DPP) (1971
 
 Nome - Frederico de Freitas Costa.
 
-Data de nascimento - 29 de Janeiro de 1965 (40 anos).
+Data de nascimento - [data] (40 anos).
 
 Nacionalidade - portuguesa.
 
@@ -754,7 +754,7 @@ Representante do Ministério da Economia na Comissão Interministerial para as C
 
 Nome - Maria José Martins Catarino.
 
-Data de nascimento - 21 de Novembro de 1952.
+Data de nascimento - [data].
 
 Naturalidade - São Bartolomeu de Messines, Silves.
 
@@ -852,7 +852,7 @@ Artigos recentes:
 
 António-Serge de Pinho Campinos.
 
-Data de nascimento - 24 de Outubro de 1968.
+Data de nascimento - [data].
 
 Habilitações literárias:
 
@@ -980,7 +980,7 @@ Docente da cadeira Sistemas de Informação para a Gestão da licenciatura em Di
 
 Maria da Piedade Brito Monteiro Valente.
 
-Data de nascimento - 20 de Setembro de 1944.
+Data de nascimento - [data].
 
 Habilitações literárias:
 
@@ -1028,7 +1028,7 @@ Agraciada em 1990 com o grau de oficial da Ordem de Mérito Agrícola e Industri
 
 João Manuel Veríssimo Marques da Cruz.
 
-Data de nascimento - 23 de Maio de 1961.
+Data de nascimento - [data].
 
 Habilitações literárias:
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1359
 title: Autorização da CNPD n.º 1802/2007
 short_title: null
-summary: ELVIA REISEVERSICHERUGNS - GESELLSCHAFT — Biometria, assiduidade, impressão digital
+summary: '[nome] - GESELLSCHAFT — Biometria, assiduidade, impressão digital'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ELVIA REISEVERSICHERUGNS - GESELLSCHAFT'
+- 'Entidade: [nome] - GESELLSCHAFT'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc: 2859/07
 AUTORIZAÇÃO N.° 1802/2007
-Elvia Reiseversicherugns-Gesellschaft - Sucursal em Portugal, veio notificar à CNPD um tratamento de dados biométricos (impressão digital) que tem como finalidade a gestão de assiduidade dos trabalhadores.
+[nome] - Sucursal em Portugal, veio notificar à CNPD um tratamento de dados biométricos (impressão digital) que tem como finalidade a gestão de assiduidade dos trabalhadores.
 O tratamento notificado processa os seguintes dados: template da impressão digital, resultante de interpretação algorítmica de pontos fisiométricos dos dedos, sem possibilidade de reconstrução da mesma, data e hora de entrada e saída.
 Apreciação jurídica do tratamento de dados biométricos
 A CNPD já se pronunciou sobre os princípios aplicáveis aos tratamentos de dados biométricos para controlo de acessos e assiduidade dos trabalhadores' bem como sobre o enquadramento legal, os fundamentos de legitimidade e as medidas a tomar para o correcto cumprimento da Lei de Protecção de Dados. Esses fundamentos são seguidos nesta Autorização.
@@ -119,7 +119,7 @@ Internet: http://www.cnpd.pt 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS entradas e saídas.
 Termos do tratamento:
-1. Responsável: Elvia Reiseversicherugns-Gesellschaft - Sucursal em Portugal 2. Categorias de dados pessoais tratados: template da impressão digital, resultante de interpretação algorítmica de pontos fisiométricos dos dedos, sem possibilidade de reconstrução da mesma, data e hora de entrada e saída.
+1. Responsável: [nome] - Sucursal em Portugal 2. Categorias de dados pessoais tratados: template da impressão digital, resultante de interpretação algorítmica de pontos fisiométricos dos dedos, sem possibilidade de reconstrução da mesma, data e hora de entrada e saída.
 3. Finalidade: Gestão de assiduidade.
 4. Entidades a quem podem ser transmitidos: Não há comunicação de dados a terceiros.
 5. Forma de exercício do direito de acesso e rectificação: Por solicitação junto do responsável pelo tratamento.

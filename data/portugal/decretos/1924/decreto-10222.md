@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10222-1924-559007
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10222-1924-559007
+  content_url: https://files.diariodarepublica.pt/1s/1924/10/24100/15611562.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:54:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e16ed70632ddc2c01ff12ca7728423e0c1c49cad87c8a7fcc6f51853e0a727da
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:54:04Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10222
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/10/24100/15611562.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/10/24100/15611562.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no § 1.º do artigo 2.º do decreto n:º 10:134, de.. 29 de Setembro de 1924;
+
+Tendo ouvido o Conselho de Ministros:
+
+Hei por bem decretar o seguinte :
+
+É transferida. a importância do 8.373$65 da verba de 10.572$, inscrita na proposta orçamental para o actual ano econômico de 1924-1925, no capítulo 10.º, «Repartições de Medição Oficial — Pessóal do quadro», para novo artigo numerado 35.º-B, sob a rubrica «Pessoal adido à Secretaria Geral do Ministério das Finanças» — Para pagamento ao pessoal das extintas Repartições de Medição Oficial de Lisboa e Pôrto», do capítulo 8.º, Secretaria Geral e Direcção Geral da Fazenda Pública e serviços dependentes, da mesma proposta orçamental.
+
+O Presidente do Ministério o Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 27 de Outubro de 1924. — ManveL TerxeiBA GOMES — Alfredo Rodrigues Gaspar — João Catanho de Meneses — Daniel José Rodrigues — Ernesto Maria Vieira da Rocha — Fernando Augusto Pereira da Silva — Vitorino Henriques Godinho — Henrique Sátiro Lopes Pires Monteiro — Alvaro António de Bulhão Pato — António de Abranches Ferrão — Rodolfo Xavier da Silta— António Alberto Tórres Garcia.
+
+mem
+
+Direcção Geral das Contribuições e Impostos

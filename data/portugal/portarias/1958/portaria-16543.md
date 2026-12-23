@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16543-1958-521654
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16543-1958-521654
+  content_url: https://files.diariodarepublica.pt/1s/1958/01/00700/00150015.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:06:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9d4b2af9cb4a1bb15043e98642408e4f779f020aa32455f2a3f0eda84a3d7f0a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:06:28Z'
+  checked_at: '2026-12-23T14:49:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16543
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/01/00700/00150015.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/01/00700/00150015.pdf)
+
+Para execução do artigo 19.º do Decreto-Lei n.º 41 248, . de 31 de Agosto de 1957:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Presidência, que às instalações das agências de viagens sejam exigidos os seguintes requisitos mínimos :
+
+a) Localização em lojas situadas ao rés-do-chão, dispondo de montras para exposição de cartazes e outros elementos de propaganda turística ;
+
+b) Sala para recepção dos clientes, dispondo de balcões e instalações próprias para o fim a que se destina e com possibilidade de afixação de material de propaganda turística;
+
+c) Compartimento especial para o trabalho do pessoal, independente da recepção dos clientes, estabelecendo-se no balcão, quanto às agências da classe À, sectores definidos e separados, consoante os assuntos a tratar;
+
+d) Separação rigorosa de quaisquer residências particulares. .
+
+Poderão continuar nas actuais instalações as agências presentemente autorizadas que estejam instaladas em lojas sem montras, desde que satisfaçam aos restantes requisitos e disponham, no interior, de sala para recepção dos clientes com espaço suficiente para exposição de material de propaganda turística, e bem assim as instaladas em primeiros andares, contanto que tenham acesso condigno.
+
+Presidência do Conselho, 15 de Janeiro de 1958.— O Ministro da Presidência, Marcello Caetano.

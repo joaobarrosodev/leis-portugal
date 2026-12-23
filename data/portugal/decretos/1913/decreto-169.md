@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/169-1913-624403
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/169-1913-624403
+  content_url: https://files.diariodarepublica.pt/1s/1913/10/24000/38063806.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:21:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 04dbdb0e4ee3f01611b6eddeb9a91f313a6d8b9db7d80a688acffd4c33990740
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:21:35Z'
+  checked_at: '2026-12-23T14:47:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 169
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/10/24000/38063806.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/10/24000/38063806.pdf)
+
+Tendo-me exposto o governador da província de 8 Tomé e Príncipe que os escriturários da Repartição Suo A O | cy atom abhaltncnno da UML AANUSMU UU AMU ALIAS didi eldi AIIiAASAS is AsditAZaa to chiado dntidiies vencimento de categoria. ..l. 190.» lamentável situação criada, já pela relativa carestia da Vencimento de exercício. . .. 4505 , vida, já pela acção depauperante do clima; Secund irantes: DT 6005 Cousiderando que os vencimentos estabelecidos no egundos aspirantes: .
+
+mencionado diploma para os primeiros e segundos ofi- Vencimento de categoria. . .. 1205 ciais do quadro da Repartição Superior de Fazenda da Vencimento de exercício. . . . 4205 5405 referida província, são iguais aos designados no decreto
+
+“de 31 de Agosto do mesmo ano, para os empregados de Art. 2.º Fica revogada a legislação em contrário. idênticas categorias do quadro de Fazenda da provincia O Ministro das Colónias assim o tenha entendido e faça de Moçambique; executar. Dado nos Paços do Govêrno da República, e

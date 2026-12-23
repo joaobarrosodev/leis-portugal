@@ -141,7 +141,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Fica sujeito ao regime cinegético especial o prédio rústico denominado «Herdade do Monte Fidalgo», sito na freguesia de São Brás de Matos, município de Alandroal, com uma área de 293,1250 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a Joaquim Mendes Nobre, entidade equiparada a pessoa colectiva com o n.º 801117372, com sede em Bencatel, Vila Viçosa, a zona de caça turística da Herdade de Monte Fidalgo (processo n.º 1977 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número], com sede em [morada], a zona de caça turística da Herdade de Monte Fidalgo (processo n.º 1977 da Direcção-Geral das Florestas).
 
 3.º Foi o processo considerado de relevante interesse, nos termos da alínea b) do n.º 2 do artigo 66.º do [Decreto-Lei n.º 136/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-1996-405765), de 14 de Agosto, condicionado à apresentação, no prazo de 3 meses contados a partir da data da publicação da presente portaria, do projecto de recuperação do Monte dos Fidalgos, prevendo o pavilhão de caça e o alojamento previstos no plano de aproveitamento turístico, e à sua realização no prazo de 12 meses contados da mesma forma.
 

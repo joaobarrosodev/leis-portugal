@@ -126,7 +126,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Pedregulho ou Salto, Herdade Vale das Covas e Courela do Cerro Alto ou Salto», sitos na freguesia de São Marcos, município de Castro Verde, com uma área de 452,30 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a Silvina Maria Rodrigues, entidade equiparada a pessoa colectiva com o n.º 817341811 e com sede na Herdade de Vale das Covas, Castro Verde, a zona de caça turística da Herdade do Vale das Covas (processo n.º 2121 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e com sede na [morada], a zona de caça turística da Herdade do Vale das Covas (processo n.º 2121 da Direcção-Geral das Florestas).
 
 3.º Pela Direcção-Geral do Turismo foi emitido parecer favorável à concessão, condicionado à aprovação do projecto de arquitectura do pavilhão de caça apresentado e à concretização da obra no prazo de 12 meses contados a partir da data de publicação da presente portaria.
 

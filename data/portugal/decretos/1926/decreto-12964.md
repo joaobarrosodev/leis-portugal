@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12964-1926-143367
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12964-1926-143367
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/29300/24242424.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:41:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a68fd6e772fd62897896d8dce816b399a053c60ef123d5ab2ceec68a6bf10b45
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:41:41Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12964
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/29300/24242424.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/29300/24242424.pdf)
+
+Considerando que, conforme o aviso publicado no Diário do Govêrno n.º 204, 2.º série, de 17 de Setembro de 1920, foram anulados os bilhetes do Tesouro n.ºº 67:598 a 67:609, de 5.000$ cada um, passados ao portador em 16 de Julho do mesmo ano, em representação do empréstimo n.º 18:419, da quantia de 60.000$;
+
+Considerando que alguns dos aludidos bilhetes foram
+
+Impransa NACIONAL DE LISBOA negociados anteriormente à publicação do aviso acima citado de 17 de Setembro de 1920; .
+
+Considerando que se torna necessário satisfazer aos actuais portadores dêsses bilhetes as importâncias por êles reclamadas : -
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º E aberto no Ministério das Finanças, e a seu favor, um crédito especial da quantia de 28.500$, a inscrever no orçamento do mesmo Ministério decretado para o corrente ano económico, em novo capítulo e artigo, numerados respectivamente 38.º e 121.º, sob a rubrica: «Para pagamento dos bilhetes do Tesouro emitidos em conta do empréstimo n.º 18:419s.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 16 de Dezembro de 1926. — AntTÓNIO Oscar DE Fragoso Carmona — José Ribeiro Castanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa— Jaime Afreixo— António Maria de Bettencourt Rodrigues — úlio César de Carvalho Teixeira— João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

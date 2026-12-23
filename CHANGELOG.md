@@ -13,6 +13,12 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 - `cortar_partes.py`: a assinatura deixa de incluir o texto que o OCR lhe colou, onde podia haver nomes.
 - Os 49.219 textos prontos entraram no `data/` a 23/12 (`reports/ocr-dre-1910-1959.md`). Os retidos por nomes continuam só com a ligação ao PDF.
 
+### Atualização diária: mais quatro tipos da 2.ª Série
+- `collect dre-serie2-diaria --from --to` (novo, também na atualização diária) junta ao `data/` as portarias, resoluções, despachos normativos e declarações de retificação da 2.ª Série. Lê o sumário de cada número do Diário, e não os sitemaps.
+- O ato aparece sempre. Os nomes de particulares passam a iniciais e os outros dados pessoais a «...», e o registo di-lo em `notes`. Medição e ressalvas em `reports/filtro-serie-ii-diaria.md`.
+- Um ato em que ainda sobre algum dado depois do corte fica em `reports/dre-2serie-com-nomes.jsonl`, sem os nomes, e o `collect dre --missing` e o `--referenced` não o trazem. As falhas ficam em `reports/dre_serie2_diaria_failures.jsonl` (novo).
+- `config/palavras-institucionais.txt` (novo) e `config/palavras-comuns.txt`: palavras do Diário que a limpeza usa, feitas por `scripts/vocabulario_dre.py`.
+
 ### Sumários sem dados de particulares
 - `reports/sumarios-sem-particulares.jsonl` (novo) tem o sumário a gravar em 289 registos dos Açores, com `[nome]`, `[morada]` ou `[número]` no lugar do que se cortou. O `summary` destes registos deixa de ser igual ao da fonte, e o texto perde os mesmos dados. `notes` diz que houve cortes.
 - A lista aplica-se a cada gravação: uma nova recolha não volta a pôr os dados. O `data/` só muda com `scripts/aplicar_sumarios_limpos.py`, no checkout principal.

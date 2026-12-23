@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27685-1937-426282
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27685-1937-426282
+  content_url: https://files.diariodarepublica.pt/1s/1937/05/10700/04520452.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:25:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cd3a6b7533f0e576b1572aba5f3304e4dee98b277eaa02786f3e987fa28d6a80
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:25:21Z'
+  checked_at: '2026-12-23T14:48:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27685
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/05/10700/04520452.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/05/10700/04520452.pdf)
+
+Porque a prática vem demonstrando que o modêlo dos impressos de vales postais nacionais já não corresponde à importância das actuais emissões e às necessidades da respectiva fiscalização;
+
+Convindo também eliminar formalidades que as circunstâncias de hoje não justificam e que há muito vêm sendo causa de perturbações nos serviços de emissão e de pagamento dos mesmos vales;
+
+Considerando finalmente que convém dar cumprimento ao disposto na portaria n.º 4:430, de 22 de Junho de 1925;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º O 8 3.º do artigo 17.º do regulamento para o serviço de permutação de fundos por intermédio do correio, aprovado por decreto do 16 de Novembro de 1912, passa a ter a seguinte redacção :
+
+8 3.º O impresso, modelo n.º 6, compõe-se de cinco partos, denominadas talão, verificador, corpo do vale, cupão e recibo.
+
+O talão, o corpo do vale, o recibo e o cupão serio preenchidos a tinta, os trôs primeiros pelo encarregado da emissão e o último pelo encarregado do pagamento, conforme as indicações impressas que nos mesmos se contêm.
+
+O verificador, aonde se acham indicadas, a partir da direita, quantias que vão de 2505 a 5.000$, deverá separar-se no acto da emissão, por meio de um corte, [do corpo do vale, de modo que a êste fique ligada a parte que exprime a importância exacta emitida ou aquela que na referida escala lhe fôr imediatamente inferior.
+
+Nos vales de importância inferior a 2505 o verificador é separado integralmente do corpo do vale. § único, O impresso modelo n.º 6 adoptado à data da publicação do presente decreto continuará a utilizar-se até completo esgotamento da existência.
+
+Art. 2.º Ficam revogados o artigo 18.º e 0 8 3.º do artigo 19.º do referido regulamento.
+
+Publique-se e cumpra-se como nêle se'contém.
+
+Paços do Govêrno da República, 10 de/Maio de. 1937. — AxtÔNIO OSCAR DE Fragoso CARMONA — António de Oliveira Salazar — Joaquim José de Andrade e Silva Abranches.
+
+Da a aii ia erre

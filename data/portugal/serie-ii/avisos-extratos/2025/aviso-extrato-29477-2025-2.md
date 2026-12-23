@@ -102,7 +102,7 @@ Dados Pessoais:
 
 Nome: António José Carvalho Mendes;
 
-Data de Nascimento: 17 de fevereiro 1971;
+Data de Nascimento: [data];
 
 Habilitação académica: 12.º Ano de Escolaridade;
 

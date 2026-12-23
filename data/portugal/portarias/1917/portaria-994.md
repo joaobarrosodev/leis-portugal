@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/994-1917-269178
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/994-1917-269178
+  content_url: https://files.diariodarepublica.pt/1s/1917/06/09400/04680468.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:17:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8fa71d125491b56afdb447ac2c7b2d7bcc832536b9443524c05c41afaa948d12
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:17:24Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 994
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/09400/04680468.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/09400/04680468.pdf)
+
+Tendo a Associação de Socorros Mútuos Fúnebre Nosso Senhor dos Aflitos de Valadares, com sede naquela vila, e estatutos aprovados pelo alvará de 6 de Agosto de 1916, requerido autorização superior para arrendar o rés-do-chão do prédio que adquiriu por compra, e a que se refere a portaria de 17 de Outubro de 1911;
+
+Considerando que a Associação ocupa o primeiro andar do edifício, onde faz tambêm a sala das sessões, tendo assim em vista arrendar o rés-do-chão para com o produto da renda amortizar os juros do capital empregado na compra do aludido prédio;
+
+Considerando que as expressões «prédios necessários» empregadas no n.º 2.º do artigo 13.º do decreto de 2 de Outubro de 1896 não significam que dentro dêsses prédiós não possa haver alguns compartimentos ou depéndências dispensáveis ;
+
+Tomando em consideração que a lei não prolbe o arrendamento de quaisquer compartimentos dispensáveis dos prédios destinados a instalação dos escritórios, administração e dependências das associações de socorros mútuos; o :
+
+Considerando ainda que não seria equitativo forçar a associação requerente a ter o rés-do-chão do seu prédio inaproveitado e sem lhe dar rendimento algum :
+
+Concede o Governo da República Portuguesa & Associação de Socorros Mútuos Fúnebre Nosso Senhor dos Aflitos de Valadares a autorização necessária para o arrendamento do rés-do-chão do referido prédio, com & condição próvia- de que 6sse arrendamento será anual, podendo ser rescindido pela direcção da mencionada colectividado, sempre que a sua assemblea geral resolva utilizar para benefício da associação essa parte do seu edifício.
+
+Paços do Govêrno da República, 14 de Junho de 1917. — Pelo Ministro do Trabalho e Previdência Social, o Sub-Secretário de Estado, Ernesto Júlio Navarro.
+
+POP LS SAS SDS 4 LPS ADS 3

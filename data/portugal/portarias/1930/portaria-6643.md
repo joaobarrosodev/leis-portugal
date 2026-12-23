@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6643-1930-531626
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6643-1930-531626
+  content_url: https://files.diariodarepublica.pt/1s/1930/02/03300/02680269.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:17:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 481c8709429d304ac6dede20d1417c6a81b6ed27a82d34bf802915cd4343ab20
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:17:13Z'
+  checked_at: '2026-12-23T14:49:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6643
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/02/03300/02680269.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/02/03300/02680269.pdf)
+
+Manda o Governo da República Portaguesa, polo Ministro da Justiça o dos Cuitos, nos termos dus artigos 10.º o 11.º do decreto n.º 11:887, de 6 do Julho de 1926, que à corporação encarregado do culto entólico na freguesia de Currelos, concelho do Carregal do Sal, distrito do Viseu, sejam entrogues, em uso O adminis JO DE FEVEREIRO DE 1930 tração, a igreja paroquial o três capelas públicas, com suas dependências o objectos de culto, a residência, quintal e a denouinada areserva do passal», bens estes oportunamento arrolados por elvito da lei de 2O de Abril de 1911, cuja entrega scrá feita, mediante invontário, polo administrudor do concelho o com intervenção das ontidades a quem a sua guarda ou administração está actualmento confiada.
+
+À corporação cultual declarará, no competonto auto de entrega, quo so responsabiliza pelas despesas anuais com a guarda, conservação o reparação dos bens que recebe, ficando obrigada a apresentar no Ministério da Justiça e dos Cultos um duplicado do referido auto de entrega, no prazo de três meses.
+
+Esta entrega caducará caso se dê a hipótoso do artigo 13.º do decreto n.º 11:847, ou so deixarem do sor cumpridas as obrigações aqui consiguadas, nos prazos marcados, que começam a decorror desde a publicação deste diploma.
+
+Paços do Govêrno da República, 5 de Fevereiro do 1930. — O Ministro da Justiça e dos Cultos, Luis Maria Lopes da Fonseca.
+
+DEGDLDLDIDICA KR TS

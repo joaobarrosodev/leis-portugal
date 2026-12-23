@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:18841
 title: Autorização da CNPD n.º 3956/2009
 short_title: null
-summary: JOÃO JOÃO DUARTE ALVES MENDES — estudo epidemiológico da flora infecciosa do pé diabético
+summary: '[nome] — estudo epidemiológico da flora infecciosa do pé diabético'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO JOÃO DUARTE ALVES MENDES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 7134/2009
 AUTORIZAÇÃO N.° 3956/2009
-João João Duarte Alves Mendes, no âmbito do seu projecto de doutoramento, notificou à
+[nome], no âmbito do seu projecto de doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um levantamento epidemiológico (estudo prospectivo) da flora infecciosa do pé diabético em centros clínicos de referência da área da grande Lisboa, estratificando esses dados em relação aos dados anamésicos do doente, às características do pé diabético, tempo de evolução e antibioticoterapia actual e prévia.
 Os dados serão recolhidos num caderno de recolha de dados, do qual não consta a identificação nominal do titular, sendo aposto um código/número de doente. A chave desta codificação só pode ser conhecida do profissional de saúde participante.
 Serão incluídos no estudo os doentes com a patologia que frequentam a consulta dos centros participantes. O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração deverá ser arquivada no processo clínico do doente.
@@ -96,7 +96,7 @@ A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) d
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Assim, nos termos do artigo 28°, n.°1, alínea d), com as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: João João Duarte Alves Mendes
+Responsável pelo tratamento: [nome]
 Finalidade: estudo epidemiológico da flora infecciosa do pé diabético em centros clínicos de referência da área da grande Lisboa.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (idade e sexo), dados clinicos (presença de co-morbilidades, dados relativos aos parâmetros clínicos em estudo, tipo de pe diabético, classificação pedis do pé diabético; localização, tempo de evolução da úlcera e antibióticoterapia actual e prévia; resultado microbiológico da cultura do material biológico colhido).
 Entidades a quem podem ser comunicados: Não há.

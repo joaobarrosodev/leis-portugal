@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4375-1925-437419
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4375-1925-437419
+  content_url: https://files.diariodarepublica.pt/1s/1925/03/06100/03210321.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:30:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4e4a2c620a1112159e71a4b299cfb5e102488e109a9695d3b71f9494a1fd6ac8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:30:59Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4375
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/06100/03210321.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/03/06100/03210321.pdf)
+
+Sendo frequente em algumas províncias ultramarinas “os respectivos governos autorizarem o abono de passagens, à custa do Estado, da metrópole para as mesmas yrovíncias, a funcionários, empregados, pessoal contratratado e a suas famílias : “o
+
+Manda o Govêrno da República Portuguesa, pelo Mimistro das Colônias, declarar o seguinto:
+
+1.º A concessão de passagens à custa do Estado, da metrópolo para as-provincias ultramarinas, nos termos «las respectivas leis ou contratos, aos funcionários ou empregados o suas famílias, nomeados ou contratados polos governos coloniais, O ao demais pessoal contratado pelos mesmos governos, bem como às respectivas famílias, é da competência do Ministro das Colônias;
+
+2.º Os requerimentos dos funcionários, empregados ou contratados que, estando nas colónias, solicitarem o abono de passagens para suas familias, da metrópole para as províncias ultramarinas, serão dirigidos ao Ministro das “olónias o remetidos pelas vias oficiais competentes, com * necessária documentação e informação prestada pelos respectivos Altos Comissários ou governadores gerais o de província, podendo também essa documentação ser apresentada na repartição competente do Ministério das Colónias ;
+
+3.º O Ministro das Colónias poderá delegar no respectivo director goral ou chefe da repartição a competência designada no n.º 1.º;
+
+“ 4º Não serão abonadas passagens da metrópole para as províncias ultramarinas em eontrário do proceituado nos números antecedentes.
+
+O que se comunica «ds Altos Comissários, governadores gerais c de provincia, para seu conhecimento e devida execução.
+
+Para ser publicada nos «Boletins Oficiais» de todas as colónias. :
+
+Paços do Govêrno da República, 20 de Março de 1925.— O Ministro das Colónias, //enrique Monteiro Correiu du Silva.
+
+ET SOS ADS TODD
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29404-1939-425518
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/29404-1939-425518
+  content_url: https://files.diariodarepublica.pt/1s/1939/01/01900/00510051.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:38:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2f5ea78e777eff8c58e0791b88823e793589ab09b7b60ee1e96c0ea968813dd7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +85,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:38:49Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 29404
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/01/01900/00510051.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/01/01900/00510051.pdf)
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituíção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º À Inspecção de Sanidade Marítima do pôrto de Leixões o Foz do Douro, da Direcção Geral de Saúprofilaxia na área urbana do concelho de Matozinhos.
+
+Árt. 2.º Para os efeitos do cumprimento do artigo 1.º funcionará a Delegação de Saúde de Matozinhos sob a dependência directa desta Inspecção.
+
+Árt. 3.º Os guardas-mores da Inspecção de Sanidade Marítima do pôrto de Leixões e Foz do Douro serão substituídos nos seus impedimentos ou faltas pelo delegado de saúde de Matozinhos, assim como deverão fazer à substituição dêste nas suas faltas ou impedimentos.
+
+Árt. 4.º Quando o delegado de saúde de Matozinhos esteja habilitado com qualquer dos concursos de provas públicas à que se referem os artigos 14.º e 16.º do decreto-lei n.º 20:085, de 14 de Julho de 1931, poderá ser provido em vaga que ocorra de guarda-mor da Inspecão de Sanidade Marítima do pôrto de Leixões e Foz do ouro.
+
+Publique-se e cumpra-se como nêle se contém.-Paços do Covêrno da República, 238 de Janeiro de 1939. — ANTÓNIO Óscar DE FraGoso CarRMONA — António de Oliveira Sulazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado— António Faria Carneiro Pacheco— João Pánto da Costa Leite — Rafael da Silva Neves Duque.
+
+Para ser presente à Assemblea Nacional.
+
+COL IDOLIDOCAIXDIDOOOODOXOXOCOCODOS CIO QDO

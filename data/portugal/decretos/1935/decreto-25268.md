@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25268-1935-377492
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25268-1935-377492
+  content_url: https://files.diariodarepublica.pt/1s/1935/04/08900/05270528.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:44:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 80a4dba91fd6903d539a158a401e2972b16229532b95b13751dfa1a09815638e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:44:28Z'
+  checked_at: '2026-12-23T14:48:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25268
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/08900/05270528.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/04/08900/05270528.pdf)
+
+Com fundamento no disposto no artigo 2.º do decreto n.º 24:914, de 10 de Janeiro de 1935, e mediante pro-. posta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+528.
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinto:
+
+“Artigo 1.º É aberto no Miuistério das Finanças, a favor do mesmo Ministério, um crédito especial da quantia de 2508, destinado ao pagamento de remunerações e ajudas do custo ao presidente e vogais da junta médica do Govêrno, da Inspecção Geral dos Tabacos, devendo a reférida quantia ser adicionada à verba de 5008 inscrita no n.º 2) do artigo 345.º, capítulo 19.º, do orçamento do -Ministório das Finanças decretado para o ano económico de 1934-1935.
+
+“= Art. 2.º É annlada a quantia de 2504 que constitue a dotação do n.º 3) do artigo 351.º, capítulo 19.º, do mesmo orçamento.
+
+Íiste crédito foi registado na Direeção Geral da Contabilidade Pública e a minnta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o 8 único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se 6 cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 18 de Abril de 1935. — António Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Ienrique Linhares de Lima — Manuel Rodrigues Júnior — Abilio Augusto Valdez de Passos e Sousa — Anibal de Mesquita Guimardis — Duarte Pacheco — Armindo Rodrigues Monteiro — Eusébio Tamagnini de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Dugue.

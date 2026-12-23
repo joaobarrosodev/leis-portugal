@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:631004:por
 title: Portaria n.º 465/91
 short_title: null
-summary: Sujeita ao regime cinegético especial os prédios rústicos denominados «Herdade de Pescais, Couto Ferrarias» e outras,
-  sitos nas freguesias de Idanha-a-Nova e Ladoeiro, concelho de Idanha-a-Nova
+summary: Sujeita ao regime cinegético especial os prédios rústicos denominados «Herdade de Pescais, [nome]» e outras, sitos
+  nas freguesias de Idanha-a-Nova e Ladoeiro, concelho de Idanha-a-Nova
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -131,11 +131,11 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna e obtido parecer
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade de Pescais», «Couto Ferrarias» e outras, sitos nas freguesias de Idanha-a-Nova e Ladoeiro, concelho de Idanha-a-Nova, com uma área de 1038,35 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade de Pescais», «[nome]» e outras, sitos nas freguesias de Idanha-a-Nova e Ladoeiro, concelho de Idanha-a-Nova, com uma área de 1038,35 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a Fernando de Pinho Teixeira, entidade equiparada a pessoa colectiva com o n.º 810546272, residente em Carregosa, Oliveira de Azeméis, a zona de caça turística das Herdades de Pescais e outras (processo n.º 588 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número], residente em Carregosa, Oliveira de Azeméis, a zona de caça turística das Herdades de Pescais e outras (processo n.º 588 da Direcção-Geral das Florestas).
 
-3.º Fernando de Pinho Teixeira, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

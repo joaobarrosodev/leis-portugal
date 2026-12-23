@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46339
 title: Autorização da CNPD n.º 6133/2012
 short_title: null
-summary: ÂNGELO DE JESUS MARTINS — Videovigilância - Instalações - Avª Alberto Sampaio - Viseu
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ÂNGELO DE JESUS MARTINS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,8 +78,8 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.º 9700/08
-AUTORIZAÇÃO N.º6 133 /2012 1. Ângelo de Jesus Martins, Lda. veio notificar os tratamentos de videovigilância.
-(Av. Alberto Sampaio n° 528, 3510-028 Viseu)
+AUTORIZAÇÃO N.º6 133 /2012 1. [nome], Lda. veio notificar os tratamentos de videovigilância.
+([morada])
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras na área de fabrico e na área de clientes (zona de mesas).
 Através da deliberação n.º 61/2004, de 19 de Abril(*), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -100,7 +100,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 De igual forma, não se autoriza a recolha de imagens na área de clientes (zona de mesas), já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àquele local.
 Contudo, a CNPD ressalva a possibilidade de recolocação das câmaras de modo a que as mesmas captem apenas o balcão e a zona de entrada sem que se capte nunca a zona de mesas. Caso tal não seja possível as câmaras devem ser retiradas.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.º n.º 2 e 28.º n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Ângelo de Jesus Martins, Lda.
+1. Responsável pelo tratamento - [nome], Lda.
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

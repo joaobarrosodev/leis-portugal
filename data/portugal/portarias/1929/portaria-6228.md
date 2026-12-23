@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6228-1929-295584
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6228-1929-295584
+  content_url: https://files.diariodarepublica.pt/1s/1929/06/13500/13781378.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:35:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0ef7ad27b4bef1b1d9c982cf6587592e9121ed187d7edcf1f114771f283bec5c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:35:12Z'
+  checked_at: '2026-12-23T14:49:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6228
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/13500/13781378.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/13500/13781378.pdf)
+
+Sendo necessário, a bem da defesa da saúde pública, intensificar com a maior rapidez a fiscalização da cultura de arroz, e verificando-se que as prescrições do decreto n.º 2:223, de 17 de Fevcreiro de 1916, não podem ter exacto cumprimento porque algumas delas estavam em relação de dependência com outras disposições legais que já foram revogadas: manda o Govêrno da República Portuguesa, pelos Ministros do Interior e Agricultura, que, para efeitos de autorização de cultura de arroz, sejam cumpridas as seguintes instruções, ató à promulgação do novo diploma:
+
+> a) Os requerimentos solicitando a respectiva licença devem ser dirigidos, anualmente e para cada trato de terreno a cultivar, ao Ministro da Agricultura e entregues na sub-inspecção de saúde do concelho onde ge pretenda fazer a cultura;
+
+b) O sub-inspector de saúde enviará com a respectiva informação o processo à Comissão Central de Orizicultura;
+
+c) À vistoria necessária deverá ser executada pela autoridade sanitária, ficando os encargos de transporte à conta do interessado; .
+
+d) A Comissão Central de Orizicultura procederá ao exame do processo de licença, elaborando parecer que especifique as condições a impor, para ser apresentado a despacho ministerial, e poderá ordenar prôviamente quaisquer vistorias complementares, sempre que o julgue necessário, para se habilitar a fixar o sen parecer;
+
+e) As estações agrárias farão remeter aos respectivos sub-inspectores os requerimentos de licença que já tenham recebido ;
+
+) falta de cumprimento das condições marcadas corresponde a cominação imposta no corpo do artigo 28.º do decreto n.º 13:166, de 18 de Fevereiro de 1997,
+
+Paços do Govêrno da República, 17 de Junho de 1920. José Vicente de Freitas — Pedro de Castro Pinto ravo.
+
+Impaensa NACIONAL DE Lrsnos

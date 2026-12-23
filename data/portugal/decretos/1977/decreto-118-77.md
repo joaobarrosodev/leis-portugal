@@ -127,13 +127,13 @@ Artigo 1.º As zonas confinantes com o centro radioeléctrico de Vendas Novas, p
 
 Art. 2.º O centro radioeléctrico referido no artigo anterior situa-se em Vendas Novas, ao quilómetro 63 da estrada nacional n.º 4, e ocupa uma área aproximada de 53 ha, confinando com prédios cujos proprietários são a seguir indicados:
 
-a) A norte: Herdade do Monte de Santo António, pertencente a José Maria Gomes dos Santos e José António Silva, moradores, respectivamente, no Casal do Outeiro, em Tores Vedras, e no Bombarral; e Acácio Augusto Seabra Mendes da Costa, morador no lugar da Fogueira, Sangalhos;
+a) A norte: Herdade do Monte de Santo António, pertencente a [nome], moradores, respectivamente, no Casal do Outeiro, em Tores Vedras, e no Bombarral; e [nome], morador no [morada];
 
-b) A sul: Herdade do Catalão, pertencente a Horácio Martins Caiado, agora ocupada pela Cooperativa União das Silveiras;
+b) A sul: Herdade do Catalão, pertencente a [nome], agora ocupada pela Cooperativa União das Silveiras;
 
-c) A nascente: Herdade do Catalão, referida na alínea anterior; Acácio Augusto Seabra Mendes da Costa, referido na alínea a), e Ilídio Joaquim Duarte, residente no Bairro da Marconi, 40, em Vendas Novas;
+c) A nascente: Herdade do Catalão, referida na alínea anterior; [nome], referido na alínea a), e [nome], residente no [morada];
 
-d) A poente: Herdade do Monte de Santo António, referida na alínea a); João Gabriel Malta Laboreiro Vila Lobos, residente em Montemor-o-Novo, e António Vicente Preto, morador no Bairro da Marconi, em Vendas Novas.
+d) A poente: Herdade do Monte de Santo António, referida na alínea a); [nome], residente em Montemor-o-Novo, e [nome], morador no [morada].
 
 Art. 3.º A zona de libertação primária a que alude o artigo 7.º do [Decreto-Lei n.º 597/73](https://diariodarepublica.pt/dr/detalhe/decreto-lei/597-1973-411631), bem como o limite de 1000 m referente à zona secundária, previsto no artigo 10.º, I), do mesmo Decreto-Lei, encontram-se demarcadas na planta topográfica, na escala de 1:25000, incluída na parte final deste diploma.
 

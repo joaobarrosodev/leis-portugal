@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Por lapso o emissor não consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3903-1918-403373
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3903-1918-403373
+  content_url: https://files.diariodarepublica.pt/1s/1918/03/04600/01720172.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:00:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1718615c54c823b656df4f1539ffd0bb851dbe713182d445fedc0d502ad535d9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:00:28Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3903
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04600/01720172.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04600/01720172.pdf)
+
+Considerando que o serviço desempenhado pelas tropas da guarda nacional republicana nas cidades de Lisboa e Pôrto tem sido extraordinário, em conseghência da manutenção da ordem pública ;
+
+Considerando que o vencimento dos cabos, soldados é seus equiparados é exíguo para satisfazer às necessidades inerentes ao árduo serviço que desempenham e ao custeamento dos seus artigos de fardamento, muito principalmente nessas grandes cidades:
+
+- Hei por bem, sob proposta do' Ministro do Interior, é ouvido o Conselho de Ministros, decretar:
+
+Artigo 1.º Desde 1 deste mês até seis meses depois de terminada a guerra será abonada aos cabos, soldados e seus equiparados da guarda nacional republicana, om serviço nas guarnições de Lisboa c Porto, a gratificação extraordinária de 810(5) diários.
+
+Art. 2.º fiste abono 6 acumulável com quaisquer outros que lhe tenham sido concedidos. .
+
+Art. 8.º Perdem vo direito à gratificação os militares que estiverem presos para conselho de guerra, cumprindo sentença, com licença registada e com baixa ao hospital.
+
+Art. 4.º Pela verba das «Despesas excepcionais resultantes da guerra», se fará o abôno da gratificação oxtraordinária de que trata o artigo 1.º
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+O Ministro do Interior assim o tenha entendido e faça publicar. Paços do Govêrno da República, 9 de Março de 1918. — Sidónio Pais — Henrique Forbes de Bessa.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28396-1937-443367
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28396-1937-443367
+  content_url: https://files.diariodarepublica.pt/1s/1937/12/30400/16831683.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:48:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a0623f8708e000c981ba0d589192828df547ef09e2fe0a31baa1946cd513bf3d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:48:26Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28396
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/12/30400/16831683.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/12/30400/16831683.pdf)
+
+Com fundamento nas disposições do artigo 95.º e sua alínea e) do decreto n.º 18:381, de 24 de Maio de 1930, e.do § único do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, e mediante proposta aprovada pelo Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1933, e do citado § único do artigo 2.º do decreto-lei n.º 24:914;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério do Comércio e Indústria, um crédito especial da quantia de 60.000$, destinado à Direcção Geral da Indústria, para ocorrer às despesas com a impressão e composição do boletim da mesma Direcção Geral, devendo a mesma importância ser adicionada à verba inscrita na alínea «) do n.º 2) «Participações em receitas» do artigo 59.º «Encargos administrativos», capítulo 5.º, do orçamento respeitante ao corrente ano económico de 1937 do segundo dos mencionados Ministérios, cuja rubrica passa a ter a seguinte redacção:
+
+«Importância correspondente ao produto da venda de chapas de timbre para caldeiras e motores e boletins da Direcção Geral da Indústria e destinada à compra de novas chapas e publicações e à composição, e impressão de boletins e outras publicações».
+
+Art. 2.º É adicionada a importância de 60.000$ à verba inscrita no capítulo 4.º, artigo 96.º e rubrica «Taxas, rendimentos de diversos serviços — Serviços de fomento — Taxas da Direcção Geral da Indústria», do orçamento das receitas para o corrente ano económico de 1937.
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 31 de Dezembro de 1937. — António Oscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.

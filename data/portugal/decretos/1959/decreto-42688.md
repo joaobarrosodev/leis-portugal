@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42688-1959-438245
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42688-1959-438245
+  content_url: https://files.diariodarepublica.pt/1s/1959/11/27400/18351836.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:41:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 52a2faddb58aad7646edf0f8680644270a47ab51ec1987864d37357bb3a9c2cf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,62 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:41:53Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42688
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/11/27400/18351836.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/11/27400/18351836.pdf)
+
+O artigo 14.º do Decreto n.º 26 509, de 11 de Abril de 1936, autoriza o Ministro do Ultramar, ouvido o governador da província e o Conselho Ultramarino, a conceder certas isenções aos indivíduos ou empresas que se proponham instalar novos estabelecimentos industriais para laboração de matérias-primas que a província produza, ou montar ou substituir, em estabelecimentos já existentes, novos maquinismos com - vista ao aumento de produção.
+
+Esta competência do Ministro. do Ultramar estava certamente relacionada com a que nessa altura ele possuía em matéria tributária e não se ligava à competência para autorizar a instalação ou modificação das empresas, visto que os estabelecimentos industriais que laborassem matérias-primas locais eram e são autorizados pelos governos. provinciais, e não pelo Ministro.
+
+Assim, enquanto os governos provinciais podem autorizar a instalação de estabelecimentos industriais que laborem matérias-primas locais, não podem os mesmos governos conceder as isenções fiscais de que os julguem merecedores. Por sua vez, o Ministro pode autorizar a instalação de estabelecimentos industriais que laborem matérias-primas importadas, mas só por decreto especial pode conceder-lhes isenções fiscais, salvo quanto aos exclusivos concedidos ao abrigo do Decreto n.º 985, de 28 de Qutubro de 1914.
+
+Nenhuma outra disposição legal genérica foi publicada para fomentar indústrias através de facilidades fiscais, visto que a base xvr da Lei n.º 2005, de 14 de Março de 1945, não foi mandada aplicar ao ultramar quando esta lei ali foi posta em vigor.
+
+Alterada pela Lei Orgânica do Ultramar a competência legislativa do Ministro do Ultramar e dos governos provinciais em matéria tributária, nada impede que os órgãos legislativos provinciais se' pronunciem sobre as isenções a conceder a estabelecimentos autorizados pelos respectivos governos. Neste sentido providencia o presente decreto.
+
+As isenções que o presente diploma autoriza o Ministro do Ultramar a conceder são as já referidas no Decreto n.º 26 509, acrescidas das relativas a impostos criados depois da sua publicação. Para as indústrias indicadas na base vir da Lei n.º 2052, de 11 de Maio de 1952, permite-se que os prazos normais sejam alargados.
+
+Nestes termos:
+
+Tendo em vista o exposto pelo Conselho Ultramarino no seu parecer n.º 749, de 17 de Outubro de 1958;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.9 da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º Compete aos órgãos legislativos proviuciais estabelecer as isenções de impostos, contribuições e taxas, exceptuadas as de natureza aduaneira, a conceder às empresas que instalem novas indústrias ou instalem ou reorganizem estabelecimentos industriais, quando a autorização para a instalação ou reorganização pertença aos governos das províncias.
+
+Art. 2.º Quando a autorização para a instalação de estabelecimentos industriais seja da competência do Ministro do Ultramar, pode este, ouvido o governo da província e o Conselho Superior do Fomento Ultramarino, conceder as seguintes isenções, que deverão ser graduadas conforme a importância de que o estabelecimento se revista para a província:
+
+I) Indústrias novas na província:
+
+a) Isenção até cinco anos de quaisquer contribuições ou taxas devidas ao Estado ou autarquias locais pelos terrenos e prédios urbanos destinados à instalação do estabelecimento; b) Isenção até cinco anos de contribuição industrial, imposto sobre as explorações ou impostos equivalentes;
+
+c) Isenção até cinco anos de quaisquer impostos que incidam sobre os lucros ou dividendos.
+
+II) Estabelecimentos novos de indústrias já existentes que utilizem um processo industrial ainda não usado na província e a que se atribua especial relevância económica:
+
+As isenções até ao másimo de três anos das contribuições, impostos e taxas referidos nas alíneas q), b) e c).
+
+Art. 8.º Os prazos referidos no artigo antecedente poderão ser alargados até dez anos, tratando-se de indústrias novas na província indispensáveis à defesa nacional ou de importância económica e custo de instalação excepcionais.
+
+Art. 4.º O disposto neste diploma é aplicável às empresas que tenham solicitado a concessão de isenções antes da publicação deste diploma e cujos estabelecimentos industriais ainda não tenham nessa data imiciado a laboração.
+
+Publique-se e cumpra-se como nele se contém. Paços do Governo da República, 27 de Novembro de 1959. — Américo Deus RopriguEs THomaz — António de Oliveira Salazar — Vasco Lopes Alves.
+
+Para ser publicado no Boletim Oficial de todas as províncias ultramarinas. — Vasco Lopes Alves.
+
+6$SSSSSSGSGSSCGGSGC CC SC SS CSS SSSSSSSSSFSSSSf

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1464-1918-170289
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1464-1918-170289
+  content_url: https://files.diariodarepublica.pt/1s/1918/08/17500/15291530.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:59:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aa47a4309dabc098398f4a1a543194e199a0e9eeb5ca292dcfd50c4072ed8019
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:59:11Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1464
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/08/17500/15291530.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/08/17500/15291530.pdf)
+
+Tendo o decreto n.º 4:310, de 8 de Maio do corrente ano, publicado no Diário do Govêrno n.º 117, de 29 do mesmo mês e ano, fixado as normas por que se praticará e fiscalizará o depósito obrigatório na Biblioteca Nacional dos livros saídos das oficinas tipográficas sitas no território da República;
+
+Estabelecendo o artigo 6.º do mesmo decreto penalidades para os gerentes das tipografias que não cumprirem as disposições dêsse decreto ;
+
+Havendo sido determinado pelo artigo 3.º do decreto n.º 32:386, de 28 de Fevereiro de 1918, publicado no Diário do Govêrno n.º 48, de 6 de Março do corrente ano, que as receitas actuais da Biblioteca Nacional é bem assim as que venham a ser criadas serão cobradas pela administração autónoma da Biblioteca ;
+
+Sendo urgente promover uma rigorosa fiscalização do cumprimento da legislação em vigor sôbre o depósito obrigatório :
+
+Manda o Govêrno da República Portuguesa, pelo Secretário de Estado da Instrução Pública, que o Conselho Administrativo da Biblioteca Nacional seja autorizado a distribuir metade do produto das multas estabelecidas pelo artigo 6.º do decreto n.º 4:310, de 8 de Maio do corrente ano, pelos empregados do quadro, adidos, contratados, assalariados da referida Biblioteca Nacional que fiscalizarem o cumprimento do citado decreto.
+
+Paços do Govêrno da República, 8 de Agosto de 1918. — O Secretário de Estado da Instrução Pública, José Alfredo Mendes de Magalhães.

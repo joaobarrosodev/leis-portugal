@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18816-1930-655354
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18816-1930-655354
+  content_url: https://files.diariodarepublica.pt/1s/1930/09/20600/18061806.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:56:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dc9054735402c3bfeca900cc1baa684c1c4d920ab52da1e23645a67ca7f25401
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:56:27Z'
+  checked_at: '2026-12-23T14:48:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18816
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/09/20600/18061806.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/09/20600/18061806.pdf)
+
+Considerando que as importâncias fixadas.para gratificações às praças que fazem serviço nas casas de reclusão e depósitos disciplinares e presídio militar não foram : actualizadas ;
+
+Considerando que pelo serviço especial que têm a desempenhar se torna necessário aumentar as actuais gratificações;
+
+Usando da faculdade que me confere o n. º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1a. por fórçga do disposto no artigo 1.º do-decreto o 15: 331, de 9 de Abril de 1928, sob proposta do Ministro da Guerra:
+
+Hei por bem decretar:
+
+Artigo 1.º As gratificações a abonar às praças em serviço nos vários estabelecimentos penais são as seguintes ;
+
+- Presídio Militar de Santarém sargento chefe de guardas.
+
+Primeiro - 1880 diários Primeiro sargento ajudante de secretaria 1850 » Segundo sargento ajudante de secretaria 1350 »' Segundo sargento guarda de 1.º classe. 1850
+
+Segundo sargento monitor -da escola . 1850 » Segundo sargento mestre da oficina. 1850
+
+Primeiro cabo mestre da oficina 1850)
+
+- Primeiro cabo guarda de 2.º classe . 1500 diário Primeiro cabo fiel de armazém . 1500 o Primeiro cabo enfermeiro . . 1800 » Segundo caho mestre de oficina 1350 diários Segundo cabo enfermeiro .. . 1800 diário Soldado enfermeiro. ....ccco. cl. 1800 » Soldado servente. . . ..... 850 diários
+
+"* Casas de reclusão e depósitos, disciplinares
+
+Primeiro sargento 1580 diários Segundo sargento ... . 1850
+
+Primeiro cabo . . + so. «+ 1800 diário Segundos cabos ou soldados . 850 diários
+
+Art. 2.º Estas gratificações são abonadas desde o dia 1 de Julho-do corrente ano.
+
+Art. 3.º Fica revogada.a legislação em contrário.
+
+O Ministro da Guerra assim o tenha entendido e faça executar. Paços do Govêrno da República, 5 de Setembro de 1980. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — João Namorado de Aguiar.

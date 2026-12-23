@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:43596
 title: Autorização da CNPD n.º 3405/2012
 short_title: null
-summary: Teresa do Carmo Sousa Magalhães Barbosa — Estudo observacional sobre os critérios de admissão e alta de doentes
+summary: '[nome] — Estudo observacional sobre os critérios de admissão e alta de doentes'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Teresa do Carmo Sousa Magalhães Barbosa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Proc. N.°: 2047/2011
 AUTORIZAÇÃO N.° 3COOS 12012
 Do Pedido
-Teresa do Carmo Sousa Magalhães Barbosa, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre os critérios de admissão e alta de doentes.
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre os critérios de admissão e alta de doentes.
 Este estudo será composto por três fases:
 1) Avaliação do estado da arte de admissões e altas inapropriadas nos Hospitais do
 SNS através das bases de dados de resumos de alta entre 2008 e 2010, disponíveis no Centro
@@ -137,7 +137,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Termos do tratamento:
-Responsável pelo tratamento: Teresa do Carmo Sousa Magalhães Barbosa
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre os critérios de admissão e alta de doentes.
 Categoria de Dados pessoais tratados: código do participante, dados demográficos (data de nascimento, sexo, distrito, freguesia e concelho de residência), entidade responsável pelo financiamento, natureza da admissão (programada/não programada), transferências entre serviços (código do serviço, data de admissão, data da alta), destino após a alta, transferência entre hospitais, diagnóstico de admissão, morfologia tumoral, peso à nascença, diagnóstico principal, causa externa de lesão/eventos adversos, data da primeira intervenção cirúrgica, n.º de dias em unidades de cuidados intensivos, duração de internamento, duração do internamento ajustado ao risco do doente, estadio e sub-estadio da doença principal, estadio e sub-estadio das co-mobilidades, readmissões, análises laboratoriais, adequação da hospitalização e score de admissão.
 Entidades a quem podem ser comunicados: Não há.

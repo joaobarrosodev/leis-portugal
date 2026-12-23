@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28429-1938-230753
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28429-1938-230753
+  content_url: https://files.diariodarepublica.pt/1s/1938/01/01700/00760076.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:42:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e308864ba4203c4e2ea1cd22b1f87dbf9c67186cf10f8864104468c583e9b1d1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:42:15Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28429
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/01/01700/00760076.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/01/01700/00760076.pdf)
+
+Sendo necessário aplicar ao ultramar a doutrina dos artigos 14.º, 19.º e 20.º do decreto-lei n.º 26:115, de 23 de Novembro de 1935;
+
+Usando da faculdade conferida pelo n.º 1.º do 72 do artigo 10.º e nos termos do. 8 2.º do mesmo artigo, com referência ao artipo 91.º, 8 4º, da Carta Orgânica do Império Colvinal, aprovada felo decreto n.º 3.908, de 15 de Novembro de 1938, o Govêrno decreta e eu promulgo o seguinte :
+
+Artigo 1.º A partir de 1 de Janeiro de 1938 consideram-se apuladas e: de nenhum efeito todas as, disposições de lei que autorizem quaisquer abonos a pessoal a titulo de gratidcações, emolumentos eu sob qualquer outra designação para os quais não haja verba espeeificadamente deserita uo orçamento e todos os emolumentos que nos diversos serviços do Estadd pertenciari aos respectivos funciórários passam a constituir na sua totalidade receita do Tesouro.
+
+& único. Do disposto nestetartigo são exceptuados: «) Os emolumentos dos conservadores do registo predial, restabelecidos pelo decreto n.º 27:509, de 3 de Fevereiro de 1937;
+
+b) Os emolumentos dos oficiais de justiça;
+
+e) Os emolumentos notariais, incluindo os dos secretários de circunscrição civil ou de concelho;
+
+d) Os emolumentos judiciais dus administradores e secretários de circunscrição ou de concelho, dos chefes de pôsto e dos regedores de freguesia ; .
+
+e) À parte de emalumentas pessoais atrihuída por lei aos funcionários de Fazenda e das alfândegas, satyo em matéria de actos e tontratos, a qual fica sujeita. &-regra do corpo do artigo.
+
+Art. 2.º. Em caso algum pode e funcionário de qual. quer quadro pelo exercício das respectivas funções, perceber de vencimentos e entolúmehtos, ou só emolumentos, quantia excedente a 95 por cento do vencimento fixo que compete av funcionário da categoria imediatamente superior-do..mesmo quadro.
+
+§ único. As contravenções ao disposto neste artigo obrigam à reposição, em dôbro, da quantia indevidamente recebida. o
+
+Art. 3.º Nenhum funcionário dó Estado, corpo ou corporação administrativa poderá receber dos respectivos cofres, pelo exercicio de funções públicas, importância total superior à fixada na lei em relação ao funcionário de mais elevada categoria do seu quadro.
+
+8 1.º Não serão considerados para os efeitos dêste artigo os abonos de ajudas de custo, subsídios de marcha ou de residência, subsídios para renda de casa, despesas de representação e outros do idêntica natureza.
+
+§ 2.º As contravenções ao disposto neste artigo obrigam a reposição, em dôbro, da quantia indevidamente recebida.
+
+Art. 4.º À remuneração dos, funcionários contratados continua a ser a fixada no respectivo contrato.
+
+Art. 5.º Este decreto apliea-se a todos os serviços autónomos das colónias.
+
+Para ser publicado no «Boletim Oficial» da colónia da Cuiné.
+
+Paços do Govêrno da República, 21 de Janeiro de 1938. — AxróxIO Oscar DE Fracdoso CarmoNA — Ártóônio de Oliveiri Salazar — Pruncisco José Vieira Machados,..
+
+“tapregsa Nycrox4 DP Lasmos

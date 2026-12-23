@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4007-1924-545420
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4007-1924-545420
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/10100/06210621.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:30:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9306402e3aab795a5b8fc514bad3f76d9be6dc46f7fb9a2b25337e14b8a8ca1f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:30:59Z'
+  checked_at: '2026-12-23T14:46:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4007
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10100/06210621.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10100/06210621.pdf)
+
+“Tendo a Repartição do Património ponderado ao director geral da fazenda pública que, sem embargo do disposto nos artigos 1.º do decreto n.º 9:342, 4.º do decreto n.º 9:355 é 1.º do decreto n.º 9:371, respectivamente de 7, 8 e 10 de Janeiro último, os antigos administradores dos palácios nacionais, e suas dependências, da Ajuda, Necessidades e Alfeito são mais aproveitáveis e convenientes no desempenho dos seus anteriores car; gos que no serviço geral da mesma Repartição, porquanto, desde a sua nomeação até o presente, nunca prestaram outros serviços e estão naqueles especializados: manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, que, mantendo-se, todavia, o disposto nos artigos acima citados, e até a futura remodelação dos serviços do Ministério das Finanças ou a regulamentação dos referidos diplomas, fique autorizada a Direcção Geral da Fazenda Pública, por intermédio da sua 4.º Repartição (Património), a utilizar 08 serviços dos antigos administradores dos palácios nacionais, e suas dependências, da Ajnda, Necessidades e Alfeite junto das sedes das respectivas e anteriores administraçÕos.
+
+Paços do Giuvêrmo da República, 8 de Maio de 1924.— O Ministro das Finanças, Álvaro Xavier de Castro.

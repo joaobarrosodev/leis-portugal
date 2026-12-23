@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21772-1932-599544
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21772-1932-599544
+  content_url: https://files.diariodarepublica.pt/1s/1932/10/25000/20752075.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:55:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 133b597cbe8825b9af4a5afbb287c2d364e4a273b86c79dcc59aed3d7d831537
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:55:50Z'
+  checked_at: '2026-12-23T14:48:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21772
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/25000/20752075.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/25000/20752075.pdf)
+
+Considerando que se torna necessário satisfazer as despesas a realizar com a mudança da sede da Direcção de Winanças do distrito de Viseu;
+
+Considerando que no orçamento do actual ano económico não existe verba alguma à conta da qual possa ser levado o respectivo pagamento ;
+
+Considerando que as despesas de que se trata poderão ser satisfeitas em conta da verba de 57.000$ inscrita uno orçamento do Ministério das Finanças decretado para 1932-1933, no capitulo 11.º, artigo 154.º, n.º 2), desde que a mesma verba seja reforçada com a quantia de 3.000$ e alterada devidumente a respectiva rubrica;
+
+Considerando que na verba inscrita no aludido orçamento para pagamento dos vencimentos do pessoal do quadro da Direcção Geral das Contribuições e Impostos pode ser anulada a referida importância de 3.000$ para fazer face ao mencionado refôrço ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:33, de 9 do Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinto :
+
+Artigo 1.º É reforçada com a quantia de 3.000$ a verba de 57.000$ inscrita no capítulo 11.º, artigo 154.º, n.º 2), do orçamento do Ministério das Finanças decretado para o ano económico de 1932-1933, sob a rubrica «Expediente e encadernação de livros, assinaturas do Diário do Gevêrno e outras publicações, compra de livros, pequenas reparações eventuais o diversos não esn.º 1), do orçamento do Ministério das Finanças decretado para o ano económico de 1932-1933 é destinada ao pagamento dos vencimentos do pessoal do quadra da Direcção Geral das Contribuições e Impostos.
+
+Art. 3.º A quantia de 3.000$ a que se refere o artigo 1.º do presonte decreto considera se totalmente Jiquidada, podendo a 2.º Repartição da Direcção Geral da Contabilidade Pública autorizar vportanamente no ano económico corrente o pagamento das despesas efectuadas e a efectuar de conta da mesma verba.
+
+Art. 4.º Íiste decreto entra imediatamente em vigor é revoga a legislação em contrário.
+
+Determna-se portanto a todas as autoridades a quem o conhecimento 6 execução do presente decreto com fôrça de lei pertencer o cumpram e façam comprir é guardar tam inteiramente como néle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da R pública, em 25 do Outubro de 1932. — AnTÓNIO ÓSCAR DE “RAgoso CARMONA — António de Oliveira Salazar — Aloin: Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Anibal de Mesquita Guimarâis — César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastido Garcia Rumires.

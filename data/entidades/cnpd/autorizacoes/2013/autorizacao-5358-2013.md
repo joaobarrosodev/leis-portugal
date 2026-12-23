@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:55778
 title: Autorização da CNPD n.º 5358/2013
 short_title: null
-summary: HUMBERTO FELICIANO DE OLIVEIRA CALEIRO — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HUMBERTO FELICIANO DE OLIVEIRA CALEIRO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 5'3 S'8
 /2013
-Humberto Feliciano de Oliveira Caleiro veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. (Av. 29 de março, 398-404, 3885-518 Esmoriz).
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento. ([morada]).
 A entidade declara que não há comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras no interior do estabelecimento, pátio da moradia, salão e cozinha (r/c) e sala e cozinha (1° andar).
 Através da deliberação n° 61/2004, de 19 de abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -105,7 +105,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 De igual modo, não se autoriza a recolha de imagens no interior no salão (r/c nem na sala (1° andar), já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àquele local.
 Considera-se, por isso, legítimo o tratamento - pretende a CNPD autorizar, parcialmente, a recolha de dados (artigo 7.°, n.º 2 e 28.°, n.° 1 alínea a) da LPD)
 - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Humberto Feliciano de Oliveira Caleiro.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

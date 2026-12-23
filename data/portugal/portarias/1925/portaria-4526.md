@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4526-1925-202624
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4526-1925-202624
+  content_url: https://files.diariodarepublica.pt/1s/1925/11/24900/14641464.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:21:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7f9564065bf3a56af94bdc90f0ca35dd494e4e8b73bd7f4a109747b03728b5ca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:21:45Z'
+  checked_at: '2026-12-23T14:49:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4526
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/24900/14641464.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/24900/14641464.pdf)
+
+Necessitando as unidades que compõem a flotilha ligeira de proceder a beneficiações nas máquinas e caldeiras e tendo a prática demonstrado ser insuficiente o pessoal reduzido que compõe as guarnições dos contra-torpedeiros, aprovada por portaria n.º 4:499, de 3 de Outuo Govêrnô da República Portuguesa, pelo Ministro da Marinha, que, na parte referente aos contrta-torpodeiros, seja a supracitada portaria modificada do seguinte modo:
+
+Brigada de mecânicos:
+
+Aumentada provisdriamente com:
+
+Primeiro sargento condutor de máquinas . . .. Marinheiros fogueiros . Em o Grumetes fogueiros . «. . cce cc raca
+
+Aumentado definitivamente: o
+
+Artífice torpedeiro electricista. . » cc cce “1
+
+Brigada de marinheiros :
+
+Aumentados provisdriamênte:
+
+Primeiros cozinheiros . «e ccscc. ca. 4 . Pagos do Govêrno da Republica, 18 de Novembro de 1925. — O Ministro. da Marinha, Fernando Augusto Pereira da Silva, . Vo .
+
+ço ? po oO qi (6a cr Sr ad | - MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES :

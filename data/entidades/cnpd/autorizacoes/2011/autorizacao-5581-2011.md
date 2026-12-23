@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:32267
 title: Autorização da CNPD n.º 5581/2011
 short_title: null
-summary: Francisco Manuel da Costa — Biometria Assiduidade
+summary: '[nome] — Biometria Assiduidade'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Francisco Manuel da Costa'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,10 +76,10 @@ validation:
 
 Processo n.º 7671/ 2011
 AUTORIZAÇÃO N.º 5581/ 2011
-A entidade Francisco Manuel da Costa, notificou à CNPD um tratamento de dados biométricos que tem como finalidade o controlo de Assiduidade dos trabalhadores.
+A entidade [nome], notificou à CNPD um tratamento de dados biométricos que tem como finalidade o controlo de Assiduidade dos trabalhadores.
 O tratamento processa os seguintes dados: Nº de empregado/ data e hora de entrada/ data e hora de saída.
 É registado a imagem da impressão digital, resultante de interpretação algorítmica de pontos fisiométricos, a qual é armazenada em uma base de dados central.
-A informação é tratada num sistema localizado em cada estabelecimento, , sendo acessível em Rua do Loreto 9 9500-452 Ponta Delgada
+A informação é tratada num sistema localizado em cada estabelecimento, , sendo acessível em [morada]
 Não há Comissão de Trabalhadores.
 A CNPD já se pronunciou sobre os princípios aplicáveis aos tratamentos de dados biométricos para controlo de acessos e assiduidade dos trabalhadores na sua Deliberação de 26 de Fevereiro de 2004, bem como sobre o enquadramento legal, os fundamentos de legitimidade e as medidas a tomar para o correcto cumprimento da Lei de Protecção de Dados. Decorrem desses princípios os seguintes limites ao tratamento:
 Não se admite a reversão do dado biométrico, isto é, a descodificação e reprodução da imagem da característica biométrica.
@@ -94,13 +94,13 @@ Os dados recolhidos são necessários à finalidade que se pretende atingir – 
 Os equipamentos de leitura dos dados biométricos, porque a finalidade é o controlo da assiduidade, não podem estar localizados de forma que possam ser usados como meio de controlar a circulação dos trabalhadores no interior das instalações.
 O fundamento de legitimidade para o tratamento de dados com a finalidade de controlo de assiduidade/ acessos/assiduidade e acessos tem como fonte a previsão do artigo 6.º al. e) da Lei 67/98, uma vez que o tratamento é feito na «prossecução de interesses legítimos do responsável».
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 6º alínea e), 27º, nº 1, 29º e 30º nº 1 da Lei 67/98 , de 26 de Outubro, nos seguintes termos:
-Responsável Francisco Manuel da Costa
+Responsável [nome]
 Finalidade Assiduidade
 Categoria de dados pessoais tratados
 Nº de empregado/ data e hora de entrada/ data e hora de saída.
 a imagem da impressão digital, , resultante de interpretação algorítmica de pontos fisiométricos, sem possibilidade de reconstrução do dado biométrico.
 Forma de exercício do direito de acesso
-Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: Rua do Loreto 9 9500-452 Ponta Delgada
+Por solicitação Presencial/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação de dados Não há comunicação de dados a terceiros
 Interconexões Não há
 Fluxo transfronteiriço para países terceiros Não há

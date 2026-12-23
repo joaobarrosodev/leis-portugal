@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18642-1930-224262
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18642-1930-224262
+  content_url: https://files.diariodarepublica.pt/1s/1930/07/16600/14411441.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:34:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a24beff5bc196653639a70317191a9c67e197227cbb67b36390d328270627c12
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:34:47Z'
+  checked_at: '2026-12-23T14:48:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18642
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/16600/14411441.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/16600/14411441.pdf)
+
+Considerando que se torna necessário reforçar algu- mas das verbas destinadas ao pagamento de despesas da guarda fiscal no ano económico de 1929-1930 ;
+
+Considerando que a totalidade dos reforços a efectuar pode ser anulada -em outras verbas descritas no aludido . orçaménto para despesas da mesma guarda;
+
+Usando da faculdade que me confere o n.º 2.º do ar-: tigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por força do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições : o
+
+Hei por bem decretar, para valer como lei, o seguinte: ' ' q
+
+Artigo 1.º São reforçadas com as quantias de: 3.000$ e 5.000$ as verbas de 2.000$ e 10.000$ inscritas no capítulo 13.º «Guarda fiscal» do orçamento do Ministério das Finanças decretado para o ano económico de 1929-1930, respectivamente no artigo 216.º «Aquisiçõesf do utilização permanente», n.º 4) «De material de defesa e segurança pública», alínea a) «Aquisição de artigos de material de guerra», e no artigo 218.º «Material de consumo corrente», n.º 2) «Impressos».
+
+Art. 2.º São annladas as importâncias de 3.000$ o 5.000$ respectivamente nas verbas de 40.000$ e 85.000$ descritas no capitulo 13.º, artigo 216.º, n.º 3), alinea q), e artigo 218.º, n.º 3), do orçamento do Ministério das Finanças em vigor no ano económico de 1929-1930,
+
+Art, 3.º As verbas a que se frefere o artigo 1.º do presente decreto consideram-se totalmente liquidadas, podendo a 2.º Repartição da Direcção Geral da Contabilidade Pública autorizar oportunamente, no ano económico corrente, o pagamento das despesas efectuadas e a efectuar em conta das mesmas verbas. |
+
+Art. 4.º Íisto decreto entra imediatamente em vigor é revoga a legislação em contrário. Vs
+
+Determina'se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrca de lei pertencer o compram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do CGovêrno da República, em 30 de Junho de 1930. —AnTóxiIO ÓSCAR DE Fragoso Carmona — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — Luts Maria Lopes da Fonseca — Antônio de Oliveira Salazar — João Namorado de Aguiar — Luts Antônio de Magalhdes Correia-— Fernando Augusto Branco — João Antunes Gui-" mardes — Gustavo Cordeiro Ramos — Henrique Linhares

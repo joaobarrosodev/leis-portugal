@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1022-1914-485881
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1022-1914-485881
+  content_url: https://files.diariodarepublica.pt/1s/1914/11/20400/11501150.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:28:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c2edcd71acff64f113873475e736e3f6d8e001d484d3572ff155bd057ae7ecef
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:28:24Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1022
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/20400/11501150.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/20400/11501150.pdf)
+
+Atendendo ao que representou o governador geral da província de Moçambique acêrca do preenchimento de - vagas de agrimensores de 1.º classe e tendo em vista que é de grande conveniência regular as promoções dos agrimensores não só naquela provincia, mas tambêm na de Angola, remodelando o que a Este respeito se dispõe nos regimes provisórios de concessões de terrenos do Estado de 9 de Julho de 1909 e 11 de Novembro de 1911 e na carta de lei de 29 de Abril de 1913:
+
+Considerando que todas as nomeações é promoções de pErimensores devem ser feitas mediante concurso pú-. Usando da autorização concedida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa: '
+
+Hei por bem, sob proposta do Ministro das Colônias e ouvido o Conselho de Ministros, decretar 0 seguinte:
+
+Artigo 1.º As vagas de agrimensores de 1.º classe só podem concorrer os agrimensores de 2º, e às de 2.º os de 3.º ou auxiliares; dando-se porêm o caso de não haver duma para a outra classe pessoal habilitado, abrir-. -se há então concurso por provas práticas para qualquer das classes, admitindo indivíduos estranhos ao quadro desde que satisfaçam tambêm as habilitações exigidas nos regimes de concessões de terrenos acima citados.
+
+Art. 2.º Aos concursos para agrimensores de 3.º classe, a que se refere o-§ 4.º do artigo 213.º do regime provisório de concessão de terrenos do Estado na província de Angola, pôsto em vigor por decreto de 11 de Novembro de 1911 e aos concursos para agrimensores auxiliares, a que se refere o § 4.º do artigo 204.º do regime provisório de concessão de terrenos do Estado em Moçambique, aprovado por decreto de 9 de Julho de 1909, serão admi-

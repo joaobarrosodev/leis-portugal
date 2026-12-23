@@ -87,7 +87,7 @@ Acordam, em Conferência, na 1.ª Secção do Tribunal Constitucional
 
 I – A Causa
 
-1. A., S.A. intentou execução para entrega de coisa certa contra Inocêncio Serrano e B. (a ora recorrente), alegando que os executados foram condenados a reconhecer a propriedade da exequente sobre o imóvel em causa e a entregá-lo livre e devoluto de pessoas e bens, não tendo procedido a essa entrega. O processo correu os seus termos no Juízo de Execução do Porto com o n.º 2968/21.4T8PRT.
+1. A., S.A. intentou execução para entrega de coisa certa contra [nome]. (a ora recorrente), alegando que os executados foram condenados a reconhecer a propriedade da exequente sobre o imóvel em causa e a entregá-lo livre e devoluto de pessoas e bens, não tendo procedido a essa entrega. O processo correu os seus termos no Juízo de Execução do Porto com o n.º 2968/21.4T8PRT.
 
 1.1. Em 27/01/2022, a executada B. apresentou requerimento de diferimento de desocupação do locado, nos termos do n.º 6 do artigo 861.º e dos artigos 863.º e 864.º, do Código de Processo Civil (CPC), alegando, em síntese, que a desocupação imediata do local causa à requerente um prejuízo muito superior à vantagem conferida à exequente e invocando um conjunto de factos relativos à sua situação pessoal e familiar. Pediu que se autorizasse o diferimento da desocupação do imóvel em causa, pelo prazo mínimo de 90 dias.
 
@@ -297,7 +297,7 @@ Quanto a este segundo e autónomo fundamento de não admissão do recurso, a rec
 
 III – Decisão
 
-3. Face ao exposto, decide-se indeferir a reclamação deduzida pela recorrente B., mantendo-se a decisão reclamada de não conhecimento do objeto do recurso por si interposto nos presentes autos.
+3. Face ao exposto, decide-se indeferir a reclamação deduzida pela recorrente [nome]., mantendo-se a decisão reclamada de não conhecimento do objeto do recurso por si interposto nos presentes autos.
 
 3.1. Custas pela recorrente, ora reclamante, fixando-se a taxa de justiça em 20 unidades de conta, tendo em atenção os critérios definidos no artigo 9.º, n.º 1, do Decreto-Lei n.º 303/98, de 7 de outubro (cfr. artigo 7.º do mesmo diploma), sem prejuízo do benefício do apoio judiciário que lhe haja sido concedido nos autos dos quais emerge o presente recurso (cfr. parte final do segmento decisório do acórdão recorrido, fls. 21).
 

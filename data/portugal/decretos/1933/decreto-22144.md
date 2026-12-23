@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/22144-1933-267673
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/22144-1933-267673
+  content_url: https://files.diariodarepublica.pt/1s/1933/01/01700/00930093.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:25:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c233e114103d6afd1619d50f6edf82ce2b8f3d553bbbde29eaa1b025d1701119
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:25:02Z'
+  checked_at: '2026-12-23T14:48:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 22144
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/01/01700/00930093.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/01/01700/00930093.pdf)
+
+Considerando que o artigo 22.º do regulamento de admissão e promoção do pessoal de enfermagem dos Hospitais Civis de Lisboa, ! aprovado pelo decreto n.º,10:915, de 80 de Junho de 1925, permite que os empregados que tenham sido exonerados a seu pedido defqualquer dos lugares dos quadros do pessoal de enfermagem possam ser readmitidos ao serviço dos mesmos lagares quando lhes seja (favorável o exame da junta hospitalar e não tenham faltasfgraves no seu cadastro ou pedido a sna exoneração para se esquivarem a qualquer processo disciplinar, não dando esta readmissão idireito à contagem para a promoção do tempo de serviço anteriormente prestado ;S
+
+Considerando que os funcionários em gôzo de licença ilimitada não podem regressar ao serviço e ser colocados no quadro antes de decorrido um ano após a concessão da licença, e que não devem portanto os que tenham pedido a exoneração ser reintegrados antes de decorrido o mesmo prazo ; -
+
+Considerando que é de justiça que a disposição acima citada seja extensiva ao pessoal clínico dos Hospitais Civis de Lisboa;
+
+Considerando ainda que o artigo 77.º do decreto n.º 4:563, de 9 de Julho de 1918, alterado pelo artigo 2.º do decreto n.º 16:348, de 10 de Janeiro de 1929, permite aos facultativos dos Hospitais Civis de Lisboa a saída dos quadros a que pertencem para os dos serviços especiais que exerçam ou venham a exercer;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Aos facultativos e empregados do serviço de enfermagem dos Hospitais Civis de Lisboa que tenham sido exonerados a seu pedido poderá ser concedida a reintegração quando não tenham sido castigados disciplinarmente ou pedido a sua exoneração para se esquivarem a qualquer processo disciplinar e tenham a robustez física, atestada nos termos da legislação em vigor, e não haja inconveniente para o serviço.
+
+& 1.º Os empregados não poderão regrossar ao serviço e ser colocados no quadro antes de decorrido um ano após a exoneração.
+
+§ 2.º Esta reintegração é feita sem prejuízo dos empregados de licença ilimitada que tenham pedido o regresso ao serviço e não dá direito à contagem para a promoção do tempo anteriormente prestado.
+
+§ 3.º Os facultativos dos quadros dos Hospitais Civis de Lisboa que antes da sua exoneração tenham exercido nos mesmos Hospitais funções em outros serviços transitarão imediatamente para os quadros dos serviços em que se especializaram dentro dos Hospitais.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 20 de Janeiro de 1933. — António OsCAR DE Fragoso CARMONA — António de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Anibal de Mesquita Guimaráis — César de Sousa Mendes do Amaral e Abranches — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.

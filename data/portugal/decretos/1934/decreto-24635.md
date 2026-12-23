@@ -4,8 +4,7 @@ id: pt:dre:446731:por
 title: Decreto n.º 24635
 short_title: null
 summary: Autoriza a comissão administrativa da Câmara Municipal de Setúbal a expropriar por utilidade pública urgente, para
-  alargamento de uma rua nova junto ao edifício dos Paços do Concelho, em reconstrução, um prédio pertencente à Marquesa do
-  Faial
+  alargamento de uma rua nova junto ao edifício dos Paços do Concelho, em reconstrução, um prédio pertencente à [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,7 +26,12 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24635-1934-446731
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24635-1934-446731
+  content_url: https://files.diariodarepublica.pt/1s/1934/11/26300/19711971.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:50:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 607ff46b927a5127c24832e2903ef33a093ffc3e6c003a9f3d51627c939516f9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:50:16Z'
+  checked_at: '2026-12-23T15:17:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24635
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/26300/19711971.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/26300/19711971.pdf)
+
+A comissão administrativa da? Camara Municipal de Setúbal requereu, ao abrigo das disposições do decreto de um prédio pertencente à M... F..., para à construção de uma das paredes do edifício dos Paços do Concelho, destruído por um incêndio em 1910 e agora em reconstrução, e para abertura de uma nova rua junto do referido edifício, entre a Rua dos Correeiros e a Travessa do Paço,
+
+Foram ouvidos o Conselho Superior de Obras Públicas e o Ministério da Justiça, que deram pareceres favoráveis.
+
+Atendendo a que a referida expropriação se torna indispensável, nos termos em que é pedida, pelas razões expendidas pela expropriante ;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 108.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º Fica a comissão administrativa da Camara Municipal de Setúbal autorizada a expropriar por utilidade pública urgente, para alargamento de uma rua nova junto ao edifício dos Paços do Concelho, em reconstrução, um prédio pertoncente à M... F..., conforme a planta junta ao respectivo processo.
+
+Art. 2.º As obras a que se refere o artigo anterior deverão ser iniciadas dentro do prazo de noventa dias, a contar da entrega do referido prédio à posse efectiva daquela Câmara Municipal, o estar concluídas dentro de três meses, contados da data do respectivo início.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 8 do Novembro de 1934,.— AnxTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar.

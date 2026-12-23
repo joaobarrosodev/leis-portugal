@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10383-1943-595932
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10383-1943-595932
+  content_url: https://files.diariodarepublica.pt/1s/1943/05/08800/02650265.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:12:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6cba35bb3388cd9707730eb45ae419199c9daffdfbf6327d2c8becb63feda4ca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:12:31Z'
+  checked_at: '2026-12-23T14:48:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10383
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/05/08800/02650265.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/05/08800/02650265.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, nos termos dos artigos 2.º e 3.º do decreto-lei n.º 29:105, de 8 de Novembro de 1938, que se introduzam as seguintes alterações, pela forma abaixo indicada, na actual tabela de valores de exportação, publicada pela portaria n.º 10:321, de 23 de Janeiro de 1943:
+
+Desdobrar à rubrica «Enxadas de ferro» em duas ru. bricas:
+
+Enxadas cafreais Rr Quilograma 10300 Euxadas não especificadas . . . Quilograma, 20800 e fixar os novos valores para as mercadorias:
+
+Borra de vinho . +. ... «. Tonelada 800500 Sarro de vinho +... cc... Tonelada 3.100$00 Castanha verde . ..... -» Quilograma 3800 Chicória . cc... Quilograma 5800 Laranja Cr rca Quilograma 5800 Palha de milho para cigarros. . Quilograma 30800 Ferro forjado em louça esmaltada Quilograma 25800 . Prata em obra não especificada Quilograma 1,5003800 Calçado decoiro. +... .... Par 150800 Fóstforos .....cc cc. Quilograma 12350 Sabão cc cccccc. Quilograma 4800 Velas de iluminação. . . . ... Quilograma 20300 Ministério das Finanças, 4 de Maio de 1943. — Pelo Ministro das Finanças, Clotário Luiz Supico Ribeiro Pinto, Sub-Secretário de Estado das Finanças.

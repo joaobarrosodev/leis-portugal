@@ -179,7 +179,7 @@ Só uma enviesada leitura do decidido pode encontrar nela infracções à Consti
 
 ........................................................................................................................................................................................................................................................................................"
 
-É do acórdão de que algumas partes se encontram transcritas que, pelo requerente Paulo Sérgio Lage Monteiro de Azevedo vem interposto, ao abrigo da alínea b) do nº 1 do artº 70º da Lei nº 28/82, de 15 de Novembro, o vertente recurso para o Tribunal Constitucional, dizendo o mesmo, inter alia, no requerimento corporizador do recurso:-
+É do acórdão de que algumas partes se encontram transcritas que, pelo requerente [nome] vem interposto, ao abrigo da alínea b) do nº 1 do artº 70º da Lei nº 28/82, de 15 de Novembro, o vertente recurso para o Tribunal Constitucional, dizendo o mesmo, inter alia, no requerimento corporizador do recurso:-
 
 ‘............................................................................................................................................................................................................................................
 
@@ -229,7 +229,7 @@ Sabido como é que os recursos de constitucionalidade têm natureza instrumental
 
 Em face do exposto, não se toma conhecimento do objecto do recurso, condenando-se o impugnante nas custas processuais, fixando a taxa de justiça em cinco unidades de conta".
 
-Da transcrita decisão sumária reclamou para a conferência, nos termos do nº 3 do artº 78º-A da Lei nº 28/82, de 15 de Novembro, o recorrente Paulo Sérgio Lage Monteiro de Azevedo, dizendo, em síntese:-
+Da transcrita decisão sumária reclamou para a conferência, nos termos do nº 3 do artº 78º-A da Lei nº 28/82, de 15 de Novembro, o recorrente [nome], dizendo, em síntese:-
 
 - na decisão reclamada não se disse que não estavam reunidas as condições para se não tomar conhecimento do recurso, mas antes que deste se não tomava conhecimento;
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:54596
 title: Autorização da CNPD n.º 4236/2013
 short_title: null
-summary: 'Angélica Catarina Silva Lima — Formulário de Video Genérica Processo VideoVigilância - criado electrónicamente pelos
-  formulários Finalidade Protecção de Pessoas e Bens Instalado em: vila nova de famalicao…'
+summary: '[nome] — Formulário de Video Genérica Processo VideoVigilância - criado electrónicamente pelos formulários Finalidade
+  Protecção de Pessoas e Bens Instalado em: vila nova de famalicao…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Angélica Catarina Silva Lima'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,8 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n° 3146/13 | 1
 AUTORIZAÇÃO N° 4236 12013
-Angélica Catarina Silva Lima veio notificar o tratamento de videovigilância a realizar no seu estabelecimento «Goldensun» sito na Alameda Padre Manuel
-Simões n.º245, 4760-286 Vila Nova de Famalicão.
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento «Goldensun» sito na [morada].
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 3 câmaras na sala de espera e no corredor de acesso a cabines e arrumos.
 Há visualização de imagens em tempo real.
@@ -107,10 +106,9 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 Não se autoriza a recolha de imagens na sala de espera, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais.
 Considera-se, por isso, legitimo o tratamento - pretende a CNPD autorizar, parcialmente, a recolha de dados (artigo 7.°, n.º 2 e 28°, n.º 1, alínea a), da LPD)
 - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Angélica Catarina Silva Lima.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
-3. Categorias de dados pessoais tratados - Imagens captadas pelo sistema 4. Forma de exercício do direito de acesso - Por solicitação escrita e/pu presencial ao responsável no seguinte endereço: Alameda Padre Manuel
-Simões n.°245, 4760-286 Vila Nova de Famalicão.
+3. Categorias de dados pessoais tratados - Imagens captadas pelo sistema 4. Forma de exercício do direito de acesso - Por solicitação escrita e/pu presencial ao responsável no seguinte endereço: [morada].
 5. Comunicação de imagens - As imagens só podem ser tratadas nos termos da lei processual penal. Detetada a eventual infração penal, o responsável, juntamente com a participação, enviar à autoridade judiciária ou ao órgão da polícia criminal competentes as imagens recolhidas. Noutras situações em que as autoridades solicitem acesso às imagens, tal só poderá ocorrer, no (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

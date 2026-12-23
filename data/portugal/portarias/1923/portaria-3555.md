@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3555-1923-341235
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3555-1923-341235
+  content_url: https://files.diariodarepublica.pt/1s/1923/05/09200/04860486.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:09:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9887a24dc44309259d282d058c03e91d5d30f8b1f5ab5ba9a479a81e51635d5f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:09:52Z'
+  checked_at: '2026-12-23T14:46:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3555
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/09200/04860486.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/09200/04860486.pdf)
+
+Tendo as Companhias de Seguros O Futuro e Alianca Seguradora, sociedades anónimas de responsabilidade 1imitada, com sede em Lisboa, solicitado autorização para transferir da primeira para a segunda as suas carteiras do seguros nos ramos «Vida e Desastres no Traba-
+
+02;
+
+Considerando que as requerentes deram cumprimento ao despacho de 13 de Janeiro do ano corrente, alterando a cláusula 5.º do projecto de contrato de transferência e tendo enviado à estação competente cópia autêntica do respectivo contrato: |
+
+Manda o Govêrno da República Portuguesa, polo Ministro do Trabalho, de harmonia com o parecer favorável do conselho de seguros, qua, do depósito de gurantia na importância de 50.000 efectuado pela Companhia de Seguros O Futuro, nos termos do artigo 4.º do decreto de 21 de Outubro de 1907 e mais legislação aplicável, seja levantada 2 quantia de 25.000$ para depósito das reservas matemáticas do ramo de seguros de vida, agora à cargo da Companhia de Seguros Aliança Seguradora, em virtude da transferência feita dos ramos indicados, e bem assim que seja retirada à Companhia de Seguros O Futuro a autorização para explorar os ramos de seguros de « Vida e Desastres no Trabalho».
+
+Paços do Governo da República, 2 de Maio de 1923.— O Ministro do Trabalho, Alberto da Cunha Rocha Suraiva.
+
+TODA OCSSDIIGADIAÁA RIPI SEADE SNS ARA

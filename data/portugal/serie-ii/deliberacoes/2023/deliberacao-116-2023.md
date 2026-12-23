@@ -95,7 +95,7 @@ Nota Curricular
 
 Dados Pessoais:
 
-Nuno Alexandre Veloso Ferrer Zulmiro, nascido a 09 de abril de 1973.
+Nuno Alexandre Veloso Ferrer Zulmiro, nascido a [data].
 
 Habilitações académicas:
 

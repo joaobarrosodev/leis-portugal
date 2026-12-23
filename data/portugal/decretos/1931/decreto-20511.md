@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20511-1931-505846
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20511-1931-505846
+  content_url: https://files.diariodarepublica.pt/1s/1931/11/26300/25032503.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:47:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e16ffe8b17c52c5073e35e3a9914ea9cdb751b48fffa6c7a1f89063c84efb7fd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:47:12Z'
+  checked_at: '2026-12-23T14:48:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20511
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/11/26300/25032503.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/11/26300/25032503.pdf)
+
+Tendo a Companhia Geral de Crédito Predial Português, sociedade anónima de responsabilidade limitada, com sede em Lisboa, requerido autorização para modificar os seus estatutos nos termos do decreto n.º 20:183, de 8 de Agosto de 1931; .
+
+Examinando o projecto de alteração dos estatutos por que há-de reger-se a referida Companhia;
+
+“Satisfeito .o disposto no decreto n.º 9:602, de 17 de “Abril de 1924; -
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Ministro do Comércio e Comunicações: .
+
+Hei por bem conceder a permissão requerida, nas seguintes condições:
+
+1.º À Companhia adoptará os estatutos na conformidade do projecto que foi junto ao requerimento;
+
+2º A Companhia enviará à Direcção Geral do Comércio e Indústria a cópia da escritura da alteração dos estatutos, dentro do prazo de quinze dias.
+
+O Ministro do Comércio e Comunicações assim o tenha .entendido'e faça executar. Paços do Govêrno. da República, 12 de Novembro de 1931. —0 Ministro do Comércio e Comunicações, João Antunes Guimarâis, '

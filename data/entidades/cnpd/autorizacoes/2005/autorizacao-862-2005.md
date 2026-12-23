@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7041
 title: Autorização da CNPD n.º 862/2005
 short_title: null
-summary: PAULA CRISTINA SANTOS VELOSA / INSTITUTO DA SEGURANÇA SOCIAL — Tese de mestrado
+summary: '[nome] / INSTITUTO DA SEGURANÇA SOCIAL — Tese de mestrado'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PAULA CRISTINA SANTOS VELOSA / INSTITUTO DA SEGURANÇA SOCIAL'
+- 'Entidade: [nome] / INSTITUTO DA SEGURANÇA SOCIAL'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -82,7 +82,7 @@ AUTORIZAÇÃO N.° 862|05
 I - Dos factos
 O Presidente do Conselho Directivo do Instituto de Segurança Social solicita a esta
 Comissão autorização para ceder dados, pessoais, fiscais e financeiros, registados na aplicação informática do Departamento de Fiscalização de Lisboa e Vale do Tejo, a
-Paula Cristina Santos Velosa, Técnica Superior de 2ª Classe, do referido
+[nome], Técnica Superior de 2ª Classe, do referido
 Departamento, na sequência de um pedido por esta apresentado com vista à criação de um modelo do perfil do infractor para a sua tese de mestrado.
 De acordo com a declaração subscrita pelo orientador de tese Prof. Doutor Fernando
 Lucas Bação do Instituto de Economia Estatística e Gestão de Informação, Da
@@ -114,9 +114,9 @@ Nesta conformidade, e a manterem-se os pressupostos com base nos quais a Comiss�
 a) O Instituto de Segurança Social anonimiza previamente os dados e comunica-os, devidamente despersonalizados, à investigadora - caso em que não estaremos perante um tratamento de dados pessoais sendo, em consequência, inaplicável o disposto na Lei n.° 67/98, de 26.10;
 b) O Instituto obtém o consentimento expresso, livre e esclarecido do titular dos dados, i.e., dos beneficiários e contribuintes da segurança social cujos dados pessoais se encontram registados na aplicação informática do Departamento de Fiscalização de
 Lisboa e Vale do Tejo, e posteriormente comunica tais dados não anonimizados à investigadora.
-Deve a mestranda Paula Cristina Santos Velosa, no prazo 10 dias, enviar à CNPD o modelo de declaração de consentimento a submeter ao titulares dos dados, através e coma colaboração do referido departamento.
+Deve a mestranda [nome], no prazo 10 dias, enviar à CNPD o modelo de declaração de consentimento a submeter ao titulares dos dados, através e coma colaboração do referido departamento.
 Nos termos do artigo 29° da Lei n.º 67/98, de 26 de Outubro, consigna-se o seguinte:
-1. Responsável pelo tratamento: Paula Cristina Santos Velosa 2. Finalidade do tratamento: elaboração de tese de mestrado.
+1. Responsável pelo tratamento: [nome] 2. Finalidade do tratamento: elaboração de tese de mestrado.
 3. Categoria de Dados: os acima indicados.
 4. Comunicação de dados: não há.
 5. Entidade encarregue do processamento: o responsável.

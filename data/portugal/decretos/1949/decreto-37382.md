@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37382-1949-386201
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37382-1949-386201
+  content_url: https://files.diariodarepublica.pt/1s/1949/04/08500/02870288.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:49:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b1b57bc6282988ab0c26e85c1693ed7e330ffd7ac79d2535acb6f6a809441905
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:49:33Z'
+  checked_at: '2026-12-23T14:48:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37382
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/04/08500/02870288.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/04/08500/02870288.pdf)
+
+Usando da faculdade conferida pelo n.º 3,º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Associação de Beneficência Casas de São Vicente de Paulo a contrair na Caixa Ge- ral de Depósitos, Crédito e Previdência um empréstimo até à importância de 4:500.000$.
+
+8 1.º A taxa de juro não excedérá 4 por cento e o prazo da amortização não irá além de vinte e cinco anos.
+
+§ 2.º A importância mutuada será aplicada na conclusão dos edifícios destinados aos serviços centrais, às escolas de economia doméstica e de enfermagem, de preferência nesta última, e bem assim ao seu equipamento.
+
+§ 3.º À fiscalização do disposto no parágrafo anterior será feita por intermédio de um delegado, designado para esse efeito pelos Ministros do Interior e das Finanças.
+
+Art. 2.º Para segurança do pagamento do capital mutuado e respectivos juros será constituída hipoteca sobre os referidos edifícios e terrenos anexos.
+
+Art. 3.º O Estado, pela Direcção-Geral da Assistência e na medida em que a mutuária não possa responder pelos encargos assumidos, satisfará as prestações devidas pela amortização do capital e juros, ficando para todos os efeitos sub-rogado nos direitos da Caixa.
+
+Art. 4.º À Direcção-Geral da Assistência poderá efectuar o pagamento previsto no artigo anterior por força ato re ret er ça ir rei teta ear a erre a a mr pa rm ie e das verbas consignadas no orçamento à concessão de subsídios às instituições de assistência,
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 23 de Abril de 1949. — Axróxio Oscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — João Pinto da Costa Leite.

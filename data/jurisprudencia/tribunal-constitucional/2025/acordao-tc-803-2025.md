@@ -95,9 +95,9 @@ I – Relatório
 
 Nome: Célio José Fortuna Alves
 
-NIF: 123031052
+NIF: [número]
 
-Morada: Praça Nuno Rodrigues dos Santos, nº 8 – 17º - Habitação E
+Morada: [morada] E
 
 Qualidade: Candidato às eleições autárquicas pelo partido “Nós. Cidadãos!
 

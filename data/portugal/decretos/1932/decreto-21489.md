@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21489-1932-558822
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21489-1932-558822
+  content_url: https://files.diariodarepublica.pt/1s/1932/07/17000/15061506.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:53:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d3b5c54b29d6a7fff852f06dd9455ede2da75d97c9c9022a8582288f752147f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:53:34Z'
+  checked_at: '2026-12-23T14:48:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21489
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/07/17000/15061506.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/07/17000/15061506.pdf)
+
+. Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, do 9 de Abril do 1928, com fundamento no 8 1.º do artigo 17.º do decreto n.º 16:670, de 27 de Março de 1929: hei por bem, sob proposta do Ministro do Comércio e Comunicações, decretar o seguinte:
+
+São autorizadas no orçamento da Administração Geral dos Corroios e Telégrafos para o corrente ano económico as transforôncias quo seguem:
+
+Do artigo 5.º:
+
+N.º 3), alinoa e) «Aguisição de mobiliário, cofros e utensílios para os serviços extor-
+
+NOS» cr cr 0 + + 15.000$00 N.º 4) «Aquisição de artigos não especifi.
+
+cados» cc. cccllccccc cr. 4.000$00 Do artigo 6.º, n.º 5) «Artigos não especificados» .. 1,000800
+
+20.000$00 Para o artigo 6.º, n.º 3), alívea c) «Mobiliário, cofres e utensílios dos sorviços externos».
+
+Do artigo 43, n.º 1) «Construção, reparação e aquisição de edifícios para os serviços a cargo da Administração Geral e despesas reconhecidamente extraordinárias resultantes de novas instalaçõeso . . 936457 ParaJo artigo 43.º, n.º 2) aAquisição do carruagens ambulantes».
+
+Esto decreto será registado na Direcção Creral da Contabilidade Pública antes de ser publicado no Diário do Govêrno.
+
+Os Ministros das Finanças e do Comércio e Comunicações assim o tenham entendido e façam executar. Paços do Goyôrno da República, 4 de Julho de 1932. —. AnTÓNIO ()scar DE FRagoso CARMONA — António de Oliveira Sulazar — João Antunes Guimardis.
+
+(Anotado pelo Tribunal do Contas em 16 de Julho

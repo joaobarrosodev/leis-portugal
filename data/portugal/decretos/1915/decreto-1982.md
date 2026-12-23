@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1982-1915-418784
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1982-1915-418784
+  content_url: https://files.diariodarepublica.pt/1s/1915/10/21300/11601160.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:19:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1f7515cde03313bebce1e9b5855302b84338db00259fc6f9fffa21841f2440d3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:19:10Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1982
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/10/21300/11601160.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/10/21300/11601160.pdf)
+
+Considerando que o decreto n.º 1:955, de 9 de mês corrente, foi omisso pelo que respeita aos alunos abrangidos pelo decreto n.º 638, de 9 de Julho do ano findo ;
+
+Usando da faculdade concedida ao Govêrno pelo n.º 8.º do artigo 47.º da Constituição Política da República Portuguesa, e tendo em atenção o préceituado no artigo 42:º: da organização do ensino olementar industrial e comercial ém vigor e ainda O já citado decreto n.º 638:
+
+.Hlei por bem, sob proposta do Ministro de Instrução Pública, decretar o seguinte: | e
+
+« Artigo 1.º Só poderão ser admitidos a êxame e demais provas anuais das disciplinas professadas nas es- . colas de ensino elementar industrial comercial os alunos que, satisfazendo às condições das leis vigentes, se teuham matriculado nas mencionadas disciplinas.
+
+" 8 único. Exceptuam-se do: disposto no artigo anterior . os alunos abrangidos: pelo decreto:n.º'638, de 9 de Julho do ano findo. ,
+
+» Art. 2.º Os alunos das escolas poderão frequentar como ouvintes qualquer disciplina, embora não matriculados nela, desde que para tal obtenham autorização da direcção da escola que frequentum, não podendo todavia ser admitidos às provas de frequência e do exame a quê são sujeitos os alunos matriculados. o .
+
+Art. 3.º Fica nulo e de nenhum efeito o docreto n.º 1:955, de 9 do corrente mês.
+
+O Ministro do Instrução Pública assim o tenhã enten- ) dido e faça executar. Dado nos Paços do Govêrno da República em 16,. e publicado em 20 de Outubro de 1915.-— Bernardino Machado — João Lopes da Silva Martins Júnior. : os

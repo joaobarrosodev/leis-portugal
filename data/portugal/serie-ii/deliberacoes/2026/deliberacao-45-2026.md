@@ -117,7 +117,7 @@ Dados pessoais:
 
 Nome: Jorge Miguel Alves da Cunha Teles
 
-Data de nascimento: 14 de fevereiro de 1968.
+Data de nascimento: [data].
 
 Nacionalidade: Portuguesa
 

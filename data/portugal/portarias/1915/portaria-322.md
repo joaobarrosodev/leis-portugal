@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/322-1915-285521
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/322-1915-285521
+  content_url: https://files.diariodarepublica.pt/1s/1915/03/04300/02210221.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:26:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d91642494ea8fab43891a53a5a0cb2e88b290bb2d8ccb1cfab711a953c68d9eb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:26:08Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 322
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/04300/02210221.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/04300/02210221.pdf)
+
+Atendendo a que a Câmara Municipal de Lisboa carece, para o efeito de realizar as obras projectadas para regularização do Regueirão dos Anjos, de que está dependente a conclusão da Rua Febo Moniz, de expropriar algumas dependências da capela onde se acha instalada à Irmandade de Nossa Senhora do Resgate'das Almas e Senhor Jesus dos Perdidos, com sede no 1.º bairro 'desta cidade; e
+
+Considerando que a referida Câmara se obriga a cons- truir em terrenos anexos à mesma capela um edifício que. substitua o que se propõe demolir, em conformidade com à planta apresentada à irmandade interessada ;
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Intcrior, que a referida irmandade seja autorizada a celebrar com a Câmara impetrante o indispensável contrato, nos termos constantes da deliberação tomada sôbre o assunto pela assemblca geral dos respectivos irmãos,
+
+Dada nos Paços do Govêrno da República, e publicada em 5 de Março de 1915. — O Ministro do Interior, Pedyo Gomes Teixeira. DEC .

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1886-1915-415635
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1886-1915-415635
+  content_url: https://files.diariodarepublica.pt/1s/1915/09/18600/09970997.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:13:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f99779129ab447dc7c3ac0433df46e69780c58eb3d2c526f6eb53fec958d9207
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:13:49Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1886
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/09/18600/09970997.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/09/18600/09970997.pdf)
+
+Considórando que o § único do artigo,1.º da loi n.º 371, do 80 de Agosto último, tem por fim garantir o abastecimento de pilo nos diversos distritos do país :
+
+Tomando em consideração que, dhdas as imporiosas circunstâncias devidas à guerra europeia, se torna indispensável garantir o reforido abastecimento, não só no corrênte ano cerealífero como no que se lho segue;
+
+Considerando ainda que o abastecimento de pão dopondo principalmente do bom resultado da cultura cereafora; .
+
+* Tendo ouvido o Conselho de Ministros; e
+
+Usando da autorização concedida ao Govêrno pela lei n.º 373, de 2 do corrente mês de Setembro :
+
+Hei por bem decretar o seguinte: ,
+
+Artigo 1.º É permitida a venda do trigo seleccionado para sementeira, por intermédio dos Armazêns Gerais Agrícolas, onde os detentores devem manifestar as quantidados que tivorem disponíveis. .
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+'O Presidente do Ministério e os Ministros de todas as Repartições assim o tenham entendido e façam executar. . Dado nos Paços do Góvôrno da República, e publicado em 15 de Setembro de 1915.— Joaguim Teófilo Braga — José de Castro — José Augusto Ferreira da Silva — João "Catanho de Meneses — Vitorino Máximo de Carvalho Guimardes — José Mendes Ribeiro Norton de Matos — Augusto Luis Vieira Soares — Manuel Monteiro — Alfredo Rodrigues Gaspar — Jodo Lopes da Silva Martins Jánior.
+
+DAS per ad DP PA PIN AP pt a

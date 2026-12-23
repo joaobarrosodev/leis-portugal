@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21612
 title: Autorização da CNPD n.º 629/2010
 short_title: null
-summary: JOSÉ LUIS MARQUES LOPES — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ LUIS MARQUES LOPES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.° 6311/08
 AUTORIZAÇÃO N.° 6 29 12010
 I. O Pedido
-José Luís Marques Lopes veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no Largo Chafariz, em Vila da Pedra (Farmácia Lopes).
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas no [morada]).
 A entidade declara que não existe comissão de trabalhadores.
 O sistema é constituído por 2 câmaras que abrangem o balcão e árca de atendimento ao público.
 Il. Análise
@@ -105,7 +105,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Código do Trabalho (*).
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.º n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - José Luís Marques Lopes 2. Finalidade - Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39
@@ -134,7 +134,7 @@ DE PROTECÇÃO DE DADOS
 Lisboa, 22 feveReiRO 2010
 Ana Roque, Carlos Lobo, Helena Delgado António, Luís Barroso, Luís Paiva de
 Andrade, Vasco Almeida
-Luís Lingnau da Silveira (Presidente), que relatou.
+[nome] Lingnau da Silveira (Presidente), que relatou.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

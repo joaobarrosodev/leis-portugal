@@ -143,7 +143,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial o prédio rústico denominado «Herdade da Terrosa» e as águas públicas cujos leitos e margens o integrem, sito na freguesia de Figueira de Barros, município de Avis, com a área de 203,9250 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a Irene Telles Varela Pais Rovisco, empresária em nome individual com o número de identificação 802138420 e domicílio na Quinta Vencerei, Sousel, a zona de caça turística da Herdade da Terrosa (processo n.º 2417 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], empresária em nome individual com o número de identificação 802138420 e domicílio na [morada], a zona de caça turística da Herdade da Terrosa (processo n.º 2417 da Direcção-Geral das Florestas).
 
 3.º Por despacho do Secretário de Estado do Turismo, foi a presente concessão considerada de relevante interesse, nos termos e para os efeitos previstos na alínea b) do n.º 2 do artigo 66.º e do artigo 71.º, ambos do [Decreto-Lei n.º 136/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-1996-405765), de 14 de Agosto, condicionada à aprovação, pela Direcção-Geral do Turismo, do projecto de arquitectura do pavilhão de caça, à execução e conclusão das obras do pavilhão de caça no prazo máximo de 12 meses a contar da data da notificação da aprovação do projecto, bem como à verificação da conformidade das obras efectuadas com o projecto funcional do pavilhão de caça.
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15770-1928-587609
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15770-1928-587609
+  content_url: https://files.diariodarepublica.pt/1s/1928/07/16700/15591559.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:29:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 163bd6aa0cfe11ab2d9333858d5ae8486826a47666f9aea380b4ab562684e619
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:29:27Z'
+  checked_at: '2026-12-23T14:48:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15770
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/16700/15591559.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/07/16700/15591559.pdf)
+
+Tendo a experiência demonstrado a necessidade de reduzir ao mínimo as despesas que resultam da organizacão dos processos para a concessão de condecorações a praças de pré, quer no que respeita ao dispêndio de expediente, quer ainda na publicação em Ordem do Exército que a torna volamosa e dispendiosa ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrçga do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Ministro da Guerra:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º Para a concessão das medalhas de comportamento exemplar a todas as praças de pré, as unidades e estabelecimentos militares onde estiverem arquivadas as respectivas fôlhas de matrícula remeterão à respectiva Repartição deste Ministério propostas em duplicado, " devidamente informadas e acompanhadas das respectivas notas de assentos.
+
+Art. 2.º A devolução do duplicado da referida proposta com o despacho devidamente autenticado, e que deverá ser arquivado no processo individual respectivo, é bastante para se fazerem os devidos averbamentos nas folhas de matrícula e publicação em Ordem de serviço, sem necessidade de qualquer confirmação em Ordem do Exército.
+
+Art. 3.º O averbamento de todas as condecorações ças de pré devem ser averbadas nas mesmas condições a requerimento do interessado, para o que juntará um exemplar do Diário do Govêrno, devidamente selado, nos termos da lei em vigor.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro da Guerra assim o tenha entendido e faça executar. Paços do Govêrno da República. 24 de Julho de 1928. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — Julio Ernesto de Morais Sarmento.
+
+SEGDSOS DDD LOGOS
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES Administração Geral dos Serviços Hidráulicos

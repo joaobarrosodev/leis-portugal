@@ -341,7 +341,7 @@ b) Nesse âmbito, o “IPC” apresentou no processo de candidatura declaraçõe
 
 Candidatura à Eleição da Assembleia de Freguesia de Bucos
 
-O/A abaixo assinado/a declara, por sua honra, ser proponente e manifestar vontade inequívoca de apresentar a lista de candidatos/as à eleição da Assembleia de Freguesia de Bucos sob a designação de Grupo de Cidadãos Eleitores: Independentes por Cabeceiras — IPC, constituída pelos cidadãos que constam da lista anexa à presente declaração e da qual é cabeça de lista Agostinho Pereira Gonçalves, portador do Cartão de Cidadão n.º 09606247 7 ZY8, eleitor n.º 761, na freguesia de Bucos, do concelho de Cabeceiras de Basto e residente no Lugar de Souto Mouro, 4860-125 Bucos.
+O/A abaixo assinado/a declara, por sua honra, ser proponente e manifestar vontade inequívoca de apresentar a lista de candidatos/as à eleição da Assembleia de Freguesia de Bucos sob a designação de Grupo de Cidadãos Eleitores: Independentes por Cabeceiras — IPC, constituída pelos cidadãos que constam da lista anexa à presente declaração e da qual é cabeça de lista Agostinho Pereira Gonçalves, portador do Cartão de Cidadão n.º [número], eleitor n.º 761, na freguesia de Bucos, do concelho de Cabeceiras de Basto e residente no [morada].
 
 Nome: [consta nome completo]
 

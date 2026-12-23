@@ -121,7 +121,7 @@ Dados Pessoais
 
 Nome: José Guilherme Ribeiro Graça
 
-Data de Nascimento: 1 de Março de 1955
+Data de Nascimento: [data]
 
 Habilitações Académicas
 

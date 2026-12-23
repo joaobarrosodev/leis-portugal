@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15133-1928-646562
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15133-1928-646562
+  content_url: https://files.diariodarepublica.pt/1s/1928/03/05500/04750475.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:40:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8e0cee55d8def62a221b360f017e183f0849f1b5e88a48643441b24cc3e6efd3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:40:47Z'
+  checked_at: '2026-12-23T14:48:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15133
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/05500/04750475.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/05500/04750475.pdf)
+
+Atendendo ao que representaram os cidadãos da pos voação da Abrunheira, para que seja eriada a freguesia do mesmo nome, nà qual deverá ser integrada a de Reveles como também parte da de Verride;
+
+Considerando que a povoação da Abrunheira conta já hoje uma população superior a oitocentas almas;
+
+Considerando que da mencionada povoação */), partes pertencem à freguesia de Reveles e !/; à de Verride;
+
+Considerando quo só a parte integrada na freguesia de Verride tem uma população igual à que constitui à de Reveles;
+
+Considerando que não é justo que parte de uma povoação, sede de freguesia, fique integrada noutra fregnesia ;
+
+Tendo em vista as informações oficiais favorâvelmente prestadas pelo governador civil de Coimbra;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: ,
+
+Artigo 1.º E extinta a freguesia de Reveles, do concelho de Montemor-o-Velho.
+
+Art. 2.º É criada no mesmo concelho a freguesia da Abrunheira, com sede na povoação do mesmo nome, à: qual é constituída por toda a povoação da Abrunheira é mails as povoações de Reveles, Carril e Presalves.
+
+Art. 3.º Os actuais limites da nova freguesia são os da extinta freguesia de Reveles e mais aqueles por acôrdo a estabelecer no prazo de três meses entre as freguesias de Verride e Ábrunheira.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com tôrça de lei pertencer o cumpram e façatr cumprir e guardar tam inteiramente como nêle se contém,
+
+Os Ministros de todas es Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 5 de Março de 1928.-- AntóNIO Oscar DE Fragoso CarMONA— José Vicente de Freitas — Manuel &odrigues Júnior — Abilio Augusto Valdês de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodrigues — Alfredo Augusto de Oliveira Machado e Costa — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

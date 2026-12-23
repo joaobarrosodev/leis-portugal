@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:59965
 title: Autorização da CNPD n.º 9274/2013
 short_title: null
-summary: HORÁCIO FERREIRA (HOTEL PORTAS DO DÃO) — videovigil.
+summary: '[nome] (HOTEL PORTAS DO DÃO) — videovigil.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HORÁCIO FERREIRA (HOTEL PORTAS DO DÃO)'
+- 'Entidade: [nome] (HOTEL PORTAS DO DÃO)'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,14 +79,14 @@ Processos n° 1882/09
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 9 2 74 12013
-Horácio Ferreira (Hotel Portas do Dão) veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Rua 25 de abril, 3550-136 Penalva do Castelo).
+[nome] (Hotel Portas do Dão) veio notificar o tratamento de videovigilância a realizar nas suas instalações. ([morada]).
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 8 câmaras nos pontos de acesso ao exterior, átrio de entrada, hall, zona de estar e corredores de acesso aos quartos.
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens». Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos.
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta parcialmente adequado, pertinente e não excessivo em relação à finalidade (artigo 5.°, n.° 1, alínea c), da Lei n.º 67/98, de 26 de outubro - LPD).
 Todavia, não se autoriza a recolha de imagens no interior da sla de estar nem nos corredores de acesso aos quartos, já que tal permite a recolha uma intromissão desproporcionada na liberdade de movimentos e na privacidade de quem acede àqueles locais, envolvendo uma restrição do direito à reserva da intimidade da vida privada nos termos do artigo 26.° da CRP.
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - que se autoriza nas seguintes condições:
-1.Responsável pelo tratamento - Horácio Ferreira (Hotel Portas do Dão).
+1.Responsável pelo tratamento - [nome] (Hotel Portas do Dão).
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 Rua de São Bento, 148-3° • 1200-821 LISBOA

@@ -104,7 +104,7 @@ I - Elementos de identificação:
 
 Nome: José Carlos Queiroz Pinheiro Henriques.
 
-Data de Nascimento: 15 de setembro de 1948
+Data de Nascimento: [data]
 
 II - Formação académica: Curso superior de Finanças do Instituto Superior de Ciências Económicas e Financeiras da Universidade Técnica de Lisboa; Mestre em Transportes pelo Instituto Superior Técnico (IST) da Universidade Técnica de Lisboa.
 

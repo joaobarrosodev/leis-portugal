@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:40336
 title: Autorização da CNPD n.º 214/2012
 short_title: null
-summary: Helena Luisa Soares Pais Telles Antunes — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Helena Luisa Soares Pais Telles Antunes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 14480/2011
 AUTORIZAÇÃON.° 214 12012 1. Do Pedido
-Helena Luísa Soares Pais Telles Antunes, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação do "Metabolismo do óxido nítrico e circulação extra corporal -uma abordagem genética, transcriptómica e proteómica".
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação do "Metabolismo do óxido nítrico e circulação extra corporal -uma abordagem genética, transcriptómica e proteómica".
 Serão incluídos no estudo os doentes consecutivos submetidos a cirurgia cardíaca sob circulação extra corporal no CRI-CCT do Hospital de Santa Maria, que dêem o seu consentimento, assim como um grupo de controlo recrutado no CCT.
 O estudo pretende acompanhar os participantes durante vinte e quatro meses, sendo utilizadas quinze réplicas biológicas por grupo de doentes para estudo de expressão de genes, e cinco a dez réplicas biológicas por grupo para análise proteómica.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração será arquivada no processo clínico do doente.
@@ -106,7 +106,7 @@ Salienta-se, que havendo absoluta necessidade de se usarem amostras identificada
 III. Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, e as condições e limites fixados na referida Deliberação - que se dão aqui por reproduzidos e que fundamentam esta decisão -autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Helena Luísa Soares Pais Telles Antunes
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação do "Metabolismo do óxido nitrico e circulação extra corporal - uma abordagem genética, transcriptómica e proteómica".
 Categoria de Dados pessoais tratados: código do participante, dados sócio-demográficos (sexo, mês e ano de nascimento), perfil metabólico, evolução clínica na Unidade de Cuidados
 Intensivos (suporte inotrópico, uso de dadores de NO, tensão arterial média, suporte mecânico,
@@ -125,7 +125,7 @@ Transferências de dados para países terceiros: Não há.
 Prazo de conservação: Os dados do titular devem ser destruídos um mês após o fim do estudo, incluindo as amostras biológicas.
 Dos termos e condições fixados na Deliberação n.° 2271 2007 e na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa. (Q de Janeiro de 2012
-Ana Roque, Luís Paiva de Andrade, Vasco Almeida, Helena Delgado António (Relatora), Carlos
+Ana Roque, Luís Paiva de Andrade, Vasco Almeida, [nome] Delgado António (Relatora), Carlos
 Campos Lobo, Luís Barroso
 Luís Lingnau da Silveira (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA

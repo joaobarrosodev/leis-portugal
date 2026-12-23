@@ -116,7 +116,7 @@ Nos termos das alíneas d) e g) do artigo 199.º da Constituição, o Conselho d
 
 Curriculum vitae de António Manuel Vital Morgado
 
-Nasceu em Serpa, em 4 Janeiro 1947.
+Nasceu em Serpa, em [data].
 
 Licenciado em Medicina pela Faculdade de Medicina da Universidade de Lisboa, 1972.
 
@@ -172,7 +172,7 @@ Várias publicações nas áreas de medicina interna, hipertensão arterial e ed
 
 Nota curricular de Natércia Maria Franco de Barros Miranda
 
-Identificação - Natércia Maria Franco de Barros Miranda, nascida em Lisboa em 14 de Janeiro de 1957, filha de Gentil Pereira de Barros e de Maria da Glória Franco de Barros, residente na Rua de Mariano Pina, 15, 12.º, esquerdo, 1500 Lisboa.
+Identificação - Natércia Maria Franco de Barros Miranda, nascida em Lisboa em [data], filha de Gentil Pereira de Barros e de Maria da Glória Franco de Barros, residente na [morada].
 
 Habilitações e formação profissional:
 

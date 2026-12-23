@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:11087
 title: Autorização da CNPD n.º 2998/2008
 short_title: null
-summary: LURDES MARIA AFONSO DA SILVA FERNANDES — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LURDES MARIA AFONSO DA SILVA FERNANDES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 342/08
 AUTORIZAÇÃO N.° 2998 12008
-Lurdes Maria Afonso da Silva Fernandes veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Rua de Santa Marta, n.°9, R/C, em Sta. Marta Portuzelo, VC.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]. Marta Portuzelo, VC.
 A responsável pelo tratamento declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 2 câmaras que abrangem porta de acesso e área do estabelecimento destinada ao público.
 Através da deliberação n.° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -99,7 +99,7 @@ Verifica-se que a utilização do sistema agora notificado se destina a assegura
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.° n.° 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (?).
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Lurdes Maria Afonso da Silva Fernandes 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11." da Lei 67/98.
 5. Direito de Informação - Deverá ser afixado, em local bem visível, um aviso que informe as pessoas sobre a recolha de som e imagem com os seguintes dizeres: iPara sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagem». (Art."13." n."3 do Decreto-Lei n.°35/2004, de 21 de Fevereiro).

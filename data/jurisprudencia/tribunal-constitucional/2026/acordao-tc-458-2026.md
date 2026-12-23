@@ -169,7 +169,7 @@ I. Estes donativos estavam dentro dos limites legais e não houve qualquer inten
 
 J. O PTP não tem uma conta exclusiva para os donativos dos eleitos, devido à sua situação financeira, o que só por si não constitui uma irregularidade e não viola a exclusividade de utilização de uma conta bancária para depósito de donativos.
 
-K. Foi feita a inclusão do contribuinte do donativo do Sr. Jorge Vieira, cujo contribuinte é 167958780.
+K. Foi feita a inclusão do contribuinte do donativo do Sr. Jorge Vieira, cujo contribuinte é [número].
 
 L. O NIF de João Vieira não foi identificado atempadamente porque o mesmo se encontrava no estrangeiro.
 

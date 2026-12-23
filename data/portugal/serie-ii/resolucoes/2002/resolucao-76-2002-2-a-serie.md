@@ -129,13 +129,13 @@ Nos termos das alíneas d) e g) do artigo 199.º da Constituição e ao abrigo d
 
 Nome: Luís Manuel de Oliveira Gama Prazeres.
 
-Data de nascimento: 2 de Agosto de 1954.
+Data de nascimento: [data].
 
 Nacionalidade: portuguesa.
 
-Residência: Rua de Fernando Namora, 46, 7.º, esquerdo, 1600-454 Lisboa.
+Residência: [morada].
 
-Telefones: 217165972; 967058654.
+Telefones: [número].
 
 Formação académica:
 

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10007-1942-168837
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10007-1942-168837
+  content_url: https://files.diariodarepublica.pt/1s/1942/01/02400/01250126.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:57:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9ca1dcb1bbb6e182e1ee3c3f5931529bbc83c2ec48d0a3a0064e574518a59f23
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:57:36Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10007
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/01/02400/01250126.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/01/02400/01250126.pdf)
+
+Constatando-se a necessidade de conseguir um melhor aproveitamento de combustíveis líquidos, no sentido de se assegurar pelo maior prazo possível a realização das carreiras de serviço público: manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, suspender a concessão de licenças, em automóveis pesados, de passageiros, em regime de aluguer, em percursos 'suporiores a 100 quilómetros, e de excursionistas, salvo quando estes transportes se efectúem em veículus com gasogénio, sendo vedada a, utilização das licenças já passadas quando não digam respeito a veículos com motor a gás pobre.
+
+Ministério das Obras Públicas e Comunicações, 29 de Janeiro de 1942. — O Ministro das Obras Públicas e Comunicações, Duarte Pacheco. .

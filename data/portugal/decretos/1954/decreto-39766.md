@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39766-1954-638559
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39766-1954-638559
+  content_url: https://files.diariodarepublica.pt/1s/1954/08/18000/08510852.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:33:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fca775b8a6f58b218270d112a8a4611d88bd33e3d4663baa29ea417e1a4f4d6f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,64 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:33:40Z'
+  checked_at: '2026-12-23T14:49:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39766
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/08/18000/08510852.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/08/18000/08510852.pdf)
+
+Vistos os n.º 6.º e 12.º do artigo 4.º e o § único do artigo 3.º da Reforma Aduaneira, aprovada pelo Decreto-Lei n.º 31 605, de 22 de Novembro de 1941;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º São alterados pela seguinte forma os textos dos artigos 694, 694-F e 694-N da pauta de importação:
+
+Instrumentos, ferramentas e utensílios para as artes e ofícios, agricultura e jardinagem:
+
+Artigo 694 —— alicates, buris, chaves de fendas, escopros, martelos, ponteiros, punções de arrombar e punções de bico. Artigo 694-F —— colheres de pedreiro, marretas e picadeiras. Artigo 694-N —— puas, arcos de pua, enxós, machados e machadinhas.
+
+Art. 2.º É eliminada do índice remissivo da pauta de importação a seguinte rubrica e respectiva remissão :
+
+Punções (letras de aço). . .....cccccs.. 694 Art. 3.º São introduzidas no índice remissivo da pauta de importação as seguintes rubricas e respectivas remissões:
+
+Britadeiras:
+
+Com ou sem crivos seleccionadores. . .. 660€e665-0 (Ferramentas). V. Marretas.
+
+Camartelos. V. Martelos.
+
+Enxós ...ccccllcc 694-N Escopros .....ccclll 694 Faz-tudos. V. Martelos.
+
+Machadinhas .....cccclclccc a 694-N Machados. . cc. cccclccccr 694-N Malhos. V. Marretas.
+
+Picadeiras +. ..cccccclcclc cre. 694-F Ponteiros. .. ...cccclclclclccc cc. 694 Punções:
+
+De arrombar +... ..cclccccll cc... 694 De bico ....ccccccclc 694 Não especificados . +... .c..ccccco.. 694-P Sachos. V. enxadas.
+
+Art. 4.º É inserido na pauta de exportação o artigo 104-A, com a seguinte redacção:
+
+Artigo 104-A — Chapéus:
+
+Ad valorem — 0,5 por cento.
+
+Art. 5.º É alterada pela seguinte forma no índice remissivo da pauta de exportação a remissão da rubrica:
+
+Chapéus ..cccccccs ca + I04MA Art. 6.º À sinopse do índice remissivo da pauta de importação deverá ser alterada de harmonia com o estabelecido no presente decreto.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 17 de Agosto de 1954. — Francisco Higino CRavEIRO LOPES — António de Oliveira Salazar — Artur Aguedo de Oliveira.
+
+MINISTÉRIOS DAS FINANÇAS E DA MARINHA

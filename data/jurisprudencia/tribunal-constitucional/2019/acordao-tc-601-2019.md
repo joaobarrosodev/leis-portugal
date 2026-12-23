@@ -145,7 +145,7 @@ o que fazem, nos termos e com os fundamentos seguintes.
 
 5º - Divergem os os ora requerentes de tal entendimento - que os presentes são de "processo com arguidos presos", - pelas razões, sumárias, que adiante explicitarão:
 
-6º - Nos presentes autos só um arguido (Tomás Pardo dos Santos) se encontrava preso.
+6º - Nos presentes autos só um arguido ([nome]) se encontrava preso.
 
 7º - Quanto a este mesmo arguido os autos transitaram em julgado em 31 de maio de 2019, (Doc. nº 1) encontrando-se, assim, o arguido já em cumprimento de pena à ordem de diferente jurisdição e à ordem de processo diferente e a correr termos em Juízo e Secção diferente, no caso o Tribunal de Execução de Penas.
 

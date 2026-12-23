@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44309
 title: Autorização da CNPD n.º 4123/2012
 short_title: null
-summary: Ana Sofia Ferreira de Castro Oliveira — Autorização que revoga a Autorização n.º 116/2012
+summary: '[nome] — Autorização que revoga a Autorização n.º 116/2012'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Sofia Ferreira de Castro Oliveira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -83,7 +83,7 @@ Foi emitida pela CNPD a Autorização N.° 116/2012, de 09 de Janeiro, legalizan
 Deste modo, vem a presente Autorização revogar a Autorização N.° 116/2012.
 L.
 Do Pedido
-Ana Sofia Ferreira de Castro Oliveira, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caracterizar a percepção dos jovens sobre o risco de violência juvenil.
 Serão incluídos no estudo 300 jovens da zona do Grande Porto, selecionados aleatoriamente, com idades compreendidas entre os 12 e os 18 anos, dos quais 150 estão internados em
 Centros Educativos em cumprimento de medida tutelar educativa em regime fechado ou semi-fechado, 50 frequentam escolas do ensino público consideradas "escolas modelo" pelo seu êxito disciplinar e de aproveitamento escolar, 50 frequentam escolas do ensino público com projecto Território Educativo de Intervenção Prioritária (TEIP) e os restantes frequentam escolas do ensino público de posição intermédia entre as "escolas modelo" e as escolas TEIP.
@@ -139,7 +139,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-Responsável pelo tratamento: Ana Sofia Ferreira de Castro Oliveira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para caracterizar a percepção dos jovens sobre o risco de violência juvenil.
 Categoria de Dados pessoais tratados: sexo, idade, data de nascimento, ano escolar, localidade, percurso escolar, experiência sexual, relação com os pais, relação entre os pais, problemas de saúde, história de saúde mental, história de comportamento violento, história de comportamento desviante não violento, dados dos processos escolares e processos jurídicos dos participantes no estudo.
 Entidades a quem podem ser comunicados: Não há.

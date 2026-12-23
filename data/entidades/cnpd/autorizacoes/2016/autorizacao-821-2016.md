@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:86719
 title: Autorização da CNPD n.º 821/2016
 short_title: null
-summary: Emídio Sobral Parreira — Geolocalização gestão da frota em serviço externo; participação criminal em caso de furto
+summary: '[nome] — Geolocalização gestão da frota em serviço externo; participação criminal em caso de furto'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Emídio Sobral Parreira'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 1057/ 2016
 AUTORIZAÇÃO N.º 821/ 2016
-Emídio Sobral Parreira notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais, decorrente da utilização de dispositivos de geolocalização em viaturas no contexto laboral para fins de gestão da frota em serviço externo, para fins de participação criminal em caso de furto.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais, decorrente da utilização de dispositivos de geolocalização em viaturas no contexto laboral para fins de gestão da frota em serviço externo, para fins de participação criminal em caso de furto.
 A geolocalização das viaturas é realizada no âmbito da atividade de transporte de mercadorias/ distribuição de bens.
 São tratadas as seguintes categorias de dados:dados de geolocalização da viatura; dados relativos à identificação do veículo; dados de identificação dos trabalhadores.
 São ainda tratados os dados relativos ao serviço a prestar e dados relativos à carga transportada.
@@ -106,7 +106,7 @@ devendo o responsável pelo tratamento tomar as medidas necessárias para garant
  Devem ser adotadas medidas adequadas que impeçam o acesso à informação por pessoas não autorizadas, devendo ser estabelecidos perfis de acesso específicos de acordo com as finalidades do tratamento, bem como contas de utilizador individuais que permitam identificar univocamente o indivíduo (n.ºs 130 a 132);
  Todos os acessos aos dados gerados pelos dispositivos de geolocalização devem ficar devidamente registados, através de logs, que identifiquem quem, quando e a que acedeu, os quais devem ser conservados pelo prazo de 90 dias (n.ºs 133 a 135).
 Assim, com os fundamentos da Deliberação n.º 7680/2014, nas condições acima determinadas e nos termos das disposições conjugadas do n.º 2 do artigo 7.º, da alínea a) do n.º 1 do artigo 28.º e do n.º 1 do artigo 20.º da LPD, a CNPD autoriza o seguinte tratamento de dados pessoais:
-Responsável pelo tratamento Emídio Sobral Parreira
+Responsável pelo tratamento [nome]
 Finalidade gestão da frota em serviço externo; participação criminal em caso de furto
 Categorias de dados tratados
 Dados de geolocalização da viatura; dados relativos à identificação do veículo; dados de identificação dos trabalhadores.
@@ -116,9 +116,4 @@ Prazo de conservação dos dados 1 (uma) semana
 Comunicação de dados a terceiros não há, sem prejuízo da comunicação às autoridades competentes em caso de furto da viatura
 Interconexões de dados Não há
 Exercício do direito de acesso
-Por solicitação presencial/escrita junto do responsável, no seguinte endereço/contacto: Estrada Regional n.º 261, Carvalhal 7570-783
-Carvalhal
-Lisboa, 19-01-2016
-A Presidente
-Filipa Calvão
-￼
+Por solicitação presencial/escrita junto do responsável, no seguinte endereço/contacto: [morada]

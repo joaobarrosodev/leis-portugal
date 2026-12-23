@@ -111,7 +111,7 @@ José Rolando Magalhães de Andrade Gonçalves
 
 1 - Dados pessoais:
 
-Nascido a 13 de junho de 1969, na freguesia do Bonfim, Concelho do Porto.
+Nascido a [data], na freguesia do Bonfim, Concelho do Porto.
 
 2 - Habilitações Académicas:
 

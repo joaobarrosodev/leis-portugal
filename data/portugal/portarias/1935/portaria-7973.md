@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7973-1935-467853
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7973-1935-467853
+  content_url: https://files.diariodarepublica.pt/1s/1935/01/00700/00520053.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:47:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cb7873d85e9513fd03061ecc2ddf7831d2696ca983ad9ffd77eea29ceac27ed9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:47:03Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7973
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/00700/00520053.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/00700/00520053.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, aprovar O programa a que se refere o artigo 1.º do decreto-lei n.º 24:883, de 9 do presente mês, dos cóncursos para lugares de auxiliares, fiéis de balança e fiéis de armazém dos quadros de tráfego das alfândegas do continente e ilhas adjacentes, e que faz parte integrante desta portaria e vai assinado pelo Ministro das Finanças.
+
+Ministério das Finanças, 9 de Janeiro de 1935. — O Ministro das Finanças, Antônio de Oliveira Salazar. 9 DE JANEIRO DE :1935
+
+Programa dos concursos para lugares de auxiliares, fiéis do balança e fiéis de armazém dos quadros do tráfego.
+
+das alfândegas do continente e ilhas adjacentes
+
+Aplicação, a diversos casos de serviço, das quatro operações sôbre números inteiros e decimais e do sistema métrico decimal.
+
+Escrever um ditado de dez linhas.
+
+TIE
+
+- Eserituração dos livros e documentos usados nos armazéns e redacção de uma participação sôbre assunto do serviço.
+
+Atribuições, deveres e responsabilidade que competem aos respectivos funcionários.
+
+Documentos inerentes ao sorviço. Seu conhecimento e uso.
+
+- Balanças empregadas nas alfândegas. Seu uso.
+
+VII
+
+Pêso bruto, líquido legal e real; pêso por tara legal. “ 'Taras interiores e exteriores.
+
+As provas escritas versarão sôbre as matérias cons: tantes dos capítulos 1 e ir para os candidatos a auxiliares e fiéis de balança, e 1 e Il para fiéis de armazém.
+
+Os capítulos Iv a vI constituem matória para prova oral dos concorrentes a auxiliares; os Iv a vII para fiéis de balança; e Iv e v para fiéis de armazém.
+
+Ministério das Finanças, 9 de Janeiro de 1935. — O Ministro das Finanças, António de Oliveira Salazar. o sa O a AS O O SO O ED O 0 À

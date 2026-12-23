@@ -138,7 +138,7 @@ h) Licenciada Rita Gabriela Dias Pereira.
 
 Nome: Ana Margarida Cabeçadas Neto Roque Clara Alarcão
 
-Data de nascimento: 29 de outubro de 1966
+Data de nascimento: [data]
 
 2 - Habilitações académicas e profissionais
 
@@ -178,7 +178,7 @@ Nota curricular de Arminda Alves Roldão
 
 Nome: Arminda Alves Roldão
 
-Data de nascimento: 20 de fevereiro de 1965
+Data de nascimento: [data]
 
 2 - Habilitações académicas e profissionais
 
@@ -210,7 +210,7 @@ Nota curricular de Catarina Alexandra Martins Rodrigues
 
 Nome: Catarina Alexandra Martins Rodrigues
 
-Data de nascimento: 6 de fevereiro de 1974
+Data de nascimento: [data]
 
 2 - Habilitações académicas e profissionais
 
@@ -250,7 +250,7 @@ Nota curricular de Luís Alberto Pires Afonso Pereira dos Santos
 
 Nome: Luís Alberto Pires Afonso Pereira dos Santos
 
-Data de nascimento: 13 de julho de 1962
+Data de nascimento: [data]
 
 2 - Habilitações académicas e profissionais
 
@@ -292,7 +292,7 @@ Nota curricular de Maria do Céu Nobre Lourenço Lages
 
 Nome: Maria Céu Nobre Lourenço Lages
 
-Data de nascimento: 30 de maio de 1970
+Data de nascimento: [data]
 
 2 - Habilitações académicas
 
@@ -322,7 +322,7 @@ Nota curricular de Maria João Dias da Cruz Ferreira
 
 Nome: Maria João Dias da Cruz Ferreira
 
-Data de nascimento: 8 de abril de 1974
+Data de nascimento: [data]
 
 2 - Habilitações académicas e profissionais:
 
@@ -354,7 +354,7 @@ Nota curricular de Pedro Miguel Ferreira Cardoso da Silva
 
 Nome: Pedro Miguel Ferreira Cardoso da Silva
 
-Data de nascimento: 17 de fevereiro de 1974
+Data de nascimento: [data]
 
 2 - Habilitações académicas e profissionais
 
@@ -388,7 +388,7 @@ Nota curricular de Rita Gabriela Dias Pereira
 
 Nome: Rita Gabriela Dias Pereira
 
-Data de nascimento: 15 de junho de 1975
+Data de nascimento: [data]
 
 2 - Habilitações académicas e profissionais
 

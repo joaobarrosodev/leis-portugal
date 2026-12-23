@@ -93,13 +93,13 @@ Nota curricular
 
 Celso Manuel de Sousa Maurício.
 
-Data de nascimento - 28 de Julho de 1955.
+Data de nascimento - [data].
 
 Estado civil - casado.
 
 Naturalidade - freguesia da Sé, concelho e distrito de Faro.
 
-Telemóvel - 964826213.
+Telemóvel - [número].
 
 Habilitações académicas:
 

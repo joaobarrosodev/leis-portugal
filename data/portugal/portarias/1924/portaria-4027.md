@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4027-1924-545244
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4027-1924-545244
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/10800/06680669.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:30:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cf2336c7a9847b431d5b47e12592a790caf08f7d7d650748389d6b76a52e4c4c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:30:46Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4027
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10800/06680669.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/10800/06680669.pdf)
+
+Tendo chegado ao conhecimento do Govêrno que nos relatórios de algumas sociedades anónimas se fazem referências inconvenientes à administração do Estado e se tratam de modo desprimoroso os seus funcionários, e constando igualmente que nas assembleas gerais do outras sociedades anónimas, por vezes, se deixa de observar à necessária correcção de frase atacando-se a administração pública em termos inconvenientes e desprestigiantes:
+
+Manda o Govêrne da República Portuguesa, pelo Ministro do Comércio e Comunicações:
+
+1.º Que os relatórios das sociedades cuja publicação é obrigatória no Diário do Govêrno devem ser antecipadamente presentes ao visto da Direcção Geral do Comércio e Indústria, que negará a sua publicação quando neles se contenham termos inconvenientes e desprestigiosos para o Govêrno da República ou para os seus funcionários, não servindo, em caso algum, esta recusa de pretexto para a não publicação dos relatórios, nos termos legais ; o
+
+, 2º Que a Direcção Geral do Comércio e Indústria promova, pelo Ministério Público, a devida acção judicial contra as sociedades que apresentem relatórios nas condições acima indicadas; .
+
+3.º Que os comissários do Govêrno junto das companhias que exploram concessões ou têm contratos com o Estado impeçam por todos os meios ao seu alcance o' abuso das referências políticas nas suas assembleas go-Tais;
+
+4.º Que fica obrigada a Direccio Geral do Comórecio e Indústria a apresontar ao Ministro do Comércio e Comunicações, com informação claramente explicativa e justificada, os relatórios a gue tenha recusado a publiecacão, devendo igualmente os comissários do Govêrno apresentar ao mesmo Ministro exposições detalhadas com transcrição das actas respectivas, logo que nas assembleas gerais das sociedades onde representam o Es-“669 — [0000 aaa rea eta arte meneame eramos tara rarme amem tara tado se tenham feito referências menos próprias do decôro das instituições e descabidas do objectivo social.
+
+Paços do Govêrno da República, 16 de Maio de 1924. — O Ministro do Comércio c Comunicações, Nuno Simões. CGA OSSOS OS

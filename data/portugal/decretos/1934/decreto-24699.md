@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24699-1934-447484
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24699-1934-447484
+  content_url: https://files.diariodarepublica.pt/1s/1934/11/28100/20592060.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:50:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9326b8b491295953ea713a80d8689a46d64ce32bb5c95e668635351b31406846
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:50:41Z'
+  checked_at: '2026-12-23T14:48:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24699
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/28100/20592060.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/11/28100/20592060.pdf)
+
+Usando da faculdade conferida pelos n.º 8.º e 4.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+De harmonia com o artigo 438.º do Código Administrativo de 1896 é aprovado o quadro do pessoal da Misericórdia de Gaia o Asilo de Salvador Brandão, e bem assim os respectivos vencimentos anuais, o qual fica constituído da maneira seguinte :
+
+Secretaria :
+
+1 chefe de secretaria. . . ...... 4.800$00 1 primeiro escriturário . . . +... .. 4200500 1 segundo escriturário . . . +... .. 1.800$00
+
+Hospital:
+
+2 médicos directores de enfermarias, a
+
+3508. ..ccccc.cc cc... 00500 2 médicos assistentes, a 2508 . . . .. 500800 1 capelão. +... . cc... . cc. 300800 i enfermeira chefe. . . .. +... . +. 24J800 2 enfermeiras ajudantes, a 2408. . . . 480500 1 cozinheira . ....cc cc cc ++ 240800 : 2060
+
+1 ajudanto da cozinheira o. + 120800 9 criadas, 21208 +. + cc cc. 240800 1 lavandeira . cc cc cc... - 120500 1 porteiro . .. cc cce. 1.200$00 1 barbeiro . +. cc ccccc cs. 90800
+
+Consulta externa e banco:
+
+1 enfermeiro +. ..cc cc... 960500 1 enfermeira . ...cc cce. 960800
+
+Farmácia: -
+
+1 gerento farmacêutico. . . cc... 4.800$00 1 ajndante de farmácia . . 3.000$00 1 encarregado da escrita . . . .... 360500 lcriado. . cc. cc... 1.200$00 À Asilo de Salvador Brandão:
+
+-1 médico. . . ... doe cao + 300800 1 capelão. .. .. cc... e = 300800 1 regente... . cc cce. 240800 1 ajudanto . .. cce. 2405800 1 enfermeira . . .... Vea 240800 1 cozinheira +... cc. cc... 240800 T criadas, a 1205 . . cc... 840800 “1 criado +... cicrrca. 120800 1 porteiro ....c cc cc. 120800 1 barbeiro . . cc... cc cc... 100800
+
+“Serviços agricolas:
+
+1 chefe dos serviços agrícolas . . +... 240800 lfeitor ...cclcccrc ce. 250800 1 feitor das propriedades sitasem Cucujáis 240800 1 hortelão +... cc. cc cc... 120800 Publique-so e cumpra-se como nêle se contém.
+
+Paços do Goóvêrno da República, 29 de Novembro de 1934. — Antónxio OSCAR DE Fragoso CARMONA — Henrique Linhares de Lima.
+
+COSDESDCDSOSSSSSDEDDD DISSO
+
+“MINISTÉRIO DOS NEGÓCIOS ESTRANGEIROS

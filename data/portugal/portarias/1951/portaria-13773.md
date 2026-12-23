@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13773-1951-594711
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13773-1951-594711
+  content_url: https://files.diariodarepublica.pt/1s/1951/12/26500/11531153.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:11:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 16bafecc2237872ee87e9f061ecd0e6e4d01e66ccae387d70f67d22d9020fc22
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:11:23Z'
+  checked_at: '2026-12-23T14:49:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13773
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/12/26500/11531153.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/12/26500/11531153.pdf)
+
+Existindo nalgumas classes um diminuto número de cabos aptos a ascenderem ao posto de segundo-sargento, o que dificulta o preenchimento das vacaturas que se abrirão pelo aumento do quadro dos sargentos em projecto;
+
+Sendo, por isso, indispensável providenciar no sentido de procurar modificar, ainda que por uma solução de emergência, a situação existente:
+
+Manda o Governo da República Portuguesa, pelo Ministro da, Marinha, ao abrigo da faculdade conferida no artigo 239.º do Regulamento do Corpo de Marinheiros da Armada, promulgado pelo Decreto n.º 30:261, de 9 de Janeiro de 1940, o seguinte:
+
+1.º Aditar ao artigo 84.º do Regulamento do Corpo de Marinheiros da Armada um novo parágrafo, o 3.º, do seguinte teor:
+
+“8 3.º O Ministro pode ainda autorizar, por uma só vez, a repetição da prova de admissão aos cabos que tenham desistido da frequência. do curso e aos que na referida prova tenham ficado reprovados, mediante proposta fundamentada do Comando do Corpo de Marinheiros.
+
+2.º Dar ao artigo 95.º do mesmo regulamento a seguinte redacção :
+
+Art. 95.º Os cursos do 2.º grau têm por fim habilitar os cabos e, na sua falta, os primeiros-marinheiros para o exercício das funções de sargento. Ministério da Marinha, 20 de Dezembro de 1951.— O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

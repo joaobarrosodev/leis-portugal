@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10638
 title: Autorização da CNPD n.º 86/1997
 short_title: null
-summary: DIAG. LAB. - DRA HELENA FARRAJOTA E DRA IOLANDA R. — Base de dados, gestão de clientes, análises laboratoriais
+summary: DIAG. LAB. - DRA [nome]. — Base de dados, gestão de clientes, análises laboratoriais
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: DIAG. LAB. - DRA HELENA FARRAJOTA E DRA IOLANDA R.'
+- 'Entidade: DIAG. LAB. - DRA [nome].'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE DADOS
 PESSOAIS
 INFORMATIZADOS
 Proc.N°301/97
-AUTORIZAÇÃO N° 86/97 1. Diagnóstico Laboratorial - Dr" Helena Farrajota e Dr" Iolanda R. veio requerer
+AUTORIZAÇÃO N° 86/97 1. [nome] veio requerer
 Autorização para funcionamento do ficheiro de gestão dos clientes que pedem a realização de análises laboratoriais.
 A informação de identificação do cliente é recolhida quando este se dirige ao laboratório para solicitar a realização de análises clínicas. É registado, igualmente, o nome da entidade requisitante (vg. ARS, Hospital ) e o nome do médico que solicitou a análise.
 E tratada automaticamente o tipo de análise requerida e, após a sua realização, são registados os resultados laboratoriais das análises efectuadas pela empresa.
@@ -108,7 +108,7 @@ Seguros ) à informação sem autorização expressa dos titulares.
 • Em relação aos resultados das análises clínicas não há qualquer justificação ou pertinência para guardar esta informação por um período superior a 3 anos.
 Admite-se que sejam guardados os dados clínicos - para efeitos de investigação estatísticas - desde que não sejam identificáveis as pessoas a que respeitam ( cf. art° 11° nº2 da Lei 10/91 de 29 de Abril e art° 5° al. e) da Convenção do Conselho da Europa ratificada pelo Dec. do Presidente da República n° 21/93, in D.R. Ia Série de 20/08/93.
 A Comissão Nacional de Protecção de Dados Pessoais Informatizados delibera autorizar , nos termos do art° 8° n°1 al.b), 17° nº2 e 18° da Lei 10/91, na redacção introduzida pela Lei 28/94 de 29 de Agosto. a manutenção do ficheiro automatizado, nos seguintes termos:
-1. Responsável : Diagnóstico Laboratorial - Dr" Helena Farrajota e Dr" Iolanda R., com sede na Rua Vasco da Gama, 30-1° 8000FARO 2. Características: Sistema departamental ( médio porte)
+1. Responsável : Diagnóstico Laboratorial - Dr" [nome] e Dr" Iolanda R., com sede na [morada])
 3. Finalidade: Tratamento das análises pedidas, emissão de resultados, facturação e estatistica, arquivo de resultados.
 4. Serviços encarregados do processamento da informação: Maxdata Informática Lda.
 Rua de São Bento, n." 148, 3." - 1200 LISBOA — Telefones: (01) 396 62 28 - 396 61 90 - Fax: (01) 397 68 32

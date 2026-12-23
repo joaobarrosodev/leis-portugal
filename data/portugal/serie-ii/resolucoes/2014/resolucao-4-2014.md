@@ -145,7 +145,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-Carlos Fernando Ermida Rebelo, nascido em 8 de fevereiro de 1962, na freguesia de Godim, concelho de Peso da Régua, e residente em Viseu. Casado e pai de três filhos. Licenciado em Medicina, em 1986 pela Faculdade de Medicina da Universidade do Porto. Iniciou a sua atividade clínica, em 1987, no Hospital de S. Teotónio (HST), onde tem vindo a exercer a prática clínica como assistente graduado de ortopedia. No ano 2013, realizou o Programa de Alta Direção de Instituições de Saúde (PADIS), ministrado pela AESE (Escola de Direção e Negócios). Participou em diversas formações na área da gestão, com destaque para o Curso de Gestão em Serviços de Saúde da Ordem dos Médicos e Relações Interpessoais e Atendimento no Contexto Hospitalar.
+Carlos Fernando Ermida Rebelo, nascido em [data], na freguesia de Godim, concelho de Peso da Régua, e residente em Viseu. Casado e pai de três filhos. Licenciado em Medicina, em 1986 pela Faculdade de Medicina da Universidade do Porto. Iniciou a sua atividade clínica, em 1987, no Hospital de S. Teotónio (HST), onde tem vindo a exercer a prática clínica como assistente graduado de ortopedia. No ano 2013, realizou o Programa de Alta Direção de Instituições de Saúde (PADIS), ministrado pela AESE (Escola de Direção e Negócios). Participou em diversas formações na área da gestão, com destaque para o Curso de Gestão em Serviços de Saúde da Ordem dos Médicos e Relações Interpessoais e Atendimento no Contexto Hospitalar.
 
 No decurso da sua atividade profissional, desempenhou, entre outros, os seguintes cargos: Presidente do Conselho de Administração do Centro Hospitalar Tondela-Viseu, E.P.E. (novembro de 2011 a dezembro de 2013), Diretor Clínico do Centro Hospitalar Tondela-Viseu, E.P.E.; Presidente do Conselho de Administração do Hospital de S. Teotónio, S.A. - Viseu (março de 2004 a junho de 2005); Presidente do Conselho de Administração e Diretor Clínico do Hospital de Cândido de Figueiredo - Tondela (junho de 2002-março de 2004);
 
@@ -157,7 +157,7 @@ Foi autor ou coautor de inúmeros trabalhos presentes a congressos e outras reun
 
 Ruben Manuel Antunes Tavares
 
-Data de Nascimento: 1970/08/08
+Data de Nascimento: [data]
 
 Habilitações Académicas: Licenciado em Economia, em 1996, pela Faculdade de Economia da Universidade de Coimbra, ramo opcional de Gestão.
 
@@ -179,7 +179,7 @@ Técnico Superior Principal no Departamento de Gestão Financeira da Administra�
 
 Participou, ativamente, em inúmeras iniciativas, designadamente reuniões, seminários e formações, no âmbito da gestão e da contratualização em serviços de saúde, quer ao nível dos cuidados primários quer dos cuidados hospitalares.
 
-Rui Manuel Lopes de Melo, nascido em 25 de julho de 1960, na freguesia de Fragosela, concelho de Viseu, e residente em Viseu. Casado e pai de 2 filhos.
+Rui Manuel Lopes de Melo, nascido em [data], na freguesia de Fragosela, concelho de Viseu, e residente em Viseu. Casado e pai de 2 filhos.
 
 Licenciado em Gestão em 1991 pela Universidade Católica Portuguesa.
 
@@ -201,7 +201,7 @@ Desde 21.11.2011 a 31.12.2013 presta serviço, como Vogal Executivo, no Conselho
 
 Formação Complementar - Participou em várias ações de formação, seminários e conferências, destacando: Higiene e Segurança no Trabalho; Team Building; Formação de Formadores do I.E.F.P; Prevenção do Branqueamento de Capitais e Medidas Antiterrorismo; Mercados de Capitais; Contabilidade Pública; Contabilidade Analítica; «Front» «end» Comercial; Compliance Officer; Código de Conduta; Arquivo Digital; CRM - Costumer Relationship Management - Gestão de Relacionamento com o Cliente; Contratualização nos Serviços de Saúde; Sensibilização sobre as novas regras de contratação pública e a sua aplicação nos hospitais EPE.
 
-Helena Isabel Duarte e Pinho, nascida a 12/07/1962, no concelho de Sever do Vouga.
+Helena Isabel Duarte e Pinho, nascida a [data], no concelho de Sever do Vouga.
 
 Licenciada em Medicina pela Faculdade de Medicina da Universidade de Coimbra, em 1986.
 
@@ -215,7 +215,7 @@ Ainda, exerceu e participou na criação do Grupo de Cirurgia Hepatobiliopancre�
 
 Participou como palestrante em diversas reuniões científicas, com artigos publicados em revistas da especialidade.
 
-Maria Cassilda Pereira das Neves nasceu em 4 de novembro de 1955, na freguesia de Penude, Concelho de Lamego, e residente em Viseu. Casada. Enfermeira Supervisora no Centro Hospitalar Tondela-Viseu.
+Maria Cassilda Pereira das Neves nasceu em [data], na freguesia de Penude, Concelho de Lamego, e residente em Viseu. Casada. Enfermeira Supervisora no Centro Hospitalar Tondela-Viseu.
 
 Concluiu o curso Geral de Enfermagem em 1977. Possui o curso de Estudos Especializados de Saúde Infantil. Curso de Estudos Superiores especializados em Administração dos Serviços de Saúde, que lhe confere o grau de licenciatura.
 

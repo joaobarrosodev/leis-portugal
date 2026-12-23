@@ -165,7 +165,7 @@ A fls 375, o douto acórdão justificou assim a decisão de não suspender a exe
 
 «Esta pena não deverá ser suspensa na sua execução, apesar de não superior a cinco anos de prisão, como se verifica em relação a penas de gravidade equivalente em que foram condenados outros arguidos.
 
-Na apreciação global da conduta deste arguido, à luz do que dispõe o n.º 1 do referido artigo 77° do Código Penal, não pode ignorar-se o carácter reiterado c multifacetado dessa conduta, não certamente tão acentuado como a do arguido Manel Godinho, mas que não deixa de ser, como se acentua no douto acórdão recorrido (mesmo considerando) obviamente, apenas os cindo crimes ora em apreço e já não o de associação criminosa), importante para o sucesso do plano criminoso deste.
+Na apreciação global da conduta deste arguido, à luz do que dispõe o n.º 1 do referido artigo 77° do Código Penal, não pode ignorar-se o carácter reiterado c multifacetado dessa conduta, não certamente tão acentuado como a do arguido [nome], mas que não deixa de ser, como se acentua no douto acórdão recorrido (mesmo considerando) obviamente, apenas os cindo crimes ora em apreço e já não o de associação criminosa), importante para o sucesso do plano criminoso deste.
 
 Este facto leva, a considerar que, como se verifica em relação a outros arguidos condenados em penas de gravidade equivalente, as acentuadas exigências de prevenção geral impedem, nos termos do n.º 1, in fine, do artigo 50 do Código Penal, a suspensão de execução desta pena".
 

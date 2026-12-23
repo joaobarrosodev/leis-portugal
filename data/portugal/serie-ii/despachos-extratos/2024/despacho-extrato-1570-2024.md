@@ -99,7 +99,7 @@ I - Identificação:
 
 Raquel de Almeida Ferreira Duarte Bessa de Melo.
 
-Data de Nascimento: 06/10/67.
+Data de Nascimento: [data].
 
 II - Formação académica:
 

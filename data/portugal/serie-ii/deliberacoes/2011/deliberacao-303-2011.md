@@ -123,7 +123,7 @@ Nota Curricular
 
 Nome - Luís Manuel Banza Alves;
 
-Data de nascimento - 3 de Março de 1960.
+Data de nascimento - [data].
 
 2 - Habilitações literárias - Licenciatura em Direito.
 

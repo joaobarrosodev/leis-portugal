@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11928-1947-185129
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11928-1947-185129
+  content_url: https://files.diariodarepublica.pt/1s/1947/07/15300/06330633.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:08:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d44d2140f5372c9570c988e80a40e54f523b16d721d2ef18eb40c4cd1a80f168
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:08:28Z'
+  checked_at: '2026-12-23T14:48:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11928
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/07/15300/06330633.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/07/15300/06330633.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 91.º da Carta Orgânica do Império Colonial Português, que seja publicado em todas as colónias, para ter nolas execução, o decreto-lei n.º 36:284, de 17 de Maio de 1947, com as seguintes modificações :
+
+D) Onde se diz: «Conselho de Ministros», deve entender-se o «governador da colónia».
+
+II) A fixação da renda de que trata o artigo 2.º será feita pela comissão avaliadora instituída pela lei em matéria de contribuição predial da área a que pertencer o prédio, com observância dos preceitos que regulam o seu funcionamento e atribuições.
+
+Para ser publicada no «Boletim Oficial» de todas as colónias.
+
+Ministério das Colônias, 5 de Julho de 1947. — O Ministro das Colónias, Teófilo Duarte.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7060-1931-212235
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7060-1931-212235
+  content_url: https://files.diariodarepublica.pt/1s/1931/03/07100/05100510.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:33:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b2ee49a45e1c06303fe801eb20cef50f86ac99e5ea7c040809dda27700021b1a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,66 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:33:24Z'
+  checked_at: '2026-12-23T14:48:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7060
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/07100/05100510.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/03/07100/05100510.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que a lotação das canhoneiras tipo Beira e Zaire, em completo estado de armamento, passe a ser constituída pelo pessoal seguinte: |
+
+Oficiais
+
+Primeiro tenente, comandante. +... ... 1 Segundo tenente .
+
+Segundo tenente engenheiro maquinista ou maquinista condutor. . . . . ... 0. 1
+
+Brigada de marinheiros
+
+Primeiro sargento de manobra . +... ... 1 Sargento artífice carpinteiro . +... ... 1 Sargento enfermeiro. . .... cce... 1 Cabo de manobra. +... ...cc.ccs. RR
+
+Marinheiros de manobra. . . ...... 8 Marinheiros sinaleiros. . 2... ... 0.0... 2 Grumetes de manobra. +. ... cc. cos 10 Despenseiro 1
+
+“o... . .. o. soca a
+
+Primeiro cozinheiro . . +... ..0. .. 1 Segundo cozinheiro 1 co. a... e. oe.
+
+Criado de câmara +... 1 Padeiro . +... .... 1 Clarim 1
+
+Brigada de artilheiros
+
+Primeiro sargento artilheiro 1 Segundo sargento artilheiro . ....... Í Cabo artilheiro. +... .. . 1 Marinheiros artilheiros. . . .. cc. ...0. 6 Grumetes artilheiros. « . . +... ..0. 4
+
+Brigada de mecânicos
+
+Primeiros sargentos condutores de máquinas. . 3
+
+Sargento ou cabo telegrafista. +... ...
+
+Cabo fogueiro . .. «cc... 1
+
+Marinheiros fogueiros . . . «cc... 12
+
+Marinheiros torpedeiros . . cc cc... 3
+
+Marinheiro telegrafista. . . .... cc. 1
+
+Grumetes fogueiros . . . cc cc cr. 6 q
+
+Total . cc cr Nota. — Quando estes navios forem destinados às colónias ou ilhas adjacentes, a lotação será aumentada com um segundo tenente, um médico oficial subalterno, um sargento condutor de máquinas e dois marinheiros fogueiros.
+
+Paços do Govêrno da República, 26 de Março de 1931. — O Ministro da Marinha, Luts António de Magalhães Correia.
+
+COCO SLSS CSS SS SHSSSSSS SOS SO So soco ssamas

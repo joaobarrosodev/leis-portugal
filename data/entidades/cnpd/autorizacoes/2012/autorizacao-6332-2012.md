@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46517
 title: Autorização da CNPD n.º 6332/2012
 short_title: null
-summary: Rosana Coronetti Farenzena — Investigação com vista à obtenção do grau de Doutor em Estudos da Criança na Universidade
-  do Minho
+summary: '[nome] — Investigação com vista à obtenção do grau de Doutor em Estudos da Criança na Universidade do Minho'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Rosana Coronetti Farenzena'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 6563/2012
 AUTORIZAÇÃONO 6332 12012 1. Do Pedido
-Rosana Coronetti Farenzena, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo sobre o tema "O «corpo» lúdico da infância e o bullying na escola: onde estão as conexões?".
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo sobre o tema "O «corpo» lúdico da infância e o bullying na escola: onde estão as conexões?".
 O estudo pretende observar uma turma de um jardim-de-infância, uma turma do 1.° e 3.° anos do ensino básico do ensino público de Braga, bem como entrevistar os professores, auxiliares de ação educativa e os alunos sobre o ser criança, brincadeiras, interações e conflitos, rotinas e intervenções dos docentes e sua ação intergeracional.
 As observações ocorrerão durante dois meses, sem recurso a meios eletrónicos, e serão feitas pela investigadora. No que respeita às entrevistas, a investigadora reunirá alguns focus groups constituidos por crianças agressoras, vítimas de bullying e meros observadores - de acordo com as observações da investigadora na escola e informações obtidas junto dos professores -sendo as mesmas gravadas em formato audio.
 As entrevistas serão posteriormente transcritas, sendo o ficheiro áudio imediatamente destruido após a sua transcrição.
@@ -113,7 +112,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
-Responsável pelo tratamento: Rosana Coronetti Farenzena
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo sobre o tema "O «corpo» lúdico da infância e o bullying na escola: onde estão as conexões?".
 Categoria de Dados pessoais tratados: Observações na escola, entrevistas a professores
 /auxiliares de ação educativa (ano que leciona, n.º de alunos na turma, horários de atividades, formação profissional, n.º de anos enquanto docente/auxiliar de ação educativa, como descreve as crianças, como carateriza as relações entre elas, de que atividades mais gostam, quais os seus espaços preferidos, a que brincam/jogam, como escolhem os colegas de brincadeira, brincam o suficiente, influenciam-se mutuamente, surgem conflitos na sala de aula, a que estão relacionados, como reagem em situações de conflito, há comportamentos de bullying na escola, as crianças queixam-se, descrição da intervenção dos adultos em situação de conflito, como e organizado o espaço na sala de aula, que materiais há na sala, quais as rotinas diárias nas aulas, utilização do caderno na rotina da aula, como são os recreios, influência da meteorologia nos recreios escolares, qual a participação dos professor/auxiliar nas situações ludicas como intervir diante de conflitos das crianças, que recursos utilizar para melhor entendimentos com as crianças, medidas disciplinares adotadas, estilo de trabalho educativo) e a alunos (de que atividades mais gostam, quais os seus espaços preferidos, a que brincam/jogam, como escolhem os colegas de brincadeira, brincam o suficiente, influenciam-se mutuamente, surgem conflitos na sala de aula, a que estão relacionados, como reagem em situações de conflito, há comportamentos de bullying na escola, as crianças queixam-se, descrição da intervenção dos adultos em situação de conflito) e voz.

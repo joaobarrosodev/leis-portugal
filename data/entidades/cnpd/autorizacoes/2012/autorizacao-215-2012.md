@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:40337
 title: Autorização da CNPD n.º 215/2012
 short_title: null
-summary: Dra. Claudia Catarina Ferreira Chaves Loureiro — Estudos clinicos observacionais (não intervent)
+summary: Dra. [nome] — Estudos clinicos observacionais (não intervent)
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Dra. Claudia Catarina Ferreira Chaves Loureiro'
+- 'Entidade: Dra. [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Processo n.° 16080/2011
 AUTORIZAÇÃON: 215
 /2012
 I. Do Pedido
-Cláudia Catarina Ferreira Chaves Loureiro notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para classificar a asma e caracterizar as diferentes formas de apresentação da asma grave nos doentes.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para classificar a asma e caracterizar as diferentes formas de apresentação da asma grave nos doentes.
 Serão incluídos no estudo indivíduos com a patologia, a receber tratamento nos Hospitais da
 Universidade de Coimbra, Hospital Pediátrico e Centro Hospitalar de Coimbra.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração será arquivada no processo clínico do doente.
@@ -106,7 +106,7 @@ Da Conclusão
 Assim, nos termos conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.º 1 do artigo 28° e art. 30º da Lei de Protecção de Dados, com as condições e limites fixados na referida
 Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Cláudia Catarina Ferreira Chaves Loureiro
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para classificar a asma e caracterizar as diferentes formas de apresentação da asma grave nos doentes.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (sexo, idade, peso, altura e profissão), história da doença, atopia, alergias, comorbilidades, factores de risco, avaliação actual da doença, avaliação da qualidade de vida, medicação crónica, grau de controlo, cumpre critérios de gravidade ATS, valor FeNO, função respiratória, resultados de exames laboratoriais e de meios complementares de diagnóstico.
 Entidades a quem podem ser comunicados: Não há.

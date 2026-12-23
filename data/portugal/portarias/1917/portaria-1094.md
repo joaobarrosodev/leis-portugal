@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1094-1917-495743
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1094-1917-495743
+  content_url: https://files.diariodarepublica.pt/1s/1917/09/16600/08970897.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:55:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3dff6b8ca26645a922c8fa3af1e4c4d0af870586b7624390399ab16df7e40d78
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:55:50Z'
+  checked_at: '2026-12-23T14:49:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1094
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/16600/08970897.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/16600/08970897.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Guerra, que, para a regular execução do decreto n.º 3:354, de 10 de Setembro de 1917, se observem as seguintes disposições :
+
+1.º Que para todas as fitas abrangidas pelo decreto sôbre a censura, que já tenham sido exibidas em Portugal em data anterior à do referido decreto, seja passada uma autorização para poderem continuar a ser exibidas em todo o pais; oa
+
+2.º Que para a execução desta disposição, as emprêsas proprietárias dessas fitas enviem ao Ministério da Guerra (4.º Repartição) uma relação em duplicado dos seus nomes, procedências e datas em que foram adquiridas ; o
+
+3.º Que nas fitas censuradas sejam colocados uns le: treiros com a designação: «autorizado pela censura mi-
+
+REPÚBLICA PORTUGUESA
+
+SECRETARIA DA GUERRA.

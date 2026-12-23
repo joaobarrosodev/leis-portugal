@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7664-1933-319487
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7664-1933-319487
+  content_url: https://files.diariodarepublica.pt/1s/1933/08/19600/15891589.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:53:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fc1116203832896702822c003bd7bc4177cfd6c24ebfd333713d9d43ee04c45b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:53:35Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7664
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/08/19600/15891589.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/08/19600/15891589.pdf)
+
+Sendo necessário fixar o número de horas de serviço a que devem ser obrigados os professores de ensino especial da Casa Pia de Lisboa (música instrumental, canto coral, trabalhos manuais e educação física);
+
+Tendo em vista o disposto no artigo 10.º do decreto n.º 19:410, de 5 de Março de 1931:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que a cada um dos professores de ensino especial da Casa Pia de Lisboa sejam atribuídas dez horas de serviço obrigatório por semana e as extraordinárias, de harmonia com a lei geral, que forem necessárias por motivo de desdobramento de turmas, aumento de lotação ou intensificação do ensino.
+
+Ministério do Interior, 30 de Agosto de 1933. —.0 Ministro do Interior, Antonino Raúl da Mata Gomes Pe-

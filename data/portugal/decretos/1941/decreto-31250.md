@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31250-1941-328231
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31250-1941-328231
+  content_url: https://files.diariodarepublica.pt/1s/1941/05/10200/03980399.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:32:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 35c1171974db82c2bbfea9dc181dfc81ecc29f7d7287ad9334f46027e3c575df
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:32:13Z'
+  checked_at: '2026-12-23T14:48:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31250
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/05/10200/03980399.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/05/10200/03980399.pdf)
+
+Sendo necessário garantir às pessoas que constituem a Junta Nacional da Marinha Mercante o direito de livre entrada em todos os portos, estações, cais de embarque de Portugal e colónias, navios e embarcações, a fim de poderem exercer convenientemente as funções que lhes são atribuídas pelo decreto-lei n.º 29:962, de 9 de Outubro de 1939;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Ao presidente, vice-presidente e vogais da Junta Nacional da Marinha Mercante é garantido o direito de livre entrada nos portos, estações e cais de embarque da metrópole e colónias dependentes das capitanias, administrações dos portos, juntas autónomas e alfândegas, e bem assim nos navios e embarcações nacionais e estrangeiras.
+
+Art. 2.º Aos administradores dos portos, armadores, capitãis e mestres dos navios e embarcações incumbe o dever de facilitar a entrada e prestar às entidades mencionadas no artigo anterior todos os esclarecimentos que lhes sejam pedidos.
+
+Art. 3.º Pela Direcção Geral da Marinha, e para os efeitos dêste decreto, serão fornecidos bilhetes de identidade às entidades indicadas no artigo 1.º, segundo o modêlo a seguir publicado.
+
+$ únito. Estes bilhetes de identidade serão recolhidos pela Direcção Geral da Marinha quando os seus possuidores deixarem de exercer a função em virtude da qual os mesmos lhes foram concedidos.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 5 de Maio de 1941. — Antóxio Óscar DE Fragoso CarMoNA — Ántónio de Oliveira Salazar — João Pinto da Costa Leite— Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado.
+
+Lugar para
+
+MINISTÉRIO DA MARINHA a o fotografia JUNTA NACIONAL DA MARINHA MERCANTE
+
+Bilhete de identidade
+
+Situação na J. N. M. M....
+
+Nome ...
+
+Assinatura do-portador : ...

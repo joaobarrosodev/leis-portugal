@@ -113,7 +113,7 @@ Nota curricular
 
 Nome: Eduardo José Gaspar da Fonseca Quá.
 
-Data de nascimento: 26 de fevereiro de 1978.
+Data de nascimento: [data].
 
 Telefone: (+351) 96 538 34 28.
 

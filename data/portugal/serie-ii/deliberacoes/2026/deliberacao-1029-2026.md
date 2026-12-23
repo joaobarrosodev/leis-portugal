@@ -194,7 +194,7 @@ Em 2024 obteve a menção de Excelente na avaliação de desempenho, destacando-
 
 Manuel António Ferreira de Sousa
 
-Nascido a 23 de janeiro de 1960, em Barcelos.
+Nascido a [data], em Barcelos.
 
 Licenciado em Direito.
 
@@ -224,7 +224,7 @@ José Pedro Pires Machado
 
 1 - Dados Pessoais:
 
-Data de nascimento: 09 de fevereiro de 1977
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 
@@ -332,7 +332,7 @@ Desde 19 de fevereiro de 2025, desempenha funções como Diretora do Centro de E
 
 Victor José Neves Bebiano
 
-Nasceu a 10 de outubro de 1978.
+Nasceu a [data].
 
 Licenciou-se em Professores do Ensino Básico, 2.º Ciclo, Variante de Educação Física pelo Instituto Jean Piaget - Macedo de Cavaleiros, no ano de 2000.
 
@@ -388,7 +388,7 @@ De 2012 a 2017, Presidente por inerência, dos Conselhos e Comissões Municipais
 
 Fernanda Maria Lourenço Trigo Silva
 
-Nascida em Angola a 04-09-1960;
+Nascida em Angola a [data];
 
 Licenciada em Economia pela Faculdade de Economia da Universidade de Coimbra;
 
@@ -412,7 +412,7 @@ Entre novembro de 1986 a dezembro de 1989 trabalhou no Complexo Agroindustrial d
 
 Jorge Humberto Martins Pires
 
-Nascido a 14 de outubro de 1964.
+Nascido a [data].
 
 Natural de Chaves-Freguesia de Santa Maria Maior - Chaves.
 
@@ -442,7 +442,7 @@ Coordenador do Núcleo de Vila Real da Associação Sindical dos Professores Lic
 
 Alina Maria Azevedo Sousa Vaz
 
-Nascida a 12 de abril de 1979.
+Nascida a [data].
 
 Natural de Vila Real.
 
@@ -468,7 +468,7 @@ Formadora em diversos âmbitos: UGT, Ordem dos Contabilistas, Projeto Qualifica,
 
 Pedro Miguel Torres Varejão dos Reis
 
-Nasceu em Amarante em 24 de março de 1975.
+Nasceu em Amarante em [data].
 
 É licenciado em Ensino de Educação Física e Desporto pela Universidade de Trás-os-Montes e Alto Douro e possui uma pós-graduação em Administração e Organização Escolar pela Escola Superior de Fafe.
 
@@ -488,7 +488,7 @@ Foi Diretor do Centro de Emprego do Tâmega e Sousa, designado em regime de subs
 
 João Fernando Lopes de Sousa
 
-Nascido a 16/12/1972, em Massarelos - Porto
+Nascido a [data], em Massarelos - Porto
 
 É licenciado em Ensino na variante de Português/Inglês do Curso de Professores do Ensino Básico - 2.º ciclo - Escola Superior de Educação de Fafe, em 1995;
 
@@ -512,7 +512,7 @@ Orientador de Núcleo de Estágio do Instituto de Ciências Educativas de Felgue
 
 José Augusto Sousa Lima Marques da Silva
 
-Nasceu a 6 de junho de 1961, na freguesia de Póvoa de Varzim, concelho de Póvoa de Varzim.
+Nasceu a [data], na freguesia de Póvoa de Varzim, concelho de Póvoa de Varzim.
 
 Habilitações Literárias: concluiu em 08/01/1994, a licenciatura em direito, na área de ciências jurídico-económicas, na Universidade Portucalense.
 
@@ -534,7 +534,7 @@ Desde 01/05/2025, até 09/08/2026, desempenhou funções de Diretor do Centro de
 
 Evandro Luís Pereira da Silva Oliveira
 
-Nascido a 04 de julho de 1970 no Porto.
+Nascido a [data] no Porto.
 
 Curso de Mestrado em Economia e Administração de Empresas pela Faculdade de Economia e Gestão da Universidade do Porto
 
@@ -590,7 +590,7 @@ Em 1994 foi colocada na Repartição de Operações Informações e Segurança, 
 
 Élio Coelho Rocha
 
-Nascido a 1 de abril de 1972.
+Nascido a [data].
 
 Natural de Cabeça Santa, Penafiel, Porto
 
@@ -618,7 +618,7 @@ De 2012 até à data integra os Corpos Sociais da APADIMP - Penafiel
 
 João Carlos Ferreira de Mira Paulo
 
-Nascido em 28 de setembro de 1960, Santo Ildefonso, Porto
+Nascido em [data], Santo Ildefonso, Porto
 
 Licenciado em Informática/Matemáticas Aplicadas, pela Universidade Portucalense.
 
@@ -638,7 +638,7 @@ Técnico Superior Consultor, quadro do Instituto do Emprego e Formação Profiss
 
 Emanuel José Dias Moreira
 
-Data de Nascimento | 28 de setembro de 1977
+Data de Nascimento | [data]
 
 Estado Civil | Casado
 
@@ -696,7 +696,7 @@ Capacidade de liderança, gestão e auto-motivação conducente à melhoria cont
 
 Manuel Domingos Areal e Sousa
 
-Data de nascimento: 11 de dezembro de 1967.
+Data de nascimento: [data].
 
 Habilitações académicas e formação complementar:
 
@@ -748,7 +748,7 @@ Participação, em representação do IEFP, IP, em Planos de ação territorial 
 
 José Ricardo da Conceição Faria
 
-Data de Nascimento: 10 de maio de 1965
+Data de Nascimento: [data]
 
 2 - Formação académica
 
@@ -776,7 +776,7 @@ Técnico Superior da Divisão Financeira da Delegação Regional do Norte entre 
 
 Maria de Fátima Barbosa Tavares de Bastos
 
-Nascida a 23 de julho de 1975.
+Nascida a [data].
 
 Licenciada em Sociologia, pela Universidade da Beira Interior, em julho de 1998.
 
@@ -800,7 +800,7 @@ Desde 2020, exerço funções docentes na área da Educação Especial - Domíni
 
 Sheila Pereira de Oliveira Pereira
 
-Nascida em 14 de janeiro de 1973.
+Nascida em [data].
 
 Habilitações académicas e formação complementar:
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28694-1938-367175
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28694-1938-367175
+  content_url: https://files.diariodarepublica.pt/1s/1938/05/11900/08850886.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:32:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aa3831865b301a66c157e5b0332add0cf01937abea41fdd89d42906784519b93
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:32:35Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28694
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/11900/08850886.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/05/11900/08850886.pdf)
+
+Ateúdendo ao que representou a Junta de Freguesia de Silva, concelho de Valença, no sentido «de lhe ser cedida uma parcela de terreno pertencente ao antigo ESTA + passal da mesma freguesia para nêle ser construído um cemitério ;
+
+Considerando o fim de utilidade pública à que se destina o referido terreno ;
+
+Considerando que a corporação encarregada do culto católico na dita freguesia, detentora do antigo passal, concordou com o pedido de cedêneia daquele terreno para o mencionado tim;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituíção, o Govêrno decreta e eu promulgo o seguinte :
+
+Artigo 1.º | cedida à Junta de Freguesia de Silva, concelho de Valença, uma parcela de terreno, com a área de 587"2,50. que faz parte do antigo passal da dita freguesia, para ali ser construído um cemitério, mediante a indemnização para o Estado de 293375, a qual deverá ser paga, por uma só vez, à Comissão Jurisdicional dos Bens Cultuais, por intermédio da comissão administrativa dos béns cultuais do concelho de Valença.
+
+Art. 2.º Esta cedência ficará nula e de nenhum eteito, sem direito para 'a cessionária a qualquer restituição, se, no prazo de um ano a contar da publicação dêste decreto, não fôr dada ao terreno cedido a aplicação a que êle se destina, ou ainda se ao mesmo terreno fôr dado destino diferente do indicado, ou não fôr paga, previamente, a indemnização referida no artigo anterior.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 25 de Maio de 1938. — Axróxio Oscar DE Fragoso CARMONA — António de Oliveira Salazar — Manuel Rodrigues Júnior.

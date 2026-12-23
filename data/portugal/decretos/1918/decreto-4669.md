@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4669-1918-483601
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4669-1918-483601
+  content_url: https://files.diariodarepublica.pt/1s/1918/07/15801/14151415.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:24:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a57edccca8e97db2175fb1b332deb6a1a832da1f8d54f9d63910bb65cba9da38
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:24:15Z'
+  checked_at: '2026-12-23T14:47:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4669
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15801/14151415.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15801/14151415.pdf)
+
+Importando em 105.447$16 os encargos anuais do empróstimo de 2:000.000$ contratado com a Caixa Geral de Depósitos e Instituições de Previdência, a fim de metade dessa importância ser aplicada, no corrente ano económico, à reparação de estradas a cargo do Estado, e a metade restante ser entregue ao Tesouro, como restituição do adiantamento por êle feito à Secretaria de Estado do Comércio, para o mesmo fim, no ano económico de 1914-1915;
+
+Tendo sido, pelo decreto n.º 4:495, de 24 de Junho último, aberto já um crédito especial de 80.000$ para pagamento dos juros e amortização do referido empréstimo; e,
+
+Convindo providenciar para que sem demora se realize a citada operação financeira:
+
+Hei por bem decretar, sob proposta do Secretário de
+
+Estado do Comércio c, interino, das Finanças, para valer como lei, o seguinte:
+
+Artigo 1.º É reforçado com mais 25.447$16 o crédito especial de 80.000$ aberto na Secretaria de Estado das Finanças, a favor da do Comércio, pelo decreto n.º 4:495, de 24 de Junho de 1918, a fim de scr aplicado ao pagamento dos juros o amortização de um empréstimo de 2:000.000$ contratado com a Caixa Geral de Depósitos e Instituições de Previdência.
+
+& único. E aplicável a êste crédito o disposto nos 88 1.º e 2.º do artigo 1.º do decreto acima citado.
+
+Art. 2.º Da importância total do empréstimo, a que se refere o artigo 1.º, metade será aplicada no actual ano económico à conservação, reparação e polícia das estradas a cargo do Estado, e a metade restante será entregue ao Tesouro, como restituição do adiantamento por êle feito no ano económico de 1914-1915, para construção de estradas, por conta dos empréstimos autorizados pela lei de 22 de Fevereiro de 1913.
+
+Art. 3.º Em cada um dos dois anos econômicos seguintes serão igualmente contratados na Caixa Geral de Depósitos novos empréstimos de 1:000.000$, a fim de terem a mesma aplicação.
+
+8 1.º Para êsse fim, no orçamento da Secretaria de Estado do Comércio, será inscrita, a partir do actual ano, alêm da quantia necessária para pagamento dos juros e amortização dos empréstimos já contraídos, a que for indispensável para satisfação de iguais encargos do empréstimo a levantar para ser aplicado no ano económico imediato.
+
+8 2.º No actual ano econômico apenas se inscreverá a verba para o empréstimo a levantar em 1919-1920, visto que, para os encargos do empréstimo já contraído, tinha sido mandado inscrever a verba necessária no orçamento que vigorou para o ano económico de 1917-1918.
+
+Art. 4.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+"O Secretário de Estado do Comércio e, interino, das Finanças o faça publicar. Paços do Govêrno da República, 12 de Julho de 1918. — Srpôxio Pars — Joaquim "Mendes do Amaral.
+
+RENDAS PRP PAPAS PAL DADAS ENS RSS PN PPP A Ar

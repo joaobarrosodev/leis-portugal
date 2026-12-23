@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18377-1930-224866
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18377-1930-224866
+  content_url: https://files.diariodarepublica.pt/1s/1930/05/11800/09290929.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:37:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1511b73ffbb2144bde0aacf60dd90be348b7782ec795aff8aad073f6e2211012
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:37:03Z'
+  checked_at: '2026-12-23T14:48:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18377
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/05/11800/09290929.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/05/11800/09290929.pdf)
+
+Sendo actualmente insuficiente a verba fixada pela lei de 27 de Abril de 1912, como subsídio das colónias de Macau e Timor, para as despesas do Tribunal da Relação de Nova Goa e respectiva Procuradoria da Ropública ;
+
+Atendendo av que tem sido exbosto pelo govêrno geral do Estado da Índia no sentido de ser elevado q re-
+
+929 . ferido subsídio, visto terem aumentado muito, depois de 1912, as despesas com a manutenção dêsse tribunal;
+
+Considerando que do faeto de estar estabelecido na colónia da Índia o Tribunal da Relação e a Procuradoria da República lhe resultam determinadas vantagens, sendo por isso de justiça que a sua cota parte na despesa seja mais elevada do que a das restantes colónias que formam o distrito judicial;
+
+Visto o parecer do Conselho Superior das Colónias; e Atendendo ao disposto na parte final da base xxv das bases orgânicas da administração colonial, aprovadas pelo decreto com fôrça do lei n.º 15:24], de 24 de Março de 1928;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:531, de 9 de Abril de 1928, sob proposta do Ministro das Colônias:
+
+Hei por bem decretar:
+
+Artigo 1.º À verba que as colónias de Macau e Timor deverão inscrever nos seus orçamentos como subsídio para as despesas do Tribunal da Relação de Nova Goa passa a ser, a partir do ano económico de 1930-1931, de patacas 12.500,00 e 3.300,00 respectivamente.
+
+rt. 2.º. Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar.
+
+Para ser publicado nos «Boletins Oficiais» das colóntas da Índia, Macau e Timor.
+
+Paços do Govêrno da: República, 23 de Maio de 1930. — AntÓNIO Óscar DE FRAGosOo CARMONA — António de Oliveira Salazar.

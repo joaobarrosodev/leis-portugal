@@ -105,7 +105,7 @@ Os Assistentes podem intervir em qualquer altura do processo, aceitando-o no est
 
 E o art. 287º, nº 1 do C.P.P. [...] só ao arguido e ao Assistente reconhece a possibilidade de requererem a abertura de instrução. [...]
 
-[...] o participante José Diogo Raimundo apenas se apresenta a intervir nos autos como Assistente após a notificação do despacho do Ministério Público que os mandou arquivar, tem de os aceitar no estado em que se encontram, isto é no estado de arquivamento. [...]
+[...] o participante [nome] apenas se apresenta a intervir nos autos como Assistente após a notificação do despacho do Ministério Público que os mandou arquivar, tem de os aceitar no estado em que se encontram, isto é no estado de arquivamento. [...]
 
 E concluiu ainda a sua motivação pela forma seguinte:
 

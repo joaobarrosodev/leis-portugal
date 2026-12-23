@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7836-1934-464849
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7836-1934-464849
+  content_url: https://files.diariodarepublica.pt/1s/1934/06/13300/07930794.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:44:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bb26682b91a9301a5c47ba3bb3209603831fc8d37989872e9fec78c63cec63aa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:44:53Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7836
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/13300/07930794.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/13300/07930794.pdf)
+
+Tendo a Companhia Colonial do Buzi, sociedade anónima de responsabilidade limitada, com sede em Lisboa, Rua da Trindade, 20, 1.º, pedido autorização para emitir 105:000 obrigações de uma libra esterlina cada uma, ao juro anual de 6 4/2 por cento, livre de impostos, pago aos semestres, nos dias 1 de Abril e 1 de Outubro de cada ano, amortizáveis no prazo máximo de vinte e cinco anos, por sorteio ou compra no mercado, no dia 1 de Outubro de cada ano, a começar em 1 de Outubro de 1939;
+
+Tendo cumprido os preceitos legais exigidos no artigo 7.º do regulamento da lei de 3 de Abril de 1896, aprovado por decreto de 27 de Agosto do mesmo ano ;
+
+Observado o disposto no decreto n.º 9:602, de 17 de Abril de 1924:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Indústria, que seja antorizada a Companhia Colonial do Buzi, sociedade anónima de responsabilidade limitada, com sede em Lisboa, Rua da Trindade, 20, 1.º, a emitir 105:000 obrigações de uma libra esterlina cada uma, ao juro anual de 6 4/2 por cento, livre de impostos, pago aos semestres, nos dias 1 de Abril e 1 de Outubro de cada ano, amortizáveis no MED >>> >>> —>——————— prazo máximo de vinte e cinco anos, por sorteio ou compra no mercado, no dia 1 de Outubro de cada ano, a começar em 1 de Outubro de 1939.
+
+Esta autorização é dada nas seguintes condições : 1.º Que da emissão nenhuma responsabilidade de qualquer natureza ou espécie resultará para O Estado ;
+
+2.2 Que a emissão só poderá ter lugar depois de darem entrada na Repartição do Comércio o documento comprovativo, de ter sido feito o competente registo na Conservatória Comercial, como dispõe o artigo 49.º do “Código Comercial e um exemplar do Diario do Govêrno em que a sociedade tenha feito publicar o respectivo plano de amortização ;
+
+3.º: Fica à responsabilidade da sociedade o pagamento dos impostos que competem aos portadores destas obrigações, que serão calculados sempre em referência à importância do juro líquido ;
+
+4.º A autorização dada é válida pelo prazo de noventa dias, contados da data da publicação no Diário do Govêrno.
+
+Ministério do Comércio e Indústria, 8 de Junho de 1934. — O Ministro do Comércio e Indústria, Sebastião Garcia Ramires.

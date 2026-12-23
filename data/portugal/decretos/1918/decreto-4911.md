@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4911-1918-177576
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4911-1918-177576
+  content_url: https://files.diariodarepublica.pt/1s/1918/10/23400/18831884.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:24:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9857bc6c5e625d3883ca8eeb4de577d3a9a98067997f96e1047bca6d1fd116b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:24:28Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4911
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/23400/18831884.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/23400/18831884.pdf)
+
+Tendo-se reconhecido a necessidade de serem alteradas as disposições do regulamento para permutação de fundos, aprovado por decreto de 16 de Novembro de 1912;
+
+Usando da faculdade conferida pelos artigos 65.º e 222.º do decreto com fôrça de lei de 13 de Julho último:
+
+Hei por bem decretar, sob proposta do Secretário de Estado do Comércio, o seguinte:
+
+Artigo 1.º À taxa especial para o pagamento de vales ao domicílio será de 907.
+
+Art. 2.º O pagamento para revalidação de vales será de 803(5).
+
+Art. 3.º As requisições de vales que não sejam de serviço serão estampilhadas com um sêlo postal de &01.
+
+Art. 4.º A taxa para os avisos de pagamento de vales, feitos pelo correio, será de $03(5).
+
+Art. 5.º Os vales transmitidos a descoberto com as formalidades de registo ficam sujeitos ao pagamento de 806 em selos postais afixados nos mesmos vales.
+
+Art. 6.º Os pedidos para autorizações de pagamento ficam sujeitos à taxa de 407.
+
+Art. 7.º Os pedidos para reembôlso ou para rectificação de endereços ficam sujeitos ao pagamento de 8035), importância da respectiva taxa.
+
+Art. 8.º Fica revogada a legislação em contrário. O Secretário de Estado do Comércio assim o faça publicar. Paços do Govêrno da República, 23 de Outubro de 1918. —Srmónio Pars. —Jodo Alberto Pereira de Azevedo Neves. ——

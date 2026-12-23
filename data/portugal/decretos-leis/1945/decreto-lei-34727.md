@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34727-1945-529802
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34727-1945-529802
+  content_url: https://files.diariodarepublica.pt/1s/1945/07/14900/05770578.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:20:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c501714173757da054563ebf6f3ebfbdb2be3d9fa1b47df69106e16120c34f85
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +85,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:20:48Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 34727
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/07/14900/05770578.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/07/14900/05770578.pdf)
+
+Considerando que a 2.º parte do $& 3.º do artigo 4.º do decreto-lei n.º 33:549, de 23 de Fevereiro de 1944, concede aos funcionários civis tuberculosos que não possam regressar ao exercício da sua função após quatro anos de assistência e não tenham o mínimo de tempo legal para aposentação um subsídio para tratamento equivalente à pensão mínima de aposentação, até que alcancem o direito a recebê-la pela caixa de que forem contribuintes ; |
+
+Considerando que pelo artigo 4.º do decreto n.º 14:617, de 25 de Novembro de 1927, nenhum militar da armada tuberculoso poderá permanecer mais de quatro anos de licença da Junta de Saúde Naval, findos os quais terá de ser julgado apto ou incapaz de todo o serviço, mesmo que se verifique a circunstância de não ter direito a reforma;
+
+Parecendo equitativo estender aos militares tuberculosos a regalia que a 2.º parte do § 3.º do artigo 4.º do decreto-lei n.º 33:549 concede aos funcionários civis, para o que é necessário habilitar a Comissão de Assistência aos Tuberculosos da Armada com os respectivos fundos;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Goveêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+“Artigo 1.º Ao militar da armada tuberculoso que, não tendo ainda 'direito a reforma, haja completado quatro anos seguidos de licença da Junta de Saúde Naval e não seja julgado em condições de regressar ao serviço será atribuído pela Comissão de Assistência aos Tuberculosos da Armada um sobsídio para tratamento equivalente à pensão mínima de reforma, até que alcance o direito a recebê-la pela Caixa Geral de Aposentações.
+
+Art. 2.º O vencimento dos militares da armada assistidos passará a ser considerado pensão de família no caso de internamento e, como tal, sujeito à redução que o inquérito assistencial determinar.
+
+§ único. As importâncias provenientes da redução prevista neste artigo constituirão um fundo da Comissão de Assistência aos Tuberculosos da Armada, destinado ao pagamento do subsídio estabelecido no artigo 1.º
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 5 de Julho de 1945. — ANTÓNIO Óscar DE FRrRAGOSO CARMONA — Ántónio de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — José Caeiro da Mata -— Clotário Luiz Supico Ribeiro Pinto.

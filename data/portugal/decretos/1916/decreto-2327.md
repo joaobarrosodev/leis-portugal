@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2327-1916-621109
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2327-1916-621109
+  content_url: https://files.diariodarepublica.pt/1s/1916/04/07200/03200320.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:16:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d4eff527901385b09b8fdeba7a7dab37c1ae9479acb4c36d3d9c8f3ad549a2e7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:16:58Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2327
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/04/07200/03200320.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/04/07200/03200320.pdf)
+
+Sendo necessário, em vista das actuais circunstâncias, reforçar o efectivo da 8.º brigada do corpo de marinheiros da armada, e usando das faculdades conferidas ao
+
+Poder Executivo pela lei n.º 491, de 12 de Março de
+
+1916: hei por bem, ouvido o Conselho de Ministros, decretar o seguinte :. .
+
+1.º São convocadas, para se apresentarem imediatamente ao serviço aetivo, 150 praças da 3.º brigada do corpo de marinheiros, que fazem parte da reserva da armada.
+
+LIMPRENSA NAGIONAL' DE LISBCA
+
+2.º Os auxiliares do comando do serviço da reserva da armada entregarão aos reservistas, que lhes forem indicados por aquele comando, guias de transporte por caminho de ferro, por via marítima, ou por outro qualquer meio mais aprópriado, para se apresentarem, no mais curte prazo de tempo, no referido comando.
+
+3.º Os reservistas que, sem motivo cabalmente justificado, faltarem à apresentação ordenada por êste decreto serão punidos nos termos de artigo 154.º do Código de Justiça da Armada, de 1 de Setembro de 1899.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 13 de Abril de 1916. — Bernardino Machado — António José de Almeida — António Pereira Reis — Luis de Mesquita Carvalho — Afonso Costa — José Mendes Ribeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho — Augusto Luis Vieira Soares — Francisco José Fernandes Costa — Joaquim Pedro Martins — António Maria da Silva, — so

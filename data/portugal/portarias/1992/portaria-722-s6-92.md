@@ -125,9 +125,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade das Argamassas» e «Herdade dos Adães», sitos na freguesia de Nossa Senhora da Graça dos Degolados, município de Campo Maior, com uma área de 510,75 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a Manuel Rui Azinhais Nabeiro, como entidade equiparada a pessoa colectiva com o n.º 108502627 e sede na Avenida de Calouste Gulbenkian, Campo Maior, a zona de caça turística das Herdades das Argamassas e Adães (processo n.º 1221 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a [nome], como entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística das Herdades das Argamassas e Adães (processo n.º 1221 da Direcção-Geral das Florestas).
 
-3.º Manuel Rui Azinhais Nabeiro, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

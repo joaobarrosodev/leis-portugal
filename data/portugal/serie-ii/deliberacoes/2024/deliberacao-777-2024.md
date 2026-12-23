@@ -129,7 +129,7 @@ Nota curricular
 
 Nome: Sophie Vaz Patrício;
 
-Data de nascimento: 09/07/1993.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

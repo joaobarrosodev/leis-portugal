@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/lei/95-1913-625419
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/lei/95-1913-625419
+  content_url: https://files.diariodarepublica.pt/1s/1913/12/29800/47944794.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:02:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 04f269226342b6e85e969e0a84fc9cd53f3622dc86ca322299ca1a14a79295e4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:02:49Z'
+  checked_at: '2026-12-23T14:46:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Lei n.º 95
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/12/29800/47944794.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/12/29800/47944794.pdf)
+
+Em nome da Nação, o Congresso da República decreta, e eu promulgo, a lei seguinte:
+
+Artigo 1.º J sancionado, nos termos do n.º 24.º do artigo 26.º da Constituição, o decreto regulamentar n.º 152, de 27 de Setembro de 1913, e é ampliado o prazo da sua validade até 31 de Dezembro de 1914, ou até que entre em vigor um novo convénio comercial com a Espanha, que, porventura, antes disso se realize. º
+
+§ 1.º É autorizado o Govêrno a permitir a importação temporária de solípedes, que, de Espanha, se destinem às feiras de gado, a que costumam concorrer as comissões de remonta do exército, guarda fiscal e guarda republicana, regulando o prazo e as condições dessa importação, conforme as circunstâncias especiais a atender, o pelo modo mais conveniente aos interêsses do Estado.
+
+2.º Continua completamente livre de todos os direitos de alfândegas, bem como de qualquer outro imposto geral, distrital, municipal, ou de qualquer outra natureza ou denominação, o trânsito de mercadórias que, vindas de país estrangeiro, atravessem Portugal com destino a outro ou ao mesmo país estrangeiro e sejam acompanhadas de declaração expressa dêsse destino.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério o Ministro das Finanças, o os Ministros do Interior, Guerra, Negócios Estrangeiros e Fomento, a façam imprimir, publicar e correr. Dada nos Paços do Govêrno da República, e publicada em 22 de Dezembro de 1913. == Manuel de Arriaga == Afonso Costa== Rodrigo José Rodrigues == João Pereira Bastos== Antônio Caetano Macieira Júnior == António Maria da Silva.

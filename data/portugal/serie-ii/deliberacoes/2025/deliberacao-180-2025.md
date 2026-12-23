@@ -131,7 +131,7 @@ Dados Pessoais:
 
 Nome: Sónia Marina dos Reis Martins.
 
-Data de nascimento: 12 de agosto de 1975.
+Data de nascimento: [data].
 
 Habilitações Académicas:
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7627
 title: Autorização da CNPD n.º 184/2005
 short_title: null
-summary: MARIA JOÃO CARVALHEIRO CAMPOS — Estudo clínico, alunos com Sindrome de Down
+summary: '[nome] — Estudo clínico, alunos com Sindrome de Down'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA JOÃO CARVALHEIRO CAMPOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc.° n.° 13233/188/05
 Autorização n./84 /2005
-Maria João Campos, solicita à Comissão Nacional de Protecção de Dados (CNPD) a realização de um tratamento de dados pessoais com a finalidade de realizar um estudo sobre a autopercepção dos alunos com Síndroma de Down com idades compreendidas entre os 4 e os 18 anos. Para a prossecução desta finalidade, solicita-se o acesso aos seguintes dados dos alunos:
+[nome], solicita à Comissão Nacional de Protecção de Dados (CNPD) a realização de um tratamento de dados pessoais com a finalidade de realizar um estudo sobre a autopercepção dos alunos com Síndroma de Down com idades compreendidas entre os 4 e os 18 anos. Para a prossecução desta finalidade, solicita-se o acesso aos seguintes dados dos alunos:
 - data de nascimento do participante;
 - nível de deficiência;
 - tipo de ensino em que se integra (regular ou especial);
@@ -103,7 +103,7 @@ Lisboa, de Maio de 2005.
 Ah hes fut
 Alexandre Sousa Pinheiro (Relator)
 Luís Barroso
-Eduardo Campos
+Eduardo [nome]
 Ana Luísa Geraldes
 Amadeu Guerra
 Luís Lingnau da Silveira (Presidente)

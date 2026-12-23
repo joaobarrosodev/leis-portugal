@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:7381
 title: Autorização da CNPD n.º 319/2005
 short_title: null
-summary: ALEXANDRA ISABEL DIAS REIS — Projectos de investigação
+summary: '[nome] — Projectos de investigação'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ALEXANDRA ISABEL DIAS REIS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. 776/04
 AUTORIZAÇÃON: 319/0J 1 - Do Pedido
-Alexandra Isabel Dias Reis, Professora auxiliar e investigadora responsável pelo
+[nome], Professora auxiliar e investigadora responsável pelo
 Grupo de Investigação de Neurociências Cognitivas da Faculdade de Ciências Humanas e Sociais da Universidade do Algarve, solicitou a esta Comissão autorização para efectuar dois tratamentos de dados no âmbito de dois projectos de investigação, financiados pela Fundação para a Ciência e Tecnologias, subordinados aos seguintes temas: "A influência da educação formal e da escolaridade no sistema cognitivo e nas suas bases cerebrais" e "Métodos de imagem estruturais e funcionais: implementação e aplicação de métodos de imagem de ressonância magnética no estudo da cognição".
 A população alvo é do sexo feminino, com idades compreendidas entre os 50 e 75 anos, e frequentam o ensino recorrente.
 A recolha de dados irá decorrer em duas sessões, com a duração aproximada de 30 minutos cada.
@@ -114,7 +114,7 @@ DE PROTECÇÃO DE DADOS
 Nacional de Protecção de Dados autoriza a realização do tratamento de dados notificados, desde que preenchidas as condições supra referidas, designadamente no que à obtenção do consentimento diz respeito. Deve a requerente no prazo 10 dias enviar à
 CNPD o modelo de declaração de consentimento
 Nos termos do artigo 29° da Lei n.º 67/98, de 26 de Outubro, consigna-se o seguinte:
-1. Responsável pelo tratamento: Alexandra Isabel Dias Reis 2. Finalidade do tratamento: elaboração de dois projectos de investigação.
+1. Responsável pelo tratamento: [nome] 2. Finalidade do tratamento: elaboração de dois projectos de investigação.
 3. Categoria de Dados: os acima indicados.
 4. Comunicação de dados: não há.
 5. Entidade encarregue do processamento: a responsável.

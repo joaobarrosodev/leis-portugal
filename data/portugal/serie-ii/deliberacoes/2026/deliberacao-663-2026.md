@@ -99,7 +99,7 @@ Dados pessoais:
 
 Nome: Vera Lúcia Afonso Póvoas
 
-Data de nascimento: 3 de julho de 1982
+Data de nascimento: [data]
 
 Naturalidade: Portalegre
 

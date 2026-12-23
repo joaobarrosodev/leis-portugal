@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5304-1919-205006
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5304-1919-205006
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/06200/04630463.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:58:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dbc513cb6e1d71b7967bb8a3f46654ff45278ebcf4d301ad0b3e3e7e7c3a1515
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:58:13Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5304
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06200/04630463.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06200/04630463.pdf)
+
+"Demonstrada pelo comando geral da guarda nacional . republicana a necessidade de ser rectificada a parte do respeltanto à 4.º Repartição do comando geral da mesma guarda:
+
+O Govêrno da República Portuguesa decreta, c eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A parte do artigo 7.º do decreto n.º 4:640, de 12 de Julho de 1918, que respeita à 4.º Repartição do comando geral da guarda nacional republicana, passa a ter a seguinte redacção:
+
+«4.º Repartição: Chefe, tenente-coronel ou major do serviço da administração militar; adjuntos, um major e um capitão ou subalterno do dito serviço, e um capitão e dois subalternos de infantaria, estes três do activo, do quadro de reserva ou reformados ; amanuenses, um primeiro sargento, um segundo sargento e dois cabos ou soldados do activo ou reformados».
+
+“Art. 2.º Fica revogada 2 legislação em contrário. “Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução dêste decreto com fôrcça de léi pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm. .
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 24 de Março de 1919. — João po Caxto E CasTRO SILVA ANTUNES — José Relvas — Francisco Manuel Couceiro da Costa — António de Paiva Gomes — António Maria de Freitas Soares — Tito Augusto de Morais — Júlio do Patrocinio Martins — Domingos Leite Pereira — Augusto Dias da Silva — Jorge de Vasconcelos Nunes.
+
+LOCO CODATA

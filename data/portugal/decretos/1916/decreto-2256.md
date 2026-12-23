@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2256-1916-610065
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2256-1916-610065
+  content_url: https://files.diariodarepublica.pt/1s/1916/03/04300/02270227.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:07:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5bc80365ef9427849308d91037a82a3158f2fcedfa2511f1fabe5c271107b97c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:07:51Z'
+  checked_at: '2026-12-23T14:47:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2256
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/04300/02270227.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/04300/02270227.pdf)
+
+Atendendo ao que representou a Comissão Directora dos Hospitais Civis de Lisboa sôbre a necessidade de ser ampliado o contrato de suprimento em conta corrente, que a administração dos mesmos hospitais foi autorizada a efectivar com a Caixa Geral de Depósitos, por decretos de 8 de Novembro de 1892 e 28 de Junho de 1894, por forma que o saldo da dita conta corrente possa ser de 150.000$, em vêz dos 100.000$, para que foi aumentado pelo último daqueles diplomas :
+
+Hei por bem, sob proposta do Ministro do Interior, e de conformidade com a lei de 2 de Setembro de 1915, deferir a mencionada representação, devendo, porêm, ser aumentada a respectiva caução com os correspondentes títulos de dívida pública, pertencentes aos mesmos hospitais, e subsistindo todas as demais condições estabelecidas no contrato inicial.
+
+O Presidente do Ministério, Ministro das Finanças e o Ministro do Interior assim o tenham entendido e façam executar. Paços do Ctovêrno da República, 6 de Março de 1916. — Bernardino Machado — Afonso Costa — Artur R. de Almeida Ribeiro.
+
+RIO DO GOVÉRNO
+
+O preço dos amúnvios é de 806 a linha, nores-Somestro . . o» eido de $01 de sêlo por cada um, devendo vir
+
+DO coca se 8850 acompanhados das respectivas importâncias. As DO acaso. “ 2650 publicações literárias de que se recebam 2 exemág. a mais, 802 plares anunciam-se gratuitamente.

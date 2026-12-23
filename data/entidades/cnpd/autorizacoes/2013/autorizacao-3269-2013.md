@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:53819
 title: Autorização da CNPD n.º 3269/2013
 short_title: null
-summary: MARIA DE LOURDES CASTANHEIRA SILVA DOMINGOS — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DE LOURDES CASTANHEIRA SILVA DOMINGOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 9239/08
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 3269/2013 1 -O Pedido
-Maria de Lourdes Castanheira Silva Domingos veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na Rua Dr. Eduardo Castro, Lote 1, 6110-218 Vila de Rei.
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na [morada].
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 5 câmaras na sala de espera, armazém e zona de atendimento ao público.
 II - Análise
@@ -106,7 +106,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Não se autoriza a recolha de imagens na sala de espera já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àquele local.
 III- Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria de Lourdes Castanheira Silva Domingos (*) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
+1. Responsável pelo tratamento - [nome] (*) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

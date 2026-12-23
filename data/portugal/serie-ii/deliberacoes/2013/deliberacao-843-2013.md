@@ -114,7 +114,7 @@ Identificação
 
 Nome - Isabel Gertrudes da Silva Romão Pechincha.
 
-Data de nascimento - 20 de abril de 1973.
+Data de nascimento - [data].
 
 Habilitações literárias
 

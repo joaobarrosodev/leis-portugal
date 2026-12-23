@@ -126,7 +126,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial quatro prédios rústicos denominados «Monte Novo, Vale Grande e Freixial», sitos na freguesia de Vale de Açor, município de Ponte de Sor, com uma área de 1033,8250 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a João Carlos Baptista Lobato, empresário em nome individual com o número de identificação 810699745 e domicílio na Avenida da Liberdade, 117, Ponte de Sor, a zona de caça turística do Monte Novo (processo n.º 2422 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], empresário em nome individual com o número de identificação 810699745 e domicílio na [morada], a zona de caça turística do Monte Novo (processo n.º 2422 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu, por parte da Direcção-Geral do Turismo, parecer favorável condicionado à apresentação do projecto de arquitectura do pavilhão de caça no prazo de 2 meses contado da data de publicação da presente portaria, à aprovação do referido projecto e à conclusão da sua obra no prazo de 12 meses a contar da data de notificação da aprovação do projecto, bem como à verificação da conformidade da obra com o projecto aprovado e ainda à legalização do alojamento proposto, caso seja afecto à exploração turística.
 

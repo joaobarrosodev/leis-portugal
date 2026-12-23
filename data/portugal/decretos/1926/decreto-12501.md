@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12501-1926-161743
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12501-1926-161743
+  content_url: https://files.diariodarepublica.pt/1s/1926/10/23100/16231624.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:59:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bb35047807467de940ed209518466d5cfde49813850c123ef09e5f7be184fdda
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:59:45Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12501
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/23100/16231624.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/23100/16231624.pdf)
+
+Considerando a conveniência de auxiliar as câmaras municipais na aquisição de material moderno de incêndios, de condução de feridos e doentes e de limpeza é regas, isentando-o de direitos de entrada quando não. possa ser fabricado em boas condições pela indústria nacional ;
+
+Considerando que com respeito a material de incêndios e de condução de feridos e doentes também é justo que, na mesma ordem de ideas, de igual forma se proceda quanto às associações de bombeiros voluntários legalmente constituídas: à
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º É isento de direitos o material do incêndios, de condução de feridos e doentes e de limpeza é regas importado pelas câmaras municipais do continente da República e ilhas adjacentes para os respectivos serviços, e que não possa ser fabricado em boas condições pela indústria nacional.
+
+Art. 2.º É isento de direitos de importação e do imposto suplementar de 1 por cento, criado pela lei n.º 1:368, o material de incêndios e de condução de feridos e doentes importado pelas associações de bombeiros voluntários legalmente constituídas, e que não possa ser fabricado em boas condições pela indústria nacional.
+
+Art. 3.º À condição a que se referem as partes finais dos artigos antecedentes será certificada à Direcção Geral das Alfândegas pela Direcção Geral das Indústrias.
+
+Art. 4.º Se o material entregue nos termos dêste decreto tiver destino diverso do que nêle se consigna, será tal facto considerado como descaminho de direitos, nos termos da legislação em vigor.
+
+Art. 5.º No caso de dissolução das associações de bombeiros voluntários que tenham recebido material isento de direitos nos termos dêste decreto, a entidade que adquirir êste material por venda ou cedência ficará responsável pelos respectivos direitos e mais imposições, salvo se também gozar do benefício de isenção por disposição legal.
+
+Art. 6.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com força “1624 qm pemmemm mem ç de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, om 12 de Outubro de 1926. — Antónia Oscar de Fragoso Carmona — Manuel Rodrigues Junior — João José Sinel de Condes — Jaime Afreino — Antônio Maria de Bettencourt Rodrigues — Abilio Augusto Valdês de Passos e Sousa — João Belo — Artur Ricardo Jorge —Felisberto Alves Pedrosa, comme Pmememeço

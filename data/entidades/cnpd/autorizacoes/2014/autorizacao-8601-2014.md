@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:68930
 title: Autorização da CNPD n.º 8601/2014
 short_title: null
-summary: Susana Filipa Saraiva Leal Abrantes Pereira — Estudo sobre "Complicações Neurológicas no cancro da Mama - 3º ano
-  de seguimento".
+summary: '[nome] — Estudo sobre "Complicações Neurológicas no cancro da Mama - 3º ano de seguimento".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Susana Filipa Saraiva Leal Abrantes Pereira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 860| /2014
 I. Pedido
-Susana Filipa Saraiva Leal Abrantes Pereira notificou à Comissão Nacional de
+[nome] notificou à Comissão Nacional de
 Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre Complicações Neurológicas no Cancro da Mama - 3.° ano de seguimento.
 Este estudo diz respeito à continuação do estudo notificado que deu origem ao
 Processo n.° 11417/2012, no âmbito do qual foi concedida a Autorização n.° 9462, de 4 de dezembro e tem como objetivo caracterizar a ocorrência e fatores associados a complicações neurológicas, em particular a dor neuropática, até três anos após o diagnóstico de cancro da mama, assim como a relação entre a ocorrência dessas complicações e diferentes aspetos relacionados com a qualidade de vida das doentes, no mesmo período.
@@ -119,7 +118,7 @@ A informação tratada é recolhida de forma lícita (art.° 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra-apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º° 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Susana Filipa Saraiva Leal Abrantes Pereira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo sobre Complicações Neurológicas no Cancro da Mama - 3.° ano de seguimento";
 Categoria de Dados pessoais tratados: código do doente; data de nascimento; estado civil; situação profissional; hábitos alimentares, alcoólicos e tabágicos; história clínica;
 exame neurológico, questionários de qualidade de vida, qualidade do sono, ansiedade e depressão.
@@ -140,7 +139,7 @@ Prazo de conservação: o código do titular deve ser destruído um mês após o
 Dos termos e condições fixados na Deliberação n.º 227/ 2007 e na presente
 Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 25 de setembro de 2014 ele
-Filipa Calvão (Presidente)
+[nome] Calvão (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt www.cnpd.pt 4 21 393 00 39

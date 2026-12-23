@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19192-1931-425719
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19192-1931-425719
+  content_url: https://files.diariodarepublica.pt/1s/1931/01/00200/00080008.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:24:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 386ca1234ce78b10d33902777d400685b49791fb94406c492c34c10429f86fc2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:24:10Z'
+  checked_at: '2026-12-23T14:48:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19192
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/01/00200/00080008.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/01/00200/00080008.pdf)
+
+Considerando que se torna necessário reforçar com a quantia de 20.000$ a verba destinada no orçamento do Ministério das Finanças de 1930-1951 ao pagamento de despesas de higiene, saúde e confórto; .
+
+Considerando que igual importância pode ser anulada nas verbas descritas no mesmo capítulo do aludido orça- mento;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: : .
+
+Artigo 1.º E reforçada com a quantia de 20.000$ a verba de 5.000$, inscrita no capítulo 8.º «Secretaria Geral», artigo 85.º «Despêsas de higiene, saúde e confórto», n.º 2) «Luz, aquecimento, água, lavagem, limpeza e outras despesas», do orçamento do Ministério das Finanças decretado para o ano económico de 1930-1931.
+
+Art. 2.º É anulada a importância de 20.000$, sendo 9.300$, 3.000$, 3.500$ e 4.200$, respectivamente, nas verbas de 176.077$20, 10.000$, 25.000$ e 51.711$60, descritas no mesmo capítulo, artigo 78.º «Remunerações certas ao pessoal em exercício», n.º 1) «Pessoal dos quadros aprovados por lei», 81.º «Outras despesas com o pessoal», n.º 1) «Para fardamento do pessoal menor», 83.º «Despesas de conservação e aproveitamento de material», n.º 1) «De móveis», alínea «) «Pequenas reparações e melhoramentos nos edifícios», 89.º «Remunerações certas ao pessoal em exercício», n.º 1) «Pessoal dos quadros aprovados por lei».
+
+Art, 8.º ste decreto entra imediatamente em vigor é revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 3 de Janoiro de 1931. — Antóxio Óscar DE Fragoso CarMoNA — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — Luis Maria -Lopes da Fonseca — António de Oliveira Salazar — João Namorado de Aguiar — Luis António de Magalhães Correia — Fernando Augusto Branco — João Antunes Guimardes— Eduardo Augusto Marques — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.

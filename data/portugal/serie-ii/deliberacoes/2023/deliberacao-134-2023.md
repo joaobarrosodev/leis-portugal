@@ -111,7 +111,7 @@ Dados pessoais:
 
 Nome: Sara Ismail Alidina
 
-Data de nascimento: 30 de outubro de 1988
+Data de nascimento: [data]
 
 Naturalidade: Lisboa
 

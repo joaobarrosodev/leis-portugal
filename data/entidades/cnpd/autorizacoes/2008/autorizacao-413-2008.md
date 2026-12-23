@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:1473
 title: Autorização da CNPD n.º 413/2008
 short_title: null
-summary: HUMBERTO NEVES DE SOUSA — Videovigilância - Lojas
+summary: '[nome] — Videovigilância - Lojas'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HUMBERTO NEVES DE SOUSA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,8 @@ DE PROTECÇAO DE DADOS
 Processo n.° 3642/07
 AUTORIZAÇÃO N.º 4|3 /2008
 I - Pedido
-Humberto Neves de Sousa, armeiro, veio notificar junto da Comissão Nacional de
-Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas no Sitio da Foz, caixa postal 102 - A, 8800 Tavira.
+[nome], armeiro, veio notificar junto da Comissão Nacional de
+Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas suas instalações, sitas no [morada]
 2. Segundo informações fornecidas pela requerente, o sistema é composto por duas câmaras fixas, que procede à captação e gravação de imagem.
 II - Análise
 O requerente pretende instalar uma câmara fixa nas suas instalações, com a finalidade de obtenção de alvará para o exercício da actividade de armeiro.
@@ -113,7 +113,7 @@ DE PROTECÇÃO DE DADOS
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 48., n.º 6 e 117°, n.º 2, alínea a), da Lei n.º 5/2006, de 23 de Fevereiro e artigo 12.°, n.º 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 8.°, n.º 2, e 28.°, n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Humberto Neves de Sousa
+A. Responsável pelo tratamento - [nome]
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.º 67/98.

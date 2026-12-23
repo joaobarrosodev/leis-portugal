@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15721-1956-306016
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15721-1956-306016
+  content_url: https://files.diariodarepublica.pt/1s/1956/02/02900/02110211.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b86b07d0f6b34fa6540abb64e573592da52ae8f04ad2a582342eb2bd2f010a9f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:22Z'
+  checked_at: '2026-12-23T14:49:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15721
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/02/02900/02110211.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/02/02900/02110211.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, o seguinte:
+
+1.º Nos termos do § 1.º do artigo 9.º do Decreto n.º 35770, de 29 de Julho de 1946, reforçar com 23.840$ a verba do capítulo 10.º, artigo 241.º, n.º 4), alínea 6), 1.º «Encargos gerais — Deslocações do pessoal — Passagens de ou para o exterior — Por quaisquer outros motivos — À pagar na metrópoie», da tabela de despesa ordinária do orçamento geral de 1955 da província de Timor, usando para contrapartida as seguintes disponibilidades da mesma tabela de despesa:
+
+CAPÍTULO 10.º
+
+Encargos gerais
+
+Artigo 242.º «Diversas despesas»:
+
+N.º 9) «Despesas de carácter reservado» . .. 7.590$00 N.º 16) «Aquisição de viaturas com motores» 16.250$00
+
+23.840$00 2.º Nos termos do artigo 17.º do Decreto n.º 35 770, de 29 de Julho de 1946, abrir em Moçambique um crédito especial de 603.600$, com contrapartida no saldo das contas de exercícios findos, para pagamento dos vencimentos ao pessoal da Direcção-Geral da Aeronáutica Civil que presta serviço eventual naquela provincia.
+
+Ministério do Ultramar, 7 de Fevereiro de 1956. — Pelo Ministro do Ultramar, Carlos Krus Abecasis, Subsecretário de Estado do Ultramar.
+
+Para ser publicada no Boletim Oficial de Moçambique e Timor. — Carlos Abecasis.

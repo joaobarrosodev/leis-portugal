@@ -32,7 +32,10 @@ legal_status_basis:
   - status: repealed
     provenance: 'norma revogatória: pt:dre:394708:por#art-9'
     detail: Este decreto revoga o [Decreto n.º 40896], de 11 de Dezembro de 1956.
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -51,13 +54,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40896-1956-299657
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40896-1956-299657
+  content_url: https://files.diariodarepublica.pt/1s/1956/12/26800/18901891.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:09:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1c3f0d1b9af6f29616e8423306ef176d9ab02a32c0f05e305c77ca71f7136b17
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +79,72 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:09:02Z'
+  checked_at: '2026-12-23T14:49:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40896
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/26800/18901891.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/12/26800/18901891.pdf)
+
+Tornando-se necessário definir as áreas que constituem o centro militar Amadora-Queluz e as respectivas zonas de segurança, situadas nos concelhos de Sintra e Oeiras, sobre as quais deve incidir o regime de servidão militar;
+
+Tendo em vista o disposto na Lei n.º 2078, de 11 de Julho de 1955;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º O centro militar Amadora-Queluz e a - zona com ele confinante estão sujeitas a servidão militar, nos termos do artigo 1.º da Lei n.º 2078, de 11 de Julho de 1955.
+
+§ 1.º Considera-se centro militar Amadora-Queluz a zona de terreno limitada por:
+
+a) A sul, pela estrada nacional n.º 117 desde o cruzamento de estradas ao quilómetro 3,300 até à bifurcação ao quilómetro 5,100 e sua derivação até ao largo fronteiro ao Palácio Nacional de Queluz;
+
+b) A noroeste, pela Rua de Heliodoro Salgado e novo arruamento projectado correndo na direcção sudoeste-noroeste, até encontrar a estrada velha da Amadora;
+
+c) A norte, pela estrada velha da Amadora até à transversal que liga à estrada nacional n.º 117 ao quilómerto 3,800, estrada cujo traçado, sendo oportunamente rectificado, continuará a definir o limite deste centro militar; | d) A nascente, pela transversal que liga a estrada velha da Amadora ao quilómetro 3,800 da estrada nacional n.º 117.
+
+- Estas estradas contornam exteriormente o centro militar e não ficam nele englobadas.
+
+e aeee aeee re eme eim es
+
+§ 2.º Considera-se «zona confinante com o centro militar Amadora-Queluz» a faixa de terreno, com a largura de 300 m, determinada em toda a extensão do perímetro da área definida no § 1.º deste artigo.
+
+Art. 2.º Na área delimitada no § 1.º do artigo 1.º e nos termos do artigo 13.º da Lei n.º 2078 é proibida a execução de trabalhos e actividades seguintes:
+
+a) Construções de qualquer natureza, mesmo que sejam enterradas ou subterrâneas, que pela sua forma ou delineamento arquitectónico venham a permitir comandamentos que prejudiquem a segurança das instalações militares;
+
+b) Alterações do relevo e configuração do solo, executadas por meio de escavações ou aterros que venham a afectar a segurança das instalações militares ou impedir às forças armadas a: execução de missões que lhes competem no exercício da sua actividade normal; c) Trabalhos de levantamento fotográfico ou topográfico;
+
+d) Outros trabalhos ou actividades que possam prejudicar a segurança do centro militar da Amadora-Queluz: ou a execução da missão que lhe compete;
+
+e) Depósitos permanentes ou temporários de materiais explosivos ou inflamáveis;
+
+f) Instalações de cabos de transporte de energia eléctrica, aérea ou subterrânea.
+
+Art. 3.º Na área delimitada no § 2.º do artigo 1.º deverá observar-se a servidão estabelecida no artigo anterior, com excepção do indicado nas alíneas c) e f), ficando dependente da concordância prévia da autoridade militar a elaboração dos planos de urbanização que afectem a referida área, bem como a sua ulterior execução.
+
+Art. 4.º As zonas indicadas nos $$ 1.º e 2.º do artigo 1.º serão demarcadas na carta militar de Portugal na escala de 1:25 000, organizando-se três colecções, com a classificação de «Secreto», que terão os seguintes destinos:
+
+a) Uma colecção destinada ao Estado-Maior do
+
+Exército; :
+
+b) Uma colecção destinada à Direcção da Arma de Engenharia;
+
+ec) Uma colecção destinada à Administração-Geral do Exército.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 11 de Dezembro de 1956. — Francisco Higino (CraveIRO Lopes — Antó- mo de Oliveira Salazar — Fernando dos Santos Costa —
+
+Joaguim Trigo de Negreiros — João de Matos Antunes Varela — António Manuel Pinto Barbosa — Eduardo de Arantes e Oliveira.

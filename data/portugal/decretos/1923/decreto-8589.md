@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8589-1923-327107
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8589-1923-327107
+  content_url: https://files.diariodarepublica.pt/1s/1923/01/01500/00990100.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:31:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c095d3f94e71bcce86334054bf6a28b69da160321acb783bc42062e384a2a96d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:31:20Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8589
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/01500/00990100.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/01500/00990100.pdf)
+
+Considerando que os orçamentos do Ministério da Guerra não podem actualmente consignar aos corpos do exército as dotações para as suas diversas despesas em satisfaçam completamente todos os encargos para os quais bastavam as verbas orçamentais anteriores ao período da guerra;
+
+Considerando que não só o fundo para diversas despesas, mas ainda o da iluminação, e outros, podem apresentar um deficit justificado por motivos extraordinários e imprevistos, sem que dentro das disposições regulamentares haja forma de o cumprir ;
+
+Considerando que na maioria dos quartéis há recursos especiais, privativos das unidades, cujo aproveitamento convém efectivar e regulamentar, dando Ingar à mais larga iniciativa dos comandantes e conselhos administrativos;
+
+Considerando que da valorização de todas as receitas particulares que nos corpos possam ser recolhidas e eonvenientemente empregadas resultará um benefício para as unidades e para a economia pública;
+
+Considerando que dalgumas receitas regimentais resulta um insignificante proveito na sua actual aplicação legal e que mais vantajoso e justo destino lhes pode ser dado pelas próprias unidades que as produzem :
+
+Hei por bem, sob proposta do Ministro da Guerra, decretar o seguinte:
+
+Artigo 1.º São criados nas unidades e estabelecimentos militares os «Fundos privativos», destinados a recolher todas as receitas particulares que não tenham na legislação em vigor destino determinado, e a ocorrer a todas as despesas imprevistas, ou que sendo-o não tenham já cabimento nas verbas do orçamento.
+
+Art. 2.º Constituem receita dos «Fundos privativos»: a) O produto da venda de estrumes produzido pelos . animais que não sejam solipedes pertencentes ao efectivo da unidade ou a ela adidos;
+
+b) As lavaduras, desperdícios do rancho geral e da mess dos sargentos quando nela comam aprendizes de música e outras praças alimentadas pelo Estado, e o lixo do quartel;
+
+c) Venda de quaisquer animais criados nas dependências dos quartéis ou terrenos administrados pelos conselhos administrativos, cortes de lenha e quaisquer prodatos agrícolas que não sejam rendimento previsto pela Direcção Geral das Fortificações e Obras Militares;
+
+d) Qualquer outra receita até hoje não regulamentada e de cuja produção não provenha prejuízo para a Fazenda Nacional.
+
+Art. 3.º Os fundos privativos são destinados a cobrir todas as despesas eventuais, imprevistas ou que já não tenham cabimento nas dotações orçamentais, e que os conselhos administrativos jnlguem absolutamente necesrárias à economia e melhoramento regimental.
+
+Art. 4.º A receita e despesa do fundo privativo não fazem parte da escrituração geral do conselho administrativo, devendo, potém, serr rigorosamente relacionadas em um livro de conta corrente, que será anresentado em actos de inspecção ou fiscalização.
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

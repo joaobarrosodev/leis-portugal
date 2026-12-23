@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:107153
 title: Autorização da CNPD n.º 7250/2017
 short_title: null
-summary: Clínica Medico Dentaria Dr. Francisco Fernandes do Vale — Gestão de Processos Clínicos, prescrição Electrónica de
-  medicamentos e / ou exames e Gestão administrativa de utentes…
+summary: Clínica Medico Dentaria Dr. [nome] — Gestão de Processos Clínicos, prescrição Electrónica de medicamentos e / ou
+  exames e Gestão administrativa de utentes…
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Clínica Medico Dentaria Dr. Francisco Fernandes do Vale'
+- 'Entidade: Clínica Medico Dentaria Dr. [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Processo n.º 6644/2017 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 7250/2017
-Clínica Medico dentária Dr. Francisco Fernandes do Vale com o NIPC 503665819, notificou à
+Clínica Medico dentária Dr. [nome] com o NIPC 503665819, notificou à
 Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade gestão de processos clínicos e prescrição eletrónica de medicamentos.
 Os dados pessoais objeto de registo são os seguintes: Dados de identificação e dados de saúde do utente.
 Os dados são recolhidos de forma direta e presencialmente.
@@ -138,7 +138,7 @@ artigo 7.° n.º 4 da LPDP).
 Independentemente das medidas de segurança adotadas pela entidade responsável pelo tratamento é a esta que cabe assegurar o resultado de efetiva segurança da informação e dos dados tratados.
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.° 4 e 30.° da Lei n.° 67/98, de 26 de outubro, alterada pela Lei n.° 103/2015, de 24 de agosto, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Clínica Medico dentária Dr. Francisco Fernandes do Vale
+Responsável: [nome]
 Finalidade: gestão de processos clínicos e prescrição eletrónica de medicamentos;
 Categorias de dados pessoais tratados: dados enunciados no artigo 9.°, n.º 1 da Portaria e dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobre os medicamentos prescritos, número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita renovável/ não renovável, notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico).
 

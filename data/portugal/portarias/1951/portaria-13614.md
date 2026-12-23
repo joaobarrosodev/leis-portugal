@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13614-1951-582841
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13614-1951-582841
+  content_url: https://files.diariodarepublica.pt/1s/1951/07/15100/06110612.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:52:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0c1667293aac34c74961a0cfdc6c02abbaebf37e98fcdaf5c1816718f20d7e9a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,74 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:52:34Z'
+  checked_at: '2026-12-23T14:49:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13614
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/07/15100/06110612.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/07/15100/06110612.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Exército, aprovar e pôr em execução o Regulamento do Curso de Instrutores e Monitores de Condução Auto, que a seguir se publica.
+
+Ministério do Exército, 20 de Julho de 1951. — O Ministro do Exército, Adolfo do Amaral Abranches “Pinto.
+
+Regulamento do Curso de Instrutores e Monitores de Condução Auto
+
+I) Fim
+
+O curso de instrutores e monitores de condução auto tem por fim preparar os oficiais e os sargentos indispensáveis para ministrar nas diferentes unidades a instrução de condução auto e moto com a maior eficiência e uniformidade.
+
+II) Frequência
+
+A) Só devem ser nomeados para a frequência do curso oficiais e sargentos ou furriéis que satisfaçim às condições a seguir indicadas :
+
+1.º Serem do Q. P. e possuírem as cartas de conducão de viaturas automóveis ligeiras, pesadas e de moto simples;
+
+2.º Terem prática de condução destas viaturas, no sentido de se poder iniciar com a maior brevidade a instrução de condução em viaturas especializadas.
+
+No caso de os oficiais, sargentos ou furrióis não terem prática de condução eficiente, deve essa prática ser-lhes ministrada nas suas unidades nas duas semanas anteriores à sua deslocação para o G. O. T. A.:
+
+B) A nomeação dos instruendos (capitães, subalternos, sargentos o furriéis) deve ser feita com a necessária “antecedência, devendo recair sobre aqueles que dêem garantias de uma maior permanência como instrutores e monitores de condução auto. O seu número não deverá exceder, em cada ano, vinte oficiais e vinte sargentos. Deverá providenciar-se no sentido de serem satisfeitas as necessidades de instrução das unidades mínimo de quatro instrutores e oito monitores por cada - I. A.), com a seguinte ordem de preferência :
+
+1.º Unidades que possuam laboratórios psicotécnicos; 2.º Outras unidades que ministrem a instrução de condução auto e moto;
+
+3.º Restantes unidades.
+
+HI) Funcionamento
+
+1.º O curso de instrutores e monitores de condução anto terá lugar todos os anos no €. 1. A. do G. G.T. A.;
+
+2.º A duração do curso será de oito semanas;
+
+3.º A data de início do curso será fixada anualmente é constará dos planos de instrução das várias armas e serviços interessados ;
+
+4.º A instrução será dirigida por um oficial superior do G. CG. T. A. e ministrada por oficiais da mesma unidade ;
+
+5.º Quando houver necessidade de requisitar oficiais para colaborarem na instrução prática do curso, estes devem estar habilitados com o curso de instrutores de conduçio auto; '
+
+6.º A apresentação no G. C. T. A. dos oficiais requisitados terá lugar três dias antes do início docurso.
+
+IV) Organização do curso e classificação
+
+1.º As matérias professadas no curso distribuem-se pelos seguintes grupos:
+
+Grupo I.— Instrução elementar do condutor de viaturas automóveis.
+
+Grupo II. — Instrução complementar do condutor de viaturas automóveis.
+
+Grupo III. — Mecânica e electricidade.
+
+Grupo IV.— Conservação do material automóvel. 2.º Findo o curso os instruendos serão classificados em aptos e inaptos após uma prova final obrigatória.
+
+Ministério do Exército, 20 de Julho de 1951. — O Ministro do Exército, Adolfo do Amaral Abranches Pinto.

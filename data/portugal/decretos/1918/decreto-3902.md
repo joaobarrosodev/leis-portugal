@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3902-1918-403372
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3902-1918-403372
+  content_url: https://files.diariodarepublica.pt/1s/1918/03/04600/01710172.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:00:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2cadc5a0fc6882141ef98e774b95a4fe9421d48d27a26f91f8bb0db77ea2905c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:00:28Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3902
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04600/01710172.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04600/01710172.pdf)
+
+Verificando-se que os fins a que obedeceu a publicagão do decreto n.º 3:511, de 5 de Novembro de 1917, não podem ser atingidos sem que, pelo constanto e sempre crescento agravamento das necessidades consegien-. tes da guerra, se faça uma melhor distribuição dos ser-“viços que, à data presente, incumbom aos Ministérios do Comércio e do Trabalho:
+
+Em nome da Nação, o Govêrno da República decreta, e eu promulgo, para valer como lei, 0 seguinte:
+
+Artigo 1.º São criados os Ministérios da Agrieultura e das Subsistências e Transportes. Este último será extinto logo que as circunstâncias derivadas do actual estado de guerra o permitam, devendo os serviços que por êsto decreto lhe incumbem ser repartidos pelos Ministérios do Comércio, Trabalho e Agricultura, consoante a forma que então se designar.
+
+& único. Dos Ministérios do Comércio e do Trabalho transitam, desde já, com os correspondentes quadros de pessoal, corporações e dotações orçamentais, para fazerem parte dos Ministórios roferidos no presonte artigo, os seguintes serviços:
+
+1) Para o Ministério da Agricultura: a Direcção Geral da Agricultura e a Junta do Crédito Agrícola;
+
+2) Para o Ministério das Subsistências e Transportes: a Direcção dos Serviços da Subsistência Pública, os Caminhos de Ferro do Estado, a Repartição dos Caminhos de Ferro, a Direcção Fiscal da Exploração de Caminhos de Ferro, o Conselho de Tarifas .e os Serviços de Transportes Marítimos.
+
+Art. 2.º Pelos Ministérios criados pelo presente decreto serão, em diplomas especiais, regulamentados os respectivos sorviços.
+
+& 1.º Nesta regulamentação, e no respeitante a pessôal, se atenderá ao melhor aproveitamento e distribuição do pessoal dos quadros dos Ministérios do Comércio e Trabalho por estes Ministérios o pelos da Agricultura e Subsistências e Transportes e, sempre que haja necessidade de novas funções, e estas não sejam de carácter permanente, o seu provimento deverá ser feito por funcionários em comissão ou destacados de quaisquer Ministórios donde possam ser dispensados, ou ainda por indivíduos contratados ou assalariados.
+
+8 2.º Aos funcionários em comissão ou destacados a que se refere o parágrafo anterior será contado, para efoitos de aposentação, o tempo de serviço prestado nos novos Ministérios.
+
+Art. 3.º Os serviços de contabilidade pública respeitantes aos Ministérios criados por êsto decroto ficam a cargo da 8.º e 11.º Repartição da Direcção Geral da Contabilidade Pública e por elas serão repartidos de harmonia com as indicações da mesma Direcção.
+
+Art. 4.º Transita do Ministério do Trabalho para o do Comércio, com o correspondente pessoal e dotação orçamental, a Comissão do Serviço Geológico, que fica encorporado na Direcção Geral das Obras Públicas e Minas.
+
+Art. 5.º É extinto o lugar de sub-secretário do Ministério do Trabalho.
+
+Art. 6.º E desde já autorizada a abertura dos necessários créditos especiais para todas as despesas que se julguem precisas para a completa execução do disposto no presente decreto. .
+
+Art. 7.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele soe contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 9 de Março de 1918. — Sidónio Pais — Henrique Forbes de Bessa — Martinho Nobre de Melo — Francisco Xavier Esteves — Alfredo de Magalhães — Manuel José Pinto Osório — João Tamagnini de Sousa Barbosa — José Feliciano da Costa Júnior. —— Do

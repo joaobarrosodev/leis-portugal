@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15381-1928-645882
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15381-1928-645882
+  content_url: https://files.diariodarepublica.pt/1s/1928/04/08700/09760976.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:37:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fcc0a30149c2f7bcec34572ab4cea61685786f62caa0eca83ade0d3501f470fe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:37:46Z'
+  checked_at: '2026-12-23T14:48:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15381
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/04/08700/09760976.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/04/08700/09760976.pdf)
+
+Não tendo ainda sido possível estudar dentro do prazo fixado pelo artigo 1.º do decreto n.º 14:408, de 11 de Outabro de 1927, todas as reclamações apresentadas sôbre as pautas aduaneiras ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, 6 se guinte:
+
+Artigo 1.º É prorrogado por mais seis meses 0 prazo a que se refere o artigo 1.º do decreto n.º 14:408, de 11 de Ontubro de 1927, para que o Conselho do Serviço Técnico Aduaneiro, constituído em comissão revisora de pautas, dê parecer sôbre as reclamações às pautas aduaneiras que lhe têm sido presentes, continuando a aplicar-se ao corrente ano económico o disposto no artigo 2.º do decreto n.º 12:726, de 26 de Novembro de «1926, em referência ao capítulo 36.º, artigo 114.º, do orcamento do ano económico de 1927-1928, salvo o disposto no artigo 5.º do decreto n.º 15:288, de 30 de Março último.
+
+“Axt. 2.º.Fica revogada a legislação em contrário. Detormina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei portencer o cumpram e façam wumprir 6 guardar tam inteiramente como nêlo se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar é correr. Dado nos Paços do Govórno da República, em 14 de Abril de 1928, - ANTÓNIO ÓSCAR DE Fragoso CARMONA — José Vicente de Freitas — Jodo José Sinel de Cordes — Abilio Augusto Valdêes de Passos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodrigues — Alfredo Augusto de Oliveira Machado e Costa— Artur Ivens Ferraz— José Alfredo Mendes de Magalhies — Felisberto Alves Pedrosa.

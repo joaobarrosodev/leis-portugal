@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13647-1951-584268
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13647-1951-584268
+  content_url: https://files.diariodarepublica.pt/1s/1951/08/17200/07640764.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:54:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4f28307ee75b5c48505928c48b61d48f4f7bc99286bc9536e1d968cebf777074
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:54:28Z'
+  checked_at: '2026-12-23T14:49:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13647
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/08/17200/07640764.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/08/17200/07640764.pdf)
+
+Sendo de atender o exposto pela secção de desportos náuticos da Brigada Naval da Legião Portuguesa : manda o Governo da República Portuguesa, pelo Ministro da Marinha, que o artigo 49.º do regulamento aprovado pela Portaria n.º 12:815, de 12 de Maio de 1949, passe a ter a seguinte redacção:
+
+Constituem infracção quaisquer falsas informações ou indicações prestadas nos documentos para o registo ou suas modificações posteriores, a recusa de apresentação do título de registo às autoridades competentes e a não obediência aos demais deveres fixados no Decreto-Lei n.º 37:218 e neste regulamento. Às infracções correspondem, conforme a gravidade do caso, as seguintes penas, aplicáveis aos proprietários das embarcações de recreio e aos desportistas encartados, quando responsáveis:
+
+1.º Admoestação;
+
+2.º Repreensão averbada no titulo de registo; 3.º Suspensão da actividade da embarcação ató um ano;
+
+4.º Multa de 108 a 5008;
+
+5. Cancelamento, com anulação do registo. § 1.º É privativa da secção de despor! tos náuticos da Brigada Naval a competência para aplicação das penas, devendo ser prêviamente notificado o arguido da acusação que lhe é formulada e do direito que tem de apresentar a sua defesa, no prazo de oito dias.
+
+8 2.º Da aplicação destas penás haverá recurso para o comando. da Brigada Naval.
+
+§ 3.º Da aplicação da pena 5.º resulta como consequência passar a respectiva embarcação ao registo das capitanias, perdendo as prerrogativas -de embarcação de recreio; novo registo como embarcação de recreio só pode ser obtido uma vez provada a mudança de proprietário.
+
+8 4.º As penas a aplicar aos inscritos marítimos que tripulam embarcações de recreio são da exclusiva competência da autoridade maritima, devendo a secção de desportos náuticos da Brigada Naval participar as ocorrências que lhes digam respeito. Ministério da Marinha, 16 de Agosto de 1951. — O Ministro da Murinha, Américo Deus Rodrigues Thomaz.

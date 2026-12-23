@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35916-1946-149865
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35916-1946-149865
+  content_url: https://files.diariodarepublica.pt/1s/1946/10/24300/09890989.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:44:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 784a7a09a12a4b9cffd317f6ab289e4d303b580f49eb7891b906281b5e8a3e89
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:44:11Z'
+  checked_at: '2026-12-23T14:48:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35916
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/10/24300/09890989.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/10/24300/09890989.pdf)
+
+Tendo cessado as razões determinantes da constituição de um conselho administrativo privativo nos serviços de remonta, a cargo da 4.º Repartição da 2.º Direcção Geral do Ministério da Guerra;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e ou promulgo o seguinte:
+
+Artigo 1.º É extinto o conselho administrativo da 4.º Repartição da 2.º Direcção Geral do Ministério da Gruerra, transitando os serviços que, nos termos das disposições legais em vigor, lhe competem para o conselho administrativo das 1.º e 2.º Direcções Gerais do mesmo Ministério.
+
+Art. 2.º O conselho administrativo das 1.º e 2.º Direcções Gerais do Ministério da Guerra passa a ter a seguinte composição :
+
+Presidente, coronel ou tenente-coronel de qualquer arma ou serviço, na situação de reserva;
+
+Chefe de contabilidade, major ou capitão do S. A. M.; Adjunto, capitão ou subalterno do S. A. M.;
+
+Tesoureiro, capitão ou tenente do Q. S. A. E. ou de qualquer arma, serviço ou quadro, na situação de reserva,
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 26 de Outubro de 1946. — Axróxio OÓscCAR DE Fragoso CARMONA — António de Oliveira Salazar — Fernando dos Santos Costa.

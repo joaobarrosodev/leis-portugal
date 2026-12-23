@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1492-1915-286297
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1492-1915-286297
+  content_url: https://files.diariodarepublica.pt/1s/1915/04/07000/03590359.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:47:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ac2507a1d166e55311294ebb25c5a0408d76da5689841cac5284079a7d3bbd62
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:47:25Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1492
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/04/07000/03590359.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/04/07000/03590359.pdf)
+
+Não, subsistindo as circunstâncias que determinaram a publicação do decreto n.º.963, de 22 de Outubro de 1914, em que se estabeleceram: disposições especiais sôbre o julgamento dos, crimes a que se referem as leis de 30 de
+
+Abril e de 8 de Julho de 1912;
+
+Podendo os tribunais militares, territóriais, sem prejuízo algum para a regularidade dos serviços que lhes intumbem, julgar - os processos pendentes relativos aos referidos crimes ;-
+
+O a ANA, a Na e a Na NA Pa SAD A ' mal uma economia, sem. diminuição das garantias do Estado nem dos cidadãos ; '
+
+Tendo ouvido o Conselho de Ministros e usando da faculdade que me é conferida pela lei n.º 275, de 8 de Agosto de 1914 e pelo n.º 5.º do artigo 42.º da Constituição Política da República Portuguesa : :,
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º É revogado o decreto do 22 de Outubro de 1914, sendo os crimes a que êle respeita julgados pelos tribunais militares territoriais de Lisboa, Porto e Visen.
+
+Art. 2.º Os procossos pendentes no tribunal militar, criado pelo citado decreto, transitarão imediatamente para estes tribunais. '
+
+O Presidente do Ministério c os Ministrós de todas às Repartições assim o tenham entendido e façam executar, Dado' nos Paços do: “Governo da República, em 3, e publicado em 10 de Abril de 1915. — Manuel de Arriaga — Joaquim Pereira Pimenta de Castro — Pedro Gomes Teigeira!— (Guilherme Alves Moreira — José Jerónimo Rodriques Monteiro — José Joaquim Xavier de Brito — Teófilo “José da Trindade — José Nunes da Ponte — José Maria “Teixeira Guimardes — Manuel Goulart de Medeiros. -.

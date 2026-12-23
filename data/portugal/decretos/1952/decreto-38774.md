@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38774-1952-566218
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38774-1952-566218
+  content_url: https://files.diariodarepublica.pt/1s/1952/06/12300/06240625.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:06:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5c2e5162b4ba492c1a5ee9e3997c493a67f862b4cf9d52700674bbe91af1774d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -94,18 +97,110 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:06:19Z'
+  checked_at: '2026-12-23T14:47:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38774
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/06/12300/06240625.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/06/12300/06240625.pdf)
+
+Considerando que se torna indispensável criar algumas rubricas e modificar outras em determinados orcçamentos ultramarinos para se conseguir uma maior facilidade de contabilização de receitas e de despesas e a uniformidade sempre aconselhável em matéria orçamental;
+
+Atendendo a que é de toda a conveniência tomar certas medidas de carácter legislativo, propostas pelos governos ultramarinos, no sentido de lhes fornecer os meios para uma administração mais perfeita, quer aumentando na medida do possível os quadros do pessoal, quer concedendo créditos para legalização de despesas que, mercê da impossibilidade imposta pela falta de transportes, não foram contabilizadas dentro dos prazos legais;
+
+Considerando, ainda, que os dois institutos existentes no Estado da Índia, um de análises químicas, bromatológicas e toxicológicas, integrado na Escola Médico-Cirúrgica de Croa, e outro de análises bacteriológicas, dependente dos serviços de saúde, não satisfazem às necessidades presentes, nem o seu funcionamento e nível técnico são de molde à merecer confiança segura, dada a ausência de um médico especializado, pelo que convém fundi-lo num só laboratório de análises;
+
+Usando da faculdade conferida pelo artigo 150.º, n.º 3.º, da Constituição, o Presidente do Conselho, nos termos da 2.º parte do artigo 107.º da mesma Constituição, decreta e eu promulgo o seguinte:
+
+Artigo 1.º À rubrica «Comunicações — Aquisição de material marítimo e de dragagem» do plano de distribuição de verbas do Fundo de Fomento de Angola para o quinquénio de 1951-1955, aprovado pelo artigo 1.º do Decreto n.º 38:322, de 5 de Julho de 1951, passa a ter a seguinte redacção:
+
+Comunicações:
+
+Aquisição e aluguer de material marítimo e de dragagem . ...... —— Art. 2.º O disposto no artigo 10.º do Decreto n.º 21:866, de 17 de Novembro de 1932, é extensivo ao pessoal auxiliar do serviço permanente de prevenção e combate à peste bubónica do Sul de Angola.
+
+Art. 3.º À Direcção dos Serviços dos Portos, Caminhos de Ferro e Transportes de Moçambique inscreverá obrigatôriamente no seu orçamento, como despesa preferencial, as importâncias correspondentes ao contravalor em moeda nacional dos encargos de juros e anuidades de amortização do empréstimo concedido pela E. O. A. e à que se refere o Decreto n.º 37:988, de 2 de Outubro de 1950.
+
+Art. 4.º No capítulo 7.º da receita do orçamento geral. em vigor de Moçambique é criada a seguinte rubrica:
+
+Reembolsos e reposições:
+
+A receber dos serviços dos portos, caminhos de ferro e transportes, para reembolso da importância de ... proveniente da amortização do empréstimo concedido pela E. OC. A. para à construção do cais especializado no porto da Beira e a que se refere o
+
+Decreto n.º 37:988, de 2 de Outubro de 1950. e... A Art. 5.º O pessoal civil do pessoal dos quadros aprovados por lei dos serviços de marinha de Moçambique é aumentado com um lugar de piloto com o curso da. Escola Náutica.
+
+§ 1.º O lugar de piloto criado por este artigo destina-se à Delegação Marítima de Nacala. |
+
+§ 2.º Fica o governador-geral autorizado, nos termos do 8 3.º do artigo 10.º da Carta Orgânica do Ultramar, a estabelecer a gratificação de pilotagem a atribuir ao lugar referido no § 1.º
+
+, Art. 6.º No orçamento geral em vigor do Estado da. Índia são introduzidas as alterações seguintes:
+
+1) Na tabela de receita:
+
+” Eliminação da rubrica:
+
+Consignações de receita:
+
+Serviços de Fazenda e contabilidade:
+
+Multas:
+
+Do pessoal das repartições de
+
+Fazenda concelhias . . . . =. b) Criação da rubrica:
+
+Consignações de receitas:
+
+Serviços de Fazenda e contabilidade:
+
+Comparticipações em multas por transgressões aos regulamentos das contribuições e impostos à cargo da Fazenda .. 2...
+
+2) Na tabela de despesa: | a) Eliminação da rubrica:
+
+Serviços de Fazenda e contabilidade:
+
+Remunerações acidentais:
+
+Despesas de fiscalização:
+
+Participações em multas :
+
+Do pessoal das repartições de Fazenda concelhias à 1. 1... =, b) Criação da rubrica:
+
+Serviços de Fazenda e contabilidade:
+
+Remunerações acidentais :'
+
+Despesas de fiscalização:
+
+Participação em multas :
+
+Multas por transgressões aos regulamentos das contribuições e impostos à cargo da Fázenda— —,-
+
+Art. 7.º E fixado em 1.110:902-06-08 o total do capítulo 3.º da tabela de despesa ordinária do orçamento geral em vigor do Estado da Índia.
+
+Art. 8.º No quadro médico comum dos serviços de saúde e higiene-do Estudo da Índia são introduzidas as seguintes alterações :
+
+Eliminação de lugares:
+
+1 Guarda-mor de saúde (médico de 2.º classe). Criação de lugares:
+
+1 Guarda-mor de saúde (médico de 1.º classe). Art. 9.º O § 1.º do artigo 110.º do Decreto n.º 38:043, de 8 de Novembro de 1950, passa a tera redacção seguinte :
+
+S 1.º As brigadus são chefindas por médicos especializados em malariologia, sendo em regra os delegados ou subdelegados de saúde das respectivas áreas, que receberão, pelo acréscimo de serico e responsabilidade, uma gratificação anual de 1:200 rupias.
+
+Art. 10º É criado nos serviços de saúde e higiene do Estado da Índia o Laboratório de Análises, destinado a executar todos os serviços laboratoriais daquele Estado.
+
+S§ único. O Laboratório de Análises será constituído pelas seguintes secções :
+
+1.º — Secção de análises químicas, bromatológicas e toxicológicas;

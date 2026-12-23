@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4390-1925-437666
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4390-1925-437666
+  content_url: https://files.diariodarepublica.pt/1s/1925/04/07800/03910391.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:31:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6c0baeea9ab61e8853309414a9b174b5d21673ffd2a106ec3a55e1be3677fd57
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:31:10Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4390
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/04/07800/03910391.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/04/07800/03910391.pdf)
+
+Atendendo ao que dispõe o artigo 2.º e seu 8 1.º do decreto n.º 10:684, de 7 do corrente: manda o Govêrna da República Portuguesa, pelo Ministro da Marinha, publicar a tabela dos vencimentos a que tem direito o pessoal que, em harmonia com o disposto no citado decreto, embarca nos navios estrangeiros que transportam emigrantes portugueses:
+
+Médico. . . .... 1.255$80 4 509% = 1.883$70 Enfermeiro . . +... 425350 +- 5000 == 638525 Criado . 356850 + 500 — 584575.
+
+... e...
+
+Paços do Govôrno da República, 11 de Abril de 1925. O Ministro da Marinha, Fernando Augusto Pereira da Silva,

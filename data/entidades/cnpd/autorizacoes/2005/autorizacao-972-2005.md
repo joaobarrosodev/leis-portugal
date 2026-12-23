@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6926
 title: Autorização da CNPD n.º 972/2005
 short_title: null
-summary: CAFÉ.COM / RUI MANUEL CASTANHEIRA VIEIRA — Videovigilância
+summary: CAFÉ.COM / [nome] — Videovigilância
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CAFÉ.COM / RUI MANUEL CASTANHEIRA VIEIRA'
+- 'Entidade: CAFÉ.COM / [nome]'
 - 'Texto obtido por OCR em 7 de 7 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 1003/03
 AUTORIZAÇÃO N.º 9t2 12005
-I. O pedido 1. Rui Manuel Castanheira Vieira vem notificar a colocação de um sistema de videovigilância nas instalações do Café. Com., na Nazaré.
+[nome] vem notificar a colocação de um sistema de videovigilância nas instalações do Café. Com., na Nazaré.
 Segundo informações fornecidas, o sistema é composto por 2 câmaras fixas que procedem à captação de imagens, e tem como única finalidade a sua "inserção em webpage" (ponto 4 do tormulário).
 Esclarece o declarante que o sistema é composto por duas webcam's, uma, no interior do café, que capta e grava imagens de "hora a hora", as quais são enviadas para a página de Internet do referido Café. Com., e outra, direccionada para o exterior, que capta imagens da praia da Nazaré, e as envia em tempo real para a mesma página de Internet.
 2. A CNPD proferiu projecto de autorização em 11 de Outubro do corrente ano, tendo o mesmo sido notificado ao requerente pelo ofício n.º 4404, de 20 de Outubro, em cumprimento do disposto nos artigos 100.° e 101.° do Código do Procedimento Administrativo.

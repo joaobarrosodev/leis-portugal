@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:87246
 title: Autorização da CNPD n.º 1150/2016
 short_title: null
-summary: Maria de Lurdes dos Santos Ferreira — Estudo Clinico
+summary: '[nome] — Estudo Clinico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria de Lurdes dos Santos Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 1150 /2016
 I. Pedido
-Maria de Lurdes dos Santos Ferreira, no âmbito de Tese de Doutoramento em
+[nome], no âmbito de Tese de Doutoramento em
 Ciências da Linguagem da Faculdade de letras da Universidade do Porto, notificou à
 Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo que pretende avaliar a importância do pé métrico em Português Europeu
 O estudo situa-se na área da linguística Descritiva do Português e consiste na segmentação e identificação de vocábulos a partir de registos áudio.
@@ -122,7 +122,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPDP, consignando-se o seguinte:
-Responsável pelo tratamento: Maria de Lurdes dos Santos Ferreira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo para avaliação da importância do pé métrico em Português
 Europeu;
 Categoria de Dados pessoais tratados: idade; escolaridade; localidade de residência;

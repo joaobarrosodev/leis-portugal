@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:26003
 title: Autorização da CNPD n.º 4767/2010
 short_title: null
-summary: LILIANA FILIPA CARVALHO MOREIRA — Tese de Mestrado - Elaboração de entrevistas relacionadas com o insucesso escolar
-  no 4.º ano do 1.º ciclo…
+summary: '[nome] — Tese de Mestrado - Elaboração de entrevistas relacionadas com o insucesso escolar no 4.º ano do 1.º ciclo…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LILIANA FILIPA CARVALHO MOREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,14 +79,14 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 8466/2010
 AUTORIZAÇÃO N.° 4767 12010
-Liliana Filipa Carvalho Moreira, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para a caracterização do insucesso escolar no 4.° ano do 1.° Ciclo do Ensino Básico.
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo para a caracterização do insucesso escolar no 4.° ano do 1.° Ciclo do Ensino Básico.
 Este estudo será composto por uma entrevista aos alunos do 4.° ano, que estejam ou não a repetir o ano no Centro Escolar de Boim, na Escola Básica do 1.° Ciclo de Cristelos e na Escola
 Básica do 1.° Ciclo de Santa Margarida, aos encarregados dos alunos repetentes e aos seus professores. As entrevistas serão gravadas em formato áudio e, posteriormente, transcritas pela responsável pelo tratamento, sem que seja associado o nome dos entrevistados às suas respostas.
 Os destinatários deverão ser ainda informados sobre a natureza facultativa da sua participação e garantida confidencialidade no tratamento da informação.
 A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) da Lei 67/98), para finalidades determinadas, explícitas e legítimas (cf. al. b) do mesmo artigo) e não é excessiva.
 O fundamento de legitimidade é o consentimento expresso do titular dos dados. Porque haverá recolha de dados de menores, terá de haver consentimento a prestar pelos legais representantes.
 Assim, nos termos do artigo da alínea a) do 28° da LPD, com a condição aqui fixada, autoriza-se o tratamento de dados pessoais para a elaboração do presente estudo, nos seguintes termos:
-Responsável pelo tratamento: Liliana Filipa Carvalho Moreira
+Responsável pelo tratamento: [nome]
 Finalidade: estudo para a caracterização do insucesso escolar no 4.° ano do 1.° Ciclo do
 Ensino Básico.
 Categoria de Dados pessoais tratados: Serão recolhidas as seguintes categorias de dados:

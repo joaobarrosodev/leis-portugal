@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22910-1933-317293
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22910-1933-317293
+  content_url: https://files.diariodarepublica.pt/1s/1933/07/17100/14891489.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:28:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eba62003dee76a222b78d1c052df45b6cb52ef0ef5b211de4f3b49feb98a328f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +78,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:28:33Z'
+  checked_at: '2026-12-23T14:46:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 22910
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/17100/14891489.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/17100/14891489.pdf)
+
+Usando dá faculdade conferida pela 9.º parte do n.º 2.º do artigo 108.º da Constituição, o Governo decreta e eu promulgo, paia valer como lel, 5 seguíhte: >
+
+Artigo 1.º É elevado, nó aho econômico de 1932-1933, a 7:500,0008 o subsídio concedido à Uaisa Nacional de Previdência, nos termos do decreto n.º 20:302, de 12 de Setembro de 1931 (Montepio Oficial).
+
+Art. 2.º É áberto no Ministério das Finançás, à favor do mesmo Ministério, um crédito especial da quantia de 1:000 0008 destinado «o pagamento de subsídios à Caixa Nacional de Previdência (Montepio Oficial), devendo à mesma importância ser adicionada à verba inscrita na alínea a) do n.º 4) do artigo 65.º do capítulo 5.º do orçamento respectivo em vigor no ano económico de 1932-1933.
+
+Art. 3.º São anuladas as importâncias de 200.000 na alinea a) do n.º 7) do artigo 65.º do capítulo 5.º e 800.000; na alínea f) do mesmo número, artigo e capítolo, do referido orçamento. '
+
+Art. 4.º Fica autorizada a 2.º Repartição da Direcção Geral da Contabilidade Pública à mandar satisfazer em conta da verba a que se refere o artigo 2.º do presente decreto a importância a que alude o mesmo artigo.
+
+Art. 5.º Élsto decreto entra imediatamente em vigor. Publique-se é cúmpra-se como nêle se contém.
+
+Paços do Govêrno da República, 31 de Julho de 1933.— AnTÓNIO Uscar DE FráaGoso CARMONA — António de Oliveira Salazar — Antonino Raúl da Mata Gomes Pereira— Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquitá Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Alexandre Alberto de Sousa Pinto— Sebastião Garéta Rumires — Levvígildo Queimado Franco de Sousa.

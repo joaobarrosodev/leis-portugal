@@ -107,7 +107,7 @@ Por ter sido publicado com inexatidão no Diário da República, 2.ª série, n.
 
 Nome: Marta Sofia Verdasca de Andrade;
 
-Data de nascimento: 28 de novembro de 1982.
+Data de nascimento: [data].
 
 2 - Formação académica:
 

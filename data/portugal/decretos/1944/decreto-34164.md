@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34164-1944-567765
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34164-1944-567765
+  content_url: https://files.diariodarepublica.pt/1s/1944/12/26700/11511151.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:07:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9b3c40ee7c7e24266eb6dd28442610374effee54835a877afa956cae103708e2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:07:44Z'
+  checked_at: '2026-12-23T14:48:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34164
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/26700/11511151.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1944/12/26700/11511151.pdf)
+
+Com fundamento nas disposições do artigo 35.º e suas alíneas c) e e) do decreto n.º 18:381, de 24 de Maio de 1980, e nas do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, depois de ouvido o Ministro das Finauças, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1933, e citado artigo 2.º do decreto-lei n.º 24:914;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Justiça, um crédito especial da quantia de 2:062.000$, o qual se destina ao refôrço, com as importâncias que respectivamente lhes vão indicadas, das seguintes verbas do capítulo 5.º do orçamento respeitante ao corrente ano económico do segundo dos mencionados Ministérios:
+
+Alínea b) do n.º 2) do artigo 116.0... 500300 Alinea q) do n.º 2) do artigo 145.0... 15.000$00 N.º 3) do artigo 147.0 . 1.500$00 N.º 1) do artigo 151º... 300.000$00 N.º 2) do artigo 151.0 cc. 1.500$00
+
+N.º 1) do mrtigo 172.0 Lc.
+
+Alínea a) do n.º 2) do artigo 17º... 3.500$00 Alinea b) do n.º 2) do artigo 174.8... 5.000$00 N.º 3) do artigo 177º cc 10.000$00 N.º 1) do artigo 179.0... cc cc. 500.000 800 N.º 1) do artigo 199.0. cc. 30.000$00 N.º 2) do artigo 200.0. cc. 70.000$00 N.º 1) do artigo 201.0... cc. 20.000$00 N.º 1) do artigo 202.0. cc. 7.000$00 N.º 1) do artigo 208.0... . cc. 1:000.000$00
+
+2:062.000$00 Art. 2.º É adicionada a importância de 70.000$ à verba inscrita no capítulo 8.º, artigo 216.º e rubrica «Serviços prisionais», do orçamento das receitas em vigor.
+
+Art. 3.º É anulada a quantia de 1:992.000$ no n.º 2) do artigo 7.º, capítulo 1.º, do orçamento do Ministério das Finanças para o actual ano económico.
+
+fiste crédito foi registado na Direcção Geral da Coutabilidade Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:381, de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 4 de Dezembro da 1944. — Antóxio Óscar pr Fragoso CARMONA — Ántório de Oliveira Salazar — Júlio Carlos Alves Dius Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferretira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.

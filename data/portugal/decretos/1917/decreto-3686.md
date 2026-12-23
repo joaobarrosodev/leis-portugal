@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3686-1917-511218
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3686-1917-511218
+  content_url: https://files.diariodarepublica.pt/1s/1917/12/22400/13981398.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:52:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a072f5da678b97add54e6cdf8d5c56bf67f2ace85e4af706e2ba409e2dfa28cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:52:44Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3686
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/22400/13981398.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/22400/13981398.pdf)
+
+Atendendo a que, por motivo do encarecimento constante-dos materiais de construção e do custo dos salários dos operários, as obras do novo Manicómio, que se está construindo em Lisboa, têm excedido todas as previsões orçamentais; e
+
+Considorando que, tendo as referidas obras até agora disposto das seguintes verbas :
+
+70.000$, consignadas no Orçamento Geral do Estado para 1912-1913;
+
+100.000$, doação de um benemérito ;
+
+700.000$, parte do crédito especial aberto por decreto de 12 de Agosto de 1914, em conta do empréstimo realizado com a Caixa Geral de Depósitos ao abrigo da autorização constante da lei orçamental de 30 de Junho de 1913;
+
+818.100$, crédito especial aberto por decreto de 9 de Agosto de 1916, em conta do novo empréstimo realizado ao abrigo da mesma autorização, ou seja um total de 1:688.100$; e
+
+Tendo-se despendido, até 30 de Novembro findo, a quantia de 1:632.241$62, apenas restava nesta data o saldo de 55.858$38; e ?
+
+Considerando, por último, a impossibilidade de fazer cessar os trabalhos em curso, não só por corresponderem à satisfação duma importante necessidade da Assistência Pública, bem mal dotada neste ponto de vista, mas ainda por não poderem, sobretudo na hora presente, ser lançados à margem os 1:400 operários que nos referidos trabalhos se ocupam, e estando previsto que até o fim do ano económico corrente se deverá despender uma verba de 600.000$, alêm do saldo ao presente existento:
+
+O Govêrno da República Portuguesa decrota, para valer como lei, o seguinte:
+
+Artigo 1.º & aberto no Ministério das Finanças, a favor do Ministério do Interior, um crédito especial de 300.000$ para continuação das obras de construção do novo Manicómio do Lisboa,
+
+Art. 2.º À reforida quantia constituirá o capítulo 6.º da despesa extraordinária do orçamento do Ministério do Interior para 1917-1918. '
+
+Art. 8.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e execução do presente decreto com fórça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+.Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 17 de Dezembro de 1917. — Sidónio Bernardino Cardoso da Silva Páis — Antônio Mania de Azevedo Machado Santos — Alberto de Moura Pinto — António dos Santos Viegas — António Aresta Branco — Francisco Xavier Esteves — Jodo Tamagnini de Sousa Barbosa — José Alfredo Mendes Magalhes — José Feliciano da Costa Júnior.

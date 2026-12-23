@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5214-1919-205251
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5214-1919-205251
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/04700/02840284.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:59:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 41456749338f01e787b781df134bc2dc542b9c85cdfc132ba2a4f4152f824de1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:59:23Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5214
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/04700/02840284.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/04700/02840284.pdf)
+
+Considerando que as atribuições conferidos ao Inspector Geral dos Serviços Administrativos, pelo artigo 166.º do -decreto-loi de 25 de Maio de 1911, quer no desempenho do cargo, quer como presidente da comissão técnica, são de molde a justificar que não deva a sua actividade ser desviada para outras funções, pois só assim poderá corresponder. bem ao fim que lhe foi atribuído;
+
+Considerando que a prática tem demonstrado não haver vantagem alguma para o serviço em que o Inspector Geral dos Serviços Administrativos superintenda no serviço das 7.º, 8.º e 9.º Repartições da 2.º Direcção Geral da Secretaria da Guerra, como foi determinado na alínea a) do § 2.º do artigo 166.º do decreto-lei de 25 de Maio de 1911, modificado pela lei de 17 de Julho de 1913, antes só resultado embaraços o retardamentos na resolução de muitos assuntos;
+
+Considerando ainda que fica reconhecida pelos considerandos anteriores a necessidade de libertar o Inspector Geral dos Serviços Administrativos da superintendência das três Repartições da administração militar da Secretaria da Guerra;
+
+Hei por bem decretar, sob proposta do Ministro da Guerra, o seguinte:
+
+Artigo 1.º Ficam sem efeito as alterações feitas pela lei de 17 de Julho de 1913 na alínea a) do 8 2.º do artigo 166.º e no n.º 8.º do 8 1.º do artigo 209.º do decreto-lei de 25 de Maio de 1911. E
+
+Art. 2.º Êsto decreto entra imediatamente em execução e revoga a legislação em contrário.
+
+O Ministro da Guerra assim o tenha entehdido e faça executar. Paços do Govêrno da República, 6 de Março de 1919. — João Do Canto E CASTRO SILVA ANTUNES — António Maria de Freitas Soares.

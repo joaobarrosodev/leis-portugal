@@ -161,7 +161,7 @@ A recorrente, pretendendo ver admitido o requerimento em que solicita a reforma 
 
 - Protesta juntar atestado médico
 
-- Testemunha: José Rebelo, a apresentar.
+- Testemunha: [nome], a apresentar.
 
 (…).
 
@@ -177,7 +177,7 @@ No que releva para decidir o ‘justo impedimento’, ora, invocado, afirmava-se
 
 «…
 
-3.8 – De tal certidão resulta que foi suscitado, por requerimentos de 25.10.2011 e 24.11.2011, justo impedimento com fundamento em doença do mesmo Exmo. Advogado, tendo então junto um atestado médico e arrolado a mesma testemunha (José Rebelo), sendo que, quanto ao primeiro, o período abrangido era de 06.10.2011 a 21.10.2011, quanto ao segundo, o período abrangido pela doença era de 11.11.2011 a 22.11.2011.
+3.8 – De tal certidão resulta que foi suscitado, por requerimentos de 25.10.2011 e 24.11.2011, justo impedimento com fundamento em doença do mesmo Exmo. Advogado, tendo então junto um atestado médico e arrolado a mesma testemunha ([nome]), sendo que, quanto ao primeiro, o período abrangido era de 06.10.2011 a 21.10.2011, quanto ao segundo, o período abrangido pela doença era de 11.11.2011 a 22.11.2011.
 
 3.9 – Para além da doença, invocava-se, no requerimento de 25.10.2011, que «… não tem neste momento empregado de escritório, vive sozinho e não pode contactar colega», e, no de 24.11.2011, que «… O mandatário não tem, neste momento, empregado de escritório e, por se encontrar acamado e por falta de dados que se encontravam no escritório, não pode contactar naquele período com terceiros, incluindo os mandantes».
 

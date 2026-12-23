@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:77606
 title: Autorização da CNPD n.º 4906/2015
 short_title: null
-summary: 'Ana Paula Soares Santos — Estudo intitulado " Tumores Neuroendócrinos e Inflamação Crónica: um Modelo para a Associação
-  entre os Mecanismos Endócrinos de Feedback e a Patogenese do Cancro".'
+summary: '[nome] — Estudo intitulado " Tumores Neuroendócrinos e Inflamação Crónica: um Modelo para a Associação entre os
+  Mecanismos Endócrinos de Feedback e a Patogenese do Cancro".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Paula Soares Santos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 4906/2015
 I. Pedido
-Ana Paula Soares Santos notificou à Comissão Nacional de Protecção de Dados (CNPD), no âmbito de Doutoramento em Ciências Médicas do Instituto de Ciências biomédicas Abel Salazar, um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado i Tumores Neuroendócrinos e Inflamação Crónica: um
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD), no âmbito de Doutoramento em Ciências Médicas do Instituto de Ciências biomédicas Abel Salazar, um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado i Tumores Neuroendócrinos e Inflamação Crónica: um
 Modelo para a Associação entre os Mecanismos Endócrinos de Feedback e a
 Patogenese do Cancro
 O objetivo principal do estudo consiste em perceber de que modo os tumores neuroendócrinos poderão estar relacionados com os padrões de vida atual, nomeadamente com a obesidade, a diabetes tipo 2 e as doenças a elas associadas.
@@ -122,7 +122,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.° 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Paula Soares Santos;
+Responsável pelo tratamento: [nome];
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 www.cnpd.pt 21 393 00 39

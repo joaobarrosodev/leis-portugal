@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4460-1918-170566
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4460-1918-170566
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/14000/09620963.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:15:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e230b5222b3baf3d215516ecb77b773523a8a4d568d45afa3c5db0bcce5e397a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:15:41Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4460
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/14000/09620963.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/14000/09620963.pdf)
+
+Considerando que o decreto com fôrça de lei n.º 4:140, -de 23 do Abril de 1918, teve em vista realizar tanto quanto possível a equidade nas promoções dos oficiais do exército de terra e mar; ] ;
+
+Considerando que a flagrante desigualdade existente no acesso dos oficiais só pode afectar a disciplina que deve mantér-se numa corporação ;
+
+Considerando que essa desigualdade subsiste para a classe dos médicos e farmacêuticos navais em relação aos oficiais das outras classes da. armada;
+
+Considerando que a classe dos médicos navais concorre com todas as outras em serviços, ainda nos mais “perigosos:
+
+Em nome da Nação, o Govêrno da República Portuguesã decreta, e eu promulgo, para: valer como lei, o seguinte:,
+
+Artigo 1.º As disposições da alinea «) do artigo 1.º do decreto n.º 4:140, de 23 de Abril de 1918, são :ambéêm aplicáveis aos oficiais da classe -dos médicos e farmacêuticos navais.
+
+a) Os médicos navais serão considerados tenentes nó dia 1 de Dezembro do ano civil que anteceder do três anos àquele em que foram admitidos.ao serviço da armada, como médicos;
+
+b) Os farmacêuticos navais no dia 1 de Dezembro do ano civil em que completarem dois anós depois de terminado o seu curso, se nessa ocasião já tinham praça assente na armada, ou no dia. 1 de Dezembro do ano civil em que completarem dois anos depois do assentamento de praça na armada, se fizeram o seu alistamento dopois de concluido o curso.
+
+Art. 2.º Para as promoções a efectuar nos termos do artigo antecedente observar-se hão as condições exigidas nas leis actualmente 'em vigor, exeptuando o tempo de permanência no pôsto, o qual será 'dispensado para a primeira posição e reduzido a metade do que se encontra estabelecido nos artigos 63.º e 67.º da organização de 14 de Agosto de 1892 para as seguintes.
+
+$& único. Os oficiais cuja situação na respectiva escala” tenha, por qualquer causa, sido alterada, serão considerados tenentes, para os efeitos deste decreto, na mesma data que. o oficial que lhe ficar imediatamente à direita depois da sua colocação na escala.
+
+Art. 8.º Nos serviços dependentes das várias divisões autónomas de marinha procurar-se há, quanto possível, que os oficiais sejam das patentes designadas nos respectivos quadros orgânicos ou lotações, podendo, porêm, na falta dêsses, recorrer-se aos da patente imediatamento superior.
+
+Art. 4.º Íiste decreto entra imediatamente em vigor e revoga a legislação em contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fórça de lei pertencer, o cumpram e façam cumprir 6 guardar tam inteiramente como nele se contêm.
+
+O “Secretário de Estado da Marinha o faça publicar. Paços do Governo da República, 22 de Junho de 1918. — Srvónro Pars —.João Tamagnini de Sousa Barbosa — Alberto Osório de Castro — Amilcar de Castro Abreu e Mota — José Carlos da Maia — Joaquim do Espírito Santo Lima — Joaquim Mendes do Amaral — Alexandre José Botelho de Vasconcelos e Sá — José Alfredo Mendes de Magalhães — Henrique Forbes de Bessa — Eduardo Fernandes de Oliveira.

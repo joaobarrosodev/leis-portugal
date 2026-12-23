@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32847-1943-397077
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32847-1943-397077
+  content_url: https://files.diariodarepublica.pt/1s/1943/06/12200/03710372.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:55:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3761fa0582fa683f4c643ac28cd64e53660c7d5aea562af9624fc16be76d9f5a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:55:11Z'
+  checked_at: '2026-12-23T14:48:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32847
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/06/12200/03710372.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/06/12200/03710372.pdf)
+
+Tendo a Câmara Municipal de Leiria requerido a declaração de utilidade pública das suas instalações destimao eram ata tm e re ara ma ne e mr nadas à distribuição de energia eléctrica para iluminação pública e particular, fórça motriz e outros usos;
+
+Realizado o inquérito administrativo, nos termos regulamentares ;
+
+Ouvido o Conselho Superior de Obras Públicas; Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º São declaradas de utilidade pública as instalações estabelecidas e a estabelecer pela Câmara Municipal de Leiria na área do seu concelho destinadas à produção, transporte, transformação e distribuição de energia eléctrica para iluminação pública e particular, fórça motriz e outros usos.
+
+Art. 2.º A exploração destas instalações é regulada em portaria do Ministro das Obras Públicas e Comunicações. , '
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 14 de Junho de 1943. — AntTÓxIO ÓsCaR DE FRAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Duarte

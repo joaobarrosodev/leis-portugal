@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3374-1917-495572
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3374-1917-495572
+  content_url: https://files.diariodarepublica.pt/1s/1917/09/16000/08470847.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:37:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 553b8fecbef6bd5009eeb29690e059da5ef9b36bccdcb1e4765fd5925f07b924
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:37:01Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3374
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/16000/08470847.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/16000/08470847.pdf)
+
+Atendendo às insuperáveis dificuldades legais que se têm oposto ao estabelecimento da venda da Lotaria da
+
+Cruzada das Mulheres Portuguesas nas condições referidas no preâmbulo do decreto de 27 de Janeiro de 1917, e à quási impossibilidade de assim realizar a mesma venda, restrita ao território nacional, dentro de um curto prazo, sem modificar as condições da sua extracção:
+
+Hei por bem, sob proposta do Presidente do Ministério e Ministro das Finanças e em execução da lei n.º
+
+529, de 12 de Maio de 1916, decretar o seguinte:
+
+Artigo 1.º A extracção da Lotaria Patriótica da Cru-.
+
+zada das Mulheres Portuguesas realizar-se há em cinco
+
+PALDLDLDDLLLDDDL PDD DD DIAL Da 4 0 00 a + Outubro de 1918, 31 de Janeiro e 3 de Maio de 1919.
+
+Art. 2.º Cada série será composta de 6:000 bilhetes do preço de 403, divididos em quadragésimos de 1g.
+
+Art. 3.º A distribuição dos prémios de cada série será 2 seguinte:
+
+1 de 60.000$00. +. . . 2.2... .. 60.000$00 1 de 10.000$00. . .... 2... 10.000$00 1 de 2.000$00. . . ........ 2.000$00 1 de 1.000$00. +... ....... 1.000$00 15 de 200500. . ........ 3.000$00 240 de 80800. . ........ 19.200$80 599 de 40800 (terminações). . . . . 23.9605400
+
+2 de 420500 (aproximações). . .. 840300 860 prémios na importância de . . . . . 120.000$00 Art. 4.º Aos actuais portadores de bilhetes é garantida a troca até 31 de Dezembro de 1917 dos bilhetes ou fracções que possuírem por outros ou outras da 1.º série, de igual importância total. Para os que se não apresentarem fará publicar a Santa Casa da Misericórdia de Lisboa uma lista dos números dos quatro bilhetes que ficam cativos juntamente com os dos não apresentados à troca,
+
+Art. 5.º É permitida aos cambistas, nas condições estabelecidas para as demais lotarias, a emissão de cautelas dos preços de 850, 420 e 410.
+
+Art. 6.º Ficam revogadas as disposicões em contrário.
+
+O Presidente do Ministério e Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 18 de Setembro de 1917, — BERNAR-DINO MACHADO — Afonso Costa.

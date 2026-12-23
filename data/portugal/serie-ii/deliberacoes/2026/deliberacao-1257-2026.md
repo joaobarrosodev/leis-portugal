@@ -104,7 +104,7 @@ Nota curricular
 
 Nome: José Paulo da Silva Dias;
 
-Data de Nascimento: 20/07/1963.
+Data de Nascimento: [data].
 
 2 - Habilitações académicas e profissionais:
 

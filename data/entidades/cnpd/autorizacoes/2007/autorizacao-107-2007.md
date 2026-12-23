@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:3403
 title: Autorização da CNPD n.º 107/2007
 short_title: null
-summary: JERSON JOAQUIM FERREIRA AFONSO — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JERSON JOAQUIM FERREIRA AFONSO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.º 1757/05
-AUTORIZAÇÃO N.°107 /2007 1. Jerson Joaquim Ferreira Afonso, veio notificar os tratamentos de videovigilância a instalar no seu estabelecimento "Pão Quente - Pastelaria
+AUTORIZAÇÃO N.°107 /2007 1. [nome], veio notificar os tratamentos de videovigilância a instalar no seu estabelecimento "Pão Quente - Pastelaria
 Mérida".
 O requerente declara que não existe comissão de trabalhadores.
 Pretende-se colocar duas câmaras que abrangem a área do café.
@@ -96,7 +96,7 @@ DE PROTECÇAO DE DADOS 2. Verifica-se que a utilização do sistema agora notifi
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.° n.º 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (?).
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Jerson Joaquim Ferreira Afonso 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.
 5. Direito de Informação - Deverá ser afixado, em local bem visível, um aviso que informe as pessoas sobre a recolha de som e imagem (Art.º13.° n.º3 do Decreto-Lei n.°35/2004, de 21 de Fevereiro).

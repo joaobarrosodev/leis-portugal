@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17035-1929-294761
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17035-1929-294761
+  content_url: https://files.diariodarepublica.pt/1s/1929/06/14300/15351536.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:03:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 717bed9d2c3a37514970c2b52fb696481bb987c1ee3b34dd9b268975b67f3b56
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:03:07Z'
+  checked_at: '2026-12-23T14:48:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17035
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/14300/15351536.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/14300/15351536.pdf)
+
+Encontrando-se deficiento a verba para despesas de «Rancho» consignada no orçamento do Ministério da Guerra. para o ano económico de 1928-1929;
+
+Sucedendo o mesmo relativamente à despesa com O «Fundo de tratamento hospitalar», devido so grande número de doentes que últimamento têm baixado aos hospitais militares; é
+
+Pornando-se necessário ocorrer ao deficit existente no Depósito Geral de Material de Aquartelamento, que em grando parto é devido à encorporação dos recrutas de uma só vez, para o que a verba orçamentada no setual ano econômico é demasiadamente exigue;
+
+Atendendo porém a que por disponibilidades que sé verifica existirem noutras verbas do mesmo orçamento, e que se julgam dispensávois, se podem normêlizar todas as deficiências de que se trata;
+
+Usando da faculdade que me confere,o n.º 4.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril do 1928, sob proposta do Ministro da Guerra e tendo onvido o Conselho de Ministros: RR
+
+Hei por bem decretar, para. valer como lei, o seguinto: Vo
+
+Artigo 1.º São transferidas pelo presente decreto com força de lei, dentro do orçamento do Ministério da Guerra para o ano económico de 1928-1929, as verbas a seguir indicadas:
+
+Do capítulo 18.º, artigo 59.º «Pão», para o capítaio 18º, artigo 58.º «Rancho». .. " 900.000$00 Do capítulo 4.º, artigo 9.º «Vencimentos de: = praças» da arma de infantaria, para o capitulo 6.º, artigo 34.º «Fundo de tratamento .
+
+hospitalar» +. cc rare 856.000$00 Do capítulo 4.º, artigo 9.º «Vencimentos dé ' oficiais da arma de infantaria» para o capiítulo 17.º, artigo 57.º «Aquisição e renovação de roupas para camas e outros serviços dos quartéis, estabelecimentos militares, ins cluindo os hospitais, respectivos transpor- | q tes e outras despesas, excepto dos hospitais» . 1:500.000$00 Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as, autoridades a quem o conhecimento é execução do presente decreto epm tôrga de lei pertencer o cumpram.a façam cumprir e guardar “tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 26 de Junho de 1929. — AnTÓNIO Óscar “pe FRrAGoso CARMONA — José Vicente de Freitas — Mário de Figueiredo — Antônio de Oliveira Salazar — Júlio Ernesto de Morais Sarmento — Anibal de Mesquita Quimarâes — Manuel Carlos Quintão Meireles — Gustavo Cordeiro Ramos — Pedro de Castro Pinto Bravo.
+
+SEDEC
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

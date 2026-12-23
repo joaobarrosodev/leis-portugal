@@ -111,7 +111,7 @@ Identificação:
 
 Nome: Inês Vieira Lopes
 
-Data de nascimento: 22 de junho de 1976
+Data de nascimento: [data]
 
 Formação académica:
 

@@ -120,7 +120,7 @@ Presidência do Conselho de Ministros, 7 de setembro de 2017. - O Primeiro-Minis
 
 ## ANEXO — Nota curricular
 
-José Francisco Gomes Monteiro, nascido a 12 de agosto de 1958, licenciado em Engenharia Civil pelo Instituto Superior de Engenharia de Lisboa.
+José Francisco Gomes Monteiro, nascido a [data], licenciado em Engenharia Civil pelo Instituto Superior de Engenharia de Lisboa.
 
 Presidente da Câmara Municipal de Celorico da Beira, desde outubro de 2005.
 

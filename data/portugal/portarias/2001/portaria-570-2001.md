@@ -122,7 +122,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Pego da Curva» e «Vale Porco», sitos na freguesia de Chouto, município da Chamusca, com uma área de 595,3250 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 10 anos, a António Manuel de Seixas Jorge da Silva Pombas, entidade equiparada a pessoa colectiva com o n.º 814594921 e sede no Pego da Curva, Chamusca, a zona de caça turística do Pego da Curva (processo n.º 2505, da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 10 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede no [morada], a zona de caça turística do Pego da Curva (processo n.º 2505, da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu, por parte da Direcção-Geral do Turismo, parecer favorável condicionado à apresentação do projecto de arquitectura do pavilhão de caça, no prazo de 2 meses a contar da data de publicação da presente portaria, à aprovação do projecto de arquitectura, à conclusão da obra, no prazo de 12 meses a contar da data da notificação da aprovação do projecto, à verificação da conformidade da obra com o projecto aprovado e ao enquadramento legal do alojamento, caso afecto à exploração turística.
 

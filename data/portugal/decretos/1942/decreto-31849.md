@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31849-1942-167643
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31849-1942-167643
+  content_url: https://files.diariodarepublica.pt/1s/1942/01/01100/00300030.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:11:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7eae22c0bcfea8c721ae56725ebbb1a6fad659504ed98d3e0cd1d0ed5c40e9ef
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:11:18Z'
+  checked_at: '2026-12-23T14:48:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31849
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/01/01100/00300030.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/01/01100/00300030.pdf)
+
+Considerando que foram adjudicadas ao empreiteiro Ramos & C.º as obras de beneficiação do edifício da Biblioteca Pública de Evora; o
+
+Considerando que, contrâriamente ao previsto, não puderam tais obras ficar inteiramente concluídas em 1941, do que resulta a necessidade de se ampliar o prazo para conclusão da empreitada, o qual só pode fixar-so em Junho do corrente ano;
+
+“Implicando êste facto um encargo orçamental para 1942, que não havia sido previsto no contrato respectivo; Cc.
+
+Tendo em vista o disposto no § único do artigo 5.º do decreto-lei n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É autorizada a Direcção Geral dos Edifícios e Monumentos Nacionais a despender no ano de 1942, com pagamentos relativos a trabalhos executados nas obras de beneficiação do edifício da Biblioteca Pública de livora, por virtude do contrato, a quantia de 104.154$94, importância do saldo apurado om 31 de Dezembro de 1941.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 14 de Janeiro de 1942. — AxróniO ÓsCAR DE Fragoso CARMONA — Antônio de Oliveira Salazar — João Pinto da Costa Leite — Duarte Pacheco.

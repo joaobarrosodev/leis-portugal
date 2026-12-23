@@ -537,7 +537,7 @@ TERMOS EM QUE DEVE SER REVOGADA A DOUTA DECISÃO QUE NÃO ADMITIU O RECURSO, POR
 
 12. Vejamos:
 
-As questões de constitucionalidade colocadas pelo reclamante e os argumentos usados na reclamação contra o acórdão do Tribunal da Relação, de 16 de março de 2016, que não admitiu o recurso, são em tudo semelhantes, como afirma o Ministério Público, aos dos recorrentes Pedro Barros da Conceição e Vitorino Moreira da Silva, arguidos no mesmo processo, e cuja reclamação foi indeferida pelo Acórdão n.º 698/2016, para o qual remetemos.
+As questões de constitucionalidade colocadas pelo reclamante e os argumentos usados na reclamação contra o acórdão do Tribunal da Relação, de 16 de março de 2016, que não admitiu o recurso, são em tudo semelhantes, como afirma o Ministério Público, aos dos recorrentes [nome], arguidos no mesmo processo, e cuja reclamação foi indeferida pelo Acórdão n.º 698/2016, para o qual remetemos.
 
 Ademais, o reclamante B. interpôs recurso do acórdão do Tribunal da Relação do Porto, que confirmou a sua condenação, para o Tribunal Constitucional, em 27 de novembro de 2015 e arguiu a nulidade do mesmo acórdão, em 2 de dezembro de 2015, nulidade que foi indeferida por acórdão do Tribunal da Relação do Porto, de 13 de janeiro de 2016.
 

@@ -148,6 +148,14 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:114293383:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:114293384:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:114706486:por
   label: null
   source: null
@@ -217,6 +225,10 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:175558:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:176001905:por
   label: null
   source: null
 - type: cited_by
@@ -472,6 +484,10 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:67521694:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:69721135:por
   label: null
   source: null
@@ -501,6 +517,10 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:75491410:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:75531222:por
   label: null
   source: null
 - type: cited_by

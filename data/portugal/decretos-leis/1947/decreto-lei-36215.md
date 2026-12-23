@@ -23,10 +23,24 @@ publication:
   supplement: null
   pages: 269 - 270
   pdf_url: https://files.diariodarepublica.pt/1s/1947/04/07900/02690270.pdf
-entry_into_force_dates: []
+entry_into_force_dates:
+- '1947-04-01'
+entry_into_force:
+  date: '1947-04-01'
+  rule: 'no dia 1 de Abril de 1947 e até ao fim desse ano poderão as gratificações fixadas no artigo anterior ser abonadas
+    por força das sobras das dotações orçamentais consignadas ao pagamento do pessoal dos '
+  method: clausula
+  article: art-2
+  effects_date: null
+  effects_rule: null
+  end_date: null
+  end_rule: null
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +59,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36215-1947-415042
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36215-1947-415042
+  content_url: https://files.diariodarepublica.pt/1s/1947/04/07900/02690270.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:31:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 70d36319102267a3710407a71fc07ac7c68996eaab1a354945aad99d7fcddbdb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +92,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:31:31Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36215
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/04/07900/02690270.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/04/07900/02690270.pdf)
+
+O artigo 40.º do decreto-lei n.º 26:117, de 23 de Novembro de 1935, estabelece a gratificação mensal de 5005 para os directores dos serviços externos do Ministério das Obras Públicas com sede nas cidades de Lisboa e do Porto.
+
+Reconhecendo-se porém que a chefia de tais serviços em qualquer ponto do País exige aptidões especiais e acarreta sempre sobrecarga de serviço;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte :
+
+Artigo 1.º É tornado extensivo a todos os directores dos serviços externos do Ministério das Obras Públicas o disposto no artigo 40.º do decreto-lei n.º 26:117, de 23 de Novembro de 1935, para os directores dos serviços externos com sede em Lisboa e Porto.
+
+Art. 2.º Este diploma entra em vigor no dia 1 de Abril de 1947 e até ao fim desse ano poderão as gratificações fixadas no artigo anterior ser abonadas por força das sobras das dotações orçamentais consignadas ao pagamento do pessoal dos quadros aprovados por lei dos diferentes serviços interessados.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 8 de Abril de 1947. — AnTÓNIO ÓscaR DE FRAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa— Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

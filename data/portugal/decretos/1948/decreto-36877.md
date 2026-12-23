@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36877-1948-388663
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36877-1948-388663
+  content_url: https://files.diariodarepublica.pt/1s/1948/05/11400/04370438.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:50:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 80e183fecfec91f0a8c32bbaac68413dba9efcebd1081bdee099c49b9f844cfc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,32 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:50:36Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36877
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/05/11400/04370438.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/05/11400/04370438.pdf)
+
+Tendo em atenção que a observação 23.º à tabela 1' posta em vigor pelo decreto n.º 20:101, de 30 de Junho de 1931, concede o abono de mais um terço da ração constante da mesma tabela, não incluindo os suplementos, quando haja trabalhos excessivos, e que a alínea 5) da referida observação estabelece as condições em que esse abono pode ser feito em qualquer navio que não seja de salvação ;
+
+Atendendo a que é justo que o aludido abono seja também concedido, quando circunstâncias especiais o justifiquem, nos estabelecimentos, estações e outras dependências do Ministério da Marinha ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte :
+
+Artigo único. O abono do terço da ração a géneros de que trata a alínea b) da observação 23.º à tabela I posta em vigor pelo decreto n.º 20:101, de 30 de Junho de 1931, pode também ser concedido nos estabelecimentos, estações e outras dependências do Ministério da Marinha, desde que circunstâncias especiais o justifiquem e sejam cumpridas as formalidades que a tal respeito se encontram estabelecidas.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 18 de Maio de 1948. — AxTÓNIO ÓsCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Américo Deus Rodrigues Thomaz.

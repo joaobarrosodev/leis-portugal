@@ -115,7 +115,7 @@ O Conselho Diretivo designou, em regime de substituição, o mestre Rui Manuel B
 
 Rui Manuel Barros Galhardo
 
-Data de nascimento: 14 de maio de 1977
+Data de nascimento: [data]
 
 Habilitações académicas e profissionais:
 

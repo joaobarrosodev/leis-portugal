@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2713-1921-359950
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2713-1921-359950
+  content_url: https://files.diariodarepublica.pt/1s/1921/04/08300/06250625.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:32:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1954e63ac5a6d7c605845af1411e134dc97c555d7da2b2b4c8aa338f5a04f344
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:32:14Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2713
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/04/08300/06250625.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/04/08300/06250625.pdf)
+
+Tendo a Companhia Internacional de Seguros Fomento Agricola, com sede em Lisboa, solicitado autorização para reformar os seus estatutos, como foi deliberado na sua assemblea geral de 9 de Junho do ano findo: manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, do harmonia com o parecer favorável do Conselho de Seguros, autorizar a referida Companhia Internacional de Seguros Fomento Agrícola, com sede em Lisboa, a reformar os seus estatutos em conformidadc com os documentos que apresentou e ficam arquivados na Direcção dos Serviços de Segaros Industriais, excepto na parto que diz respeito ao artigo 38.º dos mesmos estatutos, por ser contrária ao disposto no § 1.º do artigo 131.º do Código Comercial, devendo oportunamento apresontar o traslado da escritura pública que outorgar as consequentes alterações.
+
+Paços do Govêrno da República, 22 de Abril do 1921. —O Ministro do Trabalho, José Domingues dos Santos. — ope
+
+Dirceção das Bólsas Sociais do Trabalho, Estatística a Defesa Económica
+
+Por ter saído com inexactidões novamente se publica o Regulamento dos Tribunais Arbitrais de Previdência Social, aprovado pelo decreto n.º 7:400, de 17 de Março de 1921: .
+
+Regulamento dos Tribunais Arbitrais de Previdência Social
+
+CAPÍTULO 1
+
+Da constituição e distribuição dos tribunais
+
+Artigo 1.º Os Tribunais Arbitrais de Previdência Social, que substituem para todos os efeitos os antigos tribunais arbitrais das associações de socorros mútuos, são constituídos por um presidente e quatro vogais efectivos - é outros tantos substitutos.
+
+8 1.º E são compreendidos na esfera executiva dos serrigos externos do Instituto de Seguros Sociais Obrigatórios e de Previdência Geral e inteiramente integrados no artigo 4.º do decreto com fôrça de lei n.º 5:640.
+
+S 2.º Os presidentes dos Tribunais Arbitrais de Previdência Social são os chefes das circunscrições de previdência social respectivas, tendo por substitutos os seus adjuntos, nos casos de impedimento legal.
+
+8 3.º Três dos vogais efectivos e outros tantos suplentes representam em cada tribunal a mutualidade obrigatória e a livre, e são tirados à sorte de entre os delegados eleitos bienalmente para tal fim pelas assembleas gerais das colectividades mutualistas existentes na cidade onde funciona o competente tribunal arbitral, não podendo a votação recair senão em indivíduos que façam parte das mesmas assembleas.
+
+§ 4.º O mandato dos representantes das mutualidades dura dois anos e pode ser renovado pelas assembleas gevais que o conferiram. -
+
+8 5.º Os presidentes dos tribunais arbitrais indicarão a cada colectividade o número de delegados que tem de eleger para o sorteio referido no § 3.º, tendo em vista que o número total dos delegados deve ser o triplo do número total dos vogais efectivos e suplentes a sortear.
+
+8 6.º Pelo menos um dos vogais efectivos e um dos substitutos serão tirados, para cada tribunal, de entre os delegados das mutualidades obrigatórias dos concelhos onde funcionem os tribunais arbitrais.
+
+87º O sorteio dos vogais efectivos e suplentes dos tribunais arbitrais terá lugar nas respectivas sedes, sob a direcção do respectivo presidente, na segunda quinzona do mês de Dezembro, e os delegados a sortear serão eleitos em Novembro ou na primeira quinzena de Dezembro, por ocasião da eleição dos corpos gerentes

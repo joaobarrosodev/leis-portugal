@@ -1,0 +1,130 @@
+---
+schema_version: '1.0'
+id: eu:celex:31995R2846:por
+title: REGULAMENTO (CE) Nº 2846/95 DA COMISSÃO de 7 de Dezembro de 1995
+short_title: null
+summary: REGULAMENTO (CE) Nº 2846/95 DA COMISSÃO de 7 de Dezembro de 1995 que revoga o Regulamento (CE) nº 1788/95 relativo
+  à suspensão da pesca do badejo por navios arvorando pavilhão de França
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1995/2846
+official_date: null
+publication_date: '1995-12-09'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 296 de 9.12.1995
+  number: '296'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/67cc9455-0b23-4491-b0eb-0852a37196e2.0011.02/DOC_1
+entry_into_force_dates:
+- '1995-12-10'
+end_of_validity_date: '1995-12-10'
+legal_status: not_in_force
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31995R2846
+  eli: http://data.europa.eu/eli/reg/1995/2846/oj
+  oj: oj:JOL_1995_296_R_0015_027
+  dre: null
+  dre_path: null
+  internal: eu:celex:31995R2846:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31995R2846
+  metadata_url: http://publications.europa.eu/resource/cellar/67cc9455-0b23-4491-b0eb-0852a37196e2.0011
+  content_url: http://publications.europa.eu/resource/cellar/67cc9455-0b23-4491-b0eb-0852a37196e2.0011.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:17Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-05T06:01:47.612+02:00'
+integrity:
+  source_sha256: 16b18e2075779feade5a30df0669aa2a0bc2e6919ec2cefe3e8e814922ac1f74
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:17Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- França
+- direitos de pesca
+- pavilhão de navio
+- peixe de água salgada
+- quota de pesca
+- zona de pesca
+relationships:
+- type: based_on
+  target: celex:31993R2847
+  label: null
+  source: http://publications.europa.eu/resource/cellar/abefb47d-5ddd-4bbf-89da-9d8b447f9228
+  date: '1993-10-20'
+- type: repeals
+  target: celex:31995R1788
+  label: null
+  source: http://publications.europa.eu/resource/cellar/3400c769-0449-45b0-91d8-7fc22e4ca636
+  date: '1995-07-26'
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Classes XHTML do CELLAR (oj-ti-art / title-article-norm)
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:17Z'
+  warnings:
+  - Não foi detetado o título principal no XHTML.
+  errors: []
+---
+
+# REGULAMENTO (CE) Nº 2846/95 DA COMISSÃO de 7 de Dezembro de 1995
+
+REGULAMENTO (CE) Nº 2846/95 DA COMISSÃO de 7 de Dezembro de 1995 que revoga o Regulamento (CE) nº 1788/95 relativo à suspensão da pesca do badejo por navios arvorando pavilhão de França
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta o Regulamento (CEE) nº 2847/93 do Conselho, de 12 de Outubro de 1993, que institui um regime de controle aplicável à política comum das pescas (1), e, nomeadamente, nº 3 do seu artigo 21º,
+
+Considerando que o Regulamento (CE) nº 1788/95 da Comissão (2), proibia a pesca do badejo nas águas da divisão CIEM VIII efectuada por navios arvorando pavilhão de França ou registados em França;
+
+Considerando que a Espanha transferiu, em 13 de Outubro de 1995, a favor de França, 1 500 toneladas de badejos nas águas da divisão CIEM VIII; que a pesca do badejo nas águas da divisão CIEM VIII pelos navios arvorando pavilhão de França ou registados em França deveria ser, por conseguinte, autorizada; que é conveniente, portanto, revogar o Regulamento (CE) nº 1788/95 da Comissão,
+
+ADOPTOU O PRESENTE REGULAMENTO:
+
+###### Artigo 1º
+
+Fica revogado o Regulamento (CE) nº 1788/95.
+
+###### Artigo 2º
+
+O presente regulamento entra em vigor no dia seguinte ao da sua publicação no Jornal Oficial das Comunidades Europeias.
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-membros.
+
+Feito em Bruxelas, em 7 de Dezembro de 1995.
+
+Pela Comissão Emma BONINO Membro da Comissão

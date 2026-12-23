@@ -109,7 +109,7 @@ I - Dados pessoais
 
 Nome: Maria de Fátima Gapete Cabreirinha Tique
 
-Data de nascimento: 10.09.1961
+Data de nascimento: [data]
 
 II - Formação Académica:
 

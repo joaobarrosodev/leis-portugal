@@ -115,7 +115,7 @@ Notas curriculares
 
 Sónia Maria Cardoso Figueiredo
 
-Data de nascimento: 31 de janeiro de 1976 Formação académica e experiência profissional:
+Data de nascimento: [data] Formação académica e experiência profissional:
 
 Licenciatura em Antropologia pela Universidade Técnica de Lisboa - Instituto Superior de Ciências Sociais e Políticas - ISCSP (2023/2007);
 
@@ -177,7 +177,7 @@ De setembro de 1993 a abril de 2015, exerceu funções no Gabinete de Estratégi
 
 Carla Maria Olivença Ventura
 
-Nascida a 2 de setembro de 1973, em Santa Maria da Devesa - Castelo de Vide Formação académica e formação específica relevante:
+Nascida a [data], em Santa Maria da Devesa - Castelo de Vide Formação académica e formação específica relevante:
 
 Licenciada em Sociologia pela Universidade da Beira Interior, com Estudos Pós-Graduados em Políticas Públicas e Curso Avançado em Gestão Pública, pelo ISCTE_IUL Experiência Profissional mais relevante:
 

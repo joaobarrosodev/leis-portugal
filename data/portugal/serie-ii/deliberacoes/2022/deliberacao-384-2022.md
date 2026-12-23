@@ -109,7 +109,7 @@ I - Dados pessoais
 
 Nome: Pedro Jorge Salgado
 
-Data de nascimento: 06.07.1973
+Data de nascimento: [data]
 
 II - Habilitações Académicas
 

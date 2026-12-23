@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27046-1936-322153
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27046-1936-322153
+  content_url: https://files.diariodarepublica.pt/1s/1936/09/22800/11351137.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:25:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e69ee3bc7b0ef863afce9c8001c3fa8685c9f366f4e7a239daec5eae5aab1070
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,174 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:25:16Z'
+  checked_at: '2026-12-23T14:48:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27046
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/09/22800/11351137.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/09/22800/11351137.pdf)
+
+Sendo necessário regulamentar o serviço de abastecimento de água à vila de Sobral de Monte Agraço, para execução do que dispõe o artigo 9.º do decreto-lei n.º 26:693, de 23 de Maio de 1936;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º À Câmara Municipal de Sobral de Monte Agraço fornece água para quaisquer usos na área servida pela rêde geral de distribuição, nas condições dêste regulamento.
+
+Art. 2.º A água será fornecida ininterruptamente, de dia e de noite, salvo caso de fôrça maior, não tendo os consumidores neste caso direito a qualquer indemnização.
+
+Art. 8.º As canalizações de água compreendem duas partes: as canalizações exteriores, que abrangem a rêde geral de distribuição e os ramais de ligação aos prédios, e as canalizações interiores ou particulares, que são as feitas no interior dos prédios.
+
+Art. 4.º Compete exclusivamente à Câmara Municipal de Sobral de Monte Agraço estabelecer todas as canalizações exteriores, as quais ficam constituindo propriedade sua.
+
+§ 1.º Pelo estabelecimento dos ramais de ligação será cobrada dos proprietários dos prédios a importância correspondente à respectiva despesa. RN
+
+§ 2.º Para os efeitos do § 1.º são os proprietários obrigados a depositar prêviamente na tesouraria da Câmara a importância orçamentada do custo dos referidos ramais.
+
+Art. 5.º A conservação, reparações e renovação dos ramais de ligação ficam a cargo da Câmara Municipal de Sobral de Monte Agraço, sendo as despesas das obras de renovação de conta dos proprietários dos prédios respectivos.
+
+Art. 6.º Para os prédios situados fora das zonas abrangidas pela rêde geral de distribuição a Câmara Municipal resolverá as condições em que poderá ser estabelecida a ligação.
+
+Art. 7.º As canalizações interiores, e bem assim a sua conservação, modificações e renovação, serão executadas por pessoal à escolha dos interessados, mas devidamente autorizado pela Câmara Municipal.
+
+Art. 8.º Para os efeitos do artigo anterior haverá na Câmara Municipal de Sobral de Monte Agraço um livro de registo, no qual serão inscritos os canalizadores que o requeiram e sejam considerados profissionalmente habilitados.
+
+S§ 1.º As emprêsas ou sociedades que se dediquem a trabalhos de canalização de águas poderão também inscrever-se no registo da Câmara desde que indiquem um técnico responsável.
+
+§ 2.º Pela inscrição a que se refere êste artigo será cobrada a taxa fixa e única de 108. * é
+
+Art. 9.º Em Sobral de Monte Agraço, nas ruas ou zonas em que se ache estabelecida a rêde de distribuição de águas, é obrigatório instalar as canalizações domiciliárias e fazer a sua ligação à rêde, para todos os prédios de rendimento colectável igual ou superior a 1008.
+
+S§ único. A obrigação de que trata êste artigo pertence sempre ao proprietário, ainda que o prédio se encontre sob o regime de usufruto.
+
+Art. 10.º A Câmara Municipal mandará afixar editais estabelecendo o prazo, não inferior a trinta dias, para os proprietários dos prédios a que se refere o artigo 9.º darem cumprimento ao disposto no mesmo artigo.
+
+S§ 1.º Terminado o prazo fixado nos editais, o proprietário que lhes não der cumprimento incorre na multa de 3008 prescrita no artigo 28.º do decreto n.º 13:166, de 28 de Janeiro de 1927, e a Câmara poderá mandar proceder imediatamente à referida instalação, devendo o pagamento da despesa ser feito pelo interessado, dentro do prazo de trinta dias, a contar da data em que ficar concluída a ligação à rêde e colocado o contador.
+
+§ 2.º Caso os proprietários dos prédios a que se refere êste artigo não cumpram o determinado no § 2.º do artigo 4.º, a Câmara fará a montagem do ramal de ligação e procederá à cobrança coerciva da respectiva importância.
+
+Art. 11.º Todas as instalações de canalização interior e suas modificações ficam sujeitas à inspecção e aprovação da Câmara, não podendo ser feita a ligação .à rêde nem colocado o contador sem que as referidas instalações ou modificações sejam aprovadas.
+
+Art. 12.º Para os efeitos do artigo anterior, terminados os trabalhos deverá o interessado fazer a respectiva comunicação, por escrito, à Câmara, que deverá proceder à inspecção dentro do prazo de dez dias.
+
+§ 1.º Se a instalação não merecer aprovação, deverão ser indicadas pela Câmara as alterações a executar é, findos os trabalhos respectivos, proceder-se-á como ficou dito no corpo dêste artigo.
+
+§ 2.º As inspecções a que se refere êste artigo não acarretam encargos de espécie alguma para os interessados.
+
+Art. 13.º É expressamente proibido efectuar modificações na canalização já estabelecida e aprovada, sem prévia autorização da Câmara Municipal.
+
+Art. 14.º O fornecimento da água será feito, por via de regra, por meio de contadores devidamente selados.
+
+Art. 15.º Os contadores serão fornecidos pela Cãmara Municipal, por aluguer, ao preço de 2$50 por mês (ou fracção), quando o diâmetro da tubuladura seja igual ou inferior a 15 milímetros, e de 4850 quando seja superior.
+
+Art. 16.º As dimensões e localização dos contadores serão fixadas, para cada caso, pela Câmara Municipal, tendo em vista a facilidade de leitura e fiscalização.
+
+Art. 17.º À colocação e retirada dos contadores é exclusivamente das atribuições da Câmara Municipal.
+
+§ 1.º É expressamente proibido aos consumidores modificar a posição ou ligações dos contadores ou violar os selos.
+
+§ 2.º O consumidor fica responsável pelo contador alugado e por qualquer dano nêle causado, exceptuando-se as deteriorações provenientes do uso normal.
+
+§ 3.º Qualquer irregularidade no funcionamento dos contadores ou violação dos selos deve ser comunicada imediatamente à Câmara. R
+
+Art. 18.º A Câmara Municipal poderá proceder à verificação do contador ou à sua substituição quando fôr julgado conveniente, sem qualquer encargo para o consumidor.
+
+Art. 19.º Qualquer consumidor pode requisitar à Càmara Municipal à verificação do contador que utiliza, podendo assistir a esta operação o interessado ou um técnico da sua confiança.
+
+§ 1.º A verificação custará 108, a pagar pelo consumidor, excepto se fôr comprovada irregularidade no funcionamento do contador, caso êste em que será gratuita.
+
+§ 2.º Na aferição haverá uma tolerância de mais ou menos 5 por cento.
+
+Art. 20.º Os pedidos para fornecimento de água serão feitos por escrito em impresso apropriado, fornecido gratuitamente pela Câmara Municipal.
+
+Art. 21.º Autorizado o fornecimento, deverá o interessado efectuar na tesouraria municipal um depósito para garantia do pagamento da água consumida e do aluguer do contador.
+
+§ 1.º Este depósito será da quantia de 20$ para os consumidores que utilizem contador de 12 a 15 milímetros e de 100$ para os que utilizem contador de mais “de 15 milímetros, podendo ser substituído por um têrmo de responsabilidade de uma firma comercial ou industrial.
+
+§ 2.º Poderá a Câmara Municipal exigir que o depósito seja elevado até à importância correspondente ao consumo trimestral médio, se esta importância fôr superior à indicada no parágrafo anterior.
+
+§ 3.º Para os serviços do Estado e para os estabelecimentos de assistência pública e de beneficência será dispensado o depósito de garantia.
+
+Art. 22.º Se o consumidor deixar de o ser, e não levantar o seu depósito de garantia dentro do prazo de três anos, o referido depósito reverterá a favor da caixa de reformas e pensões do pessoal ou, se a não houver, a favor do cofre municipal. .
+
+Art. 23.º Os moradores dos prédios onde esteja instalada canalização de água são obrigados ao pagamento do consumo mínimo mensal de 3 e 5 metros cúbicos de água, de acôrdo com a seguinte tabela:
+
+a) Nos prédios cujo rendimento colectável fique compreendido entre 1004 e 2008, consumo mínimo mensal de 3 metros cúbicos;
+
+b) Nos prédios cujo rendimento colectável seja superior a 2008, consumo mínimo mensal de 5 metros cúbicos. ,
+
+§ único. Cabe aos consumidores o pagamento do aluguer dos contadores.
+
+Art. 24.º O mínimo de consumo mensal poderá ser reduzido quando a Câmara Municipal assim o entender.
+
+Art. 25.º O consumidor que mudar de residência deverá participá-lo, por escrito, à Câmara Municipal, para cessar a sua responsabilidade pelo consumo de água e aluguer do contador.
+
+Art. 26.º Durante o período de amortização do empréstimo contraído pela Câmara Municipal de Sobral de Monte Agraço para realização das obras de abastecimento de águas à vila, o preço de venda da água ao. público será de 2850 por metro cúbico.
+
+§ 1.º A Câmara Municipal poderá conceder uma redução até 50 por cento no preço' de venda da água para os serviços públicos e estabelecimentos de assistência.
+
+§ 2.º O preço de venda da água poderá ser reduzido quando a Câmara o julgar conveniente. No entanto, findo o período de amortização do empréstimo, não poderá exceder 1850 por metro cúbico.
+
+Art. 27.º O consumo será lido mensalmente nos contadores, devendo os leitores deixar à disposição de cada consumidor um boletim com o resultado da leitura.
+
+§ único. Não se conformando com o resultado da leitura, poderá o consumidor apresentar a, devida reclamação dentro do prazo de três dias, a qual será julgada e resolvida pela Câmara Municipal.
+
+Art. 28.º Quando por motivo de suspensão ou irregularidade do funcionamento do contador a leitura dêste não deva ser aceita, o consumo será calculado pela média de consumo de igual mês dos anos ante-, riores.
+
+Art. 29.º A cobrança da importância do consumo e do aluguer do contador será feita depois de decorrido o prazo a que se refere o § único do artigo 27.º
+
+Art. 30.º Os cobradores apresentarão os recibos para pagamento em casa dos consumidores uma só vez por mês. Se não fôr efectuado o pagamento, deixarão aviso da importância em débito, com a indicação do prazo dentro do qual a referida importância deverá ser paga na tesouraria municipal.
+
+§ único, Se o recibo não fôr pago dentro do prazo estabelecido, a cobrança será feita coercivamente.
+
+Art. 31.º O consumidor que se ausentar temporáriamente poderá ser dispensado da obrigatoriedade do pagamento do consumo mínimo durante a sua ausência, não sendo levados em conta, para êste efeito, períodos inferiores a trinta dias.
+
+§ 1.º Para os efeitos dêste artigo o consumidor deverá comunicar prêviamente, por escrito, à Câmara Municipal tanto a data do início da sua ausência como a do seu regresso.
+
+§ 2.º Recebida a comunicação de ausência, será interrompido o fornecimento de água e feita a leitura do contador para efeitos de cobrança.
+
+§ 3.º Comunicado o regresso do consumidor, será restabelecida a ligação de água, o que implica o pagamento da quantia fixa e única de 108.
+
+Art. 82.º Todo o indivíduo que danificar ou utilizar indevidamente qualquer instalação, acessório ou aparelho de manobra das canalizações exteriores incorrerá na multa de 508 a 2008, arbitrada conforme as cireunstâncias.
+
+Art. 38.º Todo o indivíduo que consentir ou executar modificações na canalização interior já estabelecida e aprovada, sem prévia autorização da Câmara Municipal, incorrerá na multa de 508.
+
+§ único. Se a modificação consistir numa ligação para outro prédio, a multa será de 2008. e
+
+Art. 34.º Todo o indivíduo que modificar a posição ou ligações, ou violar os selos do contador ou &onsentir que outrem o faça, incorrerá na multa de 1008.
+
+Art. 35.º Todo o indivíduo que consentir ou executar qualquer modificação na canalização entre o contador e a conduta de distribuição, ou empregar qualquer meio fraudulento para utilizar água da rêde sem a pagar, incorrerá na multa de 3008.
+
+Art. 36.º “No caso de reincidência, todas as multas fixadas nos artigos 32.º a 35.º serão elevadas para O dôbro. ,
+
+Art. 37.º Do produto das multas consignadas neste regulamento reverterão 20 por cento a favor do agente que lavrar o competente auto, e o restante constituirá receita da caixa de reformas e pensões do pessoal ou, se esta não estiver organizada, reverterá a favor do cofre municipal.
+
+Art. 38.º O pagamento da multa não isenta o transgressor da responsabilidade civil por perdas e danos nem de qualquer procedimento criminal a que der motivo. :
+
+Art. 39.º Quando o infractor dás disposições do presente regulamento fôr menor, responderá pela multa o responsável legal.
+
+Art. 40.º Além das penalidades previstas neste regulamento, poderá a Câmara Municipal, se assim o julgar conveniente, suspender ou fazer cessar o fornecimento de água nos seguintes casos:
+
+1.º Quando o consumidor faltar pela terceira vez ao pagamento do seu consumo no prazo estabelecido ;
+
+2.º Quando o consumidor não consentir a entrada do pessoal da Câmara em sua casa, para verificação ou substituição do contador, contagem da água consumida ou inspecção da canalização ;
+
+8.º Quando o consumidor empregar qualquer meio fraudulento para gastar água sem a pagar.
+
+Art. 41.º Serão eliminados do registo a que se refere o artigo 8.º os canalizadores ou emprêsas que, nos termos dêste regulamento, tenham sofrido a aplicação de multas que, somadas, perfaçam ou excedam a importância de 6008.
+
+Art. 42.º As cláusulas do presente regulamento consideram-se livremente aceitas pelos consumidores, podendo ser aplicadas sem aviso prévio.
+
+Art. 43.º Será fornecido um exemplar do presente regulamento a todas as pessoas que o desejem, mediante o pagamento da quantia correspondente ao seu custo.
+
+Publique-se e cumpra-se como nêle se contém. Paços do Govêrno da República, 28 de Setembro de 1936. — António Óscar DE FRAGoso CARMONA — Ántónio de Oliveira Salazar — Mário Pais de Sousa — Joaquim José de Andrade e Silva Abranches.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57940
 title: Autorização da CNPD n.º 7314/2013
 short_title: null
-summary: MARIA CACILDA LIMA NATÁRIO BORGES — Video- Miranda do Corvo
+summary: '[nome] — Video- Miranda do Corvo'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA CACILDA LIMA NATÁRIO BORGES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc.454/11 1 T
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 7314 12013
-Maria Cacilda Lima Natário Lourenço Borges veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na Rua do Cruzeiro, n.º67, loja 10 em Miranda do Corvo (Farmácia Lima Natário).
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento sito na [morada]).
 Não existe comissão de trabalhadores.
 O sistema é constituído por 3 câmaras que abrangem a área de atendimento e a zona de receção de encomendas.
 Verifica-se que a utilização do sistema agora notificado se destina a assegurar a «proteção de pessoas e bens».
@@ -87,7 +87,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infração.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (1).
 Considera-se, por isso, legítimo o tratamento - autorizando-se o tratamento (artigo 7.°, n.º 2 e 28.°, n.º 1, alínea a), da LPD) - devendo ser observadas, ainda, os seguintes termos:
-1. Responsável pelo tratamento - Maria Cacilda Lima Natário Lourenço Borges.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

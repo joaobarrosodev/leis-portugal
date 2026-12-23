@@ -85,7 +85,7 @@ Relator. Conselheiro Monteiro Diniz
 
 Acordam no Tribunal Constitucional:
 
-Nos presentes autos de recurso de constitucionalidade em que é recorrente o Ministério Público e recorrido A., residente na Rua …, n.º …, Oliveira do Douro, Vila Nova de Gaia, julga-se válida, em conformidade com o disposto no artigo 681.º do Código de Processo Civil, analogicamente aplicável, a desistência do recurso constante de do documento de fls. 14.
+Nos presentes autos de recurso de constitucionalidade em que é recorrente o Ministério Público e recorrido A., residente na [morada] com o disposto no artigo 681.º do Código de Processo Civil, analogicamente aplicável, a desistência do recurso constante de do documento de fls. 14.
 
 Lisboa, 10 de Julho de 1987
 

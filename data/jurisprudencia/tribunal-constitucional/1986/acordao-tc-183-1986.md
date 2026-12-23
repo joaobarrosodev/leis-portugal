@@ -87,7 +87,7 @@ Acordam no Tribunal Constitucional:
 
 I. A questão
 
-1- A. Lda, com sede na Quinta do Mocho, Zona Industrial, em Santarém, instaurou no 1.º Juízo Cível da comarca do Porto, contra B., residente na Rua …, .., Porto, que adopta, na sua actividade comercial, a designação de “ Guimar Rádio”, acção executiva para pagamento de quantia certa, com processo ordinário, titulada por uma letra de câmbio emitida e pagável em território português, na qual foi proferido despacho de indeferimento liminar parcial relativamente ao pedido de juros moratórios excedente à taxa anual de 6% (seis por cento). Em abono deste despacho, remeteu-se para dois apontamentos juntos por fotocópia, dos quais se colhe a ideia nuclear que presidiu à sua emissão.
+1- A. Lda, com sede na Quinta do Mocho, Zona Industrial, em Santarém, instaurou no 1.º Juízo Cível da comarca do Porto, contra B., residente na [morada], que adopta, na sua actividade comercial, a designação de “ Guimar Rádio”, acção executiva para pagamento de quantia certa, com processo ordinário, titulada por uma letra de câmbio emitida e pagável em território português, na qual foi proferido despacho de indeferimento liminar parcial relativamente ao pedido de juros moratórios excedente à taxa anual de 6% (seis por cento). Em abono deste despacho, remeteu-se para dois apontamentos juntos por fotocópia, dos quais se colhe a ideia nuclear que presidiu à sua emissão.
 
 Além de outras considerações, importa agora reter as seguintes:
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10121-1924-556399
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10121-1924-556399
+  content_url: https://files.diariodarepublica.pt/1s/1924/09/21600/13551355.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:47:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 39a932fe4381a0bc10928d6a68ef3f5ec54ac60adeccd801544de64d0f2dea55
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:47:53Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10121
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/21600/13551355.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/21600/13551355.pdf)
+
+. Hei por bem, sob proposta do Presidente do Ministério e Ministro do Interior, e usando da autorização expressa no artigo 26.º da lei n.º 1:452, de 20 de Julho de 1923, depois de aprovado pelo Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º As gratificações mensais correspondentes aos cargos que os oficiais da guarda nacional republicana desempenham serão desde 1 de Julho último as que vão a seguir indicadas:
+
+Comandante geral. . . . 2. «+... . 525800 Segundo comandante geral. . .. ... 180400 Adjunto do segundo comandante geral. . 120800 Comandantes e segundos comandantes do regimento o batalhões e oficiais superio-
+
+Tes. crer B1Ã0OO Comandantes de esquadras e companhias ecapitios . «cc cc. 68300 Subaltornos . . .....c.ccc. 0... 45500 A 0 7 e A
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior e o Ministro das Finanças assim o tenham entendido e façam executar. Paços do Govêrno da República, 25 de Setembro de 1924. — MaxvzL Teixeira Goues — Alfredo Rodrigues Gaspar — Duniel José Rodrigues.
+
+GO SDS ID COS DO COCO GU DLC OSSOS soco
+
+EINISTÉRIO DAS FINANÇAS
+
+Diracção Geral cas Contribuições e Impostos

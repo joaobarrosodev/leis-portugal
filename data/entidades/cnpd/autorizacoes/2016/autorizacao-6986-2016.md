@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:93130
 title: Autorização da CNPD n.º 6986/2016
 short_title: null
-summary: David Martins Cardoso — Gestão de Processos Clínicos
+summary: '[nome] — Gestão de Processos Clínicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: David Martins Cardoso'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 6798/2016 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 6986/2016 1 - O Pedido
-David Martins Cardoso - Consultório Dentário, notificou à Comissão Nacional de
+[nome] - Consultório Dentário, notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
 O requerente presta serviços de odontologia.
 Os dados pessoais objeto de registo são os seguintes: Nome, idade, morada, localidade, subsistema de saúde, n.º de contribuinte, doenças, alergias, medicação.
@@ -121,7 +121,7 @@ Processo n° 6798/2016 3
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.º da LPDP, a CNPD autoriza o tratamento notificado, consignando o seguinte:
-Responsável: David Martins Cardoso - Consultório Dentário;
+Responsável: [nome] - Consultório Dentário;
 Finalidade: Gestão de processos clínicos;
 Categorias de dados pessoais tratados: Nome, idade, morada, localidade, subsistema de saúde, n.° de contribuinte, doenças, alergias, medicação;
 Comunicação de dados: Não há;

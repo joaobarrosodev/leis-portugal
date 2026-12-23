@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40396-1955-247271
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40396-1955-247271
+  content_url: https://files.diariodarepublica.pt/1s/1955/11/25600/10441044.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:59:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a3abef80f1ebb6b75dcd2b88c665189042bfe4fcb2e31d179545fccfb9fe10ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,92 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:59:24Z'
+  checked_at: '2026-12-23T14:49:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40396
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/11/25600/10441044.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/11/25600/10441044.pdf)
+
+Vistos os n.º 6.º, 7.º e 12.º do artigo 4.º e o § único do artigo 3.º da Reforma Aduaneira, aprovada pelo Decreto-Lei n.º 31 665, de 22 de Novembro de 1941;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É eliminado o artigo 932 da pauta de importação.
+
+Art. 2.º É alterado pela seguinte forma o texto do artigo 970 da pauta de importação :
+
+Artigo 970 — Cachimbos, boquilhas e respectivas peças separadas. '
+
+Art. 3.º São inseridos na pauta de importação os artigos 145-B e 651-A, com a redacção seguinte:
+
+Artigo 145-B — Soluções de betumes, naturais ou artificiais, em hidrocarbonetos impróprias para utilização em pintura:
+
+Pauta máxima — quilograma g10.
+
+Pauta mínima — quilograma 805.
+
+Aparelhos:
+
+Artigo G61-A —— de sinalização, sonoros, não compreendendo os que se destinem aos portos, costas, campos de aviação e rotas de navegação aérea:
+
+Pauta máxima — quilograma 870.
+
+Pauta mínima — quilograma 835.
+
+Art. 4.º São eliminadas do índice remissivo da pauta de importação as rubricas seguintes :
+
+Betumes naturais ou artificiais:
+
+Solvidos em benzol, toluol, xilol ou outros hidrocarbonetos, próprios para pintura 1087 Papel:
+
+Reforçado com fios ou tecidos. . ... . 932 Art. 5.º À redacção da rubrica do índice remissivo da pauta de importação :
+
+Aparelhos :
+
+Sonoros, luminosos e radioeléctricos para sinalização de portos, costas, campos de aviação e rotas de navegação aérea e respectivos acessórios, quando importados conjuntamente. . +... .... 656 a 660 é assim alterada :
+
+Aparelhos:
+
+Luminosos e radioeléctricos para sinalização de portos, costas, campos de aviação e rotas de navegação aérea e respectivos acessórios, quando importados conjuntamente. . 656 a 660
+
+1... . ..
+
+Sonoros :
+
+Para sinalização de portos, costas, campos de aviação c rotas de navegação aérea e respectivos acessórios, quando importados conjuntamente 656 a 660 Não especificados . ........ Go1-A Art. 6.º São introduzidas no índice remissivo da pauta de importação as seguintes rubricas e respectivas remissões:
+
+Asfaltos solvidos em hidrocarbonetos. V. Solução de betumes, naturais ow artificiais, em hidrocarbonetos.
+
+Betumes solvidos em hidrocarbonetos. V. Soluções de betumes, naturais ou artificiais, em hidrocarbonetos.
+
+Cartão:
+
+Reforçado com fios ou tecidos. . .... 907 Cartolina:
+
+Reforçada com fios ou tecidos . 9O7-A Filtros:
+
+Para boguilhas e cachimbos. . ..... 970 Papel:
+
+- Reforçado com fios ou tecidos. . .... 936-H Peças separadas, diversas:
+
+De cachimbos e boguilhas ....... 970 Soluções de betumes, naturais ou artificiais, em hidrocarbonetos : '
+
+Próprias para pintura ......... 1087 Impróprias para pintura, ....... 145-B Art. 7.º As mercadorias classificadas pelos artigos 145-B e 651-A da pauta de importação ficam sujeitas a despacho por declaração obrigatória.
+
+Art. 8.º À sinopse do índice remissivo da pauta de importação deverá ser alterada de harmonia com o estabelecido no presente decreto.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 23 de Novembro de 1955. — Fraxcisco Hiaino CRraveIRO Lopes — António de Oliveira Salazar — Antônio Munuel Pinto Bar-

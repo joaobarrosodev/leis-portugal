@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:478
 title: Autorização da CNPD n.º 158/2008
 short_title: null
-summary: SALVADOR MANUEL CORREIA MASSANO CARDOSO — Estudo observacional
+summary: '[nome] — Estudo observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: SALVADOR MANUEL CORREIA MASSANO CARDOSO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n° 4106/07
-AUTORIZAÇÃO N° 158/2008 1 - Salvador Manuel Correia Massano Cardoso, médico epidemiologista, vem notificar à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais que se propõe levar a efeito com a finalidade de elaboração de um estudo observacional multicêntrico, a nível nacional e regional, com o objectivo de calcular dados epidemiológicos de incidência, prevalência e mortalidade do cancro colo-rectal.
+AUTORIZAÇÃO N° 158/2008 1 [nome], médico epidemiologista, vem notificar à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais que se propõe levar a efeito com a finalidade de elaboração de um estudo observacional multicêntrico, a nível nacional e regional, com o objectivo de calcular dados epidemiológicos de incidência, prevalência e mortalidade do cancro colo-rectal.
 Para o efeito, propõe-se proceder a um registo dinâmico que permita efectuar uma caracterização detalhada da população em função de vários parâmetros, nomeadamente, demografia, diagnóstico e terapêutica, mediante recolha de dados de doentes que sofrem de cancro colo-rectal nos respectivos processos clínicos e da elaboração de um questionário de que foi junto modelo com o formulário.
 As variáveis registadas são: data e local de nascimento, sexo, estado civil, residência, nível académico, classificação profissional, situação laboral, dados antropométricos, hábitos tabágicos do doente e da família, consumo de bebidas alcoólicas e de café, hábitos alimentares, prática de exercício físico, antecedentes familiares, exames médicos, tipos de patologias de que sofre, data do diagnóstico, diagnóstico, meios de diagnóstico, estádio da doença, terapêutica, toxicidades da terapêutica, hospitalizações.
 É recolhido o consentimento informado dos titulares dos dados pelo requerente.
@@ -105,7 +105,7 @@ DE PROTECÇÃO DE DADOS metodologia. Por outro lado, e porque o titular terá de
 No caso em apreço, a minuta de declaração proposta não satisfaz, pois, os referidos requisitos legais, pelo que deverá ser substituída por outra que assegure ao titular dos dados, no momento da recolha destes, o direito à informação, nos termos estabelecidos no artigo 10° da Lei 67/98, de 26.10, dando-lhe igual conhecimento do direito de acesso e de rectificação, de acordo com o preceituado no artigo 11° do mesmo diploma.
 A informação tratada é recolhida de forma lícita (artigo 5°, n.º1 alínea a) da Lei 67/98), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo) e a informação recolhida não é excessiva.
 3 - Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na Deliberação n° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais notificado, com as condições supra referidas, consignando-se o seguinte:
-Responsável pelo tratamento: Salvador Manuel Correia Massano Cardoso
+Responsável pelo tratamento: [nome]
 Finalidade do tratamento: elaboração de um estudo observacional multicêntrico, a nível nacional e regional, com o objectivo de calcular dados epidemiológicos de incidência, prevalência e mortalidade do cancro colo-rectal.
 Categoria de Dados: código do doente, data e local de nascimento, sexo, estado civil, residência, nível académico, classificação profissional, situação laboral, dados antropométricos, hábitos tabágicos do doente e da família, consumo de bebidas
 Rua de São Bento, 148 - 3.° - 1200-821 LISBOA - Telefone: 213 928 400 - Fax: 213 976 832

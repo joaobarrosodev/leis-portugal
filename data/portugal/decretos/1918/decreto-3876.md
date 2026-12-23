@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3876-1918-405159
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3876-1918-405159
+  content_url: https://files.diariodarepublica.pt/1s/1918/03/04100/01490150.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:06:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ae474e6a536b597b60208ff43093e2f6ebf16b6ccc92c7f8f0bc9ef4a927f48b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:06:41Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3876
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04100/01490150.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04100/01490150.pdf)
+
+Considerando que ao Ministro das Finanças cumpre, por virtude do dispesto no § 1.º do artigo 7.º do decreto com fôrça de lei de 21 de Outubro de 1907, denegar autorização para se constituírem sociedades de seguros, ou se aumentar o capital respectivo, quando o projecto de estatutos ou da sua reforma e as bases propostas não ofereçam garantias bastantes a0s segurados;
+
+Considerando que, para bem se garantirem os interêsses dos segurados, é indispensável averiguar a seriedade da subscrição do capital, que serve de caução subsidiá-rix das operações sociais nos termos do § 1.º do artigo 162.º do Código Comercial e do artigo 13.º, n.º 5.º, do. decreto citado :
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o se-'guinte:
+
+Artigo 1.º Não se poderá autorizar a constituição definitiva de sociedades de seguros, ou o aumento do capital respectivo, quando se não justifique o valor atribuído aos contingentes que não consistam em dinheiro, e não se mostre a solvabilidade dos subscritores cujo contingente pecuniário deva ser em parte pago depois de se lavrar a escritura de constituição defintiva da sociedade ou de aumento de capital.
+
+8 1.º Para os efeitos deste artigo poderão os requerentes da autorização produzir declarações ou informações de sociedades bancárias ou outras, relátórios de pessoas peritas, certidões extraídas das matrizes de registo predial ou do comercial, certidões de lançamento ou pagamento de quaisquer impostos ou outros documentos que constituam prova directa ou presunção de valor dos contingentes em espécie ou da solvabilidade dos subscritores.
+
+8 2.º Poderá o Conselho de Seguros oficiar aos requerentes para que em prazo determinado prestem mais informações ou apresentem novos documentos.
+
+8 3.º O Ministro das Finanças decidirá sobre o pedido de autorização, à vista dos factos que o parecer do Conselho de Seguros declarar notórios, dos que se mostrem provados, e daqueles que, não podendo. fácilmente ser objecto de prova directa, se devam razoávelmente presumir em virtude dos relatórios, declarações, informações e mais documentos produzidos.
+
+Art. 2.º As acções que as sociedades de seguros emitam na vigência dêste decreto não podem ser negociadas senão depois de realizado o. pagamonto de 50 por cento do seu valor nominal. . .
+
+Art. 3.º Não é permitida a exoneração de responsabilidade dos transmitentes de acções que as sociedades de seguros emitam na vigência do presente decreto, sem que se mostre a solvabilidade dos tomadores pela forma prescrita no artigo 1.º e seus parágrafos para os subscritores. o
+
+Art. 4.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da República, 1 de Março de 1918. — Sidónio Pais — Antônio Maria de Azevedo Machado Santos — Alberto de Moura Pinto — António dos Santos Viegas — António 'Aresta Branco — Francisco Xavier Esteves —Jodo Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior. .

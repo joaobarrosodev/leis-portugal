@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:57293
 title: Autorização da CNPD n.º 6752/2013
 short_title: null
-summary: Catarina Sobral Blanco Limbert — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Catarina Sobral Blanco Limbert'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° 6752
 /2013 1. Do Pedido
-Catarina Sobral Branco Limbert notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação do perfil imunológico em crianças com diabetes mellitus tipo 1.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação do perfil imunológico em crianças com diabetes mellitus tipo 1.
 A amostra do estudo será constituída trinta crianças, com idades compreendidas entre os cinco e os doze anos, diagnosticadas com diabetes mellitus tipo 1 e acompanhadas na Unidade de Endocrinologia e Diabetes do Hospital Dona Estefânia, sendo também criado um grupo de controlo, composto por quinze crianças saudáveis do mesmo grupo etário.
 A participação no estudo consiste na recolha de amostras de sangue para a realização do estudo imunológico e celular, assim como na consulta de dados medicos do processo clínico, ao longo de dois anos.
 As amostras biológicas serão enviadas para o Laboratório de Imunologia da
@@ -119,7 +119,7 @@ Proc. N.º: 6292/2013 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Termos do tratamento:
-Responsável pelo tratamento: Catarina Sobral Branco Limbert
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação do perfil imunológico em crianças com diabetes mellitus tipo 1.
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (idade, género), história de diabetes mellitus e resultados de análises laboratoriais.
 Entidades a quem podem ser comunicados: Não há.

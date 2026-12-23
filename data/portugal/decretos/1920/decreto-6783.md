@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6783-1920-347126
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6783-1920-347126
+  content_url: https://files.diariodarepublica.pt/1s/1920/07/14900/09350936.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:53:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e118ff7dbab255ef45e26d4ca8c920f9c1bd50309f4c765ae3066922e2c45418
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:53:41Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6783
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/07/14900/09350936.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/07/14900/09350936.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento no n.º 5 do artigo 25.º da lei de 9 de Setembro de 1908: Hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+E transferida da verba de 15.000$00, inscrita na proposta orçamental do Ministério das Finanças, para O ano economico 1919-1920, ng capítulo 11.º, artigo 50.º, sob as rúbricas «Despesas com o serviço de contribui. ções» —« Despesas com a contribuição predial» —« Rectificação, renovação e encadernação de matrizes», a quantia de 13:500$00, destinada a reforçar a verba de 16:000$00, inscrita na citada proposta orçamental, no artigo 47.º do mesmo capítulo, sob a rúbrica: «Abonos variáveis» — « Despesas de transportes com os funcionários dependentes da Direcção Geral das Contribuições e Impostos».
+
+O Presidente do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam executar. .
+
+Paços do Govêrno da República, 30 de julho de 1920. — António José DE ALMeiDA — Aillúnio Joaquim (iranjo — Felisberto Alves Pedrosa — Artur Aberto Cumacho Lopes Cardoso — Inocêncio Camacho Rodrigues — Helder Armando dos Santos Ribeiro — Ricardo Pais Gomes — João Carlos de Melo Barreto — Francisco Gonçalves Velhinho Correia — Manuel Ferreira da Rocha — Artur Octávio do Rego Chagas — Júlio Ernesto de Lima Duque.

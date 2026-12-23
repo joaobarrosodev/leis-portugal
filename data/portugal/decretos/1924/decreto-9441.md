@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9441-1924-650912
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9441-1924-650912
+  content_url: https://files.diariodarepublica.pt/1s/1924/02/04200/03120312.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:48:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e5a5fcf5abe7a936ec02e8607a00397c6ae96faee5bb6dc10fb63db4127bdf77
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:48:44Z'
+  checked_at: '2026-12-23T14:47:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9441
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/02/04200/03120312.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/02/04200/03120312.pdf)
+
+Considerando que é urgente necessidade regulamentar a polícia de investigação criminal do distrito de Braga, embora a título provisório e emquanto não são. promulgadas as disposições legais convenientes à sua regulamentação definitiva;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portaguesa.:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º São extensivas à. polícia de investigação criminal de Braga, a que se refere o artigo 28.º do deereto n.º 8:435, as disposições dos artigos 17.º, 18.º e -35.º do decreto n.º 5:473, de 30 de Abril de 1919.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 23 de Fevereiro de 1924, —MANuEL Teixeira Gones— Alfredo Ernesto de Sá Cardoso.
+
+CEDIDAS CTC DIOS

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6164-1929-296438
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6164-1929-296438
+  content_url: https://files.diariodarepublica.pt/1s/1929/05/11800/12341234.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:36:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b687278f888e61b77f83b2011b2a72ba024e75b93722c968c661d45cab4119fd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:36:23Z'
+  checked_at: '2026-12-23T14:49:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6164
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/05/11800/12341234.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/05/11800/12341234.pdf)
+
+Tendo a Irmandade de Santo António do Estoril, legalmente erecta na igreja paroquial da freguesia do Estoril, concelho de Cascais, distrito de Lisboa, pedido que lho fôssem entregues seis sinos é uma sineta, arrolados como propriedade do Estado na antiga capela do Senhor Jesus da Salvação e Paz, à Calçada de Sant'Ana, 2.º: bairro da cidade de Lisboa, apeados e arrecadados na igreja paroquial da freguesia da Pena, e que para o culto da referida capela não são necessários: manda o Govêrno da República Portuguesa, polo Ministro da Justiça o dos Cultos, ouvida a Comissão Jurisdicional dos Bens Cultuais, de harmonia com o artigo 90.º da lei da separação do Estado das igrejas, de 20 de Abril de 1911, que os mencionados sinos e sineta sejam entregues, a título de guarda e depósito, à Irmandade de Santo António, erecta na igreja paroquial da freguesia do Estoril, concelho de Cascais, distrito de Lisboa, a fim de serem colocados na tôrre da dita igreja paroquial, devendo essa colocação ser devidamente fiscalizada, para que os seis sinos e sineta não tenham diversa aplicação.
+
+Paços do Govêrno da República, 24 de Maio de 1929.— O Ministro da Justiça e dos Cultos, Mário de Figueiredo.
+
+LOCDSPSESESS LDL SDS

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10033-1942-168433
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10033-1942-168433
+  content_url: https://files.diariodarepublica.pt/1s/1942/03/04900/02020202.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:57:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4c4bd9dc442fd5a02a0cd9abd61698f9181c9b5d57a7a161c7a615cea6ea1fa7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:57:16Z'
+  checked_at: '2026-12-23T14:48:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10033
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/03/04900/02020202.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/03/04900/02020202.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Economia, nos termos do artigo 12.º do regulamento do 23 de Marco de 1869 e para efeitos do decreto. n.º 30:295, de 22 de Fevereiro de 1940, designar a letra H para servir durante o período que decorre de 1 de Maio do corrente ano a 30 de Abril de 1948 no afilamento de todos os pesos, medidas e mais instrumentos de pesar e medir executado em todos os concelhos do Pais, à excepção do de Lisboa, onde a mesma letra prin-cipiará a ser empregada em 1 de Março, data em que -no dito concelho terá início a época de aferição, segundo o disposto no § único do artigo 1.º do referido decreto "n.º 30:295, de 22 de Fevereiro de 1940.
+
+O que se comunica a todos os governadores civis dos distritos do continente e ilhas adjacentes e a todas as cireunscrições industriais, para seu conhecimento e para que o façam constar às câmaras municipais dos respectivos concelhos.
+
+Ministério da Economia, 2 de Março de 1942. — Pelo Ministro da Economia, José Nascimento Ferreira Dias - Júnior, Sub-Secretário de Estado do Comércio e Indás-

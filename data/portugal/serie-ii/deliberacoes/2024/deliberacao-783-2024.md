@@ -129,7 +129,7 @@ Nota curricular
 
 Nome: Luís Carlos Roseiro Leitão;
 
-Nascido a 31 de dezembro de 1974, natural de Coimbra.
+Nascido a [data], natural de Coimbra.
 
 2 - Habilitações literárias:
 

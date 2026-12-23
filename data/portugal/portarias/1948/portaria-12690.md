@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12690-1948-370444
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12690-1948-370444
+  content_url: https://files.diariodarepublica.pt/1s/1948/12/29800/16941694.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:45:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: df403b821f012b2c670a9564e7f7847798a10465b1984a0a9726c55a6fb02e9a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +80,74 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:45:45Z'
+  checked_at: '2026-12-23T14:49:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12690
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/12/29800/16941694.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/12/29800/16941694.pdf)
+
+Nos termos do-artigo 181.º do Decreto-Lei n.º 35:108, de 7 de Novembro de 1945: manda o Governo da República Portuguesa, pelos Ministros do Interior e das Finanças, que o quadro do pessoal de direcção e chefia do Instituto Maternal, suas delegações e maternidades do « mesmo dependentes fique constituído pela forma seguinte:
+
+Vencimentos Número segundo de o artigo 12,º fancio- Categorias do Decretonários -Lei n.º 26:115
+
+Director do Instituto Maternal (0). . +...
+
+Subdirector do Instituto Maternal (a) . ..
+
+Director da delegação do Instituto Maternal no Porto (a) (b)
+
+Director da delegação do Instituto Maternal em Coimbra (a) (b)
+
+Chefes de serviços do Instituto Maternal (a) b) (e coidos de serviços da delegação do Instituto
+
+Maternal no Porto (a) (b) (e
+
+Chefe de serviços da delegação do Instituto
+
+Apa lo do Epa DD RL pd A Maternal em Coimbra (a) (b
+
+Chefe dos serviços de secretaria do Instituto Zero
+
+Maternal (a)
+
+Chefe de contabilidade do Instituto Maternal (a 00d... aus... ..
+
+Chefe da secretaria da Maternidade Júlio '
+
+Dinis. +... 0.0...
+
+Chefe de secretaria da delegação do Instituto
+
+Maternal no Porto. . cc...
+
+Chefe de secretaria da delegação do Instituto
+
+Maternal em Coimbra .... a...
+
+Tesoureiro do Instituto Maternal (a) (d). .
+
+Tesoureiro da delegação do Instituto Maternal no Porto (a) (d) - . ... o...
+
+(a) Quer em Lisboa quer no Porto e em Coimbra exercem simultâneamente as suas funções nas respectivas maternidades e outros estabelecimentos ou serviços pertencentes ao Justituto Maternal.
+
+(b) Quando as funções de direcção ou chefla forem exercidas em acumulação com outras funções estranhas ao Instituto serão aquelas romuneradas com gratificação a fixar por despacho do Ministro do Interior, ouvido o das Finanças, não podendo n importância da gratificação: exceder metade do vencimento devido pelo desempenho das funções estranhas ao Instituto,
+
+(c) Dois dos lugares de chefes do serviços do Instituto Maternal e igual número da sua delegação no Porto são extintos à medida que se verlficarem as vagas no rosportivo quadro, sem prejuízo porém da possível renovação dos contratos ou das comissões respeitantes aos chefes de serviços que actualmente exercem as suas funções.
+
+ta) Serão abonados mensalmente de 1509 para falhas.
+
+Esta portaria substitui para todos os efeitos legais a n.º 12:651, publicada no Diário do Governo n.º 277, de 27 de Novembro findo.
+
+Ministério do Interior, 24 de Dezembro de 1948. — O Ministro do Interior, Augusto Cancella de Abreu. — O Ministro das Finanças, Jodo Pinto da Costa Leite,

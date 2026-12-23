@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:75255
 title: Autorização da CNPD n.º 2688/2015
 short_title: null
-summary: Viriato Manuel de Oliveira Horta — Prescrição medicamentosa electrónica
+summary: '[nome] — Prescrição medicamentosa electrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Viriato Manuel de Oliveira Horta'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 2688/2015
 I - O Pedido
-Viriato Manuel de Oliveira Horta notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
 Os dados pessoais objeto de tratamento são os seguintes: dados de identificação do utente, benefícios do utente, entidade responsável do utente.
 Existe processamento da informação externo pela entidade subcontratada MedicineOne,
 Life Sciences Computing.
@@ -146,7 +146,7 @@ Quanto à conservação dos dados, devem os processos clínicos e demais documen
 artigo 40.° do Código Comercial).
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n° 67/98, de 26 de outubro, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Viriato Manuel de Oliveira Horta
+Responsável: [nome]
 Finalidade: prescrição eletrónica de medicamentos
 Categorias de dados pessoais tratados: dados enunciados no artigo 7° da Portaria n° 198/2011, de 18 de maio
 Comunicação de dados: à ACSS, I.P.

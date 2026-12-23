@@ -115,7 +115,7 @@ Nota Curricular:
 
 1 - Dados pessoais
 
-Nome: Carlos Alberto Pereira Dias Rodrigues, nascido em Lisboa a 19 de junho de 1979
+Nome: Carlos Alberto Pereira Dias Rodrigues, nascido em Lisboa a [data]
 
 2 - Formação Académica
 

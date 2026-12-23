@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:90036
 title: Autorização da CNPD n.º 3953/2016
 short_title: null
-summary: Maria João Seabra Santos — Realização de Estudo no âmbito de projeto de investigação "Anos incriveis para a promoção
-  da saúde mental" - Faculd de Psic e Ciências da Educação da Univ de Coimbra…
+summary: '[nome] — Realização de Estudo no âmbito de projeto de investigação "Anos incriveis para a promoção da saúde mental"
+  - Faculd de Psic e Ciências da Educação da Univ de Coimbra…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria João Seabra Santos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 3953 12016
 I. Pedido
-Maria João Seabra Santos notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo no âmbito do Projeto de investigação "Anos incríveis para a Promoção da
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo no âmbito do Projeto de investigação "Anos incríveis para a Promoção da
 Saúde Mental", a decorrer na Faculdade de Psicologia e Ciências da Educação da
 Universidade de Coimbra.
 Trata-se de projeto cujos objetivos consistem em: i) promover a saúde mental das crianças em idade pré-escolar; ii) aumentar a eficácia de profissionais que lidam diretamente com essas crianças (educadores de infância, psicólogos, tecnicos de intervenção precoce, outros profissionais de saúde); iii) promover a interação entre escola, profissionais de saúde e família; iv) contribuir para diminuir desigualdades sociais.
@@ -139,7 +139,7 @@ O fundamento de legitimidade é o consentimento dos titulares.
 Conclusão
 Em face do exposto, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de
 Dados Pessoais, que se dão aqui por reproduzidos e que fundamentam esta decisão, a CNPD autoriza o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Maria João Seabra Santos;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo no âmbito do Projeto de investigação "Anos incríveis para a
 Promoção da Saúde Mental", a decorrer na Faculdade de Psicologia e Ciências da
 Educação da Universidade de Coimbra;

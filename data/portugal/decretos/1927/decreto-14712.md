@@ -27,6 +27,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14712-1927-681013
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14712-1927-681013
+  content_url: https://files.diariodarepublica.pt/1s/1927/12/27300/23332333.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:25:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f5d8b7500233bf01c1ceb0de98640864e4d0f9fa172218cf90cfde1ec889d002
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:25:16Z'
+  checked_at: '2026-12-23T14:47:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14712
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/27300/23332333.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/27300/23332333.pdf)
+
+Atendendo ào exposto pelo Conselho do Serviço Técnico Aduaneiro, constituído em Comissão Revisora de Pautas : .
+
+Usando--da faculdade gue me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de. Novembro do 1926, sob proposta. dos. Ministros de todas as Repartições: -.. PR,
+
+" Hei por bem decretár, para valer como lei, O sb gunte: |
+
+.- Artigo 1.º É assim alterada a taxa do seguinte artigo da pauta de importação :
+
+*; Artigo 675. Vidro em chaminês para candesiros.
+
+Pauta minima +... cc... . Quilograia 440 Pauta máxima «cc cc vs Quilograma 40 “Art. D.º Passa 'à sor assim redigido o seguinte &rtigo da páuta de importação :
+
+Artigo 682-B. Vidro tipo Pyrex e semelhantes, para resistir a altas temperaturas, em obra não especificada.
+
+Art. 8.º São assim alterados os dizeres e taxas do seguinte artigo da pauta de importação:
+
+Artigo 682-A. Vidro em obra, lapidado, irisado ou marmorizado.
+
+Pauta mínima «4... «+ + Quilograma g60 Pauta máxima «cc cc. Quilograma 1820 Art. 4.º São inseridos na pauta de importação Os seguintes artigos:
+
+Artigo 681-A. Vidro em obra, de qualquer qualidade, para usos de laboratório
+
+Pauta mínima + cc cvs. Quilograma 804 Pauta máxima + cc. Quilograma g08 Artigo 682-C. Vidro em obra, corado, guilochado, gravado ou pintado.
+
+Pauta mínima +... cc... Quilograma 830 Pauta máxima +... cs. Quilograma s60 Art. 5.º Ficam sujeitos aos direitos anteriores à publicação do decreto n.º 14:321, de 26 de Setembro de 1927, os vidros encomendados até essa data.
+
+& único. Os documentos comprovativos das encomendas feitas serão entregues nas alfândegas no prazo improrrogável de cinco dias a contar da data da publicação dêste decreto, não podendo-ser aceites posteriormente, quaisquer que sejam os motivos alegados.
+
+Art. 6.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quen: o conhecimento e execução do presente decreto con força de lei pertencer o cumpram e-façam cumprir 6. guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Ropartições o façam imprimir, publicar o correr. Dado nos Paços do Govôrno da República, em 10 do Dezembro de 1937. — AntóxIO Ôscar DE Fragoso CARMONA — José Vicente de Freitas — Manuel Rodrigues Júnior — Abilio Augusto Valdês de Pussos e Sousa — Agnelo Portela — António Maria de Bettencourt Rodrigues — Artur Ivens Ferraz — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

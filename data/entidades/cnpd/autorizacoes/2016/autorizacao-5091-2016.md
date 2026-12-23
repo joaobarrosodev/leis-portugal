@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:91223
 title: Autorização da CNPD n.º 5091/2016
 short_title: null
-summary: Maria Margarida Feliciano Silvestre Ferreira — Elaboração de estudo
+summary: '[nome] — Elaboração de estudo'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Margarida Feliciano Silvestre Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° SOS1 /2016
 I. Pedido
-Maria Margarida Feliciano Silvestre Ferreira, no âmbito de Mestrado em Medicina Legal pela Universidade do Porto notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar o iEstudo de amostras de saliva e urina de indivíduos da zona do Baixo Alentejo que tentaram o suicídio e a sua relação com as concentrações de melatonina e com um polimorfismo no gene do transportador da serotonina (5-HTTLPR), já previamente relacionado com o comportamento suicida".
+[nome], no âmbito de Mestrado em Medicina Legal pela Universidade do Porto notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar o iEstudo de amostras de saliva e urina de indivíduos da zona do Baixo Alentejo que tentaram o suicídio e a sua relação com as concentrações de melatonina e com um polimorfismo no gene do transportador da serotonina (5-HTTLPR), já previamente relacionado com o comportamento suicida".
 Trata-se, então, de investigação destinada a estabelecer uma relação entre os níveis da hormona melatonina, uma variação genética e o comportamento suicida.
 Serão participantes no estudo pacientes do departamento de Psiquiatria do Hospital de
 Beja que tenham tentado o suicidio e alguns trabalhadores do hospital para formação de grupo de controlo.
@@ -133,7 +133,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º1 alínea
 Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.
 °, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Maria Margarida Feliciano Silvestre Ferreira;
+Responsável pelo tratamento: [nome];
 Finalidade: "Estudo de amostras de saliva e urina de indivíduos da zona do Baixo
 Alentejo que tentaram o suicídio e a sua relação com as concentrações de melatonina e com um polimorfismo no gene do transportador da serotonina (5-HTTLPR), já previamente relacionado com o comportamento suicida";
 Categoria de Dados pessoais tratados: código do participante, idade, género; estado civil; escolaridade; situação profissional; concentração de aMT6s noturno (metabolito da melatonina na urina); Genótipo (LL/ss/Ls); alelo (L/s); medicação para problemas psiquiátricos (sim/não); história pessoal de doença psiquiátrica (sim-qual/não); história

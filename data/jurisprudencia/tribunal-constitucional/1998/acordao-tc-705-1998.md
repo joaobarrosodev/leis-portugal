@@ -151,7 +151,7 @@ De facto, na audiência de discussão e julgamento - que teve lugar no dia 9 de 
 
 Arguido
 
-A..., casado, industrial, que advertido de que era obrigado a responder com verdade às perguntas que lhe iam ser formuladas quanto à sua identificação disse assim chamar-se, ser filho de AF.. e R..., ser natural de Santo Tirso, onde nasceu em 9 de Outubro de 1954 e residente no lugar de S. Roque, Santa Cristina do Couto Santo Tirso.
+A..., casado, industrial, que advertido de que era obrigado a responder com verdade às perguntas que lhe iam ser formuladas quanto à sua identificação disse assim chamar-se, ser filho de AF.. e R..., ser natural de Santo Tirso, onde nasceu em 9 de Outubro de 1954 e residente no [morada].
 
 Seguidamente foi o arguido informado que tem o direito de prestar declarações em qualquer momento da audiência, desde que elas se refiram ao objecto do processo, sem que no entanto, a tal seja obrigado e sem que o silêncio o possa desfavorecer (artº 343º, nº1, do C.P.P.) ao que o arguido respondeu querer prestar declarações."
 

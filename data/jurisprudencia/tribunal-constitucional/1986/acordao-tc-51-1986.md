@@ -87,7 +87,7 @@ Acordam no Tribunal Constitucional:
 
 I. Enquadramento da questão
 
-1- A., SARL, com sede nas Guardeiras, Maia, instaurou no 9.º Juízo Cível da comarca do Porto, contra B., residente na Rua …, n.º …, Viana do Castelo, execução sumária para pagamento de quantia certa, titulada por seis letras de câmbio emitidas e pagáveis em território português, na qual foi proferido despacho de indeferimento liminar parcial no tocante ao pedido de juros moratórios à taxa de 23 %, porquanto se julgou inconstitucional o artigo 4.º do Decreto-Lei n.º 262/83, de 16 de Junho.
+1- A., SARL, com sede nas Guardeiras, Maia, instaurou no 9.º Juízo Cível da comarca do Porto, contra B., residente na [morada] para pagamento de quantia certa, titulada por seis letras de câmbio emitidas e pagáveis em território português, na qual foi proferido despacho de indeferimento liminar parcial no tocante ao pedido de juros moratórios à taxa de 23 %, porquanto se julgou inconstitucional o artigo 4.º do Decreto-Lei n.º 262/83, de 16 de Junho.
 
 Nomeadamente, escreveu-se no referido despacho:
 

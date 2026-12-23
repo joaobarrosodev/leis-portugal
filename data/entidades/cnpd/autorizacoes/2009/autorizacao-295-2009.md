@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:14022
 title: Autorização da CNPD n.º 295/2009
 short_title: null
-summary: JOÃO FERNANDO RODRIGUES — Videovigilância - Discoteca
+summary: '[nome] — Videovigilância - Discoteca'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOÃO FERNANDO RODRIGUES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 2014/06
 Autorização n.° 29s /2009
-I - Pedido 1. João Fernandes Rodrigues veio notificar, junto da Comissão Nacional de
+[nome] veio notificar, junto da Comissão Nacional de
 Protecção de Dados (CNPD), o tratamento de dados de videovigilância no seu estabelecimento comercial (discoteca).
 2. Pretende-se a colocação de 6 câmaras na pista de dança, entrada, sala ambiente e saída.
 3. Não existe Comissão de Trabalhadores.
@@ -129,7 +129,7 @@ DE PROTECÇÃO DE DADOS 14. Face às disposições citadas, entende a CNPD que o
 III. Conclusões
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.º 2, e 28.°, n.° 1, alínea a), da Lei n.º 67/98 e
 Decreto-Lei n.° 101/2008, de 16 de Junho) - devendo ser observadas as seguintes condições:
-A. Responsável pelo tratamento - João Fernandes Rodrigues.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 C. Categoria de dados pessoais tratados: imagens e som.
 D. Transmissão de dados pessoais: Os dados só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.

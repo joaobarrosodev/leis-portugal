@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:2075
 title: Autorização da CNPD n.º 1238/2007
 short_title: null
-summary: PEDRO JOSÉ DOS SANTOS HENRIQUES — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PEDRO JOSÉ DOS SANTOS HENRIQUES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 293/07
 AUTORIZAÇÃO N.º1292007
 I - Pedido
-Pedro José dos Santos Henriques veio notificar o tratamento de videovigilância a realizar nas suas instalações da sua empresa de consultadoria e mediação de financiamentos.
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações da sua empresa de consultadoria e mediação de financiamentos.
 A empresa declara que não existe Comissão de Trabalhadores.
 Pretende-se colocar câmaras no escritório e na zona de mesas e material administrativo.
 II - Análise
@@ -127,7 +127,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS seus colaboradores tal acabará sempre por se verificar. Tal implica uma limitação excessiva e desproporcionada face à finalidade pretendida.
 II - Conclusão
 Considera-se, por isso, ilegítimo o tratamento nestas condições -não se autorizando a recolha de dados (artigos 8.°, n.º 2, e 28.°, n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Pedro José dos Santos Henriques.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.º 67/98.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8890-1923-318908
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8890-1923-318908
+  content_url: https://files.diariodarepublica.pt/1s/1923/06/11700/05940595.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:20:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f12af9dee0b15f64b338ea74da1bc328a10c67b302894b31e1361c7eb7d38343
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +85,46 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:20:27Z'
+  checked_at: '2026-12-23T14:47:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8890
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/11700/05940595.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/06/11700/05940595.pdf)
+
+Sendo de absoluta necessidade o justiça harmonizar várias disposições do regulamento geral da administracio, de 24 de Dezembro de 1901, dos Hospitais Civis de Lisboa, em vigor por virtude do decreto n.º 4:728, de 12 de Agosto de 1918. relativas ao levantamento de espólios de enfermos e à restituição de valores aos doentes admitidos como pobres, quando têm alta, com as circunstâncias actuais da vida económica do país, das quais resultou a excessiva desvalorização da moeda nacional e o consegiiente acréscimo de despesas a que, em certos casos, estão sujeitos 08 interessados no recebimento dos espólios ; -
+
+Atendendo ao que neste sentido me representou o Ministro do Trabalho, de harmonia com o parecer da Direcção Geral dos mesmos Hospitais ;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Fortuguesa :
+
+Hei por bem, sob proposta do Ministro do Trabalho, decretar o seguinte:
+
+Artigo 1.º. O disposto no artigo 119.º do regulamento geral da Administração dos Hospitais Civis de Lisboa, de 24 de Dezembro de 1901 passa a ser aplicável às quantias não excedentes a 255 e aos objectos de. valor não superior a 1006.
+
+AP HAS dARO RANA man,
+
+Art. 2.º O disposto nos artigos 124.º, 125.º e 126.º do mesmo regulamento passa a ser aplicável, respectivamente :
+
+a) A espólios de valor não excedente a 3004 ;
+
+b) A espólios superiores a 3005 e iguais a 1.000; c) A espólios supsriores a 1.000$. -
+
+Art. 3.º O disposto no artigo 129.º do citado regulamento, com a alteração constante do decreto de 23 de Março de 1912, passa a ser aplicável aos espólios de valor não excedente a 254.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro do Trabalho assim o tenha entendido e faça executar. Paços do Govêrno da República, 2 de Junho de 1923. — António JosÉ DE ALMEIDA — Alberto da Cunha Rocha Saraiva.
+
+SAmANAANAMA NANA PAMD

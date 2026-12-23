@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5137-1919-207061
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5137-1919-207061
+  content_url: https://files.diariodarepublica.pt/1s/1919/02/02500/01790179.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:06:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6685469d97b702e900c002db196700034e34082090dec858a314c4cae386a360
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:06:18Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5137
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/02/02500/01790179.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/02/02500/01790179.pdf)
+
+Tendo em vista as circunstâncias anormais do presente momento, que não permitem o regular preenchimento das vagas que se derem na magistratura judicial ou do Ministério Público; e
+
+Considerando qué desta maneira é inconveniente a execução imediata do decreto n.º 5:022, que mandou aplicar o limite de idade aos juízes que completem ou tenham completado setenta e cinco anos de idade: ,
+
+Hei por bem, sob proposta do Ministro da Justiça e dos Cultas, decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Ficam suspensas as disposições dos arti-.
+
+gos 2.º 6 6.º do decreto n.º 5:022, de 29 de Novembro
+
+“de 1918, emquanto durarem as circustâncias anormais
+
+. derivadas da alteração da ordem pública.
+
+8 único. Logo que essas circunstâncias terminem, o
+
+Govêrno marcará o prazo para execução do disposto nos citados artigos,
+
+Art. 2.º Esto decreto entra imediatamente em vigor e revoga 2 legislação em contrário.
+
+O Ministro da Justiça e dos Cultos a faça publicar.
+
+Paços do Govêrno da República, 5 de Fevereiro do
+
+1919.— João po Canto E CastRO SILVA ANTUXES —-
+
+Francisco Manuel Couceiro da Costa.
+
+DOLL CLP LAIS PSD DAR ria re

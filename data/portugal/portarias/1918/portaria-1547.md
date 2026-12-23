@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1547-1918-178150
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1547-1918-178150
+  content_url: https://files.diariodarepublica.pt/1s/1918/10/22000/17751775.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:03:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bdb8a84910fc0c9aa079f3c6595b9f4aac51776bc159a674907f33641d60b390
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:03:57Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1547
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/22000/17751775.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/22000/17751775.pdf)
+
+Tendo a sociedado de seguros mútuos sobre a vida, A IEquitativa de Portugal o Ultramar, com sede em Lisboa, solicitado autorização para substituir por outros valores a importância “de diversos imobiliários que possui cm Lisboa e-bem assim de cinco empréstimos. hipotecários que caucionem as suas reservas: manda 0 Co- vêrno'da República Portuguesa; pelo Secretário de Estado do Trabalho, de conformidade com a consulta favorável do Conselho de Seguros, autorizar a sociedade de seguros mútuos sôbre a vida, A Equitativa. do Portugal e Ultramar, com sede em Lisboa, a substituir na cau-" ção das suas reservas a importância dos imobiliários que possui em Lisboa c os empréstimos hipitecários sôbre diversos, aqueles na importância de 301.760$11 e estes na de 16.650$, por outros valores autorizados por lei.
+
+Paços do Govêrno da República, 8 de Outubro de 1918. O Secretário do Estado do Trabalho, Henrique Forbes de Bessa.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/33409-1943-254624
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/33409-1943-254624
+  content_url: https://files.diariodarepublica.pt/1s/1943/12/27900/09960997.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:05:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: df3fad5b65f1b4f8792c7f145382ea41bc114bc89cf289ba2bcdb4ce053a00e2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:05:56Z'
+  checked_at: '2026-12-23T14:48:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 33409
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/12/27900/09960997.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/12/27900/09960997.pdf)
+
+Com fundamento nas disposições do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, e modiante proposta aprovada pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta o cu promulgo o seguinte:
+
+Artigo 1.º E aberto no Ministério das Finanças, a favor do Ministério da Economia, um crédito especial da quantia de 135.000$, destinado a ocorrer às despesas de ajudas de custo e subsídios de marcha com os serviços da Campanha da Produção Agrícola, devendo à mesma importância ser adicionada às dotações seguintes —eee ate aeee tre e erraram do capítulo 3.º do orçamento respeitante ao corrente ano económico do segundo dos mencionados Ministérios : Artigo 36.º — Outras despesas com o pessoal:
+
+1) Ajudas de custo. . cc. lclcc. lc... 60.000$00 2) Despesas de deslocação, subsídios de viagem edemarcha ....ccclccccc. 75.000$00
+
+135.000$00 Art. 2.º Nos mesmos capitulo c orçamento é anulada a importância de 135.000$ na alínea f) «Subsídio para a intensificação da produção de subsistências e matérias primas agricolas» do n.º 3) «Subsídios a cofres ou organizações motropolitanas, coloniais ou estrangeiras» do artigo 40.º «Outros encargos».
+
+Íiste crédito foi registado na Direcção Geral da Contabilidade Pública e a minuta do presente decreto foi cxaminada e visada pelo Tribunal de Contas, como preceitna o § único do artigo 36,º do decreto n.º 18:38], de 24 do Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 22 de Dezembro do 1943. — António Óscar DE Fragoso CarMoNA — Ántónio de Oliveira Salazar — Mário Puis de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

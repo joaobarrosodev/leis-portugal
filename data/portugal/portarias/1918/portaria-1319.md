@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1319-1918-404307
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1319-1918-404307
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/08300/04340434.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:04:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f9f4a841b82f019dd7e7319dcd5d4f725f21a871ffb441968d4e196bef463437
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:04:26Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1319
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08300/04340434.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/08300/04340434.pdf)
+
+Atendendo à necessidade que há de se esclarecer a significação do n.º 3.º. do artigo 4.º da lei n.º 296, de 22 de Janeiro de 1915, a fim de desfazer dúvidas frequentes;
+
+Ponderando que tal disposição não abrange nem podia abranger todas as indústrias onde numa operação, pelo menos, se produza ou empregue qualquer matéria que, por ventura insalubre ou tóxica em determinada quantidade ou proporção, seja nessa operação industrial inofensiva para os operários;
+
+Tendo ainda em consideração que o referido n.º 3.º do artigo 4.º não diz respeito a todos os operários duma. mesma fábrica ou emprêsa industrial onde haja uma ou outra oficina ou local de trabalho, cujo limitado número de operários esteja sujeito à acção prejudicial das matérias insalubres ou tóxicas que na mesma oficina ou local de trabalho se produzam ou empreguem, mas tam sómente a êsse limitado número de operários, aplicando-se aos restantes a disposição geral da referida lei;
+
+Considerando, finalmente, que tal disposição tambêm não é aplicável desde que se adoptem medidas de higiene e de segurança oficialmente reconhecidas como suficientes para desfazerem ou evitarem a insalubridade ou. perigo para os operários: o
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, que sejam considerados abrangidos pelo n.º 3.º do artigo 4.º da lei n.º 296, de 22 de Janeiro de 1915, apenas as oficinas, recintos e lugares .de trabalho onde se produzam ou empreguem matérias insalubres ou tóxicas que forem julgadas prejudiciais à saúde dos respectivos operários ou onde, atendendo às matérias.em contacto com as quais os operários: estejam, na execução do seu trabalho, êste lhes seja insalubre ou perigoso, exceptuando-se, todavia, os casos em que se tenham adoptado medidas de higiene e de segurança consideradas oficialmente como suficientes para desfazerem ou evitarem a referida insalubridade ou perigo.
+
+Paços do Govêrno da República, 18 de Abril de 1918.— O Ministro do Trabalho, José Feliciano da Costa Júnior.
+
+GODIN th MINISTERIO DAS SUBSISTÊNCIAS E TRANSPORTES

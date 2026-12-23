@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:32022
 title: Autorização da CNPD n.º 5043/2011
 short_title: null
-summary: Daniel José Leiras Leal Pinto — Estudosclinico observacional (não intervent)
+summary: '[nome] — Estudosclinico observacional (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Daniel José Leiras Leal Pinto'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 540/2011
 AUTORIZAÇÃON: 5043 12011
-Daniel José Leiras Leal Pinto notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para determinar as características associadas ao abandono precoce da contracepção com implante subcutâneo com etonogestrel.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para determinar as características associadas ao abandono precoce da contracepção com implante subcutâneo com etonogestrel.
 Serão incluídas no estudo as mulheres com mais de dezasseis anos de idade, que iniciem contracepção com implante subcutâneo com etonogestrel numa das Unidades de Saúde participantes. O médico ou enfermeiro assistente, investigador no estudo, solicitará consentimento informado, cuja declaração será enviada à secretária clínica da Unidade de
 Saúde Familiar de São Julião, assistente de investigação.
 Antes da colocação do implante contraceptivo, será entregue um questionário de auto-preenchimento à participante no estudo, sendo também preenchido parcialmente pelo médico assistente no que concerne aos dados da colocação do implante, etnia, peso, altura e pressão arterial da participante no estudo. Após o preenchimento, a participante no estudo separa o cabeçalho do corpo do questionário, colocando este último num envelope fechado. O envelope com o corpo do questionário será colocado num segundo envelope RSF, juntamente com o cabeçalho identificativo e o consentimento informado, que será enviado à assistente de investigação.
@@ -104,7 +104,7 @@ Regional de Saúde do Norte)".
 O fundamento de legitimidade é o consentimento expresso do titular dos dados, ou dos legais representantes no caso de serem menores. Impõe-se, ainda, que a menor seja ouvida e, nos termos da lei, ela própria preste a sua anuência à recolha de dados pessoais para participação no estudo. O estudo deve ter em conta o seu superior interesse.
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.° 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Daniel José Leiras Leal Pinto
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para determinar as características associadas ao abandono precoce da contracepção com implante subcutâneo com etonogestrel.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (idade, sexo, escolaridade, etnia, situação conjugal, rendimentos por escalões), IMC, antecedentes de
 Rua de São Bento, 148-3° • 1200-821 LISBOA

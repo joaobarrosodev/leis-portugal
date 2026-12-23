@@ -86,7 +86,7 @@ validation:
 
 # Edital n.º 661/2003 (2.ª série)
 
-Edital n.º 661/2003 (2.ª série). - O Conselho Regional do Centro da Ordem dos Médicos vem, em cumprimento do disposto nos artigos 59.º e 31.º, n.º 3, do [Decreto-Lei n.º 217/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-1994-218349), de 20 de Agosto, notificar editorialmente o Dr. David Oliveira Eusébio, portador do bilhete de identidade n.º 4133339, que também usa o nome profissional de David Eusébio, cuja última residência conhecida foi o Bairro de Guimarota, lote 13, rés-do-chão, Leiria, de que lhe foi aplicada a pena de suspensão por cinco anos no âmbito dos processos disciplinares n.os 1/94, do Conselho Disciplinar Regional do Centro, e 2/99 do Conselho Nacional de Disciplina.
+Edital n.º 661/2003 (2.ª série). - O Conselho Regional do Centro da Ordem dos Médicos vem, em cumprimento do disposto nos artigos 59.º e 31.º, n.º 3, do [Decreto-Lei n.º 217/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-1994-218349), de 20 de Agosto, notificar editorialmente o Dr. [nome], portador do bilhete de identidade n.º [número], que também usa o nome profissional de [nome], cuja última residência conhecida foi o Bairro de Guimarota, lote 13, rés-do-chão, Leiria, de que lhe foi aplicada a pena de suspensão por cinco anos no âmbito dos processos disciplinares n.os 1/94, do Conselho Disciplinar Regional do Centro, e 2/99 do Conselho Nacional de Disciplina.
 
 A execução desta decisão inicia-se após a publicação deste.
 

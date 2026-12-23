@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9191-1923-377544
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9191-1923-377544
+  content_url: https://files.diariodarepublica.pt/1s/1923/10/22600/12511251.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:44:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3c11d74c76ff68654f4dfa8ef8b06f26de7ea6195757eaa8f889f087d60e5d5e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:44:41Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9191
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/10/22600/12511251.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/10/22600/12511251.pdf)
+
+Determinando o 8 1.º do artigo 1.º do decreto n.º 9:152, de 27 de Setembro último, que uma das dactilógrafas dos quadros da 2.º e 4.º Repartições da Secretaria do Ministério da Justiça é dos Cultos passe para o quadro da Secretaria da Inspecção Geral dos Serviços de Protecção a Menores, transitando para esta a respectiva dotação : hei por bem, tendo ouvido o Conselho de Miuistros, sob proposta do Ministru da Justiça. e dos Cultos, e nos termos do citado § 1.º do artigo 1.º do decreto n.º 9:158$, do 27 de Setembro último, decretar que do capítulo 3.º, artigo 7.º, do orçamento do Ministério da Justiça e dos Cultos para o actual ano económico, «Pessoal da extinta 4.º Repartição do mesmo Ministério», seja transferida para o capítulo 7.º, artigo 21.º, do mesmo orçamento, «Pessoal do quadro da Inspecção Geral dos Serviços de Protecção a Menores» a quantia de 2708, correspondente ao vencimento de uma dactilógrafa, nos meses de Outubro de 1923 a Junho de 1924, e que nos termos da mencionada disposição passa a fazer parte do quadro da aludida Inspecção Geral.
+
+O presente decreto será publicado no Diário do Govêrmo imediatamente depois de registado na Direcção Geral da Contabilidade Pública.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêruo da República, 24 de Outubro do 1923. — MaxueL Teixeira Gones — António Maria da Silva — Antônio de «branches Ferrão — Francisco Goncalves Velhinho Correia — Abel Fontoura da Costa — Domingos Leite Pereira — João Teixeira de Queiroz Vaz Guedes — Alfredo Rodrigues Gaspar — João «José da Conceição C'amoesas — Alberto da Cunha Rocha Saraiva — Joaquim António de Melo e . Castro Ribeiro.

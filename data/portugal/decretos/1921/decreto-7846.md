@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7846-1921-579082
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7846-1921-579082
+  content_url: https://files.diariodarepublica.pt/1s/1921/11/24100/14141415.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:17:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 78ad087edcc19c5ec595b2860adf8819f3d96802e83ab9569daaf39e89c06182
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:17:47Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7846
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/24100/14141415.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/11/24100/14141415.pdf)
+
+Tendo a lei n.º 1:205, de 12 de Setembro deste ano, estabelecido umas melhorias de abonos aos oficiais e ao estado menor embarcados ou prestando serviço nos diversos estabelecimentos de marinha fora de Lisboa, quando arranchem ;
+
+Considerando que essas melhorias abrangeram em determinadas condições os oficiais e o estado' menor embareado no pôrto de Lisboa;
+
+Considerando que as escolas da margem sul do Tejo, pela sua especial situação e serviços, não foram incluídas, como seria de justiça, nessa lei, o que para 0 seu pessoal representa uma desigualdade relativa;
+
+Considerando que o estado menor dessas escolas já foi atendido, concedendo-se-lhe o que era de equidade; e
+
+Sendo um dever, que o CGovêrno não deseja preterir nem adiar, melhorar a situação dos oficiais e estado menor dessas escolas, que, tendo a sua, residência na margem norte do Tejo, dispendiosa se lhes torna a sua alimentação quando nelas tenham de permanecer por motivo de serviço:
+
+Hei por bem, sob proposta do Ministro da Marinha e tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º Aos oficiais das escolas da margem sul do Tejo, nos dias em que ihes compita o serviço de divisão ou retém, vu quando, por motivo de serviço superiormente determinado, nelas tenham de permanecer por mais de doze horas consecutivas, será abonada a subvencão de 4% diários, cessando neste caso a ajnda de custo a que se refere o artigo 80.º do decreto n.º 5:571.
+
+Art. 2.º As praças do estado menor pertencentes às mesmas escolas 6 nos dias em que estiverem de serviço ou retém, ou quando por ordem superior tenham de aí conservar-se mais de doze horas seguidas, têm direito ao aumento de 14 de auxílio para rancho da respectiva tabela n.º 10, cessando neste último caso o abono de ajuda de custo indicado no artigo 81.º do decreto n.º 5:571.
+
+Art. 3.º O pessoal da extinta Escola de Recrutas da
+
+4
+
+Armada tem direito aos abonos indicados nos artigos 1.º e 2.º déste decreto até 1 do corrente mês, em que foi decretada a sua extinção.
+
+Art. 4.º Os abonos a que se refere éste decreto serão liquidados mensalmente, em fólhas separadas, com indicação da efectividade que dá direito à melhoria indicada nos artigos 1.º e 2.º déste diploma.
+
+Art. 5.º O presente decreto produzirá seus efeitos desde 1 de Julho do presente ano. |
+
+Art. 6.º Ficam revogadas a legislação e outras disposições em contrário.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar.
+
+Paços do Govêrno da República, 29 de Novembro de 1921. — AnTóxiO José DE ALMEIDA — Carlos Henrigue doiSilva Maia Pinto — Vasco Guedes de Vasconcelos — Francisco Xavier Peres Trancoso— Judo E. Pinto de Magalhães — João Manuel de Carvalho — Alberto da Veiga Simões --Vasco Borges— Tomás Fernandes — Francisco Alberto da Costa Cabral — Antão Fernandes de Carvalho.
+
+COSLDIDLISCOD ACASO

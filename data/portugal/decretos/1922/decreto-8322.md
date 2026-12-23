@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8322-1922-165818
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8322-1922-165818
+  content_url: https://files.diariodarepublica.pt/1s/1922/08/16300/08240824.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:08:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 019dbae22af0f9a116c2ce756d12e667195036aba14247d77dcd18c1753ea246
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:08:32Z'
+  checked_at: '2026-12-23T14:46:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8322
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/08/16300/08240824.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/08/16300/08240824.pdf)
+
+Tornando-se necessário definir rigorosamente as condições em que deve ser paga a comissão semestral de 1 e 3/g estabelecida sôbre os créditos abertos a favor dos importadores respectivos por conta do crédito de £ 3:000.000;
+
+Usando da autorização concedida ao Govêrno pela lei n.º 1:272, de 26 do Maio último:
+
+Hei por bem, sob proposta dos Ministros das Finanças e do Comércio e Comunicações, decretar o seguinte:
+
+Artigo 1.º À comissão de 1 e 3/s, à cargo dos importadores, somente deverá ser paga à medida que vão chegando as mercadorias, incidindo sôbre a factura, valor da data de pagamento em Inglaterra.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Os Ministros das Finanças e do Comércio e Comunicações assim o tenham entendido e façam executar. Paços do Govêrno da República, 12 de Agosto de 1922.— AnTÓNIO JosÉ DE ALMEIDA — Albano Augusto de Portugal Durão — Eduardo Alberto Lima Basto.
+
+——AEIDED—————

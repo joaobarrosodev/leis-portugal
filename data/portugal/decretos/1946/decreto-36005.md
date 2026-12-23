@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36005-1946-149195
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36005-1946-149195
+  content_url: https://files.diariodarepublica.pt/1s/1946/12/27400/11741175.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:43:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8cee327117d7b71c0c57ede918248a63ccb9783e236b49b5063d4047779ac838
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:43:36Z'
+  checked_at: '2026-12-23T14:48:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36005
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/12/27400/11741175.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/12/27400/11741175.pdf)
+
+Verificando-se a impossibilidade de as obras principais do porto de Luanda e da ponte-cais do carvão serem totalmente satisfeitas pelas verbas que para o efeito foram previstas nos decretos n.ºº 31:228, de 17 de Abril de 1941, e 34:059, de 23 de Outubro de 1944, nas importâncias, respectivamente, de 48:000.000$ e 8:115.000$, em virtude da anormalidade dos preços dos materiais durante o período de execução das mesmas obras; . á
+
+Sendo de 3:813.947$73 e de 170.281$ os aumentos de custo para cada uma das duas obras referidas, a autorizar de harmonia com as condições dos respectivos contratos; ' .
+
+Tendo em vista o disposto no ártigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do seu 8 2.º, por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Ministro das Colónias decreta e eu promulgo o seguinte:
+
+Artigo 1.º São elevados, respectivamente, para 51:813.90478783 e 3:285.281$ os encargos a que se referem o artigo 3.º do decreto n.º 31:223, de 17 de Abril - de 1941, e o artigo 3.º do decreto n.º 34:059, de 23 de
+
+Outubro de 1944.
+
+Art. 2.º Estes encargos serão liquidados, na parte relativa aos aumentos agora autorizados, pelas vérbas das rubricas 1) e 2) do artigo 14.º do orçamento privativo do Fundo de Fomento de Angola para o corrente ano económico, aprovado pela portaria do governo geral de Angola n.º 5:628, de 10 de Agosto de 1946.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» da colómia de Angela.
+
+Paços do Governo da República, 2 de Dezembro de 1946. — ANTÓNIO Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Marcello José das Neves Alves Caetano.

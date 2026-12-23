@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:105544
 title: Autorização da CNPD n.º 5649/2017
 short_title: null
-summary: Ricardo Nuno Serralheiro Gonçalves Barroso — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ricardo Nuno Serralheiro Gonçalves Barroso'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Proc. n.º 8440/ 2017 1
 Autorização n.º 5649/ 2017
-Ricardo Nuno Serralheiro Gonçalves Barroso notificou à Comissão Nacional de
+[nome] notificou à Comissão Nacional de
 Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um Estudo Clínico sem Intervenção, denominado Violentómetro - análise de comportamentos agressivos na população estudantil .
 Existe justificação específica para o tratamento de dados comportamentais, psicológicos ou volitivos, os quais estão diretamente relacionados com a investigação.
 O participante é identificado por um código especificamente criado para este estudo, constituído de modo a não permitir a imediata identificação do titular dos dados;
@@ -93,7 +93,7 @@ O fundamento de legitimidade é o consentimento do titular.
 Proc. n.º 8440/ 2017 2
 A informação tratada é recolhida de forma lícita, para finalidade determinada, explícita e legitima e não é excessiva – cf. alíneas a), b) e c) do n.º 1 do artigo 5.º da LPD.
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.º, da alínea a) do n.º 1 do artigo 28.º e do artigo 30.º da LPD, bem como do n.º 3 do artigo 1.º e do n.º 9 do artigo 16.º ambos da Lei de Investigação Clínica, com as condições e limites explicitados na Deliberação da CNPD n.º 1704/2015, que aqui se dão por reproduzidos, autoriza-se o presente tratamento de dados pessoais nos seguintes termos:
-Responsável – Ricardo Nuno Serralheiro Gonçalves Barroso
+Responsável – [nome]
 Finalidade – Estudo Clínico sem Intervenção, denominado Violentómetro - análise de comportamentos agressivos na população estudantil
 Categoria de dados pessoais tratados – Código do participante; idade/data de nascimento; género; comportamentais, psicológicos ou volitivos com conexão com a
 Investigação

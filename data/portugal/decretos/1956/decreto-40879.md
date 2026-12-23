@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40879-1956-298637
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40879-1956-298637
+  content_url: https://files.diariodarepublica.pt/1s/1956/11/25600/18371838.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:08:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9c379d7c2d6bd4f538e0461838ad0137baa01198b35fa92a91c56a7fc4b4dcc5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:08:15Z'
+  checked_at: '2026-12-23T14:49:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40879
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/11/25600/18371838.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/11/25600/18371838.pdf)
+
+Visto o n.º 8.º do artigo 4.º e o § único do artigo 3.º da Reforma Aduaneira, aprovada pelo Decreto-Lei n.º 31 665, de 22 de Novembro de 1941;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aplicado às lãs lavadas a dorso o regime estabelecido pelos Decretos n.º 29 087, de 4 de Outubro de 1988, e 39 882, de 30 de Outubro de 1954.
+
+§ único. Para efeitos do presente decreto consideram-se lãs lavadas a dorso as que sofreram uma lavagem com água fria, e sem quaisquer produtos químicos ou sabões, no dorso do animal ou as que provêm da deslanagem das peles com lã e foram prêviamente submetidas a uma lavagem semelhante.
+
+13838 .
+
+Art. 2.º Serão restituídos os direitos de importação correspondentes a 100 kg de lã lavada a dorso por cada 75 kg de lã penteada em mecha ou por cada 82 kg de lã em rama lavada exportadas.
+
+Publique-se e cumpra-se como nele se contém. Paços do Governo da República, 24 de Novembro de 1956. — Francisco Higino Craverro Lopes — Antómio de Oliveira Salazar — António Manuel Pinto Barbosa — Ulisses Cruz de Aguiar Cortês.

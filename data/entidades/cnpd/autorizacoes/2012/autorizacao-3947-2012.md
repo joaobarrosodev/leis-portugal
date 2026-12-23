@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:44088
 title: Autorização da CNPD n.º 3947/2012
 short_title: null
-summary: Alfredo José Dias da Fonseca Ribeiro — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Alfredo José Dias da Fonseca Ribeiro'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,7 @@ validation:
 
 Processo n.º 5044/ 2012
 AUTORIZAÇÃO N.º 3947/ 2012
-Alfredo José Dias da Fonseca Ribeiro, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no endereço Rua
-Engenheiro José Bastos Xavier, nº 5 - 1º andar 3750-144 Águeda
+[nome], notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de protecção de pessoas e bens, a realizar no endereço [morada]
 O sistema é composto por 1 câmara, colocadas nos seguintes locais:
 Zonas internas de circulação.
 Há visualização das imagens em tempo real.
@@ -93,14 +92,12 @@ Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitim
 1 Disponível em www.cnpd.pt/bin/orientacoes/principiosvideo.htm
 
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável Alfredo José Dias da Fonseca Ribeiro
+Responsável [nome]
 Finalidade Protecção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
 Por solicitação escrita/ Estando afixado em local visivel aviso informativo sobre a recolha de dados, de acordo com o previsto no nº 3 do artigo 13º do DL 35/2004, o acesso aos dados deverá ser feito por pedido escrito. O requerente na qualidade de responsavel pelo tratamento dos dados tem conhecimento que terá que que tomar as medidas técnicas necessárias para ocultar/anonimizar as imagens de terceiros.
-ao responsável no seguinte endereço/contacto: Rua
-Engenheiro José Bastos Xavier, nº 5 - 1º andar 3750-144
-Águeda
+ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infracção penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:62953
 title: Autorização da CNPD n.º 2692/2014
 short_title: null
-summary: 'ANABELA ALVES — Finalidade Protecção de Pessoas e Bens Instalado em: VILA REAL Formulário de videovigilância: Video
-  Genérica…'
+summary: '[nome] — Finalidade Protecção de Pessoas e Bens Instalado em: VILA REAL Formulário de videovigilância: Video Genérica…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANABELA ALVES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ Proc. n.º 9797/2013 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 2692 12014
-Anabela Alves notificou um tratamento de videovigilância a realizar nas suas instalações (Rua Avelino Patena N.° 28, R7C, Vila Real).
+[nome] notificou um tratamento de videovigilância a realizar nas suas instalações (Rua Avelino Patena N.° 28, R7C, Vila Real).
 A empresa declara que não existe comissão de trabalhadores.
 Pretende a responsável a colocação de 2 câmaras que abrangem o balcão de atendimento, hall de entrada, sala de espera e zona de lavagem e pentear (zona de laboração).
 Há visualização de imagens em tempo real.
@@ -105,7 +104,7 @@ Os clientes devem poder permanecer com resguardo quando se encontram no interior
 Por outro lado, pretende-se ainda captar imagens da zona de lavagem e pentear do cabeleireiro (laboração), o que também não se pode permitir. Deve aqui referir-se que as imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras incidir regularmente sobre estes durante a atividade laboral (cf. artigo 20.° do Código do Trabalho). Assim, a câmara deve ser recolocada de modo a apenas captar imagens do acesso ao espaço, sem incidir no seu interior, sobre clientes e trabalhadores.
 Conclusões
 Considera-se, por isso, parcialmente legítimo o tratamento - (artigo 7.° n.º 2 e 28 n.° 1 alínea a) da LPD) - que se autoriza nos seguintes termos:
-1. Responsável pelo tratamento - Anabela Alves.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Comunicação de dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

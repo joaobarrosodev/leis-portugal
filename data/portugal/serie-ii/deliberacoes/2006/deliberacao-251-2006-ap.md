@@ -96,7 +96,7 @@ Nome - Maria de Lurdes Pereira Teixeira Dias;
 
 Naturalidade - Braga;
 
-Data de nascimento - 7 de Julho de 1955;
+Data de nascimento - [data];
 
 Estado civil - casada.
 

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7143-1920-394942
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7143-1920-394942
+  content_url: https://files.diariodarepublica.pt/1s/1920/11/23600/16091609.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:53:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4c6f4db1a82a4de038d5035e338ccc645bd7357dc3d1b090afd0e1d7897d6af9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:53:14Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7143
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/23600/16091609.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/23600/16091609.pdf)
+
+Havendo ainda diversos encargos a satisfazer pelas verbas consignadas a despesas excepcionais resultantes da guerra; e
+
+Atendendo a .que, emquanto não estivorem definitivamente organizadas e fechadas as diferentes contas, é nonessária a existência do respectivo serviço na 2.º Repartição da Dirceção Geral da Contabilidade Pública, independontemento das suas secções normais ;.€
+
+Atondendo a que é justo quo ao funcionário encarregado do aludido serviço se continuo a abonar a remuneração oxtraordinária equivalente à de chefe de secção:
+
+Hei por bem, tendo ouvido o Conselho de Ministros e nos termos do disposto no § 2.º do artigo 6.º da lein.º 971, do 17 de Maio do 1920, de acôrdo com as leis n.ºº 856 de 21 de Agosto de 1919, 99% o 1:004, respoctivamento do 30 de Junho c 81 de Julho de 1920, decretar o sdguinto: ,
+
+Artigo 1.º 1 mantida, a partir do principio do actual ano económico, a remuncração extraordinária equivalento à gratificação de chefo do secção que tom sido concedida, por despachos de Conselho dé Ministros, ao funcionário da 2.º Repartição da Direcção Geral da Contabilidado Pública que, imediatamento ao respectivo director, diri-| gir o serviço de liquidação e ordenamento das despesas excepcionais resultantes da guerra.
+
+Art. 2.º Esto encargo será custeado pela verba consignada ao Ministério das Finanças para despesas daquela natureza no correntt ano econômico.
+
+O Presidente do Ministório, o Ministro das Finanças é os Ministros das demais Repartições àssim o tenham entendido e façam executar. Paços do Govêrno da República, 19 de Novembro do 1920. — AnTÓNIO JOSÉ DE AL-MEIDA — António Joaquim Granjo — Felisberto Alves Pedrosa— Artur Alberto Camacho! Lopes Curdoso — Inocêncio Camacho Rodrigues — Ilelder Armando dos Santos Ribeiro — Ricardo Pais Gomes — João Carlos de Melo Barreto — Francisco Gonçalves Velhinho Correia — Manuel Ferreira da Rocha — Júlio Dantas — Júlio Ernesto de Lima Duque.

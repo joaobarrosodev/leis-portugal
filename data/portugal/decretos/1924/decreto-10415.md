@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10415-1924-562820
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10415-1924-562820
+  content_url: https://files.diariodarepublica.pt/1s/1924/12/28700/18931893.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:02:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 04de18552e1c667eb60c17e16df9ef7f81e55e93c365b2d31be041dd4b53dc29
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +81,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:02:59Z'
+  checked_at: '2026-12-23T14:47:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10415
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/12/28700/18931893.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/12/28700/18931893.pdf)
+
+O único diploma que regula a organização é funcionamento das associações de clusse — modernamente designadas sindicatos profissionais — 3 o decreto de 9 de Maio do 1891. Serviu de base ao referido decreto o artigo 282.º do Código Penal, que autoriza o Govêrno « estabelecer as condições em que essa organização pode ser feita.
+
+No mesmo diploma — já um pouca antiquado 6 deficionte— não se faz referência a federações ou uniões dos grémios associados, encontrando-se, por isso, fora da lei estes organismos, que hoje representam a feição preponderante da organização profissional e aos quais é de toda a justiça reconhecer-se nersonalidade jurídica. Também se não faz referência alguma aos contratos colectivos de irabalho, naquela época quasi desconhecidos. .
+
+Constituindo, porém, tais contratos, no momento actual, um dos melhores meios de os sindicatos é federações cumprirem a sua finalidade; e
+
+Considerando que se devem simplificar, o mais possivel, as formalidades para a constituição das federações e unidos dos sindicatos, visto serem formados por colectividades que têm já existência legal:
+
+Hei por bem, sob proposta dos Ministros de todas ax Repartições, decretar:
+
+Artigo 1.º As associações de classe ou sindicatos profissionais, constituídos legalmente, podem reiinir-se em federações ou uniões, de harmonia com o que se estabe-Jece nos artigos seguintes.
+
+Art. 2.º À constituição das federações ou uniões não dependo da aprovação do (tovêrno, mas simplesmente da apresentação de dois exemplares dos respectivos estatutos no Ministério do Trabalho.
+
+S 1.º Um dêsses exemplares será devolvido aos interessados no prazo de quinze dias com anota do registo, sem o que as federações ou uniões não poderão funcionar. "o
+
+S 2.º Havendo nos estatutos alguma disposição, ou omissão, contrária à lei, a sua devolução far-se há no mesmo prazo para que se efeetnem as necessárias emendas. ro
+
+Art. 3.º As federações ou uniões, desde que estejam devidamente registadas, têm individualidade jurídica para todos os efeitos legais, designadamente para. celebrar contratos colectivos de trabalho.
+
+§ único. Esta disposicão é extensiva às associaçãos de classe ou sindicatos protissionais.
+
+Art. 4.º O Govêrno publicará o regulamento ou regulamentos que julgue necessários para o fiel cumprimento dêste decreto. .
+
+Art 5.º Ficam revogadas as disposições em contrário.
+
+Os Ministros.de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 27 de Dêzembra de 1924. — MaxuzL TEIXEIRA Gomes — José Domingues dos Santos — Pedro Augusto Pereira de Castro -— Manuel Gregório Pestana Júnior — Helder Armando dos Santos Ribeiro — João de Barros — Plínio Octávio de Sant'Ana e Silva— Carlos Bugénio «e Vasconcelos — .intónio .Jonquim de Sousa Júnior — -Joio de Deus: Ramos — Ezequiel de Cumpos.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10998-1925-212178
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10998-1925-212178
+  content_url: https://files.diariodarepublica.pt/1s/1925/08/17100/08720872.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:21:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e111b8ee1672fff58c6777760e7e9a865ff3dc380b52fe532f69a09de35251cf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:21:21Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10998
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/08/17100/08720872.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/08/17100/08720872.pdf)
+
+Sob proposta do Ministro das Finanças, com fundamento 'na alínea b) do artigo 3.º da lei de 29 de Abril de 1913 e de harmonia com o artigo 4.º da mesma lei: hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+aberto no Ministério das Finanças, e a seu favor, um crédito especial da quantia de 9.320$80, a fim de reforçar a verba de 2.000$ inscrita no capítulo 14.º, artigo 61.º, da proposta orçamental do referido Ministério para o ano econômico de 1924-1925 sob a rubrica «Material e despesas diversas — Impressos do Conselho Superior de Winanças». .
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, nos termos da alinea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidento do Ministério e Ministro da Guerra e os Ministros das demais Repartições assim o tenham “entendido e façam executar. Paços do Govirno da República, 30 de Julho de 1925. — MaxtEL TEIXEIRA Goxes — António Maria da Silva — Germano Lopes Murtins — lugusto Casimiro Alves Monteiro — Eduurdo Alberto Lima Basto — Fernando Augusto Pereira «da Silva — Manuel Gaspar de Lemos — Filemon da Siteeira Duarte de Almeida — Eduardo Ferreira dos Santos Silva —«intónio Joaquim Aluhado do Lago Cerqueira — António Alberto Torres Garcia.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10964-1925-211791
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10964-1925-211791
+  content_url: https://files.diariodarepublica.pt/1s/1925/07/16500/08400841.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:19:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: aa9b725fed9ab9bce40ad6cf712426861881f360ab5cb5b92019421838891d48
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:19:51Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10964
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16500/08400841.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/07/16500/08400841.pdf)
+
+-Sob proposta do Ministro do Comércio e Comunica: ções o de harmonia: com a dontrina do n.º 5.º do artigo 25.º da 3.º carta de lei de 9 de Setembro de 1908, mantida em pleno vigor pelo artigo 4.º da lei n.º 1:663, de 30 de Agosto de 1924: hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+É transferido do capítulo 1.º (Administração Geral) e do capitulo 2.º (Direcção do Sul e Sueste) das «Despesas de exploração» do .orçamonto rectificado proposto para o ano oconômico de 1924-1925:
+
+- Das mbricas:
+
+Capitulo 1.º, artigo 2.º — Secretaria Geral. . . 6.000$00 Capítulo 2.º, artigo 7.º — Serviço de Material e Tracção ..ccaccrcrra rr css o ro. 65.000$00
+
+Para:
+
+Capítulo 1.º, artigo 1.º — Administração Geral . . . 6000400 Capítulo 2.º, artigo 5.º — Sorviço de Fiscalização e istatística. cc rca mera casa cc. e 85000500 Capítulo 2.º, artigo 8.º —Vvia Fluvial . cs 80000300
+
+O Presidente do Ministério e Ministro da Guerra e os Ministros das demais Repartições assim o tenham en-
+
+5
+
+«a
+
+“D7 DE JULHO DE 1925
+
+-tendido e façam executar. Paços do Govêrno da Re-“pública, 27 de Julho de 1925. — MANUEL TEIXEIRA Gomes — António Maria dz Silva— Germano Lopes Martins — Augusto Casimiro Alves Monteiro — Eduardo. Alberto Lima Basto — Fernando Augusto Pereira da Silva — . Manuel Gaspar de Lemos— Filemon da Silveira Duarte de Almeida — Eduardo Ferreira dos Santos Silva — An-“tónio Joaquim Machado do Lago Cerqueira — António Alberto Tôrres Garcia.
+
+(fiste decreto foi registado na Direcção Geral da
+
+Contabilidade Pública, em 22 de Julho de 1925). DOCDCESDSDODIDDIDIS ADOOS «dO

@@ -110,7 +110,7 @@ Dados pessoais:
 
 Nome: Ana Isabel Marques Pereira dos Santos Tavares
 
-Data de nascimento: 31 de julho de 1978
+Data de nascimento: [data]
 
 Habilitações Académicas:
 

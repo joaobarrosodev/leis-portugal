@@ -174,7 +174,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial vários prédios rústicos sitos nas freguesias de Cuba e Faro do Alentejo, município de Cuba, com uma área de 1054,7250 ha.
 
-2.º Pela presente portaria é concessionada, pelo período de seis anos, a José Antunes Martins, entidade equiparada a pessoa colectiva com o n.º 805264426, a zona de caça turística da Herdade dos Assentos (processo n.º 2092 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de seis anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número], a zona de caça turística da Herdade dos Assentos (processo n.º 2092 da Direcção-Geral das Florestas).
 
 3.º Pela Direcção-Geral do Turismo foi emitido parecer favorável à concessão, condicionado à apresentação de um projecto de arquitectura do pavilhão de caça, no prazo de 2 meses, e à concretização da obra, no prazo máximo de 12 meses, ambos contados a partir da data de publicação da respectiva portaria.
 

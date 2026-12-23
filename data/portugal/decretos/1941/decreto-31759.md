@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31759-1941-345717
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31759-1941-345717
+  content_url: https://files.diariodarepublica.pt/1s/1941/12/29500/13611361.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:49:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5ebb787079417979ef67f8559e272a3622ec2d0af547b9de9393ccb3db24ccbf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:49:35Z'
+  checked_at: '2026-12-23T14:48:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31759
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/12/29500/13611361.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/12/29500/13611361.pdf)
+
+Considerando que a associação de socorros mútuos Montepio Espanhol de Socorros Mútuos D. Afonso XIII, com sede no Pôrto, como aliás requereu, com fundacometa a
+
+O proço dos anúncios (Pagamento adiantado) Semostro aeee a é do 2850 a linha, acrescido do respoctivo im»
+
+SO ccccc. 435 posto do sélo. Os anúncios a quo co referem os DO correu 4s8 68 1.º e 2.º d0 artigo 9.º do deereto n.º 1O:118, de 24-1x-192€, têm 40 por corto Go abatimontos mento na deliberação da respectiva assemblea geral especialmente convocada para os fins previstos no artigo 76.º e seu § único dos estatutos aprovados por alvará de 13 de Dezembro de 1910, pretende dissolver-se;
+
+Atendendo ao n.º 1.º do artigo 57.º do decreto-lei n.º 19:281, de 29 de Janeiro de 1981, combinado com as disposições do artigo 49.º do referido diploma;
+
+Usando da faculdade conferida pelo n.º 4.º do artigo 109.º da Constituição, o Govêrno decreta o seguinte:
+
+Artigo único. É dissolvida a associação de socorros mútuos Montepio Espanhol de Socorros Mútuos - D. Afonso XIII, com sede no Pórto.
+
+Publique-se.
+
+Paços do Govêrno da República, 19 de Dezembro de 1941. — Anróxio Óscar DE Fragoso CARMONA — António de Oliveira Salazar.
+
+DOSOSDOO0009000000000000009000000000400000600000

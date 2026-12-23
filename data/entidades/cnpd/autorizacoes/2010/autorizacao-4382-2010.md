@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:25558
 title: Autorização da CNPD n.º 4382/2010
 short_title: null
-summary: CARLOS ALBERTO SOUSA REGO (FOZ CAFFE) — Videovigilância - Restauração - Foz Caffe - Avª do Cabedelo - Darque
+summary: '[nome] (FOZ CAFFE) — Videovigilância - Restauração - Foz Caffe - Avª do Cabedelo - Darque'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CARLOS ALBERTO SOUSA REGO (FOZ CAFFE)'
+- 'Entidade: [nome] (FOZ CAFFE)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 3752/08
-AUTORIZAÇÃO N.° 4382 12010 1. Carlos Alberto Sousa Rego veio notificar os tratamentos de videovigilância.
+AUTORIZAÇÃO N.° 4382 12010 1. [nome] veio notificar os tratamentos de videovigilância.
 (Foz Caffe - Av. do Cabedelo - Darque)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 6 câmaras na cafetaria, salas de restaurante, entrada pelas traseiras (corredor de acesso à cozinha), cave, armazém, cozinha, balcão e sala de restaurante.
@@ -101,7 +101,7 @@ Contudo a CNPD ressalva a possibilidade de recolocação das câmaras desde que 
 De igual modo, não se autoriza a recolha de imagens na sala de restaurante (zona de mesas), já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos de quem acede àqueles locais.
 Não obstante, possibilita-se a recolha de imagens nos acessos às salas de restaurante (zona de mesas) e memo no interior mas apenas fora do horário normal de funcionamento do estabelecimento de restauração.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Carlos Alberto Sousa Rego.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva (2) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

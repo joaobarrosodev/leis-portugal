@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/575-1914-665475
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/575-1914-665475
+  content_url: https://files.diariodarepublica.pt/1s/1914/06/09900/03790379.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:09:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 847acad64a15b7f3c3c03ed83a154b7bb8382f76cd4b7c5037890aca81bdd676
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:09:35Z'
+  checked_at: '2026-12-23T14:46:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 575
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/06/09900/03790379.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/06/09900/03790379.pdf)
+
+Sob proposta do Ministro da Justiçá, e nos termos do artigo 104.º do decreto com fôrça de lei, de 20 de. Abril de 1911: hei por bem decretar que à Câmara Municipal do concelho de Valongo, distrito do Pôrto, seja cedida, a título de arrendamento, « residência paroquial da 'freguesia do Alfona, Pperfencente no dito concelho, e de 1:500 metros quadrados do terreno do respectivo passal, « fim de ali se construir um edifício: para escolas de .ensino primário, sendo o terreno destinado a essa construção no sitio indicado no croquis junto ao processo, mediante a renda anual de 15%, que será paga à Cómissão Central de Exceução da citada lei, por intermédio da sua delegada no'supramencionado concelho, ficando, :a cessionária obrigada à fazer todas as despesas de.adaptação, conservação e seguro do prédio.
+
+Dado nos Paços do Govêrno da República, e publicado em 17 de Junho de 1914.=Mwiíuel de Arriuga= Munuel Monteiro. . to

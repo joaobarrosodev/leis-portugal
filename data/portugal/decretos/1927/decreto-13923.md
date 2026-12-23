@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13923-1927-688397
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13923-1927-688397
+  content_url: https://files.diariodarepublica.pt/1s/1927/07/14500/13371337.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:32:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4da0b87101652ce6beaaa02a5ea8ab3a4e65448448f5af3685adf4cb221b7441
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:32:50Z'
+  checked_at: '2026-12-23T14:47:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13923
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/14500/13371337.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/14500/13371337.pdf)
+
+Considerando que o artigo 94.º do estatuto da instrusão secundária, pela: sua parte final, contraria a facaldade expressa no & único do artigo 62.º do regulamento aprovado pelo decreto n.º 7:558, de 18 de Junho de 1921, de os conselhos escolares relevarem faltas dadas além do limite permitido sem perda de ano pelos alunos que comprovarem bom procedimento e suficiente aproveitamento;
+
+Atendendo a que o uso de tal faculdade evitava um importanto prejuízo a alunos que, tendo adquirido o desenvolvimento julgado indispensável para transitarem à classe imediata, são eliminados por faltas devidas a motivos atendíveis;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É rostituída aos conselhos escolares dos liceus a faculdade de relevarem algumas das faltas que os alunos tenham dado além das que o artigo 94.º do estatuto da instrução secundária permite sem perda de -ano.
+
+S único. No uso dessa faculdade deverão os conselhos escolares cingir-se rigorosamente às condições expressas no § único do artigo 62.º do regulamento de instrução secundária, aprovado pelo decreto n.º 7:558, de 18 de Junho de 1921.
+
+Art. 2.º Os alunos que tenham perdido o ano por faltas no ano lectivo findo, e que se achem nas condições constantes das alíneas a) e db) do § único do artigo 62.º do regulamento de instrução secundária, poderão requeror aos respectivos conselhos escolares a relevação de faltas no prazo de cinco dias, contados a partir da publicação dêste decreto.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram o façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, em 11 de Julho de 1927. —AxTÓNIO ÓSCAR DE Fragoso Carmona — Adriano da Costa Macedo — Manuel Rodrigues Júnior — João José Sinel de Cordes — Ábílio Augusto Valdês de Passos e Sousa — Jaime Afreivo — António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira— João Belo—José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

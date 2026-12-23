@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8169-1922-173351
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8169-1922-173351
+  content_url: https://files.diariodarepublica.pt/1s/1922/06/10900/05350535.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:20:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cc882c02cd605f23f8a4541f56b5eb163995d5c12e03ed0385131266bbaaf612
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:20:32Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8169
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/06/10900/05350535.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/06/10900/05350535.pdf)
+
+Aos chefes de laboratório do Instituto Superior de Agronomia foi estabelecida pelo decreto n.º 7:164, de 19 de Novembro de 1920, a subvenção diferencial de 2754, emquanto que, pelo decreto n.º 7:163, da mesma data, é fixada a subvenção diferencial de 2808 aos analistas de 1.º classe do quadro do pessoal auxiliar dêste Ministério.
+
+Considerando que há entre estas duas subvenções manifesta falta de equidade, porquanto os chefes de laboratório, além de desempenharem o serviço inerente aos . analistas, têm a mais, não só as responsabilidades de todos os trabalhos laboratoriais, mas ainda o encargo de auxiliarem os professores da escola na sua missão de ensino, recebendo, não obstante isso, remuneração menor que a de funcionários que lhes são inferiores em categoria, como no caso presente são ós analistas de 1.ºclasse, o que constitui uma verdadeira anomalia ;
+
+Considerando que o decreto n.º 7:088, de 4 de Novembro de 1920, estabelece no seu artigo 25.º que todas as dúvidas que se suscitem sôbre a sua aplicação serão apresentadas à apreciação do Ministro respectivo, que as resolverá quando assim o. entenda;
+
+Considerando que a 12.º Repartição da Direcção Geral da Contabilidade Pública foi ouvida, como determina o já citado artigo 25.º;
+
+“Com base no parecer desta Direcção Geral, sob proposta do Ministro da Agricultura, e usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919:
+
+Hei por bem determinar, em harmonia com a legislação já citada, que a subvenção diferencial fixada pelo decreto n.º 7:164, de 19 de Novembro de 1920, aos chefes de laboratório do Instituto Superior de Agronomia seja elovada de 2758 para 2859.
+
+O Ministro da Agricultura o faça publicar. Paços do Govêrno da República, 2 de Junho de 1922. — ANTÓNIO José DE ALMEIDA — Ernesto Júlio Navarro.

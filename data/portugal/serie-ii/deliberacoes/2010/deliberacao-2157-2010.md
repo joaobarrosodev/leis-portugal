@@ -121,7 +121,7 @@ I - Dados pessoais
 
 Nome: José Marques Coelho
 
-Data de nascimento: 27 de Agosto de 1946
+Data de nascimento: [data]
 
 II - Habilitações Literárias
 

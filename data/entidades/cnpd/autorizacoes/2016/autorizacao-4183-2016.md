@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:90410
 title: Autorização da CNPD n.º 4183/2016
 short_title: null
-summary: Daniel Pereira da Silva — Estudos clínicos observacionais (não intervent)
+summary: '[nome] — Estudos clínicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Daniel Pereira da Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 4183 /2016
 I. Pedido
-Daniel Pereira da Silva notificou à Comissão Nacional de Protecção de Dados (CNPD)
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre
 Satisfação, preferência e tolerabilidade com o adesivo transdérmico contracetivo na prática ginecológica em Portugal".
 A entidade encarregue do processamento da informação será a Pharmaissues,
@@ -148,7 +148,7 @@ Processo N.º 5653/2016 | 5
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Pessoais, com as condições e limites fixados na referida Deliberação n.º 1704/2015, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição acima referida, autoriza-se o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: Daniel Pereira da Silva;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo sobre Satisfação, preferência e tolerabilidade com o adesivo transdérmico contracetivo na prática ginecológica em Portugal";
 Categoria de Dados pessoais tratados: código de participação; idade, atividade física, hábitos tabágicos, ingestão de café e de bebidas alcoólicas, sinais vitais (peso, altura, pressão arterial), medicação atual, história ginecológica (duração do ciclo menstrual, período de menstruação e metrorragia), história obstetrícia (número de gravidezes anteriores e número de partos anteriores), informação contracetiva no início do estudo (utilização de contracetivo, tempo de utilização e qual o método de contraceção) e questões de satisfação e de insatisfação relativamente ao método contracetivo que usa atualmente (caso se aplique); gravidezes após início da terapêutica; grau de satisfação; afirmações quanto à facilidade de utilização, locais de aplicação, frequência de aplicação, capacidade adesiva em condições de calor e/ou humidade, aceitação por parte do parceiro, efeitos secundários, esquecimento, disponibilidade no mercado, preocupação em engravidar, capacidade adesiva, interferência no estilo de vida, confiança/segurança no modo de atuação do adesivo, interferência na vida sexual, severidade dos efeitos secundários, reversibilidade, preço e apreciação global;
 aspetos mais e menos valorizados; preferência pelo adesivo transdérmico Lisvy® relativamente ao método contracetivo anterior; continuidade de utilização; número de telefone e endereço de correio eletrónico.

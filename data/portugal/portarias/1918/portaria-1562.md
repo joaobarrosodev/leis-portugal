@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1562-1918-177616
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1562-1918-177616
+  content_url: https://files.diariodarepublica.pt/1s/1918/10/23100/18771877.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:03:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8004a095086052a88e449b8ea30171e3157d4f38e0043415cc56c3893becf754
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:03:47Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1562
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/23100/18771877.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/23100/18771877.pdf)
+
+Determinando o artigo 62.º do decreto do 29 do Novembro de 1901 quo aos oficiais do justiça substituídos nas suas funções por incapacidado física permanento será paga pelo seu substituto metado dos emolumentos do respectivo cargo ;
+
+Considerando que, declarado nos tormos do scr substituído um oficial do justiça, nem sempro e Govêrno lho nomeia substituto, por não haver quem, com as devidas habilitações, pretenda o lugar, competindo nas comarcas ao respectivo juiz do dirsito a livro nomeação de substituto interino;
+
+Sucedondo, porêm, quo alguns indivíduos nomoados interinamente om substitulção dum oficial recusar ropartir os emolumentos com o substituído, alegando que a repartição só so dá quando o substituto é nomoado pelo Govêrno ;
+
+E acrescendo quo magistrados há quo aceitam aquela recusa, julgando-a fundada :
+
+Manda o Govêrno da República Portuguesa, polo Seeretário de Estado da Justiça e dos Cultos, declarar quo tal rocusa é contrária à legitima intorpretação do artigo 62.º do docroto do 29 de Novombro do 1901, o quo a obrigação de repartir os cmolumentos com o oficial substituído imponde ao seu substituto, quer Gle seja nomeado pelo Govêrno, quer seja nomeado interinamente pelo presidento da Relação ou pelo juiz do direito.
+
+Paços do Govôrno da República, 21 de Outubro do 1918. — O Secretário do Estado da Justiça o dos Cultos, Jorge Couceiro da Costa.

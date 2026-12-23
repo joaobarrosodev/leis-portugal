@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8735
 title: Autorização da CNPD n.º 2102/2008
 short_title: null
-summary: ROSA MARIA SÁ MEDEIROS — estudo da prevalência da doença de fabry em doentes com hipertrofia ventricular esquerda
+summary: '[nome] — estudo da prevalência da doença de fabry em doentes com hipertrofia ventricular esquerda'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ROSA MARIA SÁ MEDEIROS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 1303/08
 AUTORIZAÇÃO N.º2|02/2008
-Rosa Maria Sá Medeiros, médica, veio notificar um tratamento de dados pessoais com a finalidade de elaborar um estudo da prevalência da doença de Fabry em doentes com Hipertrofia Ventricular Esquerda
+[nome], médica, veio notificar um tratamento de dados pessoais com a finalidade de elaborar um estudo da prevalência da doença de Fabry em doentes com Hipertrofia Ventricular Esquerda
 Serão incluídos no estudo os doentes com a patologia, com menos de 55 anos, com
 AVE, que consintam em participar no estudo. Os participantes serão recrutados nas consultas dos hospitais aderentes.
 Serão recolhidos os seguintes dados: Hospital, iniciais do doente, sexo, data de nascimento, data de preenchimento do formulário, patologias existentes, classificação de HVE, diagnóstico da doença de Fabry e resultados laboratoriais.
@@ -98,7 +98,7 @@ DE PROTECÇAO DE DADOS
 O texto informativo deve ser alterado de forma a cumprir o disposto no art.° 10 da
 LPD.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Rosa Maria Sá Medeiros
+Responsável pelo tratamento: [nome]
 Finalidade: estudo da prevalência da doença de Fabry em doentes com Hipertrofia
 Ventricular Esquerda.
 Categoria de Dados pessoais tratados: Hospital, iniciais do doente, sexo, data de nascimento, data de preenchimento do formulário, patologias existentes, classificação de HVE, diagnóstico da doença de Fabry e resultados laboratoriais

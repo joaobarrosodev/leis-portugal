@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6919-1920-346138
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6919-1920-346138
+  content_url: https://files.diariodarepublica.pt/1s/1920/09/17800/20192019.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:50:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 17b43f66bcec4e72d52ab741d10775ab2828dd8efb7811da3682f82d1994e67c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:50:56Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6919
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/17800/20192019.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/17800/20192019.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos e nos termos do artigo 104.º da lei de 20 de Abril de 1911: hei por bem decretar que sejum cedidos, a título definitivo, à Câmara Municipal da Covilhã os passais das freguesias de Santa Maria e S. Pedro, a fim de neles se instalar, respectivamente, um quartel para a guarda republicana e a Repartição de Finanças, mediante a importância ou indemnização, para os efeitos do citado artigo, de 4.000$ pelo primeiro daqueles edifícios, e 1.500$ pelo segundo, devendo ser tudo pago por uma só vez à Comissão Central da Execução da Lei da Separação, pur intermédio da sua delegada no concelho da Covilhã, no acto da entrega dos prédios à entidade cessionária, que deverá concluir as obras de adaptação no prazo de um ano. .
+
+' Paços do Govêrno da República, 10 de Setembro de 1920. -— AnTÓxIO JOSÉ DE ALMEIDA — Artur Alberto Camacho Lopes Cardosó.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6792-1920-347135
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6792-1920-347135
+  content_url: https://files.diariodarepublica.pt/1s/1920/07/14900/09380938.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:53:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 50bd5e0d7b68880b02d2b791bb771432758ee4aa6a8ba25ffa43a5b75d3f081d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:53:51Z'
+  checked_at: '2026-12-23T14:47:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6792
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/07/14900/09380938.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/07/14900/09380938.pdf)
+
+Sendo necesário reforçar a dotação do artigo 246.º do capitulo 5.º do projecto de orçamento em vigôr para o ano económico de 1910-1920, afim de se poder ocorrer av pagamento das despesas com «Desdobramentos, substittuições, regências provisórias e diferenças de promoções e diuturnidades» e, havendo dispombilidades no artigos 148.4, 157.º, 177.º e 180.º do mesmo capitulo:
+
+He: por hem decretar, sob proposta do Ministro do Comércio e ( omuniçacues. tendo ouvido o Conselho de Ministros € “om fundamento no n.º > do artigo >" da Carta de lei de *) de Setembro de 198, que seja transferida para o citado artiso Sjo” a quantia de 6 000500 das dotações dos artigos abaixo indicados, do mesmo capitulo, e pela seguinte forma:
+
+Do artigo 148.º — Escola Industrial Afonso
+
+Domingues.. . . .. 2.000$00 » n 157.º — Escola Industrial : Marquês de Pombal. 1.600g00 ” » 177.º — Escola Comercial Ferreira Borges. . . .. 1.400$00 n » 180.º — Escola Comercial de Vei- ga Beirão. .... 1.000$00
+
+Total. . . 6.000$00 O Presidente do Ministério e Ministro de Agricultura e os Ministros das demais Repartições assim o tenham entendido e façam executar. — Paços do Govêrno da Republica, 26 de Julho de 1920. — Antó-NIO JusÉ DE ALMEIDA, — Antúnio Joaquim Granjo — Felisberto ves Petrosa — Artur Aberto Camacho Lopes Cardoso — tnocencio Camacho Rodrigues — Ilelder Ar. mando dos Ribeiro — Iicardo Pais Gomes — João Carlus de Melo Barreto — Francisco Goncalves Velhinho (erveia— Manuel Ferreira da Rocha — trtur Octávio de Négo Chagas — dúlio Ernesto de Lina Duque.

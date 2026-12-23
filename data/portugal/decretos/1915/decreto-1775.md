@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1775-1915-410543
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1775-1915-410543
+  content_url: https://files.diariodarepublica.pt/1s/1915/07/14600/06670667.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:10:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0420abcc6443e1795e1e9c2a9df649f91b69b0ec654e86b92e0cbc655fc2d318
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:10:17Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1775
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/07/14600/06670667.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/07/14600/06670667.pdf)
+
+Tornando-se necessário reforçar ainda, no capitulo 2.º do-orçamento da despesa do Ministério do Fomento pára 1914-1915, a verba consignada no artigo 283.º a construção, reparação, melhoramento e conservação de edificios! públicos ;. sendo tambêm indispensável reforçar as dotações-inscritas no artigo 28:º para garantias de juros pela construção , de linhas férreas, dotações estas insuficientes devido à diminuição das receitas nessas linhas e a0 agravamento das respectivas despesas ocasionadas pela actual
+
+- 667 crise económica; e havendo disponibilidades ná. autorização votada no artigo 24.º para material de dragagem :
+
+Hei por bem, sob «proposta do Ministro do Fomento, com fundamento no n.º 5.º do artigo 25.º da lei de 9.-de | Setembro de 1908 e ouvido o Conselho de Ministros, decretar que do artigo 24.º do citado orçamento, seja transferida a quantia de 50.000$, sendo :
+
+Para o artigo 23.º-... e. 19.000$00 . Para o artigo 28.º :
+
+Linha férrea de Foz-Tua a
+
+- Mirandela. c .: 3.000$00
+
+Linha férrea de Santa Com- j
+
+“ba Dão a Viseu . . :“8.000$00
+
+Linha férrea da Beira Baixa 5.000$00
+
+Linha férrea do Vale de = .
+
+Vouga . tese 15.000$00 *81.000$00
+
+50.000$00 Este decreto será registado na Direcção Geral dá Contabilidade Pública antes de publicado no Diário do Go: - vêrno, em harmonia 'com'o preceituado no n.º O do ar tigo 25.º da citada lei. | =.
+
+O Presidente do Ministério, Ministro da Guerra e; interino, da Marinha, c os Ministros das demais Repartições . assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, em 17, e publicado em 27 de Julho de 1915. — Joaquim Teófila Braga — José de de Castro — José Augusto Ferreira da Silva — João Catanho de Meneses — Vitorino Máximo dê Carvalho Giuimardes — Augusto Luís Vieira Soares — Manuel Monteiro — José Mendes Ribeiro Norton de Matos — João Lopes da Silva Martins Júnior. Na
+
+(Registado na Direcção Geral da Contabilidade Pública, em 24 de Julho de 1915). ' ESLLLELLLLLLLLILLLPLLLDLL LL DLL Oise

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25167-1935-379281
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25167-1935-379281
+  content_url: https://files.diariodarepublica.pt/1s/1935/03/06700/04120412.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:46:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3b0daa45d775c78c0dd9642fd5629c3472da77c1aeef3b9a07b9ab9e47ab9587
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:46:21Z'
+  checked_at: '2026-12-23T14:46:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25167
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/06700/04120412.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/03/06700/04120412.pdf)
+
+Visto o disposto do artigo 2.º do decreto-lei n.º 24:920, de 10 de Janeiro de 1935;
+
+Usando da fnculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, sob proposta do Ministro das Finanças, hei por bem decretar o seguinte:
+
+Artigo único. Passa a ter a seguinte redacção o § único do artigo 3.º do decreto n.º 20:148, de 1 de Agosto de 1931, mandado aditar ao mesmo artigo pelo decreto n.º 20:714, de 6 de Janeiro de 1932.
+
+& único. São igualmente livres de direitos:
+
+a) Às armas antigas e modernas que pela sua natureza e características convenha que figurem nos Museus Militar e de Marinha e das Escolas Militar e Naval, devendo ser enviada à respectiva alfândega ' cópia do auto de onde conste a classificação para tal destino pela autoridade militar e a remessa, aos indicados Museus, das referidas armas.
+
+b) As armas classificadas como de guerra mas que pela sua natureza não possam ser vendidas a particulares ou a funcionários do Estado e só tenham aplicação nos serviços do exército, devendo proceder-se nos termos da parte final da alínea anterior, mencionando o respectivo anto o recebimento das armas nos depósitos da Direcção da Arma de Artilharia para o fim indicado.
+
+Pablique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Março de 1935. — ANTÓNIO OscAR DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar.

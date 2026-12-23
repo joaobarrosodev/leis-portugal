@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19653-1931-212860
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19653-1931-212860
+  content_url: https://files.diariodarepublica.pt/1s/1931/04/09700/07070707.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:24:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a6ebbb3eaa397ba9721fbc2e7f88bd0dbc7d06f8d1030b15fff326f6d5258c65
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:24:07Z'
+  checked_at: '2026-12-23T14:48:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19653
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/04/09700/07070707.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/04/09700/07070707.pdf)
+
+Atendendo à grande falta de oficiais subalternos, do pôsto de segundo tenente, para preenchimento do res-' pectivo quadro, o quo a falta dêstes oficiais mais se acentuará pela necessidade de guarnecer os futuros navios mandados adquirir;
+
+Tornando-se portanto necessária, desde já, a preparação de futuros oficiais para ocorrer àquelas necessida-“des, para o que convém admitir no corrente ano, e porventura em mais alguns, maior número de candidatos a aspirantes, facilitando a sua admissão pelo alargamento do limite de idade;
+
+Reconhecendo-se também que a permissão concedida pelo decreto n.º 18:737 aos candidatos a aspirantes das diversas classes da armada deixa de ser necessária pelo alargamento do limite de idade concedido por êste diploma;
+
+Nestes termos:
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrga do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte :
+
+Artigo 1.º É permitida, no próximo concurso, a admissão à praça de aspirante da classe de marinha aos candidatos que à data da abertura do mesmo não tenham completado vinte e um anos de idade e que satisfaçam às demais condições exigidas no regulamento da Escola Naval, aprovado por decreto n.º 16:105, de 3 de Novembro de 1928, com as alterações introduzidas pelo decreto n.º 18:777, de 16 de Agosto de-1930.
+
+- Art, 2.º A partir da publicação dêste diploma fica revogado o decreto n.º 18:737, de 8 de Agosto de 1930.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça. de lei pertencer o cumpram e façam cumprir o guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da Repáblica, em 21 de Abril de 1931. — AntTÔNIO ÓscCAR DE Fragoso Carmona — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — José de Almeida Eusébio — António de Oliveira Salazar — Júlio Alberto de Sousa Schiappa de Azevedo — Luts António de Magalhies Correia— Fernando Augusto Branco — João Antunes Quimardes — Armindo Rodrigues Montetro — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.

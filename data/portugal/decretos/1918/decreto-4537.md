@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4537-1918-170881
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4537-1918-170881
+  content_url: https://files.diariodarepublica.pt/1s/1918/07/14700/10641065.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:16:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d0e873eb5e127f3403579be4be67a809ae330e9cefe041ebe4eb23155523d507
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:16:46Z'
+  checked_at: '2026-12-23T14:47:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4537
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/14700/10641065.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/14700/10641065.pdf)
+
+Considerando que nenhuma razão ponderosa existe para a actual distinção entre escolas primárias fixas e “escolas primárias móveis e que se torna, por consequên: cia, necessário uniformizar o recrutamento do pessoal docente dumas e doutras:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o se-: guinte: .
+
+Artigo. 1.º Nas localidades onde, por quaisquer circunstâncias, não possam estabelecer-se escolas fixas, poderão, de harmonia com as necessidades e condições dessas localidades, serem criadas escolas móveis.
+
+Art. 2.º Todas as despesas com as escolas móveis ficam a cargo das entidades que mantêm as escolas fixas.
+
+Art. 3.º Os processos para a criação das escolas móveis seguem as mesmas vias que Os processos pará a criação das escolas fixas.
+
+Art. 4.º Os provimontos dos lugares de professores das escolas móveis são feitos mediante concurso aberto nas condições do concurso para o provimento dos lugares de professores das escolas fixas.
+
+Art. 5.º Os professores das escolas móveis percebem os mesmos vencimentos que os professores das escolas fisas, e são-lhes equiparados para todos os efeitos de promoção e aposentação.
+
+Art. 6.º Uma escola móvel poderá transformar-se em fixa logo que satisfaça às disposições legais vigentes que se observam na criação desta última.
+
+Art. 7.º Sempre que uma escola móvel venha a transformar-se em fixa, o seu professor transitará, quando o requeira, para a escola fixa.
+
+Art. 8.º Aos actuais professores das escolas móveis são garantidos, até o fim do corrente ano lectivo, os seus lugares, com todos os vencimentos e gratificações a que tem direito, dando-se-lhes preferência nos novos concursos quando em igualdado de circunstâncias a qualquer vutro candidato.
+
+Art. 9.º Até o fim do corrente ano lectivo todas as despesas com as actuais escolas móveis ficam à cargo do Estado.
+
+Art. 10.º O material existente nas referidas éscolas móveis em 1 de Agosto próximo futuro fica à disposição de quem a teu cargo tem a administração das escolas móveis criadas por êste diploma.
+
+Art. 11.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e execução do presente: decreto com fórça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se conlêm.
+
+O Secretário de Estado. da Instrução Pública o faça publicar. Paços do Govêrno da República, 18 de Junho de 1918.— Srpónio Pais — José Alfredo Mendes de Magalhães.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7826-1934-463857
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7826-1934-463857
+  content_url: https://files.diariodarepublica.pt/1s/1934/05/11500/06370637.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:44:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 627a8ce85cbbfda6c2c62e3891f688c6164fda211efc13088444abd185e5a08f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:44:15Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7826
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/05/11500/06370637.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/05/11500/06370637.pdf)
+
+Considerando que a Liga dos Combatentes da Grande Guerra é uma instituição prestante em serviços de assistência a antigos combatentes e à viúvas e órfãos de antigos combatentes necessitados e possue organização adequada ;
+
+Considerando que esta agremiação recebe para os seus encargos de assistência importante receita cobrada pelo Estado;
+
+Considerando que ao Govêrno da República incumbe velar pela vida de tam prestante e útil instituição e auxiliá-la na sua missão beneficente e patriótica; .
+
+Mas, considerando que se impõe também ao Govêrno da República evitar que elementos mal intéêncionados continuem a aproveitar-se das sessões de assembleas gerais da mesma instituição para desprestigiar e afastar dos seus corpos gerentes individualidades de reconhecida honorabilidade e dedicação pela causa dos combatentes:
+
+Manda o Govêrno da República Portuguesa, pelos Ministros da Guerra e da Marinha:
+
+1.º Que fiquem suspensos, até à conveniente revisão, os estatutos da Liga dos Combatentes da Grande Guerra, aprovados por portaria n.º 3:888, de 29 de Janeiro de 1924, na parte respeitante a assembleas gerais e a eleições de corpos gerentes.
+
+2.º Que, por efeito do disposto no artigo anterior, as atribuições ds Direcção Central da Liga dos Combatentes da Grande Guerra sejam cometidas a uma Comissão Central Administrativa, composta de nove membros efectivos e três suplentes, a nomear oportunamente de entre os seus associados pelos Ministros da Guerra e da Marinha.
+
+3.º Que para gerir as agências e sub-agências da mesma Liga serão, pela Comissão Central Administrativa, nomeadas comissões de três a cinco membros de entro os associados dos respectivos núcleos, os quais ficarão subordinados à orientação administrativa e fiscalização da Comissão Central Administrativa.
+
+4.º Que a Comissão Central Administrativa da Liga dos Combatentes da Grande Guerra colabore com a Comissão Permanente dos Combatentes da Grande Guerra nos assuntos que, pelo decreto n.º 20:555, de 30 de Novembro de 1981, competem a esta Comissão, de forma a habilitar o Govêrno da República a poder não só atender às necessidades dos antigos combatentes, suas viúvas e órfãos, como também recompensar aqueles a quem a Pátria ainda está em dívida.
+
+5.º Que as funções da Junta Central da Liga dos Combatentes da Grande Guerra sejam cometidas a uma comissão da mesma Liga, a nomear oportunamente pelos Ministros da Guerra e da Marinha,
+
+Ministérios da Gmerra e da Marinha, 18 de Maio de 1984. —O Ministro da Guerra, Luiz Alberto de Oliveira — O Ministro da Marinha, Anibal de Mesquita Guimarais.

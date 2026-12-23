@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:69549
 title: Autorização da CNPD n.º 9159/2014
 short_title: null
-summary: Jennifer Mancio Silva — Estudo "EpicHEART - Gordura Epicárdica, Aterosclerose e Função Cardíaca".
+summary: '[nome] — Estudo "EpicHEART - Gordura Epicárdica, Aterosclerose e Função Cardíaca".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Jennifer Mancio Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON: 9/59 12014
 I. Pedido
-Jennifer Mancio Silva notificou à Comissão Nacional de Proteção de dados (CNPD)
+[nome] notificou à Comissão Nacional de Proteção de dados (CNPD)
 um tratamento de dados pessoais com a finalidade de elaborar um estudo denominado "EpicHEART - Gordura Epicárdica, Aterosclerose e Função Cardíaca."
 O objetivo principal do estudo consiste em esclarecer qual o papel da gordura epicárdica no desenvolvimento e instabilidade das placas de aterosclerose das artérias coronárias e avaliar como aquela pode influenciar a estrutura e a função cardíaca.
 Serão incluídos no estudo aproximadamente 140 doentes com idade superior a 18 anos com estenose aórtica grave com recomendação para cirurgia cardíaca, no
@@ -116,7 +116,7 @@ Proc.º N.°: 9272/2014 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.° 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Jennifer Mancio Silva;
+Responsável pelo tratamento: [nome];
 Finalidade: Estudo denominado "EpicHEART - Gordura Epicárdica, Aterosclerose e
 Função Cardíaca";
 Categoria de Dados pessoais tratados: código de participante; género; data de nascimento; peso; altura, antecedentes médicos, dados laboratoriais, dados ecocardiográficos, dados da ressonância magnética cardíaca; dados de follow up clínico.

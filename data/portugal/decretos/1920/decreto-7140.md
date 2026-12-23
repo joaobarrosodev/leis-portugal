@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7140-1920-394938
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7140-1920-394938
+  content_url: https://files.diariodarepublica.pt/1s/1920/11/23500/16071607.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:53:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f3da98e0fead6fddcad2d1efd362d6d86983744e8aa89f103f8e04a0ae514ded
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:53:12Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7140
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/23500/16071607.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/23500/16071607.pdf)
+
+Tendo-se reconhecido que na organização da Direcção * Geral das Contribuições c Impostos constante do decreto com fórça de lei n.º 5:524, de 8 de Maio de 1919, artigos 58.º a 99.º, não há possibilidade do diminuir pessoal, que já pelo seu número é exiguo para a realização dos respectivos serviços, motivo pelo qual não é possível reduzir a dotação orçamental correspondente ;
+
+Considerando que é de urgente, necessidade ocorrer ao provimento do grande número de vagas que existem no respectivo quadro, sem o que não será possível, por fulta de pessoal, abrir nos prazos legais os cofres para & arrecadação das receitas públicas ; |
+
+Usando das atribuições que me confere o n.º 3.º do artigo 1.º da lei constitucional n.º 891, de 22 de Setembro de 1919, que alterou a Constituição Política da República Portuguesa: o Govêrno da República decreta, e eu promulgo, o seguinte: a
+
+Artigo 1.º Para os efeitos do disposto no artigo 2. da lei n.º 971, de 17 de Maio de 1920, considera-se a organização da Direcção Geral das Contribuições e Impostos, constante do decreto com força de lei n.º 5:524, de 8 de Maio de 1919, artigos 53.º a 99.º, sem possibilidade de redução nos respectivos quadros, ficando assim sancionada a referida organização e o decreto regulamentar n.º 5:859, de 6 de Junho do mesmo ano. |
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Finanças o os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Governo da República, 19 de Novembro de 1920. — ANTÓNIO Josk DE ALMEIDA — António Joaguim Granjo— Felisberto Alves Pedrosa-— Artur Alberto Camacho Lopes Cardoso — Inocêncio Camacho Rodrigues — Helder Armando dos Santos Ribeiro — Ricardo Pais Gomes — João Carlos de Melo Barreto — Francisco Gonçalves Velhinho Correia — Manuel Ferreira da Rocha — Júlio Dantas — Júlio Ernesto de Lima Duque.

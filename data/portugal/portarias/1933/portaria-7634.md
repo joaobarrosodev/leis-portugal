@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7634-1933-317910
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7634-1933-317910
+  content_url: https://files.diariodarepublica.pt/1s/1933/07/15600/13821382.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:51:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8feba11ce3f36794d57687fbc749a49ef3abd3678b894cc8407a653a0ae8ee78
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:51:05Z'
+  checked_at: '2026-12-23T14:48:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7634
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/15600/13821382.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/15600/13821382.pdf)
+
+Não tendo os modelos da insígnia das Palmas Académicas, criada por decreto de 18 de Dezempro de 1931, acompanhado o diploma que a instituiu;
+
+Atendendo à proposta da Academia das Ciências de Lisboa:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, que sejam aprovados os modelos juntos, n.º 1 e 2, das Palmas Académicas de 1.º é 2.º classes, em harmonia com a descrição que das respectivas insígnias foi feita no artigo 2.º do decreto n.º 20:630, de 18 de Dezembro de 1931, entendendo-se que as palmas do modêlo n.º 1 (Palmas Académicas de 1.º classe), com as dimensões de 07,046 >< 0",042, devem ser suspensas de fita roxa orlada de amarelo posta em gravata, e as do modêlo n.º 2 (Palmas Académicas de 2.º classe), com as dimensões de 0",035 x 09,032, suspensas de fita da mesma côr e orla do lado direito do peito.
+
+Ministério da Instrução Pública, 13 de Julho de 1983. — O Ministro da Instrução Pública, Gustavo Cordeiro Ramos.
+
+Palmas Acadêmicas de 1.º classe
+
+(Modêlo n.º 1)
+
+Palmas Académicas de 2.º classe
+
+(Modêlo n.º 2)

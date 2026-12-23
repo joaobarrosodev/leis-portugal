@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:53639
 title: Autorização da CNPD n.º 3313/2013
 short_title: null
-summary: Ana Margarida Soares Lopes Passos — Estudo Observacional para validação de uma bateria de testes neuropsicológicos
-  para a esclerose multipla…
+summary: '[nome] — Estudo Observacional para validação de uma bateria de testes neuropsicológicos para a esclerose multipla…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Margarida Soares Lopes Passos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ Proc. N.9: 2023/2013 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N° 3313 12013 1. Do Pedido
-Ana Margarida Soares Lopes Passos notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional para validação de uma bateria de testes neuropsicológicos para a Esclerose Múltipla.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional para validação de uma bateria de testes neuropsicológicos para a Esclerose Múltipla.
 Com os resultados deste estudo pretende-se normalizar os instrumentos de avaliação neuropsicológica direcionados para doentes com esclerose múltipla.
 O estudo pretende incluir cem indivíduos com a patologia, assim como quatrocentos indivíduos sem a doença, enquanto grupo de controlo, recrutados nos hospitais participantes.
 A participação no estudo consistirá na resposta a uma bateria de testes a ser aplicada pelos neuropsicólogos de cada hospital.
@@ -116,7 +115,7 @@ Dias úteis das 10 às 13 h duvidas@cnpo.pt
 Proc. N.º: 2023/2013 | 3
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS alínea a) do n.º1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Margarida Soares Lopes Passos
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para validação de uma bateria de testes neuropsicológicos para a Esclerose Múltipla.
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (género, idade, estado civil, profissão, escolaridade e área de residência), resultados na versão portuguesa do Brief Repeatable Battery of Neuropsychological Tests.
 Entidades a quem podem ser comunicados: Não há.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5649-1919-271595
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5649-1919-271595
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09809/10661066.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:35:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c073ff21f4df2a4137c25ac721b2369c2febc36171869537ed0723f19f214762
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:35:36Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5649
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10661066.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10661066.pdf)
+
+Atendendo a que o decreto n.º 4:076, de 11 de Julho de 1918, permitiu, em igualdade de habilitações com os homens, que as mulheres possam ser nomeadas ajudantes dos postos e repartições do Registo Civil, de notários e conservadores do Registo Predial;
+
+Atendendo a que não há razão para que as mulheres com a formatura em Direito não possam exercer as funções de notários, conservadores do Registo Predial e oficiais do Registo Civil desde que tenham os demais requisitos legais:
+
+Em nome da Nação, o Govêrno da República Portuguesa decrota, para valer como lei, o seguinto:
+
+Artigo 1.º As mulheros podom ser nomoadas oficiais do Registo Civil e conservadores do Rogisto Predial nas mesmas condições exigidas pela lei para à nomeação dos homens.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Doturmina-so portanto que todas as autoridades, à quem o conhecimento e execução do presente decreto com fôrça de lei pertencer, o cumpram o façam cumprir o guardar tam inteiramente como nele se contêm.
+
+Os Ministros de todas as Repartições o façam publicar. Paços do Govêrno da Ropública, em 10 de Maio de 1919. — João Do CANTO E CASTRO DA SILVA ÁNTU- | nEs — Domingos Leite Pereira — António Joaquim Granjo— Amilcar da Silva Ramada Curto — Antônio Moria Baptista -— Vitor José de Deus de Mucedo Pinto — Xavier da Silva Júnior — Júlio do Patrocínio Murtins — João Lopes Soares — Leonardo José Coimbra — Jorge de Vas-. côncelos Nunes - -- Luis de Brito Guimardes.

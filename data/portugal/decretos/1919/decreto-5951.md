@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5951-1919-367586
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5951-1919-367586
+  content_url: https://files.diariodarepublica.pt/1s/1919/07/13500/17751776.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:33:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f43471b039a09f28f08ecd1ae625ebd56e8cea28fca21c702a559cbe573b661d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:33:14Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5951
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/13500/17751776.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/07/13500/17751776.pdf)
+
+Sendo indispensável e urgente proceder à instalação do Tribunal do Comércio de Lisboa em edifício particular, bem como proceder à mudança de mobiliário e arquivos e à aquisição de mobiliário destinado à normalização dos serviços do mesmo Tribunal, situação que se originou no incêndio do dia 2 de Maio tiltimo o a que se refere o decreto n.º 5:652, de 10 do mesmo mês: hei por bem decretar, sob proposta do Ministro da Justiça e dos Cultos, tendo ouvido o Conselho de Ministros, com fundamento no artigo 5.º do citado decreto n.º15:052, de éreto n.º 5:617, de 10 de Maio último, e para a boa rogularidado dos serviços :
+
+Manda o Govêrno da República Portuguesa, pelo Mi-10 de Maio último, que no Ministério das [inanças seja -nistro da Instrução Pública, que a 2.º Repartição da, aberto, a favor do Ministério da Justiça e dos Cultos, um crédito ospecial de 14.500$, destinado à renda e adaptação do edifício onde vai ser instalado o Tribunal do Comércio de Lisboa, despesas com a mudança de mobiliário é arquivos, e bem-assim com a aquisição do mobiliá- . rio pecessário para a normalização dos serviços do mesmo Tribunal, devendo a mencionada quantia ser inscrita no orçamento do actual ano económico do citado, Ministério da Justiça e dos Cultos pela seguinte forma:
+
+— CAPÍTULO 6º
+
+Serviços de justiça
+
+- Artigo 14.º
+
+- Mãterial é diversas despesas
+
+. Tribunais de 1.º instância
+
+Para a renda da casa, mudanças, reparações e aquisição de mobiliário para o Tribunal do Comércio de Lisboa. +... .cclccllcl ca 14.500$00 Este crédito foi registado na Direcção Geral da Contabilidade Pública, nos termios do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, o examinado e visado pelo Conselho Superior dé Finanças nos termos da alínea 4) do n.º 2.º do artigo 13.º do regimento do mesmo Conselho de 17 de Agosto de 1915. “ .
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 28 de Junho do 1919. — João po Caxro E CasTRO | Bruva AnxTuNES — Domingos Leite Pereira — António Joaquim Granjo — Amilcar da Silva Ramada Curto — António Maria Baptista — Vitor José de Deus de Macedo Pinto— Xavier da Silva Júnior — Júlio do Patrocinio Martins— João Lopes Soares— Leonardo José Coimbra — Jorge de Vascoricelos Nunes — Luts de Brito Cuimardes.

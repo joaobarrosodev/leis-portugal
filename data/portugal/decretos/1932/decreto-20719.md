@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20719-1932-484623
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20719-1932-484623
+  content_url: https://files.diariodarepublica.pt/1s/1932/01/00500/00360036.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:24:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 325ecd5e1ca45f24a708398ba2f802af7f877c12471b0192a52c2da2307351cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:24:50Z'
+  checked_at: '2026-12-23T14:48:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20719
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/01/00500/00360036.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/01/00500/00360036.pdf)
+
+Considerando. que os títulos estrangeiros existentes em Portugal estão actualmento em grando parte desvalorizados e sem cotação. nas. bôlsas estrangeiras, sendo portanto inoportuna a sua liquidação. e demasiado onerosa para os seus portadores a selagem, nos termos do artigo 44.º da lei n.º 1:368, de 21 de Setembro de 1923, e artigo 1.º do decreto n.º 9:959, de 2 de Agosto de 1924, tanto mais que em relação a muitos títulos está suspenso o pagamento dos juros;
+
+Usando. da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26. de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:38], de 9 de Abril de 1928, sob proposta dos Ministros de todas. as Repartições::
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º O prazo fixado no artigo 1.º do decreto n.º 9:959, de 2 de Agosto de 1924, sucessivamente ampliado em vários diplomas, fica prorrogado até 31 de Dezembro de 1983.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o. cumpram e façam cumprir e guardar tam inteiramente como nêle se, contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos. Paços do: Govêrno da República, em 7 de Janeiro de 1932. — António Oscar DE FRAgoSo: Carmona — Domingos Augusto. Alves da Costa Oliveira — Mário, Pais de Sousa — José de Almeida Eusébio — António de Oliveira Salazar — António Lopes Mateus — Luiz António de Magalhãis Correia— Fernando Augusto Branco -—João Antunes Guimarâis — Armindo rodrigues Monteiro — Gustavo Cordeiro Ramos — Henrigve Linhares de Lima.

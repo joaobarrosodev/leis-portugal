@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9615
 title: Autorização da CNPD n.º 2292/2008
 short_title: null
-summary: ANDRADE E CUNHA — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANDRADE E CUNHA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 1203/07 2295
-AUTORIZAÇÃO N.° /2008 1. A Andrade e Cunha, Lda. veio notificar o tratamento de videovigilância a realizar nas suas instalações.
+AUTORIZAÇÃO N.° /2008 1. A [nome], Lda. veio notificar o tratamento de videovigilância a realizar nas suas instalações.
 A empresa declara que não existe comissão de trabalhadores.
 Pretende-se colocar câmaras 16 câmaras na entrada do escritório, hall, sala de decoração, corredor de serviço, portas das câmaras frigoríficas, cozinha, corredor de acesso ao elevador sul, escadas piso Q, caixa registadora, escadas piso -1 e unidade de produção alimentar.
 Através da deliberação n° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -99,7 +99,7 @@ da Lei 67/98).
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (*), pelo que, não se autoriza a recolha de imagens na unidade de produção alimentar nem na cozinha. Contudo, ressalva-se a possibilidade de captação de imagens nos acessos aos locais referidos. A CNPD contempla, ainda, a possibilidade de recolha de imagens no interior da unidade de produção alimentar e na cozinha após o período normal de funcionamento da empresa.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Andrade e Cunha, Lda.
+1. Responsável pelo tratamento - [nome], Lda.
 2. Finalidade - Protecção de pessoas e bens.
 (2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148 - 3.° — 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213.976 832

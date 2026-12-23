@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:58338
 title: Autorização da CNPD n.º 7788/2013
 short_title: null
-summary: Carina Alexandra Garcia Pinto — Saude
+summary: '[nome] — Saude'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Carina Alexandra Garcia Pinto'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃONO 7788
 /2013 1. Do Pedido
-Carina Alexandra Garcia Pinto, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre o papel da estrutura morfológica nos processos de leitura.
 O estudo pretende incluir quatro grupos de 31 indivíduos saudáveis de vários escalões etários. Assim, o primeiro grupo deverá frequentar o 4.° ano do primeiro ciclo, o segundo o 6.° ano do primeiro ciclo, o terceiro o 9.º ano de escolaridade e o último será constituído por adultos, estudantes universitários. Em cada grupo haverá indivíduos com maior e menor proficiência de leitura, verificada através da aplicação de uma prova de leitura formal e informal.
 A participação no estudo consistirá na realização de um questionário aos pais dos menores e na avaliação das crianças e adultos, atraves de provas de avaliação do tempo de reação entre um estímulo apresentado num computador e a sua reação (priming) e com recurso à metodologia de gravação em formato video dos movimentos oculares dos participantes (eye tracking).
@@ -130,7 +130,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Proc. N.º: 9886/2013 | 4
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-Responsável pelo tratamento: Carina Alexandra Garcia Pinto
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre o papel da estrutura morfológica nos processos de leitura.
 Categoria de Dados pessoais tratados: código de participante, dados sociodemográficos (sexo, idade, mês e ano de nascimento, lateralidade, escolaridade, profissão, língua materna), língua materna e escolaridade dos pais, dados clínicos (patologias: AVC, Epilepsia, TCE, depressão major, esquizofrenia, alterações visuais/auditivas não corrigidas, alterações da linguagem oral e escrita previamente diagnosticadas, doença médica grave que potencie alterações linguísticas, toxicodependência), bilinguismo, aluno com necessidades educativas especiais, folha de registo do PALPA-P, teste de avaliação da fluência e precisão de leitura com recurso a gravação dos movimentos oculares.
 Entidades a quem podem ser comunicados: Não há.

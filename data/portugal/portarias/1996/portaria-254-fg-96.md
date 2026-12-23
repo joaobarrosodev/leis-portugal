@@ -136,7 +136,7 @@ validation:
 
 de 15 de Julho
 
-Pela [Portaria n.º 640-H2/94](https://diariodarepublica.pt/dr/detalhe/portaria/640-h2-1994-276240), de 15 de Julho, alterada pela [Portaria n.º 794/95](https://diariodarepublica.pt/dr/detalhe/portaria/794-1995-466664), de 12 de Julho, foi concedida a Afonso Manuel Garrido Palhete uma zona de caça turística com uma área de 611,6355 ha, situada no município da Vidigueira.
+Pela [Portaria n.º 640-H2/94](https://diariodarepublica.pt/dr/detalhe/portaria/640-h2-1994-276240), de 15 de Julho, alterada pela [Portaria n.º 794/95](https://diariodarepublica.pt/dr/detalhe/portaria/794-1995-466664), de 12 de Julho, foi concedida a [nome] uma zona de caça turística com uma área de 611,6355 ha, situada no município da Vidigueira.
 
 O concessionário requereu agora a anexação de algumas propriedades com uma área de 274,5870 ha.
 
@@ -150,11 +150,11 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma e que dele faz parte integrante, sitos na freguesia de Vila de Frades, município da Vidigueira, com uma área de 621,8975 ha, e na freguesia de Vila Alva, município de Cuba, com uma área de 264,3250 ha, perfazendo uma área de 886,2225 ha.
 
-2.º Pelo presente diploma é concessionada, até 15 de Julho de 2006, a Afonso Manuel Garrido Palhete, entidade equiparada a pessoa colectiva com o n.º 804496870 e sede na Rua dos Escudeiros, 27, Vidigueira, a zona de caça turística de Sesmarias (processo n.º 1666 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, até 15 de Julho de 2006, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística de Sesmarias (processo n.º 1666 do Instituto Florestal).
 
-3.º Afonso Manuel Garrido Palhete, como entidade gestora da zona de caça associativa concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça associativa concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
-4.º Afonso Manuel Garrido Palhete fica ainda obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, designadamente a executar a obra do projecto do pavilhão de caça até 31 de Maio de 1997, nos termos em que foi aprovado pela Direcção-Geral do Turismo.
+4.º [nome] fica ainda obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, designadamente a executar a obra do projecto do pavilhão de caça até 31 de Maio de 1997, nos termos em que foi aprovado pela Direcção-Geral do Turismo.
 
 5.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

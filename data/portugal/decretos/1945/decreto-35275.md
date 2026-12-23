@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35275-1945-463030
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35275-1945-463030
+  content_url: https://files.diariodarepublica.pt/1s/1945/12/27900/11171117.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:07:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0a2f67b5b39e13d5a155fab338793fdc5c514d316b3bb204aa8f63e0618c26cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:07:22Z'
+  checked_at: '2026-12-23T14:48:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35275
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/27900/11171117.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/12/27900/11171117.pdf)
+
+Considerando que foram adjudicadas as obras de construção do edifício da Caixa Geral de Depósitos, Crédito e Previdência de Tondela à firma Ramos & C.*;
+
+Considerando que para execução de tais obras, como se verifica do respectivo caderno de encargos, está fixado o prazo de trezentos é sessenta dias, que abrange parte do ano económico de 1945 e do de 1946; |.
+
+Tendo em vista o disposto no § único do artigo 4.º do decreto n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Direcção Geral dos Edificios e Monumentos Nacionais a celebrar contrato com a firma Ramos & C.º, pela quantia de 245.000$, para execução das obras de construção do edifício da Caixa Geral de Depósitos, Crédito e Previdência de Tondela.
+
+Art. 2.º Seja qual fôr o valor das obras a realizar, não poderá a Direcção Geral dos Edifícios o Monumentos Nacionais. despender com pagamentos relativos às obras executadas, por virtude de contrato, mais de 45.000$ no corrente ano e 200.000$, ou o que se apurar como saldo, no ano de 1946.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República. 15 de Dezembro de 1945. — Antônio Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Augusto Cancela de Abreu.
+
+Administração Gera! dos Correios, Telégrafos e Telefones
+
+Despacho
+
+Determino que, nos termos da base 11 da lei n.º 1:959, de 3 de Agosto de 1937, seja transferida a quantia de 800.000$ do n.º 2) e a de 300.000$ do n.º 3) do artigo 12.º do orçamento da despesa ordinária da Administração Geral dos Correios, Telégrafos e Telefones em vigor no actual ano económico para refôrço, com 1:100.000$, da verba inscrita no n.º 1) do mesmo artigo.
+
+Administração Geral dos Correios, Telégrafos e Telefones, 10 de Dezembro de 1945. — O Administrador Geral, Couto dos Santos.

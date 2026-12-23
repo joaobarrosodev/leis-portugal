@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6220-1929-295576
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6220-1929-295576
+  content_url: https://files.diariodarepublica.pt/1s/1929/06/13500/13651366.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:35:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e076f6541dcedf26ae34ccded4c5ed7cb857597b69e9276140f8174a64e21a72
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:35:02Z'
+  checked_at: '2026-12-23T14:49:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6220
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/13500/13651366.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/06/13500/13651366.pdf)
+
+Atendondo ao que me ropresentou o governador civil do distrito de Beja, no sentido de se tornar extensiva aos restantes concelhos do seu distrito a doutrina da portaria n.º 6:194, de 7 de Junho corrente, porquanto são idênticos os motivos que deram lugar à publicação de tal diploma, que só abrangia a área do concelho dê Beja, e sendo o intendente geral da segurança pública de parecer que as razões expostas pelo citado magistrado administrativo são de todo o ponto justissimas, e consequentemente de atender: manda o Govêrno da República Portuguesa, pelo Presidento do Ministério, Ministro do ee er rara CR o Rr ta e erre e ITD EE ER O a rm ea peter er e tt o mr | Interior e interino do Comércio e Comunicações, tornar extensiva a todos os concelhos do distrito de Beja a doutrina da portaria n.º 6:194, de 7 de Junho corrente, que determinou que deizasso de ser obrigatório no concelho do Beja 0 uso do travão nos carros agrícolas, o a que se refere o artigo 14.º do Código da Estrada.
+
+Paços do Govêrno da República, 14 de Junho de 1929, — O Presidente do Ministério, Ministro do Interior e interino do Comércio » Comunicações, José Vicente de Frei-

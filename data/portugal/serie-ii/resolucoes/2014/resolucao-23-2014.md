@@ -150,7 +150,7 @@ Nos termos do artigo 6.º e 13.º dos Estatutos constantes do anexo ao Decreto-L
 
 ## ANEXO — Notas curriculares
 
-António Franklim Ribeiro Ramos, nasceu em 10 de dezembro de 1955, em Valpaços, distrito de Vila Real.
+António Franklim Ribeiro Ramos, nasceu em [data], em Valpaços, distrito de Vila Real.
 
 Licenciado em Medicina, pela Faculdade de Medicina da Universidade do Porto, em 1981.
 
@@ -176,7 +176,7 @@ Em 2012 realizou o Programa de Alta Direção de Instituições de Saúde da AES
 
 Nomeado Presidente do Conselho de Administração da Unidade Local de Saúde do Alto Minho, EPE, desde 2011.
 
-Maria Manuela Mota Duarte, nascida a 9 de novembro de 1969, em Lomba da Fazenda, São Miguel, Açores. Licenciada em Direito, pela Faculdade de Direito da Universidade de Coimbra em 1996. Pós-graduação em Direito da Medicina, pelo Centro de Direito Biomédico da Faculdade de Direito da Universidade de Coimbra, em 1999. Curso de especialização em Administração Hospitalar, ministrado na Escola Nacional de Saúde Pública, Universidade Nova de Lisboa em 2000.
+Maria Manuela Mota Duarte, nascida a [data], em Lomba da Fazenda, São Miguel, Açores. Licenciada em Direito, pela Faculdade de Direito da Universidade de Coimbra em 1996. Pós-graduação em Direito da Medicina, pelo Centro de Direito Biomédico da Faculdade de Direito da Universidade de Coimbra, em 1999. Curso de especialização em Administração Hospitalar, ministrado na Escola Nacional de Saúde Pública, Universidade Nova de Lisboa em 2000.
 
 Realizou o HOPE - programa europeu de intercâmbio para profissionais de saúde em maio 2001/junho 2001, no Hôpital Franco-Britannique, em Paris. Concluiu o XV PADIS - Programa de Alta Direção de Instituições de Saúde, na AESE, em dezembro de 2013.
 
@@ -186,7 +186,7 @@ De 2006 2010 desempenhou a sua atividade enquanto Gestora do Departamento de Cir
 
 Desde 1 de janeiro de 2011, é Vogal do Conselho de Administração da ULSAM, EPE. Responsável pelos Serviços de Aprovisionamento, Farmácia, Gabinete Jurídico, Serviço Hoteleiro e de Apoio Geral, Serviço de Gestão das Relações com Utentes e Entidades Prestadoras de Serviços e Serviço de Codificação e Gestão da Informação Clínica Hospitalar (no âmbito da Gestão Clínica Hospitalar). Desde outubro de 2013, responsável também pelo Serviço de Instalações e Equipamentos e Serviço de Higiene e Segurança no Trabalho. Membro do Conselho Coordenador da Avaliação desde 2008.
 
-Pedro Miguel da Silva Morais, de nacionalidade Portuguesa, nascido em 15 de fevereiro de 1978. Licenciatura em Gestão, FEP (Faculdade Economia do Porto).
+Pedro Miguel da Silva Morais, de nacionalidade Portuguesa, nascido em [data]. Licenciatura em Gestão, FEP (Faculdade Economia do Porto).
 
 Desde 09/2013, Diretor Departamento de Aprovisionamento e Logística e Diretor Serviço de Aquisições no Centro Hospitalar do Porto, EPE com responsabilidades ao nível das aquisições e gestão estratégica de toda a logística do CHP, EPE.
 
@@ -200,7 +200,7 @@ De 12/2001 a 01/2004, Controller Stock's na CARPAN, CRL.
 
 Formação Profissional:European Health Leadership Program, INSEAD. Curso de preparação para o exame de administrador de insolvência, Universidade Portucalense. Training Program in Health Economics and HTA, SDA Bocconi School of Management.
 
-António Manuel Monteiro Fradão, residente em Ponte da Barca, nascido a 23 de maio de 1955 e de nacionalidade portuguesa.
+António Manuel Monteiro Fradão, residente em Ponte da Barca, nascido a [data] e de nacionalidade portuguesa.
 
 01 setembro 2012 - Vogal do Conselho de Administração da Unidade Local de Saúde do Alto Minho, EPE e Diretor Clínico para os Cuidados de Saúde Primários;
 
@@ -234,7 +234,7 @@ Formação - 30 setembro 2013 a 16 de dezembro 2013 - 18.º PADIS - Programa de 
 
 2009 a 2010 - Paces Team - Programa de Formação em Gestão, Liderança e Governação Clínica para os membros dos Conselhos Clínicos dos ACES - MS, INA.
 
-Maria do Céu Faia Galvão Pinto, nascida a 17 de novembro de 1964. Nacionalidade, Portuguesa. Obteve o curso de enfermagem, no ano de 1985 e é licenciada em enfermagem pela Escola Superior de Enfermagem de Viana do Castelo, com a classificação final de 17 valores, em 1997. Tem o curso de estudos superiores especializados em enfermagem na comunidade.
+Maria do Céu Faia Galvão Pinto, nascida a [data]. Nacionalidade, Portuguesa. Obteve o curso de enfermagem, no ano de 1985 e é licenciada em enfermagem pela Escola Superior de Enfermagem de Viana do Castelo, com a classificação final de 17 valores, em 1997. Tem o curso de estudos superiores especializados em enfermagem na comunidade.
 
 Iniciou atividade profissional como enfermeira nos cuidados de saúde primários, nos serviços da Administração Regional de Saúde do Norte, Sub-Região de Viana do Castelo, no Centro de Saúde de Arcos de Valdevez, entre 1986 e 1994 e no Centro de Saúde de Ponte de Lima entre 1994 e 1997.
 

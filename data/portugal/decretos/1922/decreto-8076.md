@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8076-1922-569308
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8076-1922-569308
+  content_url: https://files.diariodarepublica.pt/1s/1922/03/05800/03490349.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:10:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 039f5b2d5c66b17bd1b35af581823fb76faf2bb6f65e9f871c0b2509ffab770a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:10:45Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8076
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/03/05800/03490349.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/03/05800/03490349.pdf)
+
+Verificando-se que, com relação às colónias, se dão as mesmas razões que levaram a estabelecer para a metrópole, pelo decreto n.º 7:144, de 19 de Novembro de
+
+1920, o reembôlso pelo Estado do custo do papel empregado nas letras e papel selado: hei por bem, sob proposta do Ministro das Colónias e usando das atri-.
+
+buições conferidas ao Poder Executivo pelo artigo 3.º da lei n.º 1:005, de 7 de Agosto de 1920, decretar o seguinte: . .
+
+Artigo 1.º Como reembôlso do custo do papel serão cobradas em cada uma das colónias, independentemente das respectivas taxas do imposto do sêlo, as seguintes importâncias :
+
+- Por cada letra selada. . . .. - 805
+
+Por cada meia fôlha de papel selado 803 ou o equivalente na moeda local segundo a equivalência oficialmente estabelecida.
+
+Art. 2.º O produto dos reembolsos indicados no artigo
+
+1.º constitui receita própria das respectivas colónias.
+
+Art.º 8.º Os governos das colónias providenciarão para que os diversos tesoureiros sejam debitados pelas importâncias correspondentes ao custo do papel das le-
+
+DPL RALADDE SIDO IO DA A nistro do Trabalho, que, nos termos do § único do artigo 53.º do regulamento para o aproveitamento das águas minero-medicinais, aprovado por decreto de 5 do Julho de 1894, e da alínea a) do 8 6.º do artigo 47.º do decreto com fôrcça de lei n.º 5:787-F, de 10 de Maio de 1919, e em conformidade com o parecer do Conselho Superior de Minas e Serviços Geológicos (Secção de guas), seja aprovado o aumento de preçário para aplicações terapêuticas e higiénicas da nascente de águas minero-medicinais Caldas de Canaveses, requerida pola Emprêsa das Águas das Caldas de Canaveses, de que é concessionária, conforme a tabela junta:
+
+. Banhos de imersão :
+
+1.º classe OPA 1400 Qa classe. ..ccccccrrc cc 880 3.2 classe... ccclcc cce 850
+
+Duches:
+
+Escocês . 1800 Frio . “ 850
+
+Pulverização ou duche: . Faringea . 220 Inalação. +... cs. - 820 Irrigação nasal anterior . . 820 Os três tratamentos completos 850 Irrigação retro-nasal o. 850 Taxa da inscrição . 4800
+
+Paços do Govêrno da República, 23 de Março de 1922. — O Ministro do Trabalho, Vasco Borges.

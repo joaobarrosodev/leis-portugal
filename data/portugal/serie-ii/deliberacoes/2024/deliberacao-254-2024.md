@@ -122,7 +122,7 @@ Dados Pessoais
 
 Nome: Cristina Alexandra Polena Pacheco
 
-Data de nascimento: 18 de agosto de 1973
+Data de nascimento: [data]
 
 Habilitações académicas e Formação Profissional
 

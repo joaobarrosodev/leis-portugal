@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13420-1927-458032
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13420-1927-458032
+  content_url: https://files.diariodarepublica.pt/1s/1927/04/07000/05080508.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:59:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 929db9854ed18467f9e039f7695ab91f6bde9b616ca79c8d838650d1ace920c6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:59:41Z'
+  checked_at: '2026-12-23T14:47:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13420
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/04/07000/05080508.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/04/07000/05080508.pdf)
+
+Verificando-se a existência de numerosos trabalhos de composição na extinta oficina do tipografia da Biblioteca Nacional, que importa defender para salvaguarda de interêsses de torceiros e garantia dos legítimos interêsses do Tesouro;
+
+Reconhecendo-se a conveniência de promover a melhor utilização dos trabalhos já realizados, e a conclasão daqueles de que resulte iniludível vantagem para o Estado e concorrente benefício para as entidades interessadas ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro do 1926, sob proposta dos Ministros do todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+“ Artigo 1.º Fiea autorizada a comissão liquidatária da tipografia da Biblioteca Nacional do Lisboa, nomeada por portaria de 8 de Março de 1927, a mandar efectuar todos os trabalhos que julgue necessários aos interêsses do Estado, e consequentemente a assalariar o pessoal indispensável à realização dêsses trabalhos.
+
+Art. 2.º Pela Biblioteca Nacional de Lisboa, e pela verba inscrita no capítulo 7.º, artigo 60.º, da tabela de despesas do Ministério da Instrução Pública em vigor para o ano econômico de 1926-1927, serão fornecidos à comissão liquidatária da oficina de tipografia da Biblioteca Nacional os fundos destinados ao pagamento de férias, compra de material e a todas as demais despesas que pela referida comissão sejam julgadas absolutamente indispensáveis.
+
+Art. 8.º Ultimados que sejam os trabalhos, a comissão liquidatária procederá à entrega das respectivas publicações às entidades interessadas, mediante a cobrança dos preços por que tenha sido ajustada a sua prontificação.
+
+Art. 4.º Fica revogada a legislação em contrário. Detarmina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramento como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 2 de Abril de 1927. — ANTÓNIO ÓSCAR DE Fragoso CarmoxA — Adriano da Costa Macedo — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Júlio César “de Carvalho Teixeira — João Bela — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

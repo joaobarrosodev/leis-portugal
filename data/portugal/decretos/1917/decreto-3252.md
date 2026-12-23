@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3252-1917-497589
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3252-1917-497589
+  content_url: https://files.diariodarepublica.pt/1s/1917/07/12000/05420542.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:39:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 589ac2b28899e413acce79708ef3a76e024e4c978b503e154a10920b76667a86
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:39:56Z'
+  checked_at: '2026-12-23T14:46:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3252
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/12000/05420542.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/12000/05420542.pdf)
+
+À carestia de todos os artigos de primeira necessidado é o elevado preço atingido pelas drogas medicinais tem tornado de tal forma gravosa a administração dos esta-Pbelecimentos hospitalares que indispensável se torna aliviar, em parte, o Tesouro Público dos enormes sacrificios a que se tem visto forçado, para custear os deficits resultantes de tam oneroso estado de cousas.
+
+Fixada há longos anos, em 1892, a tabela do preços de hospitalização no hoje denominado Manicómio Bombarda, foi ela, no decreto-lei de 11 de Maio de 1911, reduzida ainda de 1 têrco para alguns dos doentes da 4.º classe. Ora se já antes da guerra uma tal tarifa estava longe de compensar as grandes despesas a que obriga esta espécie de hospitalização, hoje pode ela considerar-se verdadeiramente ruinosa para a fazenda hoshitalar, o que torna de rigorosa e urgente Justiça elevarem-se os preços de modo a constituirem, ao menos, parcial compensação dos encargos a que correspondem.
+
+Nestas cireunstâncias, usando das faculdades concedidas ao Poder Executivo pela lei n.º 373, de 2 de Setembro de 1915, hei por bem, sob proposta do Ministro do Interior, e com voto do Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º São elevadas ao dôbro as taxas estabelecidas por decreto de & de Novembro do 1892 para os doentes hospitalizados na 1.º, 2.º e 3.º classes do Manicómio Bombarda, e a 340 a taxa diária para os doentes da 4.º classe do mesmo estabelecimento, incluindo aquoles a que so referem os artigos 53.º a 55.º do decreto-lei de 11 de Maio de 1911.
+
+Art. 2.º As taxas acima fixadas só terão aplicação aos doentes admitidos depois de decorrido o prazo de dez dias, a contar da publicação do presente diploma.
+
+Art. 3.º Ficam revogadas as determinações em contrário. '
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 24 de Julho de 1917. — BERNARDINO MACHADO — Artur R. de Almeida Libeiro.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:456
 title: Autorização da CNPD n.º 181/2008
 short_title: null
-summary: CELEIRO DIETA -AVª ANTONIO AUGUSTO AGUIAR — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CELEIRO DIETA -AVª ANTONIO AUGUSTO AGUIAR'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +80,8 @@ DE PROTECÇAO DE DADOS
 Processo n.º 3020/06
 AUTORIZAÇÃO N.° 181/2008
 I - Pedido 1.
-A empresa "Celeiro Dieta" veio notificar junto da Comissão Nacional de
-Protecção de Dados (CNPD) um tratamento de videovigilância em funcionamento nas suas instalações, sitas na avenida António Augusto Aguiar, 130-A, em Lisboa.
+A empresa "[nome]" veio notificar junto da Comissão Nacional de
+Protecção de Dados (CNPD) um tratamento de videovigilância em funcionamento nas suas instalações, sitas na avenida [nome], 130-A, em Lisboa.
 2.
 Segundo informações prestadas, a entidade requerente pretende instalar 8 câmaras fixas com gravação em vários locais da loja, tal como se verifica pela planta enviada à CNPD.
 Não existe Comissão de Trabalhadores.
@@ -109,8 +109,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 No que concerne às câmaras referidas na planta como 1, 7 e 8 que correspondem respectivamente à sala de estar, sala de refeições e porta de entrada para os lavabos, considera a CNPD que é desproporcionada e excessiva a recolha e o visionamento de imagens captadas nesses locais para os direitos dos titulares, uma vez que estão em causa direitos fundamentais como a reserva da intimidade da vida privada, cuja restrição não se justifica no caso.
 !!! - Conclusões
 Face ao que antecede, considera-se, por isso, legítimo o tratamento -autorizando-se parcialmente a recolha de dados (artigos 8.°, n.º 2, e 28.°, n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Celeiro Dieta, sito na Av. António Augusto
-Aguiar, em Lisboa.
+A. Responsável pelo tratamento - [nome], em Lisboa.
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.º 67/98.

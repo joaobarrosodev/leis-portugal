@@ -141,7 +141,7 @@ Nota curricular
 
 Nome - Luís Filipe Alves Monteiro.
 
-Data de nascimento - 20 de Novembro de 1945.
+Data de nascimento - [data].
 
 Formação académica - licenciado em Engenharia Mecânica pela Universidade Técnica de Lisboa, Instituto Superior Técnico, e vária formação complementar, de que se salienta "strategic management in Banking - INSEAD, Fontainebleu".
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:49795
 title: Autorização da CNPD n.º 9650/2012
 short_title: null
-summary: Elisa Rosa Santos Silva Freitas — ACTIVIDADE EDUCATIVA
+summary: '[nome] — ACTIVIDADE EDUCATIVA'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Elisa Rosa Santos Silva Freitas'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.9: 11734/2012 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃON° 9650 12012 1. Do Pedido
-Elisa Rosa Santos Silva Freitas, no âmbito da sua Tese de Doutoramento, notificou à
+[nome], no âmbito da sua Tese de Doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional para avaliar os contributos do Reader's Theatre (Teatro da Leitura) para a aquisição da competência leitora, literária e escrita da criança no 1.° Ciclo do Ensino
 Básico.
 A investigadora pretende, através do Teatro da Leitura, realizar na sala de aula atividades diárias de vinte minutos, para compreender a importância desta atividade pedagógica na construção da criança leitora e, em simultâneo, relacionar as implicações mútuas da leitura, da escrita e do Teatro de Leitura na aquisição de competência leitora, literária e escrita da criança.
@@ -117,7 +117,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n°2 do artigo 7°, da alínea a) do n°1 do art. 28.° e do n.º 1 do art. 30.º da Lei n.º 67/98, de 26 de Outubro, consignando-se o seguinte:
-Responsável pelo tratamento: Elisa Rosa Santos Silva Freitas
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar os contributos do Reader's Theatre para a aquisição da competência leitora, literária e escrita da criança no 1.° Ciclo do Ensino
 Básico.
 Categoria de Dados pessoais tratados: género, idade, gravações áudio e vídeo da participação nas atividades de teatro de leitura, avaliação da importância da atividade pedagógica proposta, influência do teatro de leitura na aquisição de competência leitora, literária e escrita da criança.

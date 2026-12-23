@@ -99,7 +99,7 @@ Nos termos do disposto no artigo 25.º do [Decreto-Lei n.º 28/2008](https://dia
 
 17 de Abril de 2009. - O Conselho Directivo: João Pedro Pimentel, presidente - Rosa Reis Marques, vice-presidente - Joaquim Gomes da Silva, vogal - Mário Rui Ferreira, vogal.
 
-António Manuel da Silva Cabrita Grade, nascido a 20 de Abril de 1955 em Coimbra, filho de António da Silva Grade e Maria Helena da Silva, casado, licenciado em Medicina pela Faculdade de Medicina da Universidade de Coimbra a 16 de Dezembro de 1982,
+António Manuel da Silva Cabrita Grade, nascido a [data] em Coimbra, filho de António da Silva Grade e Maria Helena da Silva, casado, licenciado em Medicina pela Faculdade de Medicina da Universidade de Coimbra a 16 de Dezembro de 1982,
 
 Formação:
 

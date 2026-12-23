@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:88115
 title: Autorização da CNPD n.º 2108/2016
 short_title: null
-summary: Marta Cristina Soares Botelho — Ensaios clínicos (intervencionais)
+summary: '[nome] — Ensaios clínicos (intervencionais)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Marta Cristina Soares Botelho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 2108/2016
 I. Pedido
-Marta Cristina Soares Botelho notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Intervenção Ortopodológica em indivíduos com neuropatia periférica e diabetes tipo 2. Repercussão na qualidade de vida e no nível funcional".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado "Intervenção Ortopodológica em indivíduos com neuropatia periférica e diabetes tipo 2. Repercussão na qualidade de vida e no nível funcional".
 Trata-se de estudo cujo objetivo consiste em investigar se existem alterações ao nível funcional e na qualidade de vida em indivíduos com Diabetes Mellitus de tipo 2 e neuropatia Diabética, quando são aplicadas ortóteses plantares e calçado ortopédico.
 Os participantes no estudo serão pessoas com Diabetes tipo 2, com idades entre os 40 e os 80 anos, com presença de neuropatia diabética, que se apresentem para consulta na Associação para o estudo da Diabetes Mellitus e apoio para diabéticos do Algarve, centro de Saúde do Algarve e Hospital são João de Deus em Montemor-o-Novo.
 Os participantes serão divididos por dois grupos: no Grupo A serão aplicadas ortóteses plantares personalizadas e será feita a educação do paciente no cuidado com os pés, e também no aconselhamento do calçado (situação mais recorrente na prática clinica); no
@@ -148,7 +148,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo N.º 13639/2015
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável pelo tratamento: Marta Cristina Soares Botelho;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "Intervenção Ortopodológica em indivíduos com neuropatia periférica e diabetes tipo 2. Repercussão na qualidade de vida e no nível funcional";
 Categoria de Dados pessoais tratados: código do participante; Os dados que a responsável pretende recolher são os seguintes: género; idade; peso, altura; tipo de
 Diabetes; escolaridade; nacionalidade; profissão; situação profissional; rendimento mensal (por intervalo); estado civil; composição do agregado familiar; situação habitacional; antecedentes familiares de diabetes; outras patologias, tratamentos;

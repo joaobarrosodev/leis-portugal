@@ -108,7 +108,7 @@ Nota Curricular
 
 Damião Elói Garrido de Castro
 
-Nascido a 22 de agosto de 1961.
+Nascido a [data].
 
 Licenciado em Gestão de Empresas pelo ISLA - Instituto Superior de Línguas e Administração e bacharel em Contabilidade e Administração pelo ISCAP - Instituto Superior de Contabilidade e Administração do Porto.
 

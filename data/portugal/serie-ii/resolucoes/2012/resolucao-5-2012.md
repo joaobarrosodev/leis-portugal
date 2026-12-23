@@ -118,7 +118,7 @@ Síntese curricular
 
 Maria Clara Domingues Machado
 
-Data de nascimento: 24 de abril de 1954
+Data de nascimento: [data]
 
 Licenciatura em Finanças pelo Instituto Superior de Economia de Lisboa (1976), atual ISEG.
 

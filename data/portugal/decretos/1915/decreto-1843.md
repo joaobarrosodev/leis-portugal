@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1843-1915-416245
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1843-1915-416245
+  content_url: https://files.diariodarepublica.pt/1s/1915/08/16500/08350837.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:14:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d52741b73b9e592dc71c06803c19ba878def64404100f887b7d27ad053270838
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:14:49Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1843
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/08/16500/08350837.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/08/16500/08350837.pdf)
+
+Considerando que o artigo 112.º da lei n.º 88 de 7 de Agosto de 1913 preceitua que as percentagens adicionais às contribuições directas do Estado, que constituem receita dos municípios, serão lançadas e cobradas pelas cãmaras municipais;
+
+Considerando que a lei de 29 de Junho de 1918, fixando definitivamente a cargo das camaras municipais do continente da República e ilhas adjacentes o serviço púhlico da instrução .primária, quanto à dótação e administração, nos termos do decreto com fôrça de lei de 29 de Março de 1911, expressamente lhes consigna o dever de incluir nos seus orçamentos as verbas necessárias para o pagamento das despesas com êsse serviço;
+
+Considerando que para a organização regular e metódica dos orçamentos respeitantes a êsses serviços, indispensável se torna que as mesmas entidades, a quem cumpre a fixação das despesas, igualmente determinem o valor das receitas que devam fazer fato Aqueles encar-Bos;
+
+Considerando que, estabelecidos como se encontram no n.º 2.º do artigo 53.º do decreto com fôrça de lei de 29 de Março de 1911 os limites do imposto municipal dentro dos quais tem de circunscrever-se a deliberação dos mnnicípios, nenhum prejuízo resulta de que sejam estes que votem as percentagens a adicionar às contribuições di-"rectas do Estady para pagamento. dos encargos da sua instrução, e'antes mais certa e oportnnamente se prove à CT em e
+
+MODÊLO N. 19 '

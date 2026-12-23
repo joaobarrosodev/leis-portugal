@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24471-1934-444908
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24471-1934-444908
+  content_url: https://files.diariodarepublica.pt/1s/1934/09/21000/16811681.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:49:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ac5a204c5683f30b03c244fe2478af0754d76513d22da577970f3bfe37935433
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:49:01Z'
+  checked_at: '2026-12-23T14:48:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24471
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/09/21000/16811681.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/09/21000/16811681.pdf)
+
+Estão concluídas as obras autorizadas pelo decreto n.º 22:258, de 25 de Fevereiro de 1933, para a limpeza da parte superior do Sado, nas quais foram empregados uma média de mil rurais.
+
+Estão em curso as obras autorizadas pelo decreto n.º 23:992, de 11 de Junho de 1934 (regularização do lanço de Benagazil no curso do Sado), na qual têm sido empregados uma média de quinhentos rurais. Mas há necessidade de continuar a assegurar trabalho a mais de quinhentos rurais dos distritos de Setúbal, Evora e Beja.
+
+Motivos idênticos aos que levaram o Estado a em: preender as duas obras mencionadas impõem a sua con-, tinuação nos lanços em que já haja elementos técnicos que sirvam de base.
+
+Atendendo às razões expostas e ainda à circunstância de a obra que vai realizar-se poder ser integrada no plano de melhoramentos na bacia hidrográfica do Sado;
+
+Ouvido o Conselho de Ministros, nos termos do artigo 2.º do decreto n.º 19:465, de 11 de Março de 1931;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a realização da obra de regularização e defesa da ribeira de Campilhas, da bacia do Sado, sob a direcção da Junta Autónoma das Obras de Hidráulica Agricola, em regime de comparticipação com o Comissariado do -Desemprêgo, ao abrigo dos artigos-109.º e 118.º do decreto n.º 21:699.
+
+único. A Junta despenderá até à quantia de 1:360.820$43, cota parte máxima de mão de obra e materiais.
+
+Art. 2.º Fica a Junta Autónoma das Obras de Hidráulica Agrícola autorizada a ocupar temporaàriamente os terrenos para instalação de armazéns, estaleiros e caminhos de acesso durante o período de execução dos referidos trabalhos.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 6 de Setembro de 1934. — AntóxiO ÓsCaR DE FRAGOSO CARMONA — Duarte Pacheco.

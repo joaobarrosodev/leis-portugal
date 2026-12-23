@@ -103,7 +103,7 @@ I - Identificação:
 
 Nome: Isabel Marina Carvalho Paulo Ribeiro.
 
-Data de Nascimento: 15 de outubro de 1975.
+Data de Nascimento: [data].
 
 Nacionalidade: Portuguesa.
 

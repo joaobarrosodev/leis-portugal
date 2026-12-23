@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:100712
 title: Autorização da CNPD n.º 982/2017
 short_title: null
-summary: Maribel Santos Miranda Pinto — Projeto de Pós-doutoramento na área da Tecnologia Educativa, desenvolvido na Universidade
-  do Minho (2016-2018)…
+summary: '[nome] — Projeto de Pós-doutoramento na área da Tecnologia Educativa, desenvolvido na Universidade do Minho (2016-2018)…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maribel Santos Miranda Pinto'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,13 +79,13 @@ PrOcosso N° 173712016 1 p
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º G,82 12017
-Maribel Santos Miranda Pinto notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Kids Media Lab: Tecnologias e a Aprendizagem da Programação em
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado "Kids Media Lab: Tecnologias e a Aprendizagem da Programação em
 Idade Pré-escolari
 Analisado o processo, foi proferido o Projeto de Autorização n.º 89/2016, de 20 de dezembro de 2016, que determinava que apenas poderia ser recolhido um dado de contacto dos pais/encarregados de educação - endereço de email ou telefone -, e que não havia fundamento para a recolha do dado relativo à sua morada.
 Notificada para exercer o direito de audição que lhe assistia, nos termos do artigo 121.° do Código do Procedimento Administrativo aprovado pelo Decreto-Lei n.º 4/2015, de 7 de janeiro, a responsável pelo tratamento veio pronunciar-se declarando que concordava com os termos do Projeto.
 Deste modo, a CNPD vem converter em Autorização o Projeto supra mencionado.
 I. Pedido
-Maribel Santos Miranda Pinto, no âmbito de pós-doutoramento na área da Tecnologia
+[nome], no âmbito de pós-doutoramento na área da Tecnologia
 Educativa na Universidade do Minho, notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de realização de um estudo intitulado ¿Kids Media Lab: Tecnologias e a Aprendizagem da Programação em Idade Pré-escolar".
 O objetivo principal desta investigação consiste em compreender como as crianças reagem na utilização das tecnologias e de que forma aprendem a programar em idade pré-escolar, quais as suas motivações e interesses sobre programação e robotica.
@@ -155,7 +154,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processo N.º 17377/2016 5
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável pelo tratamento: Maribel Santos Miranda Pinto;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado i Kids Media Lab: Tecnologias e a Aprendizagem da
 Programação em Idade Pré-escolar".
 Categoria de dados pessoais tratados: código de participante; imagem; voz;

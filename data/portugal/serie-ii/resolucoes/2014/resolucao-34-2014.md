@@ -155,7 +155,7 @@ Dados Pessoais
 
 Nome: Francisca do Passo Valente Carneiro Fernandes.
 
-Data de Nascimento: 28.10.1972
+Data de Nascimento: [data]
 
 Graus Académicos: Licenciatura em Direito, Universidade Católica Portuguesa, e Pós-graduação em Direito da Comunicação, Faculdade de Direito da Universidade de Coimbra.
 
@@ -169,7 +169,7 @@ Frequência do Curso do Programa de Direção de Empresas, Escola de Direção e
 
 Nome: José Manuel Matos da Silva
 
-Data de Nascimento: 16.03.1973
+Data de Nascimento: [data]
 
 Graus Académicos: Licenciatura em Gestão, na área de especialização de Marketing, Faculdade de Economia da Universidade do Porto, e Pós-Graduação em Programa Geral de Gestão - Escola de Gestão do Porto.
 
@@ -183,7 +183,7 @@ Frequência de diversos cursos de formação complementar, nomeadamente de encen
 
 Nome: Sandra Bela de Oliveira Martins
 
-Data de Nascimento: 05.04.1972
+Data de Nascimento: [data]
 
 Graus Académicos: Licenciatura em Direito, com especialização na área contratual, Universidade Católica do Porto, e Pós Graduação em Proteção de Menores, Faculdade de Direito da Universidade de Coimbra.
 

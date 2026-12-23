@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6432
 title: Autorização da CNPD n.º 1002/2005
 short_title: null
-summary: ANABELA DA SILVA BRAVO TELO (FARMÁCIA TELES) — Videovigilância
+summary: '[nome] (FARMÁCIA TELES) — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANABELA DA SILVA BRAVO TELO (FARMÁCIA TELES)'
+- 'Entidade: [nome] (FARMÁCIA TELES)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 1718/05
-AUTORIZAÇÃO N.°Q9 10€ 1. Anabela da Silva Bravo Telo, veio notificar a CNPD da recolha de imagens com vista à segurança das suas instalações farmacêuticas e protecção de pessoas e bens.
+AUTORIZAÇÃO N.°Q9 10€ 1. [nome], veio notificar a CNPD da recolha de imagens com vista à segurança das suas instalações farmacêuticas e protecção de pessoas e bens.
 II - Apreciando e Decidindo:
 1. Através da Deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.
 Destarte, qualquer apreciação jurídica sobre tal matéria deve ter necessariamente em conta o entendimento vertido nessa Deliberação, restando aferir in concreto os pressupostos aludidos na citada

@@ -128,7 +128,7 @@ Considerando os resultados obtidos em sede de procedimento concursal desenvolvid
 
 Nome: Júlia Maria Moutinho de Sousa Neto;
 
-Data de nascimento: 21 de março de 1957.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

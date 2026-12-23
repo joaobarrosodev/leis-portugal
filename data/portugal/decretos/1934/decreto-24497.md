@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24497-1934-448150
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24497-1934-448150
+  content_url: https://files.diariodarepublica.pt/1s/1934/09/22000/17381738.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:51:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fda5ef882933693b03446ee2c874aa0772bb9f1c27b7fa2bc93710e4a826f10d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:51:32Z'
+  checked_at: '2026-12-23T14:48:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24497
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/09/22000/17381738.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/09/22000/17381738.pdf)
+
+Atendendo a que a comissão administrativa da Câmara Municipal de Oliveira do Hospital pediu a cessão do prédio em que tem funcionado a escola de Lagares da Beira para nêle instalar a estação telégrafo-postal;
+
+Atendendo a quo êste fim é de interôsso público e a que já foi construído outro edifício para a escola ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a cessão definitiva à Câmara Municipal de Oliveira do Hospital do prédio do Estado sito na freguesia de Lagares da Beira, concelho de Oli veira do Hospital, cm que funcionava a escola de ensino primário.
+
+Art. 2.º O preço da cessão é de 3.200$ e, depois de pago, esta efectiva-se por meio de um auto lavrado n Repartição de Finanças do concelho.
+
+Publique-se e cumpra-so como nêle se contém.
+
+Paços do Govêrno da República, 18 do Setembro de 1934. — AnTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar.

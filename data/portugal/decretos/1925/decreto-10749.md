@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10749-1925-438029
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10749-1925-438029
+  content_url: https://files.diariodarepublica.pt/1s/1925/05/09900/04820483.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:41:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 65bbd440d5f6e4a0fb2cc03fc33a0013a1e2ebd2909775ad4d9b870c576188da
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:41:43Z'
+  checked_at: '2026-12-23T14:47:46Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10749
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/05/09900/04820483.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/05/09900/04820483.pdf)
+
+Considerando que o comandante e quási todos os oficiais o sargentos do grupo de batarias de artilharia a cavalo não tiveram responsabilidade nos graves acontecimentos de 18 e 19 de Abril último, que elevadíssimo prejuízo moral e pesados sacrifícios materiais causaram à Pátria é ao exórcito;
+
+Considerando que os seis oficiais subalternos, dos quais só quatro pertenciam ao grupo, que arrastaram os seus subordinados à revolução tiveram de os iludir com 7 DE MÁIO DE 1925 a falsa declaração de que iam para um exercício, para conseguirem os seus criminosos objectivos; e
+
+Considerando os importantes serviços prestados pelo grupo à Pátria e à República em difíceis conjunturas:
+
+Hei por bem, ouvido o Conselho de Ministros e sob proposta do Ministro da Guerra, decretar o seguinte:
+
+Artigo 1.º Té reconstituído o grupo de batarias de artilharia a cavalo, com a organização constante da legislação em vigor à data da sua dissolução.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro da Guerra o faça publicar. Paços do Govêrno da República, 7 de Maio de 1925. — ManuEL Ter-XEIRA Gomes — Antônio Nogueira Mimoso Guerra.
+
+COGESDIDODGDIDISSSD SS SS DOS

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:45945
 title: Autorização da CNPD n.º 5645/2012
 short_title: null
-summary: RUI MANUEL FERNANDES M. DA HORTA — Videovigilância - Instalações - Rua Helena Vaz da Silva - Lisboa
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: RUI MANUEL FERNANDES M. DA HORTA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ K
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.º 9369/08
-AUTORIZAÇÃO N.º 5645/2012 1. Rui Manuel Fernandes M. da Horta veio notificar os tratamentos de videovigilância. (Rua Helena Vaz da Silva nº24-A, 1750-106 Lisboa)
+AUTORIZAÇÃO N.º 5645/2012 1. [nome] veio notificar os tratamentos de videovigilância. ([morada])
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na entrada, cozinha, sala de mesas e zona da caixa.
 Através da deliberação n.º 61/2004, de 19 de Abril(*), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -99,7 +99,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (*), pelo que não se autoriza a recolha de imagens no interior da cozinha.
 Não se autoriza a recolha de imagens na sala de mesas, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àquele local.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.º n.º 2 e 28.9 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Rui Manuel Fernandes M. da Horta.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares (2) No mesmo sentido ver Acórdão do STJ Processo n.° 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf

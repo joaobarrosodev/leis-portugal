@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:22411
 title: Registo da CNPD n.º 98/2010
 short_title: null
-summary: ANA MARIA PEIXOTO NAIA GOMES — tese de Doutoramento Faculdade de Motricidade Humana - Universidade Técnica de Lisboa
-  e pela Fundação para a Ciência e Tecnologia…
+summary: '[nome] — tese de Doutoramento Faculdade de Motricidade Humana - Universidade Técnica de Lisboa e pela Fundação para
+  a Ciência e Tecnologia…'
 jurisdiction: regulator
 territory: null
 document_type: registo-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA MARIA PEIXOTO NAIA GOMES'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 1635/2010
 REGISTO N.º 98 /2010
-A Ana Maria Peixoto Naia Gomes, no âmbito da sua tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional com vista a avaliar as intenções empreendedoras relacionadas com a criação de empresas dos alunos da área de Ciências do Desporto da Faculdade de Motricidade Humana, durante o período da formação inicial.
+A [nome], no âmbito da sua tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional com vista a avaliar as intenções empreendedoras relacionadas com a criação de empresas dos alunos da área de Ciências do Desporto da Faculdade de Motricidade Humana, durante o período da formação inicial.
 O estudo é composto pelas respostas a um questionário, propondo-se a acompanhar os inquiridos durante 2 anos, repetindo a aplicação do mesmo questionário em vários momentos.
 Nos questionários há a possibilidade de identificação nominal do titular, para que seja feito o seguimento. Contudo, também se admite a participação no estudo sem identificação nominal, não havendo neste caso seguimento dos inquiridos.
 Os dados nome, morada, localidade, código postal, e-mail, telefone e telemóvel, que são recolhidos para o futuro acompanhamento do titular no estudo em suporte papel, deverão ser armazenados em lugar seguro, apenas acessível à investigadora.
@@ -88,7 +88,7 @@ Os dados são recolhidos directamente por impresso.
 Os dados recolhidos são pertinentes, adequados e não excessivos face à finalidade declarada (Cf. al. b) do artº 5º da Lei 67/98).
 O fundamento de legitimidade indicado para o tratamento é, nos termos do corpo do artigo 6º da LPD, o consentimento inequívoco dos titulares.
 Assim, regista-se, nos termos dos artigos 27º n.º 1 e 30º n.º 1 da Lei n.º67/98, de 26 de Outubro, o tratamento, nos seguintes termos:
-Responsável Ana Maria Peixoto Naia Gomes
+Responsável [nome]
 Finalidade Elaborar um estudo observacional com vista a avaliar
 
 COMISSÃO NACIONAL

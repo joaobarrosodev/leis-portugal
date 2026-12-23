@@ -96,7 +96,7 @@ O nomeado tem o perfil pretendido para prosseguir as atribuições e os objectiv
 
 Curriculum vitae
 
-I - Dados pessoais - Carlos Alberto dos Santos Ferreira, nascido a 3 de Março de 1961, divorciado.
+I - Dados pessoais - Carlos Alberto dos Santos Ferreira, nascido a [data], divorciado.
 
 II - Habilitações literárias:
 

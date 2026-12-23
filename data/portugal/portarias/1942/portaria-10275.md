@@ -33,7 +33,10 @@ legal_status_basis:
   - status: repealed
     provenance: 'DRE repealed_by: pt:dre:440491:por'
     detail: Revogada pelo(a) Dec Lei 42604 - Diário do Governo n.º 242/1959, Série I de 1959-10-21
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -52,13 +55,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10275-1942-342403
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10275-1942-342403
+  content_url: https://files.diariodarepublica.pt/1s/1942/12/27900/14631464.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:10:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 280223d213f4d1d2d2acfa2556416784d13a3e8b3f48f211db33a68142f6e393
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +85,26 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:10:49Z'
+  checked_at: '2026-12-23T14:49:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10275
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/12/27900/14631464.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/12/27900/14631464.pdf)
+
+Dan «a inloar conveniente estabelecer uma margem de Manda o trovêrno da JWopublica + Dvd PL a a Tiragam da vinhos limnos de prova e cheiro. ; CA LULLTUZUESA VAU AA Mo CASCO do . “2 Co e nistro da Economia, ao abrigo do ÚISPOSIO MU ditigt se gema CTT O do €dada em caução para a emissão de certificados de existência, a efectuar pelo Instituto do Vinho do Pôrto, nos termos do decreto-lei n.º 29:601, de 11 de Maio de 1939: manda o Govêrno da República Portuguesa, pelo Ministro da Economia, ao abrigo do artigo 1.º do decreto-lei n.º 29:904, de 7 de Setembro de 1939, o seguinte:
+
+O Instituto do Vinho do Porto fica autorizado, ouvido o sen conselho geral, a estabelecer, por uma ou mais vezes e pela forma que fôr considerada mais conveniente, uma margem de garantia na “ litragem do vinho do Porto limpo de prova e cheiro para efeito da emissão de certificados de existência, a passar nos termos do decreto-lei n.º 29:601, de 16 de Maio de 1939.
+
+Ministério da Economia, 3 de Dezembro de 1942, — Pelo Ministro da Economia, André Francisco Navarro, Sub-Secretário de Estado da Agricultura.

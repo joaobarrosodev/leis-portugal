@@ -129,7 +129,7 @@ Nota Curricular
 
 Nome: Vanda Cristina Azevedo da Costa Batista;
 
-Data de nascimento: 8 de março de 1975; Naturalidade: Lisboa, Portugal.
+Data de nascimento: [data]; Naturalidade: Lisboa, Portugal.
 
 2 - Habilitações literárias:
 

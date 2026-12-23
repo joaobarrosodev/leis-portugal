@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/290-1915-284503
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/290-1915-284503
+  content_url: https://files.diariodarepublica.pt/1s/1915/01/01200/01010101.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:25:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ed370a7f5d2dba11acb1d65b213aafc2c760ce52d10c8157fae4fcc945a52caa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:25:28Z'
+  checked_at: '2026-12-23T14:49:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 290
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/01/01200/01010101.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/01/01200/01010101.pdf)
+
+Atendendo ao que representou a mesa administrativa da Misericórdia e Hospital da Divina Providência de Vila Rial, pedindo autorização :
+
+1.º Para adquirir o edifício do antigo Colégio de Nossa Senhora do Rosário, a fim de nele instalar o hospital a seu cargo.
+
+2.º Para levantar do fundo do hospital a quantia de 22.000$, dos quais 19.000$ serão amortizados em vinte anos pela verba de 1.250$, que anualmente inscreverá no respectivo orçamento para o efeito do pagamento do Juro de 5 por cento e da referida amortização, devendo os restantes 3.000 ser amortizados por meio duma prestação de 5008 anuais e vencer. o juro de 5 por cento, isto a começar em 1917, para o quo tambôm sorá devidamente inscrita no orçamento a nocossária vorba.
+
+3.º Para aplicar a primeira daquelas quantias à compra do reforido edifício do Colégio de Nossa Senhora do Rosário, e a segunda à sua adaptação a hospital o instalação dêsto.
+
+4.º Para vender à Camara Municipal do Vila Rial o edifício ondo o hospital ao presonto funciona, por preço idêntico ao da compra projectada, podendo constituir-so credora da referida Câmara pelo preço total da vonda, sob condição do que esta pagará, para amortização e juros de 5 por cento da soma mutuada, à quantia anual de 1.250$ até integral embôlso. .
+
+5.º Para vendor os títulos de dívida pública, de quo é possuidora, na proporção nocessária para podor roalizar os referidos 22.000$ de que para o fim proposto carece.
+
+Vistas as informações oficinis o a rosolução favorável da assemblea geral dos irmãos:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, quo sejam concedidas as autorizações supras nos precisos termos em que elas se contôm.
+
+Dada nos Paços do Govêrno da República, e publicada em 16 de Janeiro de 1915.— O Ministro do Interior, Alexandre Braga.
+
+E o
+
+NWINISTÉRIO DO FOMENTO

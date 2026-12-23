@@ -124,7 +124,7 @@ Identificação
 
 Nome - Cristina Maria Ribeiro dos Santos Branco.
 
-Data de Nascimento - 6 de Agosto de 1961.
+Data de Nascimento - [data].
 
 Naturalidade - Lisboa.
 
@@ -132,7 +132,7 @@ Filiação - Camilo Luís dos Santos e Elizabete Grais Sequeira Ribeiro dos Sant
 
 Estado Civil - Casada.
 
-Morada - Rua das Violetas, Lote 6; 2910-046 Setúbal.
+Morada - [morada]; 2910-046 Setúbal.
 
 Bilhete de Identidade - 5600736, de 06/09/2001, do arquivo de Setúbal.
 

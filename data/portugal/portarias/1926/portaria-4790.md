@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4790-1926-142759
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4790-1926-142759
+  content_url: https://files.diariodarepublica.pt/1s/1926/12/28900/23642364.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:39:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2ea7868ae1f96c7c61ac69364714e4b935c7d15ba572e948f256a729e4e24fb8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:39:32Z'
+  checked_at: '2026-12-23T14:47:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4790
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28900/23642364.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/12/28900/23642364.pdf)
+
+Considerando que o diploma legislativo do govêrno da província de S. Tomé e Príncipe n.º 49, de 22 de Outubro de 1926, determinando que os funerais dos funcionários civis e militares da colónia, falecidos.nos hospitais ou fora déles, constituem encargo do Estado em determinadas circunstâncias, estabelece doutrina que só - poderia ser. aceito quando adoptada com carácter geral . para todas as colónias; é
+
+Verificando-se ainda que o mesmo diploma manda custear os encargos que déle resultam pela verba das despesas eventuais, o que não é admissível, por dever ser destinada apenas a encargos de carácter eventual, - Dão previstos:
+
+- Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, nos termos das atribuições que lhe conferem as bases das leis orgânicas da administração colonial, rejeitar o referido diploma legislativo n.º 49, de 22 de Outubro de 1926.
+
+Paços do Govêrno da República, 27 de Dezembro de 1926.—0 Ministro das Colónius, João Belo.

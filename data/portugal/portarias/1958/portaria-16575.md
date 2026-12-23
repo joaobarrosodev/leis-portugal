@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16575-1958-303846
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16575-1958-303846
+  content_url: https://files.diariodarepublica.pt/1s/1958/02/02400/00620062.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:42:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1a46e993b9fa260904260dfbce7171c06ebc4433942e462da2367af34e5133ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:42:01Z'
+  checked_at: '2026-12-23T14:49:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16575
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/02/02400/00620062.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/02/02400/00620062.pdf)
+
+De harmonia com o programa da execução do Plano de Fomento de Moçambique para o ano findo, aprovado pelo Conselho Económiço, inscreveu-se no respectivo orçamento da receita extraordinária a quantia de 20:000.000$, proveniente do imposto de sobrevalorizações, para cobertura de despesas, no montante de 14:000.000$, com rega e enxugo de terrenos no vale do Limpopo e de 6:000.000$ com preparação de terrenos no vale do Limpopo.
+
+A cobrança do mencionado imposto atingiu 13:552.403$, pelo que é indispensável substituir 6:447.597$ pelos saldos das contas de exercícios findos, o que já foi autorizado pelo referido Conselho Económico.
+
+Visto o exposto:
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, ao abrigo da alínea c) do n.º 5.º da base xr da Lei Orgânica do Ultramar Português, aprovada pela Lei n.º 2066, de 27 de Junho de 1953, substituir 6:447.597$ na receita prevista na alínea a) do n.º 1) do artigo 138.º, capítulo 9.º, do orçamento da receita extraordinária do orçamento geral de Moçambique para 1957 por igual importância a sair dos saldos das contas de exercicios findos.
+
+Ministério do Ultramar, 6 de Fevereiro de 1958. — O Ministro do Ultramar, Raul Jorge Rodrigues Ventura.
+
+Para ser publicada no Boletim Oficial de Moçambique. — 2. Ventura.

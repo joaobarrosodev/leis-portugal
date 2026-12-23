@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13522-1927-466393
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13522-1927-466393
+  content_url: https://files.diariodarepublica.pt/1s/1927/04/08400/06370637.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:14:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e6ce12c1b4767c89d03997055309c2f1fd6262d9c34f661e356dc24bb08d9587
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:14:38Z'
+  checked_at: '2026-12-23T14:47:55Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13522
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/04/08400/06370637.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/04/08400/06370637.pdf)
+
+Considerando que de há muito foi reconhecida a necessidade de dar aos que no serviço público se inutilizam ama pensão de reforma que lhes garanta a sustentação ;
+
+Considerando que não é justa a situação em que sê encontram os oficiais de diligências das administrações de concelho, únicos funcionários vitalícios a quem o Estado não reconheceu ainda o direito à reforma;
+
+Considerando que igualmente não é justo que aos funcionários dos curpos: administrativos, que, como os do Estado, prestam serviço à Nação, não seja contado, para afeitos de reforma, o tempo prestado no exército;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, do 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º É extensivo aos oficiais do diligências das administrações de concelho ou bairro ou dos comissariados de polícia das sedes dos distritos ondo aquelas repartições foram suprimidas o direito à aposeutação nas condições estabelecidas para os demais funcionários públicos.
+
+Art. 2.º Para o efeito de aposentação será contado aos funcionários dos corpos administrativos o tempo de serviço prestado no exército, continuando a regular-se a concessão: das respectivas pensões pela legislação especial que lhes é aplicável.
+
+Art. 3.º Fica revogada a logislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presento decreto com iôrça de lui pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contem.
+
+Os Ministros de todas as Repartições o facam impri mir, publicar e correr. Dado nos Paços do Govêrno da República, em 22 de Abril de 1927. — AntóxIO ÓSCAR DE HFracoso CarmoNA — Adriano da Costa Mucedo — Munuel Rodrigues Júnior — Juão José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Júlio César de Cnrvalho Teixeira — Juão Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa. E DEIDTODOT FOTOS SEAT

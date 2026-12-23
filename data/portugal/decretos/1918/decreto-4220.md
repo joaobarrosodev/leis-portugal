@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4220-1918-402946
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4220-1918-402946
+  content_url: https://files.diariodarepublica.pt/1s/1918/05/09900/06730674.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:59:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 37ee44d88a1dc6200e4739babca12b560d50b083001bd19ae8c79862349e721f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:59:08Z'
+  checked_at: '2026-12-23T14:47:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4220
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/09900/06730674.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/09900/06730674.pdf)
+
+Considerando que à lei n.º 718, de 80 de Junho de 1917, estabeleceu que os funcionários civis do Estado de nomeação vitalícia, dos diversos serviços dos Ministérios e estabelecimentos deles dependentos, que ainda não tivessem direito à aposentação e quisessem adquiri-lo, fcavam de futuro sujeitos ao pagamento da contribuição de 5 por cente para a Caixa de Aposentações, de conformidade com o decreto n.º 1 de 17 de Julho de 1886, gozando dos correspondentes beneficios nos termos da legislação vigente ;
+
+Considerando que, pela mesma lei, foi estabelecido que aos funcionários civis com direito à aposentação por quaisquer disposições legais poderia ser contado todo ou parte do tempo do serviço prestado ao Estado, quaisquer que fóssem os lugares ou situações definitivas, provisórios ou interinos, e os Ministérios em q ue houvessem servido, desde que requeressem no prazo de sessenta dias e contribuissem para a Caixa de Aposentações com a importância total das cotas em divida, correspondentes aos periodos do aludido serviço e aos vencimentos do primeiro lugar do quadro que exerceram, acrescida essa quantia dos juros de mora de 6 por cento;
+
+Considerando que os funcionários do Ministério das Colônias, cujos vencimentos eram pagos por conta das colónias, anteriormente ao decreto de 27 de Maio de 1911 que reorganizou' os serviços do Ministério, não estavam sujeitos, polas leis vigentes então, ao pagamento de cotas de qualquer caixa de aposentações ;
+
+“Considerando que ôsses funcionários não podem referir-se às disposições acima citadas da lei n.º 718, visto que já tinham, como tódos os funcionários em serviço nas colónias, direito à aposentação, independentemente do pagamento para qualquer caixa de aposentações visto a Caixa de Aposentações das colónias ter sido criada por decreto de 27 de Maio de 1911, e apenas terem começado a descontar cotas para a Caixa de Aposentações da metrópole, em Junho do mesmo ano;
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte :
+
+Artigo 1.º Aos funcionários do Ministério das Colónias que, por virtude das disposições legais, não contribuíram, durante um certo período de tempo, com a cota de 5 por cento para a Caixa de Aposentações da metrópole, de conformidade com o decreto n.º 1 de 1% de Julho de 1886, é contado êsse mesmo tempo de serviço para efeito de aposentação, sendo dispensado o pagamento da importância das respectivas cotas, a que se refere o artigo 2.º da lei n.º 718, de 30 de Junho de 1917.
+
+Art, 2.º A parte da pensão de aposentação correspondente ao tempo de serviço prestado ao Estado nas condições expostas no artigo anterior constituirá encargo do orçamento do Ministério das Colónias.
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execuçio do presente decreto com fôrça de lei pertencer, o compram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Ministro das Colônias o faça publicar. Paços do Goxvermo da República, 27 de Abril de 1918.— Sidónio Pais — Henrique Borbes de Bessa'— Martinho Nobre de Melo — Fruncisco Xavier Esteves — José Carlos da Maia — Manuel José Pinto Osório -João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior — Eduardo Fernandes de Oliveira — António Maria de Azevedo Machado Santos.

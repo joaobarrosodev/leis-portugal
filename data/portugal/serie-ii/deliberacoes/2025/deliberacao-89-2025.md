@@ -106,7 +106,7 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nome: Graciete Maria Coelho Raposo Campos;
 
-Data de nascimento: 26 de abril de 1973;
+Data de nascimento: [data];
 
 Naturalidade: Coimbra.
 

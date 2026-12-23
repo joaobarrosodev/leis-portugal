@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16298-1928-601166
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16298-1928-601166
+  content_url: https://files.diariodarepublica.pt/1s/1928/12/29800/26082608.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:57:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 40dd06c2c8f459f56bdfde59c5043f6dc3d5b543fb9fa851058213828da72373
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:57:11Z'
+  checked_at: '2026-12-23T14:48:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16298
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/12/29800/26082608.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/12/29800/26082608.pdf)
+
+Considerando que a tabela a que se refere o artigo 15.º do decreto n.º 10:975, de 29 de Julho de 1925, não estabelece cotas para idades superiores a 66 anos;
+
+Considorando que os subscritores do Cofro de Providência dos Oficiais do Exército Metropolitano não podem antecipar direitos aos graus de subsídio;
+
+Considerando que é indispensável harmonizar a doutrina da segunda parto do artigo 5.º do citado decreto com a do seu artigo 6.º;
+
+Usando da faculdade” que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro do 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, do 9 de Abril de 1928, sob proposta dos Ministros do todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte: R
+
+Artigo 1.º A parto final do artigo 5.º do decreto n.º 10:975, de 29 de Julho de 1925, «cujas cotas tiverom pago», é substituída por «completos de subseritor».
+
+Art. 2.º O S único que ao artigo 5.º citado no artigo anterior foi acrescentado pelo decreto n.º. 14:751, de 20 de Dezembro de 1927, é rectificado com a seguinte redacção:
+
+8 único. No primeiro caso dêste artigo a transição de grau de subsídio só pode ter lugar até os 66 anos de idade, contados nos termos do artigo 10.º do decreto n.º 11:356, de 16 de Dezembro: de 1925; e quando os subscritores adquirirem direito a legar subsídio superior àquele que podiam legar no acto da transição, ser-lhes há levada em conta, nas cotas: futuras, a importância das que tiverem pago como subscritores do 1.º grau; e se, quando falecerem não tiverem direitos supericres, será entregue a quem receber o subsídio a quantia correspondente à diferença de cotas como se não tivessem transitado de grau.
+
+Art. 3.º O presente decreto com fôrça de lei entra imediatamente em vigor e revoga a legislação em contrário. e
+
+Determina-so portanto a todas as antoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e. façam camprir 8 guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 27 de Dezembro de 1928. — Axónio Ôs-CAR DE FrAGosO CARMONA — José Vicente de Freitas — Mário de Figueiredo — António de Oliveira Salazar — Júlio Ermesto de Morais Sarmento — Aníbal de Mesquita Guimarães — Munuel Carlos Quintão Meireles — Eduardo Aguiar Bragança—José Bacelar Bebiano —Fustavo Cordeiro Ramos — Pedro de Castro Pento Bravo.
+
+GOOD DOCA DO
+
+MINISTERIO DO COSERCID E COMUNICAÇÕES

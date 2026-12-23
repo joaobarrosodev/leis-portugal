@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/898-1917-269666
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/898-1917-269666
+  content_url: https://files.diariodarepublica.pt/1s/1917/03/03900/01610161.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:18:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 27e30d6d1ef17fad0cd5b7866d467aa96b037794f4af64faa7a41d96b5820433
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:18:05Z'
+  checked_at: '2026-12-23T14:47:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 898
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/03/03900/01610161.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/03/03900/01610161.pdf)
+
+Havendo-se levantado dúvidas, por parte da Comissão Exceutiva da Junta Geral do Distrito do Porto, sobre se são on não devidas custas por parte das Misericórdias nos processos de julgamento das respectivas contas;
+
+Ouvida a Procuradoria Geral da República o mais estações oficiais: .
+
+Manda o Govêrno da República Portuguesa, pelo Miuistro do Interior, declarar: |
+
+Que, tratando-se na hipótese do um processo caracterizadamento administrativo, e sendo em tais processos as Miscricórdias e Casas Pias isentas do pagamento de selos ec custas, nos termos expostos no artigo 49.º da lei n.º 621, de 23 de Junho de 1916, dúvida alguma pode haver em que nesses processos é absolutamente defeso o impor-se àquelas entidades quaisquer encargos de tal natureza.
+
+Paços do Govêrno da República, 15 de Março do 1917. —O Ministro do Interior, Brás Mousinho de Albu-

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-nacional/1955-238057
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-nacional/1955-238057
+  content_url: https://files.diariodarepublica.pt/1s/1955/07/15300/05890589.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:28:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c122d8096f7d203a8e8256646b2f7083a6d16f3888232e323c3734e4fe2da250
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:28:24Z'
+  checked_at: '2026-12-23T14:47:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução da Assembleia Nacional
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/07/15300/05890589.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/07/15300/05890589.pdf)
+
+Resolução sobre a Conta Geral do Estado referente ao ano económico de 1953
+
+Em nome da Nação, a Assembleia Nacional decreta £€ eu promulgo a resolução seguinte:
+
+À Assembleia Nacional, tendo verificado:
+
+a) Que a cobrança das receitas públicas durante a gerência decorrida entre 1 de Janeiro e 31 de Dezembro de 1953 foi feita de harmonia com os termos votados pela Assembleia Nacional;
+
+b) Que as despesas públicas, tanto ordinárias como extraordinárias, foram efectuadas nos termos da lei;
+
+c) Que o produto de empréstimos teve a aplicação estatuída na Constituição;
+
+d) Que foi mantido durante o ano económico o equilíbrio orçamental, como dispõe a Constituição, e é legítimo e verdadeiro o saldo de 80:679.847$10 apresentado nas contas respeitantes a 1958:
+
+Resolve dar a sua aprovação à Conta Geral do Estado relativa ao ano económico de 1953.
+
+Publique-se e cumpra-se como nela se contém.
+
+Paços do Governo da República, 12 de Julho de 1955.— Fraxcisco HiGINO CRAVEIRO LoPES — António de Oliveira Salazar. !
+
+Resolução sobre as contas da Junta do Crédito Público

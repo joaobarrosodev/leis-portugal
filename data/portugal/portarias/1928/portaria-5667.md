@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5667-1928-605864
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5667-1928-605864
+  content_url: https://files.diariodarepublica.pt/1s/1928/10/24300/21712171.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:23:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 560358cc6e05116921c17e8d999469605321171ed9bfde1e26ed9749bd8b2147
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:23:08Z'
+  checked_at: '2026-12-23T14:49:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5667
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/10/24300/21712171.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/10/24300/21712171.pdf)
+
+Determina o artigo 1.º do decreto n.º 12:956, de 24 de Dezembro de 1926, que os agentes de fiscalização em serviço na Bôlsa Agrícola não permaneçam mais de seis meses em cada localidade, o que os obriga a criar relações que os impossibilitam de agir convenientemente, e dispõe o artigo 3.º do mencionado decreto que aos mesmos agentes, quando transferidos, seja abonada a quantia equivalente a um mês de ajudas de custo
+
+(9005) para os indemnizar das despesas que lhes acarretam as sucessivas mudanças de residência, importâncias estas pagas pelas receitas da Bôlsa;
+
+Não tendo até esta data sido dada execução a estas disposições e não sendo presentemente, quando se procura comprimir quanto possível as despesas, sem prejuízo dos serviços, ocasião para o fazer;
+
+Atendendo a que da sua execução resultaria uma despesa semestral de 117.000$;
+
+InPRENSA Naocroxaz Da Lissoa
+
+Atendo ainda a quo a Bôlsa Agrícola não dispõe das suas receitas, por lhe ter sido retirada a autonomia “administrativa, o na tabela do distribuição de despesa, em vigor, não há verba por onde aquela despesa possa ser paga:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Agricultura, que até ultórior resolnção, sejam suspensas as disposições dos artigos 1.º e 3.º do decreto n.º 12:956, de 24 de Dezembro de 1926.
+
+Paços do Govêrno da República, 19 de Outubro de 1928. O Ministro da Agricultura, Joaquim Mendes do Amaral.
+
+— mae
+
+Ii2.º Repartição da Direcção Geral da Contabilidade Pública

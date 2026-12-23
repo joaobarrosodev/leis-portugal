@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7119-1920-395092
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7119-1920-395092
+  content_url: https://files.diariodarepublica.pt/1s/1920/11/23100/15771577.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:53:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7ea6331bc555640d672b7de508832d01349643f7b7258cbac7b113a7372e195e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:53:45Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7119
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/23100/15771577.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/11/23100/15771577.pdf)
+
+Tendo-se reconhecido a conveniência de modificar e reformar”o estatuto e regulamento interno da Academia de Sciências de Lisboa, aprovado pelo decreto n.º 4:480, de 24 de Junho de 1918;
+
+Usando da faculdade que me confere o n.º 1.º do artigo 3.º da lei n.º 891, de 22 de Setembro de 1919, que alterou a Constiuição Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar o seguinte;
+
+Artigo 1.º É para todos os efeitos suspenso o estatuto e regulamento interno da Academia das Sciências de Lisboa, aprovado pelo decreto n.º 4:480, de 24 de Junho de 1918, ficando a mesma Academia incumbida de elaborar, com a maior urgência possível, a proposta do novo estatuto que deve subir à aprovação do Govêrno.
+
+Art. 2.º Emquanto o novo estatuto não fôr publicado, continuarão em vigor os estatutos da Academia, anteriores ao decreto n.º 4:480.
+
+Art. 3.º Fica revogada a legistação em contrário.
+
+O Ministro da Instrução Pública: assim o tenha enten- dido e façà executar. Paços do Grovêrno da República,
+
+15 de Novembro de 1920. ANTÓNIO José DE AL-MEIDA — Júlio. Dantas. o
+
+COSCCSSOSSCDSSGDSSSDSSSSLSSSO SOS

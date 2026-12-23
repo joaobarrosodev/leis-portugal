@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38716-1952-598285
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38716-1952-598285
+  content_url: https://files.diariodarepublica.pt/1s/1952/04/07900/05040504.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:53:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b18254d0ba4c9f4cc12957844a8da5a3b94237309b49f6557820a621596d2e21
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:53:20Z'
+  checked_at: '2026-12-23T14:49:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38716
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/04/07900/05040504.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/04/07900/05040504.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte :
+
+Artigo 1.º São adicionados ao artigo 8.º do Regulamento da Organização Nacional Mocidade Portuguesa, aprovado pelo Decreto n.º 37:76D, de 25 de Fevereiro de 1950, os seguintes parágrafos :
+
+8 1.º Se a nomeação recair em funcionário dos serviços dependentes do Ministério da Educação Nacional a função poderá ser exercida em comissão, sem direito a vencimentos pelo lugar do quadro a que pertencer, contando-se, porém, para todos os efeitos legais, o tempo de serviço da comissão como se naquele lugar fosse prestado.
+
+§ 2.º Para os efeitos do disposto no parágrafo anterior a Organização Nacional Mocidade Portuguesa deduzirá nos abonos ao secretário inspector as importâncias dos descontos correspondentes aos vencimentos do lugar nele referido e providenciará para que se faça a sua entrega nos organismos respectivos.
+
+Art. 2.º O § único do artigo 8.º passa a § 3.º do mesmo artigo. '
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do (Grverno da República, 7 de Abril de 1952. — Fraxcisco Hrgrno Cravemro Lopes — António de Oliveira Salazar — Artur Aguedo de Oliveira — Fernando Andrade Pires de Lima.

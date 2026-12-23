@@ -121,7 +121,7 @@ I - Dados pessoais
 
 Nome: Paulo Sérgio Costa Pinto.
 
-Data de nascimento: 25 de maio de 1981.
+Data de nascimento: [data].
 
 II - Habilitações académicas e formação profissional relevante
 

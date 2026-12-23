@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:99761
 title: Autorização da CNPD n.º 34/2017
 short_title: null
-summary: Dra. Joana Torres - Serviço de Gastrenterologia do Hospital Beatriz Ângelo — Investigação clínica
+summary: Dra. [nome] - Serviço de Gastrenterologia do Hospital Beatriz Ângelo — Investigação clínica
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Dra. Joana Torres - Serviço de Gastrenterologia do Hospital Beatriz Ângelo'
+- 'Entidade: Dra. [nome] - Serviço de Gastrenterologia do Hospital Beatriz Ângelo'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Proc. n.º 102/ 2017 1
 Autorização n.º 34/ 2017
-Dra. Joana Torres - Serviço de Gastrenterologia do Hospital Beatriz Ângelo , NIPC 222419822, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um Estudo Clínico sem
+Dra. [nome] - Serviço de Gastrenterologia do Hospital Beatriz Ângelo , NIPC 222419822, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um Estudo Clínico sem
 Intervenção, denominado Immune dysfunction in at risk subjects for the development of inflammatory bowel disease / Disfunção imunológica em indivíduos em risco para o desenvolvimento de doença inflamatória intestinal .
 A investigação é multicêntrica, decorrendo, em Portugal, nos centros de investigação identificados na notificação.
 Existe justificação específica, validada pela Comissão de Ética Competente (CEC), para o tratamento do dado pessoal raça/etnia.
@@ -94,7 +94,7 @@ Deliberação n.º 1704/2015.
 O fundamento de legitimidade é o consentimento do titular.
 A informação tratada é recolhida de forma lícita, para finalidade determinada, explícita e legitima e não é excessiva – cf. alíneas a), b) e c) do n.º 1 do artigo 5.º da LPD.
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.º, da alínea a) do n.º 1 do artigo 28.º e do artigo 30.º da LPD, bem como do n.º 3 do artigo 1.º e do n.º 9 do artigo 16.º ambos da Lei de Investigação Clínica, com as condições e limites explicitados na Deliberação da CNPD n.º 1704/2015, que aqui se dão por reproduzidos, autoriza-se o presente tratamento de dados pessoais nos seguintes termos:
-Responsável – Dra. Joana Torres - Serviço de Gastrenterologia do Hospital Beatriz
+Responsável – Dra. [nome] - Serviço de Gastrenterologia do Hospital Beatriz
 Ângelo
 Finalidade – Estudo Clínico sem Intervenção, denominado Immune dysfunction in at risk subjects for the development of inflammatory bowel disease / Disfunção imunológica em indivíduos em risco para o desenvolvimento de doença inflamatória intestinal
 Categoria de dados pessoais tratados – Código do participante; idade/data de nascimento; género; raça/etnia; dados antropométricos; composição do agregado familiar sem identificação dos membros; dados da história clínica; dados dados de exame físico; dados de meios complementares de diagnóstico; medicação prévia concomitante; eventos adversos

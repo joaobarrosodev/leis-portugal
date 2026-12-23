@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1563-1915-287410
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1563-1915-287410
+  content_url: https://files.diariodarepublica.pt/1s/1915/05/09000/04250426.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:48:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 79e7cd0c30e8e83a5c047acb572341a5ce56ba56716697acbc6b611205217cf3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:48:43Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1563
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/05/09000/04250426.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/05/09000/04250426.pdf)
+
+Considerando quo às obras de arto são, na sua ossência, dotorminismo c Jinalidade, fenômenos complexos do psico-sociologia, devendo no julgamento destas obras ter-se sempro em conta a sua faculdado do sugestão e o seu poder descritivo o do simbolização;
+
+Considerando que tanto na claboração dos programas de concurso para a construção de monumentos comemorativos, como depois na apreciação “das provas se devo atender, não sómento ao carácter ostótico o emocional dêsses monumentos, mas tambêm à mancira como Cles representam .o' meio c à época, os homens é os factos que pretendem fixar e perpetuar;
+
+Tendo em vista que só as Academias o as Faculdades de Letras tem por objectivo o estudó superior da psicólogia, da estótica, da etnologia e da história da civilização ; . .
+
+'Pendo em consideração as altas funções quo descem penha o Conselho de Instrução Pública ;
+
+Atendendo ao que dispõe o artigo 61.º do decreto-com fôrça de lei de 26 do Mauio de 1911; .
+
+Tendo sido ouvido o Conselho Superior de Arte c Arqueologia;
+
+i Usando da faculdade quo me confere o n.º 3.º do artigo 47.º da Constituição Politica da República Portuguesa:
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

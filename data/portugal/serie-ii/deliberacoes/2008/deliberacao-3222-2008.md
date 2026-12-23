@@ -102,7 +102,7 @@ Nota curricular
 
 Nome: Nuno Henrique de Picado Santos.
 
-Data de nascimento: 18 de Julho de 1969.
+Data de nascimento: [data].
 
 Habilitações académicas:
 

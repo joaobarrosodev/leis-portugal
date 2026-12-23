@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29220-1938-350275
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29220-1938-350275
+  content_url: https://files.diariodarepublica.pt/1s/1938/12/28200/15801580.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:00:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5b86aa73a6185316788333b73cc0b69a110f1f4b8dc9b4b71497eba5e547992c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:00:14Z'
+  checked_at: '2026-12-23T14:48:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29220
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/28200/15801580.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/12/28200/15801580.pdf)
+
+Considerando que posteriormente à publicação do decreto n.º 28:602, de 20 de Abril último, se reconheceu que o débito do Estado a satisfazer aos credores constantes da relação junta ao referido diploma deve ser reduzido de 11.746$20 a 10.278$40 e que na referida relação deve ser modificada a designação de algumas firmas;
+
+Com fundamento nas disposições do artigo 8.º do decreto n.º 24:914, de 10 de Janeiro de 1935;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o (Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o pagamento pela dotação inscrita no capítulo 7,º e artigo 133.º do orçamento do Ministério das Obras Públicas e Comunicações em vigor para o corrente ano económico da quantia de 10.273$40, devida por diversos fornecimentos feitos à Direcção Hidráulica do Douro, de Maio de 1933 a Julho de 1934, para as obras de defesa da povoação de Espinho, conforme a relação junta, que baixa assinada pelo Ministro das Obras Públicas e Comunicações e fica fazendo parte integrante dêste decreto.
+
+Art. 2.º O presente diploma e relação que o acompanha substituem, para todos os efeitos, o detreto n.º 28:602, de 20 de Abril do corrente ano, e a correspondente relação.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 6 de Dezembro de 1938. — António Óscar DE Fragoso (CARMONA — Ántónio de Oliveira Salazar — Mário Pais de. Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado— António Faria Carneiro Pacheco—doão Pinto da Costa Leite — Rajacl da Silva Neves Duque.

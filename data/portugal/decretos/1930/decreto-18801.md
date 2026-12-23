@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18801-1930-655371
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18801-1930-655371
+  content_url: https://files.diariodarepublica.pt/1s/1930/09/20300/17711771.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:56:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2647279088874375c4c2971837c31232088b50721b567df252c60e802e7a4b38
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:56:37Z'
+  checked_at: '2026-12-23T14:48:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18801
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/09/20300/17711771.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/09/20300/17711771.pdf)
+
+Considerando que o decreto n.º 17:930, restabelecendo a vigência do decreto n.º 15:199, teve por fim salvaguardar os direitos dos indivíduos que, anteriormente à publicação do decreto de 25 de Maio de 1911, eram candidatos ao exame de dentista;
+
+Considerando que o mencionado decreto n.º 15:199 tornou obrigatória, para a admissão a exame, a apresentação de documento comprovativo de pagamento da respectiva contribuição industrial por mais de seis anos;
+
+Considerando que essa exigência não podia legalmente ser satisfeita por quem não possuísse o respectivo diploma de habilitação, embora desde 1911 praticasse sob a responsabilidade de um profissional;
+
+Considerando que não é equitativo privar dos direitos e regalias conferidos pelos decretos n.º 15:199 e 17:930 aqueles que, evitando o exercício ilegal da profissão dentária, não foram atingidos pela mencionada contribuição ;
+
+Atendendo ao parecer da Faculdade de Medicina;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de
+
+Impaaxas NacroxaL DE Lrsnoa lima 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos - Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É concedida a admissão a exame de dentista, com dispensa de documento comprovativo de pagamento da contribuição industrial, aos candidatos que, tendo completado quinze anos de idade até 31 de Dezembro de 1911, estavam praticando no País para a respectiva profissão à data da publicação do decreto do 25 de Maio do mesmo ano e satisfizerem a todas as demais condições estabelecidas no decreto n.º 15:199.
+
+§ 1.º Os exames, anunciados com a antecedência de trinta dias, terão início na primeira quinzena de Outubro próximo, devendo realizar-se com as garantias fixadas no artigo 1.º do mencionado decreto n.º 15:199. '
+
+§ 2.º À concessão a que se refere o artigo 1.º do presente diploma não abrange os candidatos que já foram submetidos a exame ao abrigo das disposições do decreto n.º 17:980.
+
+“ Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o 'cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 2 de Setembro de 1930. — António Óscar DE Fragoso Carmona — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — Luís Maria Lopes da Fonseca — António de Oliveira Salazar — João Namorado de Aguiar — Luis António de Magalhães Correia — Fernando Augusto Branco — João Antunes Guimardes — Eduardo Augusto Marques — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.

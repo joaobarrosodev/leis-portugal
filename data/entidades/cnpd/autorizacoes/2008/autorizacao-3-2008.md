@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:638
 title: Autorização da CNPD n.º 3/2008
 short_title: null
-summary: ABÍLIO NEVES BATISTA — Videovigilância, Restauração
+summary: '[nome] — Videovigilância, Restauração'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ABÍLIO NEVES BATISTA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 1668/07
-AUTORIZAÇÃO N.° 3 /200₴ 1. Abílio Neves Batista veio notificar os tratamentos de videovigilância nas instalações do seu restaurante.
+AUTORIZAÇÃO N.° 3 /200₴ 1. [nome] veio notificar os tratamentos de videovigilância nas instalações do seu restaurante.
 O requerente declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de câmaras no exterior das instalações, sala de refeições, sala de eventos, copa e cozinha, apenas em horário nocturno, isto é, após o período normal de trabalho do estabelecimento comercial.
 Através da deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -95,7 +95,7 @@ DE PROTECÇÃO DE DADOS 2. Verifica-se que a utilização do sistema agora notif
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.° n.º 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas sobre estes durante a actividade laboral segundo o artigo 20.º do Código do Trabalho (?).
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.º n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Abílio Neves Batista.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

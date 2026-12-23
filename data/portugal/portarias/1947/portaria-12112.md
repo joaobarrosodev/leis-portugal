@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12112-1947-636231
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12112-1947-636231
+  content_url: https://files.diariodarepublica.pt/1s/1947/11/26400/11251126.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:45:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e8850907cfca3b7b9189754dea6e3c2c09f554abe139486ddbf2811eec769a86
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,88 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:45:01Z'
+  checked_at: '2026-12-23T14:49:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12112
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/11/26400/11251126.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/11/26400/11251126.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, fixar para os navios-patrulhas tipo Faial a seguinte lotação:
+
+Oficiais
+
+Primeiro-tenente . . ..c.c.cccccc..
+
+Segundo-tenente . ... e. pah fd prod Segundo-tenente ou subtenento auxiliar (cond )
+
+Sargentos e praças do Corpo de Marinheiros da Armada
+
+E.º brigada
+
+Primeiro ou segundo- -sargento artilheiro . ..
+
+Cabo artilheiro. o. Cerca.
+
+Primeiro-marinheiro artilheiro ... .
+
+Primeiros ou segundos-marinheiros artilheiros apontadores . . cicero
+
+2.º brigada ,
+
+Primeiro-sargento condutor de máquinas . ..
+
+Segundo-sargento condutor de máquinas . ..
+
+Cabo fogueiro ... PP
+
+Primeiros-marinheiros fogueiros . e.
+
+Segundos-marinheiros fogueiros . cera.
+
+Primeiros-grumetes fogueiros. +... ... jd fd pb (O CO CO frei fred pd há OO Primeiro-marinheiro torpedeiro . . ....
+
+Segundo-marinheiro torpedeiro . . ....
+
+Primeiro-marinheiro radiotelegrafista ....
+
+Primeiro-detector . . . .......
+
+Segundos-detectores ....... 19
+
+3.º brigada
+
+Primeiro ou segundo-sargento de manobra .
+
+Cabo de manobra. . ..
+
+Primeiros ou segundos-marinheiros de manobra
+
+Cabo enfermeiro . ......cc.... qua jd QT rat rã fe A Segundo cozinheiro . . ....cccco.
+
+Primeiro ou segundo-criado ....
+
+Segundos-grametes . 14
+
+Total. ......... 45 a) Nos navios dotados com telémetro, um dos artilheiros deve ser telemetrista.
+
+b) Dos primeiros ou segundos-marinheiros de manobra, um deve ser sinaleiro.
+
+c) Para longas comissões de serviço a navegar a lotação será aumentada de:
+
+1) Um segundo-tenente de marinha;
+
+2) Um primeiro ou segundo-sargento condutor de máquinas; um primeiro ou segundo-marinheiro fogueiro.
+
+Ministério da Marinha, 13 de Novembro de 1947. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

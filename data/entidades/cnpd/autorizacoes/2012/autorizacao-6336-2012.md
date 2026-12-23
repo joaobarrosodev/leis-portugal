@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46521
 title: Autorização da CNPD n.º 6336/2012
 short_title: null
-summary: Marco Filipe Fidalgo Monteiro — Ensaios clinícos (intervencionais)
+summary: '[nome] — Ensaios clinícos (intervencionais)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Marco Filipe Fidalgo Monteiro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.° 5709/2012
 AUTORIZAÇÃONO 6336 12012
 I. Do Pedido
-Marco Filipe Fidalgo Monteiro, no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar se a visita pré-anestésica influencia a ansiedade pré-operatória dos doentes propostos para cirurgia eletiva sob anestesia geral.
+[nome], no âmbito da sua Tese de Mestrado, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar se a visita pré-anestésica influencia a ansiedade pré-operatória dos doentes propostos para cirurgia eletiva sob anestesia geral.
 Serão incluídas no estudo aproximadamente 300 doentes, entre os dezoito e os setenta e cinco anos de idade, propostos para cirurgia eletiva sob anestesia geral e em regime de internamento no Hospital Garcia de Orta.
 A participação no estudo consiste na resposta a dois questionários pelo titular dos dados, a preencher no dia da consulta de anestesia e no bloco operatório e na resposta a um questionário pelo médico assistente.
 O médico assistente (investigador no estudo) ou outro membro da equipa de investigação solicitarão consentimento informado, cuja declaração será arquivada no processo clínico dos doentes.
@@ -106,7 +106,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º° 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Marco Filipe Fidalgo Monteiro
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar se a visita pré-anestésica influencia a ansiedade pré-operatória dos doentes propostos para cirurgia eletiva sob anestesia geral.
 Categoria de Dados pessoais tratados: código do participante, dados sociodemográficos (idade, sexo, escolaridade, situação profissional), já foi operado, data da última cirurgia, prevê ter visitas durante o internamento, medo da anestesia, conhecimento sobre a sua doença, especialidade cirúrgica, diagnóstico, tipo de cirurgia, ansiedade, implicações da anestesia e escalas de receio/ansiedade.
 Entidades a quem podem ser comunicados: Não há.

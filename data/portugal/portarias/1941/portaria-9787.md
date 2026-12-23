@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9787-1941-328216
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9787-1941-328216
+  content_url: https://files.diariodarepublica.pt/1s/1941/05/10100/03940394.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:59:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 191e1f369bd713b6e841952ff1173525461162480c2eb70289a6057d7e8918cc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:59:03Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9787
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/05/10100/03940394.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/05/10100/03940394.pdf)
+
+De harmonia com o disposto no § 1.º do artigo 28.º do decreto n.º 30:261, de 9 de Janeiro de 1940: manda o Govêrno da República Portuguesa, pelo Ministro da Marinha :
+
+a) Adoptar desde já a seguinte distribuição de primeiros grumetes :
+
+Artilheiros . . .....c.cc.... 800 Fogueiros ......cc cs... 220 Torpedeiros. . .......c.... 80 Telegrafistas . .....ccc.... 80 De manobra ......cc..... 160 Clarins. ...ccccccc.... W b) Que os restantes Ingares de primeiros grumetes sejam atribuídos às várias classes por despacho ministerial, à medida que se torne necessário ;
+
+c) Que, dos grumetes fogueiros, não exceda 100 o número de chegadores, sendo êste limite alterável por despacho ministerial, conforme as conveniências do serviço.
+
+Ministério da Marinha, 2 de Maio de 1941. — O Ministro da Marinha, Manuel Ortins de Bettencourt.

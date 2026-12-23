@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23219
 title: Autorização da CNPD n.º 2354/2010
 short_title: null
-summary: JOSÉ CARLOS MARTINS GOMES VILAR — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ CARLOS MARTINS GOMES VILAR'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,9 +79,9 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 11360/08
 AUTORIZAÇÃO n.° 2 354 /2010
-I - Pedido 1. José Carlos Martins Gomes Vilar veio notificar, junto da Comissão
+[nome] veio notificar, junto da Comissão
 Nacional de Protecção de Dados (CNPD), o tratamento de dados de videovigilância a colocar no seu estabelecimento comercial. (Boite da
-Estalagem do Brazão - Av. Dr. João Canavarro, 45 - Vilar do Conde)
+Estalagem do Brazão - Av. Dr. João Canavarro, 45 - [nome] do Conde)
 2. Pretende-se a colocação de 7 câmaras no hall de entrada (recepção), sala de dança, caixa de pagamento e saida de emergência.
 3. Não existe Comissão de Trabalhadores.
 4. Declarou o responsável pelo tratamento que o estabelecimento tem capacidade de 109 lugares.
@@ -128,7 +128,7 @@ DE PROTECÇÃO DE DADOS 14. Face às disposições citadas, entende a CNPD que o
 III. Conclusões
 Considera-se, por isso, legítimo o tratamento
 - autorizando-se, parcialmente, a recolha de dados (artigos 7.°, n.º 2, e 28.°, n.º 1, alínea a), da Lei n.° 67/98 e Decreto-Lei n.° 101/2008, de 16 de Junho) - devendo ser observadas as seguintes condições:
-A. Responsável pelo tratamento - José Carlos Martins Gomes Vilar.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 C. Categoria de dados pessoais tratados: imagens.
 D. Transmissão de dados pessoais: Os dados só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.

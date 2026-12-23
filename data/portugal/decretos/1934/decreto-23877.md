@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23877-1934-463830
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23877-1934-463830
+  content_url: https://files.diariodarepublica.pt/1s/1934/05/11700/06450645.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:10:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8f44798d2503cfea772d97a9a09bf827356af3128411c098f02bc6a090b683fd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:10:03Z'
+  checked_at: '2026-12-23T14:48:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23877
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/05/11700/06450645.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/05/11700/06450645.pdf)
+
+Considerando que a 21.º das bases que fazem parte do decreto n.º 14:828, de 19 de Agosto de 1927, tornou obrigatório o seguro de inhabilidade e reforma para todos os operários dos estabelecimentos produtores do Ministério da Guerra;
+
+Considerando que pela base 22.º, a que se refere o mesmo decreto, a reforma a que o pessoal das fábricas que constituíam o extinto Arsenal do Exército se considera com direito é substituída pelo seguro a que se refere aquela citada base 21.2;
+
+Considerando que na publicação do decreto n.º 23:564, de 10 de Fevereiro de 1934, que aprovou o regulamento do grupo de defesa submarina de costa, não foi tomada em consideração a doutrina daquela última das citadas bases no artigo 34.º do referido regulamento; .
+
+Considerando portanto a necessidade de harmonizar o mesmo artigo 34.º com a doutrina fixada por aquelas bases;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. O artigo 34.º do regulamento do grupo de defesa submarina de costa, aprovado por decreto n.º 23:064, de 10 de Fevereiro de 1934, passa à ter a seguinte redacção :
+
+Artigo 34.º A admissão, vencimentos, descontos, contagem de tempo de serviço de licenças e regime disciplinar do pessoal fabril serão regulados pela legislação em vigor para os estabelecimentos produtores do Ministério da Guerra provenientes do extinto Arsenal do Exército que não seja alterada por êste regulamento.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 21 de Maio de 1934. — AxTÓNIO ÓsCAR DE FRAGOSO CARMONA — Luiz Alberto de Oliveira.

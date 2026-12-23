@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12113-1926-163180
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12113-1926-163180
+  content_url: https://files.diariodarepublica.pt/1s/1926/08/17800/10151015.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:03:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c87e42ea2cb31ffc784820250493ed75957a98fe6d655241e168a119cbb47afd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:03:41Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12113
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/17800/10151015.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/17800/10151015.pdf)
+
+Considerando que é de todo o ponto conveniente a especialização dos juízes do Contencioso Fiscal e por isso o decreto n.º 4:560, de 8 de Julho de 1918, estabeleceu 0 provimento do cargo de auditor do Tribunal Superior no juiz mais antigo no serviço aduaneiro e conservou tosempre tais juízes tiveram;
+
+Considerando que não há motivo para alterar ste critório e pelo contrário muito convém ao serviço público que os juizes do Contencioso Fiscal Aduaneiro se mantenham no desempenho das ' suas comissões emquanto O Ministério onde as exercem as não dê por findas, ao terminarem o respectivo sexénio;
+
+Considerando que o deereto n.º 11:99] não contém doutrina que altere substancialmente as disposições do decreto citado, que reorganizou os serviços aduaneiros :
+
+Em nome da Nação, o Govêrno da República Portaguesa decreta, para valer como lei, o seguinte :
+
+Artigo 1.º O artigo 20.º do decreto n.º 11:991, de 29 de Julho de 1926, não prejudica o que, quanto a auditores dos Tribunais do Contencioso Fiscal Aduaneiro, se contém no decreto n.º 4:560, de 8 de Julho de 1918, continuando tais magistrados com as regalias que lhes tinham sido reconhecidas até a data da publicação daquele decreto, que por esta forma fica interpretado.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministr osde todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 14 de Agosto de 1926. — António Óscar de Fragoso Carmona —José Ribeiro Castanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Abilio Augusto Valdês de Passos e Sousa — João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa.

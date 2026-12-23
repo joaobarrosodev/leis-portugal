@@ -123,7 +123,7 @@ I - Dados pessoais
 
 Nome: António Manuel da Rocha
 
-Data de Nascimento: 08 de Dezembro de 1955
+Data de Nascimento: [data]
 
 II - Habilitações literárias
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17666-1929-289205
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17666-1929-289205
+  content_url: https://files.diariodarepublica.pt/1s/1929/11/27100/24062406.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:50:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2cafc5e250bf104fbc3882afe205a53fe81175f1d235793e6546c66bde41b21e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:50:34Z'
+  checked_at: '2026-12-23T14:48:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17666
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/11/27100/24062406.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/11/27100/24062406.pdf)
+
+Considerando que se torna urgente adquirir uma máquina de escrever para a secretaria do Conselho Superior de Obras Públicas;
+
+Considerando que na dotação do capítulo 2.º do ar. tigo 12.º do orçamento do Ministério do Comércio e Comunicações em vigor para o correnté ano económico não existem disponibilidades para êsse fim;
+
+Considerando que no emtanto da dotação do n.º 2.º do .artigo 14.º do mesmo capítulo deve ser transferida a quantia necessária para a referida aquisição:
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro dê 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, e com fundamento no 8 1.º do artigo 17.º. do decreto n.º 16:670, de 27 de Março de 1929:
+
+- Hei por bem decretar, sob proposta do Ministro do Comércio e Comunicações, que no capítulo 2.º do orçamento do Ministério do Comércio e Comunicações em vigor para o corrente ano econômico seja transferida do n.º 2.º do artigo 14.º para o artigo 12.º a quantia de 1.900$.
+
+Este decreto será registado na Direcção Geral da Contabilidade Pública antes de publicado no Diário do Govêrno.
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça executar. Prços do Govêrno da República, 9 de Novembro de 1929. — AnTÓNIO ÓSCAR DE Fragoso: Carmona — Jodo Antunes Guimardes.
+
+(Este decreto foi registado na Direcção Geral da
+
+Contabilidade Pública em 23 de Novembro de

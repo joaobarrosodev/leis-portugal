@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31904-1942-168391
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31904-1942-168391
+  content_url: https://files.diariodarepublica.pt/1s/1942/03/05400/02160216.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:12:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5d17f77fd53cb9d0da26dc9ab14c0aa9d1c262fd5f12be0216c8a2d26c9d9522
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:12:38Z'
+  checked_at: '2026-12-23T14:48:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31904
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/03/05400/02160216.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/03/05400/02160216.pdf)
+
+Tendo a Canínra Municipal de' Matozinhos requerido a deelaração de utilidade pública das suas instalações destinadas à distribuição de cnergia eléctrica para iluminação pública, particular, fórça motriz e outros usos;
+
+Realizado o inquérito administrativo, nos termos regulamentares ;
+
+Ouvido o Conselho. “Superior de Obras Públicas; o Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º São declaradas de utilidade pública as instalações estabelecidas e a estabelecer pela Câmara Municipal de Matozinhos na área do seu concelho destinadas a transformação e distribuição de energia eléctrica para iluminação pública e particular, força motriz e outros usos.
+
+Art. 2.º A exploração destas instalações é regulada em portaria do Ministro das Obras Públicas e Comunicações.
+
+Publique-se e cumpra-se como » nêlo se contém,
+
+Paços do Govêrno da República, 7 de Março de 1942. — AxróxiIo Óscar DE Fragoso CARMONA — Ántónio de Oliveira Salazar — Mário a Pas de Sousa — Duarte Pacheco.

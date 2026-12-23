@@ -161,7 +161,7 @@ Atentas as alterações orgânicas efetuadas, deliberou, de igual modo, o Consel
 
 ## ANEXO — Rosa Maria Vargas Guerreiro de Oliveira
 
-Nascida a 18 de junho de 1970, natural de Almada, com nacionalidade Portuguesa.
+Nascida a [data], natural de Almada, com nacionalidade Portuguesa.
 
 Habilitações literárias:
 

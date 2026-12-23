@@ -113,7 +113,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 Dados pessoais:
 
-Nome: Jorge Manuel Sobral Antunes Data de Nascimento: 16 de setembro de 1964.
+Nome: Jorge Manuel Sobral Antunes Data de Nascimento: [data].
 
 Habilitações académicas:
 

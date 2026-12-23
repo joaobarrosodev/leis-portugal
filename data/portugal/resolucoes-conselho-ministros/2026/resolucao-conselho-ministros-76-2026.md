@@ -216,7 +216,7 @@ Foi palestrante convidado em vários eventos, de índole científica, organizati
 
 Joana da Costa Baptista Gomes Barrocas.
 
-Nascida a 24 de agosto de 1984, no Porto, mestre em Medicina pela Faculdade de Medicina da Universidade do Porto (2008) e doutorada em Saúde Pública pela mesma Instituição (2015).
+Nascida a [data], no Porto, mestre em Medicina pela Faculdade de Medicina da Universidade do Porto (2008) e doutorada em Saúde Pública pela mesma Instituição (2015).
 
 Especialista em Medicina Geral e Familiar (MGF), tendo feito a sua formação específica na USF Lagoa, da ULS de Matosinhos e obtendo o grau de assistente de MGF em outubro de 2014.
 
@@ -232,7 +232,7 @@ Professora associada convidada das disciplinas de Medicina Geral e Familiar I e 
 
 Ângela Maria da Silva de Almeida Miranda.
 
-Nascida a 30 de julho de 1971.
+Nascida a [data].
 
 Licenciada em Administração e Gestão de Empresas pela Faculdade de Economia e Gestão, da Universidade Católica Portuguesa.
 
@@ -266,7 +266,7 @@ Membro da Comissão Alargada da Comissão de Proteção de Crianças e Jovens de
 
 Nuno Filipe Figueira Antunes.
 
-Nascido no Porto, a 15 de dezembro de 1977.
+Nascido no Porto, a [data].
 
 Licenciado em Gestão de Empresas pela Universidade do Minho em 2001;
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:50523
 title: Autorização da CNPD n.º 319/2013
 short_title: null
-summary: JI WEIHONG — Videovigilância - Instalações - Avª da Liberdade - Braga
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JI WEIHONG'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 7673/10
 AUTORIZAÇÃO N° 3 19 12013
-JI WEIHONG veio notificar o tratamento de videovigilância a realizar no seu estabelecimento comercial sito na Av. da Liberdade, n.º 474, R/C em Braga.
+[nome] veio notificar o tratamento de videovigilância a realizar no seu estabelecimento comercial sito na [morada].
 Não existe Comissão de Trabalhadores.
 Pretende-se colocar 23 câmaras que abrangem as seguintes áreas: entrada e area comercial.
 Através da deliberação n° 61/2004, de 19 de abril(*); a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -102,7 +102,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de atos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança, podendo a informação recolhida vir a ser utilizada como prova da infração.
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.° 2, e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - JI WEIHONG.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens gravadas quando - não havendo qualquer infração pena/ - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

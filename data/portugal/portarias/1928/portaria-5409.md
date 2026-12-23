@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5409-1928-589372
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5409-1928-589372
+  content_url: https://files.diariodarepublica.pt/1s/1928/06/12600/13071308.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:03:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 61c35be671f5e17e28e0101dbd5a449006453e6fde1f2cd573517b4b73965fe5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,96 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:03:27Z'
+  checked_at: '2026-12-23T14:49:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5409
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/12600/13071308.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/06/12600/13071308.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Mi-“histro da Marinha, que a canhoneira Pátria passe a tor a seguinte lotação:
+
+Estado maior
+
+Capitão-tenente, comandante . « +... 0.
+
+Primeiro tenente, imediato . +... . ...
+
+Segundos tenentes. . . ..... jo froá frdi fd fat O “Primeiro ou segundo tenente médico. . . .
+
+Segundo, tenente engenheiro maquinista . .
+
+"Oficial da administração naval . . . cc.
+
+Brigada de marinheiros
+
+“Primeiro sargento de manobra . . « . «v.
+
+Segundo sargento de manobra . +... ..
+
+Sargento enfermeiro. . . «cce cce
+
+“Cabos de manobra +. . cc vc... .. pá fod hod Hd fed (31 ret O Marinheiro de manobra . . « «cc...
+
+Marinheiro sinaleiro. . cc. cc cv.
+
+Grumetes de.manobra . .... cce cla
+
+Clarim e ae .-. ei..." 0... e “ 1d “ . “
+
+Indígenas
+
+Marinheiros . .
+
+Impedidos. . .
+
+Despenseiros. .
+
+Criados . . .. oe. vs. a o .- “e... q ... 0. o. “o... 4 ss. “e... skJ. Vo... cino cen o Padeiro . +. ..
+
+Cozinheiros . -
+
+Carpinteiro o o... e . . 4 o
+
+Brigada de artilhoiros
+
+Primeiro sargento artilheiro . .
+
+Sargento artilheiro ou do serviço geral jeá já £O 9 Cabos artilheiros. . . .......
+
+Marinheiros artilheiros. a 23
+
+Brigada de mecânicos
+
+Primeiros sargentos condutores de máquinas
+
+Segundos "sargentos condutores de máquinas
+
+Cabos fogueiros. . . . .'.. ....
+
+Marinheiros fogueiros . .
+
+OS pa CO CO poi td DO O Chegadores indígenas . .
+
+Telegrafista . .....
+
+Cabo torpedeiro ..
+
+Marinheiros torpedeiros 42
+
+Total eco... + 3 Nota. — Do pessoal indigena pertencente à lotação pode ser contratado em Moçambique o que fôr julgado conveniente.
+
+Paços do Govêrno da República, 4 de Junho de 1928. — O Ministro da Marinha, Anibal de Mesquita Q'uimardes.
+
+Por ter saído com inectidões, novamente se publica a portaria n,º 5:390, publicada no Diário do Govêrno n.º 114, 1.º série, de 19 de Maio findo:

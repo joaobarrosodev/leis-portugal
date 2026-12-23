@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3348-1917-497622
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3348-1917-497622
+  content_url: https://files.diariodarepublica.pt/1s/1917/09/15400/07990799.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:40:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 72e3285acf51d4ca8068e93be1a17a2ec4d099e44f22729d3a68c4fbc78607ef
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:40:01Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3348
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/15400/07990799.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/15400/07990799.pdf)
+
+Atendendo ao que representou a Misericórdia de Guimariães;
+
+Vistas as informações oficiais e o disposto no artigo 438.º do Código Administrativo de 1896:
+
+Hei por bem, sob proposta do Ministro do Interior, aprovar o novo quadro e respectivos vencimentos dos empregados da referida Misericórdia, o qual baixa assinado pelo Ministro do Interior, que assim o tenha entendido e faça executar.
+
+Paços do Govêrno da República, 8 de Setembro de 1917.-—-BeexarDINO MACHADO — Artur R. de Almeida Bibeiro.
+
+Secretaria .
+
+Veucimentos e ra e Categoria Exercicio Total 1 Secretário, chefe de secretaria 40300 10800 50800 1 Ajudante. ........ . 18300 7300 25800 1 Amanmense ....... “a 18300 7300 25300 1 Amanuense . ........ 13500 7300 25800 1 Continuo-servo ....... 12300 3800 15300 1 Continuo-servo ....... 12500 3800 15300
+
+Hospital
+
+4 Médicos efectivos, a 2758 (0). . . .... + 1.100$00 2 Directores das salas de operações, a 758 (a) . . - . 150500 1 Parteira (a). . . cr cc. o. 84300 1 Directora... ...cc.l.c.c.. cs cc. 8500 2 Enfermeiras,a 68... .ccccccucr ea 12300 1 Despenseira. +... .... crase coroa 6400
+
+Asilo de S. Paio
+
+1 Directora. . ..c.cccccrccc rca. 5400 2 Enfermeiras,a 45. ....... dice. 8800 . Asilo de Donim
+
+1 Directora. ......cclccccccc cl. “a 5800 1 Enfermeira. .......c... ca 4300
+
+(a) Os vencimentos dos quatro médicos efectivos, directores das salas de operações e parteira são anuais, e do restante pessoal mensais.
+
+Paços do Govêrno da República, 8 de Setembro de 1917.--0 Ministro do Interior, Artur R. de Almeida Ribeiro.

@@ -111,7 +111,7 @@ I - Dados pessoais
 
 Nome: Luís Ricardo Correia Sousa
 
-Data de nascimento: 08.09.1963
+Data de nascimento: [data]
 
 II - Formação académica e Profissional: Licenciatura em Engenharia Mecânica, pelo ISEL - Instituto Superior de Engenharia de Lisboa. (1994)
 

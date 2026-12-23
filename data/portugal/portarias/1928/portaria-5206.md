@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5206-1928-651359
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5206-1928-651359
+  content_url: https://files.diariodarepublica.pt/1s/1928/02/03500/03060306.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:05:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5d001a2db0d3215771a3c4b49e7ae87e4dbfb4044ba352a10dd81fdb54900189
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:05:08Z'
+  checked_at: '2026-12-23T14:49:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5206
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/03500/03060306.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/03500/03060306.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que, nos termos dos arti: gos 10.º e 11.º do decreto n.º 11:887, de 6 de Julho do 1926, sejam entregues, em uso e administração, à corpo: ração encarregada do culto católico na freguesia de Labruge, concelho de Vila do Conde, distrito do Porto, os edifícios da igreja paroquial e da capela de 8. Paio, com todas as suas dependências, móveis, paramentos, alfaias, vasos sagrados c imagens, bens estes oportuna-mente arrolados por ofeito da lei de 20 de Abril de 191), cuja entroga será feita pela entidade a cargo de quem está actualmento a sua guarda, com intervenção do administrador do concelho, observando-se o disposto na por-. taria n.º 1:244, de 4 de Março de 1918,
+
+À corporação cultual declarará, no competente auto de entrega, que se responsabiliza pelas despesas anuais com a guarda, conservação, reparação e seguro, em nome do Estado, dos bens que agora recebe, ficando. obrigada a apresentar no Ministério da Justiça e dos. Cultos, no prazo de três meses, a contar da data dêste diploma, cópia da apólice do seguro dos mesmos bens segundo a avaliação feita por acôrdo entro a corporação cultual, a junta da freguesia e a câmara municipal, às quais cumpre, em virtude da lei, a vigilância dos bons afectos ao culto.
+
+Esta entrega caducará caso se dê alguma das hipóteses previstas nos § 2.º do artigo 11.º e artigo 13.º do decreto n.º 11:887 ou se a corporação cultual deixar de apresentar a apólice do seguro no prazo marcado.
+
+Paços do Govêrno da República, 4 de Feveroiro de 1928.— O Ministro da Justiça e dos Cultos, Aunuel Ro-, drigues Júnior.

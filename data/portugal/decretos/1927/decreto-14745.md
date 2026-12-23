@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14745-1927-680584
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14745-1927-680584
+  content_url: https://files.diariodarepublica.pt/1s/1927/12/27900/23742374.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:24:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 13c49666ffefd8be6fcce36865af294aec818fcf684b2b1c717391fd88339d33
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:24:43Z'
+  checked_at: '2026-12-23T14:47:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14745
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/27900/23742374.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/12/27900/23742374.pdf)
+
+Convindo modificar o serviço de exames no Instituto Superior de Agronomia e harmonizá-lo com o que se faz, a êste respeito, noutros estabelecimentos de ensino superior;
+
+Ouvido o conselho escolar do mesmo Instituto ;
+
+Sob proposta dos Ministros de todas as Repartições e usando da faculdade que me confere o n.º 2.º do ardoado do decreto n.º 12:740, de 26 de Novembro de
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º Haverá no Instituto Superior de Agronomia duas épocas de exames finais, uma em Julho e outra em Outubro imediato, sendo admitidos aos actos da primeira época os alunos legalmente habilitados e aos da segunda os que, estando nas mesmas condições, tenham faltado à primeira e os que hajam desistido ou ficado reprovados nos exames desta época, quando o requeiram.
+
+§ único. As disposições do presente artigo são aplicá-. veis aos alunos do Instituto Superior de Agronomia desde já, em relação ao ano lectivo findo, prorrogando-so excepcionalmente o prazo da segunda época agora criada até o dia 20 de Janeiro próximo.
+
+Art. 2.º Decorridos dez dias a contar do têrmo dos exames finais, a que se tem de proceder em virtude do determinado neste decreto, considerar-se há abolido o artigo 2.º da lei n.º 1:369, de 21 de Setembro de 1922.
+
+§ único. Desde já porém se fixa que nenhum aluno poderá ter direito a ser examinado na mesma disciplina simultâneamente em segunda e terceira época.
+
+Art, 3.º Aos alunos reprovados na segunda época em qualquer disciplina não serão contadas as faltas, quando regressem à frequência dessa cadeira ou curso complementar dentro do prazo fixado pelo conselho escolar.
+
+Art. 4.º Fica revogada a legislação em contrário. Determina-so portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 13 de Dezembro de 1927. — ANTÓNIO Ós-CAR DE Fragoso CarMoNA — José Vicente de Freitas — Manuel Rodrigues Júnior — Abilio Augusto Valdês de Passos e Sousa — Ágnelo Portela— António Maria de Bettencourt Rodrigues — Artur Ivens Ferraz — José AM fredo Mendes de Magalhães — Felisberto Alves Pedrosa.

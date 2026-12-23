@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4180-1924-546791
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4180-1924-546791
+  content_url: https://files.diariodarepublica.pt/1s/1924/08/19500/11651165.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:31:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cd429653884dd0c7a3e41cf0269be2cbbe71c4322601067ace7f1513a00cdda2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:31:09Z'
+  checked_at: '2026-12-23T14:47:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4180
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/19500/11651165.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/08/19500/11651165.pdf)
+
+Considerando os graves prejuízos que o progressivo desenvolvimento do alcoolismo está causando à população da Ilha da Madeira;
+
+Considerando que à própria economia da Ilha não convém a entrada de alcool e aguardente de qualquer procedência :
+
+Manda o Govêrno da República Portuguesa, pelo Mi-“nistro das Finanças, com fundamento no artigo 1.º do decreto n.º 9:418, de 11 de Fevereiro último, que, a partir da data em que esta portaria entrar em vigor, fique proibida, e nestas condições sujeita às penas cominadas na legislação fiscal em vigor, a entrada no arquipélago da Madeira de aguardente e alcool simples procedente do território português ou do estrangeiro, em vasilhas de qualquer capacidade.
+
+Paços do Govêrno da República, 29 de Agosto de 1924.— O Ministro das Finanças, Daniel José Iodrigues.

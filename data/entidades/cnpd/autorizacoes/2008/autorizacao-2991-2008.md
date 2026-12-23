@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:11082
 title: Autorização da CNPD n.º 2991/2008
 short_title: null
-summary: LUIS FILIPE CALVÃO MOREIRA DA SILVA — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LUIS FILIPE CALVÃO MOREIRA DA SILVA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.° 2930/07
 AUTORIZAÇÃO N.° 2991/2008
 I - Pedido
-Luís Filipe Calvão Moreira da Silva, armeiro, veio notificar junto da Comissão
+[nome], armeiro, veio notificar junto da Comissão
 Nacional de Protecção de Dados (CNPD) o tratamento de videovigilância a realizar nas instalações do seu estabelecimento comercial.
 2.
 Pretende-se a colocação de 4 câmaras nas portas de entrada e saída, balcões de atendimento e caixa de pagamento.
@@ -114,7 +114,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III - Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigos 48.°, n.° 6 e 117°, n.° 2, alínea a), da Lei n.º 5/2006, de 23 de Fevereiro e artigo 12.°, n.º 8, da Portaria n.º 933/2006, de 8 de Setembro e, ainda, artigos 8.", n.° 2, e 28.", n.º 1, alínea a), da Lei n.º 67/98) - devendo ser observadas, ainda, as seguintes condições:
-A. Responsável pelo tratamento - Luís Filipe Calvão Moreira da Silva.
+A. Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 C. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 D. Visualização de imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei n.° 67/98.
@@ -134,9 +134,9 @@ H. A recolha de imagens deve confinar-se ao perímetro da propriedade e não pod
 I. As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras incidir regularmente sobre estes durante a actividade laboral. (cf. artigo 20.° do Código do Trabalho).
 Lisboa 12 • 12 • 08
 Ana Roque (Relatora), Carlos Lobo, Helena Delgado António, Vasco Almeida,
-Luís Barroso, Eduardo Campos
+[nome] Barroso, Eduardo Campos
 Save
-Luís Lingnau da Silveira (Presidente).
+[nome] Lingnau da Silveira (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

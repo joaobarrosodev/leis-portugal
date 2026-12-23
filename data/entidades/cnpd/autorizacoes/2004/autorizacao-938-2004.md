@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8353
 title: Autorização da CNPD n.º 938/2004
 short_title: null
-summary: FERNANDO MANUEL FELÍCIO VÍTOR - (MINI-MERCADO E CAFÉ/CERVEJEIRA) — Videovigilância
+summary: '[nome] - (MINI-MERCADO E CAFÉ/CERVEJEIRA) — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FERNANDO MANUEL FELÍCIO VÍTOR - (MINI-MERCADO E CAFÉ/CERVEJEIRA)'
+- 'Entidade: [nome] - (MINI-MERCADO E CAFÉ/CERVEJEIRA)'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,8 +78,8 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc.° n.° 10166/1769/03
-AUTORIZAÇÃO N. 38/2004 1. Fernando Manuel Felício Vítor, proprietário do Mini-Mercado e Café
-Cervejaria sito na Rua 24 de Junho, Fazendas de Aleirim, vem notificar a CNPD da recolha de imagens com vista à segurança das suas instalações e protecção de pessoas e bens.
+AUTORIZAÇÃO N. 38/2004 1. [nome], proprietário do Mini-Mercado e Café
+Cervejaria sito na [morada] vem notificar a CNPD da recolha de imagens com vista à segurança das suas instalações e protecção de pessoas e bens.
 2. As imagens são recolhidas por um circuito fechado de televisão com três câmaras no interior do espaço comercial.
 I - Apreciando e Decidindo:
 Através da Deliberação n° 61/2004, de 19 de Abril (), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.
@@ -119,7 +119,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS sistemas ou terminais de pagamento, por forma a não permitir captar os códigos secretos (Pin) introduzidos pelos clientes.
 2. Em Conclusão:
 Face ao que antecede, decide-se considerar como legítimo o tratamento, autorizando-se, por consequência, a recolha de dados (art's 8°, n° 2 e 28°, n° 1, al a), da Lei 67/98), devendo ser observadas, ainda, as seguintes condições:
-1. Responsável: Fernando Manuel Felício Vítor.
+1. Responsável: [nome].
 2. Finalidade: Protecção de pessoas e bens. (i) não é permitida a captação de som e imagem de espaços exteriores à loja; (ii) as imagens captadas não podem ser utilizadas infringindo o artigo 20.°, n.º 1 do Código do Trabalho, que prevê que o empregador não pode utilizar meios de vigilância no local de trabalho, mediante o emprego de equipamento tecnológico, com a finalidade de controlar o desempenho profissional do trabalhador.
 3. Destinatários dos dados: Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável: Admite-se, excepcionalmente, visualização das imagens quando - não havendo qualquer infracção penal -titulares dos dados tenham solicitado o «direito de acesso», nos termos do a

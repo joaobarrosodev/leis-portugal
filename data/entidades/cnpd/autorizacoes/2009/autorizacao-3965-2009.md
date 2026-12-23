@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:18865
 title: Autorização da CNPD n.º 3965/2009
 short_title: null
-summary: ALEXANDRE AMARAL E SILVA (CENTRO DE NEUROLOGIA, CENTRO HOSPITALAR DE LISBOA) — Estudo de Investigação para utilização
-  do Dispositivo de Trombectomia MERCY
+summary: '[nome] (CENTRO DE NEUROLOGIA, CENTRO HOSPITALAR DE LISBOA) — Estudo de Investigação para utilização do Dispositivo
+  de Trombectomia MERCY'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ALEXANDRE AMARAL E SILVA (CENTRO DE NEUROLOGIA, CENTRO HOSPITALAR DE LISBOA)'
+- 'Entidade: [nome] (CENTRO DE NEUROLOGIA, CENTRO HOSPITALAR DE LISBOA)'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

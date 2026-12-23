@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5647-1919-271593
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5647-1919-271593
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09809/10661066.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:35:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c073ff21f4df2a4137c25ac721b2369c2febc36171869537ed0723f19f214762
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:35:32Z'
+  checked_at: '2026-12-23T14:47:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5647
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10661066.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10661066.pdf)
+
+Considerando quo o decreto n.º 4:676, de 19 de Julho de 1918, não acabou com todas as restrições legais que, no caso de direito privado, ainda a essa data oram feitas à capacidade da mulher;
+
+. Considerando que o mesmo decreto mantêm e sanciona ainda algumas dessas restrições, que devem ser abolidas ;
+
+Considerando que a admissão da mulher a lugares públicos deve ser consignada nos diplomas roguladores dos respectivos serviços;
+
+Considerando que se torna assim necessário modificar aquele referido diploma, que não corresponde às exigências de espírito jurídico moderno e às reclamações da opinião :
+
+* Hei por bom decretar o seguinte:
+
+. Artigo 1.º Ficam revogadas as disposições legais que inibem as mulheres de fazer parte das instituições pu-Pilaros, ou quási pupilares, do fazer parte dos conselhos de família em processo civil, do ser procuradoras em Juízo, do intervir como testemunhas instrumentárias em actos entro vivos ou testamento e de ser fiadoras.
+
+§ único. O disposto nesto artigo não altera o estabolecido na lei geral quanto à capacidade jurídica da mulher casada, salvo no que diz respeito ao exercício do mandato judicial para que não é necessária autorização do marido.
+
+Art. 2.º As mulheres comerciantos, matriculadas como tais no registo comercial, são eleitoras e olegíveis para o júri comercial. .
+
+Art. 3.º Fica revogada a legislação em contrário. Doetermina-se, portanto, que todas as autoridades, a quem o cumprimento e a execução do presente decreto com fôrça de loi pertencer, o cumpram e façam cumprir tam inteiramonte como nêle se contêm.
+
+Os Ministros do todas as repartições assim & tenham entendido e façam executar. Paços do Govêrmo da República, 10 de Maio de 1919. — João Do Canto E CASTRO SELVA AntTUNES — Domingos Leito Pereira — "Antônio Joaguim Granjo— Amilcar da Silva Ramada Curto — António Maria Baptista-—Vitor José de Deus de Ma-* cedo Pinto — Xavier da Silva Júnior — Júlio do Patrocínio «Martins — João Lopes Soares-- Leonardo José
+
+—dorge de Vasconcelos Nunes — Luis de Brito Guimardes. .

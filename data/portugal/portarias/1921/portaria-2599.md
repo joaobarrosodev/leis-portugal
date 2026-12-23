@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2599-1921-362965
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2599-1921-362965
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/02200/00710071.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:37:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: abe1894e40a1f4dad23939d8dbca15c87c02da090a8eaa6f5454a145e4cd45c8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:37:21Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2599
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/02200/00710071.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/02200/00710071.pdf)
+
+Tendo a Port of Manchester Marine Insurance 0º, Companhia inglesa de seguros marítimos, com sede em Manchester, solicitado autorização para exercer em Portngal a sua indústria ;
+
+Considerando que o capital subscrito da requerente é de £ 8:000, quantia esta inferior à exigida às sociedades de seguros nacionais ;
+
+Considerando, portanto, que a requerente não dá aos seus segurados em Portugal as garantias bastantes nas | suas operações;
+
+Considerando, finalmente, o que a êste respeito está previsto no & 3.º, in fine, do artigo 49.º do decreto de 21 de Outubro de 1907:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, de harmonia com o parecer desfavorável do Conselho de Seguros, denegar a autorização pedida pela Port of Manchester Marine Insurance 0º, Companhia inglesa de seguros marítimos, com sede em Manchester, para exercer em Portugal a indústria de seguros marítimos, em conformidade com o previsto no 8 6.º do artigo 5.º e no & 3.º do artigo 49.º do decreto com fôrça de lei de 21 de Outubro de 1907.
+
+Pagos do Govêrno da República, 1 de Fevereiro de 1921.— O Ministro do Trabalho, José Domingues dos Santos. — gos

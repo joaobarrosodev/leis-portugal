@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1381-1915-285520
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1381-1915-285520
+  content_url: https://files.diariodarepublica.pt/1s/1915/03/04400/02250225.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:45:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8615e3e9af51f7ca7da67a5343233f082613c63cbff4f91cf991705f3e933fb3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:45:52Z'
+  checked_at: '2026-12-23T14:47:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1381
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/04400/02250225.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/04400/02250225.pdf)
+
+Sob proposta do Ministro de Instrução Pública, com fundamento na autorização concedida ao Govêrno pelo artigo 1.º da lei de 18 de Abril de 1912 para contrair um empréstimo destinado à aquisição do terreno e cons-
+
+LAPIS LIDPLSLDLLLLA LA SSL LDL SPL LDA lar na cidade do Pôrto (Liceu de Alexandre Herculano);
+
+Usando da faculdade concedida ao Govêrno pela alínea h) do n.º 10.º do artigo 34.º da terceira carta de lei de 9 de Setembro de 1908, e nos termos do artigo 4.º da lei de 29 de Abril de 1913:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar que no Ministério das Finanças, guardadas as prescrições do artigo 1.º do decreto n.º 2, de 15 de Dezembro de 1894, seja aberto, a favor do Ministério de . Instrução Pública, um crédito especial, devidamente registado na Direcção Geral da Contabilidade Pública, da quantia de 30.000$, importância do empréstimo contraído na Caixa Geral de Depósitos, nos termos da citada disposição da lei de 18 de Abril de 1912, que será entregue no Banco de Portugal como caixa geral do Tesouro, a fim de ocorrer, no ano econômico de 1914-1915, a despesas com a aquisição de terreno e construção do edificio para o referido Liceu.
+
+A importância dêste crédito será descrita no capítulo 8.º da despesa extraordinária do orçamento do Ministério de Instrução Pública, autorizado para o ano económico de 1914-1915, sob a rubrica seguinte: «Aquisição de terreno e construção do liceu central da 1.º zona escolar na cidade do Porto (Liceu de Alexandre Herculano— 80.000$+, devendo escriturar-se em receita a importância correspondente à das despesas que mensalmente se forem efectuando, sob a. seguinte epigrafe:
+
+«Produto do empréstimo realizado pelo contrato de 2 de Janeiro de 1915, nos termos do artigo 1.º da lei de 18 de Abril de 1912».
+
+O Conselho Superior da Administração Financeira do Estado julgou êste crédito nos termos legais de ser decretado.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República, e publicado em 6 de Março de 1915. — Manuel de Arriaga — Joaquim Pereira Pimenta de Castro — Pedro Gomes Teixeira — Guilherme Alves Moreira — Herculano Jorge Galhardo — José Joaquim Xavier de Brito—.José Jerónimo Rodrigues Monteiro — José Nunes: da Ponte— Teófilo José da Trindade — Manuel Goulart de Medeiros.

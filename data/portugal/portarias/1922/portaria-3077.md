@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3077-1922-569955
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3077-1922-569955
+  content_url: https://files.diariodarepublica.pt/1s/1922/02/02500/01080108.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:47:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4eb87f66b883ae0b3bd89fb048b736074260973d8c6f59361014cc5429279643
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:47:19Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3077
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/02500/01080108.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/02500/01080108.pdf)
+
+Tendo a Câmara Municipal de Ovar pedido que todos os subsídios concedidos para construções escolares do seu concelho sejam reúnidos numa só verba e destinados únicamente à conclusão do edifício escolar do lugar de S. Miguel, freguesia do mesmo concelho, aduzindo, para justificação do sen pedido, razões dignas de serem atendidas, manda o Govêrno da República Portuguesa, - pelo Ministro-da Instrução Pública:
+
+1.º Que sejam reinidos, numa só verba os subsídios seguintes, na totalidade de 7.500$: .
+
+De 2.000$, concedido à Camara Municipal de Ovar, para a construção de um editício escolar na sede do concelho (Diário do Govêrno n.º 66, 1.º série, de 1 de Abril de 1919).
+
+De 1.500$, concedido à Câmara .Municipal de Ovar, para a construção de um edifício escolar na freguesia de 8. Miguel do mesmo concelho (Diário --do Govêrno n.º 132, 1.º série, de 11 de:Agosto do 1917). o
+
+De 1.500$, concedido à Câmara Municipal de Ovar,.
+
+para a construção de um edifício escolar na freguesia de S. Miguel do mesmo concelho (Diário do Govêrno n.º 66, 1.º série, do 1 de Abril de 1919).
+
+De 5008, concedido à junta de freguesia de Cortegaça, concelho de Ovar, para a construção do um edificio escolar na gede da- mesma freguesia (Diário do Govêrno n.º 17, 2.? sério, de 21 de Janeiro de 1915).
+
+De 1.500$, concedido à Câmara Municipal de Ovar, para a construção de, um «difício escolar na sede “da freguesia do Ponte Nova do mesmo concelho (Diário do Govêrno n.º 132, 1.º série, de 11 de Agosto de 1917). . ,
+
+De 5005, coucedido à junta de freguesia de Maceda, concelho de Ovar, para a construção“do um edifício escolar na sede da mesma freguesia Diário do Govêrno n.º 100, 1.º sério, de 29 de Maio de 1915). -
+
+2.º Que os três últimos subsídios, acima mencionados, que deviam ter caducado a favor do Estado, por terem sido atingidos pelas disposições do decreto n.º 6:653, do 1 de Junho de 1920, sejam exceptuados das mesmas disposições e mantidos às corporações u quem foram * concedidos. o cs
+
+Paços do Govêrno da República, 3 de Fevereiro de 1922. O Ministro da Instrução Pública, Aíberto d Cunha Rocha Saraiva.
+
+Ve mara parta rama a ser es 3

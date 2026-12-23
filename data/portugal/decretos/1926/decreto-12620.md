@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12620-1926-160925
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12620-1926-160925
+  content_url: https://files.diariodarepublica.pt/1s/1926/11/25000/18291830.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:57:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e5e1b57d5a3e1292913d4bd6500594a105f4ec2b9e8d1ad3a7e6c58a77425616
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:57:35Z'
+  checked_at: '2026-12-23T14:47:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12620
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/25000/18291830.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/11/25000/18291830.pdf)
+
+Para obriar aos inconvenientes que têm resultado do quási livre exercício da indústria de penhôres, ou pelo menos da sua deficiente fiscalização:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Não será concedida licença para o estabelecimente ou traspasse de casas de empréstimos sôbre penhôres nas localidades onde a Caixa Geral de Depósitos já tiver instalado agência do seu serviço prestamista (Casa de Crédito Popular).
+
+Art. 2.º Os proprietários e gerentos de casas prestamistas não autorizadas, ou clandestinas, ficam incursos na pena do desobediência qualificada e, sendo condenados, à pena acrescerá a multa de 3.000$, que será dividida em partes iguais para o Estado, para a autoridade polieial respectiva e para o denunciante.
+
+§ único. Quando o denunciante fôr algum agente policial a êle caberá a respectiva cota da multa.
+
+Art. 3.º Em caso algum os prestamistas poderão exigir dos mutuários, sob qualquer pretexto, encargos superiores aos do juro, comissão ou outros, cobrados pelos serviços de empréstimos sôbre penhôres da Caixa Goral de Depósitos, para operações idênticas, sob as penas do artigo anterior e ainda o de lhes ser retirada à autorização para exercício da indústria.
+
+Art. 4.º Não é permitido aos estabelecimentos on casas de penhôres a venda particular de objectos empenhados ou a sua compra mesmo em leilão, ainda que por interposta pessoa.
+
+& único. A venda de penhôres, quando abandonados, só será feita em leilões públicos devidamente anunciados.
+
+Art. 5.º As casas de penhôres não poderão realizar leilões dos objectos que constituem os penhôres abandonados sem a presença de um representanto da Reparticão das Casas de Crédito Popular da Caixa Geral de Depósitos, que esta nomeará mediante requisição e que fiscalizará a forma como são realizados os leilões e aplicação do seu produto.
+
+Art. 6.º Do produto do leilão pagar-se há primeiro ao prestamista o seu capital, e os juros à taxa estabelecida nos termos do artigo 3.º, contados dia a dia, depois as despesas do leilão, que não irão além de 5 por cento dos valores leiloados e das quais sairá a verba a pagar ao funcionário que fiscalizar o leilão, que receberá em "harmonia com as disposições legais o correspondente às
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

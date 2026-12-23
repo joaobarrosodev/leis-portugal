@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2047-1915-417607
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2047-1915-417607
+  content_url: https://files.diariodarepublica.pt/1s/1915/11/23200/12501250.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:16:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 58bd4b8da2bd97945b683b0cf44f570e3272fe298f169165b644bcc40d0792ec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:16:40Z'
+  checked_at: '2026-12-23T14:47:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2047
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/23200/12501250.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/11/23200/12501250.pdf)
+
+Cumprindo dar execução à lei n.º 296, de 22 de Janeiro de. 1915, na parte referente à fiscalização das horas de trabalho nas fábricas e oficinas agrícolas;
+
+Atendendo ao disposto no artigo 40.º, no § único do artigo 41.º e nos artigos 107.º e 298,º da lei n.º 26, de 9 de Julho de 1913; e
+
+Sob propostas dos Ministros da Justiça e do Fomento; Hei por bem decretar 0 seguinte:
+
+Artigo 1.º Será exercida pela Direcção Geral da Agricultura a fiscalização sôbre limite do tempo de trabalho diário nas fábricas e oficinas agrícolas.
+
+Art. 2.º Compete às direcções dos serviços agrícolas, nas respectivas circunscrições, pelo grupo dos serviços do fomento comercial agrícola, a fiscalização a que se refere o artigo anterior, nas padarias, pastelarias, fábricas de moagem e de inassas, de distilação, de açúcar e de lacticínios, bem como nos lagares e armazêns oleícolas é enotécnicos e fábricas de cerveja.
+
+Art. 3.º A Direcção dos Serviços Florestais, pelo 1.º grupo, compete o serviço de, fiscalização das horas de trabalho nas fábricas de resinagem e serração nas matas.
+
+Art. 4,º Os serviços de fiscalização, a que se refere êste diploma, nos matadouros, esquartejadouros fábricas de margarina, de conserva e ensacagem de carnes é fábricas de guano, pertencem às Direcções dos Serviços Pecuários, pelo grupo dos serviços de higiene e sanidade pecuária,
+
+Art. 5.º Os serviços designados neste decreto serão desempenhados de harmonia com os regulamentos ou instruções que hajam de fazer-se, nos termos do artigo 22.º da lei n.º 296.
+
+Os Ministros da Justiça e do Fomento assim o tenham entendido e façam executar. Dado nos Paços do Govêrno da República em 6, e publicado em 12 de Novembro de 1915. — Bernardino Machado — João Catanho de Meneseg — Manuel Monteiro.
+
+vo ALII SL SLIPDPILSISL DIS PPS PA ECA AA

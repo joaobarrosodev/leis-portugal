@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10826
 title: Autorização da CNPD n.º 2765/2008
 short_title: null
-summary: ANA ROSA LOUREIRO SILVA — Videovigilância, loja
+summary: '[nome] — Videovigilância, loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA ROSA LOUREIRO SILVA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 1715/07
-AUTORIZAÇÃO N.° 2765 /2008 1. Ana Rosa Loureiro Silva veio notificar o tratamento de videovigilância a realizar nas instalações do seu estabelecimento comercial dedicado ao comércio a retalho de têxteis.
+AUTORIZAÇÃO N.° 2765 /2008 1. [nome] veio notificar o tratamento de videovigilância a realizar nas instalações do seu estabelecimento comercial dedicado ao comércio a retalho de têxteis.
 A requerente declara que não existe comissão de trabalhadores.
 Pretende-se colocar 3 câmaras na loja (incluindo acesso a provadores) e armazém.
 Através da deliberação n° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -101,7 +101,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (').
 Não se autoriza a recolha de imagens no acesso aos provadores, já que, tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade dos clientes do estabelecimento comercial.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Ana Rosa Loureiro Silva, 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -(2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

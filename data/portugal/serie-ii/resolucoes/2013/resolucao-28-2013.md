@@ -142,7 +142,7 @@ c) Professor Doutor Fernando Manuel Ribeiro Branco.
 
 João Lobo Antunes
 
-Nascido a 4 de Junho de 1944.
+Nascido a [data].
 
 Licenciado em Medicina, Universidade de Lisboa, 1968.
 
@@ -370,7 +370,7 @@ Alfredo Jorge Silva
 
 Adriano Moreira
 
-Nasceu em Grijó, Macedo de Cavaleiros, a 6 de setembro de 1922. Licenciou-se em Direito, pela Universidade de Lisboa, em 1944, possuindo o doutoramento na mesma área, pela Universidade Complutense de Madrid (tese: A Europa em Fornação). É doutor pelo Instituto Superior de Ciências e Políticas da Universidade Técnica de Lisboa (tese: O Problema Prisional do Ultramar, Prémio Abílio Lopes do Rego da Academia das Ciências de Lisboa).
+Nasceu em Grijó, Macedo de Cavaleiros, a [data]. Licenciou-se em Direito, pela Universidade de Lisboa, em 1944, possuindo o doutoramento na mesma área, pela Universidade Complutense de Madrid (tese: A Europa em Fornação). É doutor pelo Instituto Superior de Ciências e Políticas da Universidade Técnica de Lisboa (tese: O Problema Prisional do Ultramar, Prémio Abílio Lopes do Rego da Academia das Ciências de Lisboa).
 
 Professor Catedrático da Universidade Técnica de Lisboa; Professor do Instituto Naval de Guerra, Curador da Fundação Oriente. Foi deputado à Assembleia da República; foi vice-presidente da Assembleia da República. Foi membro da delegação Portuguesa na ONU (1957-1959), Subsecretário de Estado da Administração Ultramarina (1960-1961), Ministro do Ultramar (1961-1963), Presidente do então CDS (1986-1988), Deputado da Assembleia República (1979-1991 - CDS-PP, Vice-Presidente da Assembleia da República (1991-1995), Diretor do Instituto Superior de Ciências Sociais e Políticas, antigo professor catedrático da Universidade Católica do Rio de Janeiro, curador da Universidade Cândido Mendes. Foi co-fundador do Movimento da União das Comunidades de Língua Portuguesa e presidiu aos seus dois primeiros congressos, em Lisboa e Lourenço Marques. Presidente da Comissão Nacional de Avaliação do Ensino Superior, Doutor Honoris Causa pela Universidade Aberta, Universidade da Beira Interior, Universidade de Manaus, Universidade de Brasília, Universidade de São Paulo, Universidade do Rio de Janeiro, Universidade da Bahia, professor honorário da Universidade de Santa Maria e Presidente Honorário da Sociedade de Geografia de Lisboa, à qual presidiu dez anos. Membro da Academia Brasileira de Letras, da Academia Pernambucana de Letras, da Academia Internacional de Direito e Economia de São Paulo, da Academia Internacional da Cultura Portuguesa, da Academia das Ciências de Lisboa, da Academia de Marinha, da Academia de Ciências Morales y Políticas de Madrid e da Academia Portuguesa de História.
 

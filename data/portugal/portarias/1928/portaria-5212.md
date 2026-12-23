@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5212-1928-651542
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5212-1928-651542
+  content_url: https://files.diariodarepublica.pt/1s/1928/02/03900/03400340.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:05:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6b33018125829a408552554759a9721682a963fd39bb4d81d722b5bfa5a0fbee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:05:24Z'
+  checked_at: '2026-12-23T14:47:59Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5212
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/03900/03400340.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/02/03900/03400340.pdf)
+
+Nos ftermos do § único do artigo 3.º do decreto n.º 14:804, do 23 de Dezembro último: manda o Govêrno da República Portuguesa, pelo Ministro do Interior, regulamentar que ao segundo oficial do quadro administrativo da sanidade marítima do pôrto de Lisboa que desempenhar o cargo do conservador do Pôsto Marítimo de Desinfecção de Lisboa competem, além das funçõos do seu lugar, as seguintes atribuições;
+
+q) Inventariar todo o material dos Serviços Sanitários do porto de Lisboa;
+
+b) Promover que o mesmo material se ache convenientemente acautelado e em lugar adequado para que de pronto possa ser utilizado ;
+
+c) Apresentar ao inspector-chefe as requisições para aquisição de material;
+
+d) Apresentar ao mesmo inspector propostas para as necessárias reparações, tanto de artigos de material como no edificio do Pôsto Murítimo de Desinfecção;
+
+e) Promover que todas as dependências do Posto Marítimo de Desinfecção e suas ruas se encontrem, sempre, em completo estado de asseio;
+
+f) Coordenar os arquivos de forma a que prontamente se encontrem quaisquer processos ou documentos;
+
+9) Providenciar para que sejam prestados os transportes aos doentes que disso careçam, com prontidão e comodidade, até o ponto de destino na cidade;
+
+h) Solicitar do inspector-chefe os meios necessários para dar cumprimento aos seus encargos.
+
+Paços do Govêrno da República, 14 de Fevereiro de 1928. — O Ministro do Interior, José Vicente de Fre-

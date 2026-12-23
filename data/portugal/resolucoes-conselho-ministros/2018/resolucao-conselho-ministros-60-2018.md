@@ -117,7 +117,7 @@ Presidência do Conselho de Ministros, 10 de maio de 2018. - O Primeiro-Ministro
 
 Nome: Manuela Fernanda Barroso Vilela Ferreira
 
-Data de nascimento: 26 de novembro de 1955
+Data de nascimento: [data]
 
 Habilitações Literárias: Licenciada em Economia pela Faculdade de Economia do Porto, Contabilista pelo Instituto Superior de Contabilidade e Administração do Porto (ISCAP); frequência de diversos seminários e cursos de atualização profissional.
 

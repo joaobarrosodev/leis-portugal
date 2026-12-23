@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/28726-1938-366631
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/28726-1938-366631
+  content_url: https://files.diariodarepublica.pt/1s/1938/06/12600/09310931.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:31:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 06a710c12b26fd50af98033eb04d7d957241d16139c371647ff6d5ce4d65a3ba
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:31:45Z'
+  checked_at: '2026-12-23T14:48:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 28726
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/06/12600/09310931.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/06/12600/09310931.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. São criadas, nos termos do artigo 17.º do decreto-lei n.º 28:676, de 20 de Maio de 1938, as secretarias notariais de Elvas, Penafiel e Vila Franca de Xira.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 2 de Junho de 1938. — Axtóxio Oscar DE FRAGOSO CARMONA — Antó mio de Oliveira Salazar — Manuel Rodrigues Júnior.
+
+CDSLSDSDSDSLDSSDDCSDIDIDSDSSIDDISDADD LDA
+
+MINISTÉRIO DOS NEGÓCIOS ESTRANGEIROS
+
+Direcção Geral dos Negócios Políticos e Económicos
+
+De ordem superior se publica o texto do Acôrdo, assinado em Lisboa em 11 de Maio de 1938, entre o Govêrno da República Portuguesa e o Govêrno do Reino Unido da Grã-Bretanha e Irlanda do Norte, que substituo o Acôrdo comercial entre Moçambique e os Territórios do Alto Comissariado Sul-Africano de 13/18 de Fevereiro de 1930:
+
+Acôrdo entro o Govêrno da República Portuguesa e o Govêrno do Reino
+
+Unido da Grã-Bretanha e Irlanda do Norte, que substitue o Acôrdo comercial entre Moçambique e os Territórios do Alto Comissariado Sul-Africano de 13/18 de Fevereiro de 1930:
+
+4
+
+O Govêrno da República Portuguesa e o Govêrno do Reino Unido da Grã-Bretanha e Irlanda do Norte, desejando rever os termos do Acôrdo que régula as relações comerciais entre a colónia de Moçambique, por um lado, e a Suazilândia, Basutolândia e o Protectorado da Bechuanalândia (adiante designados pela expressão «os territórios»), por outro, assinado na cidade do Cabo
+
+Agreement between the Government of the United Kingdom of Great
+
+Britain and Northern Ireland and the Government of the Portuguese Republic, replacing the Commercial Agreement between Mozambique and the South African High Commission Territories of the 13th/48th * February 1990,
+
+The Government of the United Kingdom of Great Britain and Northern Ireland and the Government of the Portuguese Republic desiring to revise the terms of the Agreement regulating the commercial relations between Swaziland, Basutoland and the Bechuanaland Protectorate (hereinafter referred to as «the Ferritories») on the one hand, and the Colony of Mozambique,

@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7621-1921-509445
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7621-1921-509445
+  content_url: https://files.diariodarepublica.pt/1s/1921/07/15400/09990999.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:50:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: af79955c0d9f876dd91721bd6830a70af739a6808c7f7db443839f3e1431e191
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:50:23Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7621
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/15400/09990999.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/15400/09990999.pdf)
+
+Considerando o que foi proposto pelo Conselho de Arte e Arqueologia da 1.º Circunscrição, em conformidade com as atribuições que lhe confere o artigo 42.º do decreto com fórça de lei de 26 de Maio de 1911;
+
+Usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919:
+
+Hoi por bem decretar, sob proposta do Ministro da Instrução Pública, que a capela de 8. Lourenço, existente em Tomar, junto do padrão de D. João I, já classificado monumento nacional, seja abrangida, devido ao sea valor histórico, por essa classificação, devendo para êsse efeito ser alterada a designação restritiva adoptada, pela de «Monumentos comemorativos da passagem das tropas portuguesas para a batalha de Aljubarrota», abrangendo assim os dois históricos padrões, e que seja igualmente classificada monumento nacional a parte interna das lojas do prédio que servia de sinagoga no século xv, em Tomar, porque, sendo arquitectônicamente recomendável pelas suas colunas e abóbadas é apresentando um conjunto extremamente típico e pouco vulgar, o é ainda pelo seu valor histórico.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 29 de Julho de 1921. — Anróxio José DE AL-HEIDA — António Cinestal Machado.

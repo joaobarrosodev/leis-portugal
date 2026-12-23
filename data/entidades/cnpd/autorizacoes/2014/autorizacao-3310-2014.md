@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:63574
 title: Autorização da CNPD n.º 3310/2014
 short_title: null
-summary: Joana de Sousa Augusto — Estudo clínico
+summary: '[nome] — Estudo clínico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Joana de Sousa Augusto'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 3310
 /2014
 Do Pedido
-Joana de Sousa Augusto notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional prospetivo sobre a dor no doente oncológico.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional prospetivo sobre a dor no doente oncológico.
 A entidade encarregue pelo processamento da informação será a KeyPoint,
 Consultoria Científica, Lda com quem será celebrado o contrato previsto no artigo 14.° da Lei n.° 67/98, de 26 de outubro (Lei de Proteção de Dados - LPD).
 O objetivo do estudo consiste em avaliar a dor e a sua intensidade no doente com cancro. Pretende, também, a investigadora avaliar eficácia do tratamento da dor, bem como a interferência funcional nos doentes com a patologia.
@@ -129,7 +129,7 @@ Finalmente, importa referir que a norma legal indicada é aplicável ao prazo de
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27.°, alínea a) do n.° 1 do artigo 28.° e artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, a CNPD autoriza o tratamento de dados supra referido.
 Termos do tratamento:
-Responsável pelo tratamento: Joana de Sousa Augusto
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional prospetivo sobre a dor no doente oncológico.
 Categoria de Dados pessoais tratados: código da participante, número de telefone, dados demográficos (idade e género), grau de Performance Status, história da doença oncológica (tipo de tumor primário, estádio do cancro, metastização óssea (s/n), tratamento em curso) questionário de avaliação da dor e rastreio da dor neuropática.
 Entidades a quem podem ser comunicados: Não há

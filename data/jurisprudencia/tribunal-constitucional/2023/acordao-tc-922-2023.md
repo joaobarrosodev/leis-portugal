@@ -129,7 +129,7 @@ Razão pela qual, nos termos do disposto do n.º 2 do artigo 72.º da LTC, sempr
 
 3. Inconformado com tal decisão, o recorrente reclamou para a Conferência, nos seguintes termos:
 
-«A., solteiro, maior, de nacionalidade brasileira, comercial, nascido em 20/06/1982, no Pernambuco, residente na Rua …, .., .., …, …-Lisboa, NIF ….., melhor identificado no processo supra referido, tendo sido notificado da decisão singular proferida no âmbito do recurso de apreciação de Inconstitucionalidade e ilegalidade nos termos do artº 280.º/3 da CRP,
+«A., solteiro, maior, de nacionalidade brasileira, comercial, nascido em 20/06/1982, no Pernambuco, residente na [morada], NIF ….., melhor identificado no processo supra referido, tendo sido notificado da decisão singular proferida no âmbito do recurso de apreciação de Inconstitucionalidade e ilegalidade nos termos do artº 280.º/3 da CRP,
 
 Vem, nos termos do artigo 77.º al. 1 da Lei Orgânica do Tribunal Constitucional Reclamar da mesma, requerendo que o mesmo seja apreciado em sede de conferência, recaindo sobre este decisão colegial».
 

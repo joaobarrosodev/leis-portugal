@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9045-1923-317894
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9045-1923-317894
+  content_url: https://files.diariodarepublica.pt/1s/1923/08/17100/08670867.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:18:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b97092cd456e0d20bf2104a54b1bd98f1c18c1027a89d8a2ca60e81fd4e726fc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:18:41Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9045
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/17100/08670867.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/17100/08670867.pdf)
+
+Determinando o artigo 37.º do decreto n.º 7:096, de 6 de Novembro de 1920, que o oficial médico que desempenhar o serviço clínico do Depósito Militar Colonial deverá ser de patente ou antiguidade inferior à do comandante do Depósito, disposição muitas vezes inexequível por fregiuentemente não haver na metrópole médicos das colónias abrangidos por aquela determinação, pois estes oficiais são promovidos por dinturnidade até o pôsto de coronel;
+
+Considerando que os serviços clínicos pelo seu lado técnico são completamente independentes das funções do comando, não devendo, portanto, reputar-se desatenção pela hierarquia militar a colocação numa unidade comandante quando as conveniências de serviço assim o exijam;
+
+Atendendo ainda a que o quadro de saúde das colónias é presentemento civil e que o pessoal militar ingressou nele em harmonia com o decreto n.º 5:727, de 10 de Maio de 1919, continuando como os funcionários civis a prestar serviços castrenses :
+
+Hei por bem, sob proposta do Ministro das Colónias e ouvido o Conselho de Ministros, nos termos das leis n.º 971, de 17 de Maio de 1920, e n.º 1:022, de 20 de Agosto. do mesmo ano, e usando da faculdade que me confore o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919, decretar o seguinte:
+
+Artigo 1.º À primeira parte do artigo 37.º do decreto n.º 7:096, de 6 de Novembro de 1920, é substituida pelo seguinte:
+
+O serviço clínico será desempenhado por um oficial médico dos quadros de saúde das colónias, sendo a graduação militar dêsse médico independente da antiguidade e pôsto do comandante do Dépósito e tendo como auxiliar um enfermeiro do Hospital Colonial de Lisboa.
+
+Art. 2.º Fica revogada a legistação em contrário.
+
+O Presidente do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 10 de Agosto de 1923. — AntTónIO JOSÉ DE ALMEIDA — António Maria da Silva — Antonio Abranches Ferrão — Vitorino Máximo de Carvalho Guimarães — Domingos Leite Pereira — João Teixeira de Queiroz Vuz Guedes — Alfredo Rodri- gues Gaspar — João José da Conceição Camoezas — Alderto da Cunha Rocha Saraiva — Abel Fontoura da osta.
+
+COSDEDS OS CESDODSDCD SDS SD SSIS

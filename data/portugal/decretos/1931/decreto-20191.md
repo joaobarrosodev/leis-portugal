@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/20191-1931-529272
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/20191-1931-529272
+  content_url: https://files.diariodarepublica.pt/1s/1931/08/18400/18471847.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:13:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 30595f764b51dad19e2b360da68247e507f1bc8a63f87170980bacd92cad3fec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:13:00Z'
+  checked_at: '2026-12-23T14:48:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 20191
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/08/18400/18471847.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/08/18400/18471847.pdf)
+
+As mesmas razões que aconselharam a publicação do decreto n.º 19:877, de 12 de Junho de 1981, permitindo a suspensão de execução dos empréstimos da Campanha do Trigo já enviados para os tribunais das execuções fiscais, são de atender também para os empréstimos semelhantes com penhor de azeite e de vinhos generosos do Douro, e por isso lhes devem sor consentidas vantagens idênticas,
+
+Nestes termos, usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1996, por fórça do disposto no artigo 1.º do decreto n.º 15: 381, de 9 de Abril de 1928, sob proposta dos Ministros do todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte :
+
+Artigo 1.º A Caixa Nacional de Crédito poderá renovar uma ou niais vezes os empréstimos concedidos nos termos dos decretos n.º* 17:292, de 2 de Setembro de ' 1929, 17:594, de 11 de Novembro de 1929, e 18:908, de 7 de Outubro de 1930.
+
+Art. 2.º São aplicáveis aos empréstimos concedidos ao abrigo dos decretos referidos no artigo anterior as 4 disposições do decreto n.º 17:951, de 11 de Fevereiro de 1930, permitindo a suspensão das execuções.
+
+Art. 3.º Nos empréstimos concedidos, nos termos do decreto n.º 17:594, de 11 de-Novembro de 1929, a suspensão será anulada sempre que a Caixa Nacional de Orédito verifique, por intermédio de perito para êsse fim nomeado, que o penhor que serve de garantia ao empréstimo está diminuído de quantidade e de valor sem conhecimento da mesma Caixa.
+
+§ único. À verificação.do penhor será ordenada sempre que a Caixa Nacional de Crédito assim o entenda, constituindo débito do mutuário as despesas que com ela houverem de ser feitas.
+
+Art. 4.º Nas execuções suspensas, nos termos dôste decreto, a , percentagem a que se refere o artigo 3.º do decreto n.º 4:488, de 6 de Junho de 1918, é reduzida a 2,5 por cento.
+
+S único. À redução de percentagem a que se refere êste artigo não será aplicável no caso de anulação da suspensão a que alude o artigo anterior, devendo, por isso, quando o processo seguir. de novo seus termos, ser exigida a diferença, sem mais encargos.
+
+Art. 5.º Íisto decreto entra imediatamente em vigor e revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com tôrça de lei pertencer o cumpram e façam cumprir 'e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da “República, em 10 de Agosto de 1931. — AnTÓxIO Oscar DE Fragoso Carmona — Domingos Augusto Alves da Costa Oliveira António Lopes Moteus-— José de Almeida Eusébio — António de Oliveira Salazar — Luiz António de Magalhãis Correia — Fernando Augusto Branco— João Antunes Guimardis — Armindo Rodrigues Monteiro — Gustavo Cordeiro feamos — Henrique Linhares de Lima. ,

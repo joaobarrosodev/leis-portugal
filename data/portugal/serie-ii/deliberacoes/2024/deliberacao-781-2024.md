@@ -133,7 +133,7 @@ Nota curricular
 
 Nome: Francisco Resende de Almeida e Vasconcelos Póvoas;
 
-Data de Nascimento: 9 de maio de 1969.
+Data de Nascimento: [data].
 
 2 - Habilitações literárias:
 

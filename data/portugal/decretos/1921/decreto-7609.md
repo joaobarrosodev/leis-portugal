@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7609-1921-509669
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7609-1921-509669
+  content_url: https://files.diariodarepublica.pt/1s/1921/07/15000/09870987.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:51:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2b6a27c22c6782b82b4d015d0db6cd578c45e698cc90e11b8e703fca7866c4aa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:51:05Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7609
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/15000/09870987.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/07/15000/09870987.pdf)
+
+, Atendendo ao que representou o governador geral da India sôbre a necessidade de efectuar u operação de erédito a que se refere a secção 1 da base 67.º do decreto n.º 7:008, de 9 de Ontnbro de 1920, para realizar o equilíbrio orçamental: hei por bem, sob proposta do Ministro das Colónias e nos termos da secção e base citadas, decretar 9 seguinte:
+
+Artigo 1.º E autorizado o governador geral do Estado da Índia a contrair um empréstimo interno na importância de. 1108.0008, destinado a cobrir o deficit do orçamento daquele Estado relativo ao ano económico de 1920-1921, sendo a taxa de juros de 5 por cento para 38.000$ e de 6 por cento para 70.000$.
+
+Art. 2.º Êsto empréstimo será realizado em rupias, patacas ou em ouro.
+
+Art. 3.º No orçamento da colónia, a partir do ano económico de 1921--1922, serão inscritas as verbas destinadas ao pagamento dos juros dêste empréstimo e às anuidades para a sua amortização. co
+
+Art, 4.º Fica revogada a legislação em contrário.
+
+Para ser publicado no «Boletim Oficial» do Estado da Índia.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 25 de Julho de 1921. — António José DE ALMEIDA — Celestino Germano Pais de Almeida.

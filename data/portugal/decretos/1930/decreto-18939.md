@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18939-1930-657982
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18939-1930-657982
+  content_url: https://files.diariodarepublica.pt/1s/1930/10/24400/21402140.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:01:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dfc5524c55325c61e062ce29bcf7cc0074b951b21b17615fee9ee1c90b025497
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:01:36Z'
+  checked_at: '2026-12-23T14:48:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18939
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/10/24400/21402140.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/10/24400/21402140.pdf)
+
+Considerando que não existe no orçamento do Ministério das Finanças decretado para 9 corrente ano económico verba alguma destinada a remunerações ao pessoal menor que “tora das horas do expediente ordinário prestar serviço no Gabinete da Presidência do Govêrno, bem como ao chaufreur da mesma Presidência;
+
+Considerando portanto que se torna necessário proceder à sua inscrição;
+
+Considerando que, sem prejuízo do serviço, 'se “poderá anular em verba do mesmo orçamento quantia igual ao respectivo encargo;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de,Novembro de 1926, por fôrga do disposto no artigo 1.º do decreto nº 15: 881, de 9 de Abril de 1928, “sob proposta dos: Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É inscrita no orçamento do Ministério das Finanças decretado para o ano econômico de 1930-1931, no capítulo 3.º «Presidência do Govêrno», artigo 30.º «Remunerações acidentais», n.º 2), em nova rubrica, assim redigida : «Remunerações ao pessoal menor que fora das horas do expediente ordinário prestar serviço no Gabinete da Presidência do Govêrno, e ao chaufteur», a verba de 10.000$.
+
+8 único. Im conta desta verba serão satisfeitas ao reforido pessoal as remunerações de que se trata, que lho sejam devidas desde 1 de Julho de 1930.
+
+Art. 2.º É anulada na verba de 56.562$, do mesmo capitulo, artigo 29.º, n.º 1), de idêntico orçamento, a “aludida quantia de 10. 0008.
+
+Art. 3.º Éste decreto entra imediatamente em vigor 6 | revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a “quem o conhecimento e execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do. Govêrno da “República, em 18-de Outubro de 1930. — Antóxio Ôscar DE Fragoso CaRrMONA — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — Luis Maria Lopes da Fonseca — Antônio de Oliveira Salazar — João Namorado de Aguiar — Luis António de Magalhães Correia — Fernandô Augusto Branco — João Antunes Guimaries — Eduardo Augusto Marques — Gustavo Cordeiro Ramos — Henrique Linhares de Lima,
+
+CESTOS eco seace covas

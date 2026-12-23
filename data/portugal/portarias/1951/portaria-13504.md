@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13504-1951-331189
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13504-1951-331189
+  content_url: https://files.diariodarepublica.pt/1s/1951/04/07100/02430243.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:01:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5323c73f4e9c9759bfdbb6e5bc0ae4c832045517bdc5e22545f46ceb4877b16d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:01:34Z'
+  checked_at: '2026-12-23T14:49:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13504
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/04/07100/02430243.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/04/07100/02430243.pdf)
+
+Tendo a Superintendência dos Serviços da Armada exposto e justificado a conveniência de alterar a condição 4.º da alinea a) do artigo 88.º do Estatuto dos Oficiais da Armada, na redacção que lhe foi dada pela Portaria n.º 11:350, de 20 de Maio de 1946, que, ao abrigo da faculdade conferida pelo artigo 185.º do mesmo Estatuto, reuniu num: só diploma toda a matéria relativa a condições especiais de promoção: manda o Governo da República Portuguesa, pelo Ministro da Marinha, ao abrigo na faculdade acima referida, dar à condição 4.º da alinea a) do artigo 88.º do Estatuto a seguinte redacção :
+
+4.º Ter servido durante um ano, pelo menos, nos estabelecimentos fabris dependentes do Ministório da Marinha ou na Inspecção de Construção Naval.
+
+Ministério da Marinha, 11 de Abril de 1951.— O

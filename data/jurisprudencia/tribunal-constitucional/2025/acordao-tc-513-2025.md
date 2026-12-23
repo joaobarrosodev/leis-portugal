@@ -271,7 +271,7 @@ Se o sentido dado a estas normas pelo Tribunal “a quo” é inconstitucional u
 
 Entende o MP, por tudo o que fica exposto, que o recurso não deve ser admitido, por falta de pressupostos ou, se isso não for decidido, que deve ser-lhe negado provimento, por inexistir qualquer violação de preceitos constitucionais.»
 
-5. A recorrida Joana da Rocha Abreu respondeu também à alegação, muito embora sem formular conclusões, pugnando pela inexistência do vício de inconstitucionalidade suscitado.
+5. A recorrida [nome] respondeu também à alegação, muito embora sem formular conclusões, pugnando pela inexistência do vício de inconstitucionalidade suscitado.
 
 Cumpre apreciar e decidir.
 

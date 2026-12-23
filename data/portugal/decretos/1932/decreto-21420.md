@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21420-1932-560588
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21420-1932-560588
+  content_url: https://files.diariodarepublica.pt/1s/1932/06/15000/13141314.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:58:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5fd6c817ac17f79bc283a64c5ec892aa3b290ee77dcbbe15b72a6d11a23a35e5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:58:04Z'
+  checked_at: '2026-12-23T14:48:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21420
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/06/15000/13141314.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/06/15000/13141314.pdf)
+
+Sendo”da maior inconvoniôncia para O serviço meteorológico dos Açôres o afastamento do seu director, dosde que, pela sua qualidade militar, tenha ds prestar serviço por largo tempo em exercício de funções dependentes do Ministério da Guerra;
+
+Havendo por isso conveniência em considerar 0 lugar de natureza civil o de lho fixar os respectivos vencimentos ; |
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lai, o seguinte: Artigo 1.º O lugar de director do serviço meteorológico dos Açóres é de natureza civil sendo-lhe aplicáveis as disposições do decreto n.º 15:019, de 28 de Janeiro de 1928, nos termos em que são aplicadas pelo artigo 33.º do referido diploma aos astrónomos de 1.º classe do Observatório Astronômico de Lisboa.
+
+Art. 2.º O actual director do serviço meteorológico dos Açõres é mantido na sua situação, com os direitos constantes do presente diploma, se não optar pelo seu regresso ao Ministério da Guerra.
+
+S único. O lugar de director do serviço meteorológico dos Açõôres será considerado vago so o funcionário que actualmente o desempenha regressar ao Ministério da Guerra para efeito de tirocínio.
+
+- Art. 2.º Fica assegurada a contagem para a aposentação de todo o tempo de serviço militar prestado pelo actual director do serviço meteorológico dos Açôres anteriormente à sua primeira nomeação para o referido serviço.
+
+Art. 4º fiste decreto entra em vigor no dia 1 de Julho de 1932 e revoga a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com tôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 25 de Junho de 1932. — António Óscar DE Fragoso CarMoNA — Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa- — José de Almeida Eusébio — António de Oliveira Salazar — António Lopes Mateus — Luiz Antônio de Magalhais Correia — João Antunes Guimardis — Gustavo Cordeiro Ramos — Henrique Linhares de Lima.

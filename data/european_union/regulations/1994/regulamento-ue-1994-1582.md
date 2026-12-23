@@ -1,0 +1,384 @@
+---
+schema_version: '1.0'
+id: eu:celex:31994R1582:por
+title: Regulamento (CE) nº 1582/94 da Comissão, de 30 de Junho de 1994
+short_title: null
+summary: Regulamento (CE) nº 1582/94 da Comissão, de 30 de Junho de 1994, que fixa os preços de eclusa e os direitos niveladores
+  no sector da carne de aves de capoeira
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1994/1582
+official_date: null
+publication_date: '1994-07-01'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 166 de 1.7.1994
+  number: '166'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/efa1b28c-0e0f-45eb-9409-743fe9d838fb.0009.01/DOC_1
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: not_in_force
+notes:
+- O CELLAR não indica a vigência. O ato está marcado na fonte como de duração limitada (EPH), e por isso é dado como já não
+  estando em vigor.
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31994R1582
+  eli: http://data.europa.eu/eli/reg/1994/1582/oj
+  oj: oj:JOL_1994_166_R_0117_110
+  dre: null
+  dre_path: null
+  internal: eu:celex:31994R1582:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31994R1582
+  metadata_url: http://publications.europa.eu/resource/cellar/efa1b28c-0e0f-45eb-9409-743fe9d838fb.0009
+  content_url: http://publications.europa.eu/resource/cellar/efa1b28c-0e0f-45eb-9409-743fe9d838fb.0009.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:05Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-11T09:48:54.189+02:00'
+integrity:
+  source_sha256: 851717bd492c1d7db72fb4c57599fedf41dfb6d161cb1b1e76eb7ef9a261b352
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:05Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships: []
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:05Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CE) nº 1582/94 da Comissão, de 30 de Junho de 1994
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/efa1b28c-0e0f-45eb-9409-743fe9d838fb.0009.01/DOC_1).
+
+REGULAMENTO (CE) N.º 1582/94 DA COMISSÃO de 30 de Junho de 1994 que fixa os preços de eclusa e os direitos niveladores no sector da carne de aves de capoeira
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta o Regulamento (CEE) n.º 2777/75 do Conselho, de 29 de Outubro de 1975, que estabelece a organização comum de mercado no sector da carne de aves de capoeira ('), com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 1 574/93 (2), e, nomeadamente, o n.º 1 dos seus artigos 3? e 7?,
+
+Considerando que, aquando da importação na Comunidade dos produtos referidos no n.º 1 do artigo 1 ? do Regulamento (CEE) n.º 2777/75, deve ser cobrado um direito nivelador que é fixado antecipadamente para cada trimestre ;
+
+Considerando que, para os productos referidos no n.º 1 do artigo 1 ? do Regulamento (CEE) n.º 2777/75, os preços de eclusa devem ser fixados antecipadamente para cada trimestre ;
+
+Considerando que, tendo os preços de eclusa e os direitos niveladores sido fixados pela última vez pelo Regulamento (CE) n.º 711 /94 da Comissão (3), para o período compreendido entre 1 de Abril e 30 de Junho de 1994, é necessário proceder a uma nova fixação para o período compreendido entre 1 de Julho e 30 de Setembro de 1994 ;
+
+Considerando que o direito nivelador aplicável às aves de capoeira abatidas é composto por dois elementos ;
+
+Considerando que o primeiro elemento deve ser igual à diferença entre os preços, na Comunidade e no mercado mundial, da quantidade de cereais forrageiros determinada no anexo I do Regulamento (CEE) n.º 2778/75 do Conselho, de 29 de Outubro de 1975, que determina as regras para o cálculo do direito nivelador e do preço de eclusa aplicáveis no sector da carne de aves de capoeira (4), com a última redacção que lhe foi dada pelo Regulamento
+
+(CEE) n.º 3714/92 0 ;
+
+Considerando que o preço da quantidade de cereais forrageiros na Comunidade deve ser estabelecido em conformidade com o disposto no artigo 2? do Regulamento
+
+(CEE) n.º 2778/75 ; que o preço da mesma quantidade no mercado mundial deve ser estabelecido em conformidade com o disposto no artigo 3? do mesmo regulamento ;
+
+Considerando que, em aplicação do n.º 1 , alínea a), do artigo 4? do Regulamento (CEE) n.º 2777/75, e para efeitos de cálculo dos direitos niveladores de importação no sector das aves de capoeira, os preços dos cereais forra ­ (') JO n.º L 282 de 1 . 11 . 1975, p. 77.
+
+(2) JO n.º L 152 de 24. 6. 1993, p. 1 .
+
+(3) JO n.º L 85 de 30. 3. 1994, p. 36.
+
+0 JO n.º L 282 de 1 . 11 . 1975, p. 84.
+
+O JO n.º L 378 de 23. 12. 1992, p. 23.
+
+geiros na Comunidade são estabelecidos uma vez por ano e em relação a um período de 12 meses que começa em 1 de Julho, em função dos preços-limiar e das suas majorações mensais ; que, apesar de todos os esforços desenvolvidos pela Comissão, o Conselho não fixou ainda as majorações mensais para os cereias forrageiros ; que, para assegurar a continuidade do funcionamento do mecanismo dos direitos niveladores em causa, é conveniente tomar como base os montantes das majorações mensais susceptíveis de serem adoptadas pelo Conselho em relação à campanha de 1994/ 1995 ; que, no entanto, esta fixação não prejudica as medidas a adoptar, se for caso disso, na sequência das decisões que o Conselho pode posteriormente adoptar em matéria de majorações mensais para os cereais forrageiros na campanha de 1994/ 1995 ;
+
+Considerando que o mesmo artigo 3? prevê que o preço de cada cereal no mercado mundial seja igual à média aritmética dos preços CIF estabelecidos para este cereal, relativamente ao período de cinco meses que precede em um mês o trimestre para o qual é calculado o referido elemento ; que este período é o compreendido entre 1 de Janeiro e 31 de Maio de 1994 ;
+
+Considerando que o segundo elemento deve ser igual a 7 % da média dos preços de eclusa válidos para os quatro trimestres que precedem o dia 1 de Abril de cada ano ;
+
+Considerando que o direito nivelador aplicável aos pintos deve ser calculado segundo o mesmo método que o utilizado para o cálculo do direito nivelador aplicável às aves de capoeira abatidas ; que, no entanto, a quantidade de cereais forrageiros considerada deve ser a determinada no
+
+anexo I do Regulamento (CEE) n.º 2778/75 ; que o segundo elemento deve ser igual a 7 % da média dos preços de eclusa aplicáveis aos pintos ;
+
+Considerando que o direito nivelador aplicável aos produtos referidos no n.º 2, alínea d), do artigo 1 ? do Regulamento (CEE) n.º 2777/75 deve ser derivado do direito nivelador das aves de capoeira abatidas em função dos coeficientes fixados no anexo do Regulamento (CEE) n.º 3011 /79 da Comissão, de 20 de Dezembro de 1979, que estabelece a fixação dos coeficientes para o cálculo dos direitos niveladores para os produtos derivados no sector da carne de aves de capoeira e que revoga o Regulamento n.º 199/67/CEE (6), com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 3714/92 ;
+
+Considerando que para os produtos dos códigos NC 0207 31 , 0207 39 90, 0207 50, 0210 90 71 , 0210 90 79, 1501 00 90, 1602 31 , 1602 39 19, 1602 39 30 e 1602 39 90, relativamente aos quais foi consolidada a taxa de direitos, no âmbito do Acordo Geral sobre Pautas Aduaneiras e Comércio (GATT), os direitos niveladores devem ser limitados ao montante que resulta desta consolidação ;
+
+(6) JO n.º L 337 de 29. 12. 1979, p. 65.
+
+Considerando que o preço de eclusa para as aves de capoeira abatidas é composto por dois montantes ;
+
+Considerando que o primeiro montante deve ser igual ao preço no mercado mundial da quantidade de cereais forrageiros determinada no anexo II do Regulamento (CEE) n.º 2778/75 ;
+
+Considerando que o preço desta quantidade de cereais deve ser estabelecido em conformidade com as disposições dos n?s 2 e 3 do artigo 4? do Regulamento (CEE) n.º 2778/75 ;
+
+Considerando que o mesmo artigo 4? prevê que o preço de cada cereal no mercado mundial seja igual à média aritmética dos preços CIF estabelecidos para este cereal, relativamente ao período de cinco meses que preceda em um mês o trimestre para o qual é calculado o referido elemento ; que este período é o compreendido entre 1 de Janeiro e 31 de Maio de 1994 ;
+
+Considerando que o segundo montante, que exprime os restantes custos de alimentação, bem como as despesas gerais de produção e de comercialização, é fixado no
+
+anexo II do Regulamento (CEE) n.º 2778/75 ;
+
+Considerando que o preço de eclusa para os pintos deve ser calculado segundo o mesmo método que o utilizado para o cálculo do preço de eclusa para aves de capoeira abatidas ; que, no entanto, o preço da quantidade de cereais forrageiros deve ser de quantidade determinada no
+
+anexo II do Regulamento (CEE) n.º 2778/75 ; que o montante forfetário deve ser o que é fixado no mesmo
+
+anexo ;
+
+Considerando que os preços de eclusa dos produtos referidos no n.º 2, alínea d), do artigo 1 ? do Regulamento
+
+(CEE) n.º 2777/75 devem ser derivados do preço de eclusa das aves de capoeira abatidas em função dos coeficientes fixados para estes produtos nos termos do n.º 3 do artigo 5? do deste regulamento ;
+
+Considerando que, pelo Regulamento (CEE) n.º 3833/90 do Conselho, de 20 de Dezembro de 1990, que aplica preferências generalizadas, para o ano de 1991 , a certos produtos agrícolas originários de países em vias de desenvolvimento ('), com a última redacção que lhe foi dada
+
+pelo Regulamento (CE) n.º 3668/93 (2), foram parcial ou totalmente suspensos os direitos de Pauta Aduaneira Comum, entre outros, para determinados produtos do sector da carne de aves de capoeira ;
+
+Considerando que, em conformidade com o n.º 1 do artigo 101 ? da Decisão 91 /482/CEE do Conselho, de 25 de Julho de 1991 , relativa à associação dos países e territórios ultramarinos à Comunidade Económica Europeia (3), não são aplicados direitos niveladores aos produtos originários dos países e territórios ultramarinos ;
+
+Considerando que o Regulamento (CE) n.º 3491 /93 (4) e
+
+(CE) n.º 3492/93 do Conselho O, relativos a certas modalidades de aplicação do Acordo europeu que estabelece uma associação entre as Comunidades Europeias e os seus (') JO n.º L 370 de 31 . 12. 1990, p. 86.
+
+(2) JO n.º L 338 de 31 . 12. 1993, p. 22.
+
+(3) JO n.º L 263 de 19. 9. 1991 , p. 1 .
+
+(4) JO n.º L 319 de 21 . 12. 1993, p. 1 .
+
+(j JO n.º L 319 de 21 . 12. 1993, p. 4.
+
+Estados-membros, por um lado, e a Republica da Hungria e a República da Polónia, por outro, e o Regulamento
+
+(CEE) n.º 520/92 do Conselho, de 27 de Fevereiro de 1992, relativo a certas modalidades de aplicação do acordo provisório relativo ao comércio e a medidas de acompanhamento entre a Comunidade Económica Europeia e a Comunidade Europeia do Carvão e do Aço, por um lado, e a República Federativa Checa e Eslovaca, por outro (% alterado pelo Regulamento (CEE) n.º 2235/93 0, e, nomeadamente, o seu artigo 1 ?, instauraram um regime de redução de direitos niveladores de importação para certos produtos ; que o Regulamento (CEE) n.º 2699/93 da Comissão (8), alterado pelo Regulamento (CE) n.º 3549/93 (9), estabeleceu as regras de execução a importação no sector da carne de aves da capoeira do regime previsto nesses acordos ;
+
+Considerando que o Regulamento (CE) n.º 774/94 do Conselho, de 29 de Março de 1994 (10), instaurou contingentes tarifários respeitantes a alguns produtos agrícolas e fixou os direitos niveladores aplicáveis a importação destes produtos ; que o Regulamento (CE) n.º 1431 /94 (u) estabeleceu as modalidades de aplicação do regime de importação previsto no Regulamento (CE) n.º 774/94 para a carne de aves de capoeira ;
+
+Considerando os Regulamento (CE) n.º 3641 /93 (u) e (CE) n.º 3642/93 (13) relativos a certas modalidades de aplicação do acordo provisório relativo ao comércio e a medidas de acompanhamento entre . a Comunidade Económica Europeia e a Comunidade Europeia do Carvão e do Aço, por um lado e a República da Bulgária e a Roménia, por outro ; que o Regulamento (CE) n.º 1 559/94 da Comissão (14) estabeleceu as regras de execução no sector da carne de aves de capoeira do regime previsto nesses acordos ;
+
+Considerando que, pelos Regulamentos (CEE) n.º 3834/90 do Conselho, de 20 de Dezembro de 1990, que reduz, para o ano de 1991 , direitos niveladores relativamente a certos produtos agrícolas originários de países en vias de desenvolvimento (15), com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 3668/93, e (CEE) n? 715/90 do Conselho, de 5 de Março de 1990, relativo ao regime aplicável aos produtos agrícolas e a certas mercadorias resultantes de transformação de produtos agrícolas originários dos Estados de África, das Caraíbas e do Pacífico (Estados ACP) ou dos países e territórios ultramarinos
+
+(PTU)(IÉ), com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 235/94 (17), foram instaurados regimes especiais aplicáveis à importação que incluem uma redução de 50 % dos direitos niveladores no âmbito dos montantes fixos ou dos contingentes anuais, entre outros, para determinados produtos do sector da carne de aves de capoeira ;
+
+(é) JO n.º L 56 de 29. 2. 1992, p. 9.
+
+O JO n.º L 200 de 10. 8 . 1993, p. 5.
+
+o JO n.º L 245 de 1 . 10. 1993, p. 88.
+
+O JO n.º L 324 de 24. 12. 1993, p. 8.
+
+(,0) JO n.º L 91 de 8. 4. 1994, p. 1 .
+
+(") JO n.º L 156 de 23. 6. 1994, p. 9.
+
+H J° L 333 de 31 . 12. 1993, p. 16.
+
+H JO n.º L 333 de 31 . 12. 1993, p. 17.
+
+(14) Ver página 62 do presente Jornal Oficial.
+
+(<j JO n.º L 370 de 31 . 12. 1990, p. 121 .
+
+H JO n.º L 84 de 30. 3. 1990, p. 85.
+
+(17) JO n.º L 30 de 3. 2. 1994, p. 12.
+
+Considerando que as medidas previstas no presente regulamento estão em conformidade com o parecer do Comité de gestão da carne de aves de capoeira e dos ovos,
+
+ADOPTOU O PRESENTE REGULAMENTO :
+
+###### Artigo 1.º
+
+1 . Os direitos niveladores previstos no artigo 3? do Regulamento (CEE) n.º 2777/75 e os preços de eclusa previstos no artigo 7? deste regulamento para os produtos referidos no n.º 1 do artigo 1 ? do mesmo regulamento são fixados em anexo.
+
+no âmbito do Acordo Geral sobre Pautas Aduaneiras e Comércio (GATT), os direitos niveladores são limitados ao montante que resulta dessa consolidação.
+
+###### Artigo 2.º
+
+Os direitos niveladores fixados no presente regulamento aplicar-se-ão sem prejuízo das medidas a tomar na sequência das decisões adoptadas, se for caso disso, posteriormente pelo Conselho, eventualmente com produção de efeitos a partir de 1 de Julho de 1994, no que diz respeito às majorações mensais aplicáveis aos cereais forrageiros.
+
+2. | Todavia, em relação aos produtos dos códigos NC | Artigo 3?
+
+0207 31 , 0207 39 90, 0207 50, 0210 90 71 , 0210 90 79, 1501 00 90, 1602 31 , 1602 39 19, 1602 39 30 e 1602 39 90, relativamente aos quais a taxa de direitos foi consolidada
+
+O presente regulamento entra em vigor em 1 de Julho de 1994.
+
+O presente regulamento e obrigatorio em todos os seus elementos e directamente aplicável em todos os Estados-membros.
+
+Feito em Bruxelas, em 30 de Junho de 1994.
+
+Pela Comissão René STEICHEN Membro da Comissão
+
+ANEXO do regulamento da Comissão, de 30 de Junho de 1994, que fixa os preços de eclusa e os direitos niveladores no sector da carne de aves de capoeira (') 0 Montante dos direitos Taxa do direito
+
+| Código NC | Preço de eclusa | niveladores | convencional |
+| --- | --- | --- | --- |
+| ECU/ 100 unidades | ECU/ 100 unidades | % |  |
+| 0105 11 11 | 22,53 | 4,60 | — |
+| 010511 19 | 22,53 | 4,60 | — |
+| 010511 91 | 22,53 | 4,60 | — |
+| 0105 11 99 | 22,53 | 4,60 | — |
+| 0105 19 10 | 99,63 | 15,80 | — |
+| 010519 90 | 22,53 | 4,60 | — |
+
+ECU/ 100 kg ECU/100 kg
+
+| 0105 91 00 | 78,47 | 18,03 (4) | — |
+| --- | --- | --- | --- |
+| 0105 99 10 | 88,59 | 27,59 | — |
+| 0105 99 20 | 114,35 | 28,29 0 | — |
+| 0105 99 30 | 103,58 | 21,710 | — |
+| 0105 99 50 | 120,11 | 29,55 | — |
+| 0207 10 11 | 98,58 | 22,65 (4) | — |
+| 0207 10 15 | 112,10 | 25,75 (4) | — |
+| 0207 10 19 | 122,14 | 28,06 00 | — |
+| 0207 10 31 | 147,97 | 31,02 (4) | — |
+| 0207 10 39 | 162,20 | 34,00 (4) | — |
+| 020710 51 | 104,21 | 32,47 0 0 | — |
+| 0207 10 55 | 126,55 | 39,42 (4) 0 | — |
+| 0207 10 59 | 140,61 | 43,81 000 | — |
+| 020710 71 | 163,35 | 40,41 00 | — |
+| 020710 79 | 154,40 | 42,49 000 | — |
+| 0207 10 90 | 171,58 | 42,22 | — |
+| 0207 21 10 | 112,10 | 25,75 00 | — |
+| 0207 2190 | 122,14 | 28,06 00 | — |
+| 0207 2210 | 147,97 | 31,02 0 | — |
+| 0207 22 90 | 162,20 | 34,00 0 | — |
+| 0207 23 11 | 126,55 | 39,42 0 0 | — |
+| 0207 23 19 | 140,61 | 43,81000 | — |
+| 0207 23 51 | 163,35 | 40,41 00 | — |
+| 0207 23 59 | 154,40 | 42,49 000 | — |
+| 0207 23 90 | 171,58 | 42,22 | — |
+| 0207 31 10 | 1 633,50 | 404,10 | 30 |
+| 0207 31 90 | 1 633,50 | 404,10 | 30 |
+| 0207 39 11 | 287,15 | 75,18 O | — |
+| 0207 39 13 | 134,35 | 30,87 0 | — |
+| 0207 39 15 | 92,64 | 23,52 0 | — |
+| 0207 39 1 7 | 64,13 | 16,28 0 | — |
+| 0207 39 21 | 184,97 | 42,49 0 | — |
+| 0207 39 23 | 173.76 | 39.91 f4> | — |
+| Montante dos direitos | Taxa do direito |  |  |
+| Código NC | Preço de eclusa | niveladores | convencional |
+| ECU/ 100 kg | ECU/ 100 kg | % |  |
+| 0207 39 25 | 285,04 | 72,36 | — |
+| 0207 39 27 | 64,13 | 16,28 0 | — |
+| 0207 39 31 | 310,74 | 65,14 (4) | — |
+| 0207 39 33 | 178,42 | 37,40 (4) | — |
+| 0207 39 35 | 92,64 | 23,52 (4) | — |
+| 0207 39 37 | 64,13 | 16,28 (4) | — |
+| 0207 39 41 | 236,75 | 49,63 (4) | — |
+| 0207 39 43 | 110,98 | 23,27 (4) | — |
+| 0207 39 45 | 199,76 | 41,88 (4) | — |
+| 0207 39 47 | 285,04 | 72,36 (4) | — |
+| 0207 39 51 | 64,13 | 16,28 (4) | — |
+| 0207 39 53 | 324,24 | 89,23 (2) (4) 0 | — |
+| 0207 39 55 | 287,15 | 75,18 000 | — |
+| 0207 39 57 | 154,67 | 48,19 | — |
+| 0207 39 61 | 169,84 | 46,74 (2) (4) O | — |
+| 0207 39 63 | 188,74 | 46,44 | — |
+| 0207 39 65 | 92,64 | 23,52 (2) (<) O | — |
+| 0207 39 67 | 64,13 | 16,28 (2) (4) O | — |
+| 0207 39 71 | 231,60 | 63,74 000 | — |
+| 0207 39 73 | 184,97 | 42,49 0 0 0 | — |
+| 0207 39 75 | 223,88 | 61,61 0 00 | — |
+| 0207 39 77 | 173,76 | 39,91 0 0 0 | — |
+| 0207 39 81 | 196,67 | 57,34 0 0 0 | — |
+| 0207 39 83 | 285,04 | 72,36 | — |
+| 0207 39 85 | 64,13 | 16,28 0 0 | — |
+| 0207 39 90 | 163,90 | 41,61 | 10 |
+| 0207 41 10 | 287,15 | 75,18 0 0 | — |
+| 0207 41 11 | 134,35 | 30,87 0 | — |
+| 0207 41 21 | 92,64 | 23,52 O | — |
+| 0207 41 31 | 64,13 | 16,28 0 | — |
+| 0207 4141 | 184,97 | 42,49 0 0 | — |
+| 0207 41 51 | 173,76 | 39,91 00 | — |
+| 0207 41 71 | 285,04 | 72,36 (4) 0 0 | — |
+| 0207 41 90 | 64,13 | 16,28 0 0 | — |
+| 0207 42 10 | 310,74 | 65,14 0 0 | — |
+| 0207 42 11 | 178,42 | 37,40 0 0 | — |
+| 0207 42 21 | 92,64 | 23,52 0 | — |
+| 0207 42 31 | 64,13 | 16,28 0 | — |
+| 0207 42 41 | 236,75 | 49,63 0 | — |
+| 0207 42 51 | 110,98 | 23,27 0 | — |
+| 0207 42 59 | 199,76 | 41,88 0 | — |
+| 0207 42 71 | 285,04 | 72,36 0 0 | — |
+| 0207 42 90 | 64,13 | 16,28 | — |
+| 0207 43 11 | 324,24 | 89,23 0 0 0 | — |
+
+Montante dos direitos Taxa do direito
+
+| Código NC | Preço de eclusa | niveladores | convencional |
+| --- | --- | --- | --- |
+| I | ECU/ 100 kg | ECU/ 100 kg | % |
+| 0207 43 15 | 287,15 | 75,1 8 (2) (4) O | — |
+| 0207 43 21 | 154,67 | 48,19 | — |
+| 0207 43 23 | 169,84 | 46,74 (2) (4) O | — |
+| 0207 43 25 | 188,74 | 46,44 | — |
+| 0207 43 31 | 92,64 | 23,52 (2) (4) (*) | — |
+| 0207 43 41 | 64,13 | 16,28 (2)(4)0 | — |
+| 0207 43 51 | 231,60 | 63,74 (2) (4) 0 | — |
+| 0207 43 53 | 184,97 | 42,49 (2) (4) (*) | — |
+| 0207 43 61 | 223,88 | 61,61 (2)(4) (*) | — |
+| 0207 43 63 | 173,76 | 39,91 (2) (4) Q | — |
+| 0207 43 71 | 196,67 | 57,34 (2) (4) (*) | — |
+| 0207 43 81 | 285,04 | 72,36 | — |
+| 0207 43 90 | 64,13 | 16,28 (4) O | — |
+| 0207 50 10 | 1 633,50 | 404,10 | 3 (3) |
+| 0207 50 90 | 163,90 | 41,61 | 10 |
+| 0209 00 90 | 142,52 | 36,18 | — |
+| 0210 90 71 | 1 633,50 | 404,10 | 3 |
+| 0210 90 79 | 163,90 | 41,61 | 10 |
+| 1501 00 90 | 171,02 | 43,42 | 18 |
+| 1602 31 11 | 295,94 | 62,04 | 17 |
+| 1602 31 19 | 313,54 | 79,60 | 17 |
+| 1602 31 30 | 171,02 | 43,42 | 17 |
+| 1602 31 90 | 99,76 | 25,33 | 17 |
+| 1602 39 11 | 282,32 | 74,94 | — |
+| 1602 39 19 | 313,54 | 79,60 | 17 |
+| 1602 39 30 | 171,02 | 43,42 | 17 |
+| 1602 39 90 | 99,76 | 25,33 | 17 |
+
+(') Para os produtos dos códigos NC 0207, 1602 31 e 1602 39, originários dos países ACP e referidos no artigo 6? do Regulamento (CEE) n.º 715/90, o direito nivelador é reduzido em 50 % dentro dos limites dos contingentes referidos no regulamento supracitado.
+
+(2) Para estes produtos originários de países em vias de desenvolvimento e referidos no anexo do Regulamento (CEE) n.º 3834/90, o direito nivelador é reduzido em 50 % dentro dos limites dos montantes fixos referidos no anexo supracitado.
+
+(3) Para estes produtos importados no âmbito dos acordos provisórios concluídos com a Hungria, a Polónia, a República Checa, a República Eslovaca, a Roménia e a Bulgária ou originários de países em vias de desenvolvimento e referidos no Regulamento (CEE) n.º 3833/90, são suspensos os direitos da Pauta Aduaneira Comum, não sendo cobrado qualquer direito nivelador.
+
+(4) Os produtos deste código importados da Polónia, da Hungria, da República Checa e da República Eslovaca no âmbito dos acordos provisórios concluídos entre este países e a Comunidade, e para os quais seja apresentado um certificado EUR1 emitido nas condições previstas no Regulamento (CEE) n.º 2699/93, estão sujeitos aos direitos niveladores indicados no anexo do mesmo regulamento.
+
+(*) Os produtos deste código importados da Roménia e da Bulgária, no âmbito dos acordos provisórios concluídos entre este países e a Comunidade, e para os quais seja apresentado um certificado EUR 1 emitido nas condições previstas no Regulamento (CE) n.º 1559/94, estão sujeitos aos direitos niveladores indicados no anexo do mesmo regulamento.
+
+(®) Em conformidade com o n.º 1 do artigo 101 ? da Decisão 91 /482/CEE, não são aplicados direitos niveladores aos produtos originários dos PTU.
+
+Q Os direitos niveladores para os produtos deste código, importados no âmbito do Regulamento (CE) n.º 1559/94, são limitados nas condições previstas neste regulamento.

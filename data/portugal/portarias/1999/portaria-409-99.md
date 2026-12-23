@@ -125,7 +125,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de São Luís, município de Odemira, com uma área de 534,1750 ha.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a José Francisco Falcão Beja da Costa, entidade equiparada a pessoa colectiva com o n.º 805764127 e com sede na Avenida de Madrid, 34, 4.º, direito, Lisboa, a zona de caça turística da Herdade do Reguengo (processo n.º 2152 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e com sede na [morada], a zona de caça turística da Herdade do Reguengo (processo n.º 2152 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu, por parte da Direcção-Geral do Turismo, parecer favorável, nos termos dos artigos 71.º e 74.º do [Decreto-Lei n.º 136/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-1996-405765), de 14 de Agosto, condicionado à apresentação do projecto de arquitectura relativo ao pavilhão de caça, no prazo de 2 meses a contar da data de publicação da presente portaria, à aprovação do projecto pela Direcção-Geral do Turismo e à concretização da obra, no prazo de 12 meses contados da data de aprovação do projecto.
 

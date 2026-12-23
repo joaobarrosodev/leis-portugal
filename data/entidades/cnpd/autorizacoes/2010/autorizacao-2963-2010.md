@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23871
 title: Autorização da CNPD n.º 2963/2010
 short_title: null
-summary: NELSON DA SILVA HENRIQUE — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: NELSON DA SILVA HENRIQUE'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 2881/08
-AUTORIZAÇÃO N° 2963 12010 1. Nelson da Silva Henriques veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Rua Antão Girão n°60 Setúbal)
+AUTORIZAÇÃO N° 2963 12010 1. [nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações. (Rua Antão Girão n°60 Setúbal)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 5 câmaras na área comercial e acesso aos vestiários.
 Através da deliberação n° 61/2004, de 19 de Abril('), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -103,7 +103,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 Não se autoriza a recolha de imagens nos acessos aos vestiários, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àquele local.
 Contudo, a CNPD ressalva a possibilidade de captação de imagens nos acessos aos vestiários fora do horário normal de funcionamento do estabelecimento comercial.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.º n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Nelson da Silva Henriques.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -(2) No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/decisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA

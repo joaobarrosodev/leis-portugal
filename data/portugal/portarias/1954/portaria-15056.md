@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15056-1954-678617
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15056-1954-678617
+  content_url: https://files.diariodarepublica.pt/1s/1954/09/21700/11181118.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:26:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 75de669ebe6dca80599ffa4435ef659999f2731e37f01cdedc449c5a62191f19
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:26:45Z'
+  checked_at: '2026-12-23T14:49:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15056
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/09/21700/11181118.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/09/21700/11181118.pdf)
+
+O atraso verificado na maturação das uvas, retardando os trabalhos da vindima, e as circunstâncias em que tem " decorrido a campanha em curso aconselham que se prolongue o período de duração desta.
+
+Nestes termos:
+
+Atendendo aos instantes pedidos da lavoura e owvidos os organismos competentes: manda o Governo da República Portuguesa, ao abrigo do artigo 3.º do Decreto-Lei n.º 81 565, de 10 de Outubro de 1941, adiar para 1 de Dezembro próximo a data a partir da qual são autorizadas a compra e venda, por grosso e a retalho, e o trânsito de vinhos comuns de pasto, simples ou misturados, da colheita do corrente ano.
+
+Ministério da Economia, 29 de Setembro de 1954. — Peto Ministro da Economia, Dumingos Rosado Victoria Fires, Subsecretário de Estado da Agricultura.

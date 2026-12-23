@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29971-1939-186167
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29971-1939-186167
+  content_url: https://files.diariodarepublica.pt/1s/1939/10/24100/11011101.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:30:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 53bd444cfbc2b1889f12f4503deac21b839ad7d698e4952f7bf7224a2a31a308
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:30:45Z'
+  checked_at: '2026-12-23T14:48:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29971
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/10/24100/11011101.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/10/24100/11011101.pdf)
+
+O princípio do intercâmbio escolar definido no decreto n.º 28:114, de 26 de Outubro de 1937, pela simples troca de correspondência entre' os alunos das escolas oficiais ou particulares das colónias portuguesas, ou dos núcleos de população portuguesa fixados em qualquer parte do mundo, com os das escolas e classes análogas da metrópole encontrou não só o acolhimento entusiasta da imprensa estrangeira, como medida de elevado alcance no estreitamento de relações entre as crianças da metrópole e as das respectivas colónias, digna de ser perfilhada, mas também o das entidades às quais incumbe a a direcção superior dêsse intercâmbio. Pora
+
+Procura-se agora que tal intercâmbio se não confire no âmbito de uma afectuosa troca de cartas ou de trabalhos escolares manuscritos, mas se eleve até ao conhecimento de rudimentares manufacturas oxecutadas pelos alunos das escolas dessas colónias e com cujo contacto as crianças da metrópole se orientem sôbre as bases em que se alicerça a educação profissional dos seus camaradas portugueses que vivem em longínquas paragens.
+
+Compete ao Govêrno estimular o interêsse que merece a iniciativa do Ministério das Colónias.
+
+Considerando o disposto no artigo 2.º do decreto-lei n.º 24:920, de 10 de Janeiro de 1935;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: ,
+
+Artigo 1.º São isentos de direitos de importação e de quaisquer outras imposições, com excepção do imposto do sêlo, no continente da República, os objectos manufacturados, importados pelo director dos serviços do intercâmbio escolar da Sociedade de Geografia de Lisboa, com destino exclusivo às exposições de trabalhos escolares dos alunos das escolas coloniais portuguesas, , ou das escolas de quaisquer outros núcleos de população portuguesa fixados em território estrangeiro, e à distribuição como prémios escolares entre os alunos das escolas da metrópole.
+
+Art. 2.º Para o efeito da isenção a conceder nos termos do artigo 1.º deverá o director dos serviços do intercâmbio escolar enviar à Direcção Geral das Alfândegas listas em duplicado contendo a discriminação dos referidos trabalhos, seu respectivo pêso e valor.
+
+Publique-se e campra-se como nêle se contém.
+
+Paços do Govêrno da República, 14 de Outubro de 1939. — Axtônio Oscar DE Fragoso CARMONA — António de Oliveira Salazar.

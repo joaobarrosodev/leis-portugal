@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15200-1955-408341
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15200-1955-408341
+  content_url: https://files.diariodarepublica.pt/1s/1955/01/00700/00130013.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:06:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 14f234bb40f938ee96d4e7e65005dc25cc5786fa7d7355e3f3094cbb179d2db2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:06:29Z'
+  checked_at: '2026-12-23T14:49:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15200
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/01/00700/00130013.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/01/00700/00130013.pdf)
+
+Considerando o que foi exposto pela Direcção do Serviço de Abastecimentos sobre a conveniência de se alterar a sua lotação de pessoal civil;
+
+Atendendo a que a alteração não envolve aumento de despesa ; .
+
+Ouvido o Ministério das Finanças, que deu o seu acordo:
+
+Manda o Governo da República Portuguesa, pelo Ministro da Marinha, nos termos do artigo 27.º do Decreto-Lei n.º 36 081, de 31 de Dezembro de 1946, o seguinte:
+
+1.º É extinto um lugar de operário de 1.º classe do grupo Q (mestrança e operários) do mapa I anexo ao referido decreto-lei.
+
+2.º É aumentado um ajudante de ecónomo ao grupo O (pessoal de outras categorias) do mesmo mapa.
+
+3.º Os encargos resultantes da execução deste diploma serão suportados no ano económico corrente pelas disponibilidades existentes no capítulo 6.º, artigo 177.º, n.º 1), da actual tabela orçamental do Ministério da Marinha.
+
+Ministério da Marinha, 10 de Janeiro de 1955. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz.

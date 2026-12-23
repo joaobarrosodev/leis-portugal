@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2169-1920-633738
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2169-1920-633738
+  content_url: https://files.diariodarepublica.pt/1s/1920/02/03700/02870287.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:41:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c61ababb23334656ed3f49dd31ee1b2ccf12c69dd3da91faa4776cae7f099c4c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:41:09Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2169
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/02/03700/02870287.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/02/03700/02870287.pdf)
+
+Considerando que é necessário obviar à emigração clandestina e a que quaisquer agências, sem autorização logal, contratem operários portugueses para França, ' exercendo frequentemente uma exploração odiosa a que se torna necessário pôr termo ;
+
+Considerando que, não sendo admissível a proibição de emigração de operários para França, só resta regularizá-la convenientemente, de forma a garantir o mais possível os superiores interêsses do Estado e das classes trabalhadoras; À
+
+Considerando que mais de 1:500 operários de Lisboa têm solicitado autorização para serem contratados para trabalhar em França;
+
+Considerando que, alôm doutras, é função das Bôlsas Sociais de Trabalho promover a realização de contratos no mercado de trabalho;
+
+Considerando que essa função, emquanto não estão “instalados os referidos organismos, está sendo exercida pela Comissão de Colocação e Transferência de Operários do Ministério do Trabalho :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, que os contratos entro operários portugueses e os representantes das emprêsas estrangeiras, a que se referem o decreto n.º 5:624, de 10 de Maio último, e seu regulamento e a portaria de 6 de Novembro findo, sejam efectuados por escrito, emquanto não estiverem funcionando as Bôlsas Sociais de Trabalho, perante a Comissão de Colocação e Transferência de Operários ou perante o Comissariado Geral da Emigração e suas inspecções de Lisboa e Pôrto, desde que estas últimas entidades sejam a isso autorizadas pelo respectivo Ministro, devendo nos contratos a realizar ser respeitadas as seguintes condições: Salário e tratamento igual ao dos operários franceses, pagamento das despesas de transporte de ida e volta, garantia dos benefícios que as leis de seguro na doença e desastres de trabalho concedem aos operários, sem prejuízo das demais garantias que porventura sejam estabelecidas em qualquer convénio que venha a ser realizado a êste respeito entre Portugal e França.
+
+Paços do Govêrno da República, 20 de Fevereiro de 1920. — 0 Ministro do Trabalho, Amilcar da Silva Ramada Curto.

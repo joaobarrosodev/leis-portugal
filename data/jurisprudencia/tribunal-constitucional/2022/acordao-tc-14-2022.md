@@ -115,7 +115,7 @@ Não vemos como esta reclamação não possa ser atendida».
 
 Com isso, o reclamante vem pedir a revogação da Decisão Sumária reclamada e, em consequência, a admissão do seu requerimento de interposição de recurso.
 
-3. Nesta sequência, a recorrida-reclamada Anabela Ferraz Martins de Matos Ferreira, notificada, veio responder que «a presente reclamação carece de fundamento e apenas visa obter a prescrição», pelo que pugnou que deve ser indeferida.
+3. Nesta sequência, a recorrida-reclamada [nome], notificada, veio responder que «a presente reclamação carece de fundamento e apenas visa obter a prescrição», pelo que pugnou que deve ser indeferida.
 
 4. Por sua vez, o representante do Ministério Público, junto do Tribunal Constitucional, na sua resposta, pronunciou-se pela inobservância dos pressupostos referidos supra, em convergência com o entendimento sufragado pela decisão ora reclamada de que a questão formulada não foi adequadamente suscitada e carece de natureza normativa. Em consequência, sustentou o indeferimento da reclamação.
 

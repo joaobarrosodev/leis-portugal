@@ -100,7 +100,7 @@ Nota curricular
 
 Nome: José Joaquim Leitão Nunes Mascate
 
-Data de nascimento: 04/07/1965
+Data de nascimento: [data]
 
 Experiência profissional:
 

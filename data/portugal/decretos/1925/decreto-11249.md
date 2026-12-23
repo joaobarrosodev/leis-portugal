@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11249-1925-202622
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11249-1925-202622
+  content_url: https://files.diariodarepublica.pt/1s/1925/11/24900/14631464.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:49:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 82bc8b984d4fe783ed83539c429d43a1fcca976432ae1afe30bb6c2b261e762c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:49:14Z'
+  checked_at: '2026-12-23T14:47:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11249
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/24900/14631464.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/24900/14631464.pdf)
+
+Considerando que pelo docreto n.º 9:088, publicado no Diário do Gorêrno n.º 187, 1.º série, de 30 de Agosto de 1923, foi cedido, a título definitivo e mediante a indemnização de 1.000$, à Camara Municipal do concelho de Monforte, distrito de Portalegre, o edi» fício da antiga igreja da Madalena e quintal anexo, aituado na sede do mesmo concelho, para regularização dum largo, alinhamento de ruas e construção dum quartel para a guarda nacional republicana;
+
+Considerando que o referido decreto marcava à entidade cessionária o prazo de um ano para começar as obras aludidas;
+
+Considerando que a câmara cossionária não só não pagou a indemnização arbitrada e aceita, mas também não iniciou as obras no prazo marcado, tendo até deli- bro findo, emquanto durarem essas beneficiações : manda berado não as executar e manter o edifício-; .
+
+Sob proposta do Ministro da Justiça e dos Cultos e nos termos do artigo 6.º da lei n.º 420, do 11 de Ses. tembro de 1915:
+
+Hei por bem decretar que seja declarado nulo e sem efeito o decroto n.º 9:088, publicado no Diário do Govêrno n.º 187, 1.º sério, de 30 de Agosto de 1923, cedendo à Câmara Municipal do concelho de Monforte, distrito de Portalegre, o editício da antiga igreja da Madalena e quintal anexo, situadô na sedo do mesmo concelho, que serão entregues à Comissão Central de Execução da Lei da Separação, para os fins do artigo 112.º da lei de 20 de Abril de 1911.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govôrno da República, - 18 de Novembro de 1925. — Manvri TEIXEIRA Gomes — Augusto Casimiro Alves Monteiro.
+
+DESGOSISSSCHGSSS SOL GOSS SOS

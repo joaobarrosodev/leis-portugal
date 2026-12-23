@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39108-1953-526240
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/39108-1953-526240
+  content_url: https://files.diariodarepublica.pt/1s/1953/02/02800/04040406.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:17:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 61d51589bfbf486f0bf2901726f50f405804a4214c6f221ec9083cf6933cc011
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -91,18 +94,54 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:17:56Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 39108
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/02/02800/04040406.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/02/02800/04040406.pdf)
+
+A Intendência-Geral dos Abastecimentos foi criada, em plena guerra, quando mais agudamente se faziam sentir as repercussões da perturbação que afectava a economia mundial e se tornava difícil garantir o aprovisionamento do País e a repartição equitativa dos bens de consumo.
+
+Porque correspondia a uma necessidade de emergência, logo se lhe assinou carácter temporário e se limitou a sua existência à duração das circunstâncias derivadas do estado de guerra, como expressamente se declarava no relatório que antecedia o Decreto-Lei n.º 32 945, de 2 de Agosto de 1943.
+
+Embora se tenha atingido uma fase de relativa normalidade do abastecimento, não se julga ainda prudente, dada a incerteza da situação geral, prescindir de uma organização que conserve os elementos de trabalho acumulados e possa constituir o núcleo central da estrutura de serviços a montar na eventualidade de novas perturbações da vida económica.
+
+Permanece, por outro lado, a necessidade de garantir uma eficaz fiscalinação, a um tempo preventiva e repressiva, da esfera económica, designadamente no aspecto da defesa do consumidor contra todas as iniciativas que tendam a provocar a elevação artificial dos preços ou a afectar a mecânica normal da circulação dos produtos.
+
+O reconhecimento destas circunstâncias não dispensa, porém, que se reveja a articulação de serviços da Intendência e se reduza a sua pesada e dispendiosa organização, por forma a adaptá-la às necessidades actuais e us finalidades mais restritas que passam a competir-lhe.
+
+Promove-se, deste modo, uma redução de despesas superior a 15000 contos anuais, sem, no entanto, se ' prejudicar a eficiência do serviço nem deixar de se ter em conta as situações atendíveis dos funcionários, aos quais se procura assegurar o ingresso no mesmo ou noutros quadros, de harmonia com as suas habilitações. :
+
+Integra-se, finalmente, a Intendência na disciplina geral dos serviços públicos, tornando-se-lhe aplicáveis as regras normais de admissão, acesso e remuneração dos funcionários, constantes do Decreto-Lei n.º 26 115, de 23 de Novembro de 1935, e submetendo-se a sua vida administrativa à rigorosa observância dos preceitos da contabilidade pública.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.2 do artigo 109.º da Constituição, o' Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º À Intendência-Geral dos Abastecimentos, criada pelo Decreto-Lei n.º 32 945, de 2 de Agosto de 1943, passa a ter as atribuições e a organização constantes do presente diploma.
+
+Art. 2.º São atribuições da Intendência-Gleral dos Abastecimentos:
+
+1.º Efectuar, nos termos do Decreto-Lei n.º 85 809, de 16 de Agosto de 1946, a fiscalização das actividades económicas, para os fins desienados no n.º 1.º do artigo 6.º;
+
+2.º Assegurar a instrução preparatória dos processos relativos aos delitos de natureza antieconómica e promover o aperfeiçoamento das disposições reguladoras da prevenção e repressão dos mesmos delitos;
+
+3.º Propor e fazer observar as restrições de consumo que eventualmente foram impostas pelas circunstâncias, assegurando a conveniente disciplina dos preços e da circulação das mercadorias.
+
+Art. 3.º A execução das funções atribuídas à Intendência-Geral incumbe aos respectivos serviços centrais €, fora de Lisboa, às delegações regionais.
+
+§ único. O número, sede e área de competência das delegações regionais são os constantes do mapa anexo ae presente diploma.
+
+Art. 4.º Os serviços centrais da Intendência compreendem duas direcções de serviço:

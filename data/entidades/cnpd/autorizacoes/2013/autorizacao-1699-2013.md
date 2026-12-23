@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51976
 title: Autorização da CNPD n.º 1699/2013
 short_title: null
-summary: BRUNO TAVARES ALBERTO TERENO VALENTE — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: BRUNO TAVARES ALBERTO TERENO VALENTE'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.º 12956/2012 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON° 699 12013 1. Do Pedido
-Bruno Tavares Alberto Tereno Valente notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para rever os cuidados médicos prestados a indivíduos que realizem um extração de elétrodos do seu dispositivo intracardíaco (Registo ELECTRa - European Lead Extraction
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para rever os cuidados médicos prestados a indivíduos que realizem um extração de elétrodos do seu dispositivo intracardíaco (Registo ELECTRa - European Lead Extraction
 ConTRolled).
 Serão incluídos no estudo todos os indivíduos submetidos a uma extração de elétrodos do seu dispositivo intracardíaco, num dos centros participantes no estudo.
 Este estudo será realizado em vinte e quatro países europeus e pretende comparar os cuidados médicos prestados durante a estadia no hospital dos participantes, assim como nos doze meses seguintes à alta hospitalar.
@@ -116,7 +116,7 @@ DE PROTECÇÃO DE DADOS
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.° 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Bruno Tavares Alberto Tereno Valente
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para rever os cuidados médicos prestados a indivíduos que realizem um extração de elétrodos do seu dispositivo intracardíaco (Registo ELECTRa - European Lead Extraction ConTRolled).
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (mês e ano de nascimento, idade, sexo e raça), dados antropométricos (peso, altura, IMC), data de admissão hospitalar, história clínica, fatores de risco, doenças concomitantes, história de implante cardíaco, resultados de análises clínicas e de meios complementares de diagnóstico, tratamentos, seguimento clínico e eventos adversos.
 Entidades a quem podem ser comunicados: Não há.

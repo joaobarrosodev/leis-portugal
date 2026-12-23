@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15366-1955-542978
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15366-1955-542978
+  content_url: https://files.diariodarepublica.pt/1s/1955/05/09600/03530354.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:28:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4eff8583960d9f5e523c3225b2c8f052241c9e923d5e817061f02312f8f0a37e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:28:07Z'
+  checked_at: '2026-12-23T14:49:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15366
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/05/09600/03530354.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/05/09600/03530354.pdf)
+
+À conservação e valorização da ilha de Moçambique, em especial sob os pontos de vista histórico e arqueológico, interessa não só à província de Moçambique como a todo o Pais.
+
+Atendendo a que pela Portaria Provincial n.º 50983, de 3 de Abril de 1943, já foram declarados como mohumentos históricos, na ilha de Moçambique, a Praça de S. Sebastião de -Moçambique (compreendendo as obras exteriores e a Capela de Nossa Senhora do Baluarte), o Fortim de Santo Antônio, a Igreja da Misericórdia, a Igreja de Nossa Senhora da Saúde e o Palácio de S. Paulo;
+
+Mas considerando também que o núcleo urbano, de considerável importância sob os aspectos artístico, histórico e turístico, deve ser classificado como imóvel de interesse público ;
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, o seguinte:
+
+1.º É classificado como imóvel de interesse público, nos termos do artigo 30.º do Decreto n.º 20 985, de 7 de Março de 1932, tornado extensivo à província de Moçambique pela Portaria n.º 12 185, de 16 de Dezembro de 1947, todo o núcleo urbano da ilha de Moçambique, com excepção da zona ocupada por construções sem carácter permauente que a respectiva Câmara Municipal delimitar.
+
+2.º O Governo-Geral de Moçambique mandará proceder imediatamente ao levantamento cadastral e fotográfico do núcleo urbano acima mencionado, para constituir a documentação rigorosa das construções actuais.
+
+3.º Não serão permitidas obras que alterem os edificios existentes, nomeadamente nas suas características externas e arquitectónicas.
+
+§ 1.º Quaisquer obras de restauro ou arranjos urbanísticos que não alterem a harmonia do conjunto só poderão realizar-se depois de cumpridas as formalidades legais e obtido parecer favorável da Comissão dos Monumentos e Relíquias Ilistóricas da Província de Mocambique.
+
+§ 2.º As antigas construções que tiverem sido alteradas na sua forma exterior deverão ser reintegradas nas suas características primitivas.
+
+4.º As construções definitivas a fazer na ilha de Mogambique, fora do núcleo" urbano referido no n.º 1.º, embora não sujeitas à mesma traça arquitectónica das incluídas no dito núcleo, devem todavia obedecer às normas que o ambiente histórico da ilha naturalmente impõe, conforme for determinado de acordo com o parecer da Comissão dos Monumentos e Relíquias [istóricas da Província de Moçambique.
+
+Ministério do Ultramar, 3 de Maio de 1955. — O Ministro do Ultramar, Manuel Maria Sarmento Rodrigues.
+
+Para ser publicada no Boletim Oficial de Moçambique. — JM. M. Sarmento Rodrigues.

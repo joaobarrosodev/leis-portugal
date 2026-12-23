@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:49510
 title: Autorização da CNPD n.º 9319/2012
 short_title: null
-summary: JOSEFA MARIA CONCEIÇÃO ESPERANÇA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSEFA MARIA CONCEIÇÃO ESPERANÇA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo n° 131/99
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.º 131/09
-AUTORIZAÇÃO N.º 93/9 12012 1. Josefa Maria Conceição Esperança veio notificar o tratamento de videovigilância. (Av. Vasco da Gama r/C 89, 8900-471 Monte Gordo)
+AUTORIZAÇÃO N.º 93/9 12012 1. [nome] veio notificar o tratamento de videovigilância. ([morada])
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na zona de caixa e acessos exteriores (janelas e portas).
 Através da deliberação n.º 61/2004, de 19 de Abril(1), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -100,7 +100,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Não se autoriza a captação de imagens nas salas de refeições (zona de mesas), já que tal permite ao responsável uma intromissão desproporcional na liberdade de movimentos e mesmo na privacidade dos clientes que acedem àqueles locais.
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 7.° n.° 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Josefa Maria Conceição Esperança.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização das imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

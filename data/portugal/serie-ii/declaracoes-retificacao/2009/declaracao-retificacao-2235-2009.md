@@ -96,7 +96,7 @@ Síntese curricular
 
 Nome: Anabela Choupina Martins Machado
 
-Data de nascimento: 27 de Março de 1975
+Data de nascimento: [data]
 
 Naturalidade: Luanda
 

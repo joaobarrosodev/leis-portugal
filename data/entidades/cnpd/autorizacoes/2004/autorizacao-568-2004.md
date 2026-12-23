@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8994
 title: Autorização da CNPD n.º 568/2004
 short_title: null
-summary: PATRÍCIA ALEXANDRA PACHECO DE SÁ (UNIV.AVEIRO/DEPART.DIDÁCTICA E TECNOLOGIA ED.) — Projecto de investigação
+summary: '[nome] (UNIV.AVEIRO/DEPART.DIDÁCTICA E TECNOLOGIA ED.) — Projecto de investigação'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: PATRÍCIA ALEXANDRA PACHECO DE SÁ (UNIV.AVEIRO/DEPART.DIDÁCTICA E TECNOLOGIA ED.)'
+- 'Entidade: [nome] (UNIV.AVEIRO/DEPART.DIDÁCTICA E TECNOLOGIA ED.)'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -77,7 +77,7 @@ validation:
 
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS 487/04
-AUTORIZAÇÃO N° 568/04 1. Patrícia Alexandra Pacheco de Sá veio notificar o tratamento que serve de suporte a um projecto seu de investigação, no âmbito do doutoramento que está a realizar em Didáctica - Formação de Professores, na Universidade de Aveiro.
+AUTORIZAÇÃO N° 568/04 1. [nome] veio notificar o tratamento que serve de suporte a um projecto seu de investigação, no âmbito do doutoramento que está a realizar em Didáctica - Formação de Professores, na Universidade de Aveiro.
 2. Juntou documentação comprovativa e relacionada com o projecto de investigação que se encontra a desenvolver.
 3. A concretização do projecto implica o diagnóstico da concepção que os professores possuem sobre a matéria, sendo instrumento do estudo a realização de um inquérito, com o respectivo questionário, dirigido aos professores.
 Explicitou que para obter a listagem de docentes estabeleceu contactos com os Conselhos Executivos dos Agrupamentos das Escolas de 1° CEB, do concelho de Aveiro. Nesse contacto procurou saber da suas disponibilidade e interesse na participação no referido projecto de investigação, bem como o número de professores que, durante o presente ano lectivo, aí leccionam.
@@ -99,7 +99,7 @@ Estando assegurado o consentimento expresso, directo e informado de cada titular
 Lei n° 67/98, de 26 de Outubro.
 A responsável pelo tratamento cumpriu essas obrigações, o que permite reconhecer que estamos perante um tratamento que observa os pressupostos da Lei n° 67/98.
 6. Assim, nos termos do artigo 28°, n.º 1, al. a), da Lei n° 67/98, de 26 de Outubro, a CNPD autoriza o tratamento agora notificado, consignando-se para os fins do artigo 30° da Lei 67/98 o seguinte:
-1. Responsável: Patrícia Alexandra Pacheco de Sá.
+1. Responsável: [nome].
 2. Categorias de dados pessoais tratados: Os indicados supra, no ponto 4. e que integram o formulário de fls. 9 e segts.
 3. Finalidade: Doutoramento em Didáctica-Formação de Professores.
 4. Entidades a quem podem ser transmitidos: Não há comunicação de dados.

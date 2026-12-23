@@ -171,7 +171,7 @@ Dados Pessoais
 
 Nome: José António Nunes Mexia Beja da Costa Falcão
 
-Data de Nascimento: 15.08.1961
+Data de Nascimento: [data]
 
 Graus Académicos: Licenciatura em História - Variante História da Arte, Faculdade de Ciências Sociais e Humanas, Universidade Nova de Lisboa, Pós-Graduação em Conservação e Recuperação de Edifícios e Monumentos, Faculdade de Arquitetura, Universidade Técnica de Lisboa, Master em Museologia, Universidad Complutense de Madrid, e Estágio de Conservador de Museus, Ministerio de Cultura, Madrid.
 
@@ -193,7 +193,7 @@ Publicou vários artigos e recebeu várias distinções e prémios, nomeadamente
 
 Nome: Adriano Eurico Santiago Nogueira Jordão
 
-Data de Nascimento: 18.09.1946
+Data de Nascimento: [data]
 
 Graus Académicos: Licenciatura em Direito, Faculdade de Direito da Universidade de Lisboa, e Curso Superior de Piano, Conservatório Nacional de Lisboa.
 
@@ -215,7 +215,7 @@ Atuou em diversos recitais e concertos fora de Portugal, atuou em várias salas,
 
 Nome: João Pedro Júdice Rodrigues Consolado
 
-Data de Nascimento: 09.10.1969
+Data de Nascimento: [data]
 
 Graus Académicos: Licenciatura em Organização e Gestão de Empresas, Universidade Moderna, 1995.
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2753-1916-257673
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2753-1916-257673
+  content_url: https://files.diariodarepublica.pt/1s/1916/11/22500/10131013.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:11:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 70c1548f6db3f31f75556c85acb8c97d4abaa388c6ef37c3f20073a5512fee3c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:11:35Z'
+  checked_at: '2026-12-23T14:47:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2753
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22500/10131013.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/11/22500/10131013.pdf)
+
+Tendo em atenção o que representou o governador da colónia da Guiné, mostrando a necessidade de melhorar os vencimentos ao escrivão e amanuense da capitania dos portos da colónia, considerados exíguos om relação aos serviços que prestam ;
+
+Ouvido o Conselho de Ministros, e usando da faculdade concedida ao CGovêrno pelo artigo 87.º da Constituição Política da República Portuguesa :
+
+Hei por bem, sob proposta do Ministro das Celónias, decretar o seguinte:
+
+Artigo 1.º Os, vencimentos do escrivão da capitania dos portos da colónia da Guiné são fixados em 7203 anuais, sendo 3004 de categoria e 3608 de exercício.
+
+Art. 2.º Os vencimentos de amanuense da mesma capitania são fixados em 3903 anuais, sendo 2404 de categoria e 1508 de exercício. , — Art, 3.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido é faça executar. Paços do Govêrno da República, 7 de Novembro de 1916. — BernN4RDINO MACHADO — António José de Almeida, opa

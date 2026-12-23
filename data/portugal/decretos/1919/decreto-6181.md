@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6181-1919-349877
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6181-1919-349877
+  content_url: https://files.diariodarepublica.pt/1s/1919/10/22000/21932193.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:59:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cd69d280b6b1b932456a36db276200a87d5c61e53ea733440e0e4995281197bd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:59:33Z'
+  checked_at: '2026-12-23T14:46:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6181
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/10/22000/21932193.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/10/22000/21932193.pdf)
+
+Tendo a lei n.º 891, do 23 de Setembro do corrento ano, alterado os artigos 47.º e 48.º da Constituição Política da República Portuguesa, em cujos termos forum lavrados e publicados os decretos n.º* 6:124, G:125, 6:126, 6:141, 6:142, 6:143, 6:148, 6:153, 6:160, 6:161, 6:162, 6:163, 6:164, 6:165, 6:169,.6:170.0 6:171, publicados rospectivamente nos Diários do Govêrno, 1.º sé-. rie, n.º*' 195, 200, 203, 206, 209, 212 e 214: hei por bom decretar que a fórmula dos mesmos decrotos : «sob proposta do Presidente do Ministério e Ministro do Intorior, e no uso da facnidade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa», fique substitáída, para todos os efeitos loguis, ' pela seguinte. fórmula: «hei por bem, no uso da facullado que me confere o n.º 3.º do artigo 1.º da lei n.º 891, — de 22 de Setembro de 1919, que alterou a Constituição
+
+Política da República Portuguesa». - |
+
+O. Presidente do Ministério e Ministro do Interior nssim o tenha entendido e faça executar. Paços do 'Go- . vêrno da República, 29 de Outubro de 1919.— AnTÓNIO JOSÉ DE ALMEIDA — Alfredo Ernesto de Sá Cardoso.

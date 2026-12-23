@@ -129,7 +129,7 @@ Dados pessoais:
 
 Nome: Maria Raquel Ferreira da Silva Moreira
 
-Data de Nascimento: 31 de janeiro de 1975.
+Data de Nascimento: [data].
 
 Habilitações académicas:
 

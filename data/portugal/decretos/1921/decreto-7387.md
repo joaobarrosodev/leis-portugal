@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7387-1921-362134
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7387-1921-362134
+  content_url: https://files.diariodarepublica.pt/1s/1921/03/04700/02670267.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:23:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 893944af7b1bc13e15947b6dd8120ab424d79f3d539365e28a39d5c7944cf2e6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:23:46Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7387
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/03/04700/02670267.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/03/04700/02670267.pdf)
+
+Tendo sido colocados na Exploração do Pôrto de Lisboa, em cumprimento do disposto no 8 1.º do artigo 5.º da lei n.º 971, de 17 de Maio de 1920, diversos funeionários dos quadros do Ministério do Comércio e Comunicações, que ficaram adidos em virtude da vedução dos referidos quadros, levada a efeito pela última remodelacão dos serviços do mesmo Ministério; é
+
+Considerando que & lei n.º 971, tendo tido em vista reduzir as' despesas públicas, não deixou de salvaguardar os legítimos interêsses dos funcionários que tivessem de ser deslocados dos seus lugares, garantindo-lhes o direito de regressarem aos respectivos quadros em futuras vagas;
+
+Considerando que na Exploração do Porto de Lisboa não foi ainda estabelecido o regime de subvenções diferenciais, pelo que a ajuda de custo de vida abonada a algumas classes é inferior à diferencial fixada para cargos de similar categoria na sedo do Ministério: |
+
+Hei por bem, sob proposta do Ministro do Coméreio e Comuúicações e com fundamento no § único do artigo 2.º do decreto n.º 7:088, de 4 de Novembro de 1920, decretar o seguinte:
+
+Artigo 1.º Ao pessoal adido do Ministério do Comércio e Comunicações que, em cumprimento do § 1.º do artigo 5.º da lei n.º 971, foi ou vier a ser colocado na Exploração do Porto de Lisboa é mantida a diferencial que percebia nos respectivos quadros, quando seja inferior à ajuda de custo de vida a que tenha direito no Pôrto de Lisboa.
+
+Art. 2.º Na hipótese do artigo anterior a Administração do referido Pôrto pagará ao funcionário a ajuda de custo de vida ali fixada para a respectiva categoria é o Ministório do Comércio e Comanicações, pela respectiva Secretaria Geral, o que faltar para completar a importância da diferencial a que êsse funcionário tinha direito no seu anterior quadro.
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça executar. Paços do Governo da República, 5 de Março de 1921. — AnrÓNIO José DE ALMEIDA — António Joaquim Ferreira da Fonseca.

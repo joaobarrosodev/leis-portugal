@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2533-j-1916-417980
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2533-j-1916-417980
+  content_url: https://files.diariodarepublica.pt/1s/1916/07/150a00/736C736D.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:17:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 84df99f4d214d5b3f030a2383536facae72a351a9075603225d65db2df4fb453
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,76 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:17:06Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2533-J
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/150a00/736C736D.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/150a00/736C736D.pdf)
+
+Tornando-se indispensável reforçar as verbas consignadas em diferentes artigos do desenvolvimento da des-736-D mam ma merecem meeemmim pesa do Ministério de Instrução Pública, autorizada pela lei de 31 de Agosto de 1915, para o ano económico de 1915-1916, e verificando-se a existência de disponibilidades em outros artigos do mesmo capítulo:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, sob proposta da Ministro de Instrução Pública, e nos termos do n.º 5.º do artigo 25.º da lei de 9 de Setembro de 1908, decretar que sejam transferidas as verbas constantes do mapa junto a gste decreto e que dele faz parte.
+
+O presente decreto será publicado no Diário do Govêrno, imediatamente depois de registado na Direcção Geral da Contabilidade Pública.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Julho de 1916. — BerxARDIKO MACHADO — António José de Almeida — Brás Mousinho de Albuquerque — Luis de Mesquita Carvalho — José Mendes Ribeiro Norton de Matos — Vitor Hugo de Azevedo Coutinho — Francisco José Fernandes Costa — Joaquim Pedro Martins — António Maria da Silva.
+
+Mapa das transferências de verbas efectuadas no desenvolvimento da despesa do Ministério de Instrução Pública, autorizada pela lei de 31 de Agosto de 1945, para 0 ano económico de 1915-4946, a que se reforo o decreto desta data e TT e
+
+Designação das verbas a transferir
+
+Despesa ordinária
+
+O EEE ma ee mm E Ê Designação da despesa Importância 3.º | Instrução Primária e Normal
+
+Ensino Normal
+
+13.º Pessoal do quadro . . 2 cc rca. 133328 15.º |Pessoal em disponibilidade fora do serviço 133436 6.º Instrução Industrial e Comercial
+
+Escolas industriais, de desenho indnstrial e elementares do coméício
+
+61.º jPessoal do quadro . . ... cc. cc... 200500 70.º Oficinas e maquinismos das escolas industrials. cc... .. cre | 1774300 8. Instração Artística
+
+Museu de Arte Antiga
+
+92.º |Pessual do quadro . . .... .. 250300
+
+2.490$64
+
+Aplicação das verbas transferidas |
+
+, Despesa ordinária rr = Me eme mm ea .
+
+2
+
+& E Designação da despesa Importância BI a ão Instração Primária e Normal
+
+Ensino Normal
+
+14.º | Pessoal em disponibilidade e em serviço : .| 256564 Bo Instrução Industrial e Comercial
+
+Escolas industriais, de desenho industrial e elementares
+
+- “* do comércio
+
+65.º |Operáriose serventes. . . ........ 203500 69º |Material e despesas diversas +. . .....| 1.774$00 8.0 Instração Artística
+
+Museu de Arte Antiga
+
+95.º |Abonos variáveis. . . ..... cs 250800
+
+2.490$64
+
+Paços do Govêrno da República, 30 de Julho de 1916, — O Ministro de Instrução Pública, Joaquim Pedro Martins. VALLE OS PELADAS SAD DD A SO LD

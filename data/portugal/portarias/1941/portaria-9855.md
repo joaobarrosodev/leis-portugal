@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9855-1941-358764
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9855-1941-358764
+  content_url: https://files.diariodarepublica.pt/1s/1941/08/18000/07030703.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:30:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ea2b7e314a8b18737a10a69b93a8ed4c2a8dd0ddafa71f04d221b89b99f5b9e2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:30:27Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9855
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/08/18000/07030703.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/08/18000/07030703.pdf)
+
+A solicitação da Associação de Jardins-Escolas João de Deus, deliberou a Câmara Municipal do concelho de Viseu ceder-lhe gratuitamento o terreno necessário à construção de um edifício destinado a jardim-escola;
+
+Considerando que a respectiva deliberação foi sancionada pelo conselho municipal, de conformidade com o disposto no n.º 2.º do artigo 55.º do Código Administrativo:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, autorizar a Câmara Municipal do concelho de Viseu a ceder gratuitamente à Associação de Jardins-Escolas João de Deus, daquela cidade, com destino à construção de um edifício para instalação de um Jardim-escola, uma faixa de terreno municipal com a área de 1:500 metros quadrados, anexa ao parque de Fontelo, da referida cidade, situada entro a Avenida José Relvas e a Rua Tenente Valadim, e que confronta pelo norte, sal e nascente com terreno municipal o pelo poente com o Lactário-Oreche.
+
+Ministério do Interior, 5 de Agosto de 1941. — Servindo de Ministro do Interior, o Ministro das Finanças, João Pinto da Costa Leite.
+
+POGO DOS OO GOC)UGOGOGOOGOOGGGSOGGOGGGG0G00G0000000

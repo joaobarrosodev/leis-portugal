@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12063-1926-163019
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12063-1926-163019
+  content_url: https://files.diariodarepublica.pt/1s/1926/08/17200/09620962.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:03:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cd4d1fea3a4acc1404bc2af5bd4369729704369c83ff791190ebb4b71fc4b32f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:03:16Z'
+  checked_at: '2026-12-23T14:47:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12063
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/17200/09620962.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/08/17200/09620962.pdf)
+
+“Sob proposta do Ministro das Finanças e com fundamento no & único do artigo 3.º do decreto n.º 5:519, de 8 de Maio de 1919: havemos por bem, de harmonia com a resolução do Conselho de Ministros, decretar o seguinte:
+
+É aberto no Ministério das Finanças e a seu favor am crédito especial da quantia de 22.803$64, destinado a reforçar a verba do 30.000$ inscrita para «Remuneraão por serviços especiais, fiscalizações, exames, inquéritos, etc.», no capítulo 10.º0-A, artigo 43.A, da proposta orçamental para o ano económico de 1925-1926, devendo adicionar-se igual quantia à verba de 250.000$ inscrita sob a rubrica «Despesa com a fiscalização dos tabacos», no capitulo 7.º, artigo 113.º, da proposta oramental das receitas do mesmo ano econômico.
+
+Este cródito foi registado na Direcção Geral da Contabilidado Pública nos termos do artigo 1.º do decreto a.º 2 de 15 de Dezembro de 1894 e examinado e visado pelo Conselho Superior de Finanças nos da alínea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Julho de 1926. — António Óscar de Fragoso Carmona — José Ribeiro Castanho — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Abilio Augusto Paldês de Passos e. Sousa — vodo Belo — Artur Ricardo Jorge —- Felisberto Alves Perosa.

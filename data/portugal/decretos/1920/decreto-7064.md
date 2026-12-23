@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7064-1920-393448
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7064-1920-393448
+  content_url: https://files.diariodarepublica.pt/1s/1920/10/21700/14571457.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:52:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9cccbb88d0ee56c740fed29ba9b578de26a4bad2f7684e9e6138ecf79867a568
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:52:04Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7064
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/10/21700/14571457.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/10/21700/14571457.pdf)
+
+Considerando que pela aplicação do decreto n.º 6:479, de 27 do Março do 1920, e da loi n.º 1:039, do 28 de Agosto de 1920, os oficiais em serviço na Escola de Aplicação de Engenharia, na Escola de Tiro de Artilha-ria de Campanha, na Escola de Equitação e na Escola do Tiro de Infantaria, têm, apesar de receberem a respectiva gratificação escolar, vencimentos inforiores aos dos oficiais em serviço na guarnição de Lisboa;
+
+Considorando ainda que os referidos oficiais estão em manifesta desigualdade de circunstâncias em relação aos que fazem serviço na Escola de Aplicação de Administração Militar;
+
+Considerando que é da maior justiça atenuar quanto possível estas desigualdades, a fim de atrair Aquelas Escolas um númoro de oficiais:e sargontos suficiente para o bom desempenho dos serviços que lhes estão cometidos pelos respectivos regulamentos ;
+
+Hei por bem, sob proposta do Ministro da Guerra, decretar o seguinto:
+
+Artigo 1.º Os oficiais do pessoal permanente da Escola de Aplicação de Engenharia, Escola de Tiro de Artilharia do Campanha, Escola de Equitação e Escola do Tiro do Infantaria, têm direito a todos os vencimentos inerentes ao serviço activo e às seguintes gratificações escolares:
+
+Oficiais superiores . . .... 45800
+
+Capitãos. +... .. 0... 40500
+
+Subalternos . +... ..... 385500
+
+Aspirantes a oficial . . . ... 12800
+
+. 8 1.º Os oficiais que fizerem parte do pessoal eventual conservam os vencimentos que estiverem porcebendo pelo Ministório da Guerra, e recebem mais a gratificação escolar correspondente ao seu pôsto em substituição da ajuda de custo.
+
+Art. 2.º Os sargentos do quadro permanente das referidas Escolas vencerão as seguintes gratificações escolares : .
+
+Satgento ajudante'a primeiro sargonto. cc... 830
+
+Segundo sargento. . ..... 825
+
+8 1.º Us primeiros cabos e soldados empregados em serviços especiais continuam a perceber as gratificações escolares estabelecidas no título II, parte v, do regulamento para jnsirução do exército metropolitano.
+
+S§ 2.º Todas estas gratificações serão abonadas por cada dia de serviço na Escola, com excepção das das pperários militares quo só a receberão nos dias de traalho.
+
+§ 3.º As praças detidas ou convalescentes perdem esta gratificação.
+
+Art. 3.º Os oficiais, sargentos e mais praças em serviço na Escola de Aplicação de Administração Militar continuam a perceber as gratificações escolares estabelecidas no artigo 27.º do regulamento de 99 de Janeiro de 1907 e no artigo 1.º do decreto n.º 1:622, de 13 de Setembro de 1916, que criou a Escola 'de Aplicação de Administração Militar.
+
+Art. 4.º Ficam por esta forma alterados na parte respectiva os artigos 113.º, 117.º, 159.º, 163.º, 208.9, 212.º! 264.º e 267.º do título Ir, parte v, do regulamento para a instrução do exército metropolitano.
+
+O Ministro da Guerra o faça publicar. Paços do Govêrno da República, 27 de Outubro de 1920. — ANTÓNIO José DE ÁLMEIDA — Helder Armando dos, Santos Ribeiro.

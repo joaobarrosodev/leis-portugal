@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10607
 title: Autorização da CNPD n.º 116/1997
 short_title: null
-summary: ANTÓNIO ERNESTO DE CARVALHO PEREIRA (REGIMED) — MEDIVITAL, base de dados, doentes
+summary: '[nome] (REGIMED) — MEDIVITAL, base de dados, doentes'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO ERNESTO DE CARVALHO PEREIRA (REGIMED)'
+- 'Entidade: [nome] (REGIMED)'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16262-1957-650904
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16262-1957-650904
+  content_url: https://files.diariodarepublica.pt/1s/1957/04/09200/04510452.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:04:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c4673c76558da6b50a685c06ed65386ac88e46f1154f1b079c16fbaf3881b8d4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:04:13Z'
+  checked_at: '2026-12-23T14:49:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16262
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/04/09200/04510452.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/04/09200/04510452.pdf)
+
+Nos termos dos artigos 7.º e 8.º do Decreto-Lei n.º 81913, de 12 de Março de 1942, e do artigo 25.º do Decreto-Lei n.º 38 884, de 28 de Agosto de 1952:
+
+Manda o Governo da República Portuguesa, pelos Ministros do Interior e das Finanças, que sejam fixadas as seguintes normas para o funcionamento da Escola de Enfermagem do Hospital de Santa Maria:
+
+1.º O período da instalação da Escola de Enfermagem do Hospital de Santa Maria, criada pela Portaria a ae eee rece rt erre ut ter rete ereer n.º 15 965, de 10 de Setembro de 1956, considera-se iniciado em 1 de Janeiro de 1957 e termina em 81 de Dezembro de 1958.
+
+2.º O Ministro do Interior fixará em despacho as regras de funcionamento interno, tendo em atenção as diréctrizes seguintes:
+
+a) Haverá um conselho de direcção, o qual, além de desempenhar as funções técnicas que lhe forem atribuídas, funcionará também como comissão instaladora ;
+
+b) As funções de presidente do conselho de direcção e de directora técnica serão desempenhadas, respectivamente, pelo administrador e pela superintendente de enfermagem do Hospital de Santa Maria, os quais receberão as gratificações previstas no quadro de direcção e chefia que faz parte integrante deste diploma.
+
+8.º Ao pessoal não compreendido no quadro e que seja indispensável ao regular funcionamento da Escola será aplicável, durante o período de instalação, o regime previsto no Decreto-Lei n.º 31 918.
+
+Ministérios do Interior e das Finanças, 22 de Abril de 1957. — O Ministro do Interior, Joaquim Trigo de Negreiros. — O Ministro das Finanças, Antório Manuel Pinto Barbosa.
+
+Quadro de direcção e chefia
+
+Número funcio- Categorias Vencimento Cao nários i Presidente do conselho de direcção - 2.000$00 1 Directora técnica . ....c... - 1.000$00
+
+Monitora-chiefe
+
+1 | Monitora-chefe .....c... L -Ministérios do Interior e das Finanças, 22 de Abril de 1957. — O Ministro do Interior, Joaquim Trigo de Negreiros. — O Ministro das Finanças, António Manuel Pinto Barbosa. '

@@ -147,7 +147,7 @@ a) A norte:
 
 Jofrasa - Sociedade Imobiliária Joaquim Francisco dos Santos, S. A. R. L., com sede na Avenida da República, 45, 7.º, esquerdo, na cidade de Lisboa;
 
-Joanne Henriette Dupuy Ollivier, residente na Avenida de João Crisóstomo, 7, 2.º, direito, na cidade de Lisboa;
+[nome], residente na [morada];
 
 b) A sul, nascente e poente: Jofrasa - Sociedade Imobiliária Joaquim Francisco dos Santos, S. A. R. L.
 

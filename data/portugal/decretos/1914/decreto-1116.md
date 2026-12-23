@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1116-1914-485254
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1116-1914-485254
+  content_url: https://files.diariodarepublica.pt/1s/1914/11/22400/13271327.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:27:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 20c890779c69582961007215ee7470ac54146ccf786b4c75823986a7ac80f92e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:27:04Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1116
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/22400/13271327.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/11/22400/13271327.pdf)
+
+A fim de garantir a máxima confiança que devem inspirar as moedas e notas dos Bancos Nacionais, o que de certa maneira sc pode conseguir sem exageros penais, mas com maior rapidez no julgamento dos que com falsidade comprometem essa confiança: hei por bem, sob proposta do Govêrno, c de harmonia com a lei de 8 de Agosto do corrente ano, docretar o seguinto: .
+
+Artigo 1.º As penas maiores estabelecidas nos artigos 206.º a 211.º do Código Penal, são reduzidas à de prisão correccional de três dias a três anos, que será aplicada em processo correccional, . .
+
+§ único. Serão ainda os agentes do crime, cumprida aquela pena, postos à disposição do Govêrno, nos termos e para os fins da lei de 21 de Abril de 1892.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério c os Ministros de todas as Repartições assim o tenham entendido e façam executar. Dado nos Paços do Covêrno da República, e publicado em 30 de Novembro de 1914. = Manuel de Arriaga = Bernardino Machado == Eduardo Augusto de Sousa Monteiro == Intónio dos Santos Lucas == António Júlio da Costa Pereira de liça== lugusto Eduardo Neuparih == A. Freire de Andrade == João Maria de Almeida Lima = Alfredo -lugusto Lisboa de Lima == José de Matos Sobral Cid. o

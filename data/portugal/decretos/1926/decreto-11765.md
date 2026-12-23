@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11765-1926-153773
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11765-1926-153773
+  content_url: https://files.diariodarepublica.pt/1s/1926/06/13500/06150616.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:48:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1a901eeaf9da405f9ff6dec4fb6f7782bd35e6397be9961dd5183e94933503cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -86,18 +89,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:48:27Z'
+  checked_at: '2026-12-23T14:47:49Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11765
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/13500/06150616.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/06/13500/06150616.pdf)
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Os magistrados judiciais e do Ministério Público, em serviço nas comarcas, Relações ou Supremo Tribunal de Justiça ou em comissões, quando forem próclamados Senadores ou Deputados da Nação passarão ao respectivo quadro sem exercicio e sem vencimento, considerando-se, para todos os efeitos, como vagos 08 lugares ou comissões que estavam desempenhando.
+
+§ único. Terminadas as funções parlamentares on inter» parlamentares, aqueles magistrados passarão à situação de adidos, devendo ser colocados na efectividade, por ordem de antiguidades, nas vagas das respectivas classes que forem ocorrendo.
+
+Art. 2.º Os cidadãos pertencentes ao exército e à armada, a quaisquer outras instituições organizadas militarmente e aos corpos de pulícia cívica não podem votar nem ser eleitos para Senadores ou Deputados da Nação. , . § único. Exceptnam-se desta disposição os militares na situação de licença ilimitada, reserva ou de reforma, que não estejam no exercício de qualquer comissão de serviço do exército ou da armada, os oficiais milicianos licenciados e as praças de pré licenciadas, quando recenseadas na terra da sua naturalidade ou residência.
+
+Art. 3.º As praças de pré referidas no parágrafo anterior só poderão votar nas assembleas das localidades onde estiverem recenseadas.
+
+Art. 4.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com força de lei pertencer o cumpram e façam cumprir tam inteiramente como nêlo se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Paços do Govêrno da República, 25 de Junho de 1926. — Manuel de Oliveira Gomes da Costa — António Claro — Manuel Rodrigues Júnior — Filomeno da Câmara Melo Cabral — Jaime Afreixo — António Óscar de Fragoso Carmona — Abilio Augusto de Valdes Passos e Sousa — Armando Humberto da Gama “Ochoa — Artur Ricardo Jorge — Felisberto Alves Pedrosa,
+
+CODECS e EO

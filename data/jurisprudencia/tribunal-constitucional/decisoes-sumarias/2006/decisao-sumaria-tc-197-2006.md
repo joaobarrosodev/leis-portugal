@@ -90,7 +90,7 @@ Tratando‑se de questão de inconstitucionalidade que já foi objecto de anteri
 
 2. A sentença recorrida é do seguinte teor:
 
-“A., residente na Rua …., Montijo, vem acusado da prática dos factos constantes dos autos de notícia juntos aos autos, que se subsumem às infracções previstas e punidas com multa nas Bases LII e LIII e no n.º 1 da Base LVI das Bases de Concessão aprovadas pelo Decreto‑Lei n.º 168/94, de 15 de Junho, e nos artigos 57.º, 58.º e 61.º do Segundo Contrato de Concessão, aprovado pela Resolução do Con­selho de Ministros n.º 121‑A/94 e que se consubstanciam no não pagamento das taxas de portagem, transpondo a barreira de portagem nas vias reservadas ao pagamento através do sistema de Via Verde.
+“A., residente na [morada], vem acusado da prática dos factos constantes dos autos de notícia juntos aos autos, que se subsumem às infracções previstas e punidas com multa nas Bases LII e LIII e no n.º 1 da Base LVI das Bases de Concessão aprovadas pelo Decreto‑Lei n.º 168/94, de 15 de Junho, e nos artigos 57.º, 58.º e 61.º do Segundo Contrato de Concessão, aprovado pela Resolução do Con­selho de Ministros n.º 121‑A/94 e que se consubstanciam no não pagamento das taxas de portagem, transpondo a barreira de portagem nas vias reservadas ao pagamento através do sistema de Via Verde.
 
 Encontra‑se designada a audiência de julgamento nos presentes autos; no entanto, suscita‑se uma questão prévia que cumpre apreciar, evitando‑se, assim, a prática de actos inúteis.
 

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3387-1917-495745
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3387-1917-495745
+  content_url: https://files.diariodarepublica.pt/1s/1917/09/16600/08970898.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:37:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cb0a016228a1b8a0d2723cca69a0cbbc957eacadee3f3ef4c91ab2a02a685ce0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +78,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:37:06Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3387
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/16600/08970898.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/09/16600/08970898.pdf)
+
+Tornândo-se indispensável e urgente a adopção do providências tendentes a evitar tanto quanto possível a destruição de árvores cujos produtos, como os da oliveira, sobreiros ou azinheiras, constituem géneros de primeira necessidade para a. alimentação e a economia pública; "* Usando da autorização conferida ao Poder Executivo pela lei n.º 373, de 22 de Setembro de 1915, para ocor-Ter a quaisquer emergências de carácter económico e fi-“nanceiro ; *
+
+Tomando em consideração a proposta do Ministro do Fomento; e =
+
+Tendo ouvido-o Conselho de Ministros:
+
+“Hei por bem decretar o seguinte:
+
+| Art. 1.º Aquele. que, sendo proprietário ou possuidor de oliveiras, sobreiros ou azinheiras, as cortar, arrancar litar portuguesa» e a indicação da emprêsa que possui o . seu exclusivo. em Portugal;
+
+4.º Que devem ser submetidas à censura todas as ftas qua tratem: de assuntos militares ou de quaisquer outros que com êles se liguem, seja qual fôr a sua proveniência ;
+
+- 5.º Que às emprêsas proprietárias das fitas censuradas seja passado pela 4.º Repartição da 1.º Direcção Geral um documento onde se declare se é ou não permitida a sua exibição. (Modelo junto); -
+
+6.º Que para cvitar demoras e prejuízos materiais às emprêsas proprietárias de fitas, fica a referida 4.º Repartição autorizada a mandar um oficial assistir à passagem das fitas sujeitas à censura, logo que isto lhes seja solicitado pelas respectivas emprêsas.
+
+"Paços do Govêrno da República, 26 de Setembro de 1917. — O Ministro da Guerra, José Mendes Ribeiro Norton de Matos.
+
+Modêlo a que se refere a portaria supra
+
+REPÚBLICA PORTUGUESA

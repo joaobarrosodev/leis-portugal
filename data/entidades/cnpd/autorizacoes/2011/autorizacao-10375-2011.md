@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:37093
 title: Autorização da CNPD n.º 10375/2011
 short_title: null
-summary: Vânia Margarida de Oliveira Gonçalves — estudo observacional
+summary: '[nome] — estudo observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Vânia Margarida de Oliveira Gonçalves'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 11557/2011
 AUTORIZAÇÃON: 10375 12011
 I. Do Pedido
-Vânia Margarida de Oliveira Gonçalves notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação das atitudes e decisões reprodutivas e padrões de adaptação em sobreviventes de cancro da mama.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação das atitudes e decisões reprodutivas e padrões de adaptação em sobreviventes de cancro da mama.
 Serão incluídas no estudo mulheres sobreviventes de cancro da mama, assim como mulheres sem história de cancro como grupo de controlo, recrutadas no Departamento de Ginecologia dos Hospitais da Universidade de Coimbra e na Liga Portuguesa contra o Cancro.
 O médico assistente apresentará o estudo às potenciais participantes, que, se se mostrarem interessadas, serão apresentadas à investigadora que solicitará consentimento informado e prestara esclarecimentos adicionais.
 No "caderno de recolha de dados" não há identificação nominal do titular, sendo aposto um código de participante no estudo. A chave desta codificação só pode ser conhecida da investigadora.
@@ -102,7 +102,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30º da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Vânia Margarida de Oliveira Gonçalves
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação das atitudes e decisões reprodutivas e padrões de adaptação em sobreviventes de cancro da mama.
 Categoria de Dados pessoais tratados: código do doente, dados sócio-demográficos (idade, sexo, estado civil, habilitações literárias e situação profissional), doenças físicas para além do diagnóstico de cancro, existência de problemas de saúde mental, acompanhamento psicológico, qualidade da relação marital, qualidade de vida, atitudes acerca da fertilidade e parentalidade e dados sobre o cancro da mama (data do diagnóstico, estádio, tipo de tratamento, tipo de cirurgia e reconstrução mamária).
 Entidades a quem podem ser comunicados: Não há.

@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35536-1946-339062
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35536-1946-339062
+  content_url: https://files.diariodarepublica.pt/1s/1946/03/05700/01640164.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:40:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f3fa47c0f245131676cd9f2751fc8129a1cc073b95fb089443336d4eb4669b1c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -123,18 +126,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:40:26Z'
+  checked_at: '2026-12-23T14:47:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35536
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/05700/01640164.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/05700/01640164.pdf)
+
+Considerando a necessidade de facilitar o abastecimento público da colónia de Angola no que respeita a trigo, farinado ou não;
+
+Atendendo ao que foi proposto pelo govorno goral da reforida colónia;
+
+Tendo em vista o artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do seu g 2.º, por motivo de urgência;
+
+Usando da faculdade conferida polo artigo 28.º do Ácio Colonial, o Ministro das Colónias decreta e ou promulgo e seguinte:
+
+Artigo 1.º ]º prorrogado durante o ano corrente o prazo de vigência das disposições do artigo 1.º do docreto n.º 34:074, de 1 de Novembro de 1944.
+
+Art. 2.º Durante o ano corrente fica o governador goral da colónia do Angola autorizado a, medianto despacho, isentar de direitos de importação e demais imposições aduaneiras, com excepção do imposto do selo de despacho, o trigo que se torne necessário para o abastecimento público.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» da colóma de Angola.
+
+Paços do Governo da República, 18 de Março de 1946.— AntóxIO Oscar DIE FRAGOSO CARMONA — ÁAntónio de Oliveira Salazar — Marcello José das Neves Alves Caetano.

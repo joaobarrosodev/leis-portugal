@@ -97,7 +97,7 @@ Nota curricular
 
 Nome - Amílcar António Eusébio Mota;
 
-Data de nascimento - 27 de outubro de 1974;
+Data de nascimento - [data];
 
 Naturalidade - Oiã, Oliveira do Bairro;
 

@@ -29,6 +29,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11080-1925-210263
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11080-1925-210263
+  content_url: https://files.diariodarepublica.pt/1s/1925/09/19700/11591159.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:15:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 96242eeb8cc5d1f69fd37b327e648c9229a1ef46bcf0e347f2a5f5b2ab15378e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,72 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:15:39Z'
+  checked_at: '2026-12-23T14:47:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11080
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/09/19700/11591159.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/09/19700/11591159.pdf)
+
+Com fundamento no § 4.º do artigo 59.º do decreto n.º 7:027, de 15 de Outubro de 1920, que preceitua sôbre a colocação do pessoal do extinto Ministério dos Abastecimentos o Transportes que constituiu o quadro especial do Ministério da Agricultura;
+
+Sob proposta dos Ministros das Finanças, Instrução Pública e da Agricultura:
+
+Hei por bem decretar, tendo ouvido o Conselho de Ministros, sejam transferidos dos capitulos 2.º o 15.º, artigos 5.º e 56.º, da proposta orçamental do Ministério da Agricultura em vigor no actual ano económico, respectivamente, as quantias de 1.650$ e 17.919$, correspondentes às importâncias de vencimento de dois agentes de fiscalização e de um servento do quadro especial do referido Ministério, que, por virtude do decreto de 26 de Junho de 1925, foram transferidos para o Ministério da Instrução Pública, devendo aquélas importâncias ser descritas no orçamento da despesa deste Ministério proposto para o ano econômico de 1925-1926, nos termos seguintes :
+
+Despesa ordinária
+
+CAPÍTULO II
+
+Secretaria Geral o Direcções Gerais
+
+Artigo 4.º
+
+Pessoal em disponibitidade
+
+Em serviço:
+
+1 Agente de fiscalização — vencimento a 7208 (11 meces) Ver c caras rasca 660500
+
+CAPÍTULO V .
+
+Instrução universitária
+
+Artigo 36.º
+
+Pessoal em disponibilidade e em serviço
+
+Instituto Central de Higiene:
+
+1 Agente de fiscalização — vencimento a 7208 (11 meses) cc cre. cc... Cercas. « 660800
+
+CAPÍTULO VI
+
+Instrução artística
+
+Artigo 50.º
+
+Pessoal em disponibilidade
+
+Escola de. Arte de Representar:
+
+1 servente — vencimento a 3608 (11 meses) . « «« 330500
+
+Despesa extraordinária
+
+CAPÍTULO X
+
+Artigo 77.º
+
+Melhorias de vencimentos ao pessoal do Ministério e suás dependências (ll meses). . +... cuco. 17.919$00 O Presidento do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e fagam executar. Paços do Governo da-República, 15 de Setembro de 1925. — ManuEL TEIXEIRA Gones — Domingos Leite Pereira — Augusto Casimiro Alves Monteiro — Antônio Alberto Tôrres Garcia— Ernesto Maria Vieira da Rocha — Fernando Augusto Pereira da Silva — Vasco Borges — Nuno Simões — Isidoro Pedro Leger Pereira Leite—João José da Conceição Cumoesas — Francisco Alberto da Costa Cabral — Maauel Gaspar de Lemos.

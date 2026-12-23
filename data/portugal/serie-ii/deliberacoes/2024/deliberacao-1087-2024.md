@@ -111,7 +111,7 @@ Nome completo: Tatiana Neto de Figueiredo
 
 Naturalidade: Fátima, Ourém
 
-Data de nascimento: 15 de abril de 1987
+Data de nascimento: [data]
 
 Licenciatura: Direito pela Faculdade de Direito da Universidade de Coimbra
 

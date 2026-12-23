@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12266-1948-152756
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12266-1948-152756
+  content_url: https://files.diariodarepublica.pt/1s/1948/01/02100/00840084.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:46:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3c202de162994ed9f2817ec0200c7750e7366550aa6d1555452fd047105c984a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:46:08Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12266
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/01/02100/00840084.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/01/02100/00840084.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, tendo em vista o disposto no n.º 10.º do artigo 1.º e no n.º 2.º do artigo 26.º do decreto n.º 34:076, de 2 de Novembro de 1944, que sejam emitidos e postos à venda na colónia da Guiné 3.000:000 de selos de franquia postal com motivos da referida colónia, distribuídos pelas taxas a seguir indicadas, com as cores que vão também designadas:
+
+200:000 da taxa de 605 (castanho violáceo). 150:000 da taxa de 410 (violeta).
+
+150.000 da taxa de 320 (violeta vermelho). 150:000 da taxa de 430 (verde normal).
+
+1.000:000 da taxa de 450 (laranja acastanhado).
+
+100:000 da taxa de S70 (azul esverdeado).
+
+100:000 da taxa de 480 (verde oliveira).
+
+150:000 da taxa de 1400 (vermelho normal). 400:000 da taxa de 1575 (azul ultramarino). 150:000 da taxa de 2500 (azul cobalto).
+
+300:000 da taxa de 3850 (castanho claro).
+
+100:000 da taxa de 5800 (verde escuro).
+
+50:000 da taxa de 20500 (violeta azulado).
+
+Para ser publicada na colónia da Guiné. Ministério das Colônias, 26 de Janeiro de 1948. — O Ministro das Colónias, Teófilo Duarte.

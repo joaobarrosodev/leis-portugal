@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12412-1926-159105
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12412-1926-159105
+  content_url: https://files.diariodarepublica.pt/1s/1926/10/21900/14461446.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:53:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: be200df23f9f0ca38fb70392c89faaacc35dbc9afea60ce8e3bd73fb84cb2cd1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +85,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:53:59Z'
+  checked_at: '2026-12-23T14:47:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12412
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/21900/14461446.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/10/21900/14461446.pdf)
+
+Estando os lagares de azeite, laborando sob pressão, incluídos nas tabelas do regulamento das indústrias ingalubres, incómodas, perigosas ou tóxicas, aprovado por decreto n.º 8:364, de 25 de Agosto de 1922, na rubrica
+
+«Óleos vegetais (extracção dos) por pressão, excepto nas explorações agrícolas» ;
+
+Mas considerando que se têm levantado dúvidas da parte de alguns interessados para efeitos dos respectivos licenciamentos ;
+
+Convindo, portanto, esclárecer essas dúvidas e evitar vários equívocos que são prejudiciais ao bom andamento dos serviços :
+
+O Govêrno da República Portuguesa, sob proposta do
+
+Ministro do Comércio o Comunicações, e nos termos do artigo 52.º do citado regulamento das indústrias insalubres, incómodas, perigosas ou tóxicas, decreta o seguinte:
+
+Artigo 1.º Na tabela I do regulamento das indústrias insalubres, incômodas, perigosas ou tóxicas, aprovado pelo decreto n.º 8:364, de 25 de Agosto de 1922, é introduzida a seguinte rubrica: «Azeite (lagares de) tra-
+
+Impeessa NacioNAL DE LISBOA balhando por pressão, excepto nas explorações agrícolas, 2.º clagse, com os inconvenientes de cheiro, perigo de incêndio e inquinação das águas».
+
+Art. 2.º Dentro do prazo de noventa dias, a contar da data do presente decreto no Diário do Govêrno, deverão. os interessados que ainda não tenham os seus lagares licenciados requerer o respectivo licenciamento, sob pena da aplicação das sanções a que se refere o artigo 35.º do regulamento das indústrias insalubres, incómodas, perigosas ou tóxicas.
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça executar. Paços do Gtovêrno da República, 28 de Setembro de 1926. — António Oscar de: aragoso Carmona -— Abilio Augusto Valdês de Passos e ousa,
+
+DEDICO GOOD

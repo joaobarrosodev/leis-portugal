@@ -153,7 +153,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo III ao [De
 
 ## ANEXO — Notas curriculares
 
-António Alberto Coelho Marçôa, nascido em 13/06/1956, licenciado em Economia, pela Faculdade de Economia do Porto (1979/1980).
+António Alberto Coelho Marçôa, nascido em [data], licenciado em Economia, pela Faculdade de Economia do Porto (1979/1980).
 
 Curso Avançado em Gestão Hospitalar, Porto Business School (2013); Mastering Health Care Finance, Institute of Health Economics and Management e Harvard Medical International (2008); Programa de Alta Direção de Instituições de Saúde, AESE - Escola de Direção de Negócios (2006); Programa Avançado em Gestão Empresarial Hospitalar, ISCTE/INDEG (2003); Análise de Risco, Sociedade de Avaliação de Empresas e Risco (SaeR), Prof. Dr. Hernâni Lopes; Análise de Projetos e Avaliação de Empresas, Instituto de Formação Bancária; Avaliação de Bens Imobilizados, Ordem dos Engenheiros; Planeamento Experimental e Análise de Dados, Purdue University (E.U.A.)/UTAD.
 
@@ -161,7 +161,7 @@ Presidente do Conselho de Administração da Unidade Local de Saúde do Nordeste
 
 Formador da Associação Industrial Portuguesa (Núcleo de Vila Real) em Gestão da Produção e Gestão de Stocks de 1988 a 1989. Técnico de Contas inscrito na DGCI e na Associação de Técnicos Oficiais de Contas (ATOC).
 
-Domingos António da Veiga Fernandes, nascido em 30/05/1976, licenciado em Medicina, pelo Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto, 2000.
+Domingos António da Veiga Fernandes, nascido em [data], licenciado em Medicina, pelo Instituto de Ciências Biomédicas Abel Salazar da Universidade do Porto, 2000.
 
 Concluiu no dia 31 de dezembro de 2007 o Internato Complementar de Medicina Interna com a classificação final de 19,3 valores; Concluiu a Subespecialidade de Medicina Intensiva com a classificação de apto, 2010; Competência em Emergência Médica; Internato Geral Médico efetuado no Hospital Distrital de Bragança, 2001-2002; Docente do Instituto Jean Piaget para os Cursos de Enfermagem e Fisioterapia, 2001-2003; Preletor em congressos médicos nacionais, 2002-2014; Internato Complementar de Medicina Interna, 2003-2007; Formando em vários cursos médicos certificados por associações nacionais e internacionais, 2004-2011; Instrutor e coordenador de cursos pós-graduados destinados a médicos e enfermeiros, 2005-2011; Assistente Hospitalar de Medicina Interna, 2008; Titulação em Medicina Intensiva, no Serviço de Medicina Intensiva do Hospital de S. João (Nível C), 2008-2010; Médico Intensivista, 2010; Professor Auxiliar Convidado, ESSS-IPB, 2009-2011; Presidente da Comissão Científica da primeira, segunda e terceira edição da "Pós-graduação em Emergência e Cuidados Intensivos, ESSS-IPB, Carga horária 400h", 2008-2009, 2009-2010, 2010-2011.
 
@@ -169,7 +169,7 @@ Emergência médica pré-hospitalar. Viatura de Emergência e Reanimação. Serv
 
 Membro da Direção do Conselho Nacional do Médico Interno, 2003-2006; Representante de Portugal no Permanent Working Group of European Junior Doctors, 2004-2005; Member of the Executive Committee of the Permanent Working Group of European Junior Doctor during the Portuguese Presidency, elected during the Helsinki Meeting, 2005-2007; Representante do Médico Interno da Ordem dos Médicos, na Comissão de Verificação de Idoneidade dos Serviços de Medicina Interna, 2006-2009; Presidente da Mesa da Assembleia Geral do Distrito Médico de Bragança da Ordem dos Médicos, 2008-2010.
 
-Sílvia Maria Amaral da Costa, nascida em 26.11.1953, licenciada em Medicina em 1977 pela Faculdade de Medicina da Universidade do Porto, exercendo atualmente Medicina Geral e Familiar.
+Sílvia Maria Amaral da Costa, nascida em [data], licenciada em Medicina em 1977 pela Faculdade de Medicina da Universidade do Porto, exercendo atualmente Medicina Geral e Familiar.
 
 Internato Médico geral efetuado no H. G. St.º António de 1978-1980; realizou o serviço médico à periferia no Concelho de Bragança em 1980-1981.
 
@@ -193,7 +193,7 @@ Preletora em seminários, Conferências, Encontros e Congressos Nacionais e ibé
 
 Realizou, apresentou e publicou um Projeto de investigação em 2003 sobre Garantia da Qualidade.
 
-Aida da Conceição Domingues Palas, nascida em 08.12.1956.
+Aida da Conceição Domingues Palas, nascida em [data].
 
 2013 - PADIS - Programa de Alta Direção de Instituições de Saúde pela AESE Business School; 2004 - Ciclo de Planeamento e os Modelos de Custeio nos Hospitais S.A pela Antares Consulting Lda; 1997 - Curso de Preparação para Candidatos a Revisores Oficiais de Contas pela Câmara dos Revisores Oficiais de Contas; 1994 - Curso de Gestão Orçamental Pública e Auditoria; 1982 - Licenciatura em Economia pela Faculdade de Economia da Universidade do Porto; Membro da Ordem dos Economistas - cédula profissional n.º 8047, Membro da Ordem dos Técnicos Oficiais de Contas, n.º 51630;
 
@@ -203,7 +203,7 @@ julho de 2003 a fevereiro de 2007 - Diretora dos Serviços Financeiros e de Cont
 
 1979/1980 - Professora de Matemática na Escola Secundária Filipa de Vilhena, Porto.
 
-Ângela Maria Meireles Moás Prior, nascida a 12.04.1966
+Ângela Maria Meireles Moás Prior, nascida a [data]
 
 Formação Académica e Profissional: Licenciada em Enfermagem, Especialista em Enfermagem de Reabilitação pelas Escolas Superiores de Enfermagem de Bragança (em 1987) e Dr. Ângelo da Fonseca em Coimbra (em 1993); Mestrado em Ciências de Enfermagem em abril de 2002, no Instituto de Ciências Biomédicas de Abel Salazar - Universidade do Porto, com a classificação final de Muito Bom por unanimidade; Programa de Alta Direção de Instituições de Saúde (PADIS) - dezembro de 2013, na Escola de Direção e Negócios AESE Porto.
 

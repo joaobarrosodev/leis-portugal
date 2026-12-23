@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21741-1932-598936
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21741-1932-598936
+  content_url: https://files.diariodarepublica.pt/1s/1932/10/24300/20372038.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:54:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6b148e7d337d77520e0c59f5db0eaaba2bd4e75f9cf3008345824705349d6abc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:54:30Z'
+  checked_at: '2026-12-23T14:48:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21741
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/24300/20372038.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/24300/20372038.pdf)
+
+Atendendo a que, o quadro dos oficiais do serviço do administração militar não permite, pela sua oxigúidade, o preenchimento de todos os lugares atribuídos ao referido serviço, mas considerando que as condições ào Tesouro Público aconselham a mais rigorosa economia, & portanto não devem ser aumentados os efectivos do referido quadro, devendo antes reduz;-los sempre quo ul seja possivel;
+
+Atendendo a que sem inconveniento pode ser cxtinto o conselho administrativo da 1,º Direcção Geral do Mi nistério da Guerra, c a que desta extinção não só alguma economia resulta, mas também o seu possoal privativo pode ir suprir algumas faltas ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 Ge Xovembro do 1926, por fórça do disposto vo artigo 1.º do decreto n.º 15:381, do 9 de Abril de 1928, sob proposia dos Ministros de todas as Repartições :
+
+Hei por bom decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É cxtinto o conselho administrativo da 1.º Direcção Geral do Ministério da Corra, criado por decreto n.º 16:407, de 19 de Janciro de 1929.
+
+Art. 2.º Os serviços do dito conselho adminisirativo, bem como as suas dotações, passam para c conselho administrativo da 2.º vireeção Geral do mesmo Ninistério, o qual fica com a designação de consolho administrativo da 1.º e 2.º Direcções Gerais do «inistóric da Guerra e sob a superintendência do administrador geral do exército.
+
+Art. 3.º O conselho administrativo da 1.º o 2.º Direcções Gerais do Ministério da Guerra r.ger-se-à pelas disposições do decreto de 28 de Maic da 1911, quo organizon o conselho administrativo da Secretaria da Guerra, ficando com o quadro do pessual estaLolscido pelo decreto n.º 17:399, de 30 de Setembro do 1929, acrescido de mais um amanuense (sargentc).
+
+Art. 4.º Êste deereto entra imediatamente em vigor e revoga toda a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do prescuto decreto com fórça de lei pertencer o cumpram é façam cumprir 6 guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam inprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 17 de Outubro de 1932. — AnTônIO GeCaR DE Fragoso CarMoNA — António de Oliveira Sulozar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Daniel Rodrigues de Sousa — Antdal de Mesquita Guimardis — César de Sousa Mendes do Amaral e Lbrunches — Duarte Pacheco — Armindo Rodrigues Monteiro — Gustavo Cordeiro Ramos--Sebastião Garciu Ramires. DETECTED CDC DESC LKDSTCTO CND

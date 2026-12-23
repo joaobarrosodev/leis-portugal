@@ -271,7 +271,7 @@ Face ao exposto, a candidata suplente Joana da Conceição Saudades Saramago dev
 
 E, nessa conformidade, a lista de candidatura do reclamante deveria também ser admitida. Finalmente, ainda a título subsidiário, Admitindo a hipótese da candidata Joana da Conceição Saudades Saramago ser considerada definitivamente inelegível, nomeadamente por efeito da improcedência deste recurso, o recorrente procede desde já à sua substituição ao abrigo do disposto no artigo 37.º, n.º 1 c) da LEAR, pela seguinte candidata:
 
-Maria José Pinto Bastos Rola, natural da freguesia e concelho de Santa Maria da Feira, nascida a 07/09/1972, filha de Vítor Manuel da Silva Rola e de Maria Hermínia de Sousa Pinto Bastos, titular do cartão de cidadão 9927142, válido até 18/03/2016, emitido pelos Serviços de Identificação Civil, com a profissão de psicóloga, residente na Rua do Emigrante, n.º 11, freguesia de Arada concelho de Ovar.
+Maria José Pinto Bastos Rola, natural da freguesia e concelho de Santa Maria da Feira, nascida a [data], filha de Vítor Manuel da Silva Rola e de Maria Hermínia de Sousa Pinto Bastos, titular do cartão de cidadão [número], válido até [número], emitido pelos Serviços de Identificação Civil, com a profissão de psicóloga, residente na [morada]
 
 para o que junta a respectiva declaração de candidatura e certidão de eleitor.
 

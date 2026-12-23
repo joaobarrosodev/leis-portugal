@@ -109,7 +109,7 @@ Nota curricular
 
 Maria Filomena Martinho de Sousa.
 
-Data de nascimento: 30 de outubro de 1975.
+Data de nascimento: [data].
 
 Formação académica:
 

@@ -127,7 +127,7 @@ Nos termos do n.º 1 do artigo 5.º e do artigo 9.º do [Decreto-Lei n.º 35/201
 
 ## ANEXO — Notas curriculares
 
-Rui dos Santos Ivo, nascido a 4 de dezembro de 1961.
+Rui dos Santos Ivo, nascido a [data].
 
 Habilitações académicas: Licenciado em Ciências Farmacêuticas, Universidade de Lisboa (1987). Pós-Graduado em Gestão de Unidades de Saúde, Católica Lisbon School of Business and Economics - Universidade Católica Portuguesa (2000). Formação pós-graduada em Regulação, London School of Economics and Political Science (1999), European Course in Pharmaceutical Medicine, Universidade de Basileia (1999), e Direito da Saúde e Bioética, Universidade de Lisboa (1993).
 
@@ -137,7 +137,7 @@ Experiência Académica: Professor auxiliar convidado, desde fevereiro de 2009, 
 
 Outras atividades: Membro do Grupo de Trabalho de Planeamento de Recursos Humanos da Saúde da DG SANCO-Comissão Europeia, desde 2012. Integra a Comissão Tripartida do Acordo celebrado entre o Governo e os Sindicatos Médicos (desde 2012). Membro do Conselho de Escola da Faculdade de Farmácia da Universidade de Lisboa (desde abril de 2014), membro correspondente europeu da Académie de Pharmacie, de França (designado em 2014).Galardoado com o Prémio Almofariz para Figura do Ano, 2004.
 
-Carla Alexandra de Menezes Moutinho Henriques Gonçalo Catarino, nascida a 23 de fevereiro de 1971.
+Carla Alexandra de Menezes Moutinho Henriques Gonçalo Catarino, nascida a [data].
 
 Habilitações académicas e Formação Profissional: Licenciada em Gestão de Empresas pela Universidade Lusíada de Lisboa (1995). Pós-Graduada em Gest@o.com pelo INDEG, Business School ISCTE, Lisboa (2001). Formação no VIII Programa de Alta Direção de Instituições de Saúde- PADIS pela AESE, Escola de Direção e Negócios, Lisboa (2008). Formação no Curso Avançado de Gestão Pública- CAGEP pelo Instituto Nacional de Administração, IP, Lisboa (2008). Formação no "Mastering Health Care Finance" pelo Institute of Health Economics and Management, Université de Lausanne and Harvard Medical International (2007). Formação no Statistics on Health Accounts", pelo Training of European Statisticians Institute, EUROSTAT (1999).
 
@@ -145,7 +145,7 @@ Experiência Profissional: Diretora do Departamento de Gestão e Administração
 
 Outras atividades: Representante da ACSS, I.P., no grupo de trabalho para a criação do Regulamento do Parque da Saúde de Lisboa com a participação de representantes da Equipa do Programa de Racionalização da Ocupação do Espaço, Secretaria-Geral do Ministério da Saúde e Direção-Geral do Tesouro e Finanças. Representante da ACSS, I.P., na comissão organizadora do Prémio de Boas Práticas em Saúde.
 
-Pedro Emanuel Ventura Alexandre, nascido a 22 de maio de 1964.
+Pedro Emanuel Ventura Alexandre, nascido a [data].
 
 Formação Académica e Profissional: Licenciatura em Direito pela Faculdade de Direito da Universidade de Lisboa. Curso de Pós-graduação em Especialização em Administração Hospitalar pela Escola Nacional de Saúde Pública da Universidade Nova de Lisboa. Cédula profissional de Advogado Ordem dos Advogados Portugueses (inscrição atualmente suspensa). Curso de Pós-graduação em Direito da Medicina da Faculdade de Direito da Universidade de Coimbra (parte letiva);
 
@@ -153,7 +153,7 @@ Atividade Profissional: Vogal do Conselho Diretivo da Administração Regional d
 
 Outras Atividades: Membro da comissão negociadora do Acordo Coletivo de Trabalho da Carreira Especial Médica, relativo à reorganização do período normal de trabalho, em representação dos hospitais EPE. (2012). Membro substituto da Comissão Tripartida de monitorização da execução do acordo celebrado entre os Ministérios das Finanças e da Saúde e os Sindicatos Médicos (2013). Representante dos Hospitais EPE's na Comissão Negociadora Patronal no âmbito do Acordo Coletivo de Trabalho da Carreira Médica relativo aos serviços mínimos em caso de greve (2010). Docente na Escola Superior de Enfermagem de Faro (1995-1996).
 
-Luis Filipe Ferreira da Cruz Matos, nascido a 10 de maio de 1973.
+Luis Filipe Ferreira da Cruz Matos, nascido a [data].
 
 Habilitações Académicas
 

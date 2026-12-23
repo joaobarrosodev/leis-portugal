@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12206-1947-634720
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12206-1947-634720
+  content_url: https://files.diariodarepublica.pt/1s/1947/12/29700/13661367.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:42:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c5e607c20e75d26442b5638ca4ddcfe35d1903901496ba7d5fe3a80540eff961
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:42:35Z'
+  checked_at: '2026-12-23T14:49:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12206
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/12/29700/13661367.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/12/29700/13661367.pdf)
+
+Sendo indispensável garantir as características do óleo de baleia e de cachalote, com vista à defesa do nome do produto e sua boa aceitação no mercado mundial : manda o Governo da República Portuguesa, pelos Ministros da Marinha é da Economia, ao abrigo do disposto no decreto-lei n.º 29:904, de 7 de Setembro de 1939, o seguinte : .
+
+1.º A exportação do óleo de baleia e de cachalote fica condicionada, para efeito de despacho aduaneiro, a prévia apresentação de um certificado de qualidade passado pelo Grémio dos Armadores da Pesca da Baleia;
+
+2º Desde que as circunstâncias o exijam, poderá o Ministro da Marinha, por despacho, autorizar o Grémio a proceder ao registo de todos os exportadores de óleo de baleia e de cachalote ;
+
+3.º Para efeitos do n.º 1.º desta portaria, fica o Grémio autorizado a receber dos interessados a importância correspondente à despesa com a passagem do certificado de qualidade, importância que será fixada por despacho do Ministro da Marinha, mediante proposta do Grémio dos Armadores da Pesca da Baleia. -
+
+Ministórios da Marinha e da Economia, 23 de Dezembro de 1947. — O Ministro da Marinha, Américo Deus Rodrigues Thomaz. — O Ministro da Economia, Daniel Maria Vieira Barbosa.

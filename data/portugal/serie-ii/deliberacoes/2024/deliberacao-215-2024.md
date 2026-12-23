@@ -108,7 +108,7 @@ Notas curriculares
 
 Jorge Miguel Meleiro Sobrado
 
-Nascido a 15 de maio de 1976, no Porto.
+Nascido a [data], no Porto.
 
 Habilitações académicas: 1998: licenciado em Ciências da Comunicação, pela Universidade da Beira Interior.
 
@@ -160,7 +160,7 @@ Ana Margarida Lemos Gomes
 
 Nacionalidade: Portuguesa
 
-Data de nascimento: 22-06-1990
+Data de nascimento: [data]
 
 Habilitações académicas:
 

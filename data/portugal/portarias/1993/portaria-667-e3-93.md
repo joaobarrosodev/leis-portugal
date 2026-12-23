@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:402520:por
 title: Portaria n.º 667-E3/93
 short_title: null
-summary: Sujeita ao regime cinegético especial os prédios rústicos denominados «Herdade do Couto de Baixo» e outros, sitos
-  na freguesia de Penha Garcia, município de Idanha-a-Nova
+summary: Sujeita ao regime cinegético especial os prédios rústicos denominados «Herdade do [nome]» e outros, sitos na freguesia
+  de Penha Garcia, município de Idanha-a-Nova
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -129,11 +129,11 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna e obtido parecer
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade do Couto de Baixo» e outros, sitos na freguesia de Penha Garcia, município de Idanha-a-Nova, com uma área de 1400,3500 ha, conforme planta em anexo ao presente diploma, que dele faz parte integrante.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade do [nome]» e outros, sitos na freguesia de Penha Garcia, município de Idanha-a-Nova, com uma área de 1400,3500 ha, conforme planta em anexo ao presente diploma, que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a Fernando de Pinto Teixeira, entidade equiparada a pessoa colectiva com o n.º 810546272 e sede em Carregosa, Oliveira de Azeméis, a zona de caça turística do Couto de Baixo, Vale das Eiras e outras (processo n.º 1441 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede em [morada], a zona de caça turística do [nome], Vale das Eiras e outras (processo n.º 1441 do Instituto Florestal).
 
-3.º Fernando de Pinto Teixeira, como entidade gestor da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestor da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

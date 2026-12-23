@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42733-1959-442687
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42733-1959-442687
+  content_url: https://files.diariodarepublica.pt/1s/1959/12/28900/19511952.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:47:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 737b53fa04268cd7cc650bd543ab44f9a6edd05180814a113db690badd3bb8ab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,60 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:47:18Z'
+  checked_at: '2026-12-23T14:49:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42733
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/28900/19511952.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/28900/19511952.pdf)
+
+Com fundamento nas disposições do artigo 3.º do Decreto-Lei n.º 24 914, de 10 de Janeiro de 1935, e mediante propostas aprovadas pelo Ministro das Finanças, nos termos do mesmo artigo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º São autorizadas as repartições da Direcção-Geral da Contabilidade Pública junto dos Ministérios abaixo designados a mandar satisfazer, em conta da verba de despesas de anos económicos findos, inscrita nos respectivos orçamentos do actual ano económico, as quantias seguintes:
+
+Ministério das Finanças .
+
+Despesas de conservação de imóveis do ano de
+
+1958 a liquidar pela Direcção-Geral da Fazenda
+
+Pública ...c.clccccccclc . 2.456$00 Despesas resultantes de um acidente em serviço sofrido em 1958 por um chefe de serviço da
+
+Alfândega de Lisboa . . ....ccico.. 15.902$40
+
+18.358$40 Ministério do Exército
+
+Encargo do ano de 1958 respeitante à pensão de reserva que deixou de ser abonada a um falecido capitão do quadro de reserva . .... 2.669$60
+
+Ministério da Marinha
+
+Despesas referentes a pessoal e a pagamento de serviços e diversos encargos que no ano de
+
+1958 deixaram de ser liquidados por diversos serviços e unidades de marinha ....... 135.853$80
+
+Ministério dos Negócios Estrangeiros
+
+Despesas dos anos de 1945, 1948 e 1958 de di- .
+
+versas embaixadas e consulados . ...... 77.239$50
+
+Ministério das Comunicações
+
+Eneargo do ano de 1958 referente a força motriz do aeroporto de Santa Maria ...... 529.701$60
+
+763.822$90 Art. 2.º Fica igualmente autorizada a 8.º Repartição da Direcção-Geral da Contabilidade Pública a mandar satisfazer, em conta da dotação inscrita na alínea b) do n.º 3) do artigo 95.º, capítulo 7.º, do actual orçamento do Ministério das Obras: Públicas, a quantia de 1.440$, referente a salários devidos aos membros da comissão de peritagem que no ano de 1958 procedeu à avaliação de um prédio destinado à Direcção-“Geral dos Serviços de Urbanização.
+
+Publique-se e cumpra-se como nele se contém. Paços do Governo da República, 17 de Dezembro de 1959. — Américo Deus Ropeigues THoMaz — António de Oliveira Salazar — Pedro Theotónio Pereira — Júlio Carlos Alves Dias Botelho Moniz — Arnaldo Schulz — João de Matos Antunes Varela — Antônio Manuel Pinto Barbosa — Afonso Magalhães de Almeida Fernandes — Fernando Quintanilha Mendonça Dias — Eduardo de Arantes e Oliveira — Vasco Lopes Alves — Francisco de Paula Leite Pinto — José do Nascimento Ferreira Dias Júnior — Carlos Gomes da Silva Ribeiro — Henrique Veiga de Macedo — Henrique de Miranda Vasconcelos Martins de Carvalho.

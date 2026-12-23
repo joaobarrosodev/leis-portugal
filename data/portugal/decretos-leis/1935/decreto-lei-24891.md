@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24891-1935-467858
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/24891-1935-467858
+  content_url: https://files.diariodarepublica.pt/1s/1935/01/00700/00630063.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:10:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5c08d233a4031533beeb8108ee4a8513da74c9cdb1c89efd62d049c12ff1312e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +88,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:10:48Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 24891
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/00700/00630063.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/01/00700/00630063.pdf)
+
+Usando da faculãâade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É autorizado o Banco de Angola a contra-tar com quaisquer corpos ou corporações administrativas, associações, corporações e ainda com quaisquer colectividades com fins de utilidade pública empréstimos destinados a melhoramentos locais, construções e obras de reconhecida necessidade, observados os termos aplicáveis da Reforma Administrativa Ultramarina.
+
+§ 1.º Os empréstimos referidos nesto artigo, quando celebradus a longo prazo, poderão ser expressos em obrigações amortizáveis, que o Banco em qualquer tempo mobilizará, total ou parcialmente.
+
+' 8 2.º O Banco não poderá imobilizar nas referidas operações e outras da mesma natureza, que já tenha celebrado, mais -de 40 por cento do seu capital social.
+
+Art. 2.º As quantias dos empréstimos a que se refere o artigo anterior serão postas à disposição das entidades nêle mencionadas, nos prazos e condições a estipular nos respectivos contratos, em escudos metropolitanos ou angolares, conforme se destinem a pagamentos no exterior da colónia de Angola ou a despesas que dentro desta se realizem e não importem transferência.
+
+Art. 3.º Os empréstimos previstos no artigo 1.º dêste decreto só poderão ser realizados se os mutuários, nos respectivos contratos, derem garantias idóneas e suficientes, como tais consideradas pelo Banco, para o pontual e exacto pagamento de todos os encargos respeitantes aos mesmos empréstimos.
+
+§ 1.º À colónia de Angola não pode prestar o seu aval às operações de crédito no presente decreto referidas.
+
+§ 2.º As entidades devedoras poderão dar como garantia ao Banco de Angola as consignações de quaisquer receitas ou rendimentos próprios, observados os termos aplicáveis da Reforma Administrativa Ultramarina.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no a Boletim Oficial» da colónia de Angola.
+
+Paços do Govêrno da República, 9 de Janeiro de 1935. — AnTóxIO ÓscaR DE Fragoso CARMONA — Antónto de Oliveira Salazar — Henrique Linhares de Lima — Manuel Rodrigues Júnior — Abilio Augusto Valdez de Passos e Sousa — Aníbal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Eusébio Tamagninit de Matos Encarnação — Sebastião Garcia Ramires — Rafael da Silva Neves Duque.

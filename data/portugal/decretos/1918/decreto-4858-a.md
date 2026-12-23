@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4858-a-1918-626599
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4858-a-1918-626599
+  content_url: https://files.diariodarepublica.pt/1s/1918/10/21401/00010001.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:24:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fe343a3cdf37b5526a4a30ed5c5a13537129c9994811ce0d850db01252c396f7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:24:32Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4858-A
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/21401/00010001.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/10/21401/00010001.pdf)
+
+Em virtude de medidas profiláticas que urge tomar pela Secretaria de Estado da Guerra contra a epidemia que grassa no pais;
+
+Sendo necessário, para isso, habilitá-la com os recur-£os precisos para acudir às respectivas despesas durante o ano económico corrente ;
+
+E usando das: faculdades concedidas*ao Govêrno pelas autorizações parlamentares -contidas nas leis n.º 373, de 2 de Setembro de: 1915, e 491, de 12 de Março de 1916:
+
+Em nome da Nação o Govêrno da República Portuguesa decreta, e eu promulgo, para valor como lei, o seguinte :
+
+Artigo 1.º E-aberto na Secretaria de Estado das Financas, a favor da Secretaria de Estado da Guerra, um crédito extraordinário de 100.000$, que constituirá o capítulo 5.º da despesa extraordinária do orçamento da segunda daquelas Secretarias de Estado pára o ano económico de 1918-1919, sob a rubrica «Despesa extraordinária de saúde à cargo da Secretaria de Estado da Guerra, por motivo de epidemia».
+
+Art. 2.º isto decroto entra imediatamento cm vigor. Art. 8.º Fica revogada a legislação em contrário..' Os Secretários de Estado de todas as Repartições assim o entendam e façam cumprir e publicar. Paços do Govêrno da República, 28 de “Setembro de 1918. — Sipóxio Pars—João Tamagnini de Sousa Barbosa — Alberto Osório de Castro — Amilcar de Castro Abreu e Mota — João do “Canto e Castro Silva Antunes — Joaquim do Espirito Santô Lima — Joaquim Mendes do Amaral — Alexandre José Botelho de Vasconcelos e Sá -— José Alfredo Mendes de. Magalhães — Henrique Forbes de Bessa— Eduardo Fernandes de Oliveira.
+
+Éste suplemento é distribuído com 0 «Diário do Govêrno» de 22 de Outubro de 1948. LADA A ANA A A A A A AAA A AA VA VA VAVA AAA A AA AR)

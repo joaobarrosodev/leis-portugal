@@ -123,7 +123,7 @@ Nota curricular
 
 Ana Maria Gonçalves de Oliveira Rodrigues Faustino
 
-Data de nascimento: 20 de junho de 1970
+Data de nascimento: [data]
 
 Formação Académica
 

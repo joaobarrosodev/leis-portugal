@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3566-1917-512220
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3566-1917-512220
+  content_url: https://files.diariodarepublica.pt/1s/1917/11/20100/11371137.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:54:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 25d5bb870edf345c3f12316687cfebf635787ac636fa6844fce5b75e577d208d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:54:45Z'
+  checked_at: '2026-12-23T14:47:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3566
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20100/11371137.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/20100/11371137.pdf)
+
+Considerando a precária situação em que se encontram os professores primários do Estado da “Índia;
+
+Sendo inteiramente justo conceder a estes prestimosos funcionários um. razoável aumento.de vencimento;
+
+"* Ouvido o Conselho de Ministros; o .
+
+Usando da faculdade concedida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa: ..
+
+Hei por bem, sob proposta do Ministro das Colônias, decretar o seguinte:
+
+Artigo 1.º Os professores primários do Estado da Índia, incluindo os adjuntos, serão divididos em. três classes, sem quadros fixos, efectuando-se a promoção de uma a outra classe por períodos sexenais de efectivo serviço, a contar da data dêste decreto.
+
+- § 1.º De três em três anos haverá tambêm uma promoção por distinção à classe imediata.
+
+8 2.º A promoção dos professores por distinção far-se há por proposta do inspector primário, confirmado “pelo Conselho Inspector de Instrução Pública, com fundamento em relevantes serviços. prestados ao ensino, quer pelo aproveitamento de maior número de alunos, quer ainda pela elaboração de melhores trabalhos pedagógicos. -
+
+- § 3.º As promoções por distinção só poderão ser propostas depois de quatro anos de bom e efectivo serviço na classe.
+
+| Art. 2.º Os vencimentos correspondentes às elasses dos professores serão os seguintes:
+
+1.º Classe —: Categória 2008, exercício 54300
+
+2.º Classe — Categoria 1804, exercício 335850
+
+3.º Classe — Categoria 1608, exercício 10300
+
+Art. 3.º Para o efeito dos vencimentos são equipara-“dos aos professores de 3.º classe os, professores de marata e também os de guzerate, percebendo o actual o vencimento único que lhe está estipulado, o qual continuará a ser considerado de categoria para efeitos de aposentação.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 17 de - Novembro de 1917. —BEeRNaRDINO MACHADO — Ernesto - Jardim de Vilhena.

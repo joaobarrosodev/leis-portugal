@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28095-1937-433458
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/28095-1937-433458
+  content_url: https://files.diariodarepublica.pt/1s/1937/10/24400/10911092.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:46:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0f780559b24cf3498f9477045f049e3f96bd438fca2305e887bae2b7c869d6b3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -84,18 +87,34 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:46:27Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 28095
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/10/24400/10911092.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/10/24400/10911092.pdf)
+
+Têm sido publicadas diversas medidas com o fim de promover o desenvolvimento do turismo na Tlha de S. Miguel, reconhecendo-se no entanto ser ainda conveniente tornar extensivo a todos os navios de passageiros, em certas circunstâncias, o regime de isenção já estabelecido para os navios de' turismo e excursão no decreto n.º 24:459, de 3 de Setembro de 1934.
+
+Facilita-se dêste modo a frequência do pôrto de Ponta Delgada aos navios cujas rotas passam próximo, ficando assim os seus passageiros com a possibilidade de conhecerem e admirarem as belezas naturais da Ilha, se os navios se demorarem o tempo suficiente ou se os passageiros se munirem de bilhetes de excursão que lhes permitam regressar ou continuar a viagem noutro navio da mesma emprêsa.
+
+Nestas condições: ! Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. No pôrto de Ponta Delgada, os navios de passageiros que não realizem quaisquer outras ope-A A A rr DE Err FE rr rr rações comerciais além do embarque e desembarque de passageiros são isentos do imposto de tonelagem.
+
+S§ único. Mantém-se a isenção do imposto de tonelagem aos navios mencionados neste artigo, ainda que os passageiros em trânsito, ou que nêles embarquem, façam seguir para bordo pequenas quantidades de produtos regionais de pêso não superior a 30 quilogramas por passageiro, ou mostruários importados temporàâriamente e pertencentes à sua bagagem.
+
+Publique-se e cumpra-se como nãôle se contém.
+
+Paços do Govêrno da República, 19 de Outubro de 1937. — ANTÓNIO ÓscaR DE FRrAGOSO CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Joaquim José de Andrade e Silva Abranches — Francisco José Vieira Machado — António Faria Carneiro Pacheco — Pedro Teotónio. Pereira — Rafael da Silva Neves Duque.

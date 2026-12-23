@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4992-1918-182619
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4992-1918-182619
+  content_url: https://files.diariodarepublica.pt/1s/1918/11/25500/19581958.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:27:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3c78395d6ab299704c2c47dc3c4503d4a66908ff20820808d03767077f023c08
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:27:59Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4992
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/25500/19581958.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/25500/19581958.pdf)
+
+Não havendo no orçamento, 'em vigor, da, Secretaria do Estado da Guerra verba alguma por ondo possam ser pagas as despesas resultantes do movimento revolu- . cionário de 12 de Outubro próximo findo.: e
+
+Usando das autorizações concedidas pelas leis n.º 373, de 2 do Setembro de 1915, o 491, de 12 de Março de 1916:
+
+Em nomo da Nação, o Govêrno da. República Portuguesa decreti, o cu promulgo, para valer como lei, o seguinto : '
+
+Artigo 1.º Ti aborto na Secretaria do Estado das Finanças, à favor da Secretaria de Estado da Guerra, um crédito extraordinário da quantia de 56.000$, destinado a «Despesas extraórdinárias resultantes dos acontecimentos de 12 de Outubro de 1918», a qual, com. esta epígrafe, constituirá o capítulo 6.º da despesa extraordinária do orçamento da segunda daquelas Secretarias do Estado para o ano ctonómico de 1918-1919.
+
+Art. 2.º Íisto decreto entra imediatamente em vigor. Art. 3.º Fica rovogada a legislação em contrário.
+
+Os Secretários do Estado de todas as Repartições assim o tenham. entendido e façam cumprir e publicar. — Paços do Govêrno da República, 1 de Novembro do 1918. — Sipóxio Pars — António Bernardino Ferreira— Jorge Couceiro da Costa—João Tamagnini de Sousa Barbosa — Álvaro César de Mendonça — João do Canto e Castro Silva Antunes— António Caetano de Abreu Freire Egas Moniz— João Alberto Pereira de Azevedo Neves — Alexandre .José Botelho de Vasconcelos e Sá— José Alfredo Mendes de Magalhães — Henrique Forbes de Bessa — Eduardo Fernandes de Oliveira — José Jodo Pinto da Cruz Azevedo.

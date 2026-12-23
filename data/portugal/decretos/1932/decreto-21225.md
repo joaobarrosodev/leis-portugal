@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21225-1932-557051
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21225-1932-557051
+  content_url: https://files.diariodarepublica.pt/1s/1932/05/10900/08360836.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:49:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c00e2d0bda48cdcf98e5230e56fb97ac970ecceaf415789371b967842fd2ab7d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:49:28Z'
+  checked_at: '2026-12-23T14:48:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21225
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/10900/08360836.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/10900/08360836.pdf)
+
+Tornando-se necessário dar execução ao disposto no decreto n.º 20:383, de 22 de Setembro de 1931, que concede à marinha mercante nacional de longo curso O subsídio ao combustível, criado pelo decreto n.º 20:321, de 18 de Setembro de 1931;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, com fundamento no disposto no artigo 11.º do citado decreto n.º 20:321, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte:
+
+Artigo 1.º É inscrita no capítulo 6.º do orçamento do Ministério da Marinha para o corrente ano económico a quantia de 5:000.000$, a qual se desereverá sob a rubrica «Protecção à marinha mercante» e sub-rubrica «Subsídio ao combustível, nos termos do deereto n.º 20:321, de 18 de Setembro de 1931», e constituirá o:n.º 5) e respectiva alínea a) do artigo 78.º do citado orçamento, devendo em contrapartida ser inscrita igual quantia no capítulo 4.º, artigo 92.º «Receitas da marinha mercante», do orçamento geral das receitas do Estado.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento é execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do CGovêrno da República, em 30 de Abril de 1932. — AxTÓNIO ÓSCAR pe Fragoso Carmona — Domingos Augusto Alves da Costa Oliveira — Mário Pais de Sousa — José de Almeida Eusébio — António de Oliveira Salazar — António Lopes Mateus — Luiz António de Magalhâis Correia— Fernando Augusto Branco— João Antunes Gutmardis — G'ustavo, Cordeiro Ramos — Henrique Linhares de Lima.

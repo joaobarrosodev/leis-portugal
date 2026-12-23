@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:45822
 title: Autorização da CNPD n.º 5632/2012
 short_title: null
-summary: Sónia Pimenta Alves — estudo observacional
+summary: '[nome] — estudo observacional'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Sónia Pimenta Alves'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 5445/2012
 AUTORIZAÇÃO N.° S6 3 212012 1. Do Pedido
-Sónia Pimenta Alves, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar os "Processos de Atenção e Inibição Seletiva na Esquizofrenia: Estudos Experimentais".
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar os "Processos de Atenção e Inibição Seletiva na Esquizofrenia: Estudos Experimentais".
 Serão incluídos aproximadamente 25 doentes, com idades compreendidas entre os 18 e ao 65 anos, diagnosticados com esquizofrenia e a receber acompanhamento médico no Hospital
 Sobral Cid - Centro Hospitalar e Universitário de Coimbra, bem como um grupo de controlo de 25 pessoas, emparelhado quanto ao género, idade e nível de instrução, sem a psicopatologia.
 A participação no estudo consiste na resposta pelo titular dos dados a vários questionários para avaliar o seu estado mental, sintomas, quociente de inteligência, capacidade de memória e de atenção, assim como na realização de quatro sessões, nas quais o participante no estudo irá responder a vários estímulos visuais. Todas as sessões terão lugar no Hospital Sobral Cid -
@@ -106,7 +106,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30º da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Sónia Pimenta Alves
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliar os "Processos de Atenção e Inibição Seletiva na
 Esquizofrenia: Estudos Experimentais"
 Categoria de Dados pessoais tratados: código do participante, dados demográficos (idade, sexo e nível de instrução), resposta à entrevista clínica estruturada para transtornos de eixo I do DSM-IV-TR, Mini Mental State Examination, Positive and Negative Syndrome Scale,

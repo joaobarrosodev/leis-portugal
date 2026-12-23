@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3280-1917-496936
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3280-1917-496936
+  content_url: https://files.diariodarepublica.pt/1s/1917/08/13000/06070607.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:39:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a6d5fb3fefa106af2b235d1f9aadcf26d485776a00b11d0a444acbaeb5a6ca8e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:39:19Z'
+  checked_at: '2026-12-23T14:46:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3280
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/08/13000/06070607.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/08/13000/06070607.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos termos do artigo 104.º da lei de 20 de Abril de 1911, hei por bem decretar que à Câmara Municipal do | concelho de Viseu seja cedida, a título de venda, parte dum terreno sito à Fonte Arcada, pertencente à Quinta de Fontelo, que faz parte dos bens denominados da Mitra, arrolados em conformidade da citada lei, e cuja área total é de 26:800 metros quadrados, tal como se descreve e delimita na planta junta ao processo (terreno que faz parte daqueles que na mesma quinta foram arrendados ao Ministério do Fomento por decreto de 23 de Maio de 1914 para a instalação de um pôsto zootécnico), a fim de ali construir um edifício destinado a escolas de ensino primário com jardim anexo e avenida de ligação com aquela cidade, pela. quantia de 1;7868, Câmara Municipal à Comissão Central de Execução da supracitada Lei da Separação do Estado das Igrejas, por intermédio da sua delegada no concelho de Viseu, devendo exarar-se na respectiva escritura as cláusulas seguintes:
+
+1,º Que a Câmara Municipal de Viseu fica obrigada a mudar a casa de arrecadação ou depósito de forragens, que naquele terreno se encontra, para o local que o director do Pôsto Zootécnico de Viseu mais próprio e conveniente entender dentro da mesma quinta na parte arrendada àquele Pôsto.
+
+2.º Que o terreno denominado Horta (que consta de dois pedaços de terra regadia junto do Paço Fontelo) passe a fazer parte do arrendamento feito ao Ministério do Fomento por decreto de 23 de Maio de 1914, ficando a renda anual, que por êsse decreto é de 35038, reduzida a 322830, na certeza de que esta encorporação no arrendamento da citada Horta e abatimento de renda só se realizarão e começarão a ter vigor desde que a Câmara Municipal de Viseu tome pósse do terreno atrás aludido.
+
+Paços do Govêrno da República, 7 de Agosto de 1917. — BERNARDINO MACHADO — Alexandre Braga.
+
+——— DCE ———

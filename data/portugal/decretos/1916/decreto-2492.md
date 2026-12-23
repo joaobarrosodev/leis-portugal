@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2492-1916-270197
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2492-1916-270197
+  content_url: https://files.diariodarepublica.pt/1s/1916/07/13300/06630663.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:31:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 85e14b96befd9da9b813602f1322549d64cc7ce01f32db43a18994c08874e9c0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:31:38Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2492
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/13300/06630663.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/07/13300/06630663.pdf)
+
+Atendendo ao que fui representado pela Sociedade de Lanificios de Oeiras, Limitada: hei por bem, sob proposta do Ministro das Finanças, de acôrdo com a consulta do Conselho do Serviço Técnico Aduaneiro, eusando “da faculdade que me confere a lei n.º 873, de 2 de Se- . tembro de 1915, decretar o seguinte:
+
+Artigo 1.º Vica permitida a exportação de fio de lã fabricado com lãs penteadas procedentes de França ou do Inglaterra, quando a exportação seja para êsses mesmos países o feita pelos próprios importadores da matéria prima. .
+
+Art. 2.º Da importância dos direitos cobrados sôbre sob a declaração de se destinarem a ser convertidas em fio, se restituirá, por cada 90 quilogramas de fio exportado para qualquer daqueles países, dentro do prazo de um ano a contar da data em que tiver sido despachada, a matéria prima, a parte dos aludidos direitos de importação correspondente a 100 quilogramas de lã penteada.
+
+Art. 3.º O pagamento das restituições a que se refere o artigo antecedente será realizado, mediante os competentes títulos, por encontro nos direitos da lã penteada importada pelos fabricantes do fio exportado, nas condições estabelecidas no mesmo artigo.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 3 de Julho de 1916. BernarDISO MACHADO — Antônio José de Almeida.

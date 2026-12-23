@@ -138,7 +138,7 @@ Nota curricular de João do Vale Teixeira
 
 Nome: João do Vale Teixeira.
 
-Data de nascimento: 11 de junho de 1954.
+Data de nascimento: [data].
 
 2 - Formação académica:
 
@@ -192,7 +192,7 @@ Nota curricular de José Manuel da Silva dos Reis
 
 Nome: José Manuel da Silva dos Reis.
 
-Data de nascimento: 5 de janeiro de 1959.
+Data de nascimento: [data].
 
 2 - Formação académica:
 

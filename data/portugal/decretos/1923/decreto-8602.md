@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8602-1923-326971
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8602-1923-326971
+  content_url: https://files.diariodarepublica.pt/1s/1923/01/01900/01090110.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:31:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ae0fe758779839237d3a5210ab5931a913e5a61ced9b53cb3425772cf0b620b9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:31:06Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8602
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/01900/01090110.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/01/01900/01090110.pdf)
+
+Atendendo no elevadíssimo preço dos reagentes em pregados nas análises executadas no laboratório anex à 3.º Repartição da Direcção Geral das Alfandegas ;
+
+Considerando que o: Estado está sofrendo sensivel pre juízo, continuando a manter os preços estabelecidos n decreto de 17 de Março de 1911;
+
+Considerando mais que o Estado apenas recebe 5 por cento dessas importâncias, em conformidade com artigo 59.º do decreto n.º 4:560, de 8 de Julho de 1918
+
+Bei por bem, sob proposta do Ministro das Finanças e usando da faculdade que me confere o § único do ai tigo 2.º do citado decreto n.º 4:560, de 8 de Julho d 1918, decretar o seguinte:
+
+Artigo 1.º Os preços das análises. para efeitos fiscai! realizadas no laboratório junto da 3.º Repartição da D recção Geral das Alfândegas, nos casos em que nã tenham de ser feitas ex oficio, são os seguintes:
+
+Anélises qualitativas. . . .. . 20500
+
+Análises quantitativas, pela dosagem de um elemento . . ... 30800
+
+Por cada elemento a mais . 10800
+
+Art. 2.º Os preços das análises solicitadas por parí vulares, nos termos do artigo 57.º do decreto n.º 4:56 serão estipulados no acto do pedido e conforme a natareza das mesmas análises.
+
+Art. 8.º Os preços das verificações de exactidão de termómetros, densimetros e instrumentos análogos será de 25 e os dos ebuliómetros e semelhantes de 48, quando tais verificações sejam solicitadas por particulares.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 27 de Janeiro de 1923. — AnTÓNIO JOSÉ DE ALMEIDA Vitorino Máximo de Carvalho Guimardes.

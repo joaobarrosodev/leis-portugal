@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52014
 title: Autorização da CNPD n.º 1726/2013
 short_title: null
-summary: MANUEL ALBERTO DE JESUS — Videovigilância - Instalações - Rua Estácio Veiga nº 19 - Tavira
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MANUEL ALBERTO DE JESUS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,8 +79,8 @@ Processo 1°327081
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 17 Z6 12013
-Manuel Alberto de Jesus veio notificar um tratamento de dados de videovigilância na
-Rua Estácio da Veiga n°19, 8800-347 Tavira.
+[nome] veio notificar um tratamento de dados de videovigilância na
+[morada].
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 2 câmaras no interior do estabelecimento abrangendo zona de mesas.
 Através da deliberação n.º 61/2004, de 19 de abril('), a CNPD estabeleceu os principios sobre tratamento de dados de videovigilância.
@@ -104,7 +104,7 @@ As imagens não podem servir para controlo do desempenho profissional dos trabal
 Não se autoriza a recolha de imagens na zona de mesas, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais.
 Contudo, a CNPD ressalva a possibilidade de recolocação das câmaras para que se capte apenas a zona de caixa e balcão de atendimento e acessos às instalações sem que se capte nunca a zona de mesas.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.º 2 e 28.° n.º 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Manuel Alberto de Jesus.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

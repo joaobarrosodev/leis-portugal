@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/39339-1953-639900
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/39339-1953-639900
+  content_url: https://files.diariodarepublica.pt/1s/1953/08/18800/11231123.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:34:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d4d7bc17946c0449c0b160c6da0457ab8171ad0581a23a02fa8d7ade97e86f90
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:34:45Z'
+  checked_at: '2026-12-23T14:49:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 39339
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/08/18800/11231123.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/08/18800/11231123.pdf)
+
+Considerando que a Emissora Nacional de Radiodifusão necessita emitir sinais horários com rigor de 0,01 de segundos ;
+
+Considerando que os sinais horários rigorosos são de utilidade pública e servem um grande número de entidades. tais como caminhos de ferro, correios, serviços meteorológicos, geodésicos, etc.;
+
+Considerando que foi adjudicada à firma Siemens Companhia de Electricidade o fornecimento de uma instalação horária; :
+
+Considerando que a sua montagem e afinação abrange os anos económicos de 1953, 1954 e 1955;
+
+Tendo em vista o disposto no artigo 4.º e § único do Decreto-Lei n.º 27 563, de 13 de Marco de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Emissora Nacional de Radiodifusão a celebrar contrato com a casa Siemens Companhia de Electricidade para o fornecimento de uma instalação horária e de frequência normal do tipo bastidor BN 7002. contendo um relógio de quartzo, pela importância de 250.000$.
+
+Art. 2.º O encargo total da instalação será satisfeito nos anos econômicos de 1953, 1954 e 1955, mediante o pagamento de 50.000$, 150.000$ e 50.000$, respeetivamente.
+
+Publique-se ecumpra-se como nele se contém.
+
+Paços do Governo da República, 29 de Agosto de 1953. — Fraxcisco Hierxo CRAvEIRO LOPES — António de Oliveira Salazar — Artur Águedo de Oliveira.

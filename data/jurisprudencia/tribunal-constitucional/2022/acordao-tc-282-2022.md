@@ -121,9 +121,9 @@ O presente recurso tem como fundamento as seguintes questões:
 
 a) Apreciação da violação do art. 32.º, n.º 8 da Constituição da República Portuguesa e consequente inconstitucionalidade dos arts. 125.º, 126.º, n.º 3 do CPP, com a interpretação que foi aplicada na decisão recorrida, em termos de não determinar a nulidade da prova obtida mediante abusiva intromissão na vida privada do Recorrente, sem o seu consentimento, julgando válida a prova documental junta a fls. 4 a 80 (documentos que instruíram a denúncia criminal que está na génese do presente processo).
 
-O Recorrente faz notar ao Tribunal ad quem que o modo como foram obtidos os documentos juntos a fls. 4 a 80 chegou ao conhecimento do Recorrente e do processo apenas na fase de julgamento, no decurso da diligência de inquirição da testemunha Elisa da Conceição Mendes da Silva.
+O Recorrente faz notar ao Tribunal ad quem que o modo como foram obtidos os documentos juntos a fls. 4 a 80 chegou ao conhecimento do Recorrente e do processo apenas na fase de julgamento, no decurso da diligência de inquirição da testemunha [nome].
 
-Neste âmbito, admitiu a referida testemunha Elisa da Silva, em sede de audiência de julgamento, que os documentos juntos com a denúncia que deu causa a este processo crime estavam na posse do Arguido A., depositados no escritório de sua casa (cfr. declarações gravadas da audiência de julgamento através do sistema, "H@bilus Media Studio" com duração de 00:41:05, com início às 16:29:55 e termo às 17:11:01, no dia 18 de setembro de 2018, com a referência 20180918162954_5510089_2870513):
+Neste âmbito, admitiu a referida testemunha [nome], em sede de audiência de julgamento, que os documentos juntos com a denúncia que deu causa a este processo crime estavam na posse do Arguido A., depositados no escritório de sua casa (cfr. declarações gravadas da audiência de julgamento através do sistema, "H@bilus Media Studio" com duração de 00:41:05, com início às 16:29:55 e termo às 17:11:01, no dia 18 de setembro de 2018, com a referência 20180918162954_5510089_2870513):
 
 Referiu a testemunha o seguinte: […]
 
@@ -131,9 +131,9 @@ Assim, por desconhecer o modo como foram tais documentos obtidos, não poderia o
 
 Sem prejuízo e, após ter tomado conhecimento do modo de obtenção dos documentos, o Recorrente suscitou, em sede de audiência de julgamento, a questão da valoração de prova ilicitamente obtida, nomeadamente, em sede de alegações finais (cfr. declarações gravadas da audiência de julgamento através do sistema, "H@bilus Media Studio" com duração de 00:35:32, com início às 15:05:14 e termo às 15:40:20,. no dia 17 de janeiro de 2020, com a referência 20200117150446.5510089.2870513): […].
 
-Aliás, consubstanciando a prova em causa numa subtração de documento, por decorrência lógica, não seria sequer exigível ou expectável que o Arguido soubesse, em momento anterior ao depoimento da testemunha Elisa Silva, quem foi o autor, o modo e a altura em que os referidos documentos foram subtraídos.
+Aliás, consubstanciando a prova em causa numa subtração de documento, por decorrência lógica, não seria sequer exigível ou expectável que o Arguido soubesse, em momento anterior ao depoimento da testemunha [nome], quem foi o autor, o modo e a altura em que os referidos documentos foram subtraídos.
 
-O que não se descarta e é, entende o Recorrente, evidente, é que a própria Elisa Silva admitiu que os obteve sem qualquer autorização do Arguido e os retirou do seu escritório pessoal, sem que por este tenha sido autorizada e desse facto tivesse dado conhecimento ao Arguido.
+O que não se descarta e é, entende o Recorrente, evidente, é que a própria [nome] admitiu que os obteve sem qualquer autorização do Arguido e os retirou do seu escritório pessoal, sem que por este tenha sido autorizada e desse facto tivesse dado conhecimento ao Arguido.
 
 b) Apreciação da inconstitucionalidade dos artigos 61.º, n.º 1, alínea d), 125.º, 126.º, n.º 2, alínea a), todos, do Código de Processo Penal, por violação do artigo 32.º, n.º 1 da Constituição da República Portuguesa, com a interpretação que foi aplicada na decisão condenatória, no sentido de admitir no processo penal como prova, documentos fiscalmente relevantes obtidos, ao abrigo do dever de cooperação previsto no artigo 9.º, n.º 1, do Regime Complementar do Procedimento de Inspeção Tributária e Aduaneira e no artigo 59.º, n.º 4, da Lei Geral Tributária, no âmbito de uma inspeção tributária realizada a um contribuinte, durante a fase de inquérito de um processo criminal pela prática de crime fiscal movido contra o contribuinte inspecionado e sem o prévio conhecimento ou decisão da autoridade judiciária competente.
 

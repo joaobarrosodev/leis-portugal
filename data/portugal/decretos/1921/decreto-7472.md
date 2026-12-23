@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7472-1921-359876
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7472-1921-359876
+  content_url: https://files.diariodarepublica.pt/1s/1921/04/08800/06630663.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:18:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 27350fbd9fbbf4a73c144dfa01db84c25b786b58a887d19367d37fed52c54933
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:18:22Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7472
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/04/08800/06630663.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/04/08800/06630663.pdf)
+
+Tendo sido apresentadas diversas reclamações contra as quantias fixadas, para o ano de 1920, como isentas do ' pagamento da taxa progressiva, nos termos do artigo 17.º da lei n.º 1:135, de 31 de Março último;
+
+Tendo ouvido o parecer da Comissão Central de Pescarias, e usando das faculdades que me conferem o artigo 17.º e & 2.º do artigo 2.º da referida lei n.º 1:135, de 31 de Março próximo passado, e n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919:
+
+Hei por bem, sob proposta dos Ministros das Finan-«as e da Marinha, decretar o seguinte: ,
+
+Artigo 1.º As despesas da indústria da pesca ficam, para efeito de descontos, avaliadas para o ano de 1920 da forma seguinte:
+
+Cercos americanos movidos a vapor ou per outro propulsor mecánico, por mês de pesca. . . .. . « 16.605$00
+
+Cêrcos americanos movidos à vela ou a remos, por mês de pesca. . 12.500$00
+
+Traineiras movidas a vapor ou por outro propulsor mecânico, por mês de pesca ...... +. 3380800
+
+Traineiras movidas à vela ou a vemos, por mês de pesca 2.500$00
+
+Armações de sardinha à valenciana .
+
+duplas, por mês de pesca . .. 4000500
+
+Armações de sardinha à valenciana simples, por mês de pesea .. . . 3.000$00
+
+Grandes xávegas, por mês de pesca e por cada companha . . .. . 10.009$00
+
+Armações de atum de direito e revés, por temporada de pesca . . 80.000$00
+
+Armações de atum só de direito ou revés, por temporada de pesca 60.000$00
+
+Qualquer arte não especificada, por ....
+
+mês de pesca. . cc 1.500$00 -.
+
+. 663 Art. 2.º Fica revogada a legislação em contrário.
+
+- Os Ministros das Finanças o. da Marinha assim o teuham entendido e façam executar. Paços do Govêrno da República, 28 de Abril de 1921. — Antóxio José DE-ALMEIDA — Antonio Maria da Silva — Fernando Berderode.

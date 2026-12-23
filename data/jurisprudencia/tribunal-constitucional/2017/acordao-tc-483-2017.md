@@ -283,7 +283,7 @@ Candidatura: Assembleia De Freguesia De Silvares São Martinho
 
 Os cidadãos subscritores da presente propositura declaram, por sua honra, para efeitos do disposto no n.º 3 do artigo 19.º da Lei Orgânica n.º 1/2001, de 14 de agosto, serem proponentes da candidatura à eleição acima identificada, manifestando a sua vontade de aceitar e apoiar a lista constituída pelos cidadãos que constam da lista anexa.
 
-Primeiro proponente: (Nome completo): António Soares, CC/BI n.º 02900443-8ZY3, freguesia: Silvares São Martinho, número de eleitor 2566
+Primeiro proponente: (Nome completo): António Soares, CC/BI n.º [número], freguesia: Silvares São Martinho, número de eleitor 2566
 
 Assinatura [consta assinatura manuscrita]”.
 

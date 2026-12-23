@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2482-1916-269853
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2482-1916-269853
+  content_url: https://files.diariodarepublica.pt/1s/1916/06/12900/06400640.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:30:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0927dd18061f74913db15effaadba95d077cd63747fc4d84e13bf585a8021528
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:30:53Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2482
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/12900/06400640.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/06/12900/06400640.pdf)
+
+Considerando que grande número de escolas móveis, instituídas por deereto com fôrça de lei de £9 de Março de 1911, e organizadas por decreto de 12 de Agosto de 1913, se encontram funcionando há dois anos, tendo-se “matriculado nelas alunos que, sendo analfabetos no primeiro ano, no actual ano lectivo constituém os cursos chamados de aperfeiçoamento ;
+
+Considerando que à maioria dos alunos dêstes cursos tem sido ministrado o ensino das matérias sôbre que versa o exame do 1.º grau de instrução primária, e ainda o doutras mencionadas no artigo 1.º do citado deereto de 12 de Agosto de 1918;
+
+Considerando que este decreto não fixa o prazo do encerramento destas missões, cuja duração a prática tem “demonstrado não dever ir alêm de dois anos;
+
+Considerando que aos alunos das escolas móveis, em virtude do ensino que elas prestam e da função que exercem, se deve permitir à aquisição do certifeado do exame do 1.º grau.
+
+JE considerando que, dada a sua natureza de escolas oficiais, semelhantes às escolas fixas, não seria justo que aquele cxame fôsse realizado em outras escolas, o quo, alêm de não ser aconselhado pelas exigências do ensino, tornaria dificil a obtenção do referido certificado do “ cxamo do 1.º grau, visto que muitas escolas móveis se encontram funcionando a grandes distâncias das povoações onde o cxame costuma realizar-se;
+
+Considerando, finalmente, que as escolas móveis estão funcionando sob a direcção e fiscalização duma inspeeção privativa: :
+
+Hei por bem, sob proposta do Ministro de Instrução Pública, e usando da faculdade que me confere o 2.º 3.º do artigo 47.º da Constituição Política da República Portuguesa, decretar:
+
+1.º De 15 a 31 de Julho poderão efectuar-se nas escolas móveis exames sobre as matérias do exame do 1.º grau de instrução primária, o
+
+2.º Os professores das escolgs móveis enviarão até 30 de Junho, à Inspecção das mesmas escolas, relação contendo nome, filiação, idade e naturalidade dos alunos que propõem para exame.
+
+3.º O júri dos exames será presidido pelo inspector das escolas móveis, ou por um seu delegado, que será sempre professyr das mesmas eseolas, e dele farão parte o professor da escola e um professor de escola fixa do concelho nomeado pelo Govêrno.
+
+O Ministro de Instrução Pública assim o tenha entendido e faça executar.: Paços do Gorarno da República, 28 de Junho de 1916.-= Bernardino Machado — Joaquim Pedro Martins. -

@@ -142,7 +142,7 @@ Notas curriculares
 
 Alexandra Catarina Cardoso de Oliveira Chamusca
 
-Data de Nascimento: 23 de setembro de 1970
+Data de Nascimento: [data]
 
 Habilitações
 
@@ -174,7 +174,7 @@ Produtora na TV 7 COLINAS - Audiovisuais, Lda. - Lisboa, Portugal: produção de
 
 Isabel Maria Oliveira Miranda
 
-Data de nascimento: 26 de setembro de 1979
+Data de nascimento: [data]
 
 Habilitações
 
@@ -214,7 +214,7 @@ Agosto 2003-maio 2004 - Santa Casa da Misericórdia de Coruche - Estágio Profis
 
 Gonçalo Correia Fonseca
 
-Data de Nascimento: 4 de janeiro de 1991
+Data de Nascimento: [data]
 
 Habilitações
 
@@ -258,7 +258,7 @@ Março 2021-março de 2023 - Jurista na Delicateplan - Consultoria e Engenharia,
 
 Ricardo Evangelista Magalhães da Costa
 
-Data de Nascimento: 22 de setembro de 1995
+Data de Nascimento: [data]
 
 Habilitações
 

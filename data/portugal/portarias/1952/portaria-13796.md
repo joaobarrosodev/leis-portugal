@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/13796-1952-427464
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/13796-1952-427464
+  content_url: https://files.diariodarepublica.pt/1s/1952/01/00500/00110011.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:20:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 55e902b73ad3ef3df218fce4de1aae0d8adcc8761c6883decd2d642406c62de0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:20:51Z'
+  checked_at: '2026-12-23T14:49:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 13796
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/01/00500/00110011.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1952/01/00500/00110011.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do artigo 91.º da Carta Orgânica do Ultramar Português, que sejam publicados no Boletim Oficial de todas as províncias ultramarinas, para nelas terem execução, d artigo 48.º e seu & 1.º do Decreto de 31 de Dezembro de 1864, o artigo 2.º e seus 88 2.º a 7.º da Lei n.º 1:670, de 15 de Setembro de 1924, e o Decreto n.º 12:596, de 30 de Outubro de 1926, com observância do seguinte:
+
+1.º À vistoria a que se refere o artigo 2.º da Lei n.º 1:670, de 15 de Setembro de 1924, será feita nos termos do § 1.º do artigo 48.º do Decreto de 81 de Dezembro de 1864 e a ela deverão assistir, além do pessoal que o municipio designar, o delegado de saúde e, no caso de não haver técnico privativo municipal, o - director das obras públicas ou um seu representante.
+
+2.º Compete à autoridade administrativa efectuar o despejo a que se refere o artigo 1.º do Decreto n.º 12:596, de 30 de Outubro de 1926, devendo esta requisitar, sendo necessário, o auxílio da polícia adiministrativa. o
+
+3.º As despesas feitas com as demolições deverão ser pagas pelos proprietários das construções, conforme conta que lhes for apresentada pelo município, e a falta. de pagamento dará lugar à cobrança coerciva da dívida, Os materiais que resultarem da demolição pertencem aos proprietários, mas só lhes serão entregues depois de pagas as despesas efectuadas com a mesma, podendo ser. vendidos em hasta pública no caso de não pagamento.
+
+Ministério do Ultramar, 9 de Janeiro de 1952. — O Ministro do Ultramar, Manuel Maria Sarmento Rodrigues. ,
+
+Para ser publicada no Boletim Oficial de todas as provincias ultramarinas. —M. M. Sarmento Rodrigues.

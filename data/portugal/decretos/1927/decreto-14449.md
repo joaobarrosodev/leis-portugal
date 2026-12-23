@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14449-1927-678235
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14449-1927-678235
+  content_url: https://files.diariodarepublica.pt/1s/1927/10/23200/20132013.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:20:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 85d4afb108789c2d1c46faf65cea37e226fb2e0e75501203b20e78d98be66dd2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:20:28Z'
+  checked_at: '2026-12-23T14:47:58Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14449
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/23200/20132013.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/10/23200/20132013.pdf)
+
+Sendo complexos os serviços a cargo da secretaria da policia administrativa de Lisboa, não sendo portanto justo que o respectivo secretário tenha categoria c vencimentos inferiores aos de chefo da secretaria da poli-
+
+8 SO casas
+
+| emo rc... 48 ô do 2550 a linha, acrescido do respectivo im-
+
+» ecc... a posto do gêlo, Os anúncios & que go reiterem or » ecasraa 65 1.º o 2.º do artigo 2.º do deoreto n.º 102128, de 24. 17-1984, têm 40 pos cento do abatimento, - cia de segurança pública e do secretário do conselho administrativo da mesma corporação;
+
+Considerando que o actual secretário da roferida policia administrativa tem trinta anos de labor policial com exemplar comportamento e elogios averbados em reconhecimento de serviços prestados;
+
+Tendo em consideráção a proposta do governador eivil de Lisboa;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, do 26 do Novembro de 1926, sob proposta dos Ministros de todas as Repartições:
+
+Hei por bem decretar, para valer como lei, o se guinte:
+
+Artigo 1.º O secretário da policia administrativa de Lisboa é equiparado em vencimentos de categoria o exercício ao chefe dos serviços da secretaria da polícia de segurança pública de Lisboa (comissário adjunto).
+
+Art. 2.º O encargo resultante deste decreto será satisfeito pelas disponibilidades das dotações ordamentais do corrente ano económico, iuscritos xo capítulo £.º, aztigo 20.º '
+
+Art. 8.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades à quem o conhecimento e execução do presente decreto com tôrça de lei pertencer o cumpram 6 façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da Ropública, em 17 de Outubro de 1927. — AntÓsvIO Uscar DE Fragoso Carmona — José Vicente de Freitas — Manuel Fodrigues Júnior — Judo José Sinel do Cordes — Abilio Augusto Valdês de Passos e Soust-— Amnelo Portela — António Maria de Bettencourt Rodrigues — Artur Ivens Ferraz — João Belo — José Alfredo Mendes de Mugalhães — Felisberto Alves Pecrosa.

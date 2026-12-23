@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16946-1958-341040
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16946-1958-341040
+  content_url: https://files.diariodarepublica.pt/1s/1958/12/26600/13911392.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:09:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3f1b0c596a93b6a8a3697ed5e9da290d116f95509a0c6f9d9909ca4721207ded
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:09:33Z'
+  checked_at: '2026-12-23T14:49:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16946
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/26600/13911392.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1958/12/26600/13911392.pdf)
+
+Manda o Governo da República Portuguesa. pelo Ministro do Ultramar, o seguinte:
+
+1.º Nos termos dos artigos 11.º, alínea A), e 16.º do Decreto n.º 35 770, de 29 de Julho de 1946, conjugados com o artigo 5.º do Decreto n.º 40 712, de 1 de Agosto de 1956, que o Governo da província de Timor abra um crédito especial de 340.000$, para reforço da verba do capítulo 12.º, artigo 258.º, alínea €) «Outras despesas extraordinárias — Para aquisição de um: avião destinado aos serviços de transportes aéreos da província e outras despesas inerentes», da tabela de despesa extraordinária do orçamento geral em vigor naquela província, tomando como contrapartida o saldo das contas de exercícios findos.
+
+2.º Nos termos do artigo 13.º do Deçretó n.º 35 TTO, de 29 de Julho de 1946, e da alínea e) do artigo 3.º do mesmo diploma, com a nova redacção que lhe foi dada pelo artigo 4.º do Decreto n.º 40 712, de 1 de Agosto de 1956, abrir em Moçambique um crédito especial da quantia de 1:150.000$, a adicionar à tabela. de despesa ordinária em. vigor naquela província, destinado a suportar os encargos com a execução gráfica de estatísticas demográficas e outras, a publicar pelos serviços de economia e estatística geral de Moçambique, tomando como contrapartida o excesso da cobrança sobre a previsão da receita verificado nas seguintes verbas do orçamento da receita ordinária do ano em curso:
+
+CAPÍTULO 2.º
+
+Impostos indirectos
+
+Artigo 14.º, alinea 6) «Direitos de exportação —
+
+Para qualquer outro destino» . +... .... 434.4473800
+
+CAPÍTULO 4.º
+
+Taxas — Rendimentos de diversos serviços — Diversos
+
+Artigo 59.º «Receitas eventuais e não especificadas» 298.830$00
+
+CAPÍTULO 7.º
+
+Reembolsos e reposições
+
+Artigo 95.º «Reembolsos, reposições e indemnizações à Fazenda Nacional não especificados» 416.723$00
+
+) 1:150.000$00 " Ministério do Ultramar, 9 de Dezembro de 1958. — Pelo Ministro do Ultramar, Carlos Krus Abecasis, Subsecretário de Estado do Fomento Ultramarino.
+
+Para ser publicada no Boletim Oficial de Moçambique e Timor. — Carlos Abecasis.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37087-1948-371067
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37087-1948-371067
+  content_url: https://files.diariodarepublica.pt/1s/1948/10/23300/10401040.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:38:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 270d465419b8382001c3dc920ae053c3d2d69015832ba968b83ba88dcf3ca122
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +85,94 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:38:15Z'
+  checked_at: '2026-12-23T14:47:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37087
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/10/23300/10401040.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/10/23300/10401040.pdf)
+
+O Estatuto do Ensino Profissional, aprovado pelo Decreto n.º 37:029, de 25 de Agosto de 1948, fixou, no seu artigo 228.º, as habilitações a exigir dos candidatos a professores adjuntos dos 8.º e 11.º grupos daquele ramo de ensino. Instituíram-se, em última análise, dois cursos, cujos planos importa definir mais precisamente.
+
+Nestas condições :
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º Os cursos das Faculdades de Letras destinados à preparação dos professores adjuntos dos 8.º e 11.º grupos do ensino profissional têm a constituição seguinte:
+
+8.º grupo
+
+1.º ano
+
+Filologia Portuguesa.
+
+Literatura Portuguesa.
+
+História Medieval.
+
+História de Portugal.
+
+Curso prático de Francês.
+
+2.º ano
+
+Filologia Portuguesa.
+
+Literatura Portuguesa.
+
+História Moderna e Contemporânea.
+
+História dos Descobrimentos e da Colonização Portuguesa. ' Curso prático de Francês.
+
+11.º grupo
+
+1.º ano
+
+Matemáticas Gerais.
+
+Geometria Descritiva e Estereotomia.
+
+Geografia Geral e Paleogeografia.
+
+Curso geral de Mineralogia e Geologia.
+
+Desenho Topográfico e Cartográfico.
+
+2.º ano
+
+Geografia de Portugal.
+
+Curso geral de Botânica.
+
+Curso geral de Zoologia.
+
+Desenho Aplicado às Ciências Biológicas.
+
+S§ único. As disciplinas de Matemáticas Gerais, Geometria, Descritiva e Estereotomia, curso geral de Mineralogia e Geologia, curso geral de Botânica, curso geral de Zoologia, Desenho Topográfico e Cartográfico e Desenho Aplicado às Ciências Biológicas serão frequentadas nas Faculdades de Ciências. |
+
+Art. 2.º À inscrição nas diferentes disciplinas fica subordinada às seguintes precedências :
+
+a) À inscrição na cadeira de História Moderna e Contemporânea depende de aprovação no exame de História Medieval;
+
+b) À inscrição na cadeira de Geografia de Portugal depende de aprovação no exame de Geografia Geral e Paleogeografia;
+
+c) Às inscrições no 2.º ano de cada uma das cadeiras de Filologia Portuguesa e de Literatura Portuguesa e do curso prático de Francês dependem de aprovação no exame do 1.º ano respectivo.
+
+Art. 3.º Às condições de admissão aos cursos de habilitação para professores adjuntos dos 8.º e 11.º grupos do ensino profissional são as estabelecidas na legislação em vigor para os candidatos que se destinam respectivamente à licenciatura em Filologia Românica e à licenciatura em Ciências Geográficas. !
+
+Art. 4.º À aprovação nos cursos a que respeita o presente diploma não corresponde qualquer grau universitário. !
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 6 de Outubro de 1948.— AnTÓNIO OSCAR 'DE FRAGOSO CARMONA — ÁAntónto de Oliveira Salazar — Fernando Andrade Pires de Lima.

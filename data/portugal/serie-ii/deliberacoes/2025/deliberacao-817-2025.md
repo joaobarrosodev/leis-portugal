@@ -107,7 +107,7 @@ Nota Curricular
 
 Maria Margarida Amaral Borges Machado Rego.
 
-Data nascimento: 02.05.1972
+Data nascimento: [data]
 
 Habilitações Académicas
 

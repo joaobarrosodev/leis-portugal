@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36350-1947-184267
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36350-1947-184267
+  content_url: https://files.diariodarepublica.pt/1s/1947/06/13600/05320532.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:29:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 25d5ed8b01aec0797cc1f5631d41f5e4e2fa4c46c01e8b5df333d40c996d5aeb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:29:34Z'
+  checked_at: '2026-12-23T14:48:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36350
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/06/13600/05320532.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/06/13600/05320532.pdf)
+
+Exigindo o desenvolvimento dos serviços de acção social da Obra das Mães pela Educação Nacional (O. M. E. N.) que as comissões distritais tenham duas vice-presidentes ;
+
+Nos termos do artigo 58.º do regimento da Janta Nacional da Educação, aprovado pelo decreto-lei n.º 26:611, de 19 de Maio de 1936;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. O artigo 12.º dos estatutos da Obra das Mães pela Educação Nacional (O. M. E. N.), aprovados pelo decreto n.º 26:893, de 15 de Agosto de 1986, passa a ter a seguinte redacção :
+
+Artigo 12.º As comissões d stritais são constio tuídas por uma presidente e duas vice presidentes, nomeadas pela direcção de entre as associadas efeetivas ou auxiliares, e pela presidente ou, na sua falta, pela vice presidente das comissões municipais da respectiva área.
+
+8 1.º O exercício permanente das funções da comissão distrital é assegurado por uma comissão executiva, constituída pela presidente, pelas vice-presidentes e por três vogais, sendo uma destas a presidente da comissão municipal da sede do distrito, que servirá de secretária, e eleitas as outras pela comissão distrital de entre as demais presidentes das comissões manicipais.
+
+8 2.º A comissão distrital reunirá uma vez por trimestre em assembleia ordinária, convocada com a antecedência mínima de oito dias, e a sua comissão executiva realizará quinzenalmente uma reunião.
+
+8 3.º As presidentes ou, na sua falta, as vice presidentes de todas as comissões distritais reunirão em sessão plenária com a junta central uma vez por ano.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 16 de Junho de | 1947, — António Oscar DE FRAGoso CARMONA — António de Oliveira Salazar — Fernando Andrade Pires de

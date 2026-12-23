@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6345-1920-633076
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6345-1920-633076
+  content_url: https://files.diariodarepublica.pt/1s/1920/01/01200/00490050.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:29:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6b7ef3839e06a5346b52b107a7b4473914da5a126e91e966fbe22e438e502c56
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:29:19Z'
+  checked_at: '2026-12-23T14:47:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6345
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/01/01200/00490050.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/01/01200/00490050.pdf)
+
+Nos termos do artigo 18.º da carta de lei de 9 de Setembro de 1908, a 4.º Direcção Geral da Marinha, pelos Depósitos de Marinha, entregou no Banco de Portagal a quantia de 38.360$88, proveniente de artigos de, material, cedidos a diversas estações oficiais.
+
+Sendo esta importância indispensável para aquisição de material que substitua o que foi cedido, em conformidade com a alínea 9) do n.º 10.º do artigo 34.º da citada carta de lei, cumpridas as formalidades da alínea a) do n.º 2.º do artigo 10.º do decreto com fôrça de lei, n.º 5:525, de 8 de Maio de 1919:
+
+Hei por bem, tendo ouvido o Conselho de Ministros e sob proposta do Ministro da Marinha, decretar que seja 50 aberto no Ministério das Finanças, devidamente registad 9 na Direcção Geral da Contabilidade Pública, a favor Ministério da Marinha, um crédito especial de 38.36083% a fim de reforçar o capítulo 2.º, artigo 9.º, da tabela d? despesa ordinária de Marinha no actual ano económico-: O Conselho Superior de Finanças julgou êste crédito nos termos de ser decretado. .
+
+O Presidente do Ministério e os Ministros de todas as Repartições assim.o tenham entendido e façam executar. Paços do Govêrno da República; 14 de Janeiro de. 1920. — António José DE ALMEIDA — Alfredo Ernesto de Sá Cardoso — Artur Alberto Camacho Lopes Car-doso— António Maria da Silva-— Helder Armando dos Santos Ribeiro — João Carlos de Melo Barreto — Ernesto Júlio Navarro — Alvaro de Castro— Joaquim José de Oliveira — José Domingues dos Santos.

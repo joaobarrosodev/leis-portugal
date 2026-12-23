@@ -28,6 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4002-1918-403761
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4002-1918-403761
+  content_url: https://files.diariodarepublica.pt/1s/1918/04/06500/03150315.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:01:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0d99587533018b6a189b854140eaaa520816ced57ff3687b9bca7025a41cc96c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:01:39Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4002
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/06500/03150315.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/04/06500/03150315.pdf)
+
+-" Atendendo às justifcadas instâncias do professorado primário junto dos poderes públicos no intuito de ser-lhe melhorada a sua situação económica;
+
+- Considerando as dificuldades que actualmente assoberbam a vida dessa prestimosa classe, em consequência da exigiidade dos seus vencimentos :
+
+Hei por bem, sob proposta dos Ministros do Interior, das Finanças e da instrução Pública, decretar o seguinto: o
+
+Artigo único. É suspenso o págamento dos direitos de encarte do-professorado primário, emquanto durar o estado de guerra.
+
+Os Ministros do Interior, das Finanças e da Lastrução Pública assim 6 tenham entendido e façam executar. Pacos do Governo da República, 23 de Março de 1918. — Sidónio Puis — Ilenrique Forbes de Bessa — Francisco Navier Esteves — José Alfredo Mendes de Magalhães.

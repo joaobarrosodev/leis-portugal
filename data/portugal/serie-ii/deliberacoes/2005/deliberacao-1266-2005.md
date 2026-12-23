@@ -102,7 +102,7 @@ Determina-se, ao abrigo das disposições conjugadas dos artigos 20.º e 21.º, 
 
 ## ANEXO — Nota biográfica
 
-Maria João Silva Araújo Gagliardini Graça, nascida em 22 de Novembro de 1956, em Lisboa, solteira, residente em Lisboa, obteve o grau de magister artium em História Moderna, História Medieval e Filologia Românica (Espanhol) da Universidade de Colónia, República Federal da Alemanha, tendo apresentado a tese com o título "A França antárctica. Tentativas de colonização francesa na América do Sul no século XVI".
+Maria João Silva Araújo Gagliardini Graça, nascida em [data], em Lisboa, solteira, residente em Lisboa, obteve o grau de magister artium em História Moderna, História Medieval e Filologia Românica (Espanhol) da Universidade de Colónia, República Federal da Alemanha, tendo apresentado a tese com o título "A França antárctica. Tentativas de colonização francesa na América do Sul no século XVI".
 
 Ao estudo na Alemanha, nas Universidades de Colónia e de Bona, precedera a frequência da Escola Alemã de Lisboa, concluída com a Allgemeine Hochschulreife (Abitur) e respectiva equivalência ao curso complementar dos liceus.
 

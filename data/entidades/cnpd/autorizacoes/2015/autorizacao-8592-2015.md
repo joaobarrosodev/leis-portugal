@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:81541
 title: Autorização da CNPD n.º 8592/2015
 short_title: null
-summary: Delfim Ferreira da Silva — Gestão de Processos Clínicos
+summary: '[nome] — Gestão de Processos Clínicos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Delfim Ferreira da Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,12 +79,12 @@ Processo n° 9987/2015 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON: 8592/LO15 1 - O Pedido
-Delfim Ferreira da Silva, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
+[nome], notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos.
 Do pedido de autorização verifica-se que:
 a) Os dados pessoais objeto de registo são os seguintes: nome, morada, número de contribuinte, número do cartão de utente do SNS ou outro subsistema de saúde, cirurgias efetuadas ou programadas, doenças de origem genética e outras que possam impedir a realização de tratamentos de medicina dentária, hábitos tabágicos.
 b) Os dados são recolhidos de forma direta, presencialmente.
 c) Não são indicadas comunicações de dados a terceiros, interconexões ou fluxos internacionais de dados para países terceiros.
-d) O exercício do direito de aceso é feito presencialmente junto do responsável, na Rua da Igreja, n.° 165 Al, 3700-137 S. João da Madeira.
+d) O exercício do direito de aceso é feito presencialmente junto do responsável, na [morada]. João da Madeira.
 e) Pretende-se a conservação dos dados pelo período de 5 anos.
 f) São referidas medidas de segurança física a implementar (tratamento por meios não automatizados dos dados pessoais contidos em ficheiros manuais, guardados num espaço próprio inacessível a terceiros).
 II - Apreciação 1 - O n.º 4 do artigo 7° da Lei n.° 67/98, de 26 de outubro (LPDP), admite o tratamento de dados de saúde quando for necessário para efeitos de medicina preventiva, diagnóstico médico, prestação de cuidados ou tratamentos médicos ou para gestão dos serviços de saúde, desde que o tratamento desses dados seja efetuado por profissional de saúde sujeito a sigilo médico ou por outra pessoa obrigada a segredo profissional de saúde e desde que estejam garantidas medidas de segurança da informação.
@@ -119,7 +119,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Assim nos termos das disposições conjugadas dos artigos 7.° n.º 4, 27.° e 30.° da
 LPDP, autoriza-se o tratamento de dados nos seguintes termos:
-Responsável: Delfim Ferreira da Silva;
+Responsável: [nome];
 Finalidade: gestão de processos clínicos;
 Categorias de dados pessoais tratados: nome, morada, número de contribuinte, número do cartão de utente do SNS ou outro subsistema de saúde, cirurgias efetuadas ou programadas, doenças de origem genética e outras que possam impedir a realização de tratamentos de medicina dentária, hábitos tabágicos.
 Comunicação de dados: não se verifica;

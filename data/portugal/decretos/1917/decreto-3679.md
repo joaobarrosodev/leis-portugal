@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3679-1917-510985
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3679-1917-510985
+  content_url: https://files.diariodarepublica.pt/1s/1917/12/22300/13931393.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:52:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 374f6519523edc2eaa67d1f4567aef1e097dabcaf24ce6ea8a7c9ac159de560b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:52:05Z'
+  checked_at: '2026-12-23T14:47:23Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3679
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/22300/13931393.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/22300/13931393.pdf)
+
+Consideraudo que é de justiça atender as reclamações feitas por vários oficiais das diversas classes do quadro de auxiliares do serviço naval, que não foram promovidos na sua. respectiva altura por se acharem nas circunstâncias dos 88 1.º, 3.º e 4.º do artigo 4.º do decreto n.º 2:508, de 14 de Julho de 1916, e cuja antiguidade no pôsto de guarda-marinha lhes foi restrita à data em que terminaram os seus tirocíhios; e
+
+Tendo em vista o parecer da Procuradoria Geral da República, de 21 de Novembro último:
+
+O Govêrno da República Portuguesa decreta, pars valer como lei, o seguinte:
+
+Artigo 1.º A.data da promoção dos oficiais do quadro de auxiliares do serviço naval que nos termos do artigo 1.º e seus $$ 1.º, 3.º e 4.º e artigo 4.º do decreto n.º 2:508, de 14 de Julho de 1916, foram promovidos, e bem assim dos sargentos do corpo de marinheiros da armada que o venham a ser, é a do oficial imediatamente que lhes fica á esquerda, na respectiva escala, excepto para efeitos de vencimentos, que será regulada pela data em que terminarem os seus tirocínios.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Ministro da Marinha o faça publicar. Paços do Govêrno da República, 20 de Dezembro de 1917. — Sidónio Bernardino Cardoso da Silva Pais — António Maria de Azevedo Machado Santos — Alberto de Moura Pinto— Antônio dos Santos Viegas — Antônio Áresta Branco — Francisco Xavier Esteves— João Tamagnini de Sousa Barbosa — José Alfredo Mendes Magalhães —José Feliciano da Costa Júnior.

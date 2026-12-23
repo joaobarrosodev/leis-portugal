@@ -121,7 +121,7 @@ Presidência do Conselho de Ministros, 6 de abril de 2017. - O Primeiro-Ministro
 
 ## ANEXO — Notas curriculares
 
-António da Silva Dias Alves, casado, nascido a 25 de março de 1954.
+António da Silva Dias Alves, casado, nascido a [data].
 
 Habilitações académicas:
 
@@ -149,13 +149,13 @@ Administrador Delegado no Hospital Distrital de Matosinhos (1989-91).
 
 Diretor de Serviços Financeiros e Diretor de Serviços de Aprovisionamento do Centro Hospitalar de Vila Nova de Gaia (1981-1989).
 
-José Pedro da Fonseca Moreira da Silva, nasceu a 27/12/1951. Licenciado em Medicina em 1976 pela Faculdade de Medicina, Universidade do Porto. Durante o ano de 1986 e 1987 foi Assistente convidado de Medicina 3 (Professor Dr. Álvaro Guimarães. Em 06/1988 presta provas públicas, habilitação ao título de Especialista de Medicina Interna, na Ordem dos Médicos. Em 06/1991 presta provas públicas, de habilitação ao título de Especialista de Imunoalergologia, na Ordem dos Médicos. Em 06/1991 é nomeado, orientador da formação dos internos de especialidade tendo até agora sido orientador de 7 internos. Em 09/1991 é nomeado responsável pela Consulta Externa de imunoalergologia do Hospital de S. João, cargo que manteve até ao fim de 2003. Em 1991 concorre ao concurso n.º 41/91 (5 candidatos) - Assistente de Imunoalergologia dos Hospitais da Universidade de Coimbra (2 vagas) fica em 2.º lugar. Em 01/03/1993 faz concurso institucional interno geral ao Hospital de S. João e é classificado em 1.º lugar (5 candidatos). Toma posse como Assistente de Imunoalergologia do quadro do Hospital de S. João em 12/1993. Participa em júris de avaliação final de internos em 1992, 93, 94, 96, 98, 2000 e 2002, 2004, 2009 e 2010 e 2012.
+José Pedro da Fonseca Moreira da Silva, nasceu a [data]. Licenciado em Medicina em 1976 pela Faculdade de Medicina, Universidade do Porto. Durante o ano de 1986 e 1987 foi Assistente convidado de Medicina 3 (Professor Dr. Álvaro Guimarães. Em 06/1988 presta provas públicas, habilitação ao título de Especialista de Medicina Interna, na Ordem dos Médicos. Em 06/1991 presta provas públicas, de habilitação ao título de Especialista de Imunoalergologia, na Ordem dos Médicos. Em 06/1991 é nomeado, orientador da formação dos internos de especialidade tendo até agora sido orientador de 7 internos. Em 09/1991 é nomeado responsável pela Consulta Externa de imunoalergologia do Hospital de S. João, cargo que manteve até ao fim de 2003. Em 1991 concorre ao concurso n.º 41/91 (5 candidatos) - Assistente de Imunoalergologia dos Hospitais da Universidade de Coimbra (2 vagas) fica em 2.º lugar. Em 01/03/1993 faz concurso institucional interno geral ao Hospital de S. João e é classificado em 1.º lugar (5 candidatos). Toma posse como Assistente de Imunoalergologia do quadro do Hospital de S. João em 12/1993. Participa em júris de avaliação final de internos em 1992, 93, 94, 96, 98, 2000 e 2002, 2004, 2009 e 2010 e 2012.
 
 Em 06/1997 faz concurso para Assistente Graduado e é aprovado. Em 01/1999 toma posse como Secretário-Adjunto do Conselho Regional da Secção Regional do Norte da Ordem dos Médicos e em 01/2002 como Secretário do Conselho Regional da Secção Regional do Norte da Ordem dos Médicos. Em 2000 faz parte do Júri de Concurso para Assistentes Graduados (8 candidatos). Em 2002 termina o 1.º Curso de Formação de Auditores Técnicos de Qualidade na Saúde (120 horas). Desde 1999 que participa em várias ações de formação no âmbito do projeto GINA. Na ARSN no Porto como orientador de formação dos colegas que depois se associaram na formação nos vários Distritos do Norte. Desde 2003 que participa em várias ações de formação no âmbito do PNCA - Direção-Geral da Saúde) cuja metodologia foi idêntica à do GINA. Em 2004 e 2007 concorre a Presidente do Conselho Regional do Norte da Ordem dos Médicos, tendo sido eleito nas duas vezes. Em 2007 foi convidado para dirigir o Serviço de Imunoalergologia do Centro Hospitalar de Gaia/Espinho, E. P. E., cargo onde ainda se mantém. Em 2010 e 2013 concorre a Presidente da Mesa da Assembleia Regional do Norte da Ordem dos Médicos e foi eleito. Em 2010 (em virtude da anulação do primeiro concurso) prestou provas para Chefe de Serviço de imunoalergologia (4 candidatos) tendo ficado em primeiro lugar neste último concurso. Assistente Graduado Sénior desde 2016.
 
 Em 2017 eleito membro do Conselho Superior da Ordem dos Médicos.
 
-Margarida Madalena Martins França nasceu em Esmoriz, a 22 de abril de 1961. Licenciada em Direito pela Universidade Católica de Lisboa, 1985. Em 1989 concluiu o Curso de Administração Hospitalar, ENSP-UNL; em 2000, Mestrado em Gestão e Economia da Saúde, Faculdade de Economia, UC; em 2004, Curso de Formação Profissional Técnico Superior de Segurança e Higiene do Trabalho; em 2010 - Curso PADIS, AESE. Doutoranda do Programa em Políticas Públicas (3.º Ciclo) da Universidade de Aveiro.
+Margarida Madalena Martins França nasceu em Esmoriz, a [data]. Licenciada em Direito pela Universidade Católica de Lisboa, 1985. Em 1989 concluiu o Curso de Administração Hospitalar, ENSP-UNL; em 2000, Mestrado em Gestão e Economia da Saúde, Faculdade de Economia, UC; em 2004, Curso de Formação Profissional Técnico Superior de Segurança e Higiene do Trabalho; em 2010 - Curso PADIS, AESE. Doutoranda do Programa em Políticas Públicas (3.º Ciclo) da Universidade de Aveiro.
 
 Iniciou funções no SNS na Maternidade de Júlio Dinis, Porto, no ano de 1989. Diretora dos Departamentos de Aprovisionamento (1991-1994) e Análise de Gestão (1997-2000) do Hospital de S. João e Administradora Delegada do Hospital S. Paio de Oleiros, Santa Maria da Feira (1994-1997). 2000, Posse como Administradora de 2.ª Classe do quadro do IPO FG, Porto. 2003; Posse como Administradora do 2.º grau da Carreira de Administração Hospitalar. Diretora Adjunta do Instituto da Qualidade em Saúde (IQS), 2000-2005 e Diretora até 2006. Vogal do Conselho Diretivo do INEM, I. P. 2006-2008; Vogal Executiva do Conselho de Administração do Hospital Magalhães Lemos, E. P. E., 2008-2010 e Presidente do Conselho de Administração do Hospital do HDES de Ponta Delgada, E. P. E., 2011. Exerce as funções de administradora hospitalar no IPOP FG, E. P. E., no Centro de Investigação, participando no desenvolvimento da unidade de ensaios clínicos, projeto inovador e de referência nacional na área oncológica. Professora associada da Universidade Católica Portuguesa desde outubro de 2012 e Diretora do Programa Pós-Graduação de Gestão na Saúde da Católica Porto Business School.
 
@@ -163,7 +163,7 @@ Outras competências e cargos: Perita nacional na OCDE Quality Indicator Project
 
 Medalha de Serviços Distintos Grau "Ouro" do Ministério da Saúde, concedida em 25 de maio de 2009 pela Ministra da Saúde e Louvor como membro do Conselho para a Qualidade na Saúde da DGS, 2010 a 2013, do Secretário de Estado Adjunto do Ministro da Saúde, de 23 de outubro de 2013.
 
-Inês Ribeiro Pereira Miranda Rodrigues Souto e Castro, nascida em 6 de novembro de 1980.
+Inês Ribeiro Pereira Miranda Rodrigues Souto e Castro, nascida em [data].
 
 Habilitações académicas:
 
@@ -191,7 +191,7 @@ Maria Alberta Fernandes Pacheco
 
 Nacionalidade: Portuguesa
 
-Data de Nascimento: 12/10/1960
+Data de Nascimento: [data]
 
 Experiência Profissional:
 

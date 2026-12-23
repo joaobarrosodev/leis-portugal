@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:51536
 title: Autorização da CNPD n.º 1166/2013
 short_title: null
-summary: HELENA MARIA MARQUES TEIXEIRA E ANGELO COSTA MADALENO — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HELENA MARIA MARQUES TEIXEIRA E ANGELO COSTA MADALENO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processos n° 5937/08 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° / / 66 /2013
-Helena Maria Marques Teixeira e Ângelo Costa Madaleno vieram notificar um tratamento de dados de videovigilância. (Rua Rogério Reymand 24, LJ. AB, 3080-251
+[nome] vieram notificar um tratamento de dados de videovigilância. ([morada]
 Buarcos)
 A entidade declara que não há comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras na zona de mesas, balcão, zona de caixa e zona de bilhares.
@@ -102,8 +102,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Não se autoriza a recolha de imagens na zona de mesas nem na zona de bilhares, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.º 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Helena Maria Marques Teixeira e Angelo Costa
-Madaleno.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.
@@ -136,7 +135,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Processos n° 5937/08 4
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Ana Roque, Carlos Lobo, Helena Delgado António (Relatora), Vasco Almeida, Luís
+Ana Roque, Carlos Lobo, [nome] Delgado António (Relatora), Vasco Almeida, Luís
 Barroso, Luís Paiva de Andrade ile
 Filipa Calvão (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA

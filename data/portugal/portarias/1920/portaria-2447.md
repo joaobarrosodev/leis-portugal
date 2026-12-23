@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2447-1920-345358
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2447-1920-345358
+  content_url: https://files.diariodarepublica.pt/1s/1920/09/19200/12291230.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:12:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e06ab1febdea76f72c3f531e446f16194e658ad22658b7d45e97afcea82eec17
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:12:09Z'
+  checked_at: '2026-12-23T14:49:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2447
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/19200/12291230.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/09/19200/12291230.pdf)
+
+O § 1.º do artigo 105.º do regulamento consular diz: «Aos indivíduos que não puderem provar satisfatóriamente que cumpriram as suas obrigações militares só será concedido passaporte para Portugal ou para as províncias ultramarinas portuguesas».
+
+E o § 2.º do mesmo artigo diz:
+
+«Aos nacionais, devidamente matriculados no consulado do distrito em que residam, apenas se exigirá a apresentação do respectivo certificado de matrícula». names e ma cena— ————"—"""""""""["]"]D"]D"]["T"———
+
+Podendo a interpretação à letra dêstes dois parágrafos induzir à suposição de que um português matriculado num consulado de Portugal, ainda que não haja cumprido as suas obrigações militares, tem direito a exigir, nesse consulado, passaporte para outro ponto do estrangeiro, mediante a simples apresentação do respectivo certificado de matricula: manda o Govêrno da República Portuguesa, pelo Ministro, interino, dos Negócios Estrangeiros, esclarecer que a vantagem concedida aos cidadãos portugueses no transcrito § 2.º se acha evidentemente sesananamnanmnna sa subordinada à disposição que o & 1.º envolve, porquanto ninguêm se pode subtrair a demonstrar, na ocasião de qualquer deslocação dum país para o outro, que cumpriu o primeiro dos deveres do cidadão, muito embora se ache regularizada quanto ao resto a sua situação perante o consulado em cuja jurisdição reside. '
+
+Paços do Govêrno da República, 27 de Setembro de 1920. — O Ministro, interino, dos Negócios Estrangeiros, Helder Armando dos Santos Ribeiro.
+
+anao ms mean vanaana
+
+IMPRENSA NACICUA, JE Siva

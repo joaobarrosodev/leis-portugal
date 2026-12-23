@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11178-1945-464781
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11178-1945-464781
+  content_url: https://files.diariodarepublica.pt/1s/1945/11/26700/10041004.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:44:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 155000b0edefc95c49e600b94381d646d240e1618ad57eb0bb91672fa06c5f07
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:44:45Z'
+  checked_at: '2026-12-23T14:48:53Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11178
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/26700/10041004.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/11/26700/10041004.pdf)
+
+Reconhecendo-se a necessidade de tornar mais eficientes os serviços da desinfecção de vagões que tenham servido ao transporte de gado ou de matérias infectas : manda o CGovêrno da República: Portuguesa, pelo Ministro das Obras Públicas e Comunicações, nos termos do n.º 2.º do decreto-lei n.º 27:665, de 24 de Abril de 1937, que seja alterado o artigo 14.º da tarifa de despesas acessórias, o qual. passa a ter a seguinte redacção :
+
+Artigo 14.º As emprêsas efectuam a desinfecção dos vagões que tenham servido ao transporte de gado ou de matérias infectas e que haja de ser feita nos termos dos regulamentos dos serviços de sanidade, cobrando dos expedidores ou dos consignatários por cada desinfecção as seguintes taxas:
+
+1— Gado:
+
+a) Remessas de vagão completo :
+
+Vagões de um só piso ...... 30300 Vagões de-mais de um piso — por cada piso. «cc. - 20300 b) Remessas de detalhe:
+
+Por cada remessa . ... cs 10800 (Estas taxas são de aplicar ainda mesmo que o gado seja transportado em gaiolas, grades ou outra espécie de embalagem).
+
+2 — Matérias infectas:
+
+Por cada vagão . +... cc. 30800 As taxas previstas no presente incluem todos os encargos que actualmente oneram as tarifas e não podem aplicar-se mais de uma vez a cada remessa, seja qual fôr o número do linhas por que esta transite, salvo no caso de transbôrdo nas estações fronteiriças ou nas de transmissão.
+
+Ministério das Obras Públicas e Comunicações, 30 de Novembro de 1945. Pelo Ministro das Obras Públicas . e Comunicações, Roberto de Espregueira Mendes, Sub-Secretário de Estado das Comunicações.

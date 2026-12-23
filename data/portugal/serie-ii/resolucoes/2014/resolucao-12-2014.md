@@ -144,7 +144,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 José Maria Laranja Pontes
 
-Nascido em Vila do Conde a 29 de novembro de 1951.
+Nascido em Vila do Conde a [data].
 
 Licenciado em Medicina pela Universidade do Porto (Cédula Profissional nº 16428 da Secção Regional do Norte da Ordem dos Médicos).
 
@@ -182,7 +182,7 @@ Membro Efetivo da Direção da "Organisation of European Cancer Institutes" 2011
 
 Presidente do Conselho de Administração do Instituto Português de Oncologia do Porto desde 2005.
 
-Francisco Nuno Rocha Gonçalves nasceu a 21.06.1973 no Porto.
+Francisco Nuno Rocha Gonçalves nasceu a [data] no Porto.
 
 É doutor em gestão (2007) pelo Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa, é mestre (2000) e é licenciado (1996) em economia pela Faculdade de Economia da Universidade do Porto.
 
@@ -202,7 +202,7 @@ Fez em 2012 o XV PADIS - programa de alta direção de serviços de saúde da AE
 
 É sócio da Associação Portuguesa de Economia da Saúde e da Strategic Management Soc.
 
-Ilídio José Nunes de Oliveira Cadilhe, nascido em 5 de julho de 1973, natural de Vila Nova de Famalicão, residente em Santo Tirso.
+Ilídio José Nunes de Oliveira Cadilhe, nascido em [data], natural de Vila Nova de Famalicão, residente em Santo Tirso.
 
 EXPERIÊNCIA PROFISSIONAL: Vogal Executivo do Conselho de Administração do Instituto Português de Oncologia do Porto, Francisco Gentil, E.P.E. (julho 2012 até ao presente), com responsabilidade específica na área de gestão e coordenação de vários serviços, nomeadamente, Gabinete Jurídico, Serviço de Gestão de Recursos Humanos, Serviço de Aquisições e Logística, Serviço de Saúde Ocupacional e Gestão de Risco Geral, Serviço de Gestão Hoteleiro, Serviços Farmacêuticos, Serviço de Nutrição e Alimentação, Serviço Central de Esterilização, Serviço Religioso. Durante tal período desempenhou funções como Presidente da «Comissão de Risco Hospitalar», Presidente da «Comissão Coordenadora de Avaliação», Presidente «Comissão de Normalização de Produtos e Equipamentos» do IPO.
 
@@ -210,7 +210,7 @@ Advogado, Direção Jurídica e Recuperação de Crédito do Banco BIC Portuguê
 
 EDUCAÇÃO E FORMAÇÃO: Licenciado em Direito, Universidade Lusíada, Porto (1999). Pós-Graduado em Direito do Trabalho, Universidade Moderna, Porto (2000). CAP - Certificado de Aptidão Pedagógica (2003). Curso «Contencioso Laboral», Ordem dos Advogados, CD Porto (2005). Formação «Contratos ISDA (International SWAPS and Derivates Association)», VdA - Vieira de Almeida & Associados, Sociedade de Advogados (2005). Curso de «Direito Bancário», IFB - Instituto de Formação Bancária, Porto (2006). «Cooperação e Trabalho em Equipa», «WeChange - People, Process and Performance» (2006). Frequência Pós-graduação Direito Bancário, da Bolsa e Seguros (Faculdade de Direito da Universidade de Coimbra, 2007). Curso de «Produtos Bancários e Financeiros», IFB - Instituto de Formação Bancária, Porto (2008). Curso «DMIF - Directiva dos Mercados e Instrumentos Financeiros e os Clientes», IFB - Instituto de Formação Bancária, Porto (2008). Curso «Gestão e Estratégia Financeiras na Saúde», Delegação da Ordem dos Médicos - Norte (2012). PADIS - Programa de Alta Direção de Instituições de Saúde, na AESE Escola de Direção e Negócios (2012).
 
-Rosa Sousa Martins da Rocha Begonha, filha de José Moreira da Silva Martins da Rocha e de Rosa Coelho da Silva e Sousa, nasceu em Matosinhos em 3 de maio de 1952.
+Rosa Sousa Martins da Rocha Begonha, filha de José Moreira da Silva Martins da Rocha e de Rosa Coelho da Silva e Sousa, nasceu em Matosinhos em [data].
 
 Licenciatura em Medicina e Cirurgia na FMUP em 1976.
 
@@ -262,7 +262,7 @@ Fez parte da Comissão Organizadora de diversas reuniões científicas.
 
 Maria Isabel Dias Sequeira
 
-Local e data de nascimento: Porto, 26 -06 -1960
+Local e data de nascimento: Porto, [data]
 
 Nacionalidade: Portuguesa
 

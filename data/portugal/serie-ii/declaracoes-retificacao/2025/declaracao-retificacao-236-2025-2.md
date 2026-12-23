@@ -132,7 +132,7 @@ Nacionalidade: portuguesa.
 
 Naturalidade: Lisboa.
 
-Data de nascimento: 29 de agosto de 1987.
+Data de nascimento: [data].
 
 Formação académica:
 

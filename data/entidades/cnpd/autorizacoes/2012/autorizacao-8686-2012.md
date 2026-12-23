@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:48849
 title: Autorização da CNPD n.º 8686/2012
 short_title: null
-summary: Olga Esmeralda Padrão Azevedo da Silva — estudo observacuional sobre a prevalência da Doença de fabry em doentes
-  com Hipertrofia Ventricular Esquerda…
+summary: '[nome] — estudo observacuional sobre a prevalência da Doença de fabry em doentes com Hipertrofia Ventricular Esquerda…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Olga Esmeralda Padrão Azevedo da Silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +79,7 @@ Proc. N.º: 8735/2012 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 8686/2012 1. Do Pedido
-Olga Esmeralda Padrão Azevedo da Silva notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a prevalência da
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a prevalência da
 Doença de Fabry em doentes com Hipertrofia Ventricular Esquerda.
 Serão incluídos no estudo mil indivíduos diagnosticados com hipertrofia ventricular esquerda, que recebam tratamento nos centros de cardiologia participantes.
 A participação no estudo consiste na recolha de dados do processo clínico (dados demográficos, história clínica, terapêuticas), resultados de análises laboratoriais e numa amostra de sangue para caracterização da mutação genética presente em todos os casos de Doença de Fabry.
@@ -107,7 +106,7 @@ O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.° 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Olga Esmeralda Padrão Azevedo da Silva
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a prevalência da Doença de Fabry em doentes com Hipertrofia Ventricular Esquerda.
 Categoria de Dados pessoais tratados: código do participante, código do centro participante, dados sociodemográficos (ano e mês de nascimento e sexo), ano de diagnóstico de HVE, sintomas, data e dados do último ecocardiograma, antecedentes
 Rua de São Bento, 148-3° • 1200-821 LISBOA

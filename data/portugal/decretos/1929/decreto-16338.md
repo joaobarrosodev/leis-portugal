@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16338-1929-273390
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16338-1929-273390
+  content_url: https://files.diariodarepublica.pt/1s/1929/01/00800/00460046.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:37:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f1a238ffb1b49b156d9cfa5844f91d3d6c879cd1505c9910a77295bec0e34a9d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:37:38Z'
+  checked_at: '2026-12-23T14:48:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16338
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/00800/00460046.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/01/00800/00460046.pdf)
+
+Considerando que a cidade de Évora foi classificada como estância de turismo pelo decreto n.º 8:714, de 14 de Março de 1928;
+
+Considerando que até agora ainda não foi constituída a respectiva comissão de iniciativa, conforme determina o decreto n.º 10:057, de 30 de Agosto de 1924;
+
+Considerando que essa comissão se não tem organizado devido a várias dificuldades que têm surgido, o que tem obstado a que essa comissão se constitua ;
+
+Considerando porém que se torna necessário e urgente remover essas dificuldades, dotando desde já a cidade de Évora com uma comissão de ipiciativa que se incumba da defesa dos interôsses turísticos da região;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 do Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Ministro do Interior, tendo ouvido a Repartição de Jogos e Turismo: os
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º É criada em Évora uma comissão de iniciativa com a seguinte constituição:
+
+a) Governador civil do distrito;
+
+b) Presidente da comissão administrativa da Câmara Municipal de Evora;
+
+e) Sub-inspector de saúde;
+
+“d) Um delegado da Sociedade de Propaganda de Por. tngal;
+
+: Um delegado da Direcção Geral das Estradas ; % ) O presidente da direcção do Sindicato Agrícola te vara;
+
+9) O presidente da direcção da Associação do Comércio e Indústria de Evora.
+
+& único. Esta comissão fica com as mesmas atribuições das comissões do iniciativa criadas pela lei n.º 1:152, de 23 de Abril de 1921, e regulamento de 30 de Agosto de 1924, e reger-se há por estes diplomas.
+
+Art. 2.º À área que fica sujeita à jurisdição da comissão de iniciativa de Evora abrange todo o concelho.
+
+Art. 8.º Ficam revogadas as disposições regulamentares em contrário.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 5 de Janeiro de 1929. — ANTÓNIO Óscar DE FRAGOSO CARMONA — José Picente de Freitas.

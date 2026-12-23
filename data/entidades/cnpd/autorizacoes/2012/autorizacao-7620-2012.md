@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:47737
 title: Autorização da CNPD n.º 7620/2012
 short_title: null
-summary: Ana Sofia Pedrosa Gomes dos Santos — Estudo Clinico
+summary: '[nome] — Estudo Clinico'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Sofia Pedrosa Gomes dos Santos'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO 7620 12012
 I. Do Pedido
-Ana Sofia Pedrosa Gomes dos Santos notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre "Estilos de
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre "Estilos de
 Vida das Crianças e Jovens com Necessidades Educativas Especiais nas Escolas regulares".
 A investigadora pretende analisar o contributo da escola e da disciplina de Educação
 Física na promoção de estilos de vida saudáveis na população escolar, e em particular nos alunos com necessidades educativas especiais.
@@ -117,7 +117,7 @@ DE PROTECÇÃO DE DADOS
 O fundamento de legitimidade é o consentimento dos titulares dos dados. Porque haverá recolha de dados de menores, terá de haver consentimento a prestar pelos legais representantes. Impõe-se, ainda, que a criança seja ouvida e em função da idade, nos termos da lei, ela própria preste a sua anuência à recolha de dados pessoais para participação no estudo. O estudo deve ter em conta o superior interesse da criança.
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n° 2 do artigo 7°, da alínea a) do n°1 do art. 28.° e do n.º 1 do art. 30.° da Lei n.º 67/98, de 26.10, consignando-se o seguinte:
-Responsável pelo tratamento: Ana Sofia Pedrosa Gomes dos Santos
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre "Estilos de Vida das Crianças e Jovens com
 Necessidades Educativas Especiais nas Escolas regulares".
 Categoria de Dados pessoais tratados:

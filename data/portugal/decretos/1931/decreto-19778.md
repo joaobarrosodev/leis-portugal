@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/19778-1931-525404
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/19778-1931-525404
+  content_url: https://files.diariodarepublica.pt/1s/1931/05/12300/10031004.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:07:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c9ad27a35129367a2ce74d94120a8f34cf624df1130f37dbfff014c8c5bcdef9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:07:03Z'
+  checked_at: '2026-12-23T14:48:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 19778
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/05/12300/10031004.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1931/05/12300/10031004.pdf)
+
+Atendendo às condições especiais em que são feitos os contratos para 0 fornecimento dos navios de guerra cuja,
+
+1004 | aquisição foi autorizada por decreto n.º 18:668, de 17 de Julho de 1930; o
+
+Considerando que o regulamento da Fazenda Naval, de 10 de. Agosto de 1910, no artigo 60.º, § 10.º, n.º 8.º, determina que em qualquer contrato resultante da arrematação de material seja dada a caução de 10 por cento do seu valor total, mas que esta caução, obrigando a encargos importantes, aumentaria considerâvelmente o custo dos navios sem vantagem para o Estado, que pode por ouira forma obter as garantias necessárias para a sua completa execução ;
+
+. Usando da faculdade que me confére o n.º 2.º do artigo 2.º do deereto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril'de 1928, sob proposta dos Ministros de todas as Repartições : o
+
+Hei por bem decretar, para valer como lei, o se. guinte:
+
+Artigo 1.º As casas construtoras a que foram adjudi-. cados os navios de guerra que estão compreendidos na primeira: parte do programa naval, cuja execução foi autorizada pelo decreto com fôrça de lei n.º 18:633, de: 17 de Julho de 1930, é dispensada à caução a que se refere o artigo 60.º, 8 10.º, n.º 8.º, do regulamento da administração da Fazenda Naval, desde que seja substituída por um aval bancário ou qualquer outra caução julgada bastante idônea é aprovada pelo Govêrno.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém. -
+
+' Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 28 de Maio de 1981. — ANTÓNIO
+
+SCAR DE FRAGOSO CARMONA — Domingos Augusto Alves da Costa Oliveira — António Lopes Mateus — José de Almeida Eusébio — António de Oliveira Salazar — Júlio Alberto de Sousa Schiappa de Azevedo— Luis “António de Magalhães Correia—João Antunes Qui: mardes — Armindo Rodrigues Monteiro — Gustavo Cor deiro Ramos — Henrique Linharês de Lima. '
+
+CODATA ODDS soares

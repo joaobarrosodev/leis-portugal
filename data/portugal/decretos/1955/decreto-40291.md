@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40291-1955-236959
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40291-1955-236959
+  content_url: https://files.diariodarepublica.pt/1s/1955/08/18400/07570757.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:46:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c6e5c662572b3f937cfe742cc75d41d1dbf74d45fc12847c93a4e102f44b7ce6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:46:08Z'
+  checked_at: '2026-12-23T14:49:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40291
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/08/18400/07570757.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/08/18400/07570757.pdf)
+
+Considerando o grande desenvolvimento demográfico e urbanístico que se verifica na freguesia de Cernache do Bonjardim, do concelho da Sertã, e nomeadamente na povoação sede da mesma freguesia ;
+
+Considerando o notável incremento industrial e comercial da referida freguesia ;
+
+Considerando que a povoação de Cernache do Bonjardim é servida por boas vias de comunicação e está dotada de instalações de distribuição domiciliária de água e energia eléctrica e de rede telefónica;
+
+Considerando que na aludida povoação existe um importante estabelecimento de ensino secundário, que muito tem contribuído para a elevação do seu nível cultural; |
+
+Tendo em vista os pareceres concordantes da Junta de Província da Beira Baixa e do governador civil do distrito de Castelo Branco;
+
+Nos termos do artigo 12.º do Código Administrativo ; * Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. É elevada à categoria de vila a povoação de Cernache do Bonjardim, sede da freguesia do mesmo nome, do concelho da Sertã.
+
+Publique se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 20 de Agosto de 1955. — Fraxorsco Higixo CRavEIRO Lopes — António de Oliveira Salazar — Joaquim Trigo de Negreiros.

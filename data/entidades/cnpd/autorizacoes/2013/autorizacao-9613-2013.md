@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:60130
 title: Autorização da CNPD n.º 9613/2013
 short_title: null
-summary: CASIMIRO DA SILVA PEREIRA (GONDOLÂNDIA) — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] (GONDOLÂNDIA) — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CASIMIRO DA SILVA PEREIRA (GONDOLÂNDIA)'
+- 'Entidade: [nome] (GONDOLÂNDIA)'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 13528/ 2013
 AUTORIZAÇÃO N.º 9613/ 2013
-CASIMIRO DA SILVA PEREIRA (GONDOLÂNDIA), notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Gondolândia Park e endereço Rua do Cal, 671 - São Cosme 4420-047 Gondomar
+[nome] (GONDOLÂNDIA), notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Gondolândia Park e endereço [morada]
 O sistema é composto por 4 câmaras, colocadas nos seguintes locais:
 Zonas técnicas/ Locais de atendimento ao público/ Zonas comerciais/
 Há visualização das imagens em tempo real.
@@ -93,11 +93,11 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 
 de 16 de maio, constituem o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável CASIMIRO DA SILVA PEREIRA (GONDOLÂNDIA)
+Responsável [nome] (GONDOLÂNDIA)
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação Mediante ordem judicial ao responsável no seguinte endereço/contacto: Rua do Cal, 671 - São Cosme 4420-047 Gondomar
+Por solicitação Mediante ordem judicial ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

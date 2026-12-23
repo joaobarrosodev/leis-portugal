@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6993
 title: Autorização da CNPD n.º 906/2005
 short_title: null
-summary: MARIA DE FÁTIMA PINA ARAGÃO COSTA RIDE LEITÃO — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DE FÁTIMA PINA ARAGÃO COSTA RIDE LEITÃO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.° 1.569/05
-AUTORIZAÇÃO N.° 906/05 1. Maria de Fátima Pina Aragão Costa Ride Leitão veio notificar a CNPD da recolha de imagens com vista à segurança das suas instalações farmacêuticas e protecção de pessoas e bens.
+AUTORIZAÇÃO N.° 906/05 1. [nome] veio notificar a CNPD da recolha de imagens com vista à segurança das suas instalações farmacêuticas e protecção de pessoas e bens.
 Esclarece a Requerente nos autos que inexiste comissão de trabalhadores.
 II - Apreciando e Decidindo:
 1. Através da Deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.

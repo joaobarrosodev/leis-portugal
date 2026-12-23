@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17193
 title: Autorização da CNPD n.º 2702/2009
 short_title: null
-summary: Maria Adelaide Alves — Videovigilância - Loja
+summary: '[nome] — Videovigilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Adelaide Alves'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.º 4995/07
 AUTORIZAÇÃO N.° 2702 12009
 I. O Pedido
-Maria Adelaide Alves veio notificar os tratamentos de videovigilância, a realizar nas suas instalações sitas na Rua 15 de Outubro, no Mogadouro ("Café - Restaurante Fonte
+[nome] veio notificar os tratamentos de videovigilância, a realizar nas suas instalações sitas na [morada], no Mogadouro ("Café - Restaurante Fonte
 Nova").
 A entidade declara que não tem comissão de trabalhadores.
 Pretende-se colocar 4 câmaras nas seguintes áreas: cozinha, balcão, sala do café e sala do restaurante.
@@ -111,7 +111,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.º 2 e 28.º n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria Adelaide Alves 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.
 5. Direito de Informação - Deverão ser afixados, em locais bem visíveis, avisos que informem as pessoas sobre a recolha de som e imagem com os seguintes dizeres: Para sua protecção, este lugar encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagem e som» (Art.º13.º n.º3 do Decreto-Lei n.°35/2004, de 21 de Fevereiro).

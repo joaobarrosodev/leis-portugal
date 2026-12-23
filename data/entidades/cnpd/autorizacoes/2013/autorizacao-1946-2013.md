@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:52430
 title: Autorização da CNPD n.º 1946/2013
 short_title: null
-summary: IVAN PARKHOMENKO — Videovigilância - Instalações - Avª da República - Tróia - Faro
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: IVAN PARKHOMENKO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processos n° 6606/08 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 1946 12013
-Ivan Parkhomenko veio notificar um tratamento de dados de videovigilância. (Av. Da
+[nome] veio notificar um tratamento de dados de videovigilância. (Av. Da
 República, 112 - Tróia Bar, 8000 Faro)
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 5 câmaras na zona de caixas, bar e cozinha.
@@ -102,7 +102,7 @@ DE PROTECÇAO DE DADOS
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2), pelo que não se autoriza a recolha de imagens na cozinha. Contudo ressalva-se a possibilidade de as câmaras captarem apenas as janelas na cozinha (pontos de acesso exterior) sem que se capte nunca os trabalhadores no exercício do seu desempenho profissional.
 No bar apenas se autoriza a recolha de imagens de câmaras no balcão de atendimento e nas janelas e portas sem que se capte nunca a zona de mesas, já que tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede aqueles locais.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 7.°, n.° 2 e 28.°, n.° 1, alínea a) da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Ivan Parkhomenko.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.

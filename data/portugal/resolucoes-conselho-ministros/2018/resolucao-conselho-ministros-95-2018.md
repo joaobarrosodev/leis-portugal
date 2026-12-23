@@ -140,7 +140,7 @@ Presidência do Conselho de Ministros, 5 de julho de 2018. - Pelo Primeiro-Minis
 
 ## ANEXO — Nota curricular
 
-Manuel Basto Carvalho, nascido em 2 de junho de 1965, Amarante.
+Manuel Basto Carvalho, nascido em [data], Amarante.
 
 Atividade profissional: De maio de 2012 até junho de 2018: Vogal Executivo do Centro Hospitalar Póvoa de Varzim/Vila do Conde, EPE (CHPVVC) com as seguintes competências e pelouros: Substituição do Presidente do Conselho de Administração, nas suas ausências e impedimentos; Coordenação e controlo da Área Financeira e Patrimonial; Coordenação e controlo da política de Aquisições, Aprovisionamento e Logística; Programação, acompanhamento e controlo, de acordo com o Contrato Programa, da Produção Hospitalar, incluindo a gestão e coordenação dos processos de Codificação e Auditoria Clínicas, e Meios Complementares de Diagnóstico e Terapêutica, na sua vertente orçamental. De setembro de 2008 até maio de 2012: Vogal Executivo do CHPVVC. Em setembro de 2007 foi nomeado Vogal Executivo do CHPVVC (SPA) ficando com a responsabilidade de coordenação e gestão dos serviços financeiros tendo assumido a coordenação da elaboração económico-financeira do Plano Estratégico 2008-2011. De janeiro de 2003 a agosto de 2008: Responsável pela prestação de contas de empresas do Grupo Mota-Engil: Mota-Engil SGPS, S. A.; Mota-Engil Concessões de Transportes SGPS, S. A., e Mota-Engil Serviços Partilhados Administrativos e de Gestão, S. A. De abril de 1990 a dezembro de 2012: Área Administrativa - Financeira e Controlo de Gestão da Mota & Companhia, S. A.
 

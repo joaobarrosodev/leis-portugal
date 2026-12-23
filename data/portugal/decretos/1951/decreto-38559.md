@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38559-1951-594560
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38559-1951-594560
+  content_url: https://files.diariodarepublica.pt/1s/1951/12/26000/11271127.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:45:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ad2e67a762898f31efde224768da252e633e15ca647103fe8fb541b0716c0f8f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:45:33Z'
+  checked_at: '2026-12-23T14:49:00Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38559
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/12/26000/11271127.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/12/26000/11271127.pdf)
+
+Tendo em atenção o disposto no artigo 14.º do Decreto-Lei n.º 87:955, de 9 de Setembro de 1950:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu pronulgo o seguinte:
+
+Artigo 1.º O chefe do Estado-Maior General das Forcas Armadas, hierarquicamente superior a todos os oficiais generais de torra, mar e ar; mantém, quando pertencente às forças de terra ou do ar, todos os emblemas de oficial general que lhe são inerentes e usa, como distintivo, além dos galões, quando devidos, quatro estrelas de prata em trapézio, idênticamente ao estabelecido para os marechais do Exército. Quando o chefe do Estado-Maior General das Forças Armadas for oficial general da Armada é graduado no posto de vice-almirante e usará igualmente quatro estrelas de prata em substituição das três estrelas de onro atribuídas aos outros vice-almirantes.
+
+8 único. Mesmo depois de exonerado do cargo, pela aplicação do limite de idade legal ou por qualquer ouchefe do Estado-Maior General das Forças Armadas não perde a hierarquia nem os distintivos que lhe foram atribuídos, sem prejuízo da posição atribuida ao oficial efectivamente investido no exercício das mesmas funções. Ee
+
+Art. 2.º O chefe do Estado-Maior do Exército e o chefe do Estado-Maior das Forças Aéreas, na qualidade de comandantes-chefes das mesmas forças em campanha, em funções paralelas às que na Marinha competem presentemente ao comandante-geral da Armada, usam como distintivo normal, três estrelas de ouro em substituição das três estrelas de prata que presentemente lhes estão atribuídas.
+
+Este decreto entra imediatamente em vigor.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 14 de Dezembro de 1951. — Fraxcisco Híeiso CraveIrRO Lopes — António de Oliveira Salazar — Hernando dos Santos Costa — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz.

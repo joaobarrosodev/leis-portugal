@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9734-1941-415857
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9734-1941-415857
+  content_url: https://files.diariodarepublica.pt/1s/1941/02/03400/01770177.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:12:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 83eacab0c9817bceee47660e9c832d85d4c27e6b33137225223ca87e65226a4d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:12:26Z'
+  checked_at: '2026-12-23T14:49:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9734
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/02/03400/01770177.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/02/03400/01770177.pdf)
+
+Tornando-se necessário atenuar os efeitos da crise de trabalho provocada pelas recentes inundações nos concelhos de Vila Franca de Xira e Azambuia: manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, que da dotação inscrita no capítulo 8.º, artigo 61.º «Outros encargos — Paga-
+
+:086. 4 Total geral. . +... cc. decr rarses 49:186.622$ 84
+
+1 de Fevereiro de 1941.— O Presidente, Director das mento de despesas com outros fins de assistência», do orçamento do Comissariado do Desemprêgo para o actual ano econômico, seja atribuída ao Govêrno Civil do distrito de Lisboa a quantia de 20.000$.
+
+Esta verba será utilizada em colaboração com o Comissariado do Desemprêgo, em conformidade com as necessidades que se verificarem naqueles concelhos, e da sua aplicação deverão oportunamente ser prestadas contas àquele organismo.
+
+Ministério das Obras Públicas e Comunicações, 11 de Fevereiro de 1941. — O Ministro das Obras Públicas e Comunicações, Duarte Pacheco.

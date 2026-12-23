@@ -91,7 +91,7 @@ Tal decisão foi tornada pública por edital de 11 de Novembro de 1985, afixada 
 
 O mesmo presidente da Câmara, por edital de 15 de Novembro de 1985, afixado no dia 18, anunciou, nos termos do artigo 33º, do men­cionado diploma, o dia, hora e locais de funcionamento das quatro refe­ridas secções de voto.
 
-2 - Cidadãos eleitores residentes no lugar de Santana, da mencio­nada freguesia de Ferreira-a-Nova, no dia 20, interpuseram recurso para o governador civil de Coimbra, ao abrigo da segunda parte do nº 3 do citado artigo 30º.
+2 - Cidadãos eleitores residentes no [morada] para o governador civil de Coimbra, ao abrigo da segunda parte do nº 3 do citado artigo 30º.
 
 3 - Por despacho de 22 de Novembro de 1985, o substituto legal do governador civil de Coimbra concedeu provimento ao recurso e deci­diu que a secção de voto nº 2, em vez de funcionar na sede da fregue­sia, se instale no referido lugar de Santana.
 

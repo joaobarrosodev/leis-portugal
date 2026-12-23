@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:49794
 title: Autorização da CNPD n.º 9649/2012
 short_title: null
-summary: Ricardo Jorge Ferreira Taipa — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ricardo Jorge Ferreira Taipa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.9: 10466/2012 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON.° 9649 12012 1. Do Pedido
-Ricardo Jorge Ferreira Taipa notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação dos marcadores inflamatórios na doença de alzheimer.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliação dos marcadores inflamatórios na doença de alzheimer.
 O estudo terá uma vertente clínica, mediante a recolha de dados dos processos clínicos dos doentes do Hospital de Santo António e implicando a colaboração da
 Escola de Ciências da Saúde - Instituto de Investigação em Ciências da Saúde e da
 Vida da Universidade do Minho, bem como uma vertente patológica, na qual será utilizado material recolhido post-mortem e fornecido por Bancos de Cérebros.
@@ -123,7 +123,7 @@ II.
 Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a) do n.° 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Ricardo Jorge Ferreira Taipa
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para avaliação dos marcadores inflamatórios na doença de alzheimer.
 Categoria de Dados pessoais tratados: código do participante, código do centro participante, dados sociodemográficos (ano e mês de nascimento e sexo), idade de início da doença, caraterísticas clínicas, resultados de exames auxiliares de diagnóstico, tratamento efetuados, antecedentes médicos, história familiar de doenças neurológicas e amostras biológicas.
 Entidades a quem podem ser comunicados: Não há.

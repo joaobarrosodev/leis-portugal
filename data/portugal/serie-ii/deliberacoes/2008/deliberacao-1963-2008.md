@@ -98,7 +98,7 @@ Nota curricular
 
 Nome: Maria Luísa Colaço António Sam Pedro Araújo
 
-Data de Nascimento: 09/07/1952
+Data de Nascimento: [data]
 
 Estado Civil: casada
 

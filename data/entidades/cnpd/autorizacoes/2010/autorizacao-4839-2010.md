@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:26156
 title: Autorização da CNPD n.º 4839/2010
 short_title: null
-summary: FARMÁCIA SANCHES (MARIA DA CONCEIÇÃO TORRES SILVA C.O. SANCHES) — Sifarma 2000
+summary: FARMÁCIA [nome] (MARIA DA [nome] — Sifarma 2000
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: FARMÁCIA SANCHES (MARIA DA CONCEIÇÃO TORRES SILVA C.O. SANCHES)'
+- 'Entidade: FARMÁCIA [nome] (MARIA DA [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:

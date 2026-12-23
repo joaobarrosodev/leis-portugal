@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42166-1959-590171
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42166-1959-590171
+  content_url: https://files.diariodarepublica.pt/1s/1959/02/04600/02290229.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:35:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dee80b39d50800b005f63d7b51d5e0254c6d18ebb86d6ef583335480010fea5d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:35:59Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42166
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/02/04600/02290229.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/02/04600/02290229.pdf)
+
+Tendo surgido divergências acerca da linha divisória entre as freguesias de Videmonte e Vila Soeiro, do concelho da Guarda. procedeu-se ao necessário eztudo, efectuado pelo Instituto Geográfico e Cadastral;
+
+Considerando o acordo existente entre as juntas «x freguesia iuteressadas, bem como os pareceres concordantes da Junta de Província da Beira Alta e do governador civil do distrito da Guarda, emitidos nos termos do artigo 12.º do Código Administrativo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. A delimitação entre as freguesias de Videmonte e de Vila Soeiro, do concelho da Guarda, na parte em que surgiram dúvidas, é a seguinte: principia no ponto 1114, passa pelo ponto 1090 e vai até ao marco com a cruz de Malta (a S. O. do ponto 1075); daqui inflecte para o início da linha de água conhecida por Barroca dos Caldeirões, a sul do ribeiro do Cabril (que corre entre o Ameal e a Nave). “eguindo depois esta linha «té à sua foz no rio Mondego.
+
+§ único. A Câmara Municipal da Guarda procederá, no prazo de noventa dias, à colocação de marcos onde se tornem necessários, de modo que fiquem bem patentes os limites fixados neste diploma.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 28 de Fevereiro de 1959. — Amégico Deus RopricuEs THomaz — António de Oliveira Salazar — Arnaldo Schulz.

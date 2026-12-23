@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9726-1924-543565
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9726-1924-543565
+  content_url: https://files.diariodarepublica.pt/1s/1924/05/11500/07420742.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:34:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bcadaad632c671f0b3d4930997c7e628fb4bf66ccbd21d3160eb185d0da5468f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:34:59Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9726
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11500/07420742.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/05/11500/07420742.pdf)
+
+Sob proposta do Ministro do Trabalho:
+
+Hei por bem acrescentar ao n.º 7.º do artigo 65.º do. régulamento geral do Hospital de Alienados do Conde de Ferreira, administrado pela Misericórdia do Pôrto é aprovado pelo decreto n.º 2:550, de 3 de Agosto de 1916, o seguinte aditamento:
+
+Quando porém se apurar que qualquer doente desta classe possui bens de fortuna, o hospital cobrará do representante ou dos herdeiros do doente a pensão equivalente à classe que a Mesa da Santa Casa da Misericórdia determinar, conforme os haveres do internado.
+
+O Ministro do Trabalho assim o tenha entendido e faça executar. Paços do CGovêrno da República, 24 de Maio de 1924. — ManveL Teixetra Gomes — Júlio Ernesto de Lima Duque.

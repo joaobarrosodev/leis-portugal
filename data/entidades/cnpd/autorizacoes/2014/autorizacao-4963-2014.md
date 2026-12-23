@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:65239
 title: Autorização da CNPD n.º 4963/2014
 short_title: null
-summary: 'Maria do Céu Teixeira Salvador — Estudo observacional sobre a "Ansiedade Social em Adolescentes: Avaliação e Tratamento.".'
+summary: '[nome] — Estudo observacional sobre a "Ansiedade Social em Adolescentes: Avaliação e Tratamento.".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria do Céu Teixeira Salvador'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -83,7 +83,7 @@ Pela Autorização n.º4024 de 22 de abril de 2014 a Comissão Nacional de Prote
 Dados (CNPD) autorizou a realização de um estudo observacional sobre a "Ansiedade
 Social em adolescentes: Avaliação e Tratamento". Por lapso não foi indicada nas categorias de dados recolhidos a entrevista estruturada ADIS-C (Entrevista para as perturbações de Ansiedade segundo o DSM-IV), pelo que, por erro na apreciação dos pressupostos, nos termos do artigo 141.° do Código do Procedimento Administrativo, vem a CNPD revogar a referida autorização e conceder nova autorização nos seguintes termos:
 I. Do Pedido
-Maria do Céu Teixeira Salvador notificou à Comissão Nacional de Protecção de Dados um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Ansiedade Social em adolescentes: Avaliação e Tratamento".
+[nome] notificou à Comissão Nacional de Protecção de Dados um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobre a "Ansiedade Social em adolescentes: Avaliação e Tratamento".
 O estudo pretende incluir aproximadamente novecentos alunos com idades compreendidas entre os quatorze e os dezoito anos, que frequentem escolas do 3.° ciclo e ensino secundário de variadas regiões de Portugal Continental. Serão sujeitos ao estudo alunos dos 9.°, 10.°, 11.° e 12.° anos, cujas turmas sejam indicadas pelas escolas como passiveis de colaborar no mesmo.
 A participação no estudo consistirá no preenchimento, em contexto escolar, de questionários em papel pelos alunos sobre ansiedade e fobia social em dois momentos temporais: num primeiro momento todos os alunos da amostra responderão ao questionário, procedendo-se num segundo momento a uma passagem de dois questionários a duzentos alunos (voluntários), com o objectivo de estudar a estabilidade temporal dos mesmos.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
@@ -101,7 +101,7 @@ Os dados são recolhidos de forma direta, junto dos titulares dos dados, mediant
 No "caderno de recolha de dados" não há identificação nominal do titular, sendo aposto um código de participante. A chave desta codificação só pode ser conhecida da equipa de investigação.
 Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem.
 Os representantes legais dos menores poderão ter acesso aos resultados dos instrumentos preenchidos pelos seus educandos, caso o pretendam.
-A segurança das informações é garantida pela manutenção dos dados em local de acesso reservado, designadamente o gabinete pessoal da pessoa responsável pela recolha e tratamento dos dados, a Prof.ª Dr. Maria do Céu Salvador.
+A segurança das informações é garantida pela manutenção dos dados em local de acesso reservado, designadamente o gabinete pessoal da pessoa responsável pela recolha e tratamento dos dados, a Prof.ª Dr. [nome].
 Da Análise
 Porque em grande parte referentes à saúde e à vida privada, os dados recolhidos pela requerente têm a natureza de sensíveis, razão pela qual o respetivo tratamento só pode basear-se no consentimento expresso, esclarecido e livre dos titulares dos dados, ou dos seus legais representantes nos termos do disposto no n.° 2 do artigo 7.° da Lei n.º 67/98, de 26 de outubro (Lei de Proteção de Dados - LPD).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
@@ -131,7 +131,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 Proc. N.º: 608/2014
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
-Responsável pelo tratamento: Maria do Céu Teixeira Salvador
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a "Ansiedade Social em Adolescentes:
 Avaliação e Tratamento".
 Categoria de dados pessoais tratados: código de participante; dados sociodemográficos (género, mês e ano de nascimento, idade, turma e ano de escolaridade, escola, número de reprovações, concelho e distrito de residência);

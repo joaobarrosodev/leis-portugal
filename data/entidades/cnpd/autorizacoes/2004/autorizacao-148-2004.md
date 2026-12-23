@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9122
 title: Autorização da CNPD n.º 148/2004
 short_title: null
-summary: JOSÉ AMÉRICO GONÇALVES PEREIRA — Tese de mestrado, escolarização, género, estatísticas
+summary: '[nome] — Tese de mestrado, escolarização, género, estatísticas'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ AMÉRICO GONÇALVES PEREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 252/04
 AUTORIZAÇÃO N.°18/04
-I - 1. José Américo Gonçalves Pereira veio requerer autorização para proceder ao levantamento de dados tendente à realização de um estudo para dissertação da sua tese de mestrado.
+[nome] veio requerer autorização para proceder ao levantamento de dados tendente à realização de um estudo para dissertação da sua tese de mestrado.
 Alegou para o efeito, e em síntese, que:
 - E professor do 1° Grupo de docência do quadro de nomeação definitiva do Agrupamento de Escolas Conde Castelo Melhor, e encontra-se actualmente a leccionar um curso do 2° Ciclo do Ensino Recorrente na
 Escola Secundária de Pombal;
@@ -139,7 +139,7 @@ Por sua vez o Requerente, enquanto pessoa responsável pelo tratamento dos dados
 4. Em Conclusão:
 - A CNPD delibera autorizar o tratamento requerido, devendo, para o efeito, o Requerente colher, previamente, o consentimento expresso das titulares desses dados tendo em vista o fim específico pretendido.
 - A autorização obedece aos seguintes termos:
-1. Responsável: José Américo Gonçalves Pereira;
+1. Responsável: [nome];
 2. Categoria de dados pessoais tratados: dados relativos à idade, sexo, condições económico-sociais e culturais dos cidadãos com escolaridades básicas não cumpridas - incidindo sobre o caso das mulheres pouco escolarizadas;
 3. Finalidade: compreensão estatística passiva da população que se pretende estudar, para elaboração de tese de investigação a apresentar no Mestrado;
 4. Não há transmissão de dados ou Interconexões;

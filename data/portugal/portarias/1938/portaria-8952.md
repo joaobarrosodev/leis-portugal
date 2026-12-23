@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8952-1938-229298
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8952-1938-229298
+  content_url: https://files.diariodarepublica.pt/1s/1938/03/06500/05810581.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:42:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fb64ac010ae9c7ff7f9c208df80853e857fe22508681174b66ceadbf68c0dd33
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:42:16Z'
+  checked_at: '2026-12-23T14:49:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8952
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/06500/05810581.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/03/06500/05810581.pdf)
+
+Atendendo ao que foi solicitado pela Câmara Municipal do concelho de Miranda do Corvo, do distrito de Coimbra, e tendo em consideração o parecer da comissão de heráldica da Associação dos Arqueólogos Portugueses: manda o -Govêrno da República Portuguesa, pelo Ministro do Interior, aprovar, nos termos do § único do artigo 13.º do Código Administrativo, a constituição heráldica das armas, sêlo e bandeira daquele Município, | que é à seguinte:
+
+Armas: de ouro, com uma tôrre de vermelho, aberta e iluminada do campo e carregada ao centro por um busto de carnação, vestido de prata. A tôrre, acompanhada por duas estrêlas de-vermelho de oito raios. No contrachefe, três faixas ondadas, duas de azul e uma de prata, que sustêm a tórre. Coroa mural de prata de quatro tôrres. Listel branco com os dizeres «Vila de Miranda do Corvo».
+
+Selo: circular, tendo ao centro as peças das armas sem indicação dos esmaltes. Em volta, dentro de círculos concêntricos, os dizeres «Câmara Municipal de Miranda do Corvo».
+
+Bandeira: vermelha, cordões e borlas de ouro é de vermelho. Lança e haste douradas.
+
+Ministério do Interior, 21 de Março de 1938.— O Ministro do Interior, Mário Pais de Sousa.
+
+CEDO LD DIOCESES

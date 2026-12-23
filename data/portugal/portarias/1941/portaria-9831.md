@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9831-1941-330428
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9831-1941-330428
+  content_url: https://files.diariodarepublica.pt/1s/1941/07/15200/05800580.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:00:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 393e66a6f352768bd086fee005d6a4351ce8e3d0fa42bfeb3733409ef59a3e2e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:00:24Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9831
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/07/15200/05800580.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/07/15200/05800580.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, de harmonia com o disposto no artigo 5.º do decreto n.º 28:326, de 27 de Dezembro de 1937, abrir um crédito especial do 6005 destinado a reforçar a verba inscrita no capítulo único, artigo 4.º, n.º 3), alínea c), «Despesas de conservação e aproveitamento do material —-De móveis — Outros móveis», do orçamento do Jardim Colonial e Museu Agrícola Colonial para o corrente ano económico, aprovado pela portaria n.º 9:699, de 7 de Dezembro de 1940, tendo como contrapartida igual importância a sair das disponibilidades da alínea «) dos mesmos número, artigo, capítulo e tabela.
+
+Ministério das Colônias, 3 de Julho de 1941. — O Ministro das Colônias, Francisco José Vieira Machado.

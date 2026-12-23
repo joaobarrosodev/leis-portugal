@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15897-1928-585580
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15897-1928-585580
+  content_url: https://files.diariodarepublica.pt/1s/1928/08/19500/17601760.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:23:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d1570c5ffd1e96f3f16e9b585d36153dbcd818d8fae6f143f1a201fd38bbb62f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:23:59Z'
+  checked_at: '2026-12-23T14:48:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15897
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/19500/17601760.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/19500/17601760.pdf)
+
+Tendo o govêrno geral da colónia de Moçambique publicado o diploma legislativo colonial n.º 37, de 12 de Novembro de 1927, que aprova o regulamento dos tribunais privativos indígenas, no exercício dos poderes que nêle delegou o Govêrno da República pelo decreto n.º 12:583, de 23 de Outubro de 1926, aplicável aos territórios sob a administração das Companhias de Mocambique e Niassa por efeito do decreto n.º 13:698, de 30 de Maio de 1927;
+
+Atendendo ao que me representou o governador geral de Moçambique e onvido o Conselho Superior das Colónias;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro das Colônias :
+
+Hei por bem decretar :
+
+Artigo 1.º É declarado em vigor nos territórios sob a administração das Companhias de Moçambique e do Niassa o diploma legislativo colonial n.º 37, de 12 de Novembro de 1927, do govêrno geral da colónia de Mocambique, que aprova o regulamento dos tribunais privativos de indígenas.
+
+Art. 2.º As referidas Companhias, se ainda o não tiverem feito, darão imediata publicidade, nos respectivos Boletins, ao toor do citado diploma legislativo e bem assim a todas as portarias e despachos que, emanados do govêrno goral da colónia de Moçambique, sejam necessários para a integral execução das suas disposições.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. :
+
+Para ser publicado no «Boletim Oficial» da colénia de Moçambique.
+
+Paços do Govêrno da República, 24 de Agosto de 1928. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — José Bacelar Bebiano.
+
+TOCKEOSOILDSDIADODAO DDD

@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31094-1940-203207
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/31094-1940-203207
+  content_url: https://files.diariodarepublica.pt/1s/1940/12/30300/16341635.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:55:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d776a882acb552651ab5f38d0a949c22e1fa7deb879e719cc61133baf5ba8495
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -98,18 +101,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:55:06Z'
+  checked_at: '2026-12-23T14:47:05Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 31094
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/12/30300/16341635.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/12/30300/16341635.pdf)
+
+Com a publicação do decreto-lei n.º 30:970, de 16 de Dezembro de 1940, procurou-se aumentar as possibilidades de renovação das frotas de África, fazendo reverter ao Fundo de aquisição de navios, criado pelo decreto n.º 20:700, de 31 de Dezembro de 1931, maior percentagem dos lucros do que aquela que até ali lhe era obrigatôriamente consignada, atingida que seja razoável remuneração do capital.
+
+Conveniente é também estender a emprêsas que se não encontram abrangidas pelo decreto n.º 20:700 o princípio de reservar parte dos lucros da exploração à renovação dos navios mercantes necessários à economia nacional.
+
+Assim, usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A Junta Nacional da. Marinha Mercante pode propor e o Ministro da Marinha em qualquer caso determinar que qualquer das emprêsas de navegação não abrangidas pelo decreto n.º 20:700, de 31 de Dezembro de 19381, constitua um Fundo de aquisição de navios com o produto da venda de navios autorizada nos termos do decreto n.º 21:360, de 9 de Junho de 1932, e com os lucros da exploração, deduzidas as importâncias destinadas a amortização do material, que não deverá exceder um têrço dêsses lucros, € a remuneração anual do capital, não superior a 15 por cento dêste.
+
+Art. 2.º O Fundo de aquisição de navios será constistuído em títulos de dívida pública fundada, averbados ao mesmo Fundo, ou por depósito, em conta especial aberta em nome da emprêsa, na Caixa Geral de Depósitos, Crédito e Previdência, e só poderá ser mobilizado com autorização do Ministro da Marinha e utilizado na compra e substituição de navios, na reparação de grandes avarias, substituição de caldeiras ou máquinas principais e transformações que representem aumento no valor comercial dos navios.
+
+§ único. Não pode o Fundo ser aplicado a reparações de que o custo é coberto pelo seguro de conta alheia.
+
+Art. 3.º Além da fiscalização por intermédio da Junta Nacional da Marinha Mercante, de harmonia com o artigo 28.º do decreto-lei n.º 29:962, de 9 de Outubro de 1939, pode o Ministro da Marinha recorrer a outros organismos oficiais para efeitos do cumprimento do disposto neste diploma, ou nomear, com o mesmo fim, um comissário do Govêrno junto de cada uma das emprêsas.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 31 de Dezembro de 1940. — AnTÓónNIO ÓscAR DE FraGoso CARMONA — Amntónio de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra— João Pinto da Costa. Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.
+
+Para ser presente à Assemblea Nacional.

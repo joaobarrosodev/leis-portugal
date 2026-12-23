@@ -112,7 +112,7 @@ I - Dados Pessoais
 
 Carlos Alberto Pimentel Roque
 
-Data de nascimento 05 de junho de 1972
+Data de nascimento [data]
 
 II - Formação Académica
 

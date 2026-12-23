@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6113-1919-359109
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6113-1919-359109
+  content_url: https://files.diariodarepublica.pt/1s/1919/09/19000/19971997.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:16:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e87d88aa1a26478914308dbd6c6eae4af28f1dbe2aa6e7df83d56ae20a332d15
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:16:56Z'
+  checked_at: '2026-12-23T14:47:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6113
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/09/19000/19971997.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/09/19000/19971997.pdf)
+
+Atendendo ao que me representou o Ministro das Finanças e tendo em vista o disposto no § único do artigo 2.º do decreto n.º 4:560, de 8 de Julho de 1918: hei por bem decretar o seguinte:
+
+Artigo 1.º Fica reduzido a oito dias o prazo de armazenagem de bacalhau, arroz, batata, açúcar e legumes depositados em armazens aduaneiros propriamente ditos | e armazens gerais francos.
+
+§ único. Os referidos géneros existentes nesta data nos aludidos armazéns devem ser despachados dentro do prazo de oito dias.
+
+Art. 2.º Os géneros de que trata o artigo anterior e seu § único que não forem despachados no prazo neles fixado ficam à disposição do Govêrno.
+
+Art. 3.º Terão preferência no despacho aduaneiro os géneros mencionados neste decreto, devendo ser. prorrogado o expediente das estâncias alfandegárias quando assim se torne necessário para o rápido desembaraço dos mesmos géneros.
+
+Art. 4.º Êste decreto entra imediatamente em vigor. O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 19 de Setembro de 1919. — João Do Canto E CastRO SILVA ANTUNES — Francisco da Cunha Rêgo Çhaves.

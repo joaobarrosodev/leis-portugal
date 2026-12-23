@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:110036
 title: Autorização da CNPD n.º 10259/2017
 short_title: null
-summary: Joana Daniela de Oliveira Silva — Investigação clínica
+summary: '[nome] — Investigação clínica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Joana Daniela de Oliveira Silva'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Proc. n.º 15207/ 2017 1
 Autorização n.º 10259/ 2017
-Joana Daniela de Oliveira Silva notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um Ensaio
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um Ensaio
 Clínico, denominado Impacto do Exercício no controlo da dor, qualidade de vida e motivação em pessoas com atroes do joelho .
 O participante é identificado por um código especificamente criado para este estudo, constituído de modo a não permitir a imediata identificação do titular dos dados;
 designadamente, não são utilizados códigos que coincidam com os números de identificação, iniciais do nome, data de nascimento, número de telefone, ou resultem de uma composição simples desse tipo de dados. A chave da codificação só é conhecida do(s) investigador(es).
@@ -92,7 +92,7 @@ A informação tratada é recolhida de forma lícita, para finalidade determinad
 
 Proc. n.º 15207/ 2017 2
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.º, da alínea a) do n.º 1 do artigo 28.º e do artigo 30.º da LPD, bem como do n.º 3 do artigo 1.º e do n.º 9 do artigo 16.º ambos da Lei de Investigação Clínica, com as condições e limites explicitados na Deliberação da CNPD n.º 1704/2015, que aqui se dão por reproduzidos, autoriza-se o presente tratamento de dados pessoais nos seguintes termos:
-Responsável – Joana Daniela de Oliveira Silva
+Responsável – [nome]
 Finalidade – Ensaio Clínico, denominado Impacto do Exercício no controlo da dor, qualidade de vida e motivação em pessoas com atroes do joelho
 Categoria de dados pessoais tratados – Código do participante; dados da história clínica; dados dados de exame físico; medicação prévia concomitante; dados de qualidade de vida/efeitos psicológicos
 Exercício do direito de acesso – Através dos investigadores, presencialmente/ por escrito

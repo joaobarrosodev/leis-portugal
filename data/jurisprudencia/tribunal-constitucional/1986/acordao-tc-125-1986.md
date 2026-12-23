@@ -85,7 +85,7 @@ Relator: Conselheiro Raul Mateus
 
 Acordam no Tribunal Constitucional:
 
-1. A., capitão do Quadro Permanente de Intendência e Contabilidade da Força Aérea, residente na Urbanização da Portela, lote 33, 8.º, esquerdo, Sacavém, recorreu contenciosamente para o Supremo Tribunal Militar (STM), peticionando a anulação, por vícios de forma e de violação da lei, do despacho do Chefe do Estado Maior da Força Aérea (CEMFA), de 9 de Abril de 1984, que indeferira uma reclamação por si apresentada de anterior despacho do mesmo CEMFA que homologara parecer da Comissão Técnica da Força Aérea sobre a sua promoção.
+1. A., capitão do Quadro Permanente de Intendência e Contabilidade da Força Aérea, residente na [morada], recorreu contenciosamente para o Supremo Tribunal Militar (STM), peticionando a anulação, por vícios de forma e de violação da lei, do despacho do Chefe do Estado Maior da Força Aérea (CEMFA), de 9 de Abril de 1984, que indeferira uma reclamação por si apresentada de anterior despacho do mesmo CEMFA que homologara parecer da Comissão Técnica da Força Aérea sobre a sua promoção.
 
 Por acórdão, de 5 de Junho de 1985, o STM, depois de se declarar competente para conhecer de recursos contenciosos interpostos de actos da administração militar, conclui pela inexistência de qualquer vício justificativo da anulação e manteve o despacho recorrido.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:97460
 title: Autorização da CNPD n.º 11370/2016
 short_title: null
-summary: António Rui da Silva Gomes — ATIVIDADE EDUCATIVA Promoção de Experiências Positivas em Crianças e Jovens. Programa
-  de competências de vida.
+summary: '[nome] — ATIVIDADE EDUCATIVA Promoção de Experiências Positivas em Crianças e Jovens. Programa de competências de
+  vida.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: António Rui da Silva Gomes'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 11370/2016
 I. Pedido
-António Rui da Silva Gomes notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais intitulado para realização de um estudo designado "Treino de Competências de Vida em Jovens: Avaliação da Eficácia de um
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais intitulado para realização de um estudo designado "Treino de Competências de Vida em Jovens: Avaliação da Eficácia de um
 Programa de Intervenção".
 Trata-se de investigação que pretende analisar a eficácia de um programa de treino de competências de vida em crianças e jovens, e também o impacto no rendimento escolar e dimensão psicológica dos participantes. O programa de intervenção é promovido com o acordo da Câmara Municipal de Guimarães e tem como designação "Promoção de Experiências Positivas - Crianças e Jovens (PEP-CJ)".
 Os alunos participantes no estudo serão alunos de 14 de escolas do ensino básico e secundário do concelho de Guimarães. Os participantes serão divididos em dois grupos: os que farão parte do grupo de intervenção ao qual será aplicado o programa
@@ -122,7 +122,7 @@ LPDP), para finalidades determinadas, explícitas e legítimas (cf. alínea b) d
 Conclusão
 Em face do exposto, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da Lei de Proteção de
 Dados Pessoais, que se dão aqui por reproduzidos e que fundamentam esta decisão, a CNPD autoriza o tratamento de dados supra referido, consignando-se o seguinte:
-Responsável pelo tratamento: António Rui da Silva Gomes;
+Responsável pelo tratamento: [nome];
 Finalidade: "Treino de Competências de Vida em Jovens: Avaliação da Eficácia de um
 Programa de Intervenção";
 Categoria de dados pessoais tratados: código de participação; idade; ano de escolaridade; sexo; retenções de ano; expectativas escolares; expectativas relativas ao programa; Inventário Desenvolvimento Pessoal em Jovens (IDPJ); Teste de

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:99838
 title: Autorização da CNPD n.º 109/2017
 short_title: null
-summary: Cláudia Rute Carlos Ferreira — Estudo intitulado "KindGirlsinACTion"
+summary: '[nome] — Estudo intitulado "KindGirlsinACTion"'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Cláudia Rute Carlos Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 109 12017
 I. Pedido
-Cláudia Rute Carlos Ferreira notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo intitulado ® KindGirlsinACTion".
+[nome] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de realizar um estudo intitulado ® KindGirlsinACTion".
 Trata-se de estudo que tem como objetivo perceber se a forma como lidamos com as emoções e pensamentos influencia a qualidade de vida e a saúde mental de adolescentes do sexo feminino.
 Para tal pretende-se explorar a eficácia do programa KindGir/sinACTion relativamente à promoção do bem-estar e da qualidade de vida, e do seu efeito protetor em relação a diferentes indicadores psicopatológicos, nomeadamente dificuldades associadas a imagem corporal e ao comportamento alimentar das adolescentes.
 A investigação terá como participantes alunas de instituições do ensino básico e secundário de agrupamentos escolares do distrito de Coimbra e desenvolver-se-á sob a forma de três sub-estudos:
@@ -151,7 +151,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º 1 do artigo 27.
 °, alínea a) do n.° 1 do artigo 28.° e artigo 30.° da Lei de Proteção de Dados Pessoais e ainda da condição acima referida, autoriza-se o tratamento de dados notificado consignando-se o seguinte:
-Responsável pelo tratamento: Cláudia Rute Carlos Ferreira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intitulado "KindGir/sinACTion";
 Categoria de Dados pessoais tratados: código de participante; sexo; data de nascimento, nacionalidade; zona de residência; altura e peso atuais e desejados;
 Questionários para avaliação da vinculação e memórias emocionais precoces;

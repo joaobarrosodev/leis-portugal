@@ -105,7 +105,7 @@ Dados biográficos:
 
 Nome - Maria de Deus Melo da Costa.
 
-Data de nascimento - 18 de Dezembro de 1978.
+Data de nascimento - [data].
 
 Natural do concelho de Cantanhede e distrito de Coimbra.
 

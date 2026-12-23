@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15781-1956-306201
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15781-1956-306201
+  content_url: https://files.diariodarepublica.pt/1s/1956/03/05800/03440344.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:45:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 918f32ad34ebf909da20d8d5e44e265c4a9c892ca787c3917a94e17f0d00db56
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:45:48Z'
+  checked_at: '2026-12-23T14:49:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15781
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/03/05800/03440344.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/03/05800/03440344.pdf)
+
+Alguns assinantes da The Anglo-Portuguese Telephone Company, Ltd., têm solicitado a instalação de aparelhagem cujo fornecimento e retribuição não estão previstos no contrato de concessão em vigor.
+
+Trata-se de aparelhagem já utilizada pela Administração-Geral dos Correios, Telégrafos e Telefones nas suas redes e que se reconhece haver vantagem e interesse para o público o seja também nas áreas de concessão da APT.
+
+Aproveita-se ainda a oportunidade para alterar os números de três taxas que foram publicadas com números indevidos.
+
+Nestes termos:
+
+Manda o Governo da República Portuguesa, pelo Ministro das Comunicações, que no sistema tarifário dos serviços telefónicos concessionados à The Anglo-Portuguese Telephone Company, Ltd., se façam as alterações que a seguir se indicam :
+
+Número I— Taxas de instalação :
+
+das taxas Taxas
+
+24 Dispositivo permitindo a ligação directa de um posto suplementar a uma linha de rede do posto principal ...... PRP « - 150800
+
+II — Assinaturas mensais de postos principais e instalações acessórias :
+
+121 Dispositivo de escuta ........ +. 18300 122 Comutador manual para fins especiais . . . +. 4800 123 Avisador luminoso de chamada . ....... 10300 124 Dispositivo permitindo a ligação directa de um postó suplementar a uma linha de rede do posto principal. +... .....0. o 12850 145 Telefone cor de marfim, além da taxa normal . . 5900 Ministério das Comunicações, 19 de Março de 1956. — O Ministro das Comunicações, Manuel Gomes de Araújo.

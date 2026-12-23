@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42721-1959-442546
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42721-1959-442546
+  content_url: https://files.diariodarepublica.pt/1s/1959/12/28400/19271927.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:47:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e13e2db717c5cf3d2f5da7446a26b8d0ae994d3541f963f5f0fd3ad0e7917ec1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:47:08Z'
+  checked_at: '2026-12-23T14:49:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42721
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/28400/19271927.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/28400/19271927.pdf)
+
+* Considerando que foi adjudicado à firma Philips Portuguesa, S. A. R. L., o fornecimento de um sistema radioeléctrico de emissão em banda lateral independente; .
+
+Considerando que a despesa resultante se comporta nos anos económicos de 1959 e 1960;
+
+Tendo em vista o disposto no artigo 22.º e seu § 1.º do Decreto-Lei n.º 41 375, de 19 de Novembro de 1957;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Direcção-Geral da Aeronáutica Civil a celebrar contrato com a firma Philips Portuguesa, S. A. R. L., para o fornecimento de um sistema radioeléctrico de emissão em banda lateral independente, pela importância de 3:740.885$50. -
+
+Art. 2.º Seja qual for o valor dos materiais a fornecer, não poderá a Direcção-Geral da Aeronáutica Civil despender com pagamentos relativos a fornecimentos efectuados por virtude do contrato mais de 2:810.000$ no corrente ano e 930.885$50, ou o que se apurar como saldo, no ano de 1960.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 11 de Dezembro de 1959. — Américo Deus Ropricues THomaz — António de Oliveira Salazar — António Manuel Pinto Barbosa — Carlos Gomes da Silva Ribeiro.

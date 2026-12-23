@@ -87,7 +87,7 @@ Acordam na 2ª Secção do Tribunal Constitucional
 
 I
 
-A., ex segundo subchefe da Polícia de Segurança Pública do Funchal e ali residente no Beco da Doca, Boa Nova, freguesia de S. Gonçalo do Conselho do Funchal, interpôs recurso contencioso para o Supremo Tribunal Administrativo do despacho proferido em processo disciplinar pelo Sr. Ministro da Administração Interna, em 13 de Março de 1984, que lhe aplicou a pena de demissão, pela prática de actos previstos e punidos pelo Regulamento Disciplinar da P.S.P., aprovado pelo Decreto-Lei n.º 440/82, de 4 de Novembro.
+A., ex segundo subchefe da Polícia de Segurança Pública do Funchal e ali residente no [morada], interpôs recurso contencioso para o Supremo Tribunal Administrativo do despacho proferido em processo disciplinar pelo Sr. Ministro da Administração Interna, em 13 de Março de 1984, que lhe aplicou a pena de demissão, pela prática de actos previstos e punidos pelo Regulamento Disciplinar da P.S.P., aprovado pelo Decreto-Lei n.º 440/82, de 4 de Novembro.
 
 Fundamentou o recurso, assacando-lhe os seguintes vícios:
 

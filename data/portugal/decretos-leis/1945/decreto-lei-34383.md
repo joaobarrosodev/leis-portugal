@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34383-1945-625246
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34383-1945-625246
+  content_url: https://files.diariodarepublica.pt/1s/1945/01/01400/00410042.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:50:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8e5a8453414d229495bbfd67d25478518ac6f98b74bca1fb04d1acd5f3f177a5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -88,18 +91,60 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:50:52Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 34383
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/01/01400/00410042.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/01/01400/00410042.pdf)
+
+Considerando não ser oportuno o momento actual para a publicação da reforma dos serviços de fomento do Ministério da Marinha;
+
+Considerando, no entanto, não haver presentemente vantagem em manter a costa de Portugal dividida em três departamentos marítimos, permitindo, pelo contrário, a extinção dêsses departamentos maior celeri-. dade no andamento dos serviços e melhor aproveitamento do pessoal;
+
+Reconhecendo-se, por outro lado, a conveniência de alterar, desde já, os limites da jurisdição das Capitanias do Pôrto e de Aveiro de forma a incluir Espinho na área da primeira;
+
+Considerando, ainda, parecer conveniente que os capitãis dos portos de Lisboa e do Pôrto sejam oficiais com a patente de capitão de mar e guerra, como presentemente se verifica, mas que outro tanto se não justifica quanto ao capitão do pôrto de Faro;
+
+Considerando, finalmente, ser vantajoso manter, pelo menos por emquanto, os conselhos administrativos que existem nos departamentos;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º São extintos os departamentos marítimos, ficando a costa de Portugal dividida em capitanias, com ou sem delegações, sendo os limites da jurisdição de cada uma os fixados no mapa À do decreto n.º 9:704, de 21 de Maio de 1924, com as alterações introduzidas pelo artigo seguinte. :
+
+Art. 2.º Na costa os limites da jurisdição das Capitanias do Pôrto e de Aveiro, a que se refere o mapa A do decreto n.º 9:704, de 21 de Maio de 1924, passam a ser os seguintes:
+
+Pôrto — Desde a estrada da circunvalação da cidade do Pôrto até Espinho, inclusive.
+
+Aveiro — Desde Espinho, exclusive, até Palheiros de Mira, inclusive.
+
+Art. 3.º As atribuíções dos capitãis dos portos são acrescidas das que actualmente pertencem, pelo artigo 27.º do decreto n.º 5:703, de 10 de Maio de 1919, aos chefes do departamento, com excepção da conferida pelo n.º 1.º dêsse artigo.
+
+Art. 4.º Os capitãis dos portos passam a ficar directamente subordinados à Direcção Geral da Marinha, mas os delegados marítimos e patrões-mores continuam subordinados às respectivas capitanias.
+
+Art. 5.º Os capitãis dos portos de Lisboa e do Pôrto devem ser oficiais com a patente de capitão de mar e guerra e o de Faro deve ter a categoria de oficial superior.
+
+Art. 6.º Mantêm-se, com as mesmas atribuíções e composição, os conselhos administrativos que actualmente existem nos departamentos marítimos, sendo os chefes dos departamentos substituídos, em cada um dêles, pelos capitiis dos portos de Lisboa, Pôrto e Faro.
+
+Art. 7.º Por êste decreto-lei são alterados os artigos 1.º, 21.º e 27.º do decreto n.º 5:708, de 10 de Maio de 1919, o mapa À do decreto n.º 9:704, de 21 de Maio de 1924, e o artigo 1.º e o mapa anexo do decreto n.º 19:401, de 2 de Março de 1931.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 18 de Janeiro de 1945. — AnTÓNIO ÓscaR Dk FraGoso CarMONA -— Anrtónio de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite— Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — dugusto Cancela de Alircu — Marcelo José das Neves Alves Caetano — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.
+
+Para ser presente à Assemblea Nacional.
+
+—. 2ECh—
+
+Superintendência dos Serviços da Armada

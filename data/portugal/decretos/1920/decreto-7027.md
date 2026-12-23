@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (6 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7027-1920-391853
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7027-1920-391853
+  content_url: https://files.diariodarepublica.pt/1s/1920/10/20700/13321337.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:51:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: da0f6ff8072c4dcb983ad5f4314a06349e42bae13fa853503c43f682492a5fff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:51:13Z'
+  checked_at: '2026-12-23T14:47:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7027
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/10/20700/13321337.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/10/20700/13321337.pdf)
+
+Atendendo ao que dispõe o artigo 1.º da lei n.º 971, e usando da faculdade que me confere o n.º 3.º do artigo 1.º da lei n.º 891, de 22 de Setembro de 1919: hei por bem, sob proposta do Ministro da Agricultura, e ouvido o Conselho de Ministros aprovar a remodelação de serviços do Ministério da Agricultura, anexa a êste decreto.
+
+O Presidente do Ministério, Ministro da Agricultura : € interino das Finanças e os Ministros das demais Repartição assim o tenham entendido e façam executar. Paços do Govêrno da República, 15 de Outubro de 1920. — AnTÓNIO JOSÉ DE ALMEIDA — António Joaquim Granjo — Felisberto Alves Pedrosa — Artur Alberto Camacho Lopes Cardoso — Helder Armando dos Santos Ribeiro— Ricardo Pais Gomes —João Carlos de Melo Barreto — Francisco Gonçalves Velhinho Correia — Manuel Ferreira da Rocha — Júlio Ernesto de Lima Duque. Remodelação de serviços do Ministério da Agricultura
+
+Artigo 1.º Os serviços da Secretaria Geral do Ministério da Agricultura serão distribuídos por duas secções, competindo a uma os serviços administrativos e a outra os serviços de expediente e arquivo, consignados nos . artigos 9.º e 10.º da organização do Ministério da Agricultura, aprovada pelo decreto, com fôrça de lei, n.º 4:249, de 8 de Maio de 1918, incumbindo ainda, a esta última, a biblioteca geral do Ministério.
+
+Art. 2.º Os serviços de hidráulica agrícola de que trata o artigo 27.º da organização do Ministério da Agricultura transitam para a Direcção Geral dos Serviços ' Fisiográficos, a qual passará a denominar-se Direcção
+
+Geral de Ilidráulica, Colonização e Fisiografia Agricolas, competindo-lhe os estudos; projectos, execução, fiscalização e conservação das obras de engenharia hidráulica que interessam à agricultura, a execução e fiscalização de todas as obras de fomento agrário concernentes ao desbravamento, cultura e colonização dos terrenos bal- . dios e incultos e bem assim o estudo fisiográfico do país.
+
+§ único: De harmonia com êste artigo é extinta a Dirocção Geral de Hidráulica Agrícola.
+
+Art. 3.º A escolha para os cargos de chefes da 2.º é 3.º divisões da Direcção Geral do Crédito e das Instituições Sociais Agrícolas deverá recair no inspector ou sub-inspectores da referida direcção geral.
+
+Art. 4.º São extintos os cargos de inspector da Direcção Geral da Instrução Agrícola, bem como o de inspector dos serviços de meteorologia agrícola, criado pelo decreto com fôrça de lei n.º 5:068, passando as funções dos mesmos a ser excreidas pelos respectivos directores gorais.
+
+§ único. Os directores gerais poderão delegar nos chefos das divisões técnicas os serviços de inspecções que julgarem convenientes; podendo, excepcionalmente, auxiliar os serviços do inspecção de ensino agrícola quaisquer funcionários técnicos do Ministério da Agricultura, sob proposta do respectivo director geral.
+
+Art. 5.º Os serviços técnicos da Direcção Geral da Instrúção Agrícola distribuem-se pelas duas divisões seguintes a cargo de engenheiros-agrónomos, engenheiros silvicultores ou médicos-veterinários:

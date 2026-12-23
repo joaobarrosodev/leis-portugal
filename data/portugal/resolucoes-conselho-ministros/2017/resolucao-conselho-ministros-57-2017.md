@@ -138,7 +138,7 @@ Presidência do Conselho de Ministros, 16 de março de 2017. - O Primeiro-Minist
 
 ## ANEXO — Notas curriculares
 
-Carlos José Liberato Baptista, nasceu em Setúbal, em 14 de março de 1959.
+Carlos José Liberato Baptista, nasceu em Setúbal, em [data].
 
 Habilitações literárias
 

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36639-1947-636379
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36639-1947-636379
+  content_url: https://files.diariodarepublica.pt/1s/1947/11/27800/12271228.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:32:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9538c6a1bdf4b454be088d0d1d0a0cbb62c3917e15a36f9a5272280dcbe65314
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,30 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:32:04Z'
+  checked_at: '2026-12-23T14:47:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36639
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/11/27800/12271228.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/11/27800/12271228.pdf)
+
+O presente decreto dota a Guiné Portuguesa, por proposta do respectivo governador, de um valioso elemento de cultura, instituindo ali o seu museu, que terá anexos a biblioteca e o arquivo histórico. No novo estabelecimento serão recolhidos, expostos ou oferecidos à consulta dos interessados os objectos e elementos de estudo, no campo da história, da etnografia, das ciências naturais, da economia, e ainda acautelados os documentos respeitantes ao passado da colónia, que de outra forma estariam sujeitos a inconveniente dispersão e extravio.
+
+O edifício para o museu, expressamente construído, já está concluído, com os recursos orçamentais da colónia, pelos quais também se adquiriu já um fundo inicial de espécies bibliográficas para a futura biblioteca.
+
+A fundação agora decretada insere-se em uma política já adiantada no sentido cultural, assente no funcionamento do Centro de Estudos criado por portaria do governo da colónia em 13 de Dezembro de 1945, e manifestada pela publicação do Boletim Cultural da Quiné Portuguesa, que Já constitui valioso repositório de elementos de estudo, e ainda de uma série de trabalhos sobre etnografia e história cuja edição se integrou nas comemorações do V Centenário do Descobrimento, recentemente efectuadas.
+
+Com as providências que nele se contêm, o presente decreto virá portanto dar impulso e estímulo a uma actividade prestimosa e meritória.
+
+E assim:

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14249-1953-526073
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14249-1953-526073
+  content_url: https://files.diariodarepublica.pt/1s/1953/02/02100/03880388.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:09:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 42fbb8ead39cc5edb84e1e09c1e0ed785dfc4a17592d6c0b669187934f38cb8f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:09:36Z'
+  checked_at: '2026-12-23T14:49:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14249
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/02/02100/03880388.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/02/02100/03880388.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, o seguinte:
+
+1) Em Angola”
+
+Nos termos do artigo 8.º do Decreto n.º 35 TT0, de 29 de Julho de 1946, com contrapartida no saldo das contas de exercícios findos, abrir os seguintes créditos especiais: 1 q) Um de 300.000,00, destinado a reforçar a verba do capitulo 10.º, artigo 1 033.º, n.º 3), alinea m) «Encargos gerais — Subsídios e pensões — Outros subsídios — Subsídio para custear as despesas com visitas de excursio à metrópole de colonos pobres e naturais da província», da tabela de despesa ordinária do orçamento geral de 1952.
+
+b) Um de 140.762,45, destinado a reforçar a verba do capitulo 10.º, artigo 1 037.º, n.º 26) «Encargos gerais — Diversas despesas — Despesas com a remessa de obras e publicações editadas pela Imprensa Nacional para bibliotecas da metrópole, estrangeiro e da provincia é para ocorrer aos encargos da publicação do Boletim Oficial e actas do Conselho do Governo», da tabela de despesa ordinária do orçamento geral de 1959.
+
+e) Um de 500.000,00, destinado a reforçar a verba do capitulo 10.º, artigo 1 037.º, n.º 34), alínea b) «Encargos gerais — Diversas despesas — Despesas eventuais — Não especificadas — À pagar na província», da tabela de despesa ordinária do orçamento geral de 1952.
+
+2) Em Moçambique
+
+Nos termos do artigo 9.º do Decreto n.º 35 T70, de 29 de Julho de 1946:
+
+a) Reforçar com 3.000$ a verba do capítulo 10.º, artigo 1 165.º, n.º 3) «Encargos gerais — Subsídios e pensões — Pensões da cruz de guerra e medalha militar», da tabela de despesa ordinária do orçamento geral de 1952, usando para contrapartida as disponibilidades existentes na verba do capítulo 10.º, artigo 1 163.º, n.º 10) «Encargos gerais — Outros encargos — Quota-parte da província para fazer face aos encargos resultantes de conferências internacionais, organismos delas derivados . e outras despesas correlativas», da mesma tabela de despesa.
+
+Ministério do Ultramar, 5 de Fevereiro de 1953. — O Subsecretário de Estado do Ultramar, António Trigo de Morais.
+
+Para ser publicada no Boletim Oficial de Angola e Moçambique. — Trigo de Morais.

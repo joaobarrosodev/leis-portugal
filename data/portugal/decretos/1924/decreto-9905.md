@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9905-1924-548607
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9905-1924-548607
+  content_url: https://files.diariodarepublica.pt/1s/1924/07/15000/09470948.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:40:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 47453c0ceb7cb1146260a267838518707a977bcf0b5484bf0afe74bcdd2f035c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:40:31Z'
+  checked_at: '2026-12-23T14:47:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9905
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/15000/09470948.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/07/15000/09470948.pdf)
+
+Estabelecendo o decreto n.º 9:74, de 21 de Maio de 1924, a tabela de equiparações entre o pessoal civil dos departamentos, capitanias e delegações e o pessoal do Arsenal da Marinha;
+
+Considerando que aquelas equiparações foram concedidas pelo decreto n.º 9:053, de 12 de Agosto de 1923, data em que começaram a ter seus efeitos; .
+
+Com fundamento no n.º 1.º do artigo 34.º da carta de lei de 9 de Setembro de 1908:
+
+Hei por bem, sob proposta do Ministro da Marinha, e tendo ouvido o Conselho de Ministros, decretar que seja aberto no Ministório das Finanças, a favor do Ministério da Marinha, um crédito especial da quantia de 600.000$, a qual irá reforçar a verba inscrita no capítulo 5.º da despesa extraordinária dêste último Ministério para o actual ano económico, sob a rubrica de «Melhoria a todo o pessoal militar e civil».
+
+fiste crédito foi registado na Direcção Geral da Contabilidado Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, de conformidade com a alinea a) do n.º 2.º do artigo 10.º do decreto n.º 5:525, de 8 de Maio de 1919.
+
+O Presidente do Ministério e Ministro das. Finanças e os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 30 de Junho de 1924. — ManvEL TEIXEIRA GOMES -— lvaro Xavier de Castro — Alfredo Ernesto de Sá Curdoso — José Domingues dos Santos — Américo Olavo Correia de Azevedo — Fernando Augusto Pereira da Silva — Doningos Leite Pereira — Mariano Martins — Helder Armando dos Santos Ribeiro —dJúlio Ernesto de Lima Duque — Joaquim António de Melo e Custro Ribeiro.

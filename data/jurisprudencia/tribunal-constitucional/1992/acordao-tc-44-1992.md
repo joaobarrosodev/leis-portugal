@@ -87,7 +87,7 @@ Acordam no Tribunal Constitucional
 
 I - A questão
 
-1 - Em acção especial de remição de colónia, a Diocese do Funchal, na qualidade de única titular de uma porção de benfeitorias rústicas implantadas no sitio das Casas Próximas, freguesia do Porto da Cruz, concelho de Machico, requereu, contra A., residente na Travessa do Nogueira, .., .., cidade do Funchal, a remição da propriedade do solo onde aquelas benfeitorias se acham integradas.
+1 - Em acção especial de remição de colónia, a Diocese do Funchal, na qualidade de única titular de uma porção de benfeitorias rústicas implantadas no sitio das Casas Próximas, freguesia do Porto da Cruz, concelho de Machico, requereu, contra A., residente na [morada].
 
 Para tanto invocou a requerente o disposto nos artigos 2º e 3º do Decreto Regional nº 13/77/M, de 18 de Outubro e 92 do Decreto Regional nº 16/79/M, de 14 de Setembro, na redacção dada pelo Decreto Regional nº 7/80/M, de 20 de Agosto, solicitando à Secretaria Regional da Economia da Região Autónoma da Madeira que se colocasse na posição processual de entidade expropriante, seguindo-se os demais termos do processo urgente de expropriação por utilidade pública.
 

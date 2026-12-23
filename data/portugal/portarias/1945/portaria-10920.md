@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10920-1945-615664
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10920-1945-615664
+  content_url: https://files.diariodarepublica.pt/1s/1945/04/07500/02380238.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:30:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: da9e9e316a203d5f549fc8f0f838972fa99c52848980601bfb2a71350d28f25c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:30:47Z'
+  checked_at: '2026-12-23T14:49:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10920
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/04/07500/02380238.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/04/07500/02380238.pdf)
+
+Nos termos do n.º 4.º do artigo 159.º da Reforma Administrativa Ultramarina, constitue dever geral dos funcionários administrativos honrar os seus superiores hierárquicos, tratando-os, em todas as circunstâncias, com a maior deferência e respeito.
+
+A hierarquia administrativa está ordenada no artigo 12.º do mesmo diploma, pelo que não pode haver dúvidas sôbre a subordinação de um funcionário a outro.
+
+Todavia têm surgido por vezes hesitações relativamente aos deveres das autoridades administrativas para, com os inspectores e inspectores superiores, talvez por estes não exercitarem jurisdição. Ora a posição dos inspectores está bem marcada na hierarquia, devendo até notar-se que os inspectores superiores da administração colonial são directamente enviados pelo Ministro às colónias.
+
+Por isso:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, esclarecer que, sempre que um inspector superior da administração colonial visite, em serviço de inspecção, qualquer localidade, a autoridade administrativa superior local de categoria hierârquicamente inferior à sua o deve procurar pessoalmente e colocar-se à sua disposição para o efeito de prestar todas as facilidades necessárias ao cumprimento dêsse serviço.
+
+Da mesma forma devem proceder para com os inspectores administrativos as autoridades locais de grau inferior.
+
+Fica assim esclarecido o n.º 4.º do artigo 159.º da Reforma Administrativa Ultramarina para fins disciplinares. .
+
+Para ser publicada no «Boletim Oficial» de todas as colónias.
+
+Ministério das Colónias, 9 de Abril de 1945. — O Ministro das Colónias, Marcelo José das Neves Alves Cattano.

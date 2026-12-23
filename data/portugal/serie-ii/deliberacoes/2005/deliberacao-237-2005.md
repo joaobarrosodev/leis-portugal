@@ -98,7 +98,7 @@ Deliberação n.º 237/2005. - 1 - Por aviso publicado na bolsa de emprego públ
 
 Nome - Teresa Maria Martins Correia.
 
-Data de nascimento - 11 de Novembro de 1964.
+Data de nascimento - [data].
 
 Habilitações literárias:
 

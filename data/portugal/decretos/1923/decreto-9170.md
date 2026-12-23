@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9170-1923-378522
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9170-1923-378522
+  content_url: https://files.diariodarepublica.pt/1s/1923/10/21700/12231223.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:45:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e250a05b247419414b40ede7c72f5e7a0134d8f890d99d455367ed39385b9007
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:45:36Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9170
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/10/21700/12231223.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/10/21700/12231223.pdf)
+
+Tendo a comissão venatória do concelho de Monforte ponderado a urgente conveniência de ser proibida na área do seu concelho a caça à perdiz e à lebre por grupos de mais de oito caçadores, em cordão ou em batidas, 6 o uso do furão na caça ao coelho no período que decorro de 1 de Setembro a 15 de Dezembro: hei por bem, visto o disposto no artigo 25.º da lei de 7 de Julho de 1913, e atendendo a que a comissão venatória regional do sul não funciona regularmente, o que prejudica a satisfação de reclamações do urgente solução, detorminar que o prazo estabelecido pelo decreto n.º 7:734, de 13 de Outubro de 1921, seja prorrogado por mais dois anos.
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Govêrno da República, 4 de Outubro de 1923. — AntóNIO JOsÉ DE ALMEIDA — António Maria da Silva.
+
+CDC DOCDEIDDDSDSCO ambi NARA PIasaaAAR
+
+MINIS TERIV VÃO FINANVÃO

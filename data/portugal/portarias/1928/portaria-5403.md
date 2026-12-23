@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5403-1928-589507
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5403-1928-589507
+  content_url: https://files.diariodarepublica.pt/1s/1928/05/12100/12621263.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:03:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7aacb9ce1475a20321bc533b013f6336287ca04d80f9d67756afe31d57b60d6a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:03:34Z'
+  checked_at: '2026-12-23T14:49:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5403
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/05/12100/12621263.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/05/12100/12621263.pdf)
+
+Tendo a comissão administrativa da Câmara Manieipal da Covilhã representado superiormente no sentido de ser criado um novo organismo que, fazendo parte do quadro da secretaria da mesma Câmara, seja destinado exclusivamente a assuntos que eram versados na extinta administração do concelho;
+
+2º DE MAIO DE 1028
+
+Considerando que, por fôrça do que dispõe o artigo 28.º transitório) do decreto n.º 14:812, de. 31 de Dezembro e 1927,. são os corpos administrativos autorizados a ampliar os seus quadros;
+
+onsiderando que, segundo informações do referido - administrador do concelho, a criação desta nova secção se impõe devido às exigências do serviço:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que seja dotado com uma secção, que será chefiada pelo secretário da extinta administração do concelho directamente subordinado ao administrador, o quadro da secretaria da aludida Câmara, e na qual serão tratados todos os assuntos que à extinta administração do concelho diziam respeito.
+
+Paços do Covêrno da República, 28 de Maio de 1928. — O Ministro do Interior, José Vicente de Freitas.

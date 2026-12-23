@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3982-1918-403902
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3982-1918-403902
+  content_url: https://files.diariodarepublica.pt/1s/1918/03/06200/02530253.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:02:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: efa6a3a50a519592b72754116e87ead1551d9d3507a37c8225a9c5f3b382dece
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:02:10Z'
+  checked_at: '2026-12-23T14:47:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3982
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/06200/02530253.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/06200/02530253.pdf)
+
+O artigo 1.º da lei n.º 774, de 20 de Agosto de 1917, ampliou a todos os oficiais do exército em serviço activo, incluindo os alferes, a concessão de subsídio para renda de casa, concedido. pela legislação anterior apenas aos oficiais arregimentados.
+
+Considerando que no espírito do legislador não podia deixar de estar a intenção de tornar a referida regalia extensiva a todos os oficiais naquelas circunstâncias ;
+
+Considerando que surgiram dúvidas sôbre a aplicação do citado diploma aos oficiais em serviço na Direcção Geral dos Trabalhos Geodésicos e Topográficos;
+
+Considerando que, sendo o quadro técnico daquela Direcção constituído por indivíduos de proveniência militar, que podem ser chamados ao serviço do Ministério da Guerra sempre que as necessidades do serviço o exijam, não seria justo hem equitativo não os considerar abrangidos por aquela regalia:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o séguinte:
+
+Artigo 1.º Nos termos da lei n.º 774, de 20 de Agosto de 1917, é concedido a todos os oficiais em serviço na Direcção Geral dos Trabalhos Geodésicos e Topográfitos o subsídio para renda de casas, em harmonia com as tabelas fixadas na carta de lei de 24 de Dezembro de 1906 e no decreto de 29 de Janeiro de 1907, a partir de 20 de Agosto de 1917.
+
+Art. 2.º Os encargos resultantes da execução do arigo precedente serão abonados no corrente ano econónico pelas disponibilidades da verba: do capítulo 5.º, arigo 52.º, do orçamento em vigor para o Ministério do Domércio. .
+
+Art. 3.º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades, a quem à execução do presente decreto com fôrça de lei pertenser, O cumpram é façam cumprir e guardar tam inteiramente como nele se contêm.
+
+Os Ministros das Finanças e do Comércio o façam. puslicar. Paços do Govêrno da República, 23 de Março de 1918. — Sidónio Puis — Henrique Forbes de Bessa — Marinho Nobre de Melo — Francisco Xuvier Esteves — José Cartos da Maia — Manuel José Pinto Osório — João Tanugnini de Sousa Burbosa — José Alfredo Mendes de Muyalhães — José Feliciano da Costa Júnior — Eduardo Fervandes de Oliveira — António Maria de Azevedo Muchado Santos.

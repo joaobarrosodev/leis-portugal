@@ -124,7 +124,7 @@ Dados pessoais
 
 Nome: Pedro Campos Andrada Freire Baptista
 
-Data de nascimento: 26 de maio de 1984
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 

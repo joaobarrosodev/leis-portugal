@@ -120,7 +120,7 @@ l - Dados Pessoais
 
 Nome: Paula Alexandra Lobo de Ascenção;
 
-Data de Nascimento: 11 de julho de 1969.
+Data de Nascimento: [data].
 
 l - Habilitações académicas
 

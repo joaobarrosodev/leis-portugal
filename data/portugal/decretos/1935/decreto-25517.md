@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25517-1935-576759
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25517-1935-576759
+  content_url: https://files.diariodarepublica.pt/1s/1935/06/13900/08870887.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:14:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5eea33287940676079910cc7f3d6eb2f95c8338ea4e8f0b11a67fa6fdae0ce87
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:14:56Z'
+  checked_at: '2026-12-23T14:48:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25517
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/13900/08870887.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/13900/08870887.pdf)
+
+Verificando-se a insuficiência da verba de 675.000$ do capítulo 1.º, artigo 3.º, da tabela de despesa ordinária da colónia de Cabo Verde para o corrente ano económico de 1934-1935 e não havendo disponibilidades orçamentais com que se possa efectuar 0. seu refôrço, nos termos legais em vigor:
+
+Tratando-se de um caso de urgência;
+
+Tendo em vista o disposto no artigo 28.º do Acto Colonial ;
+
+Usando da competência. conferida pelo n.º 4.º do § 1.º do artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do § 2.º da mesma disposição, o Ministro das Colônias decreta e eu promulgo o seguinte:
+
+Artigo único. É autorizado o governador da colónia de Cabo Verde a abrir um crédito especial de 208.972$60 para reforçar a verba de 675.000$ do capítulo 1.º, artigo 3.º, da tabela de despesa ordinária da colônia de Cho Verde para o corrente ano económico de 1934-
+
+5.
+
+§ único. O referido crédito terá como contrapartida igual importância, a sair da receita imprevista de 210.821$92, entregue no depósito da mesma colónia ná metrópole em 29 de Maio de 1935, pela guia n.º 114, de 21 do mesmo mês e ano, da Repartição de Contabilidade das Colônias.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» da colónia de Cabo Verde.
+
+Paços do Govêrno da República, 19 de Junho de 1935. -- AxróxiO Oscar DE Fragoso CARMONA — Antó-. nio de Oliveira Salazar — José Silvestre Ferreira Bossa.

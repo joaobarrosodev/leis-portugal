@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17251
 title: Autorização da CNPD n.º 2763/2009
 short_title: null
-summary: Pedro Miguel Caravela Justo Couto Bandeira — Videoivgilância - Loja
+summary: '[nome] — Videoivgilância - Loja'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Pedro Miguel Caravela Justo Couto Bandeira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.° 1405/07
 Autorização n.°Z 76 3 / 2009
-I - Pedido 1. Pedro Miguel Caravela Couto Bandeira veio notificar, junto da Comissão
+[nome] veio notificar, junto da Comissão
 Nacional de Protecção de Dados (CNPD), o tratamento de dados de videovigilância a colocar no seu estabelecimento comercial. Bar/Discoteca
 Sardinha Biba em Braga (Praceta Francisco Holanda, 34 - 1° Dto., Braga)
 2. Pretende-se a colocação de 16 câmaras na área exterior na entrada principal e das saídas de emergência, porta de entrada principal, hall de entrada, zonas de pagamento e serviço de bengaleiro e corredor principal de circulação de clientes.
@@ -129,8 +129,7 @@ DE PROTECÇAO DE DADOS procedendo-se à gravação de imagem e som», que dever�
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigos 7.°, n.º 2, e 28.°, n.º 1, alínea a), da Lei n.° 67/98 e
 Decreto-Lei n.º 101/2008, de 16 de Junho) - devendo ser observadas as seguintes condições:
 A.
-Responsável pelo tratamento - Pedro Miguel Caravela Couto
-Bandeira.
+Responsável pelo tratamento - [nome].
 B. Finalidade - Protecção de pessoas e bens.
 C. Categoria de dados pessoais tratados: imagens.
 D. Transmissão de dados pessoais: Os dados só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.

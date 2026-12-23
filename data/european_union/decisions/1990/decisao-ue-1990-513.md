@@ -1,0 +1,226 @@
+---
+schema_version: '1.0'
+id: eu:celex:31990D0513:por
+title: '90/513/CEE: DECISAO DA COMISSAO, DE 16 DE OUTUBRO DE 1990, RELATIVA A DETERMINADAS MEDIDAS DE PROTECCAO CONTRA A PESTE
+  SUINA CLASSICA NA REPUBLICA FEDERAL DA ALEMANHA'
+short_title: null
+summary: null
+jurisdiction: european_union
+territory: null
+document_type: decision
+document_type_label: Decisão
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1990/513
+official_date: null
+publication_date: '1990-10-17'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 285 de 17.10.1990
+  number: '285'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/d3af52d5-c086-47f9-8ac4-601e8c126859.0009.02/DOC_1
+entry_into_force_dates:
+- '1990-10-16'
+end_of_validity_date: '1991-11-05'
+legal_status: repealed
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31990D0513
+  eli: http://data.europa.eu/eli/dec/1990/513/oj
+  oj: oj:JOL_1990_285_R_0036_030
+  dre: null
+  dre_path: null
+  internal: eu:celex:31990D0513:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31990D0513
+  metadata_url: http://publications.europa.eu/resource/cellar/d3af52d5-c086-47f9-8ac4-601e8c126859.0009
+  content_url: http://publications.europa.eu/resource/cellar/d3af52d5-c086-47f9-8ac4-601e8c126859.0009.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:48:23Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-07-14T18:35:15.301+02:00'
+integrity:
+  source_sha256: e7d1ede1c5974c7c85f577921454903f6ac50a2fb4bc587476feb1c759288b86
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:48:23Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships:
+- type: based_on
+  target: celex:31990L0425
+  label: null
+  source: http://publications.europa.eu/resource/cellar/ab8624bc-b6de-43f3-9a99-83fc83c8d85f
+  date: '1990-08-18'
+- type: based_on
+  target: celex:31989L0662
+  label: null
+  source: http://publications.europa.eu/resource/cellar/0c21eb0f-b405-4c20-8b0b-7e7c3bb1ee16
+  date: '2010-03-08'
+- type: cites
+  target: celex:31964L0432
+  label: null
+  source: http://publications.europa.eu/resource/cellar/b4b312f4-ba77-4cc7-99cd-5fc19c85d2cd
+- type: cites
+  target: celex:31964L0433
+  label: null
+  source: http://publications.europa.eu/resource/cellar/759f2d2b-6b09-4d07-ae48-d56a16b166d6
+- type: cites
+  target: celex:31977L0099
+  label: null
+  source: http://publications.europa.eu/resource/cellar/7c32d7ef-2983-4ed2-84c8-369af82bbef3
+- type: cites
+  target: celex:31980L0215
+  label: null
+  source: http://publications.europa.eu/resource/cellar/e10cbb2a-7740-4579-b27d-70c0c1316970
+- type: repealed_by
+  target: celex:31991D0584
+  label: null
+  source: http://publications.europa.eu/resource/cellar/4deb24db-bb2c-47b5-8cf0-58bc43667951
+  date: '1991-11-15'
+- type: repeals
+  target: celex:31990D0231
+  label: null
+  source: http://publications.europa.eu/resource/cellar/4134a11d-eacf-40b8-969d-c0129900f8d2
+  date: '1990-05-18'
+article_structure:
+  article_count: 6
+  section_count: 1
+  extraction_method: Classes XHTML do CELLAR (oj-ti-art / title-article-norm)
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:48:23Z'
+  warnings:
+  - Não foi detetado o título principal no XHTML.
+  errors: []
+---
+
+# 90/513/CEE: DECISAO DA COMISSAO, DE 16 DE OUTUBRO DE 1990, RELATIVA A DETERMINADAS MEDIDAS DE PROTECCAO CONTRA A PESTE SUINA CLASSICA NA REPUBLICA FEDERAL DA ALEMANHA
+
+*****
+
+DECISÃO DA COMISSÃO
+
+de 16 de Outubro de 1990
+
+relativa a determinadas medidas de protecção contra a peste suína clássica na República Federal da Alemanha
+
+(90/513/CEE)
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+
+Tendo em conta a Directiva 90/425/CEE do Conselho, de 26 de Junho de 1990, relativo aos controlos veterinários e zootécnicos aplicáveis ao comércio intracomunitário de certos animais vivos e produtos, na perspectiva da realização do mercado interno (1), e, nomeadamente, o seu artigo 10º,
+
+Tendo em conta a Directiva 89/662/CEE do Conselho, de 11 de Dezembro de 1989, relativa aos controlos veterinários aplicáveis ao comércio intracomunitário na perspectiva da realização do mercado interno (2), e, nomeadamente, o seu artigo 9º,
+
+Considerando que ocorreram vários surtos de peste suína clássica em diversas partes do território da República Federal da Alemanha;
+
+Considerando que estes surtos podem pôr em perigo os efectivos dos outros Estados-membros, devido ao comércio de suínos vivos, de carne fresca de suíno e de determinados produtos à base de carne de suíno;
+
+Considerando que, na sequência da epizootia de peste suína clássica, a Comissão adoptou a Decisão 90/231/CEE, de 7 de Maio de 1990, relativa a determinadas medidas de protecção contra a peste suína clássica na República Federal da Alemanha (3), alterada pela Decisão 90/467/CEE (4);
+
+Considerando que as medidas restritivas devem ser ajustadas, a fim de ter em conta a evolução da doença;
+
+Considerando que por razões de clareza, a Decisão 90/231/CEE deve ser revogada, devendo ser adoptado um texto codificado;
+
+Considerando que as autoridades da República Federal da Alemanha se comprometeram a tomar as medidas nacionais necessárias para garantir a eficácia da aplicação da presente decisão;
+
+Considerando que as medidas previstas na presente decisão estão em conformidade com o parecer do Comité Veterinário Permanente,
+
+ADOPTOU A PRESENTE DECISÃO:
+
+###### Artigo 1º
+
+1. À República Federal da Alemanha não expedirá para os outros Estados-membros:
+
+- a partir de 17 de Outubro, suínos vivos provenientes das partes do seu território referidas no anexo,
+
+- carne fresca de suíno e produtos à base de carne de suíno obtidos a partir de suínos abatidos depois de 1 de Março de 1990 e provenientes das partes do seu território refridas no anexo.
+
+2. As restrições previstas no nº 1 não se aplicam a produtos à base de carne que tenham sido submetidos a um dos tratamentos previstos no nº 1 do artigo 4º da Directiva 80/215/CEE do Conselho, de 22 de Janeiro de 1980, relativa aos problemas de polícia sanitária em matéria de trocas comerciais intracomunitárias de produtos à base de carne (5).
+
+###### Artigo 2º
+
+1. Ao certificado sanitário previsto na Directiva 64/432/CEE do Conselho, de 26 de Junho de 1964, relativa a problemas de fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína (6), que acompanha os suínos expedidos da República Federal da Alemanha, deve ser aditada a seguinte menção:
+
+« Animais em conformidade com a Decisão 90/513/CEE da Comissão, de 16 de Outubro de 1990, relativa a determinadas medidas de protecção contra a peste suína clássica na República Federal da Alemanha. »
+
+2. Ao certificado sanitário previsto na Directiva 64/433/CEE do Conselho, de 26 de Junho de 1964, relativa a problemas sanitários em matéria de comércio intracomunitário de carne fresca (7), que acompanha a carne de suíno expedida da República Federal da Alemanha, deve ser aditada a seguinte menção:
+
+« Carne em conformidade com a Decisão 90/513/CEE da Comissão, de 16 de Outubro de 1990, relativa a determinadas medidas de protecção contra a peste suína clássica na República Federal da Alemanha. »
+
+3. Ao certificado sanitário previsto na Directiva 77/99/CEE do Conselho, de 21 de Dezembro de 1976, relativa aos problemas sanitários em matéria de comércio intracomunitário de produtos à base de carne (1), que acompanha os produtos à base de carne expedidos da República Federal da Alemanha, deve ser aditada a seguinte menção:
+
+« Produtos em conformidade com a Decisão 90/513/CEE da Comissão, de 16 de Outubro de 1990, relativa a determinadas medidas de protecção contra a peste suína clássica na República Federal da Alemanha. »
+
+###### Artigo 3º
+
+É revogada a Decisão 90/231/CEE.
+
+###### Artigo 4º
+
+Os Estados-membros devem alterar as medidas que aplicam ao comércio, de modo a dar cumprimento à presente decisão. Desse facto informarão imediatamente a Comissão.
+
+###### Artigo 5º
+
+A Comissão acompanhará a evolução da situação e pode alterar a presente decisão em função dessa evolução.
+
+###### Artigo 6º
+
+Os Estados-membros são os destinatários da presente decisão.
+
+Feito em Bruxelas, em 16 de Outubro de 1990.
+
+Pela Comissão
+
+Ray MAC SHARRY
+
+Membro da Comissão
+
+(1) JO nº L 224 de 18. 8. 1990, p. 29.
+
+(2) JO nº L 395 de 30. 12. 1989, p. 13.
+
+(3) JO nº L 128 de 18. 5. 1990, p. 17.
+
+(4) JO nº L 250 de 13. 9. 1990, p. 18.
+
+(5) JO nº L 47 de 21. 2. 1990, p. 4.
+
+(6) JO nº 121 de 29. 7. 1964, p. 1977/64.
+
+(7) JO nº 121 de 29. 7. 1964, p. 2012/64.
+
+(1) JO nº L 26 de 31. 1. 1977, p. 85.
+
+## ANEXO
+
+O território de:
+
+- Rheingau-Taunus Kreis.

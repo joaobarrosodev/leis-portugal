@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13271-1927-458851
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13271-1927-458851
+  content_url: https://files.diariodarepublica.pt/1s/1927/03/04900/03570358.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:02:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 392378f92b56898a2cce6bba93ab231dcc696e8d3d191a1de30847c7a2985fbd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:02:48Z'
+  checked_at: '2026-12-23T14:47:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13271
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/03/04900/03570358.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/03/04900/03570358.pdf)
+
+Tendo representado sôbre a sua situação na Escola Industrial de Machado de Castro as quatro jornaleiras que exercem as funções de auxiliares das mestras de trabalhos femininos; -
+
+Sendo justo atender a essa situação e dar a essas funcionárias uma designação mais adequada às funções de ensino que exercem, sem que daí advenha dispêndio para o Estado:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º Às quatro jornaleiras que têm exercido na Escola Industrial de Machado de Castro as funções de auxiliares das mestras de trabalhos femininos passam a designar-se mestras auxiliares.
+
+Art. 2.º As mestras auxiliares terão os mesmos vencimentos que cabem aos serventes jornaleiros com as respectivas melhorias. .
+
+Art. 3.º As mestras auxiliares terão direito à respectiva aposentação, contando-se-lhes todo o tempo de serviço prestado, mas com a obrigação do pagamento total das respectivas cotas.
+
+Art. 4:º Fica revogada a legislação em contrário. Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça mt tr e | e O E ee rt tam tetra rr rt de lei pertencer o cumpram e façam cumprir o guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 7 de Março de 1927. — António ÓscaR DE Fragoso Carmona — Adriano da Costa Macedo— Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdes de Passos e Sousa — Jaime Afreixo — António Maria de Bettencourt Rodriques — Júlio . César de Carvalho Teixeira — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa,

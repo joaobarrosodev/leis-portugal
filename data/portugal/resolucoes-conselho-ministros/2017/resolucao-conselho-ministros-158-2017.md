@@ -124,7 +124,7 @@ Dados pessoais:
 
 Nome: Rui Manuel Vinhas Tavares Gabriel.
 
-Local e data de nascimento: Lisboa, 17 de dezembro de 1964.
+Local e data de nascimento: Lisboa, [data].
 
 Habilitações académicas:
 

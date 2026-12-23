@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/16570-1929-358742
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/16570-1929-358742
+  content_url: https://files.diariodarepublica.pt/1s/1929/03/05200/06110611.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:16:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 849b85223f8e8b5e28ba5030dd682800a16269b745d96cf8309e089619b59b3c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:16:17Z'
+  checked_at: '2026-12-23T14:48:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 16570
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/05200/06110611.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/03/05200/06110611.pdf)
+
+Considerando que é da maior urgência e necessidade dar incremento à construção da rêde telefónica nacional, uma parte importante da qual é constituída pelas rêdes urbanas nas localidades que para isso tenham a devida importância ;
+
+Considerando que o Fundo especial da Administração Geral dos Correios e Telégrafos destinado a 8sse fim não dispõe das verbas necessárias para ocorrer às despesas com essas construções;
+
+Considerando que a receita proveniente da exploracão telefónica tem excedido “as previsões orçamentais e que, portanto, da reçeita ordinária da Administração Geral dos Correios e Telégrafos pode ser distraída para o Fundo especial uma parte, sem afectar o equilibrio orçamental;
+
+Considerando que a mesma Administração Geral tem recebido solicitações dos individuos que pretendem ser subscritores das rêdes telefónicas urbanas, no sentido de adiantarem as importâncias que mais tarde são obrigados a satisfazer pelas taxas de instalação e primeira anuidade, com o fim de facilitarem as aquisições de material e a execução dos trabalhos de montagem das reforidas rêdes;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro do Comércio e Comuni cações: '
+
+Hei por bem decretar:
+
+Artigo 1.º É autorizada a Administração Geral dos Correios e Telégrafos a receber adiantadamente, dos individuos que se inscrevam como subscritores das rêdes telefônicas urbanas a instalar, a importância correspondente às taxas de instalação e da primeira anuidade. .
+
+Art. 2.º O total das importâncias indicadas no artigo anterior deve ingressar no Fundo especial da Administração Geral dos Correios e Telégrafos, sendo aplicado na construção das redes telefónicas urbanas. Para êsse efeito, no orçamento da mesma Administração Geral, a receita do Fundo especial será aumentada com as importâncias previstas no artigo 1.º, inscrevendo-se no ca-Pítulo 2.º, artigos 7.º e 8.º, um total igual a essa receita, para ocorrer às despesas indicadas neste artigo.
+
+Art. 3.º A despesa feita com a construção destas rédes será posteriormente liquidada, tendo em atenção o' disposto no artigo 1.º do decreto com fôrça de lei n.º 12:435, de 7 de Outubro de 1926.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça executar. Paços do Govêrno da República, 5 de Março de 1929. — ANTÓNIO ÓSCAR DE FRA-Goso CaBMONA — José Vicente de Freitas.

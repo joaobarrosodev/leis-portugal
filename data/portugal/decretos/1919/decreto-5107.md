@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5107-1919-208423
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5107-1919-208423
+  content_url: https://files.diariodarepublica.pt/1s/1919/01/01200/01230123.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:10:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 974a834ac206eca235367a3f78c8b4c35a9b9c7e2766ad78ab0ae902d544d311
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:10:47Z'
+  checked_at: '2026-12-23T14:47:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5107
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/01/01200/01230123.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/01/01200/01230123.pdf)
+
+Atendendo a que na Secretaria de Estado dos Negócios Estrangeiros faz parte da Secção Técnica da Comissão de Delimitação de Fronteiras com a Espanha um oficial do activo do exército que recentemente foi promo-“vido a goneral;
+
+Com fundamente na autorização concedida ao Govêrno pela lei n.º 375, de 2 de Setembro do 1915:
+
+Em nome da Nação, o Govêrno da República Portu-'guesa decreta, o cu promulgo, para valer como lei, o seguinte: oo
+
+Artigo 1.º | reconhecido, de harmonia com o disposto na lei n.º 774, de 20 de Agosto de 1917, o no decreto n.º 4:157, do 13 de Abril de 1918, ao oficial do activo do exército, servindo na Seeção Técnica da Comissão de Delimitação de Fronteiras com a Espanha, o direito à "haver o subsídio para renda de casa fixado nos referidos diplomas.
+
+* Art. 2.º E aberto na Secretaria de Estado das Finan-“gas, à favor da dos Negócios Estrangeiros um crédito especial da quantia 619866, para ocorrer ao encargo resul-“tante do disposto no artigo antecedente, o bem assim ao que provêm da promoção, em meio do ano econômico, do oficial a que o mesmo se refere; sendo a quantia de 5835 para refôrço do artigo 11.º do capítulo 2.º o a de 86366 para refórço do artigo 28.º do capitulo 6.º, ambos do orçamento da segunda das roferidas Secretarias de Estado no eorrente ano económico de 1918-1919.
+
+Art. 3.º É aplicável ao oficial, de que trata o presente decreto, o disposto no decreto com fórga de lei n.º 4:155, do 1 do Abril de 1918, sendo-lhe abonada, desde essa “data, a subvenção oxtraordinária do ATO diários pela verba do despesas excepcionais resultantes da guerra, consignada à Secretaria de Estado dos Negócios IEstrangoiros.
+
+o Art. 4.º Fica revogada a legislação om contrário. . Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fórça de'lei pertencer, o cumpram e façam cumprir o guardar tam inteiramente como nele so contêm,
+
+Os Secretários de todas as Repartições o façam publicar. Paços do Govêrno da República, 29 de Novembro de 1918. — Smóxio Pais — António ' Bernardino Ferreira — Jorge Couceiro da Costa — João Tamagnini de Sousa Barbosa — Alvaro César de Mendonça — João do Canto e Castro Silva Antunes — António Cuetano de Abreu Freire Egas Moniz — João Alberto Pereira de Azevedo Neves — Alexandre José Botelho de Vasconcelos e Sá — José Alfredo Jlendes de Magalhães — Henrique Forbes de Bessa — Eduardo Fernandes de Oliveira — José João Pinto da Cruz Azevedo.
+
+DEDE ADO T ns

@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8869-1923-318722
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8869-1923-318722
+  content_url: https://files.diariodarepublica.pt/1s/1923/05/11200/05810581.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:19:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d251a695b42701312c1181788ecc4d0ae4d4e7b17380cb297f2096d9126c31d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:19:57Z'
+  checked_at: '2026-12-23T14:46:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8869
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/11200/05810581.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/05/11200/05810581.pdf)
+
+Sendo conveniente que o lugar de curador dos indígenas portugueses na Rodésia seja desempenhado por um magistrado judicial que conheça proficientemente os assuntos respeitantes à mão de obra da colônia de Moçambique e que não seja arredado das suas funções em ra-* zão da respectiva promoção à 2.º instância;
+
+Usando da faculdade que me confere o artigo 67.º-B da Constituíção Política da República Portuguesa;
+
+Hei por bem, sob proposta do Ministro das Colónias, decretar o seguinte:
+
+Artigo 1.º O curador dos indígenas portugueses na Rodésia será um magistrado judicial de 1º ou 2.º instância que tenha servido, pelo menos, um ano na província de Moçambique c ao qual o serviço que prestar na Curadoria será contado como serviço judícial para todos os efeitos.
+
+Art. 2.º Fica revogado o artigo 3.º do decreto n.º 185, de 24 de Outubro de 1913.
+
+Pára ser publicado nos «Boletins Oficiais» de todas as colónias. :
+
+Os Ministros da Justica e das Colónias.assim o tenham entendido e façam execntar. Paços do Goavêrno da República, 28 de Maio de 1923,.— ANTÔNIO JOSE DE AI-MEIDA — António Abranches Ferrão— Alfredo Rodrigues Gaspar.
+
+enseneas sat aeee
+
+Secção do Pessoal de Fazenda, Alfândegas a Fiscal

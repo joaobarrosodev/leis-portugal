@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32843-1943-397103
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32843-1943-397103
+  content_url: https://files.diariodarepublica.pt/1s/1943/06/12100/03650366.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:55:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 33e186ecba141a666459298efd01656dc9216091eff213600ad336ccc515ff48
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:55:15Z'
+  checked_at: '2026-12-23T14:48:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32843
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/06/12100/03650366.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1943/06/12100/03650366.pdf)
+
+O decreto n.º 29:844 (regulamento dos concursos de admissão e promoção do pessoal dos CTT), de 21 de Agosto de 1939, estabelece nos seus artigos 41.º e 43.º que os concursos para os lugares de engenheiro electrotécuico de 3.º classe, condutor electrotécnico de 3.º classe, operador de reserva, telefonista de reserva, mecânico de 3.º classe e guarda-fios de reserva compreendem estágios obrigatórios, e o § 2.º do artigo 50.º do mesmo regulamento determina a temuneração apenas dos mecânicos e guarda-fios estagiários.
+
+Tem-se reconhecido que é possível obter também dos restantes estagiários trabalho útil, e por isso se estabelece com o presente decreto o princípio da remuneração de todos os estagiários durante os estágios obrigatórios, com vantugem para aqueles e para os serviços dos CTT.
+
+Nestes termos:
+
+Tsando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+“Artigo único. Os candidatos aos lugares dos quadros do pessoal dos serviços dos CTT abaixo designados remunerar-se-ão, durante os estágios obrigatórios prescri- ' tos nos artigos 41.º e 43.º do decreto n.º 29:844, de 21 de Agosto de 1939, e a prestar nos termos do seu caítulo v. com os seguintes salários diários, correspondentes a oito horas de trabalho:
+
+Engenheiro electrotécnico de 3.º classe 50800 Condutor electrotécnico de 3.º classe . 35200 Mecânico de 3.º classe . 18$50 Operador de reserva 15850 Guarda-fios de resexva 14809 Telefonista de reserva 12850 § 1.º Quando os estagiários tiverem de deslocar-se, por motivo de serviço, das localidades onde os estágios devam realizar-se obrigatoriamente ou daquelas onde tenham a sua residência habitual e aí possam estagiar, ser-lhes-ão abonadas as ajudas de custo e as despesas de transporte atribuídas às categorias para que concorrem.
+
+§ 2.º O estágio dos candidatos a guarda-fios de reserva realizar-se-á nas sedes das circunscrições técnicas a cujas reservas tenham de pertencer.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 12 de Junho de 1948. ANTÓNIO ÓsCAR DE FRracoso CarMOxA — Ántónio de Oliveira Salazar — Duarte Pacheco.

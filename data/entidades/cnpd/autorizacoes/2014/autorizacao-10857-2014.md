@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:71220
 title: Autorização da CNPD n.º 10857/2014
 short_title: null
-summary: Isabel Paulo Gonçalves de Almeida — Estudo designado "Aplicação da medição da temperatura do ar exalado na avaliação
-  da asma".
+summary: '[nome] — Estudo designado "Aplicação da medição da temperatura do ar exalado na avaliação da asma".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Isabel Paulo Gonçalves de Almeida'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.°/0857 12014
 I. Pedido
-Isabel Paulo Gonçalves de Almeida notificou à Comissão Nacional de Protecção de
+[nome] notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo designado "Aplicação da Medição da Temperatura do Ar Exalado na Avaliação da Asma."
 O objetivo do estudo consiste na determinação da temperatura do ar exalado e em estudar a sua associação com outros marcadores inflamatórios e da função respiratória.
 A população alvo a estudar será composta pelos alunos de 1.° e 2.º anos da
@@ -119,7 +118,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Isabel Paulo Gonçalves de Almeida;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo designado "Aplicação da Medição da Temperatura do Ar Exalado na Avaliação da Asma";
 Categoria de Dados pessoais tratados: código de participante; data de nascimento;
 sexo; antecedentes de asma brônquica; hábitos tabágicos.

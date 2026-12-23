@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38486-1951-590476
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/38486-1951-590476
+  content_url: https://files.diariodarepublica.pt/1s/1951/11/22800/09470948.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:41:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d3241060f813f31a45373b41ddacc66b110db2cc7b9c93d568b68873ba2a019a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,64 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:41:23Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 38486
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/11/22800/09470948.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/11/22800/09470948.pdf)
+
+Tornando-se necessário providenciar no sentido de ser facilitada a frequência dos cursos dos oficiais milicianos da aeronáutica e a admissão ulterior dos mais idóneos ao curso da Aeronáutica da Escola do Exército, e ainda tomar medidas que assegurem uma suficiente preparação dos especialistas de todas as armas e serviços;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º “Enquanto se verificarem as actuais circunstâncias excepcionais, a obrigação do tempo de serviço para os pilotos e outros especialistas da aeronáutica passa a ser de três anos, incluindo ó tempo necessário para a respectiva preparação, em regra não superior a um ano.
+
+A duração do tempo de serviço militar para os serviços gerais da aeronáutica e para o pessoal técnico ou especializado das outras armas passa a ser de dois anos, incluindo o tempo necessário à respectiva instrução de recrutas ou preparação especializada, que em regra não ultrapassará seis meses. :
+
+Art. 2.º No corrente ano e nos anos de 1952, 1953 e 1954 poderão ser admitidos ao curso de oficiais pilotos aviadores milicianos, dehtro do número de vagas fixado e independentemente de outras exigências le-* gais, os mancebos, com mais de 17 e menos de 21 anos de idade, habilitados com o 7.º ano do curso dos liceus, que assim o requeiram e satisfaçam às condições de aptidão física normalmente exigidas.
+
+§ 1.º São condições de preferência para a admissão: a) Ter mais habilitações literárias;
+
+b) Possuir o certificado de piloto aviador de turismo; c) Ter menos idade.
+
+§ 2.º A admissão dos candidatos, quando não emancipados, depende da autorização dos pais, da apresentação. de certidões de registo criminal e polícial que atestem o seu bom comportamento e a comprovação de que se mantêm no estado de solteiro ou viúvo sem filhos, possuam o espírito de integral devoção à Pátria e respeitem os princípios da ordem política e social estabecida na Constituição.
+
+Art. 3.º O curso terá a duração máxima de um ano, sem interrupção, durante o qual os alistados terão a designação de soldados cadetes.
+
+Os cadetes que durante o período elementar revelem | inaptidão, insuficientes qualidades militares ou tenham mau comportamento serão eliminados, sem prejuízo das obrigações militares estabelecidas na lei do serviço e recrutamento militar. Os que tenham de ser eliminados no período complementar por inaptidão profissional ou técnica serão transferidos para os cursos de oficiais milicianos das diferentes armas do Exército, com as correlativas obrigações de serviço.
+
+§ único. Durante a frequência do curso os cadetes terão direito a fardamento, alimentação e alojamento por conta do Estado, vencerão 75 por cento da gratificação do serviço aéreo que, nos termos do artigo 8.º do Decreto-Lei n.º 28:403, compete anos sargentos pilotos e, no caso de se verificar a sua incapacidade física por motivo de acidente em serviço aéreo, ficam abrangidos pelas disposições do artigo 8.º do Decréto-Lei n.º 28:404, da mesma data.
+
+Art. 4.º No final do curso os cadetes nele julgados aptos ficam obrigados a dois anos de serviço nas esquadrilhas, sendo o primeiro como aspirante a oficial e o segundo como alferes miliciano.
+
+Aqueles que no fim de dois anos de serviço nas esquadrilhas tenham revelado especial vocação para a carreira das armas poderão ser admitidos ao curso geral preparatório da Escola do Exército, com destino à frequência do curso de Aeronáutica da mesma Escola, sendo posteriormente promovidos a alferes para o quadro permanente, independentemente de outras condi: ções, no dia 1 de Dezembro do ano em que terminarem com aproveitamento o curso citado.
+
+§ único. São condições de preferência para admissão ao curso de Aeronáutica Militar, nos termos do corpo deste artigo :
+
+a) Ter mais de duzentas horas de voo em avião de caça, das quais cinquenta, pelo menos, no último semestre ; :
+
+b) Ter melhores informações dos comandantes ou chefes ;
+
+c) Ter menos idade;
+
+d) Ter mais habilitações literárias ou técnicas.
+
+Art. 5.º Os oficiais pilotos aviadores milicianos que não ingressarem na Escola do Exército poderão passar à disponibilidade a partir da data em que terminem dois anos de serviço nas esquadrilhas, ficando em tal qualidade olrigados às convocações para treinos previstas na lei e às que forem estabelecidas como necessárias para o seu acesso até ao posto de capitão, inclusive.
+
+Art. 6.º Nos anos de 1952, 1953 e 1954 a Escola do Exército organizará os serviços por forma que, pelo menos, os alunos do curso de Aeronáutica tenham terminado os trabalhos escolares até ao dia 1 de Junho. Em seguida os alunos que terminarem o 1.º ano e os finalistas serão mandados apresentar nas escolas práticas, a fim de iniciarem imediatamente o treino de preparação superiormente determinado. Os finalistas deverão estar habilitados a entrar no serviço das unidades e a ser promovidos a alferes até ao dia 1 de Dezembro do ano em que terminarem o curso na Escola do Exército.
+
+Publique-se e cumpra-se como nele se contém.
+
+' Paços do Governo da República, 3 de Novembro de 1951. — Francisco HrGINO CraveIRO LoPES-— António de Oliveira Salazar — João Pinto da Costa Leite— Fernando dos Santos Costa— Joaquim Trigo de Negreiros— Manuel Gonçalves Cavaleiro de Ferreira— Artur Águedo de Oliveira — Adolfo do Amaral Abranches Pinto — Américo Deus Rodrigues Thomaz — Paulo Arsénio Viríssimo Cunha — José Frederico do Casal Ribeiro Ulrich— Manuel Maria Sarmento Rodrigues — Fernando Andrade Pires de Lima — Ulisses Cruz de Aguiar Cortês — Manuel Gomes de Araújo — José Soares da Fonseca.

@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:55529
 title: Autorização da CNPD n.º 5178/2013
 short_title: null
-summary: MARIA JOSÉ LUÍS RODRIGUES TENAZINHA — Videovifgilância - Edif D. Dinis - Rua Melvin Jones - Quarteira - Está na pasta
-  do 705/10
+summary: '[nome] — Videovifgilância - Edif D. Dinis - Rua Melvin Jones - Quarteira - Está na pasta do 705/10'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA JOSÉ LUÍS RODRIGUES TENAZINHA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,8 +79,7 @@ Processos n° 7484/10 1
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 5178 12013
-Maria José Luís Rodrigues Tenazinha veio notificar um tratamento de dados de videovigilância. (Edifício D. Dinis, Rua Melvin Jones Lote 2.3.A, Préddio 1, Conj.A,
-Fração A, 8125-502 Vilamoura - Quarteira)
+[nome] veio notificar um tratamento de dados de videovigilância. (Edifício D. Dinis, Rua Melvin Jones [morada] - Quarteira)
 Não há comissão de trabalhadores.
 Pretende-se a colocação de 4 câmaras nas zonas de entrada e saída e esplanada.
 Através da deliberação n.º 61/2004, de 19 de abril(1), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -103,7 +101,7 @@ Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequad
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas regularmente sobre estes durante a atividade laboral segundo o artigo 20.° do Código do Trabalho (2).
 Não se autoriza a recolha de imagens nas zonas de mesa, já que tal permite a recolha uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de quem acede àqueles locais.
 Considera-se, por isso, legítimo o tratamento - autoriza a recolha de dados (artigo 7.°, n.º 2 e 28.°, n.° 1, alínea a), da LPD) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Maria José Luís Rodrigues Tenazinha.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Proteção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detetada a prática de infração penal, a entidade responsável pelo tratamento deve - com a respetiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização de imagens pelo responsável - Admite-se, excecionalmente, a visualização das imagens quando - não havendo qualquer infração penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da LPD.
@@ -124,7 +122,7 @@ DE PROTECÇÃO DE DADOS em processo criminal - imagens necessariamente sujeitas 
 10. As câmaras não devem estar direcionadas para os terminais de pagamento (POS), sendo proibida a captação de imagens relativas à digitação dos "códigos" associados aos cartões de débito.
 Lisboa, 9 & julho de 2013.
 Carlos Campos Lobo (Relator), Luís Barroso, Ana Roque, Helena Delgado António,
-Vasco Almeida e Luís Paiva de Andrade
+Vasco Almeida e [nome] Paiva de Andrade
 Filipa Calvão (Presidente).
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

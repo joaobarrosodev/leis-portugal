@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23098
 title: Autorização da CNPD n.º 1807/2010
 short_title: null
-summary: HUMBERTO MONTEIRO SILVA — Videovigilância - Propriedade Particular
+summary: '[nome] — Videovigilância - Propriedade Particular'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HUMBERTO MONTEIRO SILVA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n° 3879/09
 AUTORIZAÇÃO N.º 1802010
-Humberto Monteiro Silva veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita na Rua D. Frei Nuno de Goyos, n.º119,
+[nome] veio notificar o tratamento de videovigilância em funcionamento na sua propriedade sita na [morada]
 Leça do Balio, em Matosinhos.
 O sistema é constituído por 7 câmaras e o responsável pelo tratamento declarou que as câmaras instaladas na frente da moradia «capta a lateral da fachada, ou seja, o portão de acesso e entrada na residência e a parte da via pública - passeio
 - em frente ao mesmo».
@@ -103,7 +103,7 @@ Em face da finalidade, o tratamento deve apresentar-se como adequado, pertinente
 Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática de actos ilícitos - tarefa que é desempenhada na prossecução do interesse público, em complementaridade e subsidiariedade face às competências das forças e serviços de segurança - podendo a informação recolhida vir a ser utilizada como prova da infracção.
 No entanto, não se autoriza a recolha de imagens na via pública, já que, tal permite ao responsável uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade dos transeuntes. Assim sendo, as câmaras que captam imagens da lateral da fachada da moradia devem ser recolocadas de forma a não captarem a via pública mas apenas o portão de acesso à residência.
 Considera-se, por isso, legitimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.° n.° 2 e 28 n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda as seguintes condições:
-1. Responsável pelo tratamento - Humberto Monteiro Silva 2. Finalidade - Protecção de pessoas e bens.
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciara a competente as imagens recolhidas.
 4. Visualização da imagens pelos responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.
 Rua de São Bento, 148-3° • 1200-821 LISBOA

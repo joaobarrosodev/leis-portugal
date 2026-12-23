@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/544-1914-665560
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/544-1914-665560
+  content_url: https://files.diariodarepublica.pt/1s/1914/06/09100/03400340.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:10:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5290c76d3e497a552c9aa700b62ad2291fccf7d9fd0057f221e0162c028e4eaa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:10:09Z'
+  checked_at: '2026-12-23T14:46:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 544
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/06/09100/03400340.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/06/09100/03400340.pdf)
+
+Não podendo as diversas repartições públicas, estranhas à Direcção -CGeral das Contribuições e Impostos, dar completa execução no regulamento de 31 de Dezembro do mesmo ano, a fim de ultimar-se todo o serviço nos prazos designados no mesmo regulamento, e.não sendo justo nem regular que os funcionários atingidos pelas disposições dêsses diplomas sofram as consequências de faltas que não cometeram, e assim fiquem privados de receber os seus vencimentos ou forçados a pagar um imposto que já não devem, tanto mais que o regulamento só foi aprovado por decreto n.º 257, de 31 de Dezembro último, dia em que terminava o prazo marcado na lei para as transcrições úteis do novo diploma.
+
+. Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição Política da República Portuguesa; e
+
+Tendo em vista o disposto na lei n.º 6, de 5 de Julho de 1913, sóbre direito de encarte:
+
+Fiei por bem, sub proposta dos Ministros do todas as pastas, decretar o seguinte:
+
+Artigo 1.º O prazo designado no artigo 46.º,:8 1.º, do regulamento de 31 de Dezembro último, é alterado para 31 de Julho próximo futuro.
+
+Art. 2.º O prazo designado no artigo 46.º, § 3.º, do mencionado regulamento, é alterado para 1 de Janeiro de 1915.
+
+Art. 3.º O prazo designado no artigo 68.º.do citado regulamento é alterado para 31 de Dezembro do corrente ano.
+
+Art. 4.º O prazo designado no artigo 72.º do regulamento é alterado para 1 de Janeiro de 1915.
+
+Art. 5.º Ficam revogadas todas as disposições em contrário.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Governo da República, e publicado em 5 de Junho de 1914. = Maa rr aa A AA RA A Era nuel de Arriaga= Bernardino Machado— Manuel Monteiro = Tomás Cabreira=— António Júlio da Costa Pereira de Eça = Augusto' Neuparth == Alfredo Augusto Freire de Andrade= Aquiles Gonçalves=— Alfredo Augusto Lisboa de Lima==José de Matos Sobral Cid.

@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6850-1930-223602
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6850-1930-223602
+  content_url: https://files.diariodarepublica.pt/1s/1930/06/14000/11341134.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:40:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c4c73b76e9e035c83714da8c01980f161fbd1ec7c359a3d3b5af52e353dd381a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,82 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:40:40Z'
+  checked_at: '2026-12-23T14:48:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6850
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/06/14000/11341134.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/06/14000/11341134.pdf)
+
+Manda o Gorvêrno da República Portuguesa, pelo Ministro da Marinha, que o contra-torpedeiro Tâmega deixe de estar com a lotação reduzida, estabelecida pela portaria de 14 de Dezembro de 1929, passando a ter no estado de completo armamento para qualquer comissão de serviço a lotação seguinte:
+
+Oficiais
+
+Capitão-tenente, comandante +... ....
+
+Primeiro tenente . . ...cccccscs.
+
+Segundo tenente. . ...ccccc.s.
+
+Engenheiro maquinista, oficial subaltorno! . .
+
+Brigada de marinheiros
+
+Primeiro sargento de manobra . .....
+
+Primeiro sargento enfermeiro. . ....
+
+Marinheiros sinaleiros . . . .. +...
+
+Marinheiros de manobra. . ... +...
+
+Grumetes de manobra. . . ......, oras
+
+Despenseiro . PP
+
+Primeiro cozinheiro. . .... cc...
+
+Segundo cozinheiro. . +. .....
+
+Criados de câmara +... .....
+
+19 Brigada de artilheiros
+
+Primeiro sargento artilheiro . +. ....
+
+Segundo sargento artilheiro . . ....
+
+Cabo artilheiro .
+
+Marinheiros artilheiros 13
+
+Brigada de mecânicos
+
+Sargento ujudante condutor de máquinas. .. a
+
+Primeiro ou segundo sargento artífice torpedeiro . Coca re asa
+
+Primeiros sargentos condutores de máquinas
+
+Cahos foguciros A ha Gr FISCO Cubos torpedeiros. PP
+
+Murinheiros torpedeiros . ...cccc.. 6
+
+Telegrafistas. cc cccccllc. cs. 2
+
+Mariuheiros fogueiros . - 20 Grumetes fogueiros . .- 4
+
+-—— 54 Total. . ........ 9% Nota — Quando faça parte de um agrupamento de contra-torpedeiros e torpedeiro=, poderá o comandante ser capitão de fragata, que neste caso seri também o comandante do agrupamento.
+
+Paços do Govêrno da República, 19 de Junho de 1930. O Ministro da Marinha, Luis António de Magalhães Correia.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15111-1954-681795
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15111-1954-681795
+  content_url: https://files.diariodarepublica.pt/1s/1954/11/25300/12841284.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:29:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b4b4a6f7e905d616847c162fc72b4910ad070eba98a163938ff7839e0c7f2db0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:29:29Z'
+  checked_at: '2026-12-23T14:49:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15111
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/11/25300/12841284.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/11/25300/12841284.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro do Ultramar, nos termos do artigo 5.º do Decreto-Lei n.º 28326, de 27 de Dezembro de 1937, abrir nos orçamentos privativos em vigor dos organismos que se indicam os seguintes créditos especiais, destinados a satisfazer os encargos do reajustamento de vencimentos, nos termos do Decreto-Lei n.º 39 842, de 7 de Outubro de 1954: .
+
+| Conselho Ultramarino
+
+Um de 14.535, usando para contrapartida igual importância da verba do capítulo único, artigo 1.º, n.º 1), alínea a) «Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovados por lei — Vencimentos».
+
+2) Instituto de Medicina Tropical de Lisboa
+
+Um de 21.765$, usando para contrapartida igual importância da verba do capítulo único, artigo 1.º, n.º 1), alinea a) «Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovados por lei — Vencimentos».
+
+3) Hospital do Ultramar
+
+Um de 19.900$, usando para contrapartida igual importância da verba do capítulo único, artigo 1.º, n.º 1), alinea a) «Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal dos quadros aprovados por lei —Vencimentos».
+
+4) Jardim e Museu Agricola do Ultramar
+
+Um de 8.305$, usando para contrapartida igual importância da verba do capítulo único, artigo 1.º, n.º 2) «Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessoal contratado».
+
+5) Agência-Geral do Ultramar
+
+Um de 21.305$, usando para contrapartida igual importância da verba do capítulo único, artigo 1.º, n.º 1), alinea a) «Despesas com o pessoal — Remunerações certas ao pessoal em exercício — Pessgal dos quadros aprovados por lei — Vencimentos».
+
+6) Gabinete de Urbanização do Ultramar
+
+Um de 13.290$, usando para contrapartida as seguintes disponibilidades :
+
+Capítulo único, artigo 1.º «Despesas com o pessoal — Remuneras ções certas ao pessoal em exercício»:
+
+N.º 1), alínca a) «Pessoal dos quadros aprovados por lei — Vencimentos». . ...... 1.650$00 N.º 2. «Pessoal contratados. . ....... 11.640$00
+
+, 13.290$00 Ministério do Ultramar, 12 de Novembro de 1954. — Pelo Ministro do Ultramar, Raul Jorge Rodrigues Ventura, Subsecretário de Estado do Ultramar.

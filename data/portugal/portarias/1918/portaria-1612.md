@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1612-1918-183197
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1612-1918-183197
+  content_url: https://files.diariodarepublica.pt/1s/1918/12/26900/21622162.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:06:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f75626ee5b6216268c364aba2fb5fdc330bbf546397a545ccd435af21a65fac1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:06:28Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1612
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/12/26900/21622162.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/12/26900/21622162.pdf)
+
+Considerando a necessidade de se adoptarem medidas consentâneas com as circunstâncias de momento, tendentes a promover a colocação dos produtos agricolas e pecuários nacionais e a regular a produção industrial;
+
+Considerando que essas providências devem basear-se no balanceamento prévio dos referidos produtos e na avaliação das necessidades das diversas indústrias que estão em estreita ligação com a agricultura; e
+
+Tendo em vista o disposto nos artigos 6.º, 7.º e 42.º do Regulamento dos Serviços de Estatística Agrícola, aprovado pelo decreto com fórça de lei n.º 4:634:
+
+Manda o Govêrno da República Portuguesa, pelo Secretário de Estado da Agricultura, que, com o fim de se determinar a produção e existência de lã no continente da República, a Direcção da Economia e Estatística Agrtcola promova o manifesto das quantidades colhidas no ano findo pelos criadores de gado ovino e das que actualmente se encontrem na posse dos mesmos, dos sindicatos agrícolas, dos comerciantes, dos fabricantes de lanifícios e de quaisquer outros detentores, e que, a fim de se conhecerem as necessidades da indústria nacional de lanifícios, inquiza das respectivas fábricas € teares O consumo normal e o provável, até 31 de Julho do próximo ano de 1919, de lis nacionais, em rama e cardadas.
+
+Paços do Govêrno da República, 10 de Dezembro de 1918. O Secretário de Estado da Agricultura, Eduardo Fernandes de Oliveira,
+
+DEDE DS => SECRETARIA DE ESTADO DOS ABASTECIMENTOS

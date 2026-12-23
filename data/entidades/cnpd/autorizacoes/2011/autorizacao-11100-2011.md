@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:38092
 title: Autorização da CNPD n.º 11100/2011
 short_title: null
-summary: luis miguel dos santos silva — ACTIVIDADE COMERCIAL E DE MARKETING
+summary: '[nome] — ACTIVIDADE COMERCIAL E DE MARKETING'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: luis miguel dos santos silva'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n° 8614/2011
-AUTORIZAÇÃO N° |||00/11 1 - Luís Miguel dos Santos Silva vem notificar à Comissão Nacional de Protecção de
+AUTORIZAÇÃO N° |||00/11 1 [nome] vem notificar à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos de clientes de consultas de reeducação alimentar e marketing.
 Os dados pessoais objecto de recolha são os seguintes: Nome, sexo, data de nascimento, profissão, morada, números de telefone fixo e móvel, medidas antropométricas, antecedentes familiares, doenças que o titular tenha ou teve, dados de análises clínicas, hábitos tóxicos (tabaco e álcool), hábitos fisiológicos (obstipação, frequência de diurese, água ingerida), tensão arterial, fármacos prescritos, alergias, informações psicológicas, actividade física, medidas antropométricas, medidas de bioimpedância, hábitos alimentares, regime alimentar aconselhado, suplementos aconselhados.
 Os dados são recolhidos presencialmente.
@@ -123,7 +123,7 @@ Dias úteis das 10 às 13 h duvidas@cnpd.pt
 4
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
-Responsável do tratamento: Luís Miguel dos Santos Silva
+Responsável do tratamento: [nome]
 Finalidade: gestão de processos de clientes e marketing
 Categorias de dados pessoais tratados:
 Nome, sexo, data de nascimento, profissão, morada, números de telefone fixo e móvel, medidas antropométricas, antecedentes familiares, doenças que o titular tenha ou teve, dados de análises clínicas, hábitos tóxicos (tabaco e álcool), hábitos fisiológicos (obstipação, frequência de diurese, água ingerida), tensão arterial, fármacos prescritos, alergias, informações psicológicas, actividade física, medidas antropométricas, medidas de bioimpedância, hábitos alimentares, regime alimentar aconselhado, suplementos aconselhados
@@ -131,9 +131,9 @@ Forma de exercício do direito de acesso e rectificação: mediante pedido dirig
 Interconexão e transferência de dados: não há
 Tempo de conservação dos dados: dados de identificação e contacto - 5 anos após o fim da relação contratual; dados de saúde e da vida privada - 6 meses após o fim da relação contratual.
 Lisboa, 10 de Ouletro de 2011.
-Luís Barroso, Ana Roque, Carlos Campos Lobo, Helena Delgado António (relatora),
-Vasco Almeida, Luís Paiva de Andrade
-Luís Lingnau da Silveira (Presidente)
+[nome] Barroso, Ana Roque, Carlos Campos Lobo, Helena Delgado António (relatora),
+Vasco Almeida, [nome] Paiva de Andrade
+[nome] Lingnau da Silveira (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976 832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

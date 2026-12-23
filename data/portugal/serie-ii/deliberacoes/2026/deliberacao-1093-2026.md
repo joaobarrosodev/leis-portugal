@@ -129,7 +129,7 @@ Nota curricular
 
 Nome: Eufémia Maria Ramalho Condeixa Capucho
 
-Data de Nascimento: 04 de janeiro de 1968
+Data de Nascimento: [data]
 
 1 - Habilitações Académicas
 

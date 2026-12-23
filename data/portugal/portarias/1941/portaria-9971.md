@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9971-1941-345900
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9971-1941-345900
+  content_url: https://files.diariodarepublica.pt/1s/1941/12/29800/13851386.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:12:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: adf1908afd5e00a8673f956c993761b4e4dcb717490ca00a17dc562a3c4430d1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:12:39Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9971
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/12/29800/13851386.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/12/29800/13851386.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, aprovar o estudo económico do abastecimento de águas à vila de Pedrógão Grande, anexo a esta portaria.
+
+Ministério das Obras Públicas é Comunicações, 23 de Dezembro de 1941. — Pelo Ministro das Obras Públicas e Comunicações, Roberto Espregueira Mendes, Sub-Secretário de Estado das Obras Públicas e Comunicações.
+
+Estudo económico da obra de abastecimento de águas à vila de Pedrógão Grande, distrito de Leiria
+
+4) Custo da obra:
+
+1) Orçamento (projecto aprovado por despacho ministerial de 16 de Março de 1940) . 360.144$00 2) Importância que se prevê venha a ser despen- , ida pela Câmara Municipal de Pedrógão .
+
+Grande ..... Cera ra + - 285.629$00 B) Encargos anuais da Câmara:
+
+1) Amortização do capital despendido (supondo-a feita em quinze anos, à taxa de 5 porcento) 22.700$00 2) Despesas de exploração . +... . cc... 10.060$80 8) Despesas com a conservação das obras . .. 2.939$20
+
+Total. cc 35.700$00 €) Receitas anuais da Câmara:
+
+1) Consumo mínimo anual, determinado em função dos consu-
+
+“mos mínimos mensais a fixar e dos respectivos números de prédios a serem obrigatoriamente ligados à rêde de distribuição, de acôrdo com o decreto-lei n.º 29:216, de 6 de Dezembro de 1938:
+
+Nú Consumos Consumos Numeros míuimos minimos anuais Rendimentos colectáveis de prédios mensais totais suas divigões Metros cúbicos | Motros cúbicos 10034 22008. .... 90 2 2:160 200801 a 4008. ... 96 3 3:456 Superiores a 4008 .. 88 õ 5:280
+
+Total geral |. . ..cc|ocssos 10:896 2) Preço de venda de 1 metro cúbico de água:
+
+a) Durante a amortização do capital despendido. . 2. cc.cc e. 3330 4) Após aquela amortização (preço máximo). «cc cccce rc ra. 1350 3) Receita minima arrecadada pela Câmara Municipal durante a amortização do capital despendido. +... ... erre 35.9563880 4) Receita provável arrecadada pela Câmara após aquela amortização +... ..... 16.344$00 5) O excesso das receitas sôbre as despesas constituirá um fundo especial destinado exclusivamente à execução de melhoramentos de águas e saneamento nas povoações do concelho de Pedrógão Grande.
+
+Ministério das Obras Públicas e Comunicações, 23 de Dezembro de 1941. — Pelo Ministro das Obras Públicas e Comunicações, Roberto Espregueira Mendes, Sub-Secretário de Estado das Obras Públicas e Comunicações.

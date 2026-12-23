@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1202-1914-507201
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1202-1914-507201
+  content_url: https://files.diariodarepublica.pt/1s/1914/12/24000/14501451.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:49:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 70c9d9142122aeed0825edd5ecd8c9302dcac0cb4186307fe3a9d7527e77489a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:49:29Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1202
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/24000/14501451.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/12/24000/14501451.pdf)
+
+Tornando-se indispensável remover as dificuldades que encontram as direcções dos correios e telégratos dalgu-. “mas colónias para as remessas do dinheiro destinadas ao pagamento dos vencimentos aos guarda-fios, serventes é condutores de malas, fora das localidades em que há repartições de Fazenda; e
+
+Permitindo já a alinea a) do artigo 239.º do regulamento postal ultramarino, aprovado por decreto de 11. de Dezembro de 1902, que os chefes das estações postais incluam na correspondência oficial, dinheiro para a aquisição de selos:
+
+Hei por bem decretar, sob proposta do Ministro das Colónias, que ao citado artigo 239.º seja feito o seguinto aditamento :
+
+«d) Os oficios ou notas que os directores dos correios ou telégrafos e directores telégrato-postais enviarem às 22 Dk. DEZEMBRO DE 1914 estações subordinadas, para onde não haja serviço de vales ou ordens postais, remetendo importâncias destinadas. ao pagamento de vencimentos a guarda-fios, serventes e condutores de imalas.
+
+§ 1.º Os ofícios on notas a que sc referem as alíneas «) e d) devem ser expedidos em sobrescritos de pano ou papcl consistento, lacrados com sincto € na parto superior do sobrescrito deve-se escrever, em caracteres bom visíveis, a tinta vermelha, as palavras: «contêm valores», à fim de que as estações, polas quais transitam, possam verificar, com todo o cuidado, se“os sobrescritos su encontram intactos c bum lacrados. .
+
+S 2.º As importâncias a que se referem as alíneas citadas no § 1.º devem ser oxpedidas, tanto quanto'possivel, em papcl (notas ».
+
+O Ministro das Colônias assim o tenha cntendido € faça exccutar. Dado nos Paços do Governo da República, o publicado em 22 de Dezembro de 1914. == Manuel de Arriaga == Alfredo Rodrigues Gaspar.

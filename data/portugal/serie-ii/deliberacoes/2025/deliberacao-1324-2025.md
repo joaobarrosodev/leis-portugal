@@ -121,7 +121,7 @@ Deliberada pela Comissão Diretiva, em reunião datada de 24 de abril de 2025,
 
 Nome: Eugénia Maria Lucas Ribeiro;
 
-Data de Nascimento: 14 de agosto de 1974.
+Data de Nascimento: [data].
 
 2 - Habilitações académicas e profissionais
 

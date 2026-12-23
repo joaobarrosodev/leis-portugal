@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9076-1923-318373
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9076-1923-318373
+  content_url: https://files.diariodarepublica.pt/1s/1923/08/18300/09440944.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:19:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 31f6ed04de8426337ad6bde3a6ccee2546de5ee1eeb4c120552f0e310e899cac
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:19:29Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9076
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/18300/09440944.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/08/18300/09440944.pdf)
+
+Determinando o artigo 2.º do decreto n.º 9:052, de 12 do corrente, que para o provimento das vacaturas de aspirantes existentes no quadro da Direcção Geral das Contribuições e Impostos se abra concurso entre os chefes fiscais e fiscais do mesmo quadro que nãv possuam as habilitações designadas no n.º 2.º da alínea a) do artigo 33.º do regulamento aprovado pelo decreto n.º 5:809, de 6 de Junho de 1919, e que tal concurso se efectuc perante as Direcções de Finanças dos distritos de Lisboa, Coimbra, Porto, Funchal e Ponta Delgada:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Finanças:
+
+1.º Que o acto dêsses concursos so ofectue em dia que pela Direcção Goral das Contribuições e Impostos fôr fisado para cada uma das referidas Direcções de Finanças perante um júri constituído pelo respectivo director e pelos chefes das Repartições Distritais de Finanças e de Fiscalização; |,
+
+- 2.º Que as provas sejam escritas e consistam em dois pontos tirados à sorte no referido acto pelo candidato presente que fôr o primeiro na ordem alfabética dos concorrentes e versem assuntos do serviço próprio das repartições de finanças concelhias, abrangendo ânicamente a parte mais elementar dêssos serviços, compatível ccm as funções que os candidatos são chamados a desempenhar; ' ,
+
+3.º Que os referidos pontos sejam sorteados de entre os que para tal efeito forem enviados pela Direcção Geral das Contribuições e Impostos, em ofício lacrado, que só será aberto no acto do concurso depois de verificada . prêviamente a sua absoluta inviolabilidade pelo júri é concorrentes ;
+
+: 4.º Que a classificação dos candidatos pelo júri seja feita apenas em mérito absoluto e enviada, com todo o “processo do concurso, à Direcção Geral das Contribnlções e Impostos dentro do prazo de cinco dias da data em que êle se tiver efectuado.
+
+Paços do Govêrno da República, 25 de Agosto de 1923. — O Ministro das Finanças, Francisco Gonçalves Velhinho Correia.
+
+LOC GHOCOCE OS CDTISSOSS SOS SGSOOCCDS

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (6 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7556-1921-510790
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7556-1921-510790
+  content_url: https://files.diariodarepublica.pt/1s/1921/06/12200/08290834.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:51:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 58f9d542c0fbc5585ec736ef5e86756e11af26a6b8ccdb8ebb895a4752d34c0a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:51:42Z'
+  checked_at: '2026-12-23T14:47:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7556
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/06/12200/08290834.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/06/12200/08290834.pdf)
+
+Com fundamento na autorização concedida ao Govêrno no artigo 6.º da lei n.º 1:133, de 30 de Março de 1921, " e tondo ouvido o Conselho de Ministros: hei por bem decretar que a proposta orçamental do Ministério da Instrução Pública para o ano económico de 1920-1921 seja reforçada com a importância de 4:873.738$08, sendo a sua distribuição feita como consta do mapa anexo ao presente decreto e que dêôle faz parte.
+
+O Presidente do Ministério e os “Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 17 de Junho de 1921. — AxtóxIO JosÉ DE ALMEIDA — Tomé José de Barros Queiroz— Ábel Hipólito José do Vale de Matos Cid-— Alberto Carlos da Silveira — Ricardo. Pais Comes — João Carlos de Melo Barreto — António Joaquim Granjo — Celestino Germano Pais de Almeida — António Ginestal Machado — Júlio Ernesto de Lima Duque — Manuel de Sousa da Câmara,
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

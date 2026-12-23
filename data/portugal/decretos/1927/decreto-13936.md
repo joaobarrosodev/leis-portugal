@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13936-1927-688273
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13936-1927-688273
+  content_url: https://files.diariodarepublica.pt/1s/1927/07/14700/13471347.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:32:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 67d967fb05f90853a0f1cf6edf942b90ba5459e7a6eb8d0142680c28fef82644
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:32:43Z'
+  checked_at: '2026-12-23T14:47:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13936
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/14700/13471347.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/07/14700/13471347.pdf)
+
+Tendo deixado de existir, por virtude da concessão de exploração das linhas do Estado à Companhia Portuguesa, as entidades oficiais que faziam parte dog corpos gerentes da Previdência do Ferroviário do Sul e Sueste, istiuido por decreto n.º 10:558, de 14 de Fevereiro de
+
+Considerando que, por falta de corpos gerentes, se | não têm podido efectivar os benefícios consignados nos estatutos aprovados por aquele decreto, facto que está causando embaraços aos herdeiros dos contribuintes o à própria vida da instituição, cujas razões de existência subsistem, a despeito da concessão de exploração das referidas linhas, porquanto o pessoal continua no desempenho das suas anteriores funções, pôsto que ao serviço de uma emprêsa particular ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro do Comércio e Comunicações:
+
+Hei por bem decretar :
+
+Artigo 1.º A comissão administrativa da Previdência do Ferroviário do Sul e Sueste passará a ser constituida por um presidente, um secretário e um tesoureiro, que serão, respertivamente, o chefe da Divisão Central e de Estudos da Direcção Geral de Caminhos de Forro, o chefe da secção de pessoal e o pagador da mesma Direcção.
+
+a S único. Estes três membros ficam com todos 08 poderes consignados nos artiges 25.º e 27.º do estatuto aprovado pelo citado decreto n.º 10:558.
+
+Art. 2.º A assemblea geral e o conselho fiscal da referida instituição terão como presidente, respectivamente, um dos adjuntos em matéria de exploração o o adjunto contabilista, ambos da delegação do Govêrno, nos Caminhos de Ferro do Estado.
+
+Art. 3.º É facultada aos funcionários da Direcção Geral de Caminhos de Ferro a inscrição como contribuintes da citada instituição, nos termos da alínea b) do § 2.º do artigo 6.º dos respectivos estatutos, sendo porém dispensados do limite de idade aqueles que se inscreverem dentro do prazo de quarenta é cinco dias a | contar da data da publicação do presente diploma.
+
+Art. 4.º Ficam revogadas as disposições em contrário.
+
+O Ministro do Comércio e Comunicações assim o tenha entendido e faça execntar. Paços do Govêrno da República, 11 de Julho de 1927. — AxróNIO Óscar DE Fragoso Carmona — Júlio César de Carvalho Teixeira. SSGDSHOSTLOO IDOSOS SDS

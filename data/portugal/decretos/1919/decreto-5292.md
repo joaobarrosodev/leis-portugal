@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5292-1919-204867
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5292-1919-204867
+  content_url: https://files.diariodarepublica.pt/1s/1919/03/06000/04560456.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:57:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e84f8bb28a7203e5c8eba923c4a5ac651c396ab6c670239e459fd9c51fc037f5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:57:48Z'
+  checked_at: '2026-12-23T14:47:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5292
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06000/04560456.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/03/06000/04560456.pdf)
+
+Havendo a guarda nacional republicana demonstrado a necessidade do refórço dalgumas das dotações que lhe estão consignadas no capítulo 4.º do actual orçamento do Ministério do Interior, pois são manifestamente insafinientes as verbas para pagamento de abonos a fazer por serviço de manutenção da ordem pública, a requisição das autoridades administrativas, pensões a praças reformadas que deixaram de ser subsidiadas pelo 'Ministério da guerra, de obras inadiáveis a realizar, aquisições de mobília, medicamentos, material sanitário e instrumentos músicos:
+
+Em nome da Nação, o Govêrno da República Portaguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º E aberto no Ministário das Finanças, a favor do Ministério do Interior, um crédito especial de 78.623$80, que reforçará, no capítulo 4.º do orçamento do segundo dos citados Ministérios para 1918-1919, as seguintes dotações da guarda nacional republicana:
+
+Artigo 24.º «Despesa variável do pessoal» :
+
+Abonos a fazer por serviço de manutenção da ordem pública, a requisição das autoridades administrativas e. - 26.000$00
+
+Subsídio para pagamento de pen sões às praças reformadas « 20.000$00 46.000$00
+
+Artigo 25.º «Material e despesas diversas»:
+
+Para obras de construção e reparação de quartéis . o. . -20.870$00
+
+Aquisição e consêrto de mobília e utensílios. . ..... - .- 6.823$80
+
+Medicamentos, instrumentos cirúrgicos, desinfectanies e mais despesas dos postos sanitários . . . 3.200$00
+
+Aquisição de instrumentas músicos e bélicos. . .... . 1.730200s2 698580
+
+* 78.628$80 Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento o a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições o façam publicar. Paços do Govêrmo da República, 22 de Março de 1919. — João DO CaxTO E CASTRO SILVA ANTUNES — José Relvas — Prancisco Manuel Couceiro da Costa —- António de Paiva Gomes — António Maria de Freitas Soares — Tito Augusto de Morais -— Jútio do Patrocínio Martins — Domingos Leite Pereira — Augusto Dias da Silva — Jorge de Vasconcelos Nunes.
+
+CDI AGOSTO DTD LEDS

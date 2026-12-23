@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:23461
 title: Autorização da CNPD n.º 2599/2010
 short_title: null
-summary: VICTOR MANUEL DA SILVA LEITÃO — Videovigilância - Instalações
+summary: '[nome] — Videovigilância - Instalações'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: VICTOR MANUEL DA SILVA LEITÃO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n° 2722/06
-AUTORIZAÇÃO N°2 599/2010 1. Victor Manuel da Silva Leitão veio notificar o tratamento de videovigilância na sua propriedade. (Travessa dos Malmequeres, 3 (Casa do Vento - Janas -
+AUTORIZAÇÃO N°2 599/2010 1. [nome] veio notificar o tratamento de videovigilância na sua propriedade. (Travessa dos Malmequeres, 3 (Casa do Vento - Janas -
 Sintra)
 Pretende-se a colocação de 3 câmaras que captam jardim, muros e caminho público de acesso à propriedade.
 Através da deliberação n° 61/2004, de 19 de Abril (), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
@@ -103,7 +103,7 @@ Pretende-se com este tratamento assegurar a prevenção e dissuasão da prática
 Não se autoriza a recolha de imagens no caminho público de acesso à propriedade (via pública), já que, tal permite aos responsáveis uma intromissão desproporcionada na liberdade de movimentos e mesmo na privacidade de transeuntes e terceiros.
 Contudo a CNPD admite a recolocação das câmaras desde que não se capte a via pública ou propriedade de terceiros.
 Considera-se, por isso, legítimo o tratamento - autorizando-se, parcialmente, a recolha de dados (artigo 8.º n.º 2 e 28 n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda as seguintes condições:
-1. Responsável pelo tratamento - Victor Manuel da Silva Leitão.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve -com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciara a competente as imagens recolhidas.
 4. Visualização da imagens pelos responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal -os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.° da Lei 67/98.

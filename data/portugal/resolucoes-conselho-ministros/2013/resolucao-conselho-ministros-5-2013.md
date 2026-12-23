@@ -122,7 +122,7 @@ I. Dados Pessoais
 
 1. Nome: Maria Rita Aranha da Gama Lobo Xavier
 
-2. Nascimento: 27 de Fevereiro de 1961, em Coimbra
+2. Nascimento: [data], em Coimbra
 
 3. Residência: Porto
 

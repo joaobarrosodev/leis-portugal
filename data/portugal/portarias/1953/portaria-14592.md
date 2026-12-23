@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14592-1953-649305
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14592-1953-649305
+  content_url: https://files.diariodarepublica.pt/1s/1953/10/24000/13511351.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:01:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 06d8bfbf18177b9cef67eae15380e5ec0f4bc6d0c2430c5f4efcab6d808337fe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:01:33Z'
+  checked_at: '2026-12-23T14:49:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14592
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/10/24000/13511351.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1953/10/24000/13511351.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Finanças, tendo-se ouvido a Direcção-Geral das Alfândegas e o Comando-Geral da Guarda Fiscal:
+
+1.º Que seja extinto o posto fiscal de Meimão, do concelho de Penamacor, área da secção do Sabugal, da 6.º companhia do batalhão n.º 3 da Guarda Fiscal;
+
+2.º Que, em sua substituição, seja criado o posto fiscal de Santo Estôvão, na povoação do mesmo nome, no concelho do Sabugal, área da mesma secção, companhia e batalhão da Guarda Fiscal;
+
+ABSINATURAS O preço des anúncios (pagamento adiantado)
+
+Semestre e ua é de 4550 alinha, acrescido do respectivo ime a cev... 75 posto do selo. Os anúncios a que se refere o S único n rc 0 do artigo 2.º do Decreto-Lei n.º 37 701, de 80 do
+
+[o orreio Dezembro de 1949, têm a redução de 40 por cento, 3.º Que se faça a devida rectificacio no mapa II unexo à Reforma Aduaneira, publicada pelo Decreto-Lei n.º 31 665, de 22 de Novembro de 1941,
+
+Ministério das Finanças, 30 de Outubro de 1953. — Pelo Ministro das Finanças, António Manuel Pinto Barbosa, Subsecretário de Estado do Tesouro.

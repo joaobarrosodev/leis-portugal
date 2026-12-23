@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5298-1928-646346
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5298-1928-646346
+  content_url: https://files.diariodarepublica.pt/1s/1928/04/07600/07280728.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:55:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2d12c05e013977f2b36638feb3e8b4da06f1639cef69d4657b7b3d5669410334
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:55:13Z'
+  checked_at: '2026-12-23T14:49:18Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5298
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/04/07600/07280728.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/04/07600/07280728.pdf)
+
+Atendendo ao pedido feito pela Companhia Portuguesa para a construção e exploração de caminhos de ferro, linhas do Vale do Vouga, para cedência de material eirculante disponível das linhas de-via reduzida do Estado :
+
+Manda o Govêrno da República Portguesa, pelo Ministro do Comércio e Comunicações, que à Companhia Portuguesa para a construção e exploração de caminhos de ferro, linhas do Vale do Vouga, seja cedido o material circulante da via reduzida do Estado, seguinte:
+
+4AR (carruagens de 1.º classe, s/bogies);
+
+4CR (carruagens de 3.º classe, s/bogies);
+
+5 LR (vagões abertos de bordas baixas, s/bogies); 2LRF (vagões abertos de bordas baixas, s/bogies, c/freio); -
+
+8 O R (vagões abertos de bordas altas, s/bogies); sob as seguintes condições:
+
+1.º Ser êsto material pago pelo preço da avaliação feita pola respectiva comissão de inventários, nos termos do artigo 10.º do contrato de 11 do Março de 1927, no local onde actualmente se encontra.
+
+2.º Efectivar-se o seu pagamento nas prestações habituais das, reparações alemãs, pelas quais foi adquirido, ou seja em quinze prestações anuais, a primeira das quais contra a entrega, do mencionado material, revertendo o seu valor para' o Tesouro Público.
+
+Paços do Govêrno da República, 31 do Março de 1928. — O Ministro do Comércio o Comunicações, Alfredo Augusto de Oliveira Machado e Costa.

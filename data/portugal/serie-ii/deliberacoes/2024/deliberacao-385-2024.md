@@ -111,7 +111,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 ## ANEXO — Nota curricular
 
-Sónia Maria Gomes de Almada Pereira, nascida a 1 de setembro de 1979, em Cabo Verde.
+Sónia Maria Gomes de Almada Pereira, nascida a [data], em Cabo Verde.
 
 Habilitações académicas e formação complementar mais relevante:
 

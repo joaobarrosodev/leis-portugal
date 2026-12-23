@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:22031
 title: Autorização da CNPD n.º 1040/2010
 short_title: null
-summary: ARTESANATO TAMARIZ DE ANA RITA COSTA DE MOURISCA — Videovigilância - Loja
+summary: ARTESANATO TAMARIZ DE [nome] — Videovigilância - Loja
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ARTESANATO TAMARIZ DE ANA RITA COSTA DE MOURISCA'
+- 'Entidade: ARTESANATO TAMARIZ DE [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. n.º 6545/08
 AUTORIZAÇÃO N.º 1040 12010
 I. O Pedido
-Artesanato Tamariz de Ana Rita Costa de Mourisca veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na Av. Sá Carneiro, n.º1, Praia da
+[nome] veio notificar o tratamento de videovigilância a realizar nas suas instalações sitas na [morada]
 Oura, em Albufeira.
 A empresa declara que não existe comissão de trabalhadores.
 O sistema é constituído por 8 câmaras que abrangem a área de exposição de produtos.
@@ -104,8 +104,7 @@ O Código do Trabalho estatui que o empregador não pode utilizar os meios de vi
 Código do Trabalho ().
 II. Conclusões
 Considera-se, por isso, legítimo o tratamento - autorizando-se a recolha de dados (artigo 8.º n.° 2 e 28.° n.° 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Artesanato Tamariz de Ana Rita Costa de
-Mourisca 2. Finalidade - Protecção de pessoas e bens 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/deeisões/sindicato.pdf
+1. Responsável pelo tratamento - [nome] 2. Finalidade - Protecção de pessoas e bens 3. Destinatário dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a () No mesmo sentido ver Acórdão do STJ Processo n.º 3139/05 disponível in http://www.cnpd.pt/bin/ legis/juris/deeisões/sindicato.pdf
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

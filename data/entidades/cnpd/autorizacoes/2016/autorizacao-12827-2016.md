@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:98948
 title: Autorização da CNPD n.º 12827/2016
 short_title: null
-summary: Maria Joao Roque e Castro — Trabalho de investigação académica para um artigo a apresentar no Colóquio Internacional
-  Arte & Dor, a ter lugar na reitoria da Universidade Nova de Lisboa a 25 e 26 de Novembro de 2015.
+summary: '[nome] — Trabalho de investigação académica para um artigo a apresentar no Colóquio Internacional Arte & Dor, a
+  ter lugar na reitoria da Universidade Nova de Lisboa a 25 e 26 de Novembro de 2015.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Joao Roque e Castro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Processo n: 107412015/1 /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 12827 12016 1. Pedido
-Maria João Roque e Castro, docente e investigadora do Departamento de História e
+[nome], docente e investigadora do Departamento de História e
 Arte Contemporânea da Universidade de Lisboa, notificou à Comissão nacional de
 Protecção de dados (CNPD) um tratamento de dados pessoais com a finalidade de consultar o processo clínico de Valentim de Barros, bem como os livros de entradas/saídas do Hospital Miguel Bombarda, no âmbito de trabalho de investigação académica
 I. Análise
@@ -120,7 +120,7 @@ III. Conclusão
 Assim, nos termos das disposições conjugadas da alínea c) do n.º 3 artigo 7.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.° da LPD, que se dão aqui por reproduzidos e que fundamentam esta decisão, assim como com a condição aqui imposta de prévia verificação dos dados a disponibilizar à investigadora pelo Centro Hospitalar
 Psiquiátrico de Lisboa, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Maria João Roque e Castro;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo de investigação académica sobre a vida do artista Valentim de
 Barros, na perspetiva da ligação entre a arte e a dor;
 Categoria de Dados pessoais tratados: Dados do processo clínico de Valentim de

@@ -4,7 +4,7 @@ id: pt:dre:402504:por
 title: Portaria n.º 667-A3/93
 short_title: null
 summary: Sujeita ao regime cinegético especial os prédios rústicos denominados «Herdade de Padrões» e «Courela de Monte Novo»,
-  sitos nas freguesias de Grândola, Azinheira de Barros e São Mamede de Sádão, município de Grândola
+  sitos nas freguesias de Grândola, [nome], município de Grândola
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -151,11 +151,11 @@ Ouvido o Conselho Nacional da Caça e da Conservação da Fauna e obtido parecer
 
 Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
-1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade de Padrões e «Courela de Monte Novo», sitos nas freguesias de Grândola, Azinheira de Barros e São Mamede de Sádão, município de Grândola, com uma área de 417,8170 ha, conforme planta em anexo ao presente diploma, que dele faz parte integrante.
+1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade de Padrões e «Courela de Monte Novo», sitos nas freguesias de Grândola, [nome], município de Grândola, com uma área de 417,8170 ha, conforme planta em anexo ao presente diploma, que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 20 anos, a António da Conceição Gonçalves, entidade equiparada a pessoa colectiva n.º 804228019 e sede em Santiago do Cacém, a zona de caça turística da Herdade de Padrões)es e Anexas (processo n.º 1446 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, pelo período de 20 anos, a [nome], entidade equiparada a pessoa colectiva n.º [número] e sede em [morada], a zona de caça turística da Herdade de Padrões)es e Anexas (processo n.º 1446 do Instituto Florestal).
 
-3.º António da Conceição Gonçalves, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

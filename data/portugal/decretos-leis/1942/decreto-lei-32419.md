@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32419-1942-667928
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/32419-1942-667928
+  content_url: https://files.diariodarepublica.pt/1s/1942/11/27101/14201421.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:03:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4f1384fe48787c78035a7582bea0d99da731e84e11d07317dccb80ae2ad90fe9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -81,18 +84,40 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:03:18Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 32419
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/11/27101/14201421.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/11/27101/14201421.pdf)
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Dentro dos limites estabelecidos por lei, o número de juízes das Relações e do Supremo Tribunal de Justiça será fixado pelo Ministro da Justiça de harmonia com as necessidades do serviço.
+
+Art. 2.º São suprimidas todas as secções especiais do Conselho Superior Judiciário, o qual ficará a ser constituído por um presidente, que será o do Supremo Tribunal de Justiça, e três juízes do mesmo Tribunal e por dois juízes de 1.º ou 2.º instância, que servirão de secretários, sem voto. Ficam competindo a êste organismo as atribuições que a lei actual confere a todas as secções daquele Conselho. |
+
+Árt. 3.º Para as inspecções aos serviços judiciais haverá cinco inspectores, escolhidos de entré os desembargadores ou juízes de direito de 1.º classe, estes com a categoria correspondente à sua classe.
+
+Fo 22&Et
+
+Art. 4.º Nas inspecções, inquéritos e sindicâncias que ordenar, o Ministro da Justiça poderá designar livremente a entidade que deve proceder aos mesmos, a qual pode ser um inspector ou qualquer outro funcionário de categoria igual ou superior à daquele a cujos actos respeitar a investigação.
+
+Art. 5.º O Conselho Superior Judiciário poderá em qualquer processo de inspecção ou de consulta ordenar a comparência de um ou dois funcionários sujeitos à sua jurisdição à sessão em que tenham de ser apreciados assuntos de natureza técnica, a fim de prestarem os seus esclarecimentos, que deverão ser escritos quando o Conselho assim o determinar. Para tal efeito ser-lhes-á dada vista do processo pelo espaço de cinco dias.
+
+Art. 6.º O disposto neste decreto-lei regula, na parte . aplicável, os processos pendentes.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 23 de Novembro de 1942. — AnTÓNIO Óscar DE FrAGOSO CARMONA — Antómo de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra — João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Caeiro — Mário de Figueiredo — Rafael da Silva Neves Duque.

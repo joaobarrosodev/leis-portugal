@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8689-1923-338811
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8689-1923-338811
+  content_url: https://files.diariodarepublica.pt/1s/1923/03/04500/02610261.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:39:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4a8e873b6100c011267e0af70b3c94214665555e9f6b016c90dd029b17a35173
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:39:48Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8689
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/03/04500/02610261.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/03/04500/02610261.pdf)
+
+Considerando que, pelo decreto n.º 6:919, publicado no Diário do Govêrno n.º 178, 1.º série, de 10-de Setembro de 1920, foram cedidos definitivamente à Câmara Municipal do concelho da Covilhã, distrito de Castelo Branco, os antigos passais dos párocos das freguesias de Santa Maria e de 8. Pedro, do mesmo concelho, a êim de se instalarem, respectivamente, um quartel para a guarda nacional republicana e a Repartição de Finanças, mediante a indemnização total de 5.500$, fixando-se o prazo de um ano para conclusão das necessárias obras de adaptação;
+
+Considerando que, pelo decreto n.º 7:345, de 15 de Fevereiro de 1921, foi o prazo mencionado prorrogado por mais um ano; .
+
+Considerando que a entidade cessionária não só não pagou a indemnização fixada, mas também deixou expirar o prazo para à conclusão das obras sem que as iniciasse ;
+
+Sob proposta do Ministro da Justiça e dos Cu'tos, o nos termos do. artigo 6.º da Jei n.º 420, de 11 do Setembro de 1915, e do artigo 112.º da lei de 20 de Abril de 1911: :
+
+Hei por bem decretar que seja dado por nulo e sem efeito o mencionado decreto n.º 6:919, publicado no Diá-. vio do Govêrno n.º 178, 1.º série, de 10 de Setembro de 1920, cedendo à Câmara Municipal do concelho da Covilhã os antigos passais dos párocos das freguesias de Santa Maria e de S. Pedro, do mesmo concelho, e que estes bens sejam definitivamente encorporados na Fazenda Nacional. '
+
+Paços do Govêrno da República, 5 de Março de 1923. — AnTÓNIO JOSÉ DE ALMEIDA — António de Abranches Ferrão.

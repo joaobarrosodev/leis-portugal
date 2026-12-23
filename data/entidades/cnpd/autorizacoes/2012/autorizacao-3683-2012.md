@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:43799
 title: Autorização da CNPD n.º 3683/2012
 short_title: null
-summary: Luís Bernardo Tavares de Pina Cabral — SAÚDE
+summary: '[nome] — SAÚDE'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Luís Bernardo Tavares de Pina Cabral'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 1042/2012
 AUTORIZAÇÃONO 3683 12012 1. Do Pedido
-Luís Bernardo Tavares de Pina Cabral notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a contribuição de diversos marcadores genéticos na variabilidade funcional das plaquetas e a sua possível utilização como indicadores de risco trombótico.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a contribuição de diversos marcadores genéticos na variabilidade funcional das plaquetas e a sua possível utilização como indicadores de risco trombótico.
 Serão incluídos no estudo aproximadamente cem individuos de ambos os sexos, que tenham sofrido enfarte do miocárdio originado por trombose arterial, assim como um grupo de controlo de igual número.
 O estudo implica o preenchimento de um inquérito pelos titulares dos dados, bem como a colheita de uma amostra de sangue, que terá lugar nos hospitais participantes para os doentes, e na Escola Superior de Saúde do Vale do Ave para o grupo de controlo.
 O médico assistente, investigador no estudo, solicitará consentimento informado, cuja declaração será arquivada no processo clínico dos doentes.
@@ -109,7 +109,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.° 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28º e art. 30º da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Luís Bernardo Tavares de Pina Cabral
+Responsável pelo tratamento: [nome]
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39
@@ -127,9 +127,9 @@ Transferências de dados para países terceiros: Não há
 Prazo de conservação: A chave de codificação dos dados do titular deve ser destruída um mês após o fim do estudo. O biobanco será conservado durante dez anos.
 Dos termos e condições fixados na Deliberação n.º 227/ 2007 e na presente Autorização decorrem obrigações que o responsável deve cumprir. Deve, igualmente, dar conhecimento dessas condições a todos os intervenientes no circuito de informação.
 Lisboa, 16 de Abril de 2012
-Ana Roque, Luís Paiva de Andrade, Vasco Almeida, Helena Delgado António (Relatora), Carlos
-Campos Lobo, Luis Barroso
-Luís Lingnau da Silveira (Presidente)
+Ana Roque, [nome] Paiva de Andrade, Vasco Almeida, Helena Delgado António (Relatora), Carlos
+Campos Lobo, [nome] Barroso
+[nome] Lingnau da Silveira (Presidente)
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400
 Fax: 213 976832 geral@cnpd.pt www.cnpd.pt 21 393 00 39

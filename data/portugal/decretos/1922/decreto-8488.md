@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8488-1922-206822
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8488-1922-206822
+  content_url: https://files.diariodarepublica.pt/1s/1922/11/23800/13411342.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:05:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: de03d01341aff01e338d8f89b7134d5c263296806d458412eb427671f999804b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:05:03Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8488
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/11/23800/13411342.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/11/23800/13411342.pdf)
+
+Considerando quo o estabelecido no artigo 7.º da lei n.º 1:356, no que respeita a acumulações de funções, não salvaguarda devidamente os legitimos interôsses dos funcionários que exercem mais de um cargo público;
+
+Considerando que a acumulação de funções no mesmo indivíduo representa para o Estado uma deminuição de despesa, pois que o funcionário deixa de perceber uma parte importante do vencimento inerente ao lugar que acumula, competindo-lhe, ató, num grande número de casos, uma simples gratificação ;
+
+lado não fôr equitativa, mais convém ao funcionário deixar de exorcer as respectivas funções, resultando dêsse facto ou prejuízo para o serviço, se não fôr possível a substituição do funcionário, ou um grande aumento de encargo, se hoúver de ser preenchido o lugar por individuo quo não desempenhe outro cargo “público;
+
+Considerando também que se têm levantado dúvidas quanto à aplicação do disposto no artigo 5.º da lei n.º 1:356, em face do estabelecido no n.º 1.º do artigo 1.º do decreto n.º 8:390;
+
+Considerando que ao Govôrno compete providenciar sôbre quaisquer dificuldades que surjam na aplicação da lei de melhoria de vencimentos :
+
+Hei por bem, sob proposta do Conselho de Ministros, em conformidade com o disposto no artigo 43.º da lei n.º 1:355 e no artigo 9.º da lei n.º 1:356, de 15 de Setombro de 1922, e usando da faculdade conferida pelo n.º 8.º do artigo 47.º da Constituição Política da Repúblicu Portuguesa, decretar o seguinte:
+
+Artigo 1.º Os indivíduos que.acumulem cargos públicos receberão integralmente o vencimento e a melhoria respectiva do cargo por que optarem e, por cada um dos outros, O vencimento a que tiverem direito e um têrgo da melhoria que respeitar ao funcionário que, exercendo a mesma função, não desempenho outro cargo público.
+
+Art. 2.º Os professores que, além do serviço que lhes compete, exerçam a regência de cadeiras por substituívão ou desdobramento perceberão, além da respectiva gratificação, um quinto da melhoria do seu respectivo vencimento, considerando-se para êste fim como regência extraordinária o exercício das funções de director dos Institutos de Investigação Sciontífica, não podendo esta melhoria ser extensiva a mais de duas regências.
+
+& único. É ecousiderado como equivalentó a uma re- gência, para o efeito do abono de melhoria a que se refere o presente artigo, o servigo correspondento a seis horas de lição semanal, quando os respectivos diplomas orgânicos consignem por esta forma o serviço extraordinário.
+
+Art. 8.º Aos funcionários eivis ou militares, aposentados, reformados ou na situação do resorva, que exerçam qualquer cargo público é aplicivel o disposto no artigo 1.º, considerando-se como vencimento, para os cfeitos de opção, a pensão de aposentação, relorma ou reserva,
+
+Art. 4.º O disposto no n.º 1:º do artigo 1.º do docreto n.º 8:396, de 206 de Setembro de 1922, não restringo o prescrito no artigo 5.º da lei n.º 1:359, de 15 do mesmo mês.
+
+Art. 5.º Fica revogada a legislação em contrário. O Prosidento do Ministério e Ministro do Interior e os Ministros das demais Repartições, assira o tenham entendido e façam executar. Paços do Govêrno da República, 17 de Novembro de 1922. — ANTÓNIO JOSÉ DE ÁLMZIDA — e ap e e mp tm ne a rm toe e e rm rr ep e e mi a . Antônio Maria da Silva-— João Catanho de Meneses — Vitorino Máximo de Carvalho Guimardes — António Aavier Correia Barreto—Vitor Ilugo de Azevedo Coutinho-José Maria Vilhena Barbosa de Magalhies— Vasco Borges — Alfreda Rodrigues Gaspar — Augusto Pereiru Nobre — Ernesto Júlio Navarro.
+
+CSEOICSCA TOTO

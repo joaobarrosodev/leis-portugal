@@ -138,7 +138,7 @@ Nota curricular
 
 Nome: Ana Paula Mendes Vitorino.
 
-Data de nascimento: 25 de abril de 1962.
+Data de nascimento: [data].
 
 Naturalidade: Maputo, Moçambique.
 

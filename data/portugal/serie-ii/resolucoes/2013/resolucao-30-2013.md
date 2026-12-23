@@ -123,7 +123,7 @@ I - Presidente
 
 Nome: Hélder Manuel Diniz de Sousa.
 
-Data de nascimento - 10 de Junho de 1957.
+Data de nascimento - [data].
 
 Nacionalidade - portuguesa.
 
@@ -163,7 +163,7 @@ II - Vogal
 
 Nome: João Paulo Maroco Domingos.
 
-Data de nascimento: 12 de Maio de 1969.
+Data de nascimento: [data].
 
 Graus académicos mais recentes:
 

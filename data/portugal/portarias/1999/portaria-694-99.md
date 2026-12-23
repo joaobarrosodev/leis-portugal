@@ -134,7 +134,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade da Pingona», «Pingona», «Herdade da Granja de São Pedro» e «Herdade do Montinho», sitos nas freguesias de Monsanto, Toulões e Alcafozes, município de Idanha-a-Nova, com uma área de 2366,4750 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada pelo período de 12 anos a Maria da Graça Sampaio Marrocos Vital, entidade equiparada a pessoa colectiva com o n.º 813330548 e com sede na Granja de São Pedro Alcafozes, a zona de caça turística da Granja de São Pedro (processo n.º 2176 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada pelo período de 12 anos a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e com sede na [morada], a zona de caça turística da Granja de São Pedro (processo n.º 2176 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu por parte da Direcção-Geral de Turismo parecer favorável, condicionado à apresentação do projecto do pavilhão de caça no prazo de 2 meses a contar da data da publicação da presente portaria, à execução da obra referente ao pavilhão de caça, no prazo de 12 meses a contar da data da notificação da aprovação do projecto por aquela entidade, à verificação da conformidade da obra com o projecto de arquitectura do pavilhão de caça aprovado e à legalização do alojamento previsto, em qualquer figura constante nos Decretos-Leis n.os [167/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-1997-156001) e [169/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-1997-156003), de 4 de Julho.
 

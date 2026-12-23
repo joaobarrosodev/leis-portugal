@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2617-1916-269378
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2617-1916-269378
+  content_url: https://files.diariodarepublica.pt/1s/1916/09/18500/08590859.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:29:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a8fbcab88e670e2061681a4e7bd37b072a94597e9eeace5dcf297485bcccda0d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:29:12Z'
+  checked_at: '2026-12-23T14:47:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2617
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/18500/08590859.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/09/18500/08590859.pdf)
+
+Usando da faculdade que me confere a lei n.º 373, de 9 de Setembro de 1915: hei por bem, sob proposta do Ministro das Finanças, de acôrdo com o parecer do Couselho de Ministros, decretar o seguinte:
+
+Artigo 1.º As especiarias inscritas na tabela B do decreto n.º 2:357 com a sobretaxa de 3 4/a por cento ad valorem são transferidas com a mesma sobretaxa para a tabela A do aludido decreto.
+
+Art. 2.º São incluídos na tabela O anexa ao referido decreto n.º 2:357 a água-raz (essência de terebintina), o pês louro e a colofónia, com a sobretaxa de 0,5 por cento ad valorem.
+
+Art. 3.º Continua em vigor o disposto na 2.º parte do § 1.º do artigo 4.º do decreto n.º 2:149, de 27 de Dezembro de 1915, quanto aos géneros aí referidos, embora não mencionados nas tabelas do decreto n.º 2:357, de 29 de Abril último, aplicando-se a êsses géneros metade das sobretaxas fixadas no primeiro dos citados decretos.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. Paços do Govêrno da República, 11 de Setembro de 1916. —BERNARDINO MAcHADO — Afonso Costa.
+
+a a
+
+Direcção Geral das Contribuições e Impostos

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22954-1933-317154
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22954-1933-317154
+  content_url: https://files.diariodarepublica.pt/1s/1933/08/17700/15231524.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:28:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bcce8aac7cdb60876b7e57a2333e4dfaaf3e0f7d00e59ab440bf4e179354e319
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -89,18 +92,42 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:28:04Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 22954
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/08/17700/15231524.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/08/17700/15231524.pdf)
+
+Considerando que, pelos estudos feitos e pela expoeriência, se verifica a tendência de os importadores de góneros coloniais realizarem as suas transacções atravós das bôlsas de mercadorias na modalidade de efectuados em particular, modalidade esta que se deve evitar;
+
+Considerando que estas operações são protegidas pela isenção do pagamento de permilagem, que não é cobrada nos contratos em particular;
+
+Considerando que às operações em leilão ou em con-PD a O — curso, justamente por serem realizadas em público, definem melhor a cotação das mercadorias ;
+
+Considerando que da aplicação da doutrina do artigo 9.º da lei orgânica das bolsas de mercadorias (decreto n.º 19:132) poderia resultar o desenvolvimento de transacções estranhas à bôlsa, em prejuízo da função oficial;
+
+Considerando que no se deve estabelecer o princípio de trazer qualquer agravamento para os produtos de importação colonial, deixando de fora os produtos similares de importação estrangeira;
+
+Considerando os benéficos resultados que tem produzido o decreto n.º 20:545, relativo às transacções dos cereais panificáveis e não panificáveis e fava importados ;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu «promulgo, para valer como lei, o seguinte:
+
+Artigo único. À Inspecção Técnica das Indústrias e Comércio Agrícolas cobrará por quilograma de pêso bruto dos géneros coloniais importados, quando não sejam objecto de operações efectuadas nas bólsas de mercadorias: 901 para o açúcar, mandioca, sementes oleaginosas e trigos coloniais; 902 para o cacau, café e quina e 803 para o algodão, borracha e similares em brnto,, cera, coiros, gomas, resinas e colas líquidas, e bem assim iguais taxas para os mesmos produtos de ori-. gem estrangeira.
+
+Publique-se e eumpra-se como nêle se contóm.
+
+Paços do Govêrno da República, 8 de Agosto de 1933.— ANTÓNIO ÓscaR DE FRAGOSO CARMONA — Áutónio de Oliveira Salazar — Antonino Raúl da Mata Gomes Peretra— Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Anibal de Mesquita Guimarãis — José Caeiro da Mata — Duarte Pacheco — Armindo Rodrigues Monteiro — Alexandre Alberto de Sousa Pinto — Sebas- tião Garcia Ramires — Leovigildo Queimado Franco de Sousa. : :
+
+q—.— E attaetgeana tr — ps

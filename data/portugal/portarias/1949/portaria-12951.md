@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12951-1949-271057
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12951-1949-271057
+  content_url: https://files.diariodarepublica.pt/1s/1949/09/20800/06860686.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:20:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 05ab8310a59dee6e41dfb462c3668d0cf2e903c8c893af35d1b79439e54e667f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:20:21Z'
+  checked_at: '2026-12-23T14:49:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12951
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/09/20800/06860686.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/09/20800/06860686.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro das Colónias, nos termos do artigo 45.º do Deereto n.º 21:050, de 2 de Abril de 1932, considerar incluídos na rubrica «Professores de instrução secundária», da classe vI1 do Decreto n.º 20:260, de 31 de Agosto de 1931, todos os professores do ensino liceal que o mesmo decreto não mencionar expressamente em outra classe, ficando consequentemente revogadas as Portarias n.º 12:195, de 19 de Dezembro de 1947, e 12:787, de 12 de Abril de 1949, na parte respeitante à classificação dos professores de Canto Coral.
+
+Para ser publicada no «Boletim Oficial» das colónias de Cabo Verde, Angola, Moçambique e Macau e do Estado da India.
+
+Ministério das Colónias, 23 de Setembro de 1949. — Pelo Ministro das Colónias, Ruy de Sá Carneiro, Subsecretário de Estado das Colónias.:

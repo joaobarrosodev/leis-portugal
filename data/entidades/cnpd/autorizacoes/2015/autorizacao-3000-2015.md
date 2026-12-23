@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:75647
 title: Autorização da CNPD n.º 3000/2015
 short_title: null
-summary: Joaquina Maria Bacalhau Preguiça Macareno Bilro — Prescrição medicamentosa electrónica
+summary: '[nome] — Prescrição medicamentosa electrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Joaquina Maria Bacalhau Preguiça Macareno Bilro'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Processo 9587/2013 | 1 /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 3000/ LO15 1 - O Pedido
-Joaquina Maria Bacalhau Preguiça Macareno Brito, com domicílio em Rua Arlindo Vicente nº8 - Baixa da Banheira notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
+[nome], com domicílio em [morada] notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
 A requerente presta serviços médicos.
 Como dados pessoais registados apenas vêm referidos dados pessoais, dados clínicos e medicação, os quais são recolhidos de forma direta e presencial.
 Aos titulares dos dados é assegurado o direito de conhecer e corrigir os dados que lhes respeitem.
@@ -134,7 +134,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.º da Lei n° 67/98, de 26 de outubro, a Comissão Nacional de Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Joaquina Maria Bacalhau Preguiça Macareno Brito.
+Responsável: [nome].
 Finalidade: Prescrição eletrónica de medicamentos
 Categorias de dados pessoais tratados: dados enunciados no artigo 7° da Portaria n° 198/2011, de 18 de maio, alterada pela Portaria n.º 46/2012, de 13 de fevereiro.
 Comunicação de dados: Para a ACSS, I.P.

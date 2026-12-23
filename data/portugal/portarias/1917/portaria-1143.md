@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1143-1917-495951
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1143-1917-495951
+  content_url: https://files.diariodarepublica.pt/1s/1917/11/19700/11211121.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:56:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0c3affcd13e7b95701b24d889546d7eca3d0adbca70b85811ed9b24bfe1a7c25
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:56:07Z'
+  checked_at: '2026-12-23T14:49:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1143
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/19700/11211121.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/11/19700/11211121.pdf)
+
+Atendendo ao pedido feito pela Companhia Concessionária do Caminho de Ferro do Vale do Vouga para liquidação da garantia de juro referente ao ano econômico de 1916-1917, na importância de 68.026$60, da qual foi paga a quantia de 48.233$55, por portaria de 3 dé Outubro passado: manda o Govêrno da República Portuguesa, conformando-se com os pareceres do Conselho Superior de Obras Públicas e da Procuradoria Creral da República, que à Companhia peticionária seja pago o saldo da referida garantia, na importância de 19.793$05.
+
+Paços do Govêrno da República, 13 de Novembro de 1917. — O Ministro do Comércio, Herculano Jorge Galhardo.
+
+7 Para o Director Fiscal de Exploração de Caminhos de erro.
+
+Lprrrara PILLS LIL LAP LD PII

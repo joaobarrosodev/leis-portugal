@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:24054
 title: Autorização da CNPD n.º 3068/2010
 short_title: null
-summary: ANA ISABEL LEITE DE FREITAS PEREIRA — Estudo académico- Trabalho de pós-doutoramento em Psicologia Clínica - Parentalidade
-  e vulnerabilidades cognitivas para as pertubações de ansiedade na infância…
+summary: '[nome] — Estudo académico- Trabalho de pós-doutoramento em Psicologia Clínica - Parentalidade e vulnerabilidades
+  cognitivas para as pertubações de ansiedade na infância…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANA ISABEL LEITE DE FREITAS PEREIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 4948/2010
 AUTORIZAÇÃO N.° 3068 12010
-Ana Isabel Leite de Freitas Pereira, no âmbito do seu trabalho de pós-doutoramento, notificou à
+[nome], no âmbito do seu trabalho de pós-doutoramento, notificou à
 CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo sobre a parentalidade e vulnerabilidades cognitivas para as perturbações de ansiedade na infância.
 Serão incluídos no estudo três grupos de crianças em idade escolar dos 8 aos 12 anos:
 crianças com um diagnóstico de perturbação de ansiedade, crianças sem perturbação de ansiedade e crianças com mães com diagnóstico de perturbação de ansiedade.
@@ -101,7 +101,7 @@ A informação tratada é recolhida de forma lícita (art.° 5°, n.º1 al. a) d
 O fundamento de legitimidade será o consentimento expresso do titular dos dados. Porque haverá recolha de dados de menores, terá de haver consentimento a prestar pelos legais representantes. Impõe-se, ainda, que a criança seja ouvida e em função da idade, nos termos da lei, ela própria preste a sua anuência à recolha de dados pessoais para participação no estudo. O estudo deve ter em conta o superior interesse da criança.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30º da Lei n.° 67/98, de 26 de Outubro, e as condições e limites fixados na referida
 Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Ana Isabel Leite de Freitas Pereira
+Responsável pelo tratamento: [nome]
 
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS

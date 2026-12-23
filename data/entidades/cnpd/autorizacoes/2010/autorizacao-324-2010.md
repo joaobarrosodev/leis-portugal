@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:21278
 title: Autorização da CNPD n.º 324/2010
 short_title: null
-summary: JOSÉ ÂNGELO PROENÇA FERREIRA DOS SANTOS — Investigação clínica em doentes com Hipertrofia Ventricular Esquerda
+summary: '[nome] — Investigação clínica em doentes com Hipertrofia Ventricular Esquerda'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ ÂNGELO PROENÇA FERREIRA DOS SANTOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Processo n.º 5196/2009
 AUTORIZAÇÃO N: 32 12010
-José Ângelo Proença Ferreira dos Santos, médico, veio notificar um tratamento de dados pessoais com a finalidade de elaborar um estudo da prevalência da doença de
+[nome], médico, veio notificar um tratamento de dados pessoais com a finalidade de elaborar um estudo da prevalência da doença de
 Fabry em doentes com Hipertrofia Ventricular Esquerda
 Serão incluídos no estudo os doentes com a patologia, com menos de 55 anos, com
 HVE, que consintam em participar no estudo. Os participantes serão recrutados nas consultas dos hospitais aderentes.
@@ -96,7 +96,7 @@ DE PROTECÇÃO DE DADOS
 O texto informativo deve ser alterado de forma a cumprir o disposto no art.° 10 da
 LPD.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: José Ângelo Proença Ferreira dos Santos
+Responsável pelo tratamento: [nome]
 Finalidade: estudo da prevalência da doença de Fabry em doentes com Hipertrofia
 Ventricular Esquerda.
 Categoria de Dados pessoais tratados: Hospital, iniciais do doente, sexo, data de nascimento, data de preenchimento do formulário, patologias existentes, classificação de HVE, diagnóstico da doença de Fabry e resultados laboratoriais

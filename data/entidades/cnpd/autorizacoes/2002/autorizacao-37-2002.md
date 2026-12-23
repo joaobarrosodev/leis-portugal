@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:9842
 title: Autorização da CNPD n.º 37/2002
 short_title: null
-summary: HELDER EMÍDIO MENDES TEIXEIRA — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: HELDER EMÍDIO MENDES TEIXEIRA'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,12 +79,12 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 995/2001
 AUTORIZAÇÃO N.º° 37 /2002
-Helder Emílio Mendes Teixeira vem notificar a CNPD da recolha de imagens com vista à segurança das instalações e protecção de pessoas e bens.
+[nome] vem notificar a CNPD da recolha de imagens com vista à segurança das instalações e protecção de pessoas e bens.
 As imagens são recolhidas por várias câmaras, sendo feita a gravação e sem que haja qualquer tratamento posterior. As imagens só poderão ser utilizadas nos termos previstos na lei.
 A recolha e tratamento de dados faz-se nos termos da lei (DL 231/98, de 22 de Julho), sendo necessário assegurar o direito de informação, nos termos estabelecidos no artigo 12.º n.º 3 do referido diploma, através da inclusão de um texto - em local bem visível - com os seguintes dizeres: «Para sua protecção este local encontra-se sob vigilância de um circuito fechado de televisão, procedendo-se à gravação de imagens e som».
 A entidade responsável deverá proceder à afixação desses avisos.
 A CNPD autoriza o tratamento (cf. art. 4.° n.º 4, 27.° n.º 1, 28.° n.º 1 al a) e 29.° da Lei 67/98, de 26 de Outubro), consignando-se o seguinte:
-1. Responsável: Textilar - Helder Emílio Mendes Teixeira 2. Categorias de dados pessoais tratados: Gravação de imagem na morada indicada.
+1. Responsável: [nome] 2. Categorias de dados pessoais tratados: Gravação de imagem na morada indicada.
 3. Finalidade: Segurança das instalações e protecção de pessoas e bens.
 4. Entidades a quem podem ser transmitidos: Não há transmissão de dados. Os dados só podem ser utilizados nos termos da lei penal.
 5. Forma de exercício do direito de acesso e rectificação: Por solicitação pessoal.

@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27135-1936-322705
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27135-1936-322705
+  content_url: https://files.diariodarepublica.pt/1s/1936/10/24600/13181319.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:26:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 115a6225d7ea6d1102ae2a6e8c181183572ff087b14fcead42233f5f81aa18b6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:26:11Z'
+  checked_at: '2026-12-23T14:48:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27135
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/10/24600/13181319.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/10/24600/13181319.pdf)
+
+Atendendo ao que representou o governador geral do Estado da Índia;
+
+Ouvido o Conselho do Império Colonial ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Uonstituição, e nos termos dos artigos 28.º do Acto Colonial e 10.º da Carta Orgânica do Império Colonial Português, o Ctovêrno decreta e eu promulgo o seguinte:
+
+- Artigo 1.º Os bens imobiliários que ua Praganá de Nagar-Aveli, do distrito de Damão, Estado da Índia, são do domínio do Estado, nos termos do artigo 1.º do decreto n.º 3:602, de 24 de Novembro de 1917, podem ser aforados, continuando os respectivos contratos de aforamento a ser regidos pela vigente organização agrária de Nagar-Aveli, aprovada por portaria provincial n.º 985, de 22 de Setembro de 1919, salvas as modificações constantes dos artigos seguintes.
+
+Art. 2.º Os bens aforados são inalienáveis, excepto : 1.º Nos casos de expropriação por utilidade pública ; 2.º Nos casos previstos non.º 8.º do artigo 7.º da eitada organização agrária.
+
+Art. 3.º Se, ao tempo da publicação do presente decreto no Boletim Oficial do Estado da Índia, estiver pendente em juízo alguma execução por dívida particular contraida por qualquer foreiro e a penhora já tiver incidido nos referidos bens, sem que, entretanto, tenha tido lugar a respectiva arrematação, a mesma penhora será imediatamente anulada ex oficio pelo juiz da comarca e substituída por outra que recaia apenas sôbre bens próprios do executado e susceptíveis de serem penhorados nos termos da lei processual.
+
+Art. 4.º ste decreto entra imediatamente em vigor, aplicando-se aos processos pendentes, sem prejuízo do disposto no artigo anterior.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» do Estado da India.
+
+Paços do Govêrno da República, 20 de Outubro de 1936. — Axrónio Óscar DE FRAGoSO CARMONA — Antómio de Oliveira Salazar — Francisco José Vieira Machado.

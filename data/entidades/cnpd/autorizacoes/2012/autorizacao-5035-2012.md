@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:45197
 title: Autorização da CNPD n.º 5035/2012
 short_title: null
-summary: Ana Maria Alfaiate Rocha — Gravação de entrevistas para fins de investigação
+summary: '[nome] — Gravação de entrevistas para fins de investigação'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Maria Alfaiate Rocha'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.° 4685/2012
 AUTORIZAÇÃO N.° 503J
 I2012 1. Do Pedido
-Ana Maria Alfaiate Rocha, no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a "Regulação das emoções em crianças do 1.° Ciclo do Ensino Básico o seu impacto sobre a sua competência social".
+[nome], no âmbito da sua Tese de Doutoramento, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre a "Regulação das emoções em crianças do 1.° Ciclo do Ensino Básico o seu impacto sobre a sua competência social".
 A participação no estudo consiste na aplicação em grupo da Prova de Avaliação de
 Competência Social e do Teste de Compreensão das Emoções, individualmente. É também pedido aos participantes no estudo que indiquem o nome dos três colegas da turma que seriam um bom porta-voz, com quem seria melhor para trabalhar em conjunto e ajudar os outros, que seriam mais capazes de acompanhar o novo colega, que seriam melhores para liderar o grupo, que seriam melhores para visitar um colega doente em casa, que seriam melhores para ir falar com o outro menino sem arranjar confusão.
 Após a realização destas provas de avaliação psicológica, a investigadora irá selecionar uma pequena amostra de alunos para uma entrevista, que será gravada em formato áudio. As gravações serão destruídas imediatamente após a transcrição das entrevistas.
@@ -119,7 +119,7 @@ Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.° 1 do artigo 28° e art. 30º da Lei de Protecção de Dados, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que tundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Ana Maria Alfaiate Rocha
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre a "Regulação das emoções em crianças do 1.° Ciclo do Ensino Básico o seu impacto sobre a sua competência social".
 Categoria de Dados pessoais tratados: nome, idade, nacionalidade, cidade onde reside, quem preencheu ao questionário (pai/mãe/outro), estado civil dos pais, nível de escolaridade dos pai e da mãe, profissões dos pais, com quem vive a criança, n.° e idade dos seus irmãos, escola, ano, respostas aos questionários para caracterizar a capacidade em reconhecer emoções associadas a diferentes situações sociais problemáticas com os pares, caracterizar as estratégias de regulação das emoções, identificar a capacidade de perceção das consequências pessoais e interpessoais das estratégias usadas pelas crianças, o nome dos três colegas da turma que seriam um bom porta-voz, com quem seria melhor para trabalhar em conjunto e ajudar os outros, que seriam mais capazes de acompanhar o novo colega, que seriam melhores para liderar o grupo, que seriam melhores para visitar um colega doente em
 Rua de São Bento, 148-3° • 1200-821 LISBOA

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:46858
 title: Autorização da CNPD n.º 6666/2012
 short_title: null
-summary: Pedro Emanuel Magalhães Cardoso — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Pedro Emanuel Magalhães Cardoso'
+- 'Entidade: [nome]'
 language: por
 version:
   kind: original
@@ -76,8 +76,8 @@ validation:
 
 Processo n.º 8821/ 2012
 AUTORIZAÇÃO N.º 6666/ 2012
-Pedro Emanuel Magalhães Cardoso, proprietário de estabelecimento de restauração ou de bebidas com salas ou espaço destinados a dança com lotação entre 101 a 1000 lugares1
-, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação e lotação de 101 lugares, localiza-se no seguinte endereço Rua Amalia Rodrigues, n.º57 4630-420 Marco de Canaveses
+[nome], proprietário de estabelecimento de restauração ou de bebidas com salas ou espaço destinados a dança com lotação entre 101 a 1000 lugares1
+, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens. O estabelecimento, com a designação e lotação de 101 lugares, localiza-se no seguinte endereço [morada]
 O sistema é composto por 2 câmaras, colocadas nos seguintes locais:
 Locais de pagamento/
 Há visualização das imagens em tempo real.
@@ -93,7 +93,7 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 
 vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O n.º3 do artigo 4.º e artigo 13.º do Decreto-Lei n.º 35/2004, de 21 de Fevereiro, e a al. b) do artigo 1º do Decreto-Lei n.º 101/2008, de 16 de Junho, constituem o fundamento que legitima a instalação deste sistema.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável Pedro Emanuel Magalhães Cardoso
+Responsável [nome]
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens e som captados pelo sistema.
 Forma de exercício do direito de acesso

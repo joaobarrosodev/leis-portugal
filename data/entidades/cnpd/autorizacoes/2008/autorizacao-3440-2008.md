@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:11622
 title: Autorização da CNPD n.º 3440/2008
 short_title: null
-summary: E.B. 2,3 de D. Pedro IV - Queluz — Videovigilância nas escolas - Formulário electrónico
+summary: E.B. 2,3 de [nome] — Videovigilância nas escolas - Formulário electrónico
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: E.B. 2,3 de D. Pedro IV - Queluz'
+- 'Entidade: E.B. 2,3 de [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Proc nº: 8942/ 2008
 AUTORIZAÇÃO Nº 3440/2008
-E.B. 2,3 de D. Pedro IV - Queluz veio notificar um tratamento de dados pessoais, a realizar através de um sistema de videovigilância, com a finalidade de protecção de pessoas e bens.
+E.B. 2,3 de [nome] veio notificar um tratamento de dados pessoais, a realizar através de um sistema de videovigilância, com a finalidade de protecção de pessoas e bens.
 Declarou não ter Comissão de Trabalhadores.
 Notificação
 Pretende-se instalar um sistema de videovigilância, constituído por dez (10) câmaras, que procederão à gravação de imagens, em suporte digital. O sistema será instalado na escola e permite tanto o acesso local, durante o período de funcionamento do estabelecimento escolar, como a monitorização remota, fora desse período. Essa monitorização será feita por autoridade policial ou por empresa de segurança privada, contratada para o efeito.
@@ -119,7 +119,7 @@ Incumbe ainda ao responsável pelo tratamento de dados prestar o direito de info
 Conclusões
 Assim, tendo em atenção as disposições conjugadas do Decreto-Lei n.º 35/2004, de 21 de Fevereiro, dos artigos 7º nº 2, 27º, 28º nº 1 alínea a) e 30º da Lei nº 67/98, de 26 de
 Outubro, autoriza-se o tratamento de dados pessoais, nos seguintes termos:
-Responsável pelo tratamento: E.B. 2,3 de D. Pedro IV - Queluz
+Responsável pelo tratamento: [nome]
 Categorias de dados tratados: Imagens
 Gravação de imagens, nos seguintes locais: portas de acesso externo, perímetro exterior e portas de acesso ao edifício, durante o período de funcionamento da escola; recreios e pátios, espaços com concentração de equipamentos tecnológicos, fora do período de funcionamento da escola.
 Finalidade: Protecção de pessoas e bens

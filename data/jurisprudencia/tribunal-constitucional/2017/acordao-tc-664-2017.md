@@ -91,7 +91,7 @@ I – Relatório
 
 2. O Recorrente apresenta os seguintes fundamentos (cfr. fls. 2):
 
-«Alexandre Miguel Vitorino Jacinto, CC nº09504316 0zw1, primeiro proponente da candidatura - Arrouquelas Sim-Movimento de Cidadãos por Arrouquelas à Assembleia de Freguesia de Arrouquelas, venho solicitar recurso relativamente a uma decisão da mesa da Assembleia de voto que considerou nulo um voto na nossa lista.
+«Alexandre Miguel Vitorino Jacinto, CC nº[número], primeiro proponente da candidatura - Arrouquelas Sim-Movimento de Cidadãos por Arrouquelas à Assembleia de Freguesia de Arrouquelas, venho solicitar recurso relativamente a uma decisão da mesa da Assembleia de voto que considerou nulo um voto na nossa lista.
 
 Após análise do boletim de voto (simulação em anexo), que se encontra na possa da Câmara Municipal de Rio Maior, junto à ata, consideramos que a intenção do eleitor foi inequivocamente votar neste Movimento.
 

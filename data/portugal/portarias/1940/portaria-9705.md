@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9705-1940-202222
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9705-1940-202222
+  content_url: https://files.diariodarepublica.pt/1s/1940/12/29200/14761477.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:21:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7a0bd9a1f8b9f1024fd457e617e8db3c128e9e976e8ff24bdcf5622c61fee7e5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:21:14Z'
+  checked_at: '2026-12-23T14:49:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9705
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/12/29200/14761477.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/12/29200/14761477.pdf)
+
+Em virtude das disposições da portaria n.º 9:262, de 7 de Julho de 1939: manda o Govêrno da República Portuguesa, pelo Ministério das Obras Públicas e Comunicações, aprovar as relações anexas a esta portaria, que dela ficam fazendo parte integrante, e das quais constam os organismos do Estado a quem é atribuída pela primeira vez dotação gratuita de água, dos que tiveram aumento e daqueles a que foi fixada nova dotação por efeito de mudança de sede.
+
+Desta mesma portaria faz parte a relação dos organismos de assistência, caridade e instrução que passam a gozar da concessão da dotação gratuita de água até metade do seu consumo verificado em cada mês.
+
+Ministério das Obras Públicas e Comunicações, 17 de Dezembro de 1940, — O Ministro das Obras Públicas e Comunicações, Duarte Pacheco.
+
+Relação dos organismos do Estado aos quais foi aumentada a dotação gratuita de água
+
+Designação
+
+Presidência do Conselho :
+
+Secretariado da Propaganda Nacional. . ... cc css.
+
+Incluindo :
+
+Serviços de turismo.
+
+Ministério da Educação Nacional :
+
+Escola Comercial Ferreira Borges. . . ....
+
+Ministério da Guerra:
+
+Base aéreanº 2... cc cc... Ceara Batalhão de metralhadoras n.º 1
+
+Regimento de artilharia ligeira n.º 3 (automóvel). . . . .....
+
+Ministério das Obras Públicas e Comunicações :
+
+Comissão das Obras da Base Naval de Lisboa +... .......
+
+Dotações Sede em metros cúbicos . | Rua de S. Pedro de Alcântara . . cc... 1:000 . | Ruada Creche, 29... ... cc cc. 3:500 «| Ota... cl. 40:000 . | Rua Marquês da Fronteira . . ...... .. 40:000 . | Rua de Artilharia n.º 1... cc cs 45:000 . | Rua do Ferregial de Baixo, 33,5.º +. ...., 240
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]

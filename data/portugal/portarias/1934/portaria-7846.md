@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7846-1934-465059
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7846-1934-465059
+  content_url: https://files.diariodarepublica.pt/1s/1934/06/14700/11201121.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:45:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 092172b64986596b1d81abee712b6a384150d793245fe137a68503624f420a9b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:45:02Z'
+  checked_at: '2026-12-23T14:49:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7846
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/14700/11201121.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/06/14700/11201121.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colónias, que, em cumprimento do disposto no artigo 3.º do decreto n.º 23:235, de 18 de Novembro de 1933, se observem as seguintes disposições :
+
+1.º O armazém de valores postais a que se refere o decreto n.º 23:285, de 18 de Novembro de 1933, é integrado na divisão de procuradoria da Agência Geral das Colônias ;
+
+2.º A êste armazém compete a arrecadação de estampilhas e mais fórmulas do valor postal retiradas da circulação, bem como todo o expediente relativo ao fornecimento para a venda afilatelistas e inutilização dos valores julgados desnecessários, tanto por falta de valor filatélico como pelo seu estado de conservação;
+
+3.º a comissão nomeada por portaria ministerial de 27 de Outubro de 1933 compete orientar e fiscalizar directamenie o inventário de todos os valores postais que se destinem ao armazém, em cumprimento do artigo 1.º do decreto n.º 23:235, de 18 de Novembro de 1983, e bem assim a escolha não só dos selos que tenham valor filatélico como daqueles cujo estado de conservação os torne inúteis ;
+
+4.º Êsto inventário e escolha serão executados pelo pessoal especialmente admitido para êste fim, e os valores postais, depois de inventariados e escolhidos, serão entregues definitivamente ao armazém para os fins indicados na disposição 2.º da presente portaria;
+
+5.º A inutilização dos valores postais considerados inúteis pela comissão será feita, depois de prévia autorização superior, por incineração, na presença do agente geral das colónias, do chefe da divisão de procuradoria e de um outro chefe de qualquer das restantes divisões da Agência Geral das Colónias, lavrando-se o respectivo têrmo, no qual se diseriminarão os valores incinerados ;
+
+6.º Concluído o inventário e realizada a escolha referidos na disposição 4.º desta portaria, do pessoal admitido para tal fim conservar-se-á o estritamente indispensável para o desempenho dos serviços designados na disposição 2.º desta portaria, devendo os respectivos salários ser pagos pela verba que no orçamento da Agência Geral das Colónias fôr inscrita para ocorrer às despesas com a instalação o manutenção do armazém de valores postais.
+
+Ministório das Colónias, 25 de Junho de 1934.— O Ministro das Colônias, Armindo Rodrigues Monteiro.

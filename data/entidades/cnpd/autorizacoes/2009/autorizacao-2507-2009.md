@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:17011
 title: Autorização da CNPD n.º 2507/2009
 short_title: null
-summary: MARIA DE FÁTIMA CARVALHO SERRANO — estudo epidemiológico de avaliação da perda recorrente da gravidez
+summary: '[nome] — estudo epidemiológico de avaliação da perda recorrente da gravidez'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DE FÁTIMA CARVALHO SERRANO'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.° 4133/09
 AUTORIZAÇÃO N.2507/2009
-Maria de Fátima Carvalho Serrano, médica ginecologista, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiologico de avaliação da perda recorrente da gravidez.
+[nome], médica ginecologista, notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo epidemiologico de avaliação da perda recorrente da gravidez.
 Participarão no estudo cerca de 200 mulheres que reúnam os critérios de inclusão, frequentadoras da consulta de obstetrícia da Maternidade Dr. Alfredo da Costa.
 No "caderno de recolha de dados" não há identificação nominal da titular, sendo a titular identificado por um código.
 As categorias de dados contidos no formulário são as seguintes: Código da titular, dados demográficos (raça e idade), história obstétrica anterior, antecedentes trombombólicos e resultados da pesquisa das mutações.
@@ -103,7 +103,7 @@ Leiden."
 Juntou referências bibliográficas.
 O fundamento de legitimidade será o consentimento da titular dos dados.
 Assim, tendo em atenção o disposto nas disposições combinadas dos artigos 28°, n.º1, alínea a) e 30° da Lei n.º 67/98, de 26 de Outubro, e as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados pessoais nos seguintes termos:
-Responsável pelo tratamento: Maria de Fátima Carvalho Serrano.
+Responsável pelo tratamento: [nome].
 Finalidade: estudo epidemiológico de avaliação da perda recorrente da gravidez.
 Categoria de Dados pessoais tratados: Código da titular, dados demográficos (raça e idade), história obstétrica anterior, antecedentes tromboembólicos e resultados da pesquisa das mutações.
 Entidades a quem podem ser comunicados: Não há.

@@ -99,7 +99,7 @@ Antero Alves Monteiro Diniz
 
 Armando Manuel Marques Guedes
 
-O Juiz da Comarca de Águeda, considerando que o Tribunal Constitucional, pelo acórdão n.º 187/87, publicado no Diário da Republica, I Série, n.º 137, de 17/06/87, já declarara a inconstitucionalidade, com força obrigatória geral, da norma do artigo 9.º, n.º 2, alínea c), do Decreto-Lei n.º 187/83, de 13/05, não a utilizou na sentença de 23/01/89, por via da qual veio a condenar o réu Ye Huan Lin.
+O Juiz da Comarca de Águeda, considerando que o Tribunal Constitucional, pelo acórdão n.º 187/87, publicado no Diário da Republica, I Série, n.º 137, de 17/06/87, já declarara a inconstitucionalidade, com força obrigatória geral, da norma do artigo 9.º, n.º 2, alínea c), do Decreto-Lei n.º 187/83, de 13/05, não a utilizou na sentença de 23/01/89, por via da qual veio a condenar o réu [nome].
 
 Foi desta sentença que o Ministério Público interpôs então recurso de constitucionalidade ao abrigo no disposto nos artigos 280.º, n.º 1, alínea a), da Constituição da Republica Portuguesa (CRP) e 70.º, n.º 1 alínea a), e 72.º, n.ºs 1, alínea a), e 3, da Lei n.º 28/82, de 15/11.
 

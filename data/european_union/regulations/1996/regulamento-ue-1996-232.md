@@ -1,0 +1,134 @@
+---
+schema_version: '1.0'
+id: eu:celex:31996R0232:por
+title: REGULAMENTO (CE) Nº 232/96 DA COMISSÃO de 7 de Fevereiro de 1996
+short_title: null
+summary: REGULAMENTO (CE) Nº 232/96 DA COMISSÃO de 7 de Fevereiro de 1996 que altera o Regulamento (CE) nº 51/96, relativo
+  ao fornecimento de cereais a título de ajuda alimentar
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1996/232
+official_date: null
+publication_date: '1996-02-08'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 30 de 8.2.1996
+  number: '30'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/a1eaf595-51cd-4133-a80b-25f1196f5b48.0002.01/DOC_1
+entry_into_force_dates:
+- '1996-02-08'
+end_of_validity_date: null
+legal_status: unknown
+notes: []
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31996R0232
+  eli: http://data.europa.eu/eli/reg/1996/232/oj
+  oj: oj:JOL_1996_030_R_0035_01
+  dre: null
+  dre_path: null
+  internal: eu:celex:31996R0232:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31996R0232
+  metadata_url: http://publications.europa.eu/resource/cellar/a1eaf595-51cd-4133-a80b-25f1196f5b48.0002
+  content_url: http://publications.europa.eu/resource/cellar/a1eaf595-51cd-4133-a80b-25f1196f5b48.0002.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T13:49:01Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-06T12:55:04.088+02:00'
+integrity:
+  source_sha256: 684524b31b0afc062825e8fb47c769fb44e756ed17065b7f9c3442d3ed444766
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T13:49:01Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects:
+- adjudicação por contrato
+- ajuda alimentar
+- ajuda da UE
+- arroz
+- país terceiro
+relationships:
+- type: based_on
+  target: celex:31986R3972
+  label: null
+  source: http://publications.europa.eu/resource/cellar/15774793-8af9-4a18-a99b-d18767871a31
+  date: '1986-12-30'
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T13:49:01Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# REGULAMENTO (CE) Nº 232/96 DA COMISSÃO de 7 de Fevereiro de 1996
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/a1eaf595-51cd-4133-a80b-25f1196f5b48.0002.01/DOC_1).
+
+REGULAMENTO (CE) N.º 232/96 DA COMISSÃO de 7 de Fevereiro de 1996 que altera o Regulamento (CE) n.º 51 /96, relativo ao fornecimento de cereais a título de ajuda alimentar
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Europeia,
+
+Tendo em conta o Regulamento (CEE) n.º 3972/86 do Conselho, de 22 de Dezembro de 1986, relativo à política e à gestão da ajuda alimentar ('), com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 1930/90 (2), e, nomeadamente, o n.º 1 , alínea c), do seu artigo 6?,
+
+Considerando que o Regulamento (CE) n.º 51 /96 da Comissão (3) abriu um concurso para a entrega, a título de ajuda alimentar, de 2 707 toneladas de cereais ; que é conveniente alterar determinadas condições no anexo do referido regulamento,
+
+ADOPTOU O PRESENTE REGULAMENTO :
+
+###### Artigo 1.º
+
+No que diz respeito aos lotes B, C e D, o ponto 10 do
+
+anexo do Regulamento (CE) n.º 51 /96 é substituído pelo ponto seguinte :
+
+« 10. Acondicionamento e marcação (8) (9) (") : ver JO n? C 114 de 29 . 4. 1991 , p. 1 [pontos IIA.2 .c) e IIA3] Inscrições nas línguas inglesa (lote C) e francesa (lotes B e D) ».
+
+###### Artigo 2.º
+
+O presente regulamento entra em vigor na data da sua publicação no Jornal Oficial das Comunidades Europeias.
+
+O presente regulamento e obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-membros .
+
+Feito em Bruxelas, em 7 de Fevereiro de 1996.
+
+(>) JO n.º L 370 de 30. 12. 1986, p. 1 .
+
+(2) JO n.º L 174 de 7. 7. 1990, p. 6.
+
+3 JO n.º L 11 de 16. 1 . 1996, p. 1 .
+
+Pela Comissão Franz FISCHLER Membro da Comissão

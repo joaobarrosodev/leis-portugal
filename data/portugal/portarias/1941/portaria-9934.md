@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9934-1941-369014
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9934-1941-369014
+  content_url: https://files.diariodarepublica.pt/1s/1941/11/26800/09991000.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:44:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 32ca38baf276fb27eb36c885da4c2b4776fca4a0d0cab9134987679410151826
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:44:24Z'
+  checked_at: '2026-12-23T14:49:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9934
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/11/26800/09991000.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/11/26800/09991000.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, nos termos do artigo 4.º do decreto-lei n.º 23:440, de 4 de Janeiro ee e e e ee eee eee meme —a ——— mm eme de 1934, que os bilhetes postais ilustrados criados pelas portarias n.º 8:672, de 2 de Abril de 1987, e n.º 9:778, de 9 de Abril de 1941, e pelo decreto n.º 30:024, de 30 de Novembro de 1940, e os bilhetes postais de Boas Festas criados pelas portarias n.º 8:903, de 30 de Dezembro de 1937, e n.º 9:319, de 20 de Setembro de 1939, continuem a vender-se ao público pelos preços de venda nôles indicados, podendo circular nas relações postais do continente, ilhas adjacentes e colónias com a franquia de $25 que nos mesmos bilhetes postais se encontra impressa. .
+
+Ministório das Obras Públicas e Comunicaçõôs, 17 de Novembro de 1941.— O Sub-Secretário de Estado das Obras Públicas e Comunicações, Roberto Espregueira Mendes.
+
+DOSGCOOOCSOLDOCOOOLGOGOOGO000OC000 0900000000) 00000009

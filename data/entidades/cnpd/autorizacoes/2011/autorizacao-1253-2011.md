@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:28007
 title: Autorização da CNPD n.º 1253/2011
 short_title: null
-summary: 'MARIA FILOMENA RIBEIRO DA FONSECA GASPAR — Estudo - Projecto PTDC/PSI-PED/102556/2008 - "Prevenção/intervenção precoces
-  em distúrbios de comportamento: eficácia de programas parentais e escolares"…'
+summary: '[nome] — Estudo - Projecto PTDC/PSI-PED/102556/2008 - "Prevenção/intervenção precoces em distúrbios de comportamento:
+  eficácia de programas parentais e escolares"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA FILOMENA RIBEIRO DA FONSECA GASPAR'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 2 de 2 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Processo n.º 9010/2010
 AUTORIZAÇÃO N.º 1253 12011
-Maria Filomena Ribeiro da Fonseca Gaspar notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a eficácia de programas parentais e escolares na intervenção/prevenção precoces em distúrbios de comportamento.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para avaliar a eficácia de programas parentais e escolares na intervenção/prevenção precoces em distúrbios de comportamento.
 O estudo é composto por um programa de treino parental e de treino de educadores de infância ("Anos Incríveis"), com a duração de 14 semanas para os pais e de 5 meses para os educadores de infância, com vista a analisar o impacto destas intervenções na modificação das trajectórias de vida desviantes de crianças precocemente identificadas com distúrbios de comportamento.
 Serão incluídas no estudo as famílias com crianças em idade pré-escolar com problemas de comportamento (oposição/desafio, hostilidade, falta de atenção, impulsividade e hiperactividade) e os seus educadores de infância.
 O estudo será divulgado em hospitais, Gabinetes de Pediatria e Jardins-de-Infância, sendo preenchido um questionário pelos interessados em participar no estudo para verificação dos critérios de inclusão.
@@ -98,7 +98,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 Assim, nos termos do n° 2 do artigo 7º e da alínea a) do n° 1 do artigo 28° da LPD, com as condições e limites fixados na referida Deliberação, que se dão aqui por reproduzidos e que fundamentam esta decisão, e ainda com a condição aqui fixada, autoriza-se o acesso aos dados pessoais dos doentes, constantes dos processos clínicos, para a elaboração do presente estudo.
-Responsável pelo tratamento: Maria Filomena Ribeiro da Fonseca Gaspar
+Responsável pelo tratamento: [nome]
 Finalidade: estudo observacional para avaliar a eficácia de programas parentais e escolares na intervenção/prevenção precoces em distúrbios de comportamento.
 Categoria de Dados pessoais tratados:
 - Criança: nome, data de nascimento, idade, instituição escolar, meio de residência, morada e telefone, motricidade, linguagem , controlo de esfíncteres, história médica, história escolar, distúrbios de comportamento;

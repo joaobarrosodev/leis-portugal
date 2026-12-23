@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:38906
 title: Autorização da CNPD n.º 12076/2011
 short_title: null
-summary: Maria de Fátima Gomes Sarmento Chaves — estudo observacional para caracterizar a Educação Física nas Escolas de referência
-  de Ensino Bilingue de crianças surdas…
+summary: '[nome] — estudo observacional para caracterizar a Educação Física nas Escolas de referência de Ensino Bilingue de
+  crianças surdas…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria de Fátima Gomes Sarmento Chaves'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 10947/2011
 Autorização N.º 120 76 12011
 I. Do Pedido
-Maria de Fátima Gomes Sarmento Chaves notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caracterizar a Educação
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para caracterizar a Educação
 Física nas Escolas de referência de Ensino Bilingue de crianças surdas.
 O estudo divide-se em duas fases, sendo a primeira constituída por um questionário e a segunda composta por um registo em vídeo dos gestos ou expressões gestuais utilizadas para transmitir os conteúdos de cada modalidade desportiva.
 Serão incluídos no estudo professores de educação física das seguintes escolas: Agrupamento de Escolas Eugénio de Andrade, Escola Secundária Alexandre Herculano, Escola Secundária
@@ -104,7 +104,7 @@ Como decorre dos impressos de recolha de dados cujos modelos estão juntos aos a
 Os dados devem ser exactos e, se necessário, actualizados (artigo 5°, alínea d), da Lei n° 67/98), sendo conservados apenas durante o período necessário para a prossecução das finalidades da recolha e do tratamento posterior (artigo 5°, alínea e), da Lei n° 67/98), sendo que incumbe ao responsável tomar as medidas adequadas para assegurar que sejam apagados ou rectificados os dados inexactos ou incompletos ou não necessários (artigo 5° n.º 1, alíneas c) e d), e n.º 3 da Lei n° 67/98).
 Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do n° 2 do artigo 7°, da alínea a) do nº1 do art. 28.° e do n.º 1 do art. 30.º da Lei n.º 67/98, de 26.10, consignando-se o seguinte:
-Responsável pelo tratamento: Maria de Fátima Gomes Sarmento Chaves
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para caracterizar a Educação Física nas Escolas de referência de Ensino Bilingue de crianças surda.
 Categoria de Dados pessoais tratados: Caracterização sócio demográfica dos professores (género, idade, status de audição e grau de surdez), formação geral, formação específica, anos
 Rua de São Bento, 148-3° • 1200-821 LISBOA

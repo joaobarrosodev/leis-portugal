@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2203-1920-629848
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2203-1920-629848
+  content_url: https://files.diariodarepublica.pt/1s/1920/03/05400/04140414.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:38:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 65bcfd041783e8355a27458797b0bfea070ae1d9d55f8c3cab726027b5fa9adb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:38:36Z'
+  checked_at: '2026-12-23T14:47:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2203
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/03/05400/04140414.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/03/05400/04140414.pdf)
+
+Tendo até hoje sido autorizado às sociedades do segaros que o têm requerido a-conversão dos seus depósitos de dinheiro em bilhetes do Tesouro Português;
+
+Considerando que o decreto com fôrea de Jei de 21 de Outubro de 1907 no seu ártigo 4.º diz que as sociedades de seguros só poderão obter autorização para constituir-se definitivamente achando-so respectivamente depositadas na Caixa Geral de Depósitos as importâncias consiguadas no mesmo artigo e as quais poderão efoctuar-se em dinheiro, em titulos da dívida pública, ou em escritos do Tesouro como determina o & 3.º do mesmo artige;
+
+Considerando que o depósito em dinheiro recebo um juro de 2 por cento e as conversões em bilhetes do Tesouro custam ao Estado 43/; por cento, adiantadamento, 'o que representa um elevado encargo para as finanças públicas, pois em tal circunstância pagará uma impor-. tância mais elovada por um depósito de garantia que interessa exclusivamente ao exercício « crédito das sucie-“dades anónimas de seguros;
+
+Considerando, finalmente, que só a má interpretação “do citado artigo e sen 8 3.º podia permitir as conversões, visto deproender-se, pelo espírito da lei, que a opção na forma do efectuar o depósito é concedida, apenas, no -momento das socicdados quererem constituir-se definitivamente :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, de harmonia com o parecer do C'onselho de Segrros, quo de futuro mais nenhum pedido de conversão seja atendido, na parte que diz rospeito aos -depósitos de constituição das sociedades anónimas o mútuas, para exercício da indústria de seguros nos ternos do decreto com fôrga dê lei de 21 de Outubro de 1907-
+
+Paços do Govêrno da República, 18 de Março de 1920. — O: Ministro do Trabalho, Bartolomeu de Suusa Severino. er matt meme

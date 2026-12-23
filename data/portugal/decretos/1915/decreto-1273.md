@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1273-1915-284500
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1273-1915-284500
+  content_url: https://files.diariodarepublica.pt/1s/1915/01/01000/00970098.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:44:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fff526b2c37aac8cbbf2ec7a2119d64ba01f4af938ce43a09b0e40e8b6056f65
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:44:05Z'
+  checked_at: '2026-12-23T14:47:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1273
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/01/01000/00970098.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/01/01000/00970098.pdf)
+
+Em conformidade com a alínea 4) do artigo 34.º da carta de loi de 9 de Setembro de 1908, mantida em vi-98 O gor pelo artigo 80.º da Constituição Política da República Portuguesa e cumpridas as formalidades da alínea a) do n.º 2.º do artigo 6.º do decreto com fôrça de lei do
+
+11 de Abril de 1911: hei por bem, sob proposta do Ministro da Marinha, decretar que seja aberto no Ministério das Finanças devidamente registado na Direcção Geral da Contabilidade Pública, a favor do Ministério da
+
+Marinha, um crédito especial da importância de 36.344$78, a fim de reforçar o capítulo 5.º, artigo 22.º da tabela da despesa ordinária de marinha, do ano económico de 1914-
+
+-1915, quantia que, nos termos do artigo 18.º da citada carta de lei, deu entrada no Banco de Portugal nos meses de Outubro a Dezembro do corrente ano, pelas guias n.ºs 51, 53, 55, 57, 68, 69, 70, 72 e 73, recibos do mesmo
+
+Banco n.º 2:504, 2:553, 2:830, 2:888, 3:207, 3:208,
+
+3:367, 8:395 e 3:428, provenientes de receitas obtidas pelo Arsenal da Marinha, Fábrica Nacional de Cordoaria o Direcção dos Depósitos de Marinha, respectivamente
+
+IMPRENSA NACIOMAL DE LISBOA nas importâncias de 6.262$49, 26.476$01 e 3.606$28 com a cedência feita a diversos, de artigos diferentes. tornando-se indispensável reforçar o respectivo artigo da tabela, a fim de se poder efectuar o pagamento das importâncias de material que foram oportunamente liquidadas pelas verbas autorizadas para o referido ano.
+
+O Conselho Superior da Administração Financeira do Estado julgou êste crédito nos termos legais de ser decreiado.
+
+s Ministros de todas as Repartições ássim í entendido e façam executar. Dado nos Paços do Gong da República, em 2 e publicado em 14 de Janeiro de 1915. — Manuel de Arriaga — Vitor Flugo de Azevedo Coutinho — Alexandre Braga — José Maria Vilhena Barbosa de Magalhães — Álvaro de Castro — Joaquim Bastlio Cerveira e Sousa de Albuguergue e Castro — Augusto Soares — Eduardo Alberto Lima Basto — Alfredo Rodrigues Gaspar — Frederico António Ferreira de Simas.

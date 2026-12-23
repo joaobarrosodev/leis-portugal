@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36540-1947-638311
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36540-1947-638311
+  content_url: https://files.diariodarepublica.pt/1s/1947/10/23800/10021002.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:54:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4010c05b64949e1646f1d0155f8e979e312b2fb8b603327ec3ccd63b9044aed5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -80,18 +83,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:54:54Z'
+  checked_at: '2026-12-23T14:47:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36540
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/10/23800/10021002.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/10/23800/10021002.pdf)
+
+Tornando-se necessário atribuir uma auxiliar de limpeza a mais de uma escola quando estejam próximas, para que muitas, com menos de três lugares de professor, não deixem de ser servidas, e ainda para generalizar a todas as escolas com cantina o que está estabelecido em relação às das capitais de distrito;
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º As auxiliares de limpeza das escolas do ensino primário são contratadas por livre escolha do Ministro da Educação Nacional e podem ser dispensadas do serviço, por simples despacho, quando as conveniências do ensino ou da disciplina escolar o aconselhem.
+
+Art. 2.º O número de auxiliares de limpeza de cada escola será igual ao quociente inteiro do número de professores por três, considerando-se para este efeito em conjunto as escolas que estejam dentro de um círculo de raio inferior a 300 metros. :
+
+§ 1.º Em todas as escolas com cantina haverá uma auxiliar de limpeza destinada a este serviço.
+
+§ 2.º Em Lisboa e Porto haverá pelo menos uma auxiliar de limpeza em cada escola.
+
+Art. 3.º As auxiliares de limpeza podem ser deslocadas para prestarem serviço em qualquer escola da mesma localidade, desde que haja vaga e os interesses do ensino o exijam.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 13 de Outubro de 1947. — ANTÓNIO Óscar DE FraGOSO CARMONA — Antómo de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Corta — Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — Daniel Maria Vieira Barbosa — Manuel Gomes de Araújo.

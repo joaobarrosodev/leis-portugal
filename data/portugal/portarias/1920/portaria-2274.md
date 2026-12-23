@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2274-1920-631176
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2274-1920-631176
+  content_url: https://files.diariodarepublica.pt/1s/1920/05/09700/06720672.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:39:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 23722a5535b6359d26ca11c036f9c68cf97a523f8682fed8849bcbef73d66dfb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:39:59Z'
+  checked_at: '2026-12-23T14:49:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2274
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/09700/06720672.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/09700/06720672.pdf)
+
+Tornando-se necessário verificar a maneira como é dado cumprimento ao disposto no artigo 4.º do decreto n.º 6:288, de 20 de Dezembro de 1919, no que diz respeito à venda, no país, da moeda, cambiais ou títulos respectivos de ouro adquiridos pof contra-valor das exportações ou reexportações: manda o Govêrno da República Portuguesa, pelo Ministro das Finanças, nos termos do artigo 14.º do decreto n.º 6:263, de 2 de Dezembro de 1919, declarar o seguinte: .
+
+1.º As facturas a que se refere o artigo 6.º do deereto n.º 6:288, on as declarações que, nos termos do S§ único do mesmo artigo, as substituem, indicarão sempre se a exportação ou reexportação é feita a contado, mediante pagamento adiantado, a prazo ou à consignação ; | 2.º O exportador ou reexportador, lógo que tenha efectuado a venda das suas cambiais, nos termos do decreto n.º 6:288, enviará a respectiva declaração ao Conselho Fiscalizador do Comércio Geral e Câmbios, indicando a factura a que diz respeito, o banco, banqueiro ou cambista a que fez a venda e data da respectiva operação ;
+
+3.º À informação que os bancos e casas bancárias devem enviar diáriamente ao Conselho Fiscalizador do Co-mércio Geral e Câmbios, nos termos do n.º 1.º da portaria n.º 2:112, de 13 de Janeiro último, é substituída pelo seguinte: :
+
+Mapa dos cupões, moedas e notas compradas ao balcão, expresso nas divisas em que a compra foi efectuada e com indicação dos nomes dos vendedores e respectivas quantias.
+
+Do mesmo mapa constarão as operações a que se refere o § único do artigo 5.º do decreto n.º 6:288.
+
+Paços do Govêrno da República, 11 de Maio de 1920. — O Ministro das Finanças, Francisco de Pinu Esteves Lopes.

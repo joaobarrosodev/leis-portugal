@@ -147,7 +147,7 @@ Presidência do Conselho de Ministros, 21 de junho de 2018. - O Primeiro-Ministr
 
 ## ANEXO — Notas curriculares
 
-Erica de Oliveira Grilo Santos Cardoso, nascida a 30 de junho de 1976, Setúbal.
+Erica de Oliveira Grilo Santos Cardoso, nascida a [data], Setúbal.
 
 Habilitações académicas:
 
@@ -179,7 +179,7 @@ Membro do Conselho Pedagógico e Coordenadora da Área Temática da Saúde dos C
 
 Representante do INFARMED, I. P., no grupo de trabalho Pharmaceutical Inspection Convention and Pharmaceutical Inspection Co-operation Scheme - PIC's - Expert Circle on Blood & Tissue.
 
-Sandra Maria Soares Barrão Pinto, nascida a 21/05/1966, nacionalidade portuguesa.
+Sandra Maria Soares Barrão Pinto, nascida a [data], nacionalidade portuguesa.
 
 Licenciada em Medicina pela Faculdade de Medicina de Lisboa, em 1990.
 
@@ -225,7 +225,7 @@ Apresentações por convite: 43 (26 como 1.ª autora).
 
 Cursos ministrados: 15.
 
-José Emílio Cordeiro Fernandes, nascido em 10 de junho de 1967.
+José Emílio Cordeiro Fernandes, nascido em [data].
 
 Formação académica e profissional:
 
@@ -249,7 +249,7 @@ Vogal do Conselho de Administração da CTT IMO de 2005 a 2006;
 
 Vogal do Conselho de Administração do Hospital Pulido Valente de 2004 a 2005.
 
-Odete do Nascimento Afonso, nasceu a 3 de janeiro de 1955, em Vinhais/Bragança.
+Odete do Nascimento Afonso, nasceu a [data], em Vinhais/Bragança.
 
 Curso geral de Enfermagem na escola Calouste Gulbenkian, em Braga.
 

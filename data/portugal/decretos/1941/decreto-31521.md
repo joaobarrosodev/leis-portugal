@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/31521-1941-370823
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/31521-1941-370823
+  content_url: https://files.diariodarepublica.pt/1s/1941/09/22200/08480848.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:37:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b59ec9e7aff6c814d6fab401ef3462bb95121f916c49a98d4e86dcd66b616639
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:37:52Z'
+  checked_at: '2026-12-23T14:48:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 31521
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/09/22200/08480848.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1941/09/22200/08480848.pdf)
+
+O estado de guerra obriga a que por vezes e em obediência à necessidade de facilitar o comércio de exportaee e e tee eee eee rm, cão de produtos hortícolas do continente, com o consequente benefício para a economia agrícola e sem prejuízo do regular abastecimento do País, se permita 0 exercício daquela actividade a comerciantes indistintamente inseritos num dos dois Grémios existentes, o que não é permitido pela legislação em vigor.
+
+Estabelece-se por isso no presente decreto que sempre que os interêsses da economia nacional o exijam a Junta Nacional das Frutas pode autorizar a exportação das frutas o produtos hortícolas a comerciantes inscritos apenas num dos Grémivs de exportadores do continente.
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. Emquanto durar o estado de guerra o comércio de exportação de frutas o produtos hortícolas no continente pode ser exercido por comerciantes inscritos num dos dois Grémios existentes (G. C. E. F. e G. E. F. P.H. A.), mediante simples autorização da J. N. F. e sempre que êste organismo verifique haver nisso interêsse para a economia do País.
+
+§ único. Os comerciantes autorizados a exportar frutas e produtos hortícolas ao abrigo do disposto neste decreto ficam obrigados aos encargos e mais disposições regulamentares prescritos para os sócios do Grémio em que não se encontram inscritos, com excepção do pagamento da jóia e das cotas respectivas.
+
+Publique-se e cumpra-se como nêle se contém,
+
+Paços do Govêrno da República, 23 de Setembro de 1941. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA -— António de Oliveira Salazar — Rafael da Silva Neves Duque.

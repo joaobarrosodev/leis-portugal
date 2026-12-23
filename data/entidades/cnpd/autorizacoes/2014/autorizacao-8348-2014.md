@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:68683
 title: Autorização da CNPD n.º 8348/2014
 short_title: null
-summary: Jorge Alberto Marques de Sousa — Prescrição medicamentosa eletrónica.
+summary: '[nome] — Prescrição medicamentosa eletrónica.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Jorge Alberto Marques de Sousa'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º° 8348/2014
 I - O Pedido
-Jorge Alberto Marques de Sousa, com morada na Rua de EntrePontes, 86, S. Pedro de Castelões, 3730-054 Vale de Cambra, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
+[nome], com morada na [morada], notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
 Declarou tratar os seguintes dados pessoais: identificação do utente: n.° de utente, nome, nacionalidade, sexo, data de nascimento, morada em Portugal, morada do utente no estrangeiro, benefícios do utente: código do regime especial de comparticipação de medicamentos e respetiva data de início e de fim, código do motivo de isenção de pagamento de taxa moderadora, descrição do motivo da isenção de taxa moderadora, data de inicio de fim de isenção de pagamento da taxa moderadora, código de outro regime especial de comparticipação de medicamentos, data de inicio e de fim de outro regime especial de comparticipação de medicamentos, entidade responsável do utente, entidade financeira responsável: código da entidade responsável pelo utente, descrição da entidade responsável pelo utente, n.° de beneficiário, atribuído pela entidade responsável, data de validade do cartão de beneficiário.
 Os dados são recolhidos de forma direta, presencialmente.
 Há processamento da informação externo através da entidade subcontratada
@@ -138,7 +138,7 @@ A CNPD determina, ao abrigo do n.º 4 do artigo 15.° da LPD, que a circulação
 Independentemente das medidas de segurança adotadas pela entidade responsável pelo tratamento, é a esta que cabe assegurar o resultado da efetiva segurança da informação e dos dados tratados.
 ||| - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.º da Lei n.º 67/98, de 26 de outubro, a CNPD autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Jorge Alberto Marques de Sousa.
+Responsável: [nome].
 Finalidade: prescrição eletronica.
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

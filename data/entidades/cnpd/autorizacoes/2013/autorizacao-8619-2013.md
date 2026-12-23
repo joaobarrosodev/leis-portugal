@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:59124
 title: Autorização da CNPD n.º 8619/2013
 short_title: null
-summary: Ana Isabel Valente da Cruz e Santos Ferreira — Estudos clinicos observacionais (não intervent)
+summary: '[nome] — Estudos clinicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Isabel Valente da Cruz e Santos Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,7 +79,7 @@ Proc. N.S: 10164/2013 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃON.º 8619 12013 1. Do Pedido
-Ana Isabel Valente da Cruz e Santos Ferreira, no âmbito da sua Tese de
+[nome], no âmbito da sua Tese de
 Doutoramento, notificou à Comissão Nacional de Proteção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional sobre os indicadores renográficos de risco renal na Hidronefrose Neonatal -contribuição do tempo de trânsito parenquimatoso para a decisão terapêutica.
 A amostra do estudo será constituída por crianças referenciadas nos serviços de medicina nuclear das instituições participantes, para realização de Cintigrafia renal dinâmica MAG3 com intervenção diurética, devido a presença de uma hidronefrose congénita e sem presença concomitante de outras anomalias. A responsável pelo tratamento solicita ainda a recolha retrospetiva de dados de doentes com idêntico diagnóstico, procedendo o próprio serviço hospitalar à recolha anonimizada de dados.
 A participação no estudo consiste na compilação de dados de saúde do processo clínico.
@@ -106,7 +106,7 @@ LPD), para finalidades determinadas, explícitas e legítimas (cfr. alínea b) d
 III. Da Conclusão
 Assim, nos termos das disposições conjugadas do n.º 2 do artigo 7.°, n.° 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da LPD, com as condições e limites fixados na referida Deliberação n.° 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, autoriza-se o tratamento de dados supra referido, para a elaboração do presente estudo.
 Termos do tratamento:
-Responsável pelo tratamento: Ana Isabel Valente da Cruz e Santos Ferreira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre os indicadores renográficos de risco renal na
 Hidronefrose Neonatal - contribuição do tempo de trânsito parenquimatoso para a decisão terapêutica.
 Categoria de Dados pessoais tratados: código de participante, dados demográficos (data de nascimento, género), lateralização da hidronefrose, anatomia da junção pielo-ureteral, dados do diagnóstico pré-natal, intervenções, dados da ecografia renal e

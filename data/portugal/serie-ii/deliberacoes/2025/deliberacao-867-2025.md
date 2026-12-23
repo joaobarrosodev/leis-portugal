@@ -101,7 +101,7 @@ Nos termos dos números 9, 10 e 11 do artigo 21.º da [Lei n.º 2/2004](https://
 
 Nota curricular
 
-Kerstin Hoffmeister, nascida em Braga em 19 de setembro de 1969, reside no Porto.
+Kerstin Hoffmeister, nascida em Braga em [data], reside no Porto.
 
 Licenciatura em Psicologia /ramificação Psicologia da Saúde pela Faculdade de Psicologia e Ciências da Educação da Universidade do Porto (1993)
 

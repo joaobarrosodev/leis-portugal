@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5813-1928-615071
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5813-1928-615071
+  content_url: https://files.diariodarepublica.pt/1s/1928/12/30100/26412641.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:29:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 27e51f48fd73b3b47fa16fe059753b186a7072a7ed71d2931d0e6f529458585a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:29:54Z'
+  checked_at: '2026-12-23T14:49:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5813
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/12/30100/26412641.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/12/30100/26412641.pdf)
+
+Tendo sido suscitadas dúvidas acêrca da interpretacão a dar ao n.º 3.º do artigo 680.º do decreto n.º 15:344, de 10 de Abril de. 1928;
+
+Considorando que êsse número apenas consigna que a redacção da correspondência oficial pode, em certos casos, ser feita pelo chefe da secretaria do tribunal, o que de modo algum indica que ela deva ser assinada pelo mesmo funcionário; .
+
+Considerando que a assinatara do juiz é em muitos casos indispensável para que êsses magistrados assumam a responsabilidado de actos importantes a que a' mesma correspondência diga respeito;
+
+Considerando que quanto a movimento dos processos a lei nem mesmo permite que a redacção seja feita pelo chefe da secretaria, o que significa que o legislador quis rodear do cautelas a correspondência relativa a estes assuntos; .
+
+Considerando que tratando-se de casos de ordem administrativa e nio de jurisdição judicial compete ao Ministro da Justiça dar as convenientes instruções para o bom funcionamento dos serviços:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, chamar a atenção dos magistrados judiciais para o consignado no n.º 3.º do artigo 680.º do Estatuto Judiciário, devendo, em conseqiuência do que é ali preccituado, ser a correspondência oficial dirigida às diferentes direcções dos serviços públicos e autoridades por êles assinada.
+
+“Paços do Govêrno da República, 26 de Dezembro de 1928.— O Ministro da Justiça o dos Cultos, Mário de Pigueiredo.

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:68929
 title: Autorização da CNPD n.º 8600/2014
 short_title: null
-summary: 'Pedro Ruas Faro Viana — Estudo "inMS: Insónia em Esclerose Múltipla - prevalência, subtipos, fatores associados
-  e repercussão na qualidade de vida".'
+summary: '[nome] — Estudo "inMS: Insónia em Esclerose Múltipla - prevalência, subtipos, fatores associados e repercussão na
+  qualidade de vida".'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Pedro Ruas Faro Viana'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.° 8600 12014
 I. Pedido
-Pedro Ruas Faro Viana notificou à Comissão Nacional de Proteção de Dados (CNPD)
+[nome] notificou à Comissão Nacional de Proteção de Dados (CNPD)
 um tratamento de dados pessoais com a finalidade de elaborar o estudo "inMS:
 Insónia em Esclerose Múltipla - prevalência, subtipos, fatores associados e repercussão na qualidade de vidai
 Serão recrutados cerca de 385 participantes, doentes com diagnóstico de Esclerose
@@ -121,7 +121,7 @@ A informação tratada é recolhida de forma lícita (art.° 5.°, n.º1, alíne
 O fundamento de legitimidade é o consentimento expresso do titular dos dados.
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.º 1 do artigo 28.° e do n.° 1 do artigo 30.° da LPD, com as condições e limites fixados na referida Deliberação n.º 227/2007, que se dão aqui por reproduzidos e que fundamentam esta decisão, consignando-se o seguinte:
-Responsável pelo tratamento: Pedro Ruas Faro Viana;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo "inMS: Insónia em Esclerose Múltipla - prevalência, subtipos, fatores associados e repercussão na qualidade de vida".
 Categoria de Dados pessoais tratados: código do doente; data do diagnóstico; sexo;
 idade; história clínica; peso; altura; escolaridade; situação profissional; tipo de horário de trabalho (por turnos ou trabalho noturno); hábitos tabágicos; ingestão de cafeína ou consumo de drogas ilicitas; dados relativos à esclerose múltipla; medicação habitual;

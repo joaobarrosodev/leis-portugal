@@ -98,7 +98,7 @@ A nomeada tem o perfil pretendido para prosseguir as atribuições e os objectiv
 
 ## ANEXO — Curriculum vitae
 
-I - Dados pessoais - Maria da Conceição Valente Patrício, nascida em 19 de Outubro de 1946, casada.
+I - Dados pessoais - Maria da Conceição Valente Patrício, nascida em [data], casada.
 
 II - Habilitações literárias - licenciatura em Serviço Social pelo Instituto Superior de Serviço Social de Lisboa.
 

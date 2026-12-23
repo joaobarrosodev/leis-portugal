@@ -132,7 +132,7 @@ Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Minis
 
 Curriculum vitae
 
-João Campos Vargas Moniz, natural de Lisboa, nascido em 30 de Setembro de 1951.
+João Campos Vargas Moniz, natural de Lisboa, nascido em [data].
 
 A) Habilitações literárias - licenciatura em Direito pela Faculdade de Direito da Universidade Clássica de Lisboa, 1976.
 

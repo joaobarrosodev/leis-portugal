@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9225-1923-373004
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9225-1923-373004
+  content_url: https://files.diariodarepublica.pt/1s/1923/11/23600/12911291.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:40:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: afaf4831427b83a7130acb8f0f427d11d057914623023bf895a8e0402dfe9b2f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:40:33Z'
+  checked_at: '2026-12-23T14:47:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9225
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/23600/12911291.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/11/23600/12911291.pdf)
+
+Atendendo a que pela lei?n.º 1:452, de 20 de Julho do corrente ano, foram melhorados os vencimentos de achavam sob o regime da lei n.º 1:355, de 15 do Setembro de 1922;
+
+Considerando que o decreto n.º 8:498, de 22 de Novembro de 1922, reconheceu a impossibilidade de a Junta Autónoma das Obras do Novo Arsenal poder pagar da sua dotação para obras as melhorias resultantes da aplicação da citada lei n.º 1:355, em virtude de não ter receita própria: . e.
+
+Hei por bem, sob proposta do Ministro da Marinha, tendo ouvido o Conselho do Ministros, decretar o seguinte: o
+
+Artigo 1.º A diferença de melhoria resultante da aplicação da lei n.º 1:452 aos funcionários militares e civis em serviço na Junta Autónoma das Obras do Novo Arsenal será satisfeita pela verba inscrita no capítulo 5.º da «Despesa extraordinária» do Ministério da Marinha, do corrente ano econômico, devendo ser escriturada sob a rubrica «Melhoria de vencimentos pela lei n.º 1:452 ao pessoal militar e civil em serviço na Janta Autónoma das Obras do Novo Arsenal».
+
+Art. 2.º Fica revogada a legislação em contrário. Paços do Govêrno da “República, 7 de Novembro de 1923. — ManueL Teixeira Gomes — António Maria da Silva — António de Abranches Ferrão — João Teixeira de Queiroz Vaz Guedes — Abel Fontoura da Costa — Domingos Leite Pereira — Alfredo Rodrigues Gaspar — Jodo José da Conceição Camoesas — Alberto da Cunha Rocha Saraiva — Joaquim António de Melo e Castro Ribeiro, ' LOSDOCOESSSDSHO DOCS IODO

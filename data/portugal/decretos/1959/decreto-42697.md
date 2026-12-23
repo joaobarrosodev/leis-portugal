@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42697-1959-438876
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42697-1959-438876
+  content_url: https://files.diariodarepublica.pt/1s/1959/12/27900/18581858.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:42:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 51c763eee6276e6cfbeb536ddcc06cbf06483873dd5c0fb3d2c760fba4d99bf0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:42:28Z'
+  checked_at: '2026-12-23T14:49:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42697
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/27900/18581858.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/27900/18581858.pdf)
+
+Em execução do artigo 3.º do Decreto-Lei n.º 41 270, de 16 de Setembro de 1957;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte: e.
+
+Artigo 1.º São anuladas as seguintes quantias previstas no orçamento das receitas aprovado para o corrente ano económico:
+
+CAPÍTULO 8.º
+
+Indústrias em regime tributário especial
+
+Artigo 88.º «Imposto ferroviário» +... ... 5 :200.000$00 Artigo 34.º «Imposto de camionagem c taxa de compensação» : : .
+
+Imposto. ....cccccs 21 :000.000$00 Taxa .ccclccc seara 37 :000.000800
+
+68 :200.000800 Art. 2.º É aumentada com a quantia de 63:200.000$ a previsão da verba inscrita no capítulo 2.º, artigo W7., do mesmo orçamento.
+
+Art. 3.º E aberto no Ministério das Finanças, a favor do Ministério das Comunicações, um crédito especial da importância de 63:200.000$, devendo a mesma quantia ser adicionada à verba descrita no capítulo 3.º, divisão «Fundo Especial de Transportes Terrestres», artigo 40.º «Pagamento de serviços e diversos encargos», do orçamento respeitante ao corrente ano económico do segundo dos mencionados Ministérios.
+
+Art. 4.º Para compensação do crédito aludido no artigo precedente é adicionada igual quantia à verba descrita no capítulo 8.º «Consignações de receita», do grupo «Fundos especiais para fomento», artigo 278.º «Fundo Especial de Transportes Terrestres», do orçamento das receitas para o actual ano económico.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 4 de Dezembro de 1959. — Américo Deus Roprigues THomaz — Antónão de Oliveira Salazar — António Manuel Pinto Barbosa — Carlos Gomes da Silva Ribeiro.

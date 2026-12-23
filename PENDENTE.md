@@ -9,6 +9,13 @@ Só o que está em aberto. O que já foi feito saiu daqui a 7/12/2026: fica no h
 - **Nada vai a um advogado, nem os casos, enquanto o produto não responder bem**, mesmo quando o advogado escreve de forma simples.
 - **Ordem a seguir:** fechar a auditoria, depois reconstruir o índice e depois publicá-lo.
 
+## Opus 5.6: por decidir se passa a ser o modelo da aplicação (João)
+
+Revisto a 23/12 contra o guia de migração da Anthropic. O Opus 5.5 **não está obsoleto**: continua ativo pelo menos até 22/9/2027. O código já aceita o 5.6, e as sessões e os pedidos novos da consolidação ficam registados com ele.
+- **A aplicação fica com o Opus 5.5 por omissão,** porque os resultados publicados são dele. O 5.6 e o Sonnet 5.6 podem escolher-se e levam o aviso de «não medido».
+- **Para mudar:** medir antes as respostas escritas com o 5.6, nas mesmas perguntas e às cegas.
+- **Retenção:** o 5.6 exige que a conta aceite guardar os pedidos 30 dias; o 5.5 não.
+
 ## OCR das leis do DRE só com PDF: escrito no `data/` a 7/12 e a 18/12
 
 São os diplomas em vigor de 1910 a 1959 que o DRE só tinha em PDF digitalizado. Método: OCR (Tesseract; o Vision quando falha o título), corte do diploma e correção pelo Claude Opus a ler as páginas (`avaliacao/ocr-dre/CORRIGIR.md`). Cada registo diz isto na nota, na ficha e no aviso do texto.
@@ -197,17 +204,18 @@ O relatório está em `rag/resultados/lexifina-2026-12-01.md` (medido em local, 
   - **Ourém, Pombal e Vila de Rei:** publicam os regulamentos como editais, avisos e extratos, e não com o tipo «Regulamento». Da pesquisa do DR por emitente, com um assunto de regulamento, taxas, postura ou código de conduta, 205 já estavam no acervo e entraram os 177 que faltavam (projetos e consultas públicas incluídos). Vila de Rei só anuncia: o texto dos regulamentos está no site do município.
   - **Os sitemaps do DRE não listam tudo:** 107 desses 177 não estão neles, entre eles o Edital n.º 242/2022 e a Deliberação n.º 129/2011, que são de tipos dados como completos. As percentagens de cobertura são face aos sitemaps, não face a tudo o que o DR publicou. Falta medir quanto falta no resto do país.
   - **Tribunal Constitucional:** dos 13 acórdãos sem texto no site, o 652/2021 (extrato) e o 405/2004 vieram da 2.ª Série do DR. Os outros 11 não têm texto no site nem nas cópias do arquivo.pt que se conseguiram abrir, e o DR não os dá na pesquisa.
-- **2.ª Série de tipos que a atualização diária não pede, por decidir (João):** portarias, resoluções, despachos normativos e declarações de retificação da 2.ª Série, e o catálogo dos Açores, só entram com `collect dre --missing`. A 23/12 recolheram-se os que faltavam desde 27/10. Ficaram de fora 104 que o DR publica com nomes de pessoas (`reports/dre-2serie-com-nomes.jsonl`). Pôr estes tipos na atualização diária publicava esses nomes todos os dias. As deliberações, que já lá estão, também os trazem.
+- **2.ª Série na atualização diária:** as portarias, resoluções, despachos normativos e declarações de retificação passam a entrar todos os dias, com os dados de particulares cortados (`reports/filtro-serie-ii-diaria.md`). O catálogo dos Açores só entra com `collect dre --missing`. Falta aplicar o mesmo corte aos atos destes tipos que já estão no acervo e aos 104 que ficaram de fora a 23/12 por terem nomes (`reports/dre-2serie-com-nomes.jsonl`). As deliberações, que a atualização diária já traz, também têm nomes e não passam por este corte.
 - **Texto mudado por causa de dados pessoais (23/12):** o nome do recorrente no Acórdão n.º 405/2004 passou a iniciais, e saiu o endereço de correio de um trabalhador em avisos de Pombal. Cada registo di-lo em `notes`. Recolher outra vez estes registos repõe o original.
 
-## Atos da UE já fora de vigor: descarregados, por gravar (23/12)
+## Atos da UE já fora de vigor: 64.926 gravados, o resto fora do repositório (23/12)
 
-Descarregaram-se 131.748 atos (`reports/eurlex-fora-de-vigor.md`): 72.053 em português, 44.481 em inglês, 15.213 em francês e um em alemão. Os textos estão fora do repositório.
+Descarregaram-se 131.748 atos (`reports/eurlex-fora-de-vigor.md`): 72.053 em português, 44.481 em inglês, 15.213 em francês e um em alemão. Entraram no `data/` 64.926 em português; os outros textos estão fora do repositório.
 
 - **Regra do João (23/12):** português quando existe; senão, a versão inglesa, traduzida depois. Os que nem inglês têm ficaram em francês, à espera da palavra dele.
-- **Nomes:** 4.325 atos têm marcas de pessoas e ficam retidos. Nos outros 127.423, uma amostra de 300 não mostrou dados de particulares.
-- **Decisão do João (23/12):** os 68.513 em português, com texto e sem marcas, entram já no `data/`.
+- **Nomes:** a primeira procura (4.325 atos retidos) deixou passar nomeações e particulares. Uma segunda, mais larga, só nos textos em português, reteve mais 3.579. Estão retidos 7.904 e gravaram-se 64.926. Falta repeti-la nos 59.695 sem português.
+- **Decisão do João (23/12):** publicar os 64.926. Sabe que podem ter escapado alguns nomes, até cerca de 0,6 % dos atos, e que ficam no histórico.
 - **Falta:** tratar os retidos e acabar a tradução, que corre à parte.
+- **Imagem de partilha:** o `.github/social-preview.py` já tem os números novos (530 mil e 120 mil), mas o PNG só se gera no Mac, por causa das fontes. Falta correr o script lá.
 
 ## 2.ª Série do DR: faltam mais atos do que os sitemaps dizem (23/12)
 

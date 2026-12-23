@@ -56,6 +56,11 @@ def test_repor_cortes_sem_a_linha_certa_nao_adivinha():
     assert repor_cortes("Texto novo.", "Texto sem cortes.") == "Texto novo."
 
 
+def test_repor_cortes_aceita_um_texto_com_mais_cortes():
+    mais = "Foi vítima [nome], residente na [morada]."
+    assert repor_cortes(mais, "Foi vítima [nome], residente na Rua Inventada, 7.") == mais
+
+
 def _record() -> LegalRecord:
     return LegalRecord.from_dict(record_dict(ID, identifiers={"dre": "304721", "internal": ID}))
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:5278
 title: Autorização da CNPD n.º 735/2006
 short_title: null
-summary: DUARTE SAMPAIO DE MEDEIROS — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: DUARTE SAMPAIO DE MEDEIROS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Proc. N° 1263/06
 Autorização n°73 / 2006
 A) O pedido
-Duarte Sampaio de Medeiros vem notificar um tratamento de videovigilância constituído por 6 câmaras fixas, destinadas à captação e gravação de imagem em disco duro, colocadas em vários pontos das instalações do seu estabelecimento comercial.
+[nome] vem notificar um tratamento de videovigilância constituído por 6 câmaras fixas, destinadas à captação e gravação de imagem em disco duro, colocadas em vários pontos das instalações do seu estabelecimento comercial.
 Como finalidade do tratamento aponta-se "protecção e vigilância das instalações", o que deve entender-se como protecção de pessoas e bens, ou seja, é a prossecução de um interesse legítimo. Afirma-se que não haverá interconexões de dados (o que terá de entender-se, de acordo com a própria finalidade do tratamento, sem prejuízo das eventuais comunicações que poderão ocorrer nos termos da legislação de processo penal), nem fluxos transfronteiras de quaisquer dados pessoais.
 B) Apreciação
 Através da deliberação n° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.

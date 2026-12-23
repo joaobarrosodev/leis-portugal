@@ -126,7 +126,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Fica sujeito ao regime cinegético especial o prédio rústico denominado «Herdade Vale do Zebro», sito na freguesia de Alvalade do Sado, município de Santiago do Cacém, com uma área de 346,6750 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a Francisco José Rodrigues, entidade equiparada a pessoa colectiva com o n.º 807104930 e com sede em Alvalade do Sado, Santiago do Cacém, a zona de caça turística do Vale do Zebro (processo n.º 2145 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e com sede em Alvalade do Sado, Santiago do Cacém, a zona de caça turística do Vale do Zebro (processo n.º 2145 da Direcção-Geral das Florestas).
 
 3.º Pela Direcção-Geral do Turismo foi emitido parecer favorável à concessão, condicionado à aprovação do projecto de arquitectura do pavilhão de caça apresentado e à conclusão da obra no prazo de 12 meses a contar da data de publicação da presente portaria.
 

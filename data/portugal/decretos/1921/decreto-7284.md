@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7284-1921-362953
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7284-1921-362953
+  content_url: https://files.diariodarepublica.pt/1s/1921/02/02200/00670068.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:25:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 19115e7b29c487627577456cbdc8ffd2eca14cf931285d75ef871b4c2be2f4fb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:25:47Z'
+  checked_at: '2026-12-23T14:47:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7284
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/02200/00670068.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/02/02200/00670068.pdf)
+
+Usando da autorização conferida ao Govêrno pelo decreio com fórça de lei n.º 5:254, de 15 de Março de
+
+9; -
+
+Sob proposta do Ministro da Justiça e dos Cultos: . Hei por bem decretar o seguinte:
+
+Artigo 1.º O conselho disciplinar dos oficiais de justiça, instituído no decreto de 29 de Novembro de 1901, será composto de um juiz da Relação de Lisboa, que será o presidente, de dois juízes de primeira instôncia com sede ou em serviço permanente no perímetro da comarca de Lisboa e de dois oficiais do justiça dos tribunais desta cidade, dos quais servirá de secretário o menos graduado, on, em caso de igual graduação, o mais moderno.
+
+Art. 2.º Os ditos vogais servirão pelo período de três anos e poderão ser reconduzidos. '
+
+& único. Os vogais nomeados por portaria de 18 de Novembro de 1920 deverão servir durante o triénio de 1921 a 1928.
+
+Art. 3.º Ao conselho pertence, além do mais que consta da legislação em vigor, conhecer das reclamações sôbre antiguidade dos oficiais de justiça.
+
+Art. 4.º Para auxiliar o serviço do secretário poderá “o presidente requisitar, sem remuneração especial, qualquer dos empregados graduados e um servente do Ministério da Justiça e dos Cultos.
+
+Art. 5.º Fica aditado e esclarecido o decreto n.º 7:128, . do 18 de Novembro de 1920, e revogada a legislação em contrário.
+
+Paços do Govêrno da República, 1 de Fevereiro de 1921. — AxTóNxIO José DE ALMEIDA — Artur Alberto Camacho Lopes Cardoso. .

@@ -152,7 +152,7 @@ Presidência do Conselho de Ministros, 12 de julho de 2018. - Pelo Primeiro-Mini
 
 ## ANEXO — Notas curriculares
 
-António Henrique Machado Capelas, nascido em 20 de abril de 1956, natural e residente em Vila Real.
+António Henrique Machado Capelas, nascido em [data], natural e residente em [morada].
 
 Formação académica: mestrado em Economia e Políticas de Saúde, U. Minho; lic. em Gestão de Empresas, U. Minho; bacharelato em Contabilidade e Administração, ISCAP; pós-graduação em Alta Direção de Instituições de Saúde, AESE; Programa de Gestão Empresarial Hospitalar, ISCTE; Curso Avançado em Gestão Hospitalar, Porto Business School.
 
@@ -160,7 +160,7 @@ Formação complementar e profissional mais relevante: Mastering Health Care Fin
 
 Cargos e experiência profissional relevante: docente do Ensino Secundário, 1976-1980; Direção de RH, na CGD Porto, 1980; diretor-geral de Recursos na PT, 1981-1991; diretor-geral da Socifa Investimentos, 1991; diretor comercial dos TLP-Lisboa Norte, 1992. diretor de Empresas e Particulares no BCP Millennium, 1994; presidente do CA do CH de V. Real/Régua, 2002; presidente do CA do H. de Bragança, 2005; presidente do CA do CHNE, 2006; presidente do CA do CH Póvoa/V. Conde, 2012; vogal da Comissão Diretiva da Autoridade de Gestão, dos Fundos Europeus-NORTE 2020, 2015; vogal do conselho fiscal do CHSJ, 2017; professor de Gestão de Empresas na U. Internacional, de 1994 a 1998, na CESPU e na Escola Superior de Enfermagem da UTAD, 2012 a 2014; professor do mestrado em Gestão de Saúde da U. Minho, desde 2011, e do mestrado em Gestão de Serviços de Saúde da UTAD, desde 2015; ministrou ações de formação profissional em Gestão para gestores de PME, AIP; Sistemas Informáticos e Organização de Empresas, INESC; Gestão Financeira e de Empresas, IEFP/ACPE; Instituições Financeiras e o Euro, IAPMEI/BCP. Na área de consultoria, avaliação de empresas e análise de projetos, realizou múltiplos estudos económicos em vários setores de atividade. Elaborou vários trabalhos técnico-científicos: Manual de Instituições de Crédito e Mercados Financeiros e de Economia Política (U. Internacional); Introdução à Gestão e de Gestão de RH (AIP); Estudo Prévio de Viabilidade da ULS do Alto Tâmega; A Liberdade de Escolha em Saúde (ENSP); A Estrutura do Financiamento Hospitalar; A Saúde em Trás-os-Montes e Alto Douro. A Empresarialização dos Hospitais, UTAD. Sistemas de Informação Hospitalar - Mestrado da ESEVR. Os Serviços Pré-Hospitalares no Nordeste (Tese de Mestrado).
 
-Hélder José dos Santos Trigo, nascido a 1 de março de 1952, residente em Fermentões, Guimarães.
+Hélder José dos Santos Trigo, nascido a [data], residente em Fermentões, Guimarães.
 
 Formação académica:
 
@@ -196,7 +196,7 @@ Sónia Maria Costa e Sousa, licenciada em Economia pela Faculdade de Economia da
 
 Iniciou a sua atividade profissional em auditoria, numa empresa nacional. Posteriormente, exerceu funções de controlo de gestão no departamento financeiro de uma empresa multinacional francesa, do setor dos transportes públicos, em Portugal e em Inglaterra. Assumiu o cargo de direção financeira em diferentes PME nacionais.
 
-João Manuel Gonçalves Miranda, nascido a 19 de setembro de 1967, residente em Pencelo, Guimarães.
+João Manuel Gonçalves Miranda, nascido a [data], residente em Pencelo, Guimarães.
 
 Formação académica: Curso de Pós-Graduação em Administração e Gestão da Saúde pela Universidade Lusíada. Mestrado em Engenharia e Gestão de Sistemas de Informação pela Universidade do Minho, Guimarães, e licenciatura em Tecnologias e Sistemas de Informação pela mesma Universidade.
 

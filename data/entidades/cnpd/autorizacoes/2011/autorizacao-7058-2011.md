@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:33767
 title: Autorização da CNPD n.º 7058/2011
 short_title: null
-summary: Maria Ester Freitas Barbosa Pereira Coutinho — Estudo Observacional para analisar os marcadores imunológicos numa
-  populaçãode doentes psicóticos
+summary: '[nome] — Estudo Observacional para analisar os marcadores imunológicos numa populaçãode doentes psicóticos'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Maria Ester Freitas Barbosa Pereira Coutinho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +80,7 @@ DE PROTECÇAO DE DADOS
 Processo n.º 5639/2011
 AUTORIZAÇÃON.º 7058 12011
 I. Do Pedido
-Maria Ester Freitas Barbosa Pereira Coutinho notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para analisar os marcadores imunológicos numa população de doentes psicóticos.
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de elaborar um estudo observacional para analisar os marcadores imunológicos numa população de doentes psicóticos.
 Serão incluídos no estudo os doentes internados ou seguidos na consulta de Psiquiatria do
 Hospital Magalhães Lemos e os doentes internados ou seguidos na consulta de
 Pedopsiquiatria do Hospital Maria Pia com diagnóstico prévio de perturbação psicótica ou com episódio psicótico agudo ou subagudo inaugural.
@@ -108,7 +107,7 @@ II.
 Da Conclusão
 Assim, de acordo com as disposições conjugadas do n.º 2 do artigo 7.°, n.º1 do artigo 27°, al. a)
 do n.º 1 do artigo 28° e art. 30° da Lei de Protecção de Dados, autoriza-se o tratamento, com as condições supra referidas, nos seguintes termos:
-Responsável pelo tratamento: Maria Ester Freitas Barbosa Pereira Coutinho
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional para analisar os marcadores imunológicos numa população de doentes psicóticos.
 Categoria de Dados pessoais tratados: código do doente, dados demográficos (sexo, data de nascimento, habilitações literárias e profissão), antecedentes pessoais e familiares, história da doença psiquiátrica, caracterização de manifestações neurológicas, tratamentos, resposta à terapêutica e amostras de material biológico.
 Rua de São Bento, 148-3° • 1200-821 LISBOA

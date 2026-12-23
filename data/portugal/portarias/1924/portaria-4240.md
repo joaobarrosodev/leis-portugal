@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4240-1924-558032
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4240-1924-558032
+  content_url: https://files.diariodarepublica.pt/1s/1924/10/23200/14561456.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:37:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 493bc05e8b0816fd942214898c4b2ac5813edcbb0bed5a64e9d68bff342461f7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:37:39Z'
+  checked_at: '2026-12-23T14:49:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4240
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/10/23200/14561456.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/10/23200/14561456.pdf)
+
+Atendendo à conveniência de nitidamente precisar as atribuições dos capitães dos portos no que respeita à nomeação do pessoal seu subordinado para serviços que venham a desempenhar a requisição de quaisquer outras entidades oficiais, e atendendo também à consideração de que ninguém melhor do que os mesmos capitães dos portos se acha habilitado a ajuizar do merecimento e competência do pessoal que sorve sob as suas ordens: manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que só aos capitães dos portos seja conferida autorização para indicar qual o pessoal seu subordinado que deve ser mandado prestar serviço a requisição de qualquer entidade oficial, cabendo-lhos igualmento o direito de dar ao mesmo pessoal as instruções gerais que entenderem necessárias para o bom desempenho do serviço e, bem assim,” fixar o local ondo as suas atribuições tenham de ser exereidas.
+
+Paços do Covêrno da República, 16 de Outubro de 1924. — O Ministro da Marinha, Fernando Augusto Pereira da Silva. — ace

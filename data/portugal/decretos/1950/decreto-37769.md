@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37769-1950-658745
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37769-1950-658745
+  content_url: https://files.diariodarepublica.pt/1s/1950/02/04100/01490149.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:03:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bc2a58b46d36db75fcd807e105f62e23d336f9036193a85fb4007fa56cc42bf4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +76,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:03:22Z'
+  checked_at: '2026-12-23T14:47:01Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37769
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/02/04100/01490149.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/02/04100/01490149.pdf)
+
+De harmonia com o artigo 14.º da Lei n.º 2:019, de 28 de Dezembro de 1946, que incumbiu o Governo, pelo Ministério das Finanças, de estudar a forma de uniformizar os impressos comuns a todos os serviços do tistado, foi criada a comissão a que se refere o Decreto-Lei n.º 36:897, de 2 de Junho de 1948.
+
+Em face dos trabalhos realizados pela referida comissão é após várias reuniões com os chefes de repartição da Contabilidade Pública dos diferentes Ministérios, a respectiva Direcção-Geral assentou já nos modelos de impressos que se julgam mais convenientes, com vista a obter-se a desejada uniformidade de processamento, liquidação e autorização das despesas públicas.
+
+Haverá, no entanto, vantagem em fazer entrar gradualmente em execução os referidos modelos.
+
+Ássim:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. O Ministro das Finanças aprovará, por portaria, os impressos de modelo uniforme, de uso obrigatório em todos os serviços do Estado, destinados ao processamento, liquidação e autorização das despesas públicas, e expedirá as instruções necessárias à eficiente utilização desses modelos.
+
+Publique-se e cumpra-se como: nele se contém.
+
+Paços do Governo da República, 28 de Fevereiro de 1950. — ANTÓNIO ÓscaAR DE FraGoso CARMONA — AÁntónio de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa— Américo Deus Rodrigues Thomaz — José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/18086-1930-532405
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/18086-1930-532405
+  content_url: https://files.diariodarepublica.pt/1s/1930/03/05900/04720472.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:22:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 51191aaa703d781fa9e9f5049544e9d93d1d42c42eae72230d7c33d05e1b826f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:22:25Z'
+  checked_at: '2026-12-23T14:48:09Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 18086
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/03/05900/04720472.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/03/05900/04720472.pdf)
+
+Tornando-se necessário regular a maneira de serem providos os lugáres de especialidades médicas do Hospital da Marinha, e a origem da contagem dessas comissões, bem como os postos a que compete o serviço de médico de dia no referido Hospital; - '
+
+Convindo igualmente remodelar a constituição da comissão técnica de saúde naval;
+
+- E finalmente definir a composição do serviço de saúde do Arsenal da Marinha, estabelecendo simultâneamente as regras a que deve obedecer o horário dêste serviço ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta do Ministro da Marinha :
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º Os lugares de especialistas do Hospital da Marinha serão providos por concurso documental e de provas práticas, a que poderão concorrer todos os capitães-tenentes médicos e os primeirbs e segundos tenentes médicos com tirocínio para promoção ao pôsto ime. jato.
+
+Art. 2.º A duração destas comissões é a mencionada no & 1.º do artigo 15.º do decreto n.º 17:807, de 21 de Dezembro de 1929.
+
+§ único. Para os actuais especialistas conta-se o periodo de dez anos desde a data da sua nomeação.
+
+Art. 3.º Ao serviço de médico de dia do Hospital da Marinha concorrem todos os primeiros e segundos tenentes médicos em serviço no Hospital, excepto quando o número dêstes fôr inferior a quatro, porquo então poderão concorrer os capitães-tenentes médicos nomeados pelo director do Hospital, de acôrdo com as conveniências do serviço.
+
+Art. 4.º A comissão técnica de saúde naval será constituída pelo inspector de saúde naval, director do Hospital da Marinha, chefe da Repartição de Saúde da Superintendência dos Serviços da Armada, e dois vogais escolhidos. entre os médicos de graduação superior a segundo tenente, tendo como secretário sem voto um primeiro tenento auxiliar de saúde naval em serviço na Repartição de Saúde.
+
+Art. 5.º O serviço de saúde do Arsenal da Marinha será exercido por um director com a graduação de oficial superior médico e mais três médicos com o pôsto de primeiros ou segundos tenentes e scrá feito sômento durante o horário fabril do Arsenal, salvo quando superiormente fôr determinado que haja serviço de noite ou de dia fora do referido horário.
+
+Art. 6.º Fica revogada a legislação em contrário.
+
+O Ministro da Marinha assim o tenha entendido e faça executar. Paços do Goyôrno da República, 13 de Março de 1930. — Axróxio Óscar DE FRAGosSO CARMONA — Luis António de Magalhães Correia.

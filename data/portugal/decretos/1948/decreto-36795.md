@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36795-1948-152567
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36795-1948-152567
+  content_url: https://files.diariodarepublica.pt/1s/1948/03/06200/01910192.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:46:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 444c4717dbddaf69a70e6cf1dcf1af968c3f6e340a768019626dd2cd6c97b913
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,92 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:46:37Z'
+  checked_at: '2026-12-23T14:48:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36795
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/03/06200/01910192.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/03/06200/01910192.pdf)
+
+Vistos os n.º 6.º e 12.º do artigo 4.º e o § único do artigo 3.º da Reforma Aduaneira, aprovada pelo decreto-lei n.º 31:665, de 22 de Novembro de 1941;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constitaição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º São inseridos no texto da pauta de importação os artigos 181-A, 316-A, 766-A e 766-B, com as seguintes rubricas e taxas:
+
+Zinco :
+
+Artigo 181-A — Fundido ou em sucata, limalha, grenalha e metralha :
+
+Pauta máxima a... Quilograma SOOHT) Pauta minima Quilograma $00(1) Artigo 316-A — Óleos de chaulmoogra e de hidnocárpio :
+
+Pauta máxima ....... Quilograma g15 Pauta mínima. +. ..... Quilograma 804 — Trolley-ónibus:
+
+Artigo 766-A — Carroçados:
+
+Pauta máxima. . .... cc... Um 1.000$00 Pauta minima. .......... Um 500500 Artigo 766-B — Não carroçados :
+
+Pauta mázima. +... cc... Um 360800 Pauta minima. .. cc... Um 180400 Art. 2.º São eliminadas do índice remissivo da pauta de importação as seguintes rubricas e respectivas remissões :
+
+Papcl quadriculado :
+
+Para aparelhos registadores, com ou sem dizeres — artigo 981.
+
+Para outros usos — artigo 981.
+
+Zinco :
+
+Batido, laminado (não perfurado), fundido, em bruto, em metralha ou em fio, simples — artigo 184.
+
+Não especificado, em bruto — artigo 184.
+
+Art. 3.º São introduzidas no índice remissivo da pauta, de importação as seguintes rubricas e respectivas remissões :
+
+Oleo de chaulmoogra — artigo 316-A.
+
+Óleo de hidnocárpio — artigo 316-A,'
+
+Papel quadriculado — artigo 931.
+
+Papel riscado, com ou sem dizeres, para aparelhos registadores — artigo 931.
+
+Trolley-ónibus:
+
+Carrogados — artigo 766-A.
+
+Não carroçados — artigo 766-B.
+
+Trolley-bus:
+
+Carroçados — artigo T66-A.
+
+Não carroçados — artigo 766-B.
+
+Zinco :
+
+Batido, laminado (não perfurado) ou em fio, simples — artigo 184.
+
+Em bruto, fundido ou em sucata, limalha, grenalha é metralha — artigo 181-A.
+
+Não especificado — artigo 184.
+
+Art. 4.º No índico remissivo da pauta de importação é alterada para o artigo 62-A a remissão correspondente a «Folhas de borracha crepe (renda)».
+
+“Art. 5.º As mercadorias importadas ao abrigo dos artigos 181-A, 316-A, 766-A e 766-B ficam sujeitas a despacho por declaração obrigatória.
+
+Art. 6.º A sinopse do índice remissivo da pauta de importação deve ser alterada de harmonia com o estabelecido neste decreto.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 16 de Março de 1948. — ANTÓNIO ÓSCAR DE FRAGORO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite.

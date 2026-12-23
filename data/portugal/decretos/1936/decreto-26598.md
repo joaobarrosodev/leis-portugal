@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/26598-1936-362712
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/26598-1936-362712
+  content_url: https://files.diariodarepublica.pt/1s/1936/05/11400/05300530.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:25:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3a6c9219cc5efbc4caab3f14f84eeade8fb020fd17e7349f070a9fc1303da454
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:25:04Z'
+  checked_at: '2026-12-23T14:48:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 26598
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/05/11400/05300530.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/05/11400/05300530.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Os cônsules e vice-cônsules de 4.º classe dependem directamente, em tudo que respeita às suas funções consulares, dos consulados de carreira a que os seus postos estiverem subordinados por decreto.
+
+Art. 2.º Os cônsules e vice-cônsules de 4.º classe só poderão conceder inscrição definitiva aos cidadãos portugueses que provem a sua identidade e nacionalidade mediante a apresentação de qualquer dos seguintes documentos:
+
+a) Passaporte diplomático ;
+
+b) Passaporte expedido pelas autoridades administrativas competentes da metrópole e das colónias ou por consulados de carreira;
+
+c) Cédula de inscrição passada por.um consulado de carreira ;
+
+d) Caderneta militar ;
+
+e) Bilhete de identidade dos Arquivos de Identificação de Lisboa, Pôrto e Coimbra.
+
+§ único. Mensalmente deverão os postos de 4.º classe remeter aos consulados de carreira de que dependam lista das inscrições definitivas nêles efectuadas e dos documentos em que basearam essas inscrições.
+
+Art. 3.º Quando o interessado não produzir qualquer dos documentos indicados no artigo 2.º os cônsules de 4.2 classe e vice-cônsules só poderão fazer a inscrição provisória, com prévia autorização, para cada caso, do consulado de carreira de que dependerem.
+
+8 1.º As inscrições provisórias serão efectuadas mediante termos de declaração de nacionalidade e caducarão se no prazo de um ano o interessado não tiver produzido documento considerado bastante pelo consulado de carreira de que dependa o pôsto honorário para a sua conversão em definitivas.
+
+8 2.º Nas inscrições concedidas a titulo provisório far-se-á sempre menção dêsse facto, devendo ser aposta a impressão digital do indicador direito do portador, tanto na cédula de inscrição como no livro do registo de matrícula.
+
+§ 3.º De todas as inscrições provisórias efectuadas enviarão os postos lista mensal ao Ministério dos Negócios Estrangeiro, com indicação circunstanciada da identidade declarada pelos inscritos, a fim de ser verificada a exactidão dessas declarações.
+
+Art. 4.º Os cônsules de 4.º classe e vice-cônsules só poderão expedir passaportes válidos por um ano aos portugueses com inscrição definitiva nos seus registos de matrícula consular.
+
+8 único. Aos indivíduos inscritos provisdriamente só pode ser concedido passaporte mediante autorização do consulado de carreira de que dependa o pôsto honorário e com o prazo de validade limitado ao máximo da duração da respectiva inscrição provisória, devendo durante esto período ser convertida em definitiva a inscrição sob pena de caducidade do passaporte. Dêste facto será feita menção expressa no passaporte.
+
+Art. 5.º Os passaportes consulares obedecerão a um modêlo único que será estabelecido pelo Ministério dos Negócios Estrangeiros.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República. 16 de Maio de 1936. — ANTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — Armindo Rodrigues Monteiro,

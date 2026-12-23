@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:30182
 title: Autorização da CNPD n.º 3471/2011
 short_title: null
-summary: Fernando José Soares Pinto Filho — Videovigilância - Hotelaria - Largo da Freira - Oliveira de Frades
+summary: '[nome] — Videovigilância - Hotelaria - Largo da Freira - Oliveira de Frades'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Fernando José Soares Pinto Filho'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.º 4915/08
-AUTORIZAÇÃO N.° 3471 12011 1. A empresa Restaurante "O Feirante" de Fernando José Soares Pinto Filho veio notificar os tratamentos de videovigilância. (Largo da Feira - Oliveira de
+AUTORIZAÇÃO N.° 3471 12011 1. A empresa [nome] veio notificar os tratamentos de videovigilância. (Largo da Feira - Oliveira de
 Frades)
 A entidade declara que não existe comissão de trabalhadores.
 Pretende-se a colocação de 2 câmaras na zona de atendimento de clientes.
@@ -98,8 +98,7 @@ DE PROTECÇÃO DE DADOS 2. Verifica-se que a utilização do sistema agora notif
 Em face da finalidade, afigura-se-nos que o tratamento se apresenta como adequado, pertinente e não excessivo em relação à finalidade (artigo 5.° n.º 1 al. c) da Lei 67/98).
 As imagens não podem servir para controlo do desempenho profissional dos trabalhadores nem as câmaras estar dirigidas sobre estes durante a actividade laboral segundo o artigo 20.° do Código do Trabalho (*).
 Considera-se, por isso, legitimo o tratamento - autorizando-se a recolha de dados (artigo 8.° n.º 2 e 28.° n.º 1 al. a) da Lei 67/98) - devendo ser observadas, ainda, as seguintes condições:
-1. Responsável pelo tratamento - Restaurante "O Feirante" de Fernando José Soares
-Pinto Filho.
+1. Responsável pelo tratamento - [nome].
 2. Finalidade - Protecção de pessoas e bens.
 3. Destinatários dos dados - Os dados não podem ser transmitidos a terceiros e só podem ser utilizados nos termos da lei processual penal. Uma vez detectada a prática de infracção penal, a entidade responsável pelo tratamento deve - com a respectiva participação - enviar ao órgão de polícia criminal ou à autoridade judiciária competente as imagens recolhidas.
 4. Visualização da imagens pelo responsável - Admite-se, excepcionalmente, a visualização das imagens quando - não havendo qualquer infracção penal - os titulares dos dados tenham solicitado o «direito de acesso», nos termos do artigo 11.º da Lei 67/98.

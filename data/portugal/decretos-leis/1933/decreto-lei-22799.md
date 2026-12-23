@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22799-1933-318514
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22799-1933-318514
+  content_url: https://files.diariodarepublica.pt/1s/1933/07/14800/13401341.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:30:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 076e21531c146db003ec1865d1f3d06cd0420da92f469019bd9ec2783bc59201
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -79,18 +82,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:30:18Z'
+  checked_at: '2026-12-23T14:47:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 22799
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/14800/13401341.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1933/07/14800/13401341.pdf)
+
+Considerando que pelas disposições dos decretos de 18 de Janeiro de 1906 e n.º 5:827, de 31 de Maio de 1919, e respectivos regulamentos, os professores e o pessoal da secretaria da Escola Superior Colonial eram considerados, no exercicio dos seus cargos, em comissão de serviço público, situação que foi mantida pelo artigo 111.º do actual Estatuto da Escola Superior Colonial, decreto n.º 12:539, de 25 de Outubro de 1926;
+
+Considerando que nenhuma disposição legal lhes reconhece expressamente o direito à aposentação, embora se lhes tenham feito os descontos para êsse fim, e que é de toda a justiça fazer desaparecer essa anomalia, consignando-se o referido direito, nbs termos gerais da legislação vigente;
+
+“Tendo em vista que os professores e funcionários da referida Escola descontaram para a Caixa Geral de Aposentações ;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Os lugares dos quadros do pessoal docente e da secretaria da Escola Superior Colonial são de nomeação vitalícia.
+
+Art. 2.º É reconhecido o direito de aposentação, nos termos da legislação aplicável, aos professores e outros « funcionários da Escola Superior Colonial.
+
+§ 1.º ÀS aposentações referidas no presente artigo são de conta das colónias, devendo ser distribuídas entre elas na proporção em que dividirem as despesas com à manutenção da Escola Superior Colonial, em cujo orçamento devem ser inscritas.
+
+§ 2.º As pensões de aposentação serão caleuladas em harmonia com a legislação vigente na metrópole.
+
+§ 3.º Os descontos para aposentação constituirão receita das colónias na proporção estabelecida no S§ 1.º
+
+Art. 3.º Em execução do disposto no artigo anterior, aos actuais professores e funcionários da Escola Superior Colonial deverá ser contado, para efeito de aposentação, nos termos das disposições em vigor, o tempo de serviço até agora prestado.
+
+Art. 4.º Fica revogada a disposição do artigo 111.º do decreto n.º 12:539, de 25 de Outubro de 1926.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Para ser publicado nos «Boletins Oficiais» de todas as colónias.
+
+Paços do Govêrno da República, 4 de Julho de 1933.— AxTÓNIO OSCAR DE FRAGOSO CARMONA — Ántónio de Oliveira Salazar — Albino Soares Pinto dos Reis Júnior — Manuel Rodrigues Júnior — Luiz Alberto de Oliveira — Aníbal de Mesquita Guimarãis — Duarte Pacheco — Armindo Rodrigues Monteiro— Gustavo Cordeiro Ramos — Sebastião Garcia Ramires.

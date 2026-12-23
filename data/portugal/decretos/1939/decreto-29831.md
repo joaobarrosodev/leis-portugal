@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29831-1939-200578
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29831-1939-200578
+  content_url: https://files.diariodarepublica.pt/1s/1939/08/19100/08870887.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:45:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 787410ed6d725877f9f980e40304ff0cfe1e6d0378f55daee6c1a529aac3a38c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:45:37Z'
+  checked_at: '2026-12-23T14:48:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29831
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/08/19100/08870887.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/08/19100/08870887.pdf)
+
+A criação da Adega Regional de Colares em 1931 representou uma das tentativas realizadas pelo Covêrno no sentido de resolver o problema vinícola através da instalação e funcionamento de adegas cooperativas.
+
+Verifica-se agora, decorridos alguns anos: depois da sua criação, que, embora a Adega Regional tenha conseguido atingir alguns dos objectivos propostos, não pôde ainda realizá-los todos em virtude de diversas causas, entre as quais importa salientar o facto de se ter agravado ultimamente o seu problema financeiro.
+
+Dêste modo urge colocar a Adega em condições de poder resolver alguns dos problemas mais instantes.
+
+Pelo presente decreto põe o Govôrno à disposição da Adega Regional de Colares os créditos de que vier a necessitar, por intermédio da Junta Nacionl do Vinho, como administradora do fundo corporativo da vinicultura.
+
+Nestes termos:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, nos termos do § 2.º do seu artigo 80.º, o seguinte:
+
+Artigo 1.º É autorizada a Junta Nacional do Vinho, como administradora do fundo corporativo da vinicultura, a conceder créditos à Adega Regional de Colares até à importância de 2:000.000$.
+
+Art. 2.º A Adega Regional de Colares, ouvida a Junta Nacional do Vinho, proporá ao Ministro do Comércio e Indústria a importância dos créditos a levantar.
+
+Art. 8.º A Adega Regional de Colares poderá consignar a pagamento dos encargos resultantes das operações realizadas nos termos do artigo 1.º o produto de quaisquer receitas previstas no artigo 43.º do decretolei n.º 24:500, de 19 de Setembro de 1934.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govérno da República, 16 de Agosto de 1939. — Axrônxio DE OLIVEIRA SALAZAR — Jodo Pinto da Costa Leite.

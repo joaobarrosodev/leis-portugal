@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8650-1923-338401
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8650-1923-338401
+  content_url: https://files.diariodarepublica.pt/1s/1923/02/03400/01570157.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:38:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 07f5e9e0a6d5d474cee6c541e1c1f420e1a6a0b17ad3f84919d8bfab8ed348c2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:38:39Z'
+  checked_at: '2026-12-23T14:47:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8650
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/02/03400/01570157.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/02/03400/01570157.pdf)
+
+“Atendendo a quo o artigo 43.º da lei n.º 1:355, de 15 de Setembro findo, autoriza o (Govêrno a providenciar sôbre os casos omissos ou dificuldades que surjam na aplicação da referida lei;
+
+Considerando que no artigo 36.º, que se refere aos serviços autónomos, não pode ser incluído o Aquário Vasco da Gama, visto não ter receitas suficientes ;
+
+Considerando que pela lei n.º 1:355 todos os servidores do Estado têm direito a que os seus voncimentos sejam completados por uma percentagem do melhoria;
+
+Considerando ainda que o Aquário Vasco da Gama não pode pagar da sua dotação as melhorias acima mencionadas:
+
+Hei por bem, sob proposta do Ministro da Marinha, tendo cvuvido o Conselho do Ministros, decretar o seguinte:
+
+Artigo 1.º A melhoria a que se refere a loi n.º 1:355, de 15 do Setembro findo, a todos os servidores do Estado que prestam serviço no Aquário Vasco da Gama será satisfeita pela verba inserita no capítulo 5.º da despesa extraordinária do Ministério da Marinha do corrente ano económico.
+
+8 único. A despesa de que trata êste artigo será escritnra em rubrica-especial, «Melhoria de voncimentos pela lei n.º 1:355 ao pessoal técnico e assalariado em serviço no Aquário Vasco da Gama».
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido 'e façam executar. Paços do Govêrno da República, 19 de Fercroiro de 1923. —. AnTÓNIO José DE ALMEIDA — António Maria da Silva — Antônio Abranches Ferrão — Fiorino Méximo de Curvalho Guimarães — Fernando Augusto Freiria— Vitor Ilugo de Azeredo Coutinho — Domingos Leite Pereira — João Teixeira de Queiroz Paz Guedes — Alfredo Rodrigues Gaspar — João José da Conceição Cumoesas — Alberto da Cunha Rocha Saraiva — Abel Fontoura da Costa
+
+MINISTÉRIO DO COMÉRCIO E COMUNICAÇÕES

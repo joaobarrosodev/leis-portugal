@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8248-1922-174331
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8248-1922-174331
+  content_url: https://files.diariodarepublica.pt/1s/1922/07/13800/06960696.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:22:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dd9c58856f621e74b79c9b3e7791c243cf310c9428357dd1a53aa4fc44f25f69
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:22:07Z'
+  checked_at: '2026-12-23T14:47:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8248
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/13800/06960696.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/07/13800/06960696.pdf)
+
+Atendendo ao que me foi representado pela firma AImeida Navarro, Limitada: hei por bem, sob proposta do Ministro das Finanças, quvido o Conselho do Servico Técnico Aduaneiro, o usando da facnldado que me concede o n.º 5.º do artigo 1.º e E único do artigo 2.º do decreto n.º 4:560, do 8 de Julho de 1918, decretar o seguinte: ,
+
+Artigo 1.º É permitida a qualquer firma construtura de carroçarias, quo o requeira, a importação temporária de chassis para automóveis do qualquer procedência e consignados a qualquer das mencionadas firmas, devendo. realizar-se a reexportação dos chassig com a respectiva carroçaria no prazo dc um ano, a contar da data da im-. “portação.
+
+§ único. Para os efeitos do disposto neste artigo, tomar-se hão, no aeto «da importação dos chetsais, as confrontações necossárias para se reconhecer a sua identidade no acto da saída, depois de adaptada a carroçaria.
+
+O Ministro das Finanças assim o tenha entendido e faça executar. — Paços do Govêrno da República, 10 de Julho de 1922. — Axtóxto José DE ALMEIDA — Albanc-Augusto de Portugal Durão.
+
+TELTGOGOSDOD LISTS DSG DOIDA DID DO Cyrano

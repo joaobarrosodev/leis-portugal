@@ -547,7 +547,7 @@ A sociedade G. Limited, NIPC [...], encontra-se inscrita no cadastro como uma em
 
 Conforme a informação de que dispomos (anexo 1-2 fls), facultada pela Administração Fiscal de Gibraltar, o sujeito passivo tem sede naquele território (zona franca pertencente ao Reino Unido Grã-Bretanha e Irlanda Norte), o qual consta da lista dos países, territórios e regiões com regimes de tributação privilegiada, claramente mais favorável definida pela [Portaria n.º 292/2011](https://diariodarepublica.pt/dr/detalhe/portaria/292-2011-146525), de 08/11 (anexo 2- 3 fls).
 
-A GPI, em 29/12/2014, e nos termos do art.º 126º do Código do IRC (CIRC) e do art.º 19º, n.º 4 da lei geral tributária (LGT) nomeou, como seu representante da cessação o Sr. F., NIF [...], com morada fiscal na Rua [...], o qual se encontra munido de procuração com poderes para representar a sociedade (anexo 3 - 4 fls).
+A GPI, em 29/12/2014, e nos termos do art.º 126º do Código do IRC (CIRC) e do art.º 19º, n.º 4 da lei geral tributária (LGT) nomeou, como seu representante da cessação o Sr. F., NIF [...], com morada fiscal na [morada] se encontra munido de procuração com poderes para representar a sociedade (anexo 3 - 4 fls).
 
 Da análise aos elementos constantes no cadastro da GPI verifica-se que a declaração de início de actividade havia sido realizada em 13/02/2014, através da internet - anexo 4 (4 fls), com produção de efeitos em IRC e IVA a 01/01/2014, onde a GPI identifica como seu representante em IRC e IVA o Sr. F. já identificado no parágrafo anterior, mas desde 01/01/2009.
 

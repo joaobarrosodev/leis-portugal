@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/878-1914-491897
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/878-1914-491897
+  content_url: https://files.diariodarepublica.pt/1s/1914/09/17200/08770877.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:36:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 98d5d0fbbe1389b8f8a0638036964a51db12a0f731e98283205df3452cd5c562
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:36:04Z'
+  checked_at: '2026-12-23T14:47:14Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 878
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/17200/08770877.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/09/17200/08770877.pdf)
+
+Atendendo a que persistem ainda os motivos de or-' dem internacional que aconselharam aos partidos republicanos a patriótica suspensão das questões políticas e internas: hei por bem, de acôrdo com o Conselho de Ministros, declarar, sem prejuízo da resolução em que o Governo está, de, logo que cessem êsses motivos, mandar proceder a eleições gerais para a nova legislatura, que fica sem efeito o decreto n.º 706, de 31 de Julho último, que convocou os colégios eleitorais para o dia 1: de Novembro próximo.
+
+O Presidente do Ministério-e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar, Dado nos Paços do Govêrno da República, em 19 de Setembro de 1914, e publicado em 22 do mesmo mês e ano. == Manuel de Arriaga == Bernardino Machado == Eduardo Augusto de Sousa Monteiro== António dos Santos Lucas == António Júlio da Costa Pereira de Eça = Augusto Eduardo Neuparth= A. Freire de Andrade==Jodo Maria de Almeida Lima== Alfredo Augusto Lisboa de Lima== José de Matos Sobral Cid.

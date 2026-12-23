@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5834-1919-363514
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5834-1919-363514
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/10500/14191419.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:27:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5264d155e22ab7d18e34a5488c1214139e0fdd73338d08b5fe3d09d121830e7d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -89,18 +92,44 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:27:03Z'
+  checked_at: '2026-12-23T14:47:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5834
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10500/14191419.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10500/14191419.pdf)
+
+Considerando que cada vez mais so acentua a necessidade de promover uma larga obra de fomento no nosso vasto domínio ultramarino, de cuja prosperidade essencialmente depende o futuro da Nação;
+
+Considerando que no desenvolvimento colonial ocupam lugar de destaque os serviços de obras públicas.e caminhos de ferro, quando organizados por forma a bem corresponderem às árduas exigências da natureza dos trabalhos que lhes são cometidos e que maior incremento devem tomar por efeito das recentes leis da autonomia e descentralização administrativa das colónias ;
+
+Considerando que, para obter dêstes serviços a acção proficua e sequente que os domínios do ultramar reclamam, é condição essencial o recrutamento seleccionado do pessoal dos respectivos quadros e dos chefes das explorações ferroviárias e a sua demorada manutenção ao serviço das colónias ;
+
+Considerando que os inspectores e directores das obras públicas das colónias desde há muito fazem salientar nos seus relatórios a enorme falta do pessoal técnico com a indispensável competência, produzindo-se, como inevitável consequência, graves prejuízos para o serviço ;
+
+Considerando que o facto de terem ficado desertos sucessivos convites dirigidos aos engenheiros e condutores do muadro das obras públicas do Ministério do Comércio, para irem prestar serviço no ultramar, se explica por não oferecerem os quadros coloniais vantagens compensadoras, o que manifesta a necessidade de, pelo menos melhorar as condições de aposentação e facilitar o uso de licenças graciosas on da Junta de Saúde a uma classe de funcionários que pela natureza dos seus trabalhos é das mais expostas 10 rigor dos climas coloniais;
+
+Usando da faculdade conferida ao Grovêrno pelo artigo 87.º da Constituição Política da Repúblita Portuguesa :
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º Para os engenheiros condutores, arquitectos e chefex de exploração dos quadros das obras públicas e caminhos de ferro das colónias e só para efeitos de aposentação é abono de vencimentos quando em g0zo de licença gratuita ou da Junta de Saúde, é estabelecido o regime de diuturnidade, por aumentos sucessivamente acumulados sôbre os vencimentos de categoria actualmente em vigor, na seguinte proporção: de 20, 25 e 30 por cento respectivamente correspondentes a 10, 15 e 20 anos de serviço e de 4/9 sôbre a totalidade por cada ano a mais dos 20 anos, até o limite máximo de 28 anos de serviço.
+
+§ 1.º Para o efeito desta disposição apenas é considerado o tempo decorrido desde a data em «ué os funcionários tenham sido investidos na posse de qualquer dos cargos supra especificados, ou dos cargos de chefes de secção de via e obras ou de movimento dos caminhos de ferro do ultramar, incluindo-se tambêm o das licenças graciosas que hajam gozado. 4
+
+§ 2.º Aos indivíduos que por nomeações interinas ou provisórias, ou ainda por contrato com o Estado, tenham exercido os cargos de engenheiros condutores ou arquitecto, ser-lhes há contado para todos os efeitos e para os especiais dêste decreto o tempo por que na vigência dessas nomeações ou contratos tenham servido nas colónias quando sejam definitivamente nomeados para 0s serviços de obras públicas, portos ou caminhos de ferro do ultramar, assim como aos engenheiros e condutores dos quadros coloniais que tenham ingressado ou venham a ingressar no quadro técnico privativo da Direcção Geral do Fomento das Colônias, bem como aos que dêste quadro forem servir na ultramar, serão aplicáveis os direitos estatnídos neste decreto pelo tempo de serviço que ne seja contado pelas colónias nos termos do disposto
+
+Art. 2.º Fica revogada 4 legislação em contrário.
+
+O Ministro das Colóniss assim o tenha entendido e faça executar. Paços do Govêrno da República, 81 de Meio de 1919. — João po Canto E CasTRO SILVA ANTU-NES — João Lopes Soares.

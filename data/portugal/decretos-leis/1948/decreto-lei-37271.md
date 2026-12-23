@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37271-1948-354909
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/37271-1948-354909
+  content_url: https://files.diariodarepublica.pt/1s/1948/12/30300/18011801.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:07:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f6ba5a5564aebe01bd65668024d3f08c24d0a8200fca69b841b26725de6f97ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +88,48 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:07:05Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 37271
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/12/30300/18011801.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/12/30300/18011801.pdf)
+
+À. Junta de Colonização Interna pode efectuar, quando superiormente autorizada, a aquisição de terrenos para serem aproveitados para colonização, como aconteceu recentemente com a Herdade de Pegões.
+
+Entre a posse dos terrenos e a execução do respectivo projecto de colonização decorre sempre um período de tempo em que se torna necessário administrar as propriedades, o que se não previu na legislação publicada.
+
+Nestes termos:
+
+Usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Enquanto não forem instalados casais agricolas nos terrenos entregues ou adquiridos para colonização, caberá à Junta de Colonização Interna a administração dos referidos bens.
+
+Art. 2.º Fica a Junta de Colonização Interna autorizada a requisitar à 11.º Repartição da Direcção-Geral da Contabilidade Pública as importâncias destinadas à realização das despesas indispensáveis à administração das propriedades na sua posse, para colonização.
+
+§ único. À Junta de Colonização Interna remeterá à 11.º Repartição da Direcção-Geral da Contabilidade Pública, devidamente relacionados, até ao fim do mês imediato àquele a que respeitar a competente folha, os documentos justificativos das despesas pagas de conta de cada requisição.
+
+Art. 3.º Os documentos relativos a despesas realizadas em cada mês serão submetidos ao visto dos Ministros das Finanças e da Economia, constituindo depois, independentemente de qualquer outra formalidade, documentos legais da aplicação das respectivas quantias.
+
+Art. 4.º As receitas provenientes das propriedades na posse da Junta de Colonização Interna serão entregues nos cofres do Estado, nos termos do disposto no artigo 5.º do Decreto com força de lei n.º 18:526, de 28 de Junho de 1930, e serão escrituradas em rubrica própria.
+
+Art. 5.º É aberto no Ministério das Finanças, a favor do Ministério da Economia, um crédito especial da quantia de 20.000$, expressamente destinada a ocorrer às despesas referidas no artigo 2.º deste diploma, devendo a mesma importância ser adicionada à dotação do n.º 1) «De imóveis» do artigo 175.º «Despesas de conservação e aproveitamento do material», do capítulo 7.º, do actual orçamento do segundo dos referidos Ministérios.
+
+Art. 6.º Para compensação do crédito especial aberto pelo artigo anterior é inscrita no capítulo 5.º do orçamento vigente das receitas do Estado a importância de 20.000$, que figurará sob um novo artigo, 134.º-C «Despesas com a administração dos bens na posse da Junta de Colonização Interna».
+
+Publique-se e cumpra-se como nele se contém.
+
+: Paços do Governo da República, 31 de Dezembro de 1948. — ANTÓNIO ÓSCAR DE FRrAGOSO CARMONA — António de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite— Fernando dos Santos Costa— Américo Deus Rodrigues Thomaz— José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.
+
+Para ser presente à Assembleia Nacional.

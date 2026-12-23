@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6964
 title: Autorização da CNPD n.º 935/2005
 short_title: null
-summary: JOSÉ MARIA CORREIA FERRONHA - MÉDICO ESPEC. PSIQUIATRIA DE INF. E ADOLESCÊNCIA — Videovigilância
+summary: '[nome] - MÉDICO ESPEC. PSIQUIATRIA DE INF. E ADOLESCÊNCIA — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: JOSÉ MARIA CORREIA FERRONHA - MÉDICO ESPEC. PSIQUIATRIA DE INF. E ADOLESCÊNCIA'
+- 'Entidade: [nome] - MÉDICO ESPEC. PSIQUIATRIA DE INF. E ADOLESCÊNCIA'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. 1.603/05
-AUTORIZAÇÃO N.º93/ /2005 1. José Maria Correia Ferronha, médico especialista em
+AUTORIZAÇÃO N.º93/ /2005 1. [nome], médico especialista em
 Psiquiatria de Infância, veio solicitar à Comissão Nacional de Protecção de
 Dados autorização para efeitos de realização de diversos inquéritos, inseridos numa investigação integrada na sua tese de doutoramento que incidirá sobre a abordagem terapêutica de adolescentes asmáticos.
 2. Esclareceu para o efeito que:

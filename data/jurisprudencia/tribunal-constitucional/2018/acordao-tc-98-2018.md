@@ -103,7 +103,7 @@ I – A Causa
 
 3.º – Decidiu, porém, o TRP que este arguido não cumpriu o ónus imposto pelo artigo 412.º, n.ºs 2 e 3, do CPP, não especificando, em concreto, as provas que permitem concluir que o Tribunal de 1.ª instancia decidiu mal, impedindo o Tribunal de recurso de controlar/sindicar a existência de (eventuais) erros de julgamento.
 
-4.º – Salvo melhor opinião (que existe, pelos vistos) o arguido cumpriu com tal ónus ao remeter para a citada nota de rodapé 292 (página 278 do acórdão de 1.ª instância) que contém, não o resumo, mas a totalidade do depoimento da coarguida Sónia Pinto que, manifestamente, isenta o seu “marido” da autoria desse crime.
+4.º – Salvo melhor opinião (que existe, pelos vistos) o arguido cumpriu com tal ónus ao remeter para a citada nota de rodapé 292 (página 278 do acórdão de 1.ª instância) que contém, não o resumo, mas a totalidade do depoimento da coarguida [nome] que, manifestamente, isenta o seu “marido” da autoria desse crime.
 
 5.º – É um facto que não referenciou a sua localização no registo de prova, mas apenas porque a tal nota de rodapé continha – e contém – a totalidade do depoimento da citada arguida.
 
@@ -111,7 +111,7 @@ I – A Causa
 
 7.º – Aqui reside uma das ambiguidades que o ora requerente pretende ver esclarecidas.
 
-8.º – O facto de a arguida Sónia Pinto referir ipsis verbis que “entretanto o marido regressou e nada lhe disse (quanto à transação) porquanto nem se lembrou devido à aflição decorrente do estado de saúde da mãe dele”…
+8.º – O facto de a arguida [nome] referir ipsis verbis que “entretanto o marido regressou e nada lhe disse (quanto à transação) porquanto nem se lembrou devido à aflição decorrente do estado de saúde da mãe dele”…
 
 9.º – não suporta a interpretação do recorrente? De que nada sabia quanto à detenção da arma? De que devia ter sido absolvido da prática desse crime? De que o Tribunal de 1.ª instância decidiu mal?
 

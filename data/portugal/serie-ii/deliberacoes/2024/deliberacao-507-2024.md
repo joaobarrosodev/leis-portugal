@@ -111,7 +111,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 20
 
 Nota curricular
 
-Nome: Célia Maria Pombo Fernandes da Silva Peres, nascida a 12 de março de 1964, na Freguesia de Nossa Senhora da Conceição - Covilhã.
+Nome: Célia Maria Pombo Fernandes da Silva Peres, nascida a [data], na Freguesia de Nossa Senhora da Conceição - Covilhã.
 
 Habilitações Literárias:
 

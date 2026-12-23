@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11223-1925-202631
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11223-1925-202631
+  content_url: https://files.diariodarepublica.pt/1s/1925/11/24000/14161416.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:49:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 29be6fafd88c7426e2ee92d0dc6cf76cc91d59c57bd505e5c0b5510c9b497571
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -87,18 +90,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:49:19Z'
+  checked_at: '2026-12-23T14:47:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11223
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/24000/14161416.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/24000/14161416.pdf)
+
+Tendo-se verificado a existência de determinados abusos que se torna necessário reprimir, evitando que se realizem espectáculos públicos promovidos em beneficio da assistência privada, quando, na verdade, as contas respectivas não têm fiscalização alguma que garanta uma boa aplicação do produto ao fim especial que foi invocádo na propaganda e realização dôsses espectáculos, o que muito afectã às receitas das instituições de assistência ;
+
+Sendo necessário assegurar e garantir por meio de disposições legais não só a fiscalização das contas e a devida licença dos espectáculos públicos promovidos a favor das associações de assistência com existência legal, mas evitar também que, sob a designação de bencficência, haja indivíduos quo pretendam recorrer à cooperação de todos por uma forma ostensiva, dando ao produto uma aplicação que não se harmoniza com as modalidades de assistência social reconhecidas pelo decreto n.º 10:242:
+
+Hei por bem, sob proposta do Presidente do Ministério e Ministro do Interior, Ministro da Justiça e Ministro do Trabalho, decretar o seguinte: :
+
+Artigo 1.º À nenhuma colectividade, de qualquer natureza que seja, individuo ou grupo de individuos é permitido anunciar e levar a efeito festas ou espcctáculos públicos a título de beneficência, ou ainda, por qualquer forma, recorrer à generosidade pública, sem prévia autorização da autoridade administrativa da respectiva localidade, a qutm será dado pleno conhecimento do fim ou destino do respectivo produto.
+
+Art. 2.º As entidades a quem tiver sido dada a autorização nos termos do artigo-1.º, e que dela tenham feito uso, são obrigadas, no prazo de oito dias, a prostar contas perante a autoridade administrativa competente e a dar-lhes publicidade num jornal da localidade, e, não havendo, em qualquer da rogião circunvizinha, devendo em todos os casos ser afixadas em lugar púbilico.
+
+§ único. Os contraventores das disposições a que êste decreto se refere: respondem em juízo pelo delito de desobediência classificada e sem prejuízo de quaisquer outras responsabilidades em que tiverem incorrido.
+
+Art. 3.º Ficam revogadas as disposições em contrário.
+
+O Presidente do Ministério e Ministro do Interior, o Ministro da Justiça e o Ministro do Trabalho o façam comprir. Paços do Govêrno da República, 6 de Nuvembro de 1925. — ManveL TEmeIRA Gomes — Domingos Leite Pereira -— Augusto Casimiro Alves. Monteiro — Francisco Alberto da Costa Cabral.

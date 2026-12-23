@@ -29,7 +29,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (5 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36935-1948-387087
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/36935-1948-387087
+  content_url: https://files.diariodarepublica.pt/1s/1948/06/14500/05580562.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:24:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ec7fe2b8354ad0b4cc41c76850cd9440abecc6e2fb8e34a45fc0ba04c2395a1b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -120,18 +123,68 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:24:38Z'
+  checked_at: '2026-12-23T14:47:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 36935
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/06/14500/05580562.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/06/14500/05580562.pdf)
+
+Considera-se indispensável adaptar a orgânica da Insperção Geral das Indústrias e Comércio Agrícolas às funções que lhé devem ser cometidas como órgão fiscalizador e normalizador dos produtos de consumo; por tal razão se cria a Inspecção Geral dos Produtos Agricolas e Industriais, e, porque se tem sentido no País a falta de um organismo oficial que se ocupe dos problemas da normalização das dimensões e qualidades destes produtos, esta nova Inspecção Geral compreende uma repartição de normalização.
+
+Desdobra-se em duas a actual Repartição dos Serviços de Fiscalização, em virtude da necessidade de dedicar o maior cuidado à acção fiscalizadora dos produtos da indústria de transformação, quanto a produtos não alimentares.
+
+Transfere-se para a Inspecção Geral a 3.º Repartição da Direcção Geral da Indústria — Serviço de Pesos e Medidas —, em virtude da afinidade das. suas funções com aquelas que se cometem à nova Inspecção Geral; e, igualmente, a Comissão Técnica dos Métodos Químico-«Analíticos, até hoje subordinada à Direcção Geral dos Serviços Agrícolas, visto a sua função, evidentemente afim das da nova Inspecção Geral, ultrapassar o âmbito das questões exclusivamente ligadas à agricultura.
+
+Aproveita-se a ocasião para estabelecer a orgânica comum que se pretende para todas as direcções gerais do Ministério da Economia, não só na parte que diz respeito à organização dos serviços, como também no que se refere aos direitos do pessoal.
+
+Nestes termos, e usando da faculdade conferida pela 1.º parte do n.º 2.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo, para valer como lei, o seguinte:
+
+CAPÍTULO [
+
+Organização e funcionamento
+
+Artigo 1.º É criada no Ministério da Economia a Inspecção Geral dos Produtos Agrícolas e Industriais, cuja organização e funcionamento se regerão pelas disposições do presente diploma.
+
+Art. 2.º Situam-se na competência da Inspecção Geral dos Produtos Agrícolas e Industriais todos os assuntos relacionados com a normalização e fiscalização da qualidade dos produtos industriais e agrícolas e especialmente:
+
+1.º Fixar dimensões normalizadas e elaborar normas de qualidade dos produtos industriais e agrícolas;
+
+2.º Fiscalizar o cumprimento das leis em vigor no comércio e na produção industrial.
+
+Art. 3.º Ao inspector geral dos produtos agrícolas e industriais compete:
+
+1.º Dirigir superiormente os serviços;
+
+. 2.º Assinar contratos e autorizar despesas, nos termos legais;
+
+3.º Submeter a despacho os assuntos das atribuições da Inspecção Geral dependentes de decisão ministerial;
+
+4.º Representar a Inspecção Geral, especialmente nos organismos em que esta tenha intervenção.
+
+§ único. O inspector geral será substituído nas suas faltas e impedimentos pelo chefe de repartição técnica mais antigo e poderá delegar a representação a que se refere o n.º 4.º do presente artigo num engenheiro inspector superior ou num chefe de repartição.
+
+Art. 4.º Compete aos engenheiros inspectores superiores:
+
+1.º Inspeccionar periddicamente os serviços externos e informar o inspector geral acerca do seu funciona mento;
+
+2.º Efectuar sindicâncias e instruir os processos disciplinares relativos ao pessoal da inspecção Geral;
+
+3.º Representar o inspector geral, nos termos do § único do artigo anterior. :
+
+4.º Desempenhar os demais serviços que lhes forem cometidos pelo inspector geral.
+
+Art. 5.º Os serviços da Inspecção Geral dos Produtos Agrícolas e Industriais desdobram-se em Serviços Centrais e Serviços Externos.
+
+Art. 6.º Os Serviços Centrais compreendem cinco repartições e um laboratório:

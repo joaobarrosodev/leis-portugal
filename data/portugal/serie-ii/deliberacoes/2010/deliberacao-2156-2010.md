@@ -121,7 +121,7 @@ I - Dados pessoais
 
 Nome: Luís Alberto Guerreiro Mendes
 
-Data de nascimento: 21 de Dezembro de 1949
+Data de nascimento: [data]
 
 II - Formação Académica
 

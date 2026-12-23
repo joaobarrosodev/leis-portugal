@@ -207,7 +207,7 @@ Mediante acórdão proferido nos presentes autos foi negado provimento ao recurs
 
 Tal impugnação alicerçava primacialmente no depoimento da única testemunha isenta e imparcial em todo o processo, uma vez que o arguido, assistente e sua esposa, pese embora a credibilidade apontada, nunca o seriam a 100%.
 
-Assim, desde já se requereria que fosse esclarecida a razão pela qual, relativamente ao depoimento da testemunha Rui Jorge apenas ter sido extraído o que se mostra a fls. 20 infra e 21 supra do douto acórdão com omissão, e eventual não consideração, das passagens referidas nas conclusões E e H!
+Assim, desde já se requereria que fosse esclarecida a razão pela qual, relativamente ao depoimento da testemunha [nome] apenas ter sido extraído o que se mostra a fls. 20 infra e 21 supra do douto acórdão com omissão, e eventual não consideração, das passagens referidas nas conclusões E e H!
 
 Ora se tal testemunha havia dito que a única voz que ouvia era a do assistente como ter por provado, reprovado e escrito que ouvia “vozes altas vindas da rua”, assim no plural, e justificar a prova de tom agressivo e colérico quando a voz do arguido não era por si ouvida, comparativamente à do assistente?!
 
@@ -245,7 +245,7 @@ E depois, acaba o douto acórdão por incorrer no vício da contradição entre 
 
 Na verdade, se a única testemunha que se mostrava nas imediações, sem ser no local de suposta prática dos factos, nada ouviu e muito menos escutava a voz do arguido, como defender que a solução e resposta dada à matéria de facto “é a única versão plausível que se retira da prova analisada esta à luz das tais regras da experiência” e ver “clareza da prova” como se escreve a fls. 22 do douto acórdão?!
 
-E poder-se-ia questionar porque o não fez, sendo certo que a resposta radica no facto de tal testemunha nenhuma ofensa à honra ter ouvido por “apenas ouvir a voz do assistente” (passagens 04:47 a 04:59, 06:52 a 06:59 e 09:55 a 10:01 de depoimento da testemunha Rui Jorge!).
+E poder-se-ia questionar porque o não fez, sendo certo que a resposta radica no facto de tal testemunha nenhuma ofensa à honra ter ouvido por “apenas ouvir a voz do assistente” (passagens 04:47 a 04:59, 06:52 a 06:59 e 09:55 a 10:01 de depoimento da testemunha [nome]!).
 
 Mas pergunta-se ainda qual a razão pela qual, dando por provada a exaltação, tom colérico e afins, não foram extraídas todas as ilações de tal estado para efeitos de atenuação especial...
 

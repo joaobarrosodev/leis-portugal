@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7997-1922-569918
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7997-1922-569918
+  content_url: https://files.diariodarepublica.pt/1s/1922/01/02100/00820082.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:11:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4dba7556cfcfb8df8ca7625a4caea6f842695f9f814bc7a23ae5f52f29816172
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:11:25Z'
+  checked_at: '2026-12-23T14:47:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7997
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/01/02100/00820082.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/01/02100/00820082.pdf)
+
+Atendendo ao que ropresentou ao Govêrno a Companhia das Águas de Lisboa sôbre a urgência de adopção imediata de providências que, embora transitória e incompletamente por agora, possam atenuar à crise do abastecimento de água à capital no próximo verão;
+
+Atendendo às razões de ordem financeira expostas pela Companhia nas sias representações de 6 do Julho de 1921 o 9 de Janeiro corrente, demonstrando ter o agravamento persistente dos câmbios determinado um sensível acréscimo no preço da elevação da água nos' seus maquinismos das Amoreiras o Barbadinhos, que de 54.000$ em 1914, passou a 1:100.000$ no último ano.;
+
+Atendendo, por. outro lado, às reclamações Ívitas ao Govêrno pelo pessoal operário e não operário da Companhia, ao serviço juterno e externo, q fim de que êle -*intervonua é habilite a Companhia com as legais autorizações necessárias pára, pelo aumento das suas receitas, poder imediatamente reforçar as, subvenções já concodi: das, como o exige o aumento do custo da vida;
+
+Considerando que o aumento de 50 por cento no preço da água não onora as classes indigentes nem quaisquer outros habitantes que prescindam da regalia do tô-la no seu domicílio, e constitui um encargo mínimo para a " grande maioria dos consumidores, que não gastam mais de um metro cúbico por mês;. Vo .
+
+Ouvida a consulta unânimemente favorável da comissão nomeada por portaria de 17 de Agosto 'de 1920 e que elaborou as bases, já aprovadas pela Câmara Muni-. cipal de Lisboa, para o novo contrato; o
+
+Ouvido o parecer igualmente favorável do'comissário do Governo junto da mesma Companhia e dos representantes do Govôrno c da Camara Municipal de Lisboa-no | seu conselho fiscal, quer sobro'a representação supramencionada de 6 de Julho de 1921, que teve favorável consulta da Procuradoria Geral dá República, quer sôbre à representação de 9 de Janeiro corrente, determinada pelas instantes e recentes reclamações do pessoal;
+
+Usando da faculdade conferida e até imposta como obrigação ao Govêrno na primeira parte da condição 23.º do contrato aprovado pela carta de lei de 2'de Julho de 1867, para que providencie, por sua. própria autoridade, a fm de ovitar-se intérrupção, ainda mesmo parcial, no fornecimento da água que poderia resultar tanto do adiamento indefinido das providências urgentes que a referida comissão oficial propôs, como da anormalidade dos respectivos serviços quando“ desateúdidas, por falta de, receitas, as reclamações do pessoal no que tenham de. legitimo e inadiável pira que bem desempenhem as suasfunções: . . « .
+
+Hei por bem, sob proposta do Ministro do Comércio e<Comunicações, ouvido o Conselho de Ministros, decretar o seguinte:
+
+Artigo 1.º O preço da água para consumo público fornecida pola Companhia das Águas de Lisboa, a partir de 1 de Fovorciro, será de 460 por metro cúbico.
+
+*8 1.º São mantidos os preços estabelecidos polos con-“tractos existentes para o fornecimento de águas ao Estado e Câmara Municipal de Lisboa. .
+
+§ 2.º Da recoita proveniente do preço da água fixado neste' artigo, depois de satisfeitas as reclamações do possoal, a Companhia só poderá cobrar até a importância - necessária para perfazer com as -demais receitas líqui-. das o juro do 6 por icento do seu capital, revertendo o restante para o fundo especial destinado à futura diminuição do preço da água.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro do Comércio e Comunicações assim o tenha entendido o faça executar. Paços do Goveêrno da República; 28 de Janeiro de 1922. — António José DE AL-MEIDA — Nuno Simões. .

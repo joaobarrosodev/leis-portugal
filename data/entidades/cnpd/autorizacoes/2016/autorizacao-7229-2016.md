@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:93311
 title: Autorização da CNPD n.º 7229/2016
 short_title: null
-summary: Ana Isabel Valente da Cruz e Santos Ferreira — Finalidade Estudos clínicos observacionais (não intervent)
+summary: '[nome] — Finalidade Estudos clínicos observacionais (não intervent)'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Ana Isabel Valente da Cruz e Santos Ferreira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.º 7229/2016
 I. Pedido
-Ana Isabel Valente da Cruz e Santos Ferreira notificou à Comissão Nacional de
+[nome] notificou à Comissão Nacional de
 Protecção de Dados um tratamento de dados pessoais com a finalidade de realizar um estudo para validação de uma nova solução informática para processamento de
 Renogramas.
 O presente projeto resulta de uma parceria entre a responsável e a WEICAP -
@@ -121,7 +121,7 @@ A informação tratada é recolhida de forma lícita (artigo 5.°, n.º 1 alíne
 III. Conclusão
 Assim, nos termos das disposições conjugadas do n. ° 2 do artigo 7. °, n. ° 1 do artigo 27.°, alínea a) do n.º 1 do artigo 28.° e artigo 30.º da Lei de Proteção de Dados
 Pessoais, com as condições e limites acima fixados, a CNPD autoriza o tratamento de dados supra referido, consignando-se o seguinte
-Responsável pelo tratamento: Ana Isabel Valente da Cruz e Santos Ferreira;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo para validação de uma nova solução informática para processamento de Renogramas;
 Rua de São Bento, 148-3° • 1200-821 LISBOA
 Tel: 213 928 400

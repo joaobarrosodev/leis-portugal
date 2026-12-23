@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:cnpd:49791
 title: Autorização da CNPD n.º 9647/2012
 short_title: null
-summary: Pedro Jorge do Amaral de Melo Teixeira — Estudo transversal sobre a prevalência de controlo do peso e as práticas
-  relacionadas (no âmbito da actividade física e do comportamento alimentar) em adultos portugueses e os factores associados
-  com a menutenção do peso perdido a longo prazo.
+summary: '[nome] — Estudo transversal sobre a prevalência de controlo do peso e as práticas relacionadas (no âmbito da actividade
+  física e do comportamento alimentar) em adultos portugueses e os factores associados com a menutenção do peso perdido a
+  longo prazo.'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -21,7 +21,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Pedro Jorge do Amaral de Melo Teixeira'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ Proc. N.: 10026/2012 | 1
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃONO 9647 12012 1. Do Pedido
-Pedro Jorge do Amaral de Melo Teixeira notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobrePráticas de controlo de peso e tentativas de perda de peso na população adulta portuguesa -
+[nome] notificou à CNPD um tratamento de dados pessoais com a finalidade de realização de um estudo observacional sobrePráticas de controlo de peso e tentativas de perda de peso na população adulta portuguesa -
 Inquérito Nacional".
 O responsável pelo tratamento pretende realizar questionários telefónicos a uma amostra de aproximadamente 3260 indivíduos, representativa da população nacional entre os dezoito e os sessenta e cinco anos.
 Para a seleção da amostra será realizada uma amostragem probabilística de números telefónicos, na qual serão incluídos prefixos de rede fixa e de rede móvel. Os agregados familiares serão selecionados por construção aleatória do número telefónico.
@@ -116,7 +116,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 III. Da Conclusão
 Em face do exposto, a Comissão Nacional de Protecção de Dados (CNPD) autoriza o tratamento de dados pessoais supra apreciado, nos termos do nº2 do artigo 7°, da alínea a) do nº1 do art. 28.° e do n.º 1 do art. 30.° da Lei n.º 67/98, de 26.10, consignando-se o seguinte:
-Responsável pelo tratamento: Pedro Jorge do Amaral de Melo Teixeira
+Responsável pelo tratamento: [nome]
 Finalidade: Estudo observacional sobre "Práticas de controlo de peso e tentativas de perda de peso na população adulta portuguesa - Inquérito Nacional".
 Categoria de Dados pessoais tratados: código de participante, data do inquérito, dados sociodemográficos (data de nascimento, sexo, n.º de pessoas que compõe o agregado familiar, região de residência, estado civil, anos de escolaridade, profissão, principal fonte de rendimento, tipo de habitação e tipologia da zona residencial), tentativas de perda e manutenção do peso, opções para gerir o peso, motivos para perder ou manter o peso, grau de dificuldade para gerir o peso, hábitos alimentares, hábitos de atividade física, dados antropométricos (peso, altura, IMC), problemas de saúde que causaram ganho ou perda de peso nos últimos 12 meses, peso à data da última tentativa de perda de peso, satisfação com o peso e com a forma corporal.
 Entidades a quem podem ser comunicados: Não há.

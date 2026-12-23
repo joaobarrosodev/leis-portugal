@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:6878
 title: Autorização da CNPD n.º 1012/2005
 short_title: null
-summary: MARIA DA CONCEIÇÃO MELO DE MORAIS PINHEIRO GONÇALVES — Videovigilância
+summary: '[nome] — Videovigilância'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: MARIA DA CONCEIÇÃO MELO DE MORAIS PINHEIRO GONÇALVES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -78,7 +78,7 @@ validation:
 COMISSAO NACIONAL
 DE PROTECÇAO DE DADOS
 Proc. n.º 28/05
-AUTORIZAÇÃO N.º 1012 /2005 1. A Maria da Conceição Melo de Morais Pinheiro Gonçalves veio notificar o tratamento de videovigilância instalado na sua farmácia.
+AUTORIZAÇÃO N.º 1012 /2005 1. A [nome] veio notificar o tratamento de videovigilância instalado na sua farmácia.
 Através da deliberação n.° 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios sobre tratamento de dados de videovigilância.
 Na apreciação das condições de tratamento de videovigilância pela entidade responsável importa dar especial atenção aos aspectos relativos à pertinência e ao princípio da proporcionalidade (artigo 5.° n.º 1 al. c) da Lei 67/98, de 26 de Outubro), condições de legitimidade (artigos 7.° e 8.° n.º 2 da Lei 67/98), bem como às formas de acesso aos dados recolhidos pelos sistemas de videovigilância.
 Efectivamente, justifica-se que sejam utilizados estes meios de prevenção nas farmácias, não só no âmbito da protecção de pessoas e bens mas para prevenir actos de violência em relação ao furto de certos medicamentos (v.g. psicotrópicos). Acresce, por outro lado, que o facto de as farmácias estarem abertas ao público durante a noite («farmácias de serviço») é um factor de risco que justifica a colocação destes meios de dissuasão.
@@ -107,7 +107,7 @@ DE PROTECÇAO DE DADOS tratamento deve tomar todas as medidas técnicas necessá
 6. As câmaras não devem estar direccionadas para os terminais de pagamento (POS), sendo proibida a captação de imagens relativas à digitação dos "códigos" associados aos cartões de débito.
 Lisboa, 28 de Novam 7o de 2005
 Amadeu Guerra (relator)
-Alexandre Pinheiro
+Alexandre [nome]
 Luís Durão Barroso
 Rua de São Bento, 148 - 3.° - 1200-821 LISBOA — Telefone: 213 928 400 - Fax: 213 976 832
 E-mail: geral@cnpd.pt

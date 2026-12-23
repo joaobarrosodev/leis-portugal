@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:45038
 title: Autorização da CNPD n.º 4836/2012
 short_title: null
-summary: ANTÓNIO NELSON NUNES — Videovigilância - Instalações - Rua Luís de Camões - Torre da Marinha no Seixal
+summary: '[nome] — Videovigilância - Instalações - [morada]'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: ANTÓNIO NELSON NUNES'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ DE PROTECÇÃO DE DADOS
 Processo n.° 17178/11
 AUTORIZAÇÃO N. 4836/2012
 I - Pedido
-António Nelson Nunes veio notificar um tratamento de videovigilância nos acessos à sua habitação sita na Rua Luis de Camões, 30, R/C D - Torre da Marinha no Seixal, com a finalidade de "protecção de pessoas e bens".
+[nome] veio notificar um tratamento de videovigilância nos acessos à sua habitação sita na [morada], com a finalidade de "protecção de pessoas e bens".
 Pretende-se a colocação de 2 câmaras direccionadas para a porta de entrada e no terraço de acesso somente do requerente.
 O requerente juntou declaração de consentimento dos restantes condóminos para a instalação das câmaras.
 II - Análise
@@ -118,7 +118,7 @@ Em relação a novos arrendatários o requerente terá que informar da existênc
 III - Conclusões
 Face ao exposto, a CNPD autoriza a recolha de imagens na condição de todos condóminos/arrendatários prestarem o seu consentimento relativamente à câmara a instalar a porta de entrada do requerente (artigos 4.°, n.° 4, 27.°, 28.°, n.º1, alínea a) e 30.°, todos da Lei n.º 67/98) - devendo ser observadas as seguintes condições:
 1.
-Responsável pelo tratamento - António Nelson Nunes
+Responsável pelo tratamento - [nome]
 Finalidade - Protecção de pessoas e bens.
 3.
 4.

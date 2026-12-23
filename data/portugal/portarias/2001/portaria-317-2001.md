@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:345907:por
 title: Portaria n.º 317/2001
 short_title: null
-summary: Transfere para Fernando Manuel Roma Pereira Toscano a zona de caça turística do Barranco, situada na freguesia de
-  Montargil, município de Ponte de Sor
+summary: Transfere para [nome] a zona de caça turística do Barranco, situada na freguesia de Montargil, município de Ponte
+  de Sor
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -137,7 +137,7 @@ de 2 de Abril
 
 Pela [Portaria n.º 615-I5/91](https://diariodarepublica.pt/dr/detalhe/portaria/615-i5-1991-205844), de 8 de Julho, alterada pela [Portaria n.º 221/99](https://diariodarepublica.pt/dr/detalhe/portaria/221-1999-138572), de 30 de Março, foi concessionada à Vera Cruz Safaris - Sociedade de Turismo Cinegético, S. A., a zona de caça turística do Barranco, processo n.º 821-DGF, englobando vários prédios rústicos, sitos na freguesia de Montargil, município de Ponte de Sor, com uma área de 520,77 ha, válida até 8 de Julho de 2001.
 
-Vem agora Fernando Manuel Roma Pereira Toscano requerer a transmissão da concessão da zona de caça atrás citada.
+Vem agora [nome] requerer a transmissão da concessão da zona de caça atrás citada.
 
 Assim:
 
@@ -145,7 +145,7 @@ Com fundamento no disposto nos artigos 20.º da [Lei n.º 30/86](https://diariod
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria, a zona de caça turística do Barranco, processo n.º 821-DGF, situada na freguesia de Montargil, município de Ponte de Sor, é transferida para Fernando Manuel Roma Pereira Toscano, entidade equiparada a pessoa colectiva com o n.º 817566937 e sede no Monte de Vale de Barrocas, Galveias, Ponte de Sor.
+1.º Pela presente portaria, a zona de caça turística do Barranco, processo n.º 821-DGF, situada na freguesia de Montargil, município de Ponte de Sor, é transferida para [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede no [morada].
 
 2.º O presente processo mereceu, por parte da Direcção-Geral do Turismo, parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, à conclusão da obra, no prazo de 12 meses contados a partir da data de notificação da aprovação do projecto e à verificação da conformidade da obra com o projecto aprovado.
 

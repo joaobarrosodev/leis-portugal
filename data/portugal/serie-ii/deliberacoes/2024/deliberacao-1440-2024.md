@@ -121,7 +121,7 @@ Nota curricular
 
 Dados Pessoais:
 
-Miguel Rego Costa Soares de Oliveira, nascido a 25 de setembro de 1970, em Ponta Delgada, São Miguel, Açores.
+Miguel Rego Costa Soares de Oliveira, nascido a [data], em Ponta Delgada, São Miguel, Açores.
 
 Inscrito no Colégio da Especialidade de Cirurgia Pediátrica da Ordem dos Médicos.
 
