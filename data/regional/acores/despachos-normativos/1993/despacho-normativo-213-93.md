@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '702'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/213-1993-30919636
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/213-1993-30919636
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c178fa8ee7477fed8ce73ee075b9f5b04c7a03a1707b7a192b7ac0f577e60fbb
+  source_sha256: da5e3bbf8aa5612decb53c3d4e386124373c6215c81331b1ae63da62bd08272b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +73,51 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:31Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 213/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-045-S0.pdf)
+
+Considerando que a remissão para o Decreto Legislativo Regional nº 16/83/A, de 28 de Abril, operada pelo artigo 13.º do regulamento dos concursos para lugares de ingresso e de acesso do quadro de pessoal da direcção regional de Estudos e Planeamento dos Açores (DREPA), aprovado pelo Despacho Normativo n.º 105/93, de 11 de Junho, não resolve, em absoluto, o problema da regulamentação da totalidade das matérias ai referidas.
+
+totfiiichidoriiiidaW Nm
+
+Assim, nos termos da alinea b) do n.º 1 do artigo 18.º do Decreto Legislativo Regional nº 16/83/A, de 28 de Abril, determino:
+
+Artigo 12 - Os artigos 13º, 162 do regulamento dos concursos para lugares de ingresso e de acesso do quadro de pessoal da DREPA, aprovado pelo Despacho Normativo n.£ 105/93, de 11 de Junho, passam a ter a seguinte redacção:
+
+Artigo 13.2
+
+Princípios gerais de recrutamento
+
+A Portaria n.º 62/83, de 16 de Agosto, e o regulamento aprovado pelo Despacho Normativo n.º 215/84, de 27 de Novembro, aplicam-se na parte em que se referem à natureza e tipos de concursos, à constituição e funcionamento do júri e aos requisitos de provimento.
+
+###### Artigo 162.º — Programas das provas de conhecimentos e cursos de formação
+
+1 - Os programas das provas de conhecimento e dos cursos de formação serão aprovados por despacho do
+
+Secretário Regional das Finanças, Planeamento e Administração Pública, a publicar no Joma! Oficial,
+
+3 - Enquanto não for aprovado o despacho referido no nº 1, mantêm-se os programas actualmente em vigor.
+
+###### Artigo 328.º — Resolução de dúvidas
+
+As dúvidas suscitadas pela publicação do presente regulamento serão resolvidas por despacho do Secretário Regional das Finanças, Planeamento e Administração Pública.
+
+Artigo 2.2 - O presente despacho normativo entra em vigor no dia da sua publicação.
+
+25 de Outubro de 1993. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Joaquim José Santos de Bastos e Silva.

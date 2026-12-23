@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '293'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-029-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2009-31591925
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2009-31591925
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 02609f295bc34c7b960d26f3d90747a5dce436ae7580dc7b2fbf0ec31eb1b6d9
+  source_sha256: 25850a9d286a9e59e56137489a115fa53941ac6b01473eb1b611824aa71d2ecb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:32Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 8/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-029-S0.pdf)
+
+O Decreto Regulamentar Regional n.º 26/86/A de 23 de Julho, com as alterações introduzidas pelo Decreto Regulamentar Regional n.º 74/88/A de 6 de Dezembro determina a concessão de subsídios não reembolsáveis ao artesanato, o que se encontra regulamentado no Despacho Normativo n.º 13/2004, de 18 de Março, com a redacção que lhe foi dada pelo Despacho Normativo n.º 69/2005 de 17 de Novembro.
+
+Nos termos do ponto 15 daquele Despacho a selecção dos projectos é efectuada por fases, cujas datas limite e dotação orçamental são definidos por despacho do Secretário Regional de Economia.
+
+Considerando que o X Governo dos Açores assume como seu objectivo, no âmbito do desenvolvimento económico e social e da coesão regional, o apoio ao investimento privado e a promoção das actividades comerciais tradicionais e das indústrias artesanais, determino o seguinte:
+
+1- A apresentação das candidaturas no âmbito do Despacho Normativo n.º 13/2004, de 18 de Março, com a redacção que lhe foi dada pelo Despacho Normativo n.º 69/2005 de 17 de Novembro, decorre, no ano de 2009, nos seguintes prazos:
+
+a) Projectos que visem a formação e inovação do artesão - de 1 de Março a 1 de Abril;
+
+b) Projectos de participação em feiras - de 1 de Março a 1 de Abril;
+
+c) Projectos de investimento em unidades produtivas artesanais - de 1 de Março a 1 de Maio;
+
+d) Projectos de promoção - de 1 de Março a 1 de Abril.
+
+2- A dotação orçamental para os projectos a aprovar no âmbito do número anterior é de €200.000,00 (duzentos mil euros).
+
+18 de Fevereiro de 2009. - O Secretário Regional da Economia, Vasco Ilídio Alves Cordeiro.

@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '2119'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-118-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-118-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/4-2008-31523171
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/4-2008-31523171
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-118-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 50ecfd8f0f61614bf77acdf2035ba33734c62261a8c5c195207e05bb3575e09e
+  source_sha256: 41aa64f5bc4826642ca56785b1885aaefc07b062a503e4d169c5df16017e1405
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:37Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 4/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-118-S0.pdf)
+
+A Resolução n.º 132/2006, de 6 de Outubro de 2006, que concorda com a proposta apresentada pelo Grupo de Trabalho, criado pela Resolução n.º 142/2005, de 8 de Setembro, e decide declarar a utilidade pública, com carácter de urgência, da expropriação dos terrenos necessários à execução da construção do centro de saúde da Madalena, na ilha do Pico, publicada no Jornal Oficial, I série, n.º 40, de 6 de Outubro de 2006, contém uma inexactidão que se rectifica.
+
+Assim, no número 1 onde se lê:
+
+“ 1- … com uma área aproximada de 4 000m2;”, deverá ler-se:
+
+“ 1 - … com uma área aproximada de 44 000m2;”.
+
+20 de Junho de 2008. – O Chefe de Gabinete, Luís Soares.

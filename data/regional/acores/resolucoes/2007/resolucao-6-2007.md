@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '60'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-003-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/6-2007-31359466
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/6-2007-31359466
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 49a6b819aedc08cccdb998b9c6fc6125e24fdd3ac1bdf0f77694bdc82966a0ac
+  source_sha256: 8be6f085520a621def8535f388691627412e83bc4341d871cc741ec6e591a107
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:33Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 6/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-003-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um imóvel sito à Rua Infante D. Henrique, Santa Cruz da Graciosa;
+
+Considerando que a Santa Casa da Misericórdia de Santa Cruz da Graciosa solicitou ao Governo Regional a cedência do referido imóvel para apoio às actividades desenvolvidas por esta instituição particular de solidariedade social;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Ceder, a título precário e gratuito, à Santa Casa da Misericórdia de Santa Cruz da Graciosa, nos termos conjugados do n.º 6 do Decreto-Lei n.º 24.489, de 13 de Setembro de 1934, e do n.º 3 do artigo 5.º do Decreto Legislativo Regional n.º 3/2006/A, de 16 de Janeiro, o prédio urbano, sito à Avenida Infante D. Henrique, Santa Cruz da Graciosa, composto por casa de alto e baixo com três andares, inscrito na respectiva matriz predial sob o artigo 48.º.
+
+2. A cedência ora autorizada visa apoiar o desenvolvimento das actividades da referida Santa Casa.
+
+3. O imóvel reverte para a posse da Região, caso não lhe seja dado o fim para que é cedido, se a Região dele necessitar, ou se não for cumprida a condição prevista no número seguinte.
+
+4. Como contrapartida da cedência, ficam a cargo da cessionária as obras de recuperação, adaptação e manutenção do imóvel ora cedido.
+
+5. A efectivação da cedência é formalizada por auto a lavrar pela Direcção de Serviços do Património.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 5 de Janeiro de 2007. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

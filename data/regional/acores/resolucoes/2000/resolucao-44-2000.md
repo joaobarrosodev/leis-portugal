@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '387'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/44-2000-31060033
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/44-2000-31060033
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 74a9ce3a0785b9b682e5230fa927e25019fdfb126df8788e8fb3796c7d82c668
+  source_sha256: 255f9a1eee13e79d7be511ba7f19ef307236eb5cacdda00e19f9232ec0b9a785
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:52Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 44/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-013-S0.pdf)
+
+Considerando que a Lotaçor — Serviço Açoreano de Lotas, EP, carece de recorrer ao crédito, com aval da Região, para garantir operações de investimento e outras com elas relacionadas;
+
+Considerando que esses investimentos revestem interesse relevante para a Região na medida em que se destinam à reestruturação de uma actividade económica considerada estratégica para os Açores, pela importância que tem em termos de emprego, de criação de valor acrescentado e de balança de pagamentos;
+
+Considerando a que a empresa em causa é de capitais exclusivamente públicos e que, consequentemente, cabe ao Governo Regional dos Açores assegurar as condições para a sua boa e eficaz intervenção em ordem a garantir os indispensáveis equilíbrios dos subespaços regionais.
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de Dezembro, o Governo Regional resolve o seguinte:
+
+1- Autorizar a concessão de um aval à empresa “Lotagor - Serviço Açoreano de Lotas, EP”, nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 15 de Março de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.
+
+Ficha técnica
+
+Instituição de crédito: Banco Comercial dos Açores, SA
+
+Montante: 1.000.000.000 Esc.
+
+Prazo: 7 anos
+
+Carência de capital: 2 anos
+
+Reembolso: 5 prestações anuais e iguais com
+
+início no final do terceiro ano do
+
+prazo do empréstimo
+
+Pagamento de juros: trimestral (postecipados)
+
+Taxa: Euribor a 90 dias
+
+Spread: 0,0625 (equivalente a 1/16%)
+
+Arredondamento: sem arredondamento.

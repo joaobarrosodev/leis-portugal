@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '40'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6-1979-30996267
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6-1979-30996267
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2cedb124ed7e74d37166bdd67763f750a8567f5e51987b35b3ca8a7a7a14f7d1
+  source_sha256: 1cb8c760a83ced74dcd14c399d56a2a7a6aab81721e7e4b195b970bcf94798c9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,65 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:39Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-006-S0.pdf)
+
+Manda o Governo Regional dos Açores, pelo Secretá- - rio Regional do Equipamento Social alterar o artigo 92.º do Regulamento do Serviço de Abastecimento de Água a Vila Franca do Campo, aprovado por portaria de 7 de Agosto de 1958 do Ministério das Obras Públicas, publicado no Diário do Governo n.º 213, IJ Série, de 11 de Setembro de 1958, nos termos seguintes:
+
+PARTE II
+
+Disposições especiais
+
+Capítulo IX
+
+Rendimento colectável — limite e escalões de consumo mensal obrigatório — Tarifas
+
+###### Artigo 89.º — Art.º 90.º
+
+Artº 91.º..
+
+###### Artigo 92.º
+
+Art.º 92.º — As tarifas de venda de água no Concelho de Vila Franca do Campo, serão as seguintes:
+
+a) para os consumidores domésticos comerciais e industriais, 4800 por metro cúbico;
+
+E, nos termos da primeira parte do artigo 84.º;
+
+b) Para os serviços do Estado, 3$00 por metro cúbico;
+
+c) Para estabelecimentos de beneficiência) humanitários, asilos, hospitais. e bombeiros voluntários, 2$00 por metro cúbico \*
+
+d) Para colectividades desportivas, culturais ou recreativas de actividade desinteressada, 2$00 por metro cúbico;
+
+3 DE MARÇO DE 1979 Ho
+
+S 1.º A água que for fornecida pela Câmara Municipal para as estufas do cultivo de ananases ficará sujeita às seguintes tarifas:
+
+a) Se as estutas se situarem em prédios com casa de habitação, 1$50 por metro cúbico;
+
+b) Se as estufas se situarem em prédios rústicos sem casa de habitação, : 1$00 por metro cúbico;
+
+50 metros cúbicos, e de 2$00 por metro cúbico para o consumo excedente.
+
+Quando os saldos disponíveis da exploração o permitam, ou ao tim do prazo de amortização do empréstimo, os preços de venda de água serão revistos pela entidade responsável pelo -. fornecimento de água, com vista à sua redução.
+
+$ 2.º A água fornecida para outic ; fins agrícolas, para a construção civil e ainda para outros fins não especificados neste regulamento ficará sujeita à tarifa de 4$00 por metro cúbico até ao limite de Secretaria Regional do Equipamento Social, 6 de Março de 1979. — O Secretário Regional do Equipamento Social, João Bernardo Pacheco Rodrigues.
+
+add ada a a a) RA A o O 0 DA a e ti

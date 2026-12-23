@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '532'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/241-1984-30985924
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/241-1984-30985924
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: eee517e8f7f7ef862de175927c936fd353ec2cc07e9c524a66053c4c3efb4965
+  source_sha256: a372f07a51c46b598d4f116eb7045807cc717426ea4cdf94b314377cd1c39495
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:20Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 241/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-040-S0.pdf)
+
+Ão abrigo do disposto no artigo 229º. alínea d) da Constituição e do Decreto-Lei nº. 17/83 de 2 de Maio, e em execução dos artigos 10º. nº. 1, e 14º. nº. 1, do Decreto-Lei nº. 845/76 de 11 de Dezembro, o Govemo resolve declarar a utilidade pública urgente da parcela constituida pela fracção B do bloco nº. 2 do edifício «SOL-MAR», conforme escritura de propriedade horizontal, situado na Avenida Infante D.Henrique, Freguesia de São Pedro, Concelho de Ponta Delgada porquanto:
+
+1. A conveniência da conversão do edifício, originalmente destinado a habitação e escritórios, em uma Unidade Hoteleira já foi reconhecida pela Secretaria Regional dos Transportes e Turismo, quando em 15 de Abril de 1981 foi declarado o empreendimento de utilidade turística a título prévio;
+
+2.0 atraso na conclusão do empreendimento comporta, ao nível de toda a Região prejuízos de ordem vária, determinando atrasos no desenvolvimento turístico, no correlativo afluxo de divisas, nos efeitos directos, indirectos e induzidos que o empreendimento poderá gerar no comércio, na criação de emprego e no : esenvolvimento económico, e determinando também a menor rentabilidade de obras públicas em curso, nomeadamente da obra de alargamento do Aeroporto de Ponta Delgada, a qual criará uma das premissas necessárias ao aumento do tráfego turístico e que fica carente do correlativo incremento da capacidade hoteleira.
+
+Pelo que a declaração de utitidade pública justifica-se não só pela utilidade turística já reconhecida, como pela projecção que o novo empreendimento terá no desenvolvimento do turismo em toda a Região.
+
+No que se refere à caução a prestar pela empres: requerente, esta fica dispensada de a apresentar, considerando-se em sua substituição a resolução de 4 de Abril p.p., deste Conselho.
+
+Aprovada em Conselho do Governo, em 27 de Setembro de 1984. — O Presidente do Governo Regional, João Bosco Mota Amaral.
+
+—————

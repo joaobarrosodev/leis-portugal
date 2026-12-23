@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '6'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-002-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/6-1985-30969975
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/6-1985-30969975
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1409057b463c41d2c5862a69d34185e0c6cbf79f90cbddb7c4f4c27445eb1d5d
+  source_sha256: 695bf9b01ec9d39370ff9a2b79b125fc11eeaf2b273ef7be0ff6f50670458cb7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:03Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 6/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-002-S0.pdf)
+
+Considerando que as Associações de Bombeiros Voluntários da Região são instituições altruístas e humanitárias de relevante interesse para a Comunidade que abnegadamente servem;
+
+Considerando que tem sido, desde sempre, preocu-
+
+—«o\<00000 (ne
+
+pação do Govemo Regional criar as melhores condições para que as mesmas prossigam os seus objectivos;
+
+O Govemo tendo em conta a área peográfica, a população e o número de viaturas de cada Associação, resolve o seguinte:
+
+1. O Fundo Regional de Abastecimento suportará, durante o ano de 1985, os encargos de aquisição dos seguintes montantes máximos de combustíveis:
+
+ASSOCIAÇÕES GASÓ- GASO- GASO-
+
+LEO LINA LINA
+
+SUPER NORMAL
+
+Ponta Delgada 7000L 4500L —
+
+Ribeira Grande 1600L 1 800L —
+
+Angrado Heroismo 1600L — 2000L
+
+Restantes
+
+Associações 800L 750L —
+
+2. Os montantes referidos no número anterior serão pagos directamente melo Fundo Regional de Abastecimento às entidades fornecedoras das Associações e por estas indicadas.
+
+3. Os fornecimentos serão efectuados mediante guia de requisição assinada pelos respectivos: presidentes e posteriormente enviadas, com as facturas dos fornecedores, ao Fundo Regional de Abastecimento, para efeitos de pagamento.
+
+Aprovada em Conselho, em IO de Janeiro de 1985.
+
+— O Presidente do Governo Regional, João Bosco Mota Amaral

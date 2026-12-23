@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '497'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/66-1997-30908150
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/66-1997-30908150
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8ef67960956fa88e9e2b104cb948740433766428afef3ccccb6d131b88fb053a
+  source_sha256: 115d995a7f92b41b7694c23ac86c22a2a1e50eb2388fca59fea6dc05e49af3f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:38Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 66/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-032-S0.pdf)
+
+Em 1998, terá lugar em Lisboa uma exposição mundial subordinada ao tema "Os Oceanos, um Património para o Futuro”,
+
+Porque a afirmação clara e inequívoca da riqueza cultural e das potencialidades económicas dos Açores, passa, também, pela qualidade da representação que se consiga ostentar naquela que, certamente constituirá a maior montra do Mundo neste fim de século.
+
+Ciente da importância e projecção desta iniciativa justificase, por isso, que se adopte um simbolo que represente a participação dos Açores nessa Exposição, e o endereço na Intemet que possibilite a expansão dessa participação pelas novas estradas de informação.
+
+Assim:
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Habitação e Equipamento, no uso da competência que lhe advém das deliberações governativas de 1 de Maio e 27 de Novembro ambas de 1996, e ainda da deliberação de 17 de Janeiro, último, e da alinea 9) do n.º 1 do artigo 229.º da Constituição e das alíneas 0) e 1) do artigo
+
+56.º do Estatuto político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+1- Adoptar como simbolo da participação da Região Autónoma dos Açores na Expo'98, o emblema que compõe o anexo à presente portaria, composto por uma paleta cromática ligada à Região, tanto em termos da realidade das Ilhas como em termos institucionais, com predominância de azul e amarelo, representando o anticicione, a onda, a localização do arquipélago no centro do Atlântico e a
+
+homenagem ao cachalote.
+
+2 - Adoptar como marca de endereço na Internet, acoresexpo.
+
+Secretaria Regional da Habitação e Equipamentos.
+
+Assinada em 14 de Julho de 1997.
+
+O Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente.
+
+ANEXO
+
+(a que se refere o n.º 1 da Portaria)

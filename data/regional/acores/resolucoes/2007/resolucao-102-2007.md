@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '4058'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-063-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-063-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/102-2007-31452581
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/102-2007-31452581
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-063-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 10a3aefd4ba2e7cc98a0c0be69f62ad3237eb959d6d457932e02b1a4dcf536e2
+  source_sha256: 6c7cfb1a708ab87ba9840f78617ff325be11c910f72742bf8da37f9f78ea14a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:41Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 102/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-063-S0.pdf)
+
+A Associação Cristã da Mocidade tem desenvolvido actividades de grande relevância social no apoio aos deficientes, merecendo o reconhecimento do Governo Regional e a disponibilidade para manter e reforçar o apoio técnico e financeiro que lhe tem vindo a ser prestado.
+
+Considerando que se torna necessário a criação de condições condignas para o desenvolvimento de actividades ocupacionais de apoio aos jovens com deficiência na ilha Terceira e nomeadamente no concelho de Angra do Heroísmo;
+
+Nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+Autorizar, ao abrigo da alínea e) do n.º 1 do artigo 20.º do Decreto Legislativo Regional n.º 1/2007/A, de 23 de Janeiro, e do Despacho Normativo n.º 70/99, de 1 de Abril, o Secretário Regional dos Assuntos Sociais a celebrar um acordo de cooperação-investimento com a Associação Cristã da Mocidade, prevendo uma comparticipação até ao valor de €4.000.000,00 (quatro milhões de euros), com o objectivo de assegurar o financiamento necessário para a obra de construção do centro de actividades ocupacionais e respectivo equipamento, na freguesia da Terra-Chã, Angra do Heroísmo.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 11 de Setembro de 2007. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

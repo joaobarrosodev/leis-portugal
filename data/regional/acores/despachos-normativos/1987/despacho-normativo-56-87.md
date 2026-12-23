@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '147'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/56-1987-30961949
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/56-1987-30961949
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ec15ee993811569e237f7f4e677ac58a924dbc89d5da756ae377e0e57755fef2
+  source_sha256: e0b39994d916bf45726b6fbe30c47cf3ceea3cbdd990507cd764409f1ec38823
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,85 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:49Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 56/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-012-S0.pdf)
+
+Nos termos do disposto na alinea b) do nº. 1 do artigo 18º. do Decreto Legislativo Regional nº.
+
+16/83/A de 28 de Abril e de acordo com o nº. 1 do artigo 31º. do Despacho Normativo nº. 117/84 de 31 de Julho, é aprovado o programa das provas de conhecimento para os concursos de ingresso, referentes às categorias seguintes, o qual revoga o Despacho Normativo nº. 60/86 de 3 de Junho.
+
+ELECTRICISTA DE 3!. CLASSE, MECÂNICO DE AUTOMÓVEIS DE 3% CLASSE, MECÂNICO
+
+ELECTRICISTA DE 3º. CLASSE, LUBRIFICADOR DE 3º. CLASSE, SERRALHEIRO DE 3º. CLASSE, FOGUEIRO DE 32. CLASSE, PINTOR DE 3º.
+
+CLASSE, PEDREIRO DE 3?. CLASSE, CARPIN-TEIRO DE 3? CLASSE, CAIADOR DE 3º.
+
+CLASSE, JARDINEIRO DE 3º. CLASSE
+
+Prova escrita, com a duração de 1 horae 30 minutos, constando de:
+
+1) Língua portuguesa:
+
+a) Pequena composição sobre tema dado;
+
+b) Resumo de texto dado;
+
+c) Passagem de tempo de frases dadas;
+
+d) Passagem de frases do discurso directo para o indirecto e vice-versa.
+
+2) Matemática
+
+a) Operações elementares com números inteiros;
+
+b) Resolução de problemas simples envolvendo pagamentos, trocas e outras situações similares.
+
+3) Conhecimentos específicos no âmbito das respectivas profissões.
+
+COZINHEIRO DE 2º. CLASSE E
+
+COZINHEIRO DE 3º. CLASSE
+
+Prova escrita, com a duração de 1 hora, sobre:
+
+a) Limpeza e higiene;
+
+b) Temperos e preparação de alimentos;
+
+c) Elaboração de uma ementa.
+
+AUXILIAR DE ACÇÃO MÉDICA DE 3%. CLASSE, MAQUEIRO DE 3%. CLASSE, BARBEIRO-
+
+-CABELEIREIRO DE 3º. CLASSE, AUXILIAR DE ALIMENTAÇÃO DE 3º. CLASSE, OPERADOR DE LAVANDARIA DE 3º. CLASSE, ROUPEIRO DE
+
+32. CLASSE, COSTUREIRA DE 3º. CLASSE, FIEL AUXILIAR DE DESPENSA DE 3º. CLASSE, FIEL AUXILIAR DE ARMAZÉM DE 3t. CLASSE, AU-XILIAR DE APOIO E VIGILÂNCIA DE 3º.
+
+CLASSE E SERVENTE
+
+Prova escrita, com a duração de 1 horae 30 minutos, constando de:
+
+1) Língua portuguesa, constando de pequena composição sobre tema relacionado com as respectivas funções.
+
+2) Matemática.
+
+a) Operações elementares com números inteiros;
+
+b) Resolução de problemas simples, envolvendo pagamentos, trocas e outras situações similares.
+
+3) Noções elementares sobre higiene e limpeza.
+
+Secretarias Regionais dos Assuntos Sociais e da Administração Pública, S de Janeiro de 1987 - O Secretário Regional dos Assuntos Sociais - Carlos Henrique da Costa Neves -O Secretário Regional da Administração Pública - António Manuel Goulart Lemos de Menezes.

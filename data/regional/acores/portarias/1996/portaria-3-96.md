@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '4'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-001-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-001-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-1996-30922034
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-1996-30922034
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-001-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d8e8763e2ea82b187903096d258cd652a36fb8ca414e5295b78643418bf7c69b
+  source_sha256: 0dd3c4b2c75a3e28c34ffec56e9eec4d919acafdbfb1b629d9ca711287721c05
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,75 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:45Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-001-S0.pdf)
+
+Considerando que pela Resolução n.º 191/95, de 23 de Novembro, foram criadas para entrar em vigor em 1 de Dezembro de 1995 as taxas de reestruturação portuária, visando-se com a criação das mesmas fazer face aos encargos com os empréstimos contraidos para a reestruturação do sector portuário;
+
+Considerando que após a implementação efectiva da
+
+reestruturação se verificou a necessidade de proceder, desde já, a um ajustamento do valor de algumas das taxas criadas bem como de clarificar procedimentos e critérios de aplicação;
+
+Considerando que pela referida Resolução são atribuídas às Juntas Autónomas dos portos da Região competências para efectuarem a cobrança daquelas taxas, importando agora disciplinar os procedimentos a adoptar uniformemente por estas entidades;
+
+Manda o Governo da Região Autónoma dos Açores, pelo Anexo | -T.R.P. por movimento Secretário Regional da Habitação, Obras Públicas, Transportes e Comunicações, nos termos do disposto no n.º 3 da Taxa Taxa Resolução n.º 191/95, de 23 de Novembro, o seguinte: por por ” contentor viatura
+
+it o
+
+Artigo 1. Ponta Delgada 3 500800 500800
+
+As taxas a cobrar incidirão sobre as cargas das ,
+
+embarcações que escalem os portos da Região Autónoma Vila do Porto 9 800500 1 400800 dos Açores, com excepção do porto da ilha do Corvo. Angra/Praia Vitória 1 400800 : Entrada 9 800$00
+
+e
+
+Artigo 2: Saída 8 800800
+
+A cobrança das referidas taxas será efectuada pelas Juntas Autónomas dos Portos da Região, na sua área de jurisdição, Horta 24 000800 3 420800 aos Armadores e/ou seus Agentes de Navegação, mediante : emissão de factura, por escala de cada navio, com base na Pico 24 000800 3 420800 apresentação do respectivo manifesto de carga. Velas 24 000800 3 420800 it º
+
+Antigo 3. Flores 24 000800 3 420800
+
+Após emissão da factura, os Armadores e/ou Agentes de Graciosa 24 000800 3 420$00
+
+Navegação deverão proceder ao seu pagamento no prazo máximo de 30 dias, findo o qual serão aplicados os juros de
+
+mora previstos na lei. Anexo Il - T.R.P. por movimento
+
+Artigo 4.º Taxa Taxa
+
+por por
+
+O valor das taxas a aplicar por contentor e por viatura é o contentor viatura constante do anexo |, tendo-se para efeitos de cálculo do Ponta Delgada 1408004 50$004 valor da taxa por contentor, tomado por base um peso médio de catorze toneladas. No que respeita às viaturas o peso vita do Porto 508004 médio considerado foi de duas toneladas.
+
+. Angra/Praia Vitória 340$004 50$004
+
+Artigo 5.º Entada
+
+- R Saída
+
+As taxas a aplicar à carga baldeada e à carga transportada em embarcações de tráfego são as constantes do anexo Il. Horta 50$00% Antigo 6.º Pico 508004
+
+O cimento descarregado em terminal próprio não se Velas 508004
+
+encontra sujeito às taxas de reestruturação portuária.
+
+30 de Novembro de 1995. - O Secretário Regional da Flores s0$004 Habitação, Obras Públicas, Transportes e Comunicações,
+
+Jaime Carvalho de Medeiros.
+
+Graciosa 50$00/t

@@ -16,17 +16,16 @@ official_date: '2019-01-07'
 publication_date: '2019-01-14'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 4/2019, de 2019-01-14, Pág. 76 - 77
-  number: 4/2019
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 4, de 2019-01-14, Pág. 76 - 77
+  number: '4'
   series: I
   supplement: null
   pages: 76-77
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2019/01/14/117722067.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -47,18 +46,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-2019-117722067
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:08:21Z'
+  retrieved_at: '2026-12-23T01:21:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 56a78de9ac33bad485adcc5db8ba35ac3f765c4784f3931ca7caf6e789ad946a
+  source_sha256: 2799f9df64e8ed4f2667fca1a6db1eb2b7377fd4baf0c0b57613c3ce201aa893
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:08:21Z'
+  generated_at: '2026-12-23T01:21:41Z'
   notes: null
 reuse:
   status: permitted
@@ -74,15 +73,47 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:21Z'
+  checked_at: '2026-12-23T01:21:41Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Resolução n.º 1/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Resolução do Conselho do Governo n.º 1/2019 de 14 de janeiro de 2019
+
+A Resolução do Conselho do Governo n.º 72/2018, de 20 de junho, aprovou a Estratégia Regional de Combate à Pobreza e Exclusão Social 2018-2028, que tem por objetivo assegurar a coesão entre os diferentes territórios dos Açores, sendo esta operacionalizada por Planos de Ação com a duração de dois anos constituídos por um conjunto de ações a implementar conducentes à concretização das prioridades estratégicas nela definidas.
+
+Considerando que o fenómeno da pobreza não se distribui, na Região, de forma homogénea, centrando-se em algumas comunidades, onde confluem um conjunto de problemáticas;
+
+Considerando que a adoção de uma intervenção territorializada é um aspeto central e estruturante na operacionalização da Estratégia, para, de forma articulada, entre os vários agentes públicos e privados, se assumir uma abordagem centrada na pessoa e na família;
+
+Considerando que através da dinamização dos Polos Locais de Desenvolvimento e Coesão Social se identificam as potencialidades dos territórios, capacitando as comunidades para a construção de soluções que permitam responder prioritariamente aos desafios do desenvolvimento integral e inclusivo das crianças, dos jovens, dos idosos e das pessoas com deficiência ou com doença mental;
+
+Considerando que a Resolução do Conselho do Governo n.º 95/2018, de 22 de agosto, aprovou o I Plano de Ação de Combate à Pobreza e Exclusão Social 2018-2019, de onde constam as ações A 3.3.1.1 - Constituir a equipa de coordenação da Rede de Polos Locais de Desenvolvimento e Coesão Social e as equipas responsáveis pela dinamização dos Polos e A 3.3.2.1 - Identificar os territórios prioritários;
+
+Assim, nos termos da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e da Resolução do Conselho do Governo n.º 95/2018, de 22 de agosto, o Conselho do Governo resolve:
+
+1- Estabelecer que equipa de coordenação da Rede de Polos Locais de Desenvolvimento e Coesão Social é constituída pelo Diretor Regional do Emprego e Qualificação Profissional, pelo Diretor Regional da Solidariedade Social, pelo Diretor Regional da Educação, pelo Diretor Regional da Saúde, pelo Diretor Regional da Prevenção e Combate às Dependências e pelo Conselho Diretivo do Instituto de Segurança Social dos Açores;
+
+2- Estabelecer que cabe à equipa referida no número anterior, constituir, no prazo de trinta dias da data da aprovação da presente resolução, as equipas locais, multissetoriais, responsáveis pela operacionalização dos Polos Locais de Desenvolvimento e Coesão Social, de entre os elementos da administração pública regional e/ou externos.
+
+3- Estabelecer que na vigência do I Plano de Ação de Combate à Pobreza e Exclusão Social, que vigora no biénio 2018-2019 são definidos como territórios a intervir prioritariamente, os correspondentes às seguintes freguesias:
+
+a) Água de Pau, concelho da Lagoa;
+
+b) Arrifes, concelho de Ponta Delgada;
+
+c) Fenais da Ajuda, concelho da Ribeira Grande;
+
+d) Rabo de Peixe, concelho da Ribeira Grande;
+
+e) Terra-Chã, concelho de Angra do Heroísmo.
+
+4- Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 7 de janeiro de 2019. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

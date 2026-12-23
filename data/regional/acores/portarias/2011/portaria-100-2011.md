@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '3518'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-176-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-176-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/100-2011-31823635
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/100-2011-31823635
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-176-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 05ec8dc88287f76dcccff224e5e5f6180060ab748f30387fc65b11e543ff3673
+  source_sha256: 49fca17ec0c9c9aa4548e95d45c255d8b0ee8563928c1f2cb4dff65dba265db6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:55Z'
+  checked_at: '2026-12-23T01:23:32Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 100/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-176-S0.pdf)
+
+Considerando o Regime de enquadramento das políticas de juventude na Região Autónoma dos Açores, plasmado no Decreto Legislativo Regional n.º 18/2008/A, de 17 de Julho;
+
+Considerando as atribuições prosseguidas pelo Governo com vista a incentivar e promover a formação e a criatividade dos jovens, como forma de estimular novas oportunidades e a emergência de valores de diferentes áreas artísticas, bem como de emancipação e impulso ao Empreendedorismo;
+
+Considerando a permanente necessidade de criação de efetivas oportunidades de promoção e de divulgação do trabalho de jovens criadores, por vezes, com dificuldade de acesso a circuitos culturais;
+
+Considerando a experiência muito positiva e o impacto das duas primeiras edições do Concurso Labjovem, promovido pela Direcção Regional da Juventude, que permitiu a jovens artistas açorianos, a jovens residentes nos Açores e a jovens descendentes de açorianos até à
+
+3.ª geração a possibilidade de mostrar o seu trabalho criativo;
+
+Manda o Governo Regional dos Açores, pelo Secretário Regional da Presidência, ao abrigo da alínea c) n.º 7 do artigo 5.º do Decreto Regulamentar Regional n.º 25/2008/A, 31 de Dezembro, e atendendo ao estabelecido na alínea b) n.º 3, do artigo 56.º do Decreto Legislativo Regional n.º 18/2008/A, de 17 de Julho, o seguinte:
+
+1.É criado o Concurso Labjovem.
+
+2.A execução do Concurso Labjovem é feita pela Direcção Regional da Juventude (DRJ).
+
+3.A DRJ pode, mediante a celebração de protocolo, fazer participar associações juvenis na gestão do Concurso Labjovem.
+
+4.O presente diploma entra em vigor com sua publicação.
+
+Secretário Regional da Presidência.
+
+Assinada em 13 de Dezembro de 2011
+
+O Secretário Regional da Presidência, André Jorge Dionísio Bradford.

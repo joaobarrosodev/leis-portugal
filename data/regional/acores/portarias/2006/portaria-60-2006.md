@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '972'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S1.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/60-2006-31351295
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/60-2006-31351295
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0066cc461fbbce42af7c54f579bd2e0a9d3248525a7045d4103f47ba8dfc22ad
+  source_sha256: bc96c793fc4e0f71d683f4a94b378e871c03152ac4761078b3602f1bfb83f320
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,55 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:12Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 60/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S1.pdf)
+
+Com a publicação da Portaria n.º 45/2001, de 5 de Julho, foi aprovado o Regulamento do Regime de Apoio à Cessação Definitiva de embarcações de pesca por demolição, no âmbito do PRODESA – Programa Operacional de Desenvolvimento Económico e Social dos Açores.
+
+Verifica-se, no entanto, a necessidade, de prolongar o pra~zo para entrega das candidaturas, em consequência, de um reforço da programação financeira para esta acção;
+
+Ao abrigo do disposto na alínea a) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e no n.º 2 do artigo 15.º do Decreto Regulamentar Regional n.º 38--A/2004/A, de 11 de Dezembro, manda o Governo da Região Autónoma dos Açores, pelo Subsecretário Regional das Pescas, o seguinte:
+
+###### Artigo 1.º
+
+Alteração à Portaria n.º 45/2001, de 5 de Julho O n.º 5 do artigo 7.º do Regulamento de Aplicação da Acção-
+
+- Cessação definitiva de embarcações, por demolição, da Medida 2.4 – Ajustamento do Esforço de Pesca, Eixo 2 -
+
+- Incrementar a Base Produtiva Regional, que se encontra publicado em anexo à Portaria n.º 45/2001, de 5 de Julho, alterada pela Portaria n.º 7 /2002, de 31 de Janeiro, passa a ter a seguinte redacção:
+
+“Artigo 7.º
+
+Candidaturas
+
+5. O fecho das candidaturas ocorrerá em 30 de Junho para as embarcações de pesca local e costeira e, excepcionalmente, até 31 de Outubro de 2006, para as embarcações costeiras que se dedicam a pesca do atum com salto e vara."
+
+###### Artigo 2.º — Eficácia retroactiva
+
+A presente portaria produz efeitos a partir de 1 de Janeiro de 2000.
+
+###### Artigo 3.º — Entrada em vigor
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional do Ambiente e do Mar.
+
+Assinada em 23 de Junho de 2006.
+
+O Subsecretário Regional das Pescas, Marcelo Leal Pamplona.

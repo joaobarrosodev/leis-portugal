@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '59'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-003-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/3-2007-31359463
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/3-2007-31359463
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0f84bd9e25fbaf5905511fcdbbc65ec08ee60b8de06972d677571178b93e7aa4
+  source_sha256: 8be6f085520a621def8535f388691627412e83bc4341d871cc741ec6e591a107
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:33Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 3/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-003-S0.pdf)
+
+Com a publicação do Decreto Legislativo Regional n.º 14//2005/A, de 5 de Julho, compete ao Conselho de Governo, ao abrigo do artigo 33.º, determinar os valores de apoio à actividade competitiva de âmbito internacional.
+
+Assim, em conformidade com o projecto de desenvolvimento desportivo apresentado pelo Sporting Club da Horta e conforme documentação em processo;
+
+Nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Apoiar, nos termos do artigo 33.º do Decreto Legislativo Regional n.º 14/2005/A, de 5 de Julho, o Sporting Club da Horta no projecto de desenvolvimento desportivo de actividade competitiva de âmbito internacional, para participar na Taça Challenge 2006/2007 Fase eliminatórias 1/16 final, Andebol Sénior Masculino.
+
+2. Determinar que o apoio total para esta eliminatória é de € 13.471,00 (treze mil quatrocentos e setenta e um euros), a suportar pelo orçamento do Fundo Regional do Desporto.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 5 de Janeiro de 2007. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

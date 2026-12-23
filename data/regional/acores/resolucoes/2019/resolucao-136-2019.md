@@ -17,17 +17,16 @@ official_date: '2019-12-19'
 publication_date: '2019-12-26'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 152/2019, de 2019-12-26, Pág. 3462 - 3462
-  number: 152/2019
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 152, de 2019-12-26, Pág. 3462 - 3462
+  number: '152'
   series: I
   supplement: null
   pages: 3462-3462
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2019/12/26/127504213.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -48,18 +47,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/136-2019-127504213
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:08:32Z'
+  retrieved_at: '2026-12-23T01:21:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 34ccc6745ce861f973a0c5205d6f961ee51429e8fb12ee53b57cdc5e0ce7c1a1
+  source_sha256: 7ea1de4c45d7aa21fb31f94065dabc57315892f061fd1935311c40b8050408c9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:08:32Z'
+  generated_at: '2026-12-23T01:21:48Z'
   notes: null
 reuse:
   status: permitted
@@ -75,15 +74,35 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:32Z'
+  checked_at: '2026-12-23T01:21:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Resolução n.º 136/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Resolução do Conselho do Governo n.º 136/2019 de 26 de dezembro de 2019
+
+O Governo Regional dos Açores tem vindo a concretizar uma ampla reestruturação do setor público empresarial da Região Autónoma dos Açores.
+
+Uma das vertentes da referida reestruturação incide sobre as participações da Região Autónoma dos Açores em entidades societárias e não societárias, já definida e plasmada na Resolução do Conselho do Governo n.º 74/2018, de 20 de junho.
+
+A outra vertente da reestruturação do setor público empresarial regional incide no reforço da solidez financeira das empresas detidas pela Região Autónoma dos Açores.
+
+Nesse âmbito, em 2017 e 2018, foram aprovados e realizados aumentos de capital, em algumas empresas do SPER, permitindo assim o fortalecimento da situação líquida das empresas e uma maior robustez financeira.
+
+Em conformidade, a presente resolução visa autorizar um aumento do capital social da Lotaçor – Serviço de Lotas dos Açores, S.A., em € 350.000,00 (trezentos e cinquenta mil euros).
+
+O presente reforço financeiro irá possibilitar à empresa o regular cumprimento do seu objeto social de realização de todas as operações relativas à primeira venda de pescado e respetivo controlo e a exploração, gestão e administração das lotas e também dos portos e núcleos de pesca sob a coordenação da autoridade portuária para o setor das pescas, bem como a exploração das instalações e dos equipamentos frigoríficos destinados a congelação, conservação, distribuição e comercialização de pescado na Região Autónoma dos Açores.
+
+Assim, no uso da competência que lhe é atribuída pelas alíneas a), f) e h) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1 - Autorizar a transferência de € 350.000,00 (trezentos e cinquenta mil euros) para aumento de capital social na Lotaçor – Serviço de Lotas dos Açores, S.A..
+
+2 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada. em 19 de dezembro de 2019. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

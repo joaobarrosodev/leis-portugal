@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '46'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5-2001-31055598
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5-2001-31055598
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5dc3bb0611924cef5ef678e9854cc34d3c679bda0f9088d20153da8c6dacb999
+  source_sha256: fdbf8ad64fbc0ccdf1de28a6baede1bf5224b21b49a249192ba7712680ef3d2d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:19Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-004-S0.pdf)
+
+Em cumprimento do disposto nos n.ºs 2 e 3 do artigo 23.º do Regulamento de Concurso do Pessoal Docente, aprovado pelo Decreto Regulamentar Regional n.º 1-A/2000/A, de 3 de Janeiro, manda o Governo Regional, pelo Secretário Regional da Educação e Cultura, o seguinie:
+
+1. Para o ano escolar de 2001/2002 podem candidatar--se ao concurso externo para os quadros de zona pedagógica indivíduos detentores de nabilitação própria para as seguintes disciplinas:
+
+a)
+
+b)
+
+Educação musical para o 2.º ciclo do Ensino Básico;
+
+5.º Grupo do 3.º ciclo do Ensino Básico e Ensino Secundário:
+
+c) Informática do 3.º ciclo do Ensino Básico e Ensino Secundário;
+
+Educação Moral e Religiosa Católica:
+
+Ensino Vocacional da Música nos Conservatórios Segionais.
+
+a)
+
+e)
+
+2. São consideradas no concurso externo, tai como consta do n.º 3 do artigo 22.º do Regulamento de Concurso dê Pessoal Docente, todas as vagas dos quadros de escola e de zona pedagógica não preenchidas pelo concurso interno.
+
+3. Érevogadaa Portaria n.º 12/2000, de 3 de Fevereiro.
+
+Secretaria Regional da Educação e Cultura.
+
+Assinada em 15 de Janeiro de 2001.
+
+O Secretário Regional da Educação e Cultura, José Gabriel do Alamo de Meneses.

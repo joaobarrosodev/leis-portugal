@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '180'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-021-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/38-1979-31000055
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/38-1979-31000055
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 87c6f5d816eb3816fde1d185f74e3a8b7f857bc66691aae0ae3c95e902388964
+  source_sha256: 21aca48a8bc1e3e7f216aeae9118f00281107f88257d86ed762353c89b3b60e7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:45Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 38/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-021-S0.pdf)
+
+A situação actual da produção e do comércio de bananas na Região aconselha a que se tomem medidas que visem a disciplina do seu circuito comercial.
+
+Para o efeito, tiveram-se em especial atenção as modificações registadas nas condições de comercialização deste produto, introduzindo as alterações que a
+
+análise do comportamento do mercado torna aconselháveis.
+
+Nestes termos manda o Governo Regional dos Açores, pelo Secretário Regional do Comércio e Indústria, ao abrigo do disposto na alínea d) do n.º 1 do Artigo
+
+229.º da Constituição, o seguinte:
+
+1— Os preços e margens de comercialização máximas para as bananas de produção Regional, são os seguintes, por quilograma:
+
+— Preço de venda ao retalhista 33500
+
+— Margem de comercialização do retalhista 7850
+
+— Preço máximo de venda ao público 42850
+
+2 — As margens máximas para a comercialização de bananas provenientes do exterior da Região são as seguintes, por quilograma:
+
+— Armazenista/Importador 4550
+
+— Retalhista 7800
+
+3 — É sempre obrigatória a passagem de factura pelo produtor, armazenista/importador, e ainda pelo retalhista, sempre que solicitada pelo comprador.
+
+3 — Fica revogada a Portaria n.º 2,79 de 20 de Fevereiro bem como a Portaria n.º 72,78 na parte que lhe é correspondente.
+
+5 — Esta Portaria entra em vigor no dia 1 de Agosto
+
+de 1979.
+
+Secretaria Regional do Comércio e Indústria, 24 de Julho de 1979. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros:lveiros.

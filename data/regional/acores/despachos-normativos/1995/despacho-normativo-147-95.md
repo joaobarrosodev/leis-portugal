@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '423'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/147-1995-30914428
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/147-1995-30914428
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6280ea41f9bf06cc3eac8fa2f66a1f9cb2ca06a4139425c46c473becf8062fa0
+  source_sha256: d996a9cf92ddfdf1e4f93b99c827259458ee8332afddfa76b8129b26fd3b278b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,155 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:40Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 147/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-025-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º, do Decreto Regulamentar Regional n.º 2/95/A, de 6 de Fevereiro e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento da Secretaria Regional do Turismo e Ambiente:
+
+e 000 0000 0 10 01 1 VD A
+
+DC DS = - REFORÇOS po
+
+“E A ID CE. NA = DESIGNAÇÕES = ANULAÇÕES + “PP UU. INSCRIÇÕESCI) E]
+
+me q e q 0 O A
+
+” - = ”
+
+“08 = SECRETARIA REGIONAL DO TURISHO E AMBIENTE = ” “ = = “
+
+- 02 = DIRECÇÃO REGIONAL DE TURISMO a ” “ o! = CENTRO COMUM DA DIRECÇÃO REGIONAL DE TURISMO = “
+
+- pa . .
+
+- 01.60.00 = DESPESAS COM O PESSOAL: . “
+
+- 01.01.00 = REHUNERAÇÕES CERTAS E PERMANENTES: - -
+
+- OI.01.02 = PESSOAL ALEM DOS QUADROS - 1 800 « ” 01.01.03 = PESSOAL CONTRATADO A PRAZO - 250 «
+
+- 01.01.06 = PESSOAL EM QUALQUER OUTRA SITUAÇÃO = 3 000 + " 01.01.07 = GRATIFICAÇÕES = 1 900 .
+
+- 01.01.08 = REPRESENTAÇÃO . 600 «
+
+- o1.01.10 = SUBSIDIO DE REFEIÇÃO = 300 « ” = = “
+
+- oz = DELEGAÇÕES DE TURISHO . “
+
+- 01.00.00 = DESPESAS COM O PESSOAL: = “
+
+- 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: = “ ” 01.01.01 = PESSOAL DOS QUADROS = 2 400 -
+
+- GI.OI.10 = SUBSIDIO DE REFEIÇÃO = 200 “
+
+- OI.Oi.11 = SUBSIDIOS DE FERIAS E DE NATAL = soo ” “ 01.02.00 = ABONOS VARIAVEIS OU EVENTUAIS: - ”
+
+- 01.02.02 = HORAS EXTRAORDINARIAS = 2so - . 01.03.00 = SEGURANÇA SOCIAL: - “
+
+- 01.03.04 | = CONTRIBUIÇÕES PARA A SEGURANÇA SOCIAL = 700 “
+
+- = - “
+
+“03 = DIRECÇÃO REGIONAL DE AMBIENTE - pa po = = “
+
+” oi = CENTRO COMU DA DIRECÇÃO REGIONAL DE AMBIENTE = “ “ = DESPESAS CO O PESSOM.: = “
+
+- = REMUNERAÇÕES CERTAS E PERMANENTES: = “ ” = PESSOAL DOS QUADROS - 8oo -
+
+” = PESSOAL ALEM DOS QUADROS - 300 «
+
+- = PESSOAL EM QUALQUER OUTRA SITUAÇÃO - So » “ = = “
+
+- oz = DELEGAÇÕES DE AMBIENTE - -
+
+- 01.00.00 = DESPESAS CON O PESSOAL: = “
+
+- 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: - “
+
+- 01.01.03 = PESSOAL CONTRATADO A PRAZO 100 «
+
+- G1.02.00 = ABONOS VARIAVEIS OU EVENTUAIS: «
+
+- 01.02.02 = HORAS EXTRADRDINARIAS 100 pn "so = DESPESAS DO PLANO “
+
+PR ro rar DT is rol sli alo doa aee nie ole ateete ao areia onto leateleledete telado]
+
+DC Ds = = REFORÇOS “
+
+-E A ID CE NAs DESIGNAÇÕES - ANULAÇÕES a "PP V uv , = INSCRIÇÕESCI) .
+
+CNC O Cana DA NAUM RECEM OA DA mm et
+
+” :8 AMBIENTE = -
+
+“ - -
+
+“ o1 CONSERVAÇÃO DA NATUREZA = -
+
+“ 07.00.00 AQUISIÇÃO DE BENS DE CAPITA: = .
+
+“ 07.61.00 INVESTIMENTOS: = -
+
+od 07.01.07 MATERIAL DE INFORMATICA = 4 000 w
+
+- = “
+
+- os SECRETARIA REGIONAL DO TURISMO E AMBIENTE = -
+
+- 4 = DESPESAS DO PLANO - «
+
+- 18 = OMBIENTE - -
+
+- o! = CONSERVAÇÃO DA NATUREZA = ”
+
+“ 08.00.00 = TRANSFERENCIAS DE CAPITAL: - “
+
+- 08.02.00 ADMINISTRAÇÕES PUBLICAS: = “
+
+- 08.02.05 ADMINISTRAÇÃO LOCAL - REGIÕES AUTONOMAS = “
+
+- z JUNTAS DE FREGUESIA \< e 000 »
+
+” 11.00.00 OUTRAS DESPESAS DE CAPITAL: = -
+
+- 11.02.60 DIVERSAS - 6 000 »
+
+- oz RECURSOS NATURAIS - pn
+
+- 06.00.00 OUTRAS DESPESAS CORRENTES: - po
+
+- 06.03.00 DIVERSAS - 12 000 «
+
+- 11.00.00 OUTRAS DESPESAS DE CAPITAL: = “
+
+- 11.02.00 DIVERSAS - 4 000 =
+
+- o3 = QUALIDADE DO AHBIENTE - “
+
+- 06.00.00 OUTRAS DESPESAS CORRENTES: - “
+
+- 06.03.00 DIVERSAS = 2 000 «
+
+- os = EDUCAÇÃO E DIVULGAÇÃO = “
+
+- 06.00.00 = OUTRAS DESPESAS CURRENTES: = - ” 06.03.00 DIVERSAS = 12 000 -
+
+“ = -
+
+cemnunemanmunanannannnna
+
+1 de Junho de 1995. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Joaquim José Santos de Bastos e Silva.

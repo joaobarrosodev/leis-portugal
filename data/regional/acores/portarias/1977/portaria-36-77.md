@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '197'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1977-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/36-1977-31006994
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/36-1977-31006994
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: edf81c535156b2b4b23c5b80e5277705d301a86de4b4f12b2de67b8e80a8259a
+  source_sha256: 5207dab3d40e38aa30b8c8560b79e8b4496ccae73ccf6f853b7061522dc4afdb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:56Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 36/77
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1977-016-S0.pdf)
+
+A necessidade de aperfeiçoar as normas de comercialização de peixe fresco, de modo a permitir um preço de venda ao público que se ajuste tanto quanto possível aos proventos auferidos pelo consumidor, salvaguardando ao mesmo tempo os interesses dos produtores, levou o Governo Regional a proceder a um estudo profundo com vista à fixação de margens de lucro a estabelecer, sobre o preço de aquisição nas lotas.
+
+As margens agora encontradas, permitirão uma retribuição justa a quem se dedicar à comercialização do pescado, ao mesmo tempo que incentivará a produção, uma vez que o comerciante receberá em função da quantidade e não do preço do produto em lota.
+
+Assim, usando a faculdade conferida pela alínea c) do Art.º 33 do Estatuto Provisório da Região Autónoma dos Açores, manda o Governo Regional através da Secretaria Regional do Comércio e Indústria o seguinte:
+
+1.º As margens de lucro liquido do Comércio retalhista, por quilograma, sobre o preço de aquisição do pescado nas lotas, são as seguintes:
+
+a) até 20800
+
+b) de 20801 a 30800
+
+c) de 30801 a 75$00 -
+
+d) de 75$01 a 100800
+
+e) Superior a 100$00 ---———........
+
+f) Albacora e cherne, quando vendi-
+
+6$00 fixos
+
+dos à posta e limpos----------------. S0%
+
+g) Outras espécies quando vendidas à
+
+posta e limpos ------=-—-—-———-——..... 40%
+
+2.º Fica revogado o n.º 2 da Portaria 7/77.
+
+3.º Este diploma entra em vigor na data da sua publicação.
+
+Secretaria Regional do Comércio e Indústria aos 2 de Novembro de 1977. — O Secretário Regional, Américo Natalino de Veiros.
+
+ii rd ia SO a RR e NUA RA SETAS ASSAR Aa
+
+no ana an a)

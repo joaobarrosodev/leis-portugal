@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '436'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/125-1993-30917688
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/125-1993-30917688
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1167884c2151b2c5701be594729af909e129494f3dd2e4444dc7bc30046a344c
+  source_sha256: adcebf5e6ba54a4f7cd8aaa37d54b398a7330a2ded02fb8311f039f277060f1c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:02Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 125/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-025-S0.pdf)
+
+Considerando a densidade do coelho na ilha do Pico;
+
+Considerando os prejuízos que continuam a ser causados nas áreas plantadas com vinha, por aquela espécie.
+
+Ao abrigo do disposto no n£ 2 do artigo 20.º do Decreto Legislativo Regional nº 11/92/A, de 15 de Abril, determino o seguinte:
+
+1. Fica permitida a caça ao coelho, com o uso do candeio, nas áreas plantadas com vinha e terras de cultura na ilha do Pico.
+
+2. Este diploma produz efeitos a partir de 1 de Julho do corrente ano, até 30 de Junho de 1994,
+
+4 de Junho de 1998, - O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

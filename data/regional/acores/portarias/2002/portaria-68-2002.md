@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: 849-853
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2002-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/68-2002-31098806
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/68-2002-31098806
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6be2cdda849395d21aaee6557471169a6ed21e0713847a08208596f077fc1cb5
+  source_sha256: 82c5413fdef09ae25ebd6c922ebf02e8d01f2ed7dd378494d4b894b16efe2786
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,20 +74,55 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:37Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 68/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-029-S0.pdf)
+
+Considerando a Portaria n.º 68/99, de 10 de Agosto, com as alterações introduzidas pela Portaria 82/99, de 25 de Novembro, Portaria 19/2000, de 23 de Março, Portaria n.º 64/(2000, de 14 de Setembro, e Portaria 34/2001, de 21 de Junho, que atribui uma comparticipação aos proprietários de bovinos portadores de tumores malignos;
+
+Considerando que é necessário proceder a algumas alterações do regime ali previsto;
+
+Assim, ao abrigo da alínea z) do artigo 60.º do Estatuto Político Administrativo da Região Autónoma dos Açores, manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+São alterados os artigos 1.º e 6.º da Portaria n.º 68/99, de 10 de Agosto, com as alterações introduzidas pela Portaria n.º 82/99, de 25 de Novembro, Portaria n.º 19/2000, de 23 de Março, Portaria n.º 64/2000, de 14 de Setembro, e Portaria n.º 34/2001, de 21 de Junho, que passam a ter a seguinte redacção:
+
+“Artigo 1.º
+
+Aos proprietários de bovinos portadores de tumores malignos, identificados externamente ou no matadouro,
+
+e abatidos até 31 de Dezembro do ano de 2000, é devida uma comparticipação financeira no valor de 300€.
+
+Artigo 6.º
+
+Os encargos resultantes do estipulado na presente portaria serão suportados pelo orçamento da Direcção Regional do Desenvolvimento Agrário, através do capítulo 40, programa 01 - fomento agrícola, projecto 01.04 — reduzir custos de exploração agricola.”
+
+###### Artigo 2.º
+
+É revogada a Portaria n.º 34/2001, de 21 de Julho.
+
+###### Artigo 3.º
+
+O presente diploma entra em vigor no dia imediato ao da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 8 de Julho de 2002.
+
+O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.

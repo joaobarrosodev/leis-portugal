@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1396'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-048-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-048-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/92-2003-31181176
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/92-2003-31181176
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-048-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3a5935aee849178d0b0a836eab2a502b5840d2acac0e4f64c1998adb6d28b8bd
+  source_sha256: 7fc1bf80b1a1a9389ec0cb265a31208e2cfde191079b4f3c242f366688c0764d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:50Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 92/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-048-S0.pdf)
+
+Na sequência da transferência dos serviços periféricos da área da educação para a administração regional autónoma, operada pelo Decreto-Lei n.º 338/79, de 25 de Agosto, o pagamento das comparticipações de invalidez e velhice a que, nos termos do Decreto-Lei n.º 177/73, de 17 de Abril, teriam direito os subscritores da então Obra Social do Ministério da Educação que foram transferidos para os novos quadros foi assumido pela administração regional.
+
+Com a criação do Fundo Regional de Acção Social Escolar (FRASE), operada pelo Decreto Regulamentar Regional n.º 10/80/A, de 12 de Março, passou aquele fundo a processar os respectivos encargos. Com a extinção do FRASE, operada pelo Decreto Legislativo Regional n.º 11/2003/A, de 27 de Março, a responsabilidade pelo pagamento daquelas comparticipações passou para a Direcção Regional da Educação.
+
+Assim, importa agora regulamentar a forma como as comparticipações serão processadas no novo enquadramento jurídico criado, procedendo-se à sua indexação ao ordenado mínimo regional por forma a evitar a sua degradação futura.
+
+Manda o Governo Regional, pelo Secretário Regional da Presidência para as Finanças e Planeamento e pelo Secretário Regional da Educação e Cultura, nos termos das disposições conjugadas do artigo 8.º do Decreto-Lei n.º 177//73, de 17 de Abril, e do n.º 5 do artigo 15.º do Decreto-Lei n.º 338/79, de 25 de Agosto, o seguinte:
+
+1. Nos termos do n.º 2 do artigo 5.º do Decreto Legislativo Regional n.º 11/2003/A, de 27 de Março, o pagamento dos subsídios de invalidez e velhice a que se refere a alínea c) do n.º 1 do artigo 3.º do Decreto-Lei n.º 177/73, de 17 de Abril, é suportado pelo orçamento regional, através das verbas afectas à Direcção Regional da Educação, até à completa extinção daquela obrigação.
+
+2. O valor dos subsídios a que se refere o número anterior é o resultante da aplicação da tabela constante do anexo à presente portaria, da qual faz parte integrante.
+
+3. É revogada a Portaria n.º 79/99, de 28 de Outubro.
+
+4. A presente portaria produz efeitos a 1 de Setembro de 2003.
+
+Presidência do Governo e Secretaria Regional da Educação e Cultura.
+
+Assinada em 10 de Setembro de 2003.
+
+O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Amaral. - O Secretário Regional da Educação e Cultura, José Gabriel do Álamo de Meneses.
+
+a) Valores em percentagem do valor mais elevado do ordenado mínimo regional.
+
+Anexo
+
+Tabela a que se refere o n.º 2 do presente diploma

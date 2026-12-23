@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '26'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-003-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/12-2005-31223949
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/12-2005-31223949
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5b04485f9c98769d5eff4e0ea60afadcdb5f78982dda694209b1d7946eeac8e0
+  source_sha256: f8577badf1b4cd0849164e4a1dbcc992ded48ac25105a043bdcf8e793fcb9e1d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:02Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 12/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-003-S0.pdf)
+
+Considerando que a Administração deverá, sempre que possível, adoptar procedimentos que garantam a celeridade, a economia e a eficiência das suas decisões, por forma a prosseguir eficazmente a realização do interesse público;
+
+Considerando que a Secretaria Regional da Habitação e Equipamentos é o departamento do Governo Regional dos Açores a quem está cometida a execução, tendencial, de todas as obras públicas levadas a efeito pela Administração Regional.
+
+Assim, nos termos das alíneas a), b), r), z) e aa) do artigo
+
+60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas do artigo 35.º e seguintes do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 442/91, de 15 de Novembro, na redacção dada pelo Decreto-Lei n.º 6/96, de 31 de Janeiro, e da alínea e) do n.º 1 do artigo 9.º do Decreto Legislativo Regional n.º 3/2004/A, de 28 de Janeiro, e da alínea
+
+a), do n.º 1 do artigo 17.º do Decreto Regulamentar Regional n.º 9/2004/A, de 26 de Março, o Conselho do Governo resolve:
+
+1. Delegar no Secretário Regional da Habitação e Equipamentos, Dr. José António Vieira da Silva Contente, com poderes de subdelegação, competências:
+
+a) Para, no âmbito das empreitadas de obras públicas cuja preparação e execução esteja, ou venha a ser, cometida à Secretaria Regional da Habitação e Equipamentos, praticar todos os actos que o Regime Jurídico das Empreitadas de Obras
+
+Públicas, aprovado pelo Decreto-Lei n.º 59/99, de 2 de Março, atribui ao dono da obra, incluindo a autorização das respectivas despesas, independentemente do seu valor;
+
+b ) Para praticar todos os actos que o Decreto-Lei n.º 197/99, de 8 de Junho, comete à entidade pública contratante, incluindo a autorização das respectivas despesas, independentemente do seu valor, quando se tratem de locações, prestações de serviço e aquisição de bens associadas à
+
+prossecução ou realização das empreitadas de obras públicas, referidas na alínea anterior.
+
+2. A presente resolução aplica-se as contratos e procedimentos de contratação em curso.
+
+3. É revogada a Resolução n.º 64/2002, de 11 de Abril.
+
+4. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Horta, 16 de Novembro de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1322'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-085-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-085-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/79-2013-31960440
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/79-2013-31960440
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-085-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 352e7176cba6eb2894d94194377286e86667491d87f64c10b2b7a40d89c3f674
+  source_sha256: f97ef04f078cad305363c9d47a929fd07e1264401db1a0d5adf2f3c53f72682d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:08Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 79/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-085-S0.pdf)
+
+A Região Autónoma dos Açores é proprietária de um imóvel, na freguesia e concelho de Vila do Porto, onde outrora funcionou o antigo Externato de Santa Maria, transferido do domínio público aeroportuário do Estado pelo Decreto-Lei n.º 208/2005, de 29 de novembro;
+
+A utilização do referido imóvel foi cedida, a título precário, em 1990 ao Corpo Nacional de Escutas, que o utiliza, desde então, como sede;
+
+Tendo sido solicitada a conversão da cedência em definitiva do mencionado prédio;
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e dos artigos 6.º e seguintes do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, o Conselho do Governo resolve:
+
+1 – Autorizar a cedência, a título definitivo e gratuito, à Associação Alerta, entidade que gere o património do Corpo Nacional de Escutas nos Açores, do imóvel que o Agrupamento do Aeroporto de Santa Maria do Corpo Nacional de Escutas e a Junta de Núcleo de Santa Maria vêm utilizando, desde 1990, a título precário.
+
+2 – O imóvel referido no número anterior está inscrito na matriz predial sob o artigo urbano 1254.º, descrito na competente Conservatória do Registo Predial com o número 2370/20121012 e inscrito a favor da Região pela Ap. 2252 de 2012.10.12.
+
+3 – O prédio objeto da presente cedência destina-se a sede social das associações nele instaladas e ao desenvolvimento das respetivas atividades, ficando sujeito às restrições ao direito de propriedade previstas no artigo 8.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, designadamente a reversão do mesmo para o património da Região em caso de incumprimento das condições da cessão.
+
+4 – O auto de cessão será efetuado pela Direção de Serviços do Património, o qual constitui título bastante para efeitos de registo.
+
+5 – A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 23 de julho de 2013. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 660-600
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-021-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-2018-114712880
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-2018-114712880
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5608d2c30239f3047f16150c122e939c8d5fb2f9e7adcd7d9603ee9d36ff5ecb
+  source_sha256: f36b6657e480b3e438c36fdc3d3cebf4a318ccac2ab9d8618f65f3076ef539e2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,43 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:59Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 12/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-021-S0.pdf)
+
+Considerando os objetivos traçados na Portaria n.º 233/2016 de 1 de março, para o ano de 2016;
+
+Considerando novamente a necessidade de manter por mais um ano o modelo de concessão de apoios à preparação e participação das Seleções Açores nos Jogos das Ilhas, mais concretamente para os Jogos das Ilhas “Sicília 2018”;
+
+Considerando a orgânica da Secretaria Regional da Educação e Cultura, constante do Decreto Regulamentar Regional n.º 8/2013/A, de 17 de julho;
+
+Considerando que o disposto no artigo 139.º do Código do Procedimento Administrativo, determina que a produção de efeitos de regulamentos administrativos depende da publicação no Jornal Oficial da Manda o Governo Regional, pelo Secretário Regional da Educação e Cultura, nos termos do artigo 44. º do Decreto Legislativo Regional n.º 21/2009/A, de 2 de dezembro, alterado e republicado pelo Decreto Legislativo Regional n.º 21/2015/A, de 3 de setembro, e da alínea b) do artigo 2.º do Anexo I do Decreto Regulamentar Regional n.º 8/2013/A, de 17 de julho, o seguinte:
+
+###### Artigo Único
+
+1. A Portaria n.º 233/2016 de 1 de março, mantém-se em vigor durante o ano de 2018.
+
+2. Os Jogos das Ilhas em 2018 serão realizados em Sicília e neles participarão as modalidades de atletismo, judo, karaté, natação, ténis de campo, ténis de mesa e vela, no feminino e masculino, e as modalidades de andebol, futebol e voleibol, no masculino.
+
+3. A presente portaria entra em vigor com efeitos a 1 de janeiro de 2018.
+
+Secretaria Regional da Educação e Cultura.
+
+Assinada a 20 de fevereiro de 2018.
+
+O Secretário Regional da Educação e Cultura, Avelino de Freitas de Meneses.

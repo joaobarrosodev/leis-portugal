@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '215'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/50-1996-30928714
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/50-1996-30928714
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8087709d0d268983ce0f1a429b9cdf5f69caf4d29a9c041b7a6d0cec732c75df
+  source_sha256: c7289f5385ef9418b87560e6002b733ffa288ded93b2d3db362c65a031a8ab68
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:16Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 50/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-014-S0.pdf)
+
+Considerando o pedido da Associação Cultural - Casa de São Jorge, de cedência de um imóvel, em Angra do Heroismo, para apoio a pessoas carenciadas que se desloquem à ilha Terceira, designadamente para tratamento e consultas de especialistas;
+
+Considerando que a Região Autónoma dos Açores dispõe, naquela cidade, de um imóvel, que não está a ser utilizado e serve ao fim pretendido pela referida Associação;
+
+Considerando, ainda, o apoio que o projecto da Associação Cultural - Casa de São Jorge suscita por parte da Secretaria Regional da Saúde e Segurança Social.
+
+Assim, ao abrigo da alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+Ceder à Associação Cultural - Casa de São Jorge, a título precário e gratuito, o prédio urbano, sito à Rua Recreio dos Artistas, 20 e 22, em Angra do Heroísmo, inscrito na matriz Predial da Freguesia da Sé sob o n.º 359 e descrito na Conservatória do Registo Predial de Angra do Heroísmo sob o n.º 401.
+
+A cedência, ora autorizada, destina-se à instalação de um projecto de apoio a pessoas carenciadas na sua deslocação à Ilha Terceira, designadamente para tratamento ou consultas de especialistas.
+
+Como contrapartida da cedência, ficam a cargo da cessionária as obras de recuperação e conservação do edifício.
+
+O imóvel regressa à posse e administração da Região se deixar de ser necessário ao fim para que é cedido, se não forem cumpridas a condições da cessão e, ainda, se a Região dele vier a necessitar.
+
+5- O auto de cessão, a elaborar pelos serviços competentes da Secretaria Regional das Finanças, Planeamento e Administração Pública, fixará as demais condições a que a presente cessão fica sujeita.
+
+Aprovada em Conselho, Angra do Heroísmo, 20 de Março de 1996. - O Presidente do Governo, Alberto Romão Madruga da Costa.

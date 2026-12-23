@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 1742-1742
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-071-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-071-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/70-2018-115357094
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/70-2018-115357094
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-071-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e178c1c9fccd1188abc2b3e2f1b67f7a53ba1dc244c5ebba7c1697c895769d4b
+  source_sha256: 47222d59e85a50cc750c68741a0e28e3f56b425c9b945b6a3a96f1085be222ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:15Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 70/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-071-S0.pdf)
+
+A SAUDAÇOR – Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A.
+
+(adiante, SAUDAÇOR, S.A.) tem como missão, entre outras, a prestação de serviços de interesse económico geral na área da saúde, o planeamento e a gestão do sistema regional de saúde e dos respetivos sistemas de informação, infraestruturas e instalações, bem como a realização de obras de construção, de recuperação e de reconstrução de unidades e serviços de saúde.
+
+Para a prossecução das suas atribuições é, pois, fundamental dotar a SAUDAÇOR, S.A. dos recursos económicos adequados.
+
+Assim, nos termos das alíneas c) e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugado com o disposto no artigo 18.º da Lei n.º 79/98, de 24 de novembro, alterada pela Lei n.º 62/2008, de 31 de outubro e pela Lei n.º 115/2015 de 28 de agosto, e na alínea e) do n.º 1 do artigo 23.º do Decreto Legislativo Regional n.º 1/2018/A de 3 de janeiro, o Conselho do Governo resolve:
+
+1 - Autorizar o Secretário Regional da Saúde a transferir para a SAUDAÇOR – Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A., de acordo com o regime de duodécimos, a dotação de € 300.000.000,00 (trezentos milhões de euros), ou a que resultar de eventuais revisões, inscrita no Orçamento da Região Autónoma dos Açores para o ano de 2018, da rubrica ‘Serviço Regional de Saúde’, Departamento 08, Capítulo 03, Divisão 01, Código 04.01.01, alíneas a), b) e c) do Orçamento para 2018, da Secretaria Regional da Saúde – Serviço Regional de Saúde.
+
+2 - A presente Resolução entra em vigor no dia seguinte à sua publicação.
+
+Aprovada em Conselho do Governo Regional, nas Velas, em 29 de maio de 2018. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

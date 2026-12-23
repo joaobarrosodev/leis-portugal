@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '198'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1981-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/79-1981-31000002
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/79-1981-31000002
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bf5e62c42b4686e5a1d5891cc94de19cf6eeb0021ec898048f86f6e14f968110
+  source_sha256: 4f6284f3d39a3c74d8d249e857d046dfa5d4a26c950e6e983d77e2ed078d37e1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:22Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 79/81
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1981-028-S0.pdf)
+
+Veriticando-se a entrada em vigor do Decreto Regulamentar Regional nº 25/81/A, de 15 de Abril, é a consequente revogação dos Decretos Regulamentares Regionais n.os 27/7774, de 26 de Outubro e 19/79/A, de 19 de Setembro, constatou-se a necessidade de adaptar a Resolução nº 25/80, aprovada pelo Governo Regional em LI de Março de 1980, ao novo normativo vigente.
+
+Assim, o Governo Regional resolve:
+
+1 — À contagem de tempo de bom e etectivo serviço, prevista no nº 4 do ar” 3º do Decreto Regulamentar Regional nº 25:81/A, de 15 de Abril, será sempre tida em conta uma só vez, ou quando toi ou é integrado o funcionário, ou, não tendo sido este 0 caso, na altura da promoçao.
+
+2 — Nenhum tunconário poderá beneficiar mais de u-na vez da redução de tempo de bom e efectivo serviço prevista no artº 5º do diploma mencionado no número amerior,
+
+3 — Para efeitos do nº 2 do artigo referido no número
+
+erior, só será contado o tempo de contratado quando
+
+O provimento seja feito em categoria imediatamente superior à de ingresso.
+
+4—Erev a Resolução nº 25/80, aprovada pelo Governo Regional em 11 de Março do mesmo ano.
+
+Aprovado pelo Governo Regional, em 22 de Julho de
+
+Presidência do Governo, 22 de Julho de 1981. — O Presidente do Governo Regional, João Bosco Mota Amaral.
+
+—— eee eee rea

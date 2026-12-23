@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '761'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-020-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/48-2004-31189413
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/48-2004-31189413
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e57c94fdb2c838dc980aa937331443f3436741ce52dbc341e913f45d5be5b0cc
+  source_sha256: 702dc21fdb27bbcb8bae1ca9df9bee26c3814a85465819948f5351e51d834aa3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:52Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 48/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-020-S0.pdf)
+
+As Resoluções n.ºs 32/2003, de 27 de Março, 73/2003, de 5 de Junho, e 95/2003, de 24 de Julho, aprovaram projectos de investimento no âmbito do SIDEP – Subsistema de Prémios, criado pelo Decreto Legislativo Regional n.º 26//2000/A, de 10 de Agosto, e regulamentado pelo Decreto Regulamentar Regional n.º 5/2001/A, de 6 de Junho, determinando que os encargos resultantes dos referidos projectos seriam suportados através do orçamento privativo do Fundo Regional de Apoio às Actividades Económicas (FRAE), nos termos da alínea e) do artigo 2.º do Decreto Legislativo Regional n.º 31/2002/A, de 17 de Julho, que estabeleceu como uma das atribuições do FRAE assegurar o processamento e pagamento dos apoios financeiros atribuídos ao abrigo dos diversos sistemas de incentivos, de âmbito regional e nacional, cuja gestão na Região seja da responsabilidade do departamento do Governo Regional com competência em matéria da economia.
+
+No entanto, torna-se conveniente conferir uma execução financeira mais adequada às verbas afectas ao pagamento dos incentivos concedidos no âmbito do SIDEP – Subsistema de Prémios;
+
+Assim,
+
+Nos termos das alíneas a) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e sob proposta do Secretário Regional da Economia, o Conselho do Governo resolve:
+
+1. O n.º 2 das Resoluções n.º 32/2003, de 27 de Março, n.º 73/2003, de 5 de Junho, e n.º 95/2003, de 24 de Julho, passa a ter a seguinte redacção:
+
+“2 - Os encargos resultantes dos referidos projectos serão suportados pelo orçamento privativo do Fundo Regional de Apoio às Actividades
+
+Económicas (FRAE), nos termos da alínea e)
+
+do artigo 2.º do Decreto Legislativo Regional n.º 31/2002/A, de 17 de Julho, ou pelo Programa 10 – Sistemas de Incentivos, do Plano da Região”.
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Velas - São Jorge, 28 de Abril de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

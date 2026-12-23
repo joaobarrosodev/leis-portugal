@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1207'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/73-1998-31019948
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/73-1998-31019948
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 17b58d16dbe721e2159079c3232bfa308f663aae526dbfcca837921038fbc0b2
+  source_sha256: 3b432d95e9a09e80de88bfa8dc76ddde399a3f54905d73a605308342ded8a4e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,51 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:14Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 73/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-045-S0.pdf)
+
+Considerando que a Portaria n.º 29/98, de 9 de Julho, atribui uma comparticipação aos animais da espécie bovina que sejam portadores de carcinomas malignos apresentados apara abate, após a sua entrada em vigor;
+
+Considerando que esta medida visa compensar a perda económica significativa para os agricultores proprietários de animais portadores de carcinomas malignos;
+
+Considerando que esta medida não abrange os proprietários de animais portadores de carcinomas malignos e abatidos antes da entrada em vigor da Portaria n.º 29/98, de 9 de Julho, o que provocou situações de desigualdades;
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura, Pescas e Ambiente, no uso dos poderes conferidos pela alínea 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma 'dos Açores, o seguinte:
+
+###### Artigo 1.º
+
+Aos proprietários de bovinos portadores de carcinomas malignos, que foram abatidos e rejeitados, entre 1 de Abril de 1998 e a entrada em vigor da Portaria n.º 29/98, de 9 de Julho, é atribuída a comparticipação prevista na referida portaria.
+
+###### Artigo 2.º
+
+1-0 procedimento para atribuição da comparticipação referida no artigo anterior segue a tramitação prevista na Portaria n.º 29//98, de 9 de Julho, com as necessárias adaptações.
+
+2-Os pedidos de pagamento serão entregues nos serviços da Direcção Regional de Desenvolvimento Agrário.
+
+Os encargos resultantes do estipulado na presente portaria serão suportados pelo orçamento da Secretaria Regional da Agricultura, Pescas e Ambiente, canítulo 40 — plano de investimentos, programa 1 — fomento agricola, projecto 1.2 — santdade animal e vegetal.
+
+###### Artigo 4.º
+
+A presente portaria produz efeitos no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Agricultura, Pescas e Ambiente.
+
+Assinada em 23 de Outubro de 1998.
+
+O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.

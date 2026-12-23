@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '565'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-037-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/44-1993-30923998
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/44-1993-30923998
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 89fb2451430cc5371435dd1c060e9be29c1ec4d97594de1ea8146d28237c29f8
+  source_sha256: 3246e843baacf21824814b6f9e66782d70c70dcfd68ce30803e684f42014a99c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:59Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 44/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-037-S0.pdf)
+
+A Portaria n.º 1080-A/92, de 24 de Novembro, actualiza os valores das prestações de invalidez e sobrevivência dos regimes da Segurança Social.
+
+Havendo necessidade de actualizar o subsídio de invalidez e velhice às ex-regentes escolares que, nos termos da alínea
+
+o) do nº 1 do artigo 3.º do Decreto-Lei n.º 177/73, de 17 de Abril, era atribuido peia obra Social do Ministério da Educação (competências transferidas para a região pelo Decreto-Lei n2 338/79, de 25 de Agosto) e atribuída ao Fundo Regional de Acção Social Escolar, pelo Decreto Regulamentar Regional nº 10/80/A de 12 de Março;
+
+Manda o Governo da Região Autónoma dos Açores pelos Secretários Regionais das Finanças, Planeamento e Administração Publica e da Educação e Cultura, o seguinte:
+
+1- Os subsídios de invalidez e velhice atribuídos pelo Fundo Regional de Acção Social Escolar são actuatizados para o valor resultante da aplicação da percentagem de 14% ao respectivo quantitativo mensal.
+
+2- A presente Portaria produz efeitos a 1 de Dezembro de 1992.
+
+Secretarias Regionais das Finanças, Planeamento e Administração Pública e da Educação e Cultura.
+
+Assinada em 17 de Maio de 1993.
+
+O Secretário Regional das Finanças, Planeamento e Administração Pública, Gualter José Andrade Furtado. - O Secretário Regional da Educação e Cultura, Aurélio Henrique Silva Franco da Fonseca.

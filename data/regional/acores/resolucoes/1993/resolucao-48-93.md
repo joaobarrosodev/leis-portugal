@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '298'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-018-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-018-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/48-1993-30930474
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/48-1993-30930474
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-018-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e666566b9a63cb5e2d2d79589890251f4fe828364638a2d20f53bfa1d37d9e16
+  source_sha256: 1c2c594bdd279e1cde9ac3cb3363e710732f72a1ec2453be7390af4553e6aee3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:40Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 48/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-018-S0.pdf)
+
+Considerando a necessidade de assegurar ao IIPA - Instituto de Investimento e Privatizações dos Açores - os meios financeiros indispensáveis à prossecução das suas atribuições.
+
+Assim, ao abrigo do disposto nas alíneas h) e 0) do artigo
+
+56.2 do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Autorizar o Fundo Regional de Abastecimento a afectar ao IIPA - Instituto de investimento e Privatizações dos Açores, verbas até ao montante de 70 711 534820.
+
+2- A programação das transferências a efectuar, nos termos do número anterior, será acordada entre o Fundo Regional de Abastecimento e o IIPA, dependendo a respectiva execução de prévia homologação do Secretário Regional das Finanças, Planeamento e Administração Pública e do Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia.
+
+3- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Horta, 21 de Abril de 1993. - O Presidente do Governo, João Bosco Mota Amaral.
+
+Designação
+
+Reforços
+
+Inscrições
+
+(Contos)
+
+Anulações
+
+(Contos)
+
+Despesas com o pessoal
+
+Remunerações certas e permanentes
+
+Subsídio de reintegração
+
+Abonos variáveis ou eventuais
+
+Ajudas de custo
+
+23 000

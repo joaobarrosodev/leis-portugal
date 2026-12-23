@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '700'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/125-1993-30929528
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/125-1993-30929528
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6e3e44a2da847073f78e301a87c8d0fe4c08f20ed61b5687b010d939d5694794
+  source_sha256: da5e3bbf8aa5612decb53c3d4e386124373c6215c81331b1ae63da62bd08272b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,79 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:28Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 125/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-045-S0.pdf)
+
+A conjuntura actual, que vem provocando uma diminuição das taxas de actividade num ou noutro sector mais vu nerável, exige a adopção de medidas especiais para sal vaguardar os níveis de emprego, que, apesar de tudo, não têm sido demasiadamente preocupantes.
+
+Porém, as situações de desemprego registadas, traduzidas pela pernanência, nos centros de emprego, de inscrições de candidatos que foram formalizadas nos últimos tempos, escondem problemas sociais e de subsistência familiar a que urge dar resposta consequente e imediata.
+
+Importa, por isso, implementar um pacote de medidas de prevenção aos efeitos do desemprego, tomando como base o conteúdo dos programas ocupacionais que têm vindo a ser implementados, com as alterações que a conjuntura sócio-
+
+- económica hoje, exige, aditando-lhes uma vertente de formação pré-qualificante.
+
+Assim, ao abrigo do disposto nas alineas e) e 4 do n.º 4 do artigo 2.º e no artigo 19.2 do Decreto Regional n.º 16/82/A, de 9 de Agosto, é tendo em conta o disposto no artigo 2.º do Decreto Legislativo Regional nº S88/A, de 11 de Março, o Govemo resolve:
+
+1 - Criar um programa, abreviadamente designado por MEFE, que integra as seguintes medidas especiais de fomento do emprego:
+
+a) Medida 1 - Ocupação de desempregados;
+
+b) Medida 2 - Formação profissional pré-qualificante.
+
+2 - A medida 1 visa proporcionar aos desempregados de longa duração, aos desempregados sazonais e aos jovens candidatos ao primeiro emprego uma actividade ocupacional, que permita a satisfação de necessidades de interesse colectivo ou incentive a criação de futuros empregos.
+
+3 - A medida 2 visa conferir formação profissional pré--Qualificante aos jovens candidatos ao primeiro emprego, com o objectivo de promover uma mais fácil inserção no mundo do trabalho e uma melhor perspectivação do seu futuro profissional.
+
+4 - Podem apresentar projectos para apoio, no âmbito do programa, quaisquer entidades públicas ou privadas, de acordo com a seguinte ordem de preferência:
+
+a) Empresas privadas, incluindo cooperativas;
+
+b) Empresas públicas;
+
+c) Instituições particulares de solidariedade social:
+
+do) Associações;
+
+e) Autarquias locais;
+
+h Organismos e serviços da Administração Pública Regional.
+
+5 - Os participantes nos projectos aprovados beneficiam dos seguintes apoios:
+
+a) Compensação de montante mensal equivalente ao valor mais elevado da remuneração mínima garantida por lei, no âmbito da medida 1;
+
+b) Bolsa de formação de montante equivalente a 70% do valor mais elevado da remuneração minima garantida por lei, no âmbito da medida 2.
+
+6 - Compete ao Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia:
+
+a) Definir os períodos de vigência das medidas, em função da evolução dos indicadores de emprego;
+
+b) Aprovar o regulamento do programa.
+
+7 - A coordenação e gestão do programa compete à Secretaria Regional da Juventude, Emprego, Comércio, Indústria e Energia.
+
+8 - A cobertura orçamental do programa é a seguinte:
+
+a) Através do orçamento privativo do Gabinete de Gestão Financeira do Emprego, no caso dos encargos com a execução da medida 1;
+
+b) Através do orçamento autónomo da segurança social, a parte da taxa social única devida pela entidade patronal, nos casos definidos pelo Secretário Regional da Saúde e Segurança Social;
+
+c) Através de co-inanciamento pelo Fundo Social Europeu, no caso dos encargos com a execução da medida 2.
+
+Aprovada em Conselho, Ponta Delgada, 3 de Novembro
+
+de 1993. - O Presidente do Govemo, João Bosco Mota Amaral

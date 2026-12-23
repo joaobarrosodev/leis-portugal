@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 1189-1189
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2020-050-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2020-050-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/93-2020-130822288
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/93-2020-130822288
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2020-050-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8ac57bc15f3ea27a59de186eb6ecd2781dd99947e8e0c1e224c9c9d6e9b4a37c
+  source_sha256: 005727a43923635cb0c60db0a570d588716b2781e9c78ba14acd13d22c2c9d75
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:39Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 93/2020
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2020-050-S0.pdf)
+
+Considerando a emergência de saúde pública de âmbito internacional, declarada pela Organização Mundial de Saúde, no dia 30 de janeiro de 2020, bem como a classificação da doença COVID-19, causada pelo coronavírus SARS-CoV-2, como uma pandemia, no dia 11 de março de 2020;
+
+Considerando que as medidas profiláticas estabelecidas com vista à contenção do surto deste coronavírus implicam efeitos diretos na vida económica das empresas regionais;
+
+Considerando que é importante promover medidas que visem mitigar os efeitos desfavoráveis da suspensão da atividade económica e trazer liquidez às empresas e empresários da Região;
+
+A presente resolução visa introduzir alterações na metodologia definida para apresentação de pedidos de pagamento no âmbito do Competir+, promovendo assim um acesso mais facilitado aos apoios atribuídos às empresas regionais com projetos aprovados no âmbito deste sistema de incentivos.
+
+Assim, nos termos das alíneas a) e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1 – Aumentar o número de pedidos de pagamento que podem ser apresentados ao abrigo do Sistema de Incentivos para a Competitividade Empresarial – Competir+, a que se referem os n.os 2 e 4 do artigo
+
+15.º do Decreto Legislativo Regional n.º 12/2014/A, de 9 de julho, na redação conferida pelo Decreto Legislativo Regional n.º 9/2016/A, de 18 de maio, para até 10 (dez) pedidos de pagamento, cujo valor mínimo deve corresponder a 5% do investimento elegível do projeto, não podendo ser inferior a 10%, o valor do investimento a ser justificado no pedido de pagamento final.
+
+2 – A presente resolução produz efeitos à data da sua aprovação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 1 de abril de 2020. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '812'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-052-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-052-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/182-1989-30947736
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/182-1989-30947736
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-052-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 29d4bb48ff1f320b5b044a79e943d2434588a9c7c0e7212805869cedc3ff0a85
+  source_sha256: a63af09612ebc62cb28667451a62305655c193216a87ddd1776eccd1bf5f8cb7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:18Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 182/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-052-S2.pdf)
+
+Considerando que, através da Resolução n.º 32/89, de 23 de Maio, o Governo resolveu autorizar à adjudicação provisória do fornecimento de equipamentos e serviços de informática, destinados aos Centros de Prestações Pecuniárias de Segurança Social, à firma ICL, Computadores, Lda., condicionando-se a adjudicação definitiva, à mesma firma, à obtenção, através de negociação, de condições mais favoráveis do que as constantes da respectiva proposta;
+
+Considerando que foram obtidas vantagens significativas, cuja descrição pormenorizada consta dos relatórios do grupo de trabalho responsável pela orientação e concretização do trabalho relativo ao concurso público;
+
+Considerando, por último, que das vantagens negociadas foi a compra do equipamento de informática actualmente utilizado em regime de aluguer.
+
+Assim, no uso da faculdade conferida pelo artigo
+
+56.º, alínea À), do Estatuto Político- Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1 - Autorizar aadjudicação definitivaà ICL, Computadores, Lda., do fornecimento do equipamento e serviços de informática destinados aos Centros de Prestações Pecuniárias de Segurança Social, pelos seguintes valores e nas condições constantes da proposta e relatório:
+
+Inicial
+
+Mensal
+
+203 784 362$00
+
+1 766 700$00
+
+2 - Autorizar a aquisição, com dispensa deconcurso, do equipamento de informática actualmente utilizado em regime de aluguer, descrito no contrato celebrado em 22 de Outubro de 1987 e adenda de 6 de Junho de 1989, pelos valores seguintes:
+
+Inicial...
+
+Mensal: cera
+
+9 186 840$00
+
+105 300$00
+
+3 - Aprovar as minutas dos contratos de aquisição e manutenção referentes aos pontos anteriores.
+
+4 - As despesas resultantes da presente Resolução serão suportadas pelo Centro de Gestão Financeira da Segurança Social.
+
+Aprovadaem Conselho, Ponta Delgada, 19 de Dezembro de 1989. - O Presidente do Governo, João Bosco Mota Amaral.

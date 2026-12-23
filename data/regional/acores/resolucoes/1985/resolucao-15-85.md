@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '33'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/15-1985-30970690
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/15-1985-30970690
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 63d9f21b3af958041f9edefcd144d668d4f6160359948fc7a076f87f2ad4e05e
+  source_sha256: d3e6cbd2ddeee176fc178369e9153bb303d82650e25442f0461ca884fb169001
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:08Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 15/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-007-S0.pdf)
+
+Considerando que a Câmara Municipal de Velas para colmatar graves carências no domínio do saneamento básico e do sector social da sua área geográfica, propõe-se levar a efeito empreendimentos que possibilitarão a criação de um significativo número de postos de trabalho;
+
+Considerando que no concelho de Velas se constatam dificuldades sazonais na ocupação de mão-de-- obra devido à escassez de empreendimentos € actividades geradoras de postos de trabalho;
+
+Considerando que a concretização daqueles empreendimentos contribuirá para a extinção de casos de subsidiados de desemprego;
+
+Considerando que os custos dos empreendimentos são dificilmente comportáveis para as disponibilidades financeiras do município;
+
+Considerando que as medidas preconizadas por aquele município irão reflectir-se positivamente no mercado de trabalho local bem como na satisfação de necessidades básicas da respectiva população;
+
+O Governo resolve:
+
+Conceder à Câmara Municipal de Velas. através do Gabinete Regional de Gestão do Fundo de Desemprego, o subsídio reembolsável de Esc. 30 000 000800 (TRINTA MILHÕES DE ESCUDOS), nas condições a definir por Despacho Conjunto dos Secretários Regionais das Finanças, da Administração Pública, do Trabalho e do Equipamento Social.
+
+Aprovada em Conselho de Governo, em 21 de Dezembro de 1984. — O Presidente do Governo Regional, João Bosco Mota Amaral.

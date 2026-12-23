@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 4179-4180
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-149-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2016-149-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/167-2016-105636079
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/167-2016-105636079
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-149-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cd80948177bd1297d21db3ebcf3f2c6f903d523d02eb55bb5ce1267bcf51cb08
+  source_sha256: 5875a40e135485e2e51008883c9b94e2c45bfb5ed21c66dce849845e980ea769
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:56Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 167/2016
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2016-149-S0.pdf)
+
+Considerando que, com a publicação da Lei n.º 5/2007, de 16 de janeiro, foram definidas as bases das políticas de desenvolvimento da atividade física e do desporto, assentes nos
+
+princípios da universalidade e da igualdade, da ética desportiva, da coesão e da coordenação, da descentralização e da colaboração.
+
+Considerando que, no desenvolvimento das bases acima referidas, a Assembleia Legislativa da Região Autónoma dos Açores aprovou o Decreto Legislativo Regional n.º 21/2009/A, de 2 de dezembro, que veio definir o quadro geral do apoio a prestar pela administração regional autónoma ao desenvolvimento da atividade desportiva não profissional, da promoção desportiva, da formação dos recursos humanos no desporto, do desporto de alto rendimento, da proteção dos desportistas e das infraestruturas desportivas no âmbito do desporto para todos e do desporto federado, estabelecendo o regime jurídico de apoio ao movimento associativo desportivo.
+
+Considerando que aquele diploma seguiu, entre outros, os princípios da transparência dos apoios ao associativismo desportivo e da promoção da excelência desportiva.
+
+Considerando os programas de desenvolvimento desportivo de atividade competitiva de âmbito internacional nas modalidades de basquetebol, ténis de mesa e voleibol, apresentados pelo Clube União Sportiva, pelo Grupo Desportivo Salão Recreativo dos Toledos, pelo Grupo Desportivo do Centro Social do Juncal, pelo Grupo Desportivo da Casa do Povo da Madalena e pela Associação de Jovens da Fonte do Bastardo.
+
+Considerando que, em matéria de atividade competitiva de âmbito internacional, o Decreto Legislativo Regional n.º 21/2009/A, de 2 de dezembro, determina que as respetivas comparticipações financeiras destinam-se à participação em quadros competitivos previamente acordados com a administração regional autónoma, sendo concedidas por Resolução do Conselho do Governo.
+
+Assim, nos termos do artigo 32.º do Decreto Legislativo Regional n.º 21/2009/A, de 2 de dezembro, alterado e republicado pelo Decreto Legislativo Regional n.º 21/2015/A de 3 de setembro, conjugado com a Portaria n.º 135/2015, de 20 de outubro, o Conselho do Governo resolve:
+
+1- Apoiar:
+
+a) O Clube União Sportiva em € 36.594,36 (trinta e seis mil quinhentos e noventa e quatro euros e trinta e seis cêntimos) para participação na EuroCup Women de Basquetebol Sénior, 2016/2017;
+
+b) O Grupo Desportivo Salão Recreativo dos Toledos em € 11.263,42 (onze mil duzentos e sessenta e três euros e quarenta e dois cêntimos), sendo € 6.213,00 (seis mil duzentos e treze euros) para participação na 1.ª fase da Taça ETTU da União Europeia de Ténis de Mesa em Seniores Masculinos e € 5.050,42 (cinco mil e cinquenta euros e quarenta e dois cêntimos) para participação na 2.ª fase da Taça ETTU da União Europeia de Ténis de Mesa em Seniores Femininos, 2016/2017;
+
+c) O Grupo Desportivo do Centro Social do Juncal em € 14.885,28 (catorze mil oitocentos e oitenta e cinco euros e vinte e oito cêntimos), sendo € 5.836,11 (cinco mil oitocentos e trinta e seis euros e onze cêntimos) para participação na 1.ª fase da Taça ETTU da União Europeia de Ténis de Mesa em Seniores Masculinos, € 9.049,17 (nove mil e quarenta e nove euros e dezassete cêntimos) para participação na 2.ª e na 3.ª fase da Taça ETTU da União Europeia de Ténis de Mesa em Seniores Femininos, 2016/2017;
+
+d) O Grupo Desportivo da Casa do Povo da Madalena em € 3.791,28 (três mil setecentos e noventa e um euros e vinte e oito cêntimos) para participação na 2.ª fase da Taça ETTU da União Europeia de Ténis de Mesa em Seniores Femininos, 2016/2017;
+
+e) A Associação de Jovens da Fonte do Bastardo em € 12.370,01 (doze mil trezentos e setenta euros e um cêntimo) para a participação na 2.ª eliminatória da CEV Volleyball Challenge Cup Men, 2016/2017.
+
+2- As verbas previstas no número anterior serão suportadas pelo orçamento do Fundo Regional do Desporto de 2016.
+
+Aprovado em Conselho do Governo, em Angra do Heroísmo, em 16 de dezembro de 2016. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

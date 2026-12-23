@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '269'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/61-1994-30928134
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/61-1994-30928134
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: de4cedec3c315293eb170b137bb9be7e504258a8e366dcd789cdcdfdc5f2cfc7
+  source_sha256: 629c52e3e25fcddd925257fc1c968ee0792f6faca294fabfb2e0c21e35ad5b70
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:09Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 61/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-015-S0.pdf)
+
+Considerando a necessidade de alterar o número de tripulações, de três para quatro, referente ao escalão populacional de > 30 000 \< 60 000 habitantes, constante do Anexo | do Acordo aprovado pela Resolução n.º 166/91, de 20 de Agosto, tendo em conta os factores que estiveram subjacentes à tipificação dos corpos de bombeiros voluntários da Região.
+
+Assim, nos termos do disposto na alínea 9) do n.º 1, do artigo 229.2 da Constituição, o Govemo resolve:
+
+1- O Anexo | do Acordo aprovado pela Resolução nº 166/91, de 20 de Agosto, é substituido pelo
+
+Anexo constante desta resolução, de que faz parte integrante.
+
+2- Esta substituição produz efeitos desde 1 de Janeiro de 1994.
+
+Aprovada em Conselho, Santa Cruz da Graciosa, 29 de Março de 1994. - O Presidente do Governo, João Bosco Mota Amaral.
+
+Anexo |
+
+Montantes a que se refere o ponto 11
+
+escudos
+
+[Habitantes/ > 30 000 > 15000
+
+\> 60 000 \<15000
+
+Meios \< 60 000 \<30 000
+
+Tripulações 5 4 3 2
+
+Viaturas 4 3 2 2
+
+Compart.
+
+mensal 1348 750800 1079 000800 809 250500 539 500500

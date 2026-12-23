@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '678'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/259-1990-30949638
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/259-1990-30949638
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 76f3ab2068922d8bee7e3b574dabe11b918bcb62cf2664baa86882d9d546ac9a
+  source_sha256: 1d8724345e077a5c7dc728dd49e7f41da976bef464760f3540719c5345e20906
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,75 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:25Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 259/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf)
+
+Ao abrigo do disposto n.º 2, do artigo 10.º, do Decreto Regulamentar Regional n.º 3/90/A, de 30 de Janeiro, e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional do Turismo e Ambiente:
+
+“ - ” TOTAL DA TRANSFERENCIA NR: 107 » 600 « 600 »
+
+Pa pai - ” . » REFORÇOS “ » -
+
+FDEB.CHP.MDIU.SDV.» C.E. Nam DESIGNAÇÃO » INSCRIÇÕES » ANULAÇÕES -
+
+- - " “ » (CONTOS) » (CONTOS) =
+
+aca me MM Mad DD DA OS
+
+- 0 ' - » SECRETARIA REGIONAL DO TURISMO E AMBIENTE " " “
+
+- nz» - » DIRECÇÃO REGIONAL DE TURISMO ” ” “
+
+- - 01 - » CENTRO CONUM DA DIRECÇÃO REGIONAL DE TURISHO - “ ” « -01 - » AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES - ” »
+
+- «01 - » BENS NÃO DURADOUROS: - " -
+
+- - 01 " - - COMBUSTIVEIS E LUBRIFICANTES ” " 140 +
+
+- ” » 03.00 » BQUISIÇÃO DE SERVIÇOS: “ “ ”
+
+” a - 02.03.10 + OUTROS SERVIÇOS ” 140 » ”
+
+” - 02 - » DELEGAÇÕES DE TURISMO ” - ”
+
+a - 02 - ” ” “ .
+
+“ - 02 - 01.00.00 » DESPESAS COM O PESSOAL: . - .
+
+- “02 \* 01.01.00 |» REMUNERAÇÕES CERTAS E PERMANENTES: ” ” ” ” - 02 \* 01.01.10 + SUBSIDIO DE REFEIÇÃO - 10» E “ ” » 02.00 » ABDNOS VARIAVEIS DU EVENTUAIS: “ “ “ , a - GI.GZ.0Z + HORAS EXTRAORDINARIAS ” ” 10 \* ” 03 « - » DIRECÇÃO REGIONAL DE AMBIENTE ” “ ”
+
+“ - ot “ » CENTRO COMUM DA DIRECÇÃO REGIONAL DE AMBIENTE ” “ ”
+
+- q \* Q1.00.00 —» DESPESAS CON Q PESSOAL: - - ”
+
+- - 01 = 01.01.00 — - REMUNERAÇÕES CERTAS E PERMANENTES: ” “ -
+
+- \* 01 » 01.01.01 » PESSDAL DOS QUADROS ” “ 100 +
+
+- - \* G1.01.11 + SUBSIDIOS DE FERIAS E DE NATAL - 100 » a
+
+- - 02 - » DELEGAÇÕES DA DIRECÇÃO REGIONAL DE AMBIENTE “ - ”
+
+- - Oz \* 02.00.00 - AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: - ” ”
+
+- - 02 » 02.01.00 « BENS DURADOUROS: ” ” “
+
+" » 02 » 02.01.05 » OUTROS BENS DURADOUROS " 350 » - “ ” » 03.09 » AQUISIÇÃO DE SERVIÇOS: " - ”
+
+- - » 02.03.10 » OUTROS SERVIÇOS " ” 380 \*
+
+21 de Novembro de 1990. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado.

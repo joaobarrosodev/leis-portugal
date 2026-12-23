@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '92'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-011-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/5-2013-31940096
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/5-2013-31940096
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 609dafececa58b8deef950a8e5aea2b5038d18fb2a9291b069471c5a7fb073df
+  source_sha256: d310e9af60155b6cc3e67394146530893c41c6f742aee80356c4b410002c0dc0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,21 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:02Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 5/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-011-S0.pdf)
+
+Por deliberação da Mesa da Assembleia Legislativa da Região Autónoma dos Açores, na sua reunião de 14 de janeiro, foi autorizada a transferência de verbas, que consta do mapa anexo, no Orçamento de 2012 em vigor no ano de 2013, em regime duodecimal, por força do atraso na aprovação do Orçamento para 2013 provocado pela realização de eleições legislativas regionais e conforme previsto no artigo 15.º da Lei n.º 79/98, de 24 de novembro, alterada pela lei n.º 62/2008, de 31 de outubro, conjugado com o previsto no n.º 2 do artigo n.º40 do Decreto Legislativo Regional n.º 54/2006/A, de 22 de dezembro, com a redação que lhe conferiu os Decretos Legislativos Regionais n.ºs 3/2009/A, de 6 de março, e 43/2012/A, de 9 de outubro, 14 de janeiro de 2013. - A Presidente da Assembleia Legislativa da Região Autónoma dos Açores, Ana Luisa Luís.

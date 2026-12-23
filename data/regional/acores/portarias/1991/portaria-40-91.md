@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '558'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/40-1991-30941600
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/40-1991-30941600
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 263a8a41f29478f2c0011a74b25189cefd85e1ecd8c7275b0b330e7b8d47d193
+  source_sha256: 019da7954bdf7ce7ed45b8306cdb2d53501cb23141f6f01aedbfe7d6f756949a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,57 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:32Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 40/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-031-S0.pdf)
+
+Considerando que a Portaria n.º 76/86, de 22 de Outubro, aprovou o regulamento de concessão de bolsas de estudo para professores/educadores de infância que frequentam o Curso de Educação Especial;
+
+Considerando que pela Portaria n.º 79/89, de 29 de Novembro, as bolsas de estudo passaram a ter o valor de 20 0008;
+
+Considerando, ainda, a carência de professores especializados na Região Autónoma dos Açores e o aumento do número de crianças com necessidades educativas especiais;
+
+Considerando, por último, a necessidade de actualizar as bolsas de estudo, não só dado o aumento do custo de vida, mas ainda pelo facto de constituir um incentivo aos professores/educadores de infância que frequentam ou venham a frequentar o referido curso.
+
+Assim, manda o Governo da Região Autónomados Açores, pelo Secretário Regional da Educação e Cultura, o seguinte:
+
+###### Artigo 1.º
+
+O montante da bolsa de estudo destinada aos professores/Jeducadores de infância, para a frequência do Curso de
+
+Educação Especial nas Escolas Superiores de Educação do Instituto Politécnico de Lisboa e do Porto, passa ater o valor de 30 0008.
+
+###### Artigo 2.º
+
+Abolsacorrespondente aos meses de Outubro, Novembro e Dezembro será paga no mês de Outubro.
+
+###### Artigo 3.º
+
+Abolsacorrespondente aos meses de Janeiro a Junho será paga no início do ano civil.
+
+###### Artigo 4.º — A presente Portaria tem efeitos a partir de 1 de Outubro de
+
+###### Artigo 5.º
+
+É revogada a Portaria n.º 79/89, de 29 de Novembro.
+
+Secretaria Regional da Educação e Cultura.
+
+Assinado em 12 de Julho de 1991. - O Secretário Regional
+
+da Educação e Cultura, Aurélio Henrique Silva Franco da Fonseca.

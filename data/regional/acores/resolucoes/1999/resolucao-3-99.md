@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '111'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/3-1999-31013870
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/3-1999-31013870
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 55aba31d66dc8f652da5673fe384af19a0002d05c029d683eb9b008af1c4a349
+  source_sha256: 92e49008bb6206631f5208e08b829a24c4b446706c73e5fe7c8d946e49b4ae2d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:13Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 3/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-005-S0.pdf)
+
+A Revolução do 25 de Abril de 1974 pôs termos a um período da História de Portugal marcado por significativas
+
+restrições aos direitos de cidadania, proporcionando o pleno exercicio das liberdades públicas e a consolidação de um regime democrático.
+
+Mercê do 25 de Abril, os Açores obtiveram o seu reconhecimento como Região Autónoma, dotado de órgãos de governo próprio, o que, em conjunto com a solidariedade nacional, tem permitido aos Açores recuperar do atrasos provocado pelo abandono a que tinham sido votadas as nossas ilhas.
+
+Ocorrendo este ano o 25.º aniversário da Revolução do 25 de Abril e, tornando-se imperativo conferir às comemorações alusivas o seu alto significado para os Açores, 0 Governo Regional no uso dos poderes que lhe são conferidos pelas alíneas a) e 7), do artigo 60.º, do Estatuto Político-Administrativo da Região Autónoma dos Açores, resolve o seguinte:
+
+1 — Criar a Comissão Promotora das Comemorações nos Açores do 25.º Aniversário da Revolução do 25 de Abril.
+
+? — Nomear para presidir aquela Comissão o Director Regional da Cultura, Prof. Doutor Luiz Fagundes Duarte, ao qual competirá propor os restantes membros que serão nomeados por despacho do
+
+Presidente do Governo Regional.
+
+3 — A Comissão preparará e executará um plano de acção no âmbito do 25.º aniversário do 25 de Abril, assegurando a realização dos eventos em todas as ilhas e articulando a sua acção com a Comissão Executiva constituída pelo Governo da República.
+
+4 — A Comissão poderá apoiar iniciativas de particulares, do movimento associativo ou da administração local, que revelem interesse no parecer da Comissão.
+
+5 — O Orçamento da Comissão, a aprovar pelo Governo Regional, terá um limite máximo de 15 mil contos, suportados de forma a definir no momento da sua aprovação.
+
+Aprovada em Conselho do Governo, Horia, 25 de Janeiro de 1999. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

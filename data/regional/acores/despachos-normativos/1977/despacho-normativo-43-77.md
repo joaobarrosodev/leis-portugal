@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '270'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-021-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1977-021-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-1977-31008183
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-1977-31008183
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-021-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4a58461012f66ed51e12bec00d33a3a0262266232ed93db2fdca8169dcc78c53
+  source_sha256: f5259fc793b4d48c03b31e9727f5e90398b6ca22e3a12c979781927d54d91192
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:22Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 43/77
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1977-021-S2.pdf)
+
+Considerando as deficiências havidas na audição das emissões televisivas do Ano Propedêutico, acrescidas da circunstância de existirem localidades onde a televisão não chega em boas condições ou sofre frequentes cortes com falta de energia;
+
+Considerando que se verificam efectivos atrasos, agravados pela nossa situação geográfica, na distribuição dos textos de apoio;
+
+Considerando que existe uma manifesta | insuficiência na preparação dos alunos que vão ingressar no ensino superior e que de modo algum poderá ser suprida nesta altura pelo referido processo de ensino;
+
+Considerando que os esclarecimentos feitos às dúvidas sugeridas pelos estudantes são normalmente feitos a destempo e insuficientes, o que pode levar à criação de graves lacunas na sua preparação;
+
+Considerando que há uma experiência anterior que foi a todos os títulos meritória;
+
+Considerando que à S.R.E.C. têm chegado queixas e protestos no sentido de na Região se colmatarem todas essas deficiências;
+
+Determino'que:
+
+| — Seja criado um Serviço Regional de apoio aos alunos inscritos no Ano Propedêutico, o qual funcionará nas três cidades do Arquipélago;
+
+2 — Este Serviço, que tem como finalidade assegurar um melhor e mais eficiente nível na preparação académica dos alunos, é ministrado por intermédio do ensino directo, tendo características de complementaridade em relação ao ensino televisivo, em curso; .
+
+3— A organização e funcionamento deste serviço ficam a cargo do Instituto Universitário dos Açores, que para o efeito conta com a colaboração julgada conveniente dos estabelecimentos de ensino e das Delegações do I.T.E., nos Açores;
+
+4 — As verbas destinadas ao pagamento das despesas
+
+que venham a ser efectuadas com a manutenção
+
+le tal serviço serão suportadas pela Secretaria Regional da Educação e Cultura;
+
+5 — Os alunos no acto de matrícula ficam obrigados ao pagamento de uma propina, cujo montante será estabelecido oportunamente;
+
+6 — As actividades referids no número um têm início em Janeiro de 1978.
+
+Secretaria Regional da Educação e Cultura, 27 de Dezembro de 1977. — O Secretário Regional da Educação e Cultura, José Guilherme Reis Leite.
+
+U2)

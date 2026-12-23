@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '322'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-008-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/58-2000-31057364
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/58-2000-31057364
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0f6dfa33edc045f5966d835ee6de5e2fac0e3703e15c9427281fdf8f74a02d76
+  source_sha256: caeda2da0eb873c6c2c275b71b6c31d64c97cb10464eee8716bf9ae8acb0183a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:36Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 58/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-008-S0.pdf)
+
+Nos termos do artigo 2.º do Decreto Legislativo Regional n.º 19-A/98/A, de 31 e Dezembro, do n.º 4 do artigo 4.º do Decreto Legislativo Regional n.º 29-A/96/A, de 3 de Dezembro, e do n.º 1 do artigo 7.º do Decreto Regulamentar Regional n.º 2-A/99/A, de 6 de Março, por proposta dos Secretários Regionais da Presidência para as Finanças Planeamento e da tutela, determino a aprovação dos orçamento para 1999 dos seguintes serviços de saúde:
+
+O
+
+Receit
+
+Estabelecimento Orçamento o Feceta O Despesa |
+
+Fundos Próprios Fundos Alheios Total
+
+Centro de Saúde
+
+da Calheta — São Jorge 1.º supl. -58 850 -51 -58 901
+
+Centro de Saúde
+
+da Madalena 1.º supl. 4 561 194 810 199 371
+
+Centro de Saúde de São Roque
+
+do Pico 1.º supl. 53 949 4 043 57 992
+
+9 de Fevereiro de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.
+
+[DLL DDT: T][[[T]]]""DJÕÇzTcceoeo

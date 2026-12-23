@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '889'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/125-1986-30981987
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/125-1986-30981987
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 368d7f3ffbdee5a51c0037ead0d3e2f8ec07836a64b173ba76bda3240bc3074e
+  source_sha256: 881d752f0cf5c08bde7ad6750d2fd99c31614c20d7a00ffc3d2bf0304bed6576
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:49Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 125/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-045-S0.pdf)
+
+Dado não ter sido considerado no Regulamento «os concursos para lugares de ingresso e acesso dos quadros de pessoal da Secretaria Regional dos Assuntos Sociais, aprovado pelo Despacho Normativo nº. 117/84 de 6 de Julho, publicado no Jornal Oficial nº 27, | Série, de 31 de Julho de 1984, os métodos de selecção a utilizar nos concursos de acesso nas categorias de chefia das carreiras de apoio geral, instituidas pelo Decreto nº.
+
+109/80 de 20 de Outubro, é alterado o referido Regulamento nos seguintes termos:
+
+ARTIGO Nº. 46º.
+
+(Chete de secção, chefe de serviços gerais encarregado de serviços gerais e encarregado de sector)
+
+|— Os métodos de selecção a utilizar nos concursos para provimento nos lugares de chefe de secção, chefe de serviços gerais, encarregado de serviços gerais e encarregado de sector são os seguintes:
+
+a) Avaliação curricular
+
+b) Exame psicológico
+
+2 — Na avaliação curricular ponderar-se-ão:
+
+a) Experiência profissional nas correspondentes áreas funcionais;
+
+b) Habilitações literárias;
+
+c) Classificação de serviço;
+
+3 — O factor referido na alínea c) do número anterior só é ponderado relativamente aos candidatos que já sejam funcionários ou agentes.
+
+Secretarias Regionais dos Assuntos Sociais e da Administração Pública, | de Setembro de 1986. — O Secretário Regional dos Assuntos Sociais, Carlos Henrique da Costa Neves. — O Secretário Regional da Administração Pública, António Manuel Goulart Lemos de Menezes.

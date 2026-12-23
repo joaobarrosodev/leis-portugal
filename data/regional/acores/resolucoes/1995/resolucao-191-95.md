@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '810'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-047-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/191-1995-30925259
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/191-1995-30925259
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e1ac9a642c623bcdbb5cd5b25eb565a207489f35ac49735b4181b808e98dd90a
+  source_sha256: 40614f6d2ec9224ffb5088d509e2a0d623a6ba3fed3de315968ee9ace5c60673
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:40Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 191/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-047-S0.pdf)
+
+Considerando que o sector portuário nacional foi submetido a uma profunda reestruturação, na sequência da publicação dos Decretos-Leis n.ºs 280/93, de 13 de Agosto, e 298/93, de 28 de Agosto, posteriormente aplicados à Região Autónoma dos Açores pelos Decretos Legislativos Regionais n.ºs 15/94/A, de 14 de Maio, e 16/94/A, de 18 de Maio;
+
+Considerando que, para a realização daquela reestruturação nesta Região Autónoma, se tornou necessário recorrer a um empréstimo bancário, a contrair pelo Fundo Regional de Transportes, como organismo público com competência específica para assegurar todos os apoios financeiros e técnicos no âmbito dos transportes, empréstimo esse que foi autorizado pela Resolução n.º 121/95, de 13 de Julho;
+
+Considerando que também as empresas de estiva em constituição irão contrair um empréstimo próprio, destinado a complementar a finalidade a que se propõe o Fundo Regional de Transportes;
+
+Considerando, por outro lado, que, para cobertura global dos encargos financeiros decorrentes daqueles empréstimos, se toma fundamental criar os meios de pagamento necessários;
+
+Considerando que há que ter em atenção que o impacto positivo previsível na racionalização da mão-de-obra portuária e nos encargos adicionais que actualmente oneram a carga movimentada nos portos da Região, só se verificará a curto/médio prazo;
+
+Considerando que a assumpção dos encargos da reestruturação terá repercussão imediata, após o arranque da respectiva implementação;
+
+Considerando, ainda, que existem assimetrias entre os diversos portos da Região Autónoma dos Açores, quer ao nível da mão-de-obra portuária, quer das taxas adicionais actualmente praticadas;
+
+Considerando que, das medidas a tomar, não resultarão quaisquer aumentos de custos relativamente aos que, neste momento, estão a ser suportados;
+
+Considerando que, neste sentido, foi já aprovada e publicada a Resolução n.º 169/95, de 21 de Setembro;
+
+Considerando ter havido um erro na elaboração da tabela de taxas anexa àquela resolução.
+
+Assim, nos termos do disposto na alínea g) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, com referência ao disposto na alínea a) do artigo 96.º do mesmo diploma, o Governo resolve:
+
+1- Abolir as actuais taxas adicionais praticadas no sector portuário da Região Autónoma dos Açores.
+
+2- Lançar, em sua substituição e em função dos encargos globais assumidos, as taxas de reestruturação portuária, a incidir sobre cada tonelada de carga movimentada, com os valores e nos portos indicados na tabela anexa, que faz parte integrante desta resolução.
+
+3- As taxas referidas no número anterior serão cobradas pelas Juntas Autónomas dos Portos, na respectiva área de jurisdição, e depositadas à ordem do Fundo Regional de Transportes, constituindo receitas deste e especificamente consignadas ao pagamento dos empréstimos e demais encargos contraídos, para fazer face à reestruturação portuária em curso e poderão ser revistas, anualmente, por portaria do Secretário Regional da Habitação, Obras Públicas, Transportes e Comunicações.
+
+4- As taxas criadas pela presente resolução vigorarão pelo período de sete anos, correspondente ao da amortização dos empréstimos.
+
+5- É revogada a Resolução n.º 169/95, de 21 de Setembro.
+
+6- Apresente resolução entra em vigor em 1 de Dezembro do corrente ano.
+
+Aprovada em Conselho, Ponta Delgada, 2 de Novembro de 1995. - O Presidente do Govemo, Alberto Romão Madruga da Costa.
+
+Anexo
+
+Tabela a que se refere o n.º 2 da resolução
+
+Graneis sólidos 250$00
+
+Contentores/carga geral 250$00 SDoSDO
+
+Tráfego Local 100$00 100$00
+
+Carga Baideada 250800

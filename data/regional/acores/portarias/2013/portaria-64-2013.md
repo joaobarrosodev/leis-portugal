@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1770'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-093-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-093-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/64-2013-31960469
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/64-2013-31960469
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-093-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1ca68edffaab849fab957f0f734c92f2cce2535936bf07d9e2fe231e93cd87d5
+  source_sha256: 853c9554828bf92ba9631fe65e53be6cfa38dd50073fdf6a404bd63df4eacb7f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,51 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:12Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 64/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-093-S0.pdf)
+
+Considerando que a Portaria n.º 29/2013, de 9 de maio de 2013, vem aprovar em anexo o regulamento de aplicação das medidas a favor da melhoria da capacidade de acesso aos mercados;
+
+Considerando a necessidade de precisar a redação da alínea b), do n.º 3, do Anexo I à citada Portaria;
+
+Assim, ao abrigo do disposto nas alíneas a) e d) do n.º 1, do artigo 90.º, do Estatuto Politico Administrativo da Região Autónoma dos Açores, e do disposto no artigo 13.º, do Decreto Regulamentar Regional n.º 24/2012/A, de 27 de novembro, manda o Governo da Região Autónoma dos Açores pelo Secretário Regional dos Recursos Naturais o seguinte:
+
+###### Artigo 1.º
+
+É alterada a alínea b), do n.º 3, do Anexo I à Portaria n.º 29/2013, de 9 de maio, passando a mesma a ter a seguinte redação:
+
+“Anexo I
+
+Despesas elegíveis no âmbito da presente portaria
+
+a)(…)
+
+b)Elaboração de catálogos, folhetos, panfletos, cartazes, vídeos e outro tipo de material promocional, nomeadamente, outdoors, calendários, brindes, sacos e t-shirts, em que o apoio a cada tipo de material promocional não pode exceder os 10% do total do valor previsto para este item.
+
+c)(…)
+
+###### Artigo 2.º
+
+A presente portaria produz efeitos à data da produção de efeitos da Portaria 29/2013, de 9 de maio.
+
+Secretaria Regional dos Recursos Naturais.
+
+Assinada em 08 de agosto de 2013.
+
+O Secretário Regional dos Recursos Naturais, Luis Nuno da Ponte Neto de Viveiros.

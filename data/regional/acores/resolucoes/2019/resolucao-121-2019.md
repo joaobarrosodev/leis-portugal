@@ -17,17 +17,16 @@ official_date: '2019-10-11'
 publication_date: '2019-10-21'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 120/2019, de 2019-10-21, Pág. 2759 - 2760
-  number: 120/2019
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 120, de 2019-10-21, Pág. 2759 - 2760
+  number: '120'
   series: I
   supplement: null
   pages: 2759-2760
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2019/10/21/125505636.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -48,18 +47,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/121-2019-125505636
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:08:31Z'
+  retrieved_at: '2026-12-23T01:21:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ae36314cb000dd4c5f3671e6abe79c22511cabcacf0e4a8adc795356e5e21c43
+  source_sha256: 6d6146f8a4e1afd7b5ebada1cf69ff49df1ec16c14ead6cecd792d6986c375ac
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:08:31Z'
+  generated_at: '2026-12-23T01:21:45Z'
   notes: null
 reuse:
   status: permitted
@@ -75,15 +74,36 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:31Z'
+  checked_at: '2026-12-23T01:21:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Resolução n.º 121/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Resolução do Conselho do Governo n.º 121/2019 de 21 de outubro de 2019
+
+A Câmara Municipal de Angra do Heroísmo, na sequência da sua deliberação de 28 de setembro de 2018, veio, através do ofício n.º 2000/2018, requerer ao Governo Regional dos Açores a declaração de utilidade pública, para expropriação do bem imóvel e direitos a ele inerentes necessário à correção e ordenamento do trânsito no cruzamento na Canada Nova de Santa Luzia, freguesia de Santa Luzia, concelho de Angra do Heroísmo, melhor identificado no quadro anexo à presente resolução.
+
+Considerando que a correção e ordenamento do trânsito no cruzamento na Canada Nova de Santa Luzia, freguesia de Santa Luzia, concelho de Angra do Heroísmo, tem o intuito de solucionar os problemas de trânsito naquele local;
+
+Considerando que o processo de aquisição e ou expropriação do bem imóvel necessário à execução da obra e o respetivo encargo correm por conta do Município de Angra do Heroísmo;
+
+Considerando, por último, que se encontra observado o disposto nos artigos 10.º e 12.º do Código das Expropriações;
+
+Assim, nos termos da alínea i) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e dos artigos 13.º e 14.º e n.º 1 do artigo 90.º do Código das Expropriações, aprovado pela Lei n.º 168/99, de 18 de setembro, o Conselho do Governo resolve:
+
+1 - Declarar a utilidade pública da expropriação do bem imóvel e direitos a ele inerentes identificado no quadro anexo à presente resolução, do qual faz parte integrante, por necessário à correção e ordenamento do trânsito no cruzamento na Canada Nova de Santa Luzia, freguesia de Santa Luzia, concelho de Angra do Heroísmo.
+
+2 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 11 de outubro de 2019. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+Anexos
+Anexo 1
+
+[Aceder ao PDF]

@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2304'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-125-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-125-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/52-2008-31544778
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/52-2008-31544778
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-125-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4238393cc16984cb1108faed4b7777d337b7b7f0f20ffee9c5f96068674a7d7b
+  source_sha256: 707dd1c1d894c10d056ed592b7a380eb32769cec2883da76082c7cffd966740d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:25Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 52/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-125-S0.pdf)
+
+Considerando que, a nível do Serviço Nacional de Saúde, terminou o período de vigência do
+
+2º Protocolo de Colaboração celebrado entre o Ministério da Saúde e os demais parceiros, para a gestão integrada do Programa de Controlo da Diabetes Mellitus;
+
+Considerando que o envolvimento dos agentes económicos do sector e das suas associações representativas permitiu agora alcançar uma nova redução de encargos para os utentes do Serviço Nacional de Saúde e dos subsistemas públicos de saúde que apresentam prescrição médica e para o Estado, com a aquisição de reagentes (tira-testes) para determinação de glicemia, glicosúria e cetonúria, bem como de agulhas, seringas e lancetas, mediante a redução das margens de comercialização da indústria e dos distribuidores grossistas, sendo de realçar que as farmácias continuam a abdicar de quaisquer margens de comercialização, redução que teve consagração legal na Portaria n.º 253-A/2008, de 4 de Abril, dos Ministérios da Economia e da Saúde;
+
+Considerando que o Serviço Regional de Saúde tem objectivos coincidentes com os estabelecidos a nível nacional quanto à prevenção e controlo da diabetes e que tem vindo a seguir a mesma política quanto ao programa de controlo desta patologia;
+
+Torna-se pertinente e é de todo o interesse para os utentes e para o Serviço Regional de Saúde adoptar na Região Autónoma dos Açores os mesmos procedimentos consagrados na referida Portaria.
+
+Assim, ao abrigo do disposto no artigo 8.º do Decreto Legislativo Regional n.º 6/91/A, de 8 de Março, manda o Governo Regional pelos Secretários Regionais da Economia e dos Assuntos Sociais, o seguinte:
+
+1.º - O disposto na Portaria n.º 253-A/2008, de 4 de Abril, dos Ministérios da Economia e da Saúde aplica-se na Região Autónoma dos Açores.
+
+2.º - presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretarias Regionais da Economia e dos Assuntos Sociais.
+
+Assinada em 25 de Junho de 2008.
+
+O Secretário Regional da Economia, Duarte José Botelho da Ponte. - O Secretário Regional dos Assuntos Sociais, Domingos Manuel Cristiano Oliveira da Cunha.

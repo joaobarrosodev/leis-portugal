@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '512'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/220-1984-30985898
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/220-1984-30985898
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a21e1033302c970b24a2b4f4623a5c00219a9f806c44e0c0ae2149d6caa60828
+  source_sha256: 10b0c3b2e13fa79f2f603c93c41508fd78f33c8a5c8af28f962633036a37e7d6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:19Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 220/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-038-S0.pdf)
+
+Considerando que a Empresa Regional de Parques Industriais, EP, abreviadamente designada por ERPI-EP foi criada pelo Decreto Regional nº. 11/81/A de 8
+
+de Julho tendo como objectivo a organização, instalação e gestão de parques e loteamentos industriais; ;;
+
+Considerando os compromissos já assumidos para a construção do Parque Industrial de S.Miguel cujas obras se encontram em curso;
+
+Considerando que já foi adjudicado o projecto de terraplanagens, infraestruturas e loteamento da Zona Franca;
+
+Considerando que estão em curso negociações para a aquisição dos terrenos destinados ao Parque Industrial da Terceira;
+
+O Governo, reunido em Conselho resolve:
+
+— Autorizar a transferência para a ERPI-EP da importância de 50 000 000$00 (cinquenta milhões de escudos) do Cap. 40, C.E. 55.00 do Programa 34 do Plano, a integrar no capital estatutário da referida Empresa.
+
+Aprovada em Conselho do Governo, em 27 de Setembro de 1984. — O Presidente do Governo Regional, João Bosco Mota Amaral.

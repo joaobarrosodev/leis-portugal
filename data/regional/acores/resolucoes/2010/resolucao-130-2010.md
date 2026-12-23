@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '2967'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-146-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-146-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/130-2010-31761271
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/130-2010-31761271
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-146-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e61a307048d9cca528049b2c03b88dcf7ff997c9764bbc13a2c0a4e48ddebec7
+  source_sha256: 83225369d078de290f9e10382aa91ec87d326a02f95310c4bc1d1047a8ca65cc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:29Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 130/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-146-S0.pdf)
+
+A Resolução do Conselho do Governo n.º 112/2007 de 17 de Outubro, designa a ex-direcção regional de Estudos e Planeamento (DREPA), actual Direcção Regional do Planeamento e
+
+Fundos Estruturais (DRPFE), como Autoridade de Gestão do Programa Operacional PROCONVERGENCIA, sendo representada pelo gestor do programa, o director regional e compreende um Secretariado Técnico.
+
+Atendendo aos compromissos assumidos com a Comissão Europeia (compliance assessment), sujeitos a fiscalização pela Autoridade de Auditoria Portuguesa, a Inspecção Geral de Finanças, em matéria de gestão e controlo da programação comparticipada e, finalmente, em linha com o que sucede nos restantes programas operacionais do QREN 2007-2013, é reconhecida a especificidade e a exclusividade associada a estas funções de autoridade de gestão de programa com comparticipação comunitária, implicando uma diferenciação remuneratória, aliás como vinha sucedendo na Região desde os Quadro Comunitários de Apoio 1994-1999 e 2000-2006.
+
+Assim, pelo exposto, mas considerando o actual período de restrição e contenção financeira que implica menores níveis de diferenciação e de retribuição em relação ao passado, ao abrigo da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Aos técnicos superiores que exercem a função de coordenadores das Unidades Operacionais do Secretariado Técnico, em número não superior a quatro, designados pelo director regional da Direcção Regional do Planeamento e Fundos Estruturais, cujas funções e atribuições constam da descrição do Sistema de Gestão e Controlo do PROCONVERGENCIA, desenvolverão as respectivas actividades em exclusivo, percebendo uma remuneração suplementar de 30% sobre a remuneração base que auferem.
+
+2. As funções de secretariado administrativo e de apoio à gestão do PROCONVERGENCIA serão exercidas em exclusivo por um máximo de 2 colaboradores, designados pelo director regional da Direcção Regional do Planeamento e Fundos Estruturais, que perceberão uma remuneração suplementar de 30% sobre a remuneração base que auferem.
+
+3. O director regional do Planeamento e dos Fundos Estruturais e gestor do PROCONVERGENCIA, e o director de serviços de Planeamento, para além de assegurar as funções e a correspondente responsabilidade nominal prevista no “compliance assessment”, deverão igualmente assegurar a realização de todas as demais funções atribuídas à direcção regional, devendo perceber uma remuneração suplementar de 30% sobre a remuneração base que auferem, enquanto dirigentes.
+
+4. A despesa pública decorrente dos vencimentos e remunerações suplementares previstas nos pontos 1 e 2, por serem exclusivas das funções de Secretariado Técnico do programa PROCONVERGENCIA deverão ser submetidas a comparticipação comunitária, através das medidas de assistência técnica.
+
+Aprovado em Conselho do Governo Regional, em Ponta Delgada, em 1 de Setembro de 2010. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

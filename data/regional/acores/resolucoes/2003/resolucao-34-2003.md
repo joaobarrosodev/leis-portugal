@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '454'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-013-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/34-2003-31139196
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/34-2003-31139196
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 26848b3bc03929ba3786674ba200b346214ca4106c9d83a62a719d11b5808a35
+  source_sha256: c36d162ed5fe479c1d8fa9381ec81fe2caaf5694075d0abf9b138ac2280ff33c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:36Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 34/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-013-S0.pdf)
+
+No uso das competências que lhe são atribuídas pelas alíneas b), z) e aa) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e nos termos do artigo 18.º da Lei n.º 79/98, de 24 de Novembro, em conjugação com o disposto na alínea e) do artigo 9.º do Decreto Legislativo Regional n.º 41/2002/A, de 23 de Dezembro, o Governo Regional resolve o seguinte:
+
+1. AutorizaroSecretárioRegionaldosAssuntosSociais a transferir para os orçamentos dos serviços e estabelecimentos de saúde, incluindo o Instituto de Gestão Financeira da Saúde (IGFS), de acordo com o regime de duodécimos, a dotação de
+
+166.787.444,00 (cento e sessenta e seis milhões, setecentos e oitenta e sete mil e quatrocentos e quarenta e quatro euros), ou a que resultar de eventuais revisões da rubrica “Serviço Regional de Saúde”, Departamento 07, Capítulo 04, Divisão 01, código 04.03.05, alínea a), do Orçamento para 2003, da Secretaria Regional dos Assuntos Sociais -
+
+- Serviço Regional de Saúde.
+
+2. A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 17 de Março de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

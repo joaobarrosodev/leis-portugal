@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2712'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-052-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-052-S2.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/173-2006-31379879
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/173-2006-31379879
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-052-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 945c60338618eca062b4820fec2f3615a0ed08682d8c9601d56d707393901efd
+  source_sha256: 2fd65fb50fa6070e7cbc52f8f2bd69981dcecd9c15b3e33f53d4786fb67d0a6f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:33Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 173/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-052-S2.pdf)
+
+A frequência dos internatos médicos, é condição necessária para o exercício da medicina e requisito para acesso a formação diferenciada e ingresso em carreira, visando também a cobertura das necessidades da população nas diversas áreas profissionais.
+
+Este período de estágio tutelado e de treino orientado, agora previsto no novo regime constante do Decreto-Lei n.º 203/2004, de 18 de Agosto, sob a forma de internato médico, é da responsabilidade do Ministério da Saúde e realiza-se nos estabelecimentos e serviços prestadores de cuidados de saúde reconhecidos como idóneos para o efeito e de acordo com as respectivas capacidades formativas.
+
+Para as Regiões Autónomas, tenciona-se continuar a suprir as carências existentes nestas áreas de prestação de cuidados de saúde.
+
+De acordo com o disposto no artigo 53.º da Portaria 183//2006, de 22 de Fevereiro, os internatos médicos têm início no dia 1 de Janeiro de cada ano, podendo este prazo ser alterado por despacho do Secretário-Geral do Ministério da Saúde.
+
+Conforme dispõem a alínea b) do n.º 2 do artigo 15.º do Decreto-Lei n.º 427/89, de 7 de Dezembro, na redacção do artigo único do Decreto-Lei n.º 218/98, de 17 de Julho, e o n.º 1 do artigo 13.º do Decreto-Lei n.º 203/2004, de 18 de Agosto, os internos do internato médico são providos por contrato administrativo de provimento, figura que carece de atribuição de quota de descongelamento.
+
+Assim, ao abrigo do disposto no artigo 12.º e n.º 1 do artigo
+
+13.º do Decreto-Lei n.º 41/84, de 3 de Fevereiro, aplicado à Região pelo Decreto Legislativo Regional n.º 5/87/A, de 26 de Maio, torna-se necessário proceder à atribuição de quotas de descongelamento, justificando-se, pelas razões atrás enunciadas, o recurso à via do descongelamento excepcional de admissões, pelo que o Governo Regional resolve o seguinte:
+
+1. A título excepcional, são descongeladas 30 quotas para admissão de pessoal médico no âmbito dos serviços de saúde da Secretaria Regional dos
+
+Assuntos Sociais, para frequência dos internatos médicos com início em Janeiro de 2007, que serão admitidos através de concurso do internato médico 2007, designado por IM 2007-A.
+
+2. A utilização das quotas está condicionada à prévia existência de cobertura orçamental em matéria de pessoal.
+
+3. A presente resolução produz efeitos à data da sua assinatura.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 30 de Novembro de 2006. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

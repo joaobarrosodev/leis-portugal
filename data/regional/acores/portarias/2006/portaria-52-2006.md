@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '960'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/52-2006-31351286
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/52-2006-31351286
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 90905f6bbbd7c763ff3105e3cb7a13b2b6bd733944953c1340f35effc20fd165
+  source_sha256: 623741b48554afa4b919e505634e5e8e993dabedfb00f41b74761874fb759b69
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,87 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 6
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:11Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 52/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S0.pdf)
+
+Ao abrigo do disposto do n.º 1 do artigo 15.º de Decreto Legislativo Regional n.º 11/92/A, de 15 de Abril, manda o Governo da Região Autónoma doa Açores pelo Secretário Regional da Agricultura e Florestas o seguinte:
+
+###### Artigo 1.º
+
+1 - É aprovado o calendário venatório da Ilha Graciosa, que consta do anexo à presente portaria e dela faz parte integrante.
+
+2 - O calendário venatório aprovado nos termos do número anterior á válido para a época venatória de 2006/2007, a qual se inicia a 1 de Julho de 2006 e termina a 30 de Junho de 2007.
+
+###### Artigo 2.º
+
+1 – O calendário venatório, constante do anexo à presente portaria, vigora em toda a Ilha Graciosa, incluindo as áreas do Perímetro Florestal.
+
+2 – É definida uma zona de defeso para o coelho bravo, delimitada pela estrada circundante ao topo da Caldeira.
+
+3 – São definidas duas zonas de defeso para a codorniz, delimitadas do seguinte modo:
+
+Zona 1 – Delimitada pela Rua Barão da Fonte do Mato, Caminho do Meio da Fonte do Mato, Caminho das Furnas, Caminho de acesso à circundante da Caldeira, descida desta até aos Fenais, Rua Barão Fonte do Monte.
+
+Zona 2 – Delimitado pelo Caminho do Poço Velho, Charco Velho, Caminho do Meio, Carreira Aberta, Presa, Caminho Novo, Almas, Caminho da Igreja até ao Caminho do Poço Velho.
+
+###### Artigo 3.º
+
+1 - Na época venatória 2006/2007, é restringida a caça às seguintes espécies:
+
+Codorniz – Permitida a caça apenas aos Domingos, até às 13 horas, pelo processo de “caça de salto”, com o limite de 6 (Seis) peças por dia e por caçador.
+
+Narceja – Permitida a caça aos Domingos, pelo processo de “caça de salto” com o limite de 4 (quatro) peças por dia, por caçador.
+
+Pombo da Rocha – Permitida a caça aos Domingos, Feriados Nacionais e Regionais com o limite máximo de 12 (doze) peças por dia e por caçador.
+
+2 – Nos Domingos em que é permitido caçar à Codorniz, a caça ao Pombo da Rocha só é permitida até às 13 horas.
+
+3 – É proibida a caça ao Pombo da Rocha com utilização de barco.
+
+###### Artigo 4.º
+
+1 - Na época venatória 2006/2007, é proibida a caça à galinhola e à perdiz vermelha.
+
+2 – Na presente época venatória, é também proibida a caça à Codorniz na zona definida no n.º 3 do artigo 2.º.
+
+3– É proibida a caça à Codorniz na Reserva Parcial de Caça, aprovada pelo Decreto Regulamentar Regional n.º 1//2000/A, de 21 de Janeiro.
+
+###### Artigo 5.º
+
+É revogada a Portaria n.º 55/2005, de 30 de Junho.
+
+###### Artigo 6.º
+
+A presente portaria entra em vigor a 1 de Julho de 2006.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 8 de Junho de 2006.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.
+
+Anexo
+
+Calendário Venatório da Ilha Graciosa
+
+Codorniz – De 3 de Dezembro de 2006 a 7 de Janeiro de Coelho – De 6 de Agosto a 25 de Dezembro de 2006, na zona de defeso definida no n.º 2 do artigo 2.º.
+
+De 6 de Agosto de 2006 a 30 de Junho de 2007, na restante parte da ilha.
+
+Narceja – De 1 de Outubro de 2006 a 31 Dezembro de Pato – De 1 de Novembro de 2006 a 25 de Fevereiro de Pombo da Rocha – De 6 de Agosto de 2006 a 25 de Fevereiro de 2007.

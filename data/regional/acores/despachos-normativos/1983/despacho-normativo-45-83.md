@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '168'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-022-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-022-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/45-1983-30977658
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/45-1983-30977658
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-022-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7b2dc4bec38023a4a6ec98e6c828a56de5aa56ee7be6492c9798b56977b1c169
+  source_sha256: 3ad50ea54a4afdfab1f2451a7a00458acaccd3f088206e0c0c6033f20cd13196
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,103 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:36Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 45/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-022-S1.pdf)
+
+Ao abrigo da resolução n.º 97/83 do Governo Regional dos Açores, de 15 de Junho de 1983 e nos termos do art.º 3.º do Decreto Regulamentar Regional n.º 23/77/A, de 4 de Agosto, são efectuadas as seguintes transferências de verbas no Orçamento da Presidência do Govemo, em vigor:
+
+mm T "]
+
+o N.º OU REFORÇOS OU
+
+| CAP. | CE. AO RUBRICAS INSCRIÇÕES ANULAÇÕES PRESIDENCIA DO GOVERNO REGIONAL
+
+os DIRECÇÃO REGIONAL DA COMUNICAÇÃO SOCIAL
+
+01.00 Remunerações certas e permanentes
+
+01.02 ! Pessoal dos quadros aprovados por lei 628 000$00 0104 : Pessoal contratado não pertencente aos quadros 507 000$00
+
+04.00 | Alimentação e alojamento:
+
+04.00 A Subsídio de refeição 76 000$00
+
+11.00 Contribuições para instituições — Previdência Social 45 000$00
+
+30.00 Aquisição de serviços — Transportes e comunicações 231 000$00
+
+31.00 + Aquisição de serviços — Não especificados 53 000$00 06 , DELEGAGCÃO DA DIRECÇÃO REGIONAL DA COMU
+
+- NICAÇÃO SOCIAL EM ANGRA DO HEROÍSMO
+
+01.00 Remunerações certas e permanentes:
+
+01.02 Pessoal dos quadros aprovados por lei 20 000$00
+
+01.47 Diutumidades 3 000800
+
+04.00 Alimentação e alojamento:
+
+04.00 A Subsídio de refeição 30 000$00
+
+10.00 Prestações directas — Previdência Social
+
+10.03 Outras prestações directas 40 000$00
+
+13.00 Vestuário e artigos pessoais — Compensação de
+
+encargos
+
+10 000800
+
+REFORÇOS OU ANULAÇÕES
+
+RUBRICAS INSCRIÇÕES ç
+
+Aquisição de serviços especificados
+
+DELEGAÇÃO DA DIRECÇÃO REGI
+
+NICAÇÃO SOCIAL NA HORTA
+
+Remunerações certas e permanentes:
+
+Pessoal dos quadros aprovados por lei
+
+Alimentação e alojamento:
+
+Subsídio de refeição
+
+INSTITUTO REGIONAL DE APOIO AO SECTOR
+
+COOPERATIVO
+
+Remunerações certas e permanentes:
+
+Pessoal dos quadros aprovados por lei
+
+Prestações directas — Previdência Social
+
+Outras prestações directas
+
+Contribuições para instituições — Previdência Social Bens duradouros
+
+Bens não duradouros — Alimentação, roupas e calçado Bens não duradouros — Consumos de secretaria Aquisição de serviços — Encargos das instalações
+
+—
+
+Presidência do Governo e Secretaria Regional das Finanças, 15 de Junho de 1983. — O Presidente do Govemo Regional, João Bosco Mota Amaral. — O Secretário Regional das Finanças, Álvaro Cordeiro Dâmaso.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '512'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/40-1994-30925243
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/40-1994-30925243
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cae187f61e095eebde321b370540e91940636a09da3e773b951b7a556900f65f
+  source_sha256: b7b31e2f5a92bd8a22bd78d045464dcdaae7540f720b6ef671f919f4d8304eda
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,79 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:04Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 40/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-032-S0.pdf)
+
+Considerando que a frequência do ensino básico, com a duração de nove anos, é obrigatória para todas as crianças em idade escolar, nos termos do disposto no artigo 6.º da Lei n.º 46/86, de 14 de Outubro (Lei de Bases do Sistema Educativo);
+
+Considerando que o Decreto-Lei n.º 35/90, de 25 de Janeiro, aplicado à Região Autónoma dos Açores pelo Decreto Legislativo Regional n.º 18/90/A, de 8 de Novembro, veio estabelecer a gratuitidade da escolaridade obrigatória;
+
+Considerando que a ilha do Corvo não possui nenhuma escola onde seja ministrado o ensino básico;
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Educação e Cultura, ao abrigo da alínea 9) do n.º 1 do artigo 229.º da Constituição da República Portuguesa e do artigo 27.º do Decreto-Lein.º 35/90, de 25 de Janeiro aplicado à Região Autónoma dos Açores pelo Decreto Legislativo Regional n.º 18/90/A, de 8 de Novembro, o seguinte:
+
+1.º
+
+Alunos abrangidos
+
+Ficamabrangidos pela presente portaria os alunos residentes nailhado Corvo que se desloquem para outrailha afim de frequentarem o 3.º ciclo do ensino básico.
+
+2 . 9
+
+Candidaturas
+
+Os alunos referidos no artigo 1.º deverão candidatar-se a estes apoios especiais, instruindo o respectivo processo com os seguintes documentos:
+
+- Requerimento dirigido ao presidente do Fundo Regional de Acção Social Escolar de 1 a 15 de Setembro;
+
+- Atestado de residência;
+
+- Declaração comprovativa de matrícula no respectivo ano lectivo.
+
+ae
+
+Benefícios
+
+1.0s alunos beneficiarão de um subsídio de 40 000$/mês, como forma de auxílio nos encargos na ilha para onde se deslocarem, a atribuir durante dez meses do ano escolar.
+
+2. É cumulativamente concedida uma passagem de ida e volta por ano escolar (devendo o interessado apresentar o respectivo recibo durante o mês de Outubro).
+
+3. Nos períodos de férias (Natal e Páscoa) os alunos poderão optar por uma viagem de ida e volta em detrimento de metade do subsídio mensal a que têm direito nos termos do n.º 1 deste artigo (devendo apresentar documento comprovativo da sua opção no acto de candidatura).
+
+4º
+
+Encargos
+
+Os encargos advenientes da aplicação da presente portariaserão suportados pelo orçamento do Fundo Regional de Acção Escolar.
+
+5.º
+
+Revogação
+
+É revogada a Portaria n.º 16/92, de 30 de Abril.
+
+6.º
+
+Entrada em vigor
+
+A presente portaria produz efeitos no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Educação e Cultura.
+
+Assinada em 2 de Agosto de 1994.
+
+O Secretário da Educação e Cuitura, Aurélio Henrique Silva Franco da Fonseca.

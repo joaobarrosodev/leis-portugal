@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2006'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-096-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-096-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/105-2009-31617468
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/105-2009-31617468
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-096-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7a9dd697ce7fcb69713a96086bcfb2e366771be833ed3eedacae4a74f6e9d72b
+  source_sha256: 71d1455e37eb055742b9d2379dd97e0d11365d6cbc1644fa96438300f9d5a772
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:11Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 105/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-096-S0.pdf)
+
+O Instituto de Gestão Financeira da Saúde da Região Autónoma dos Açores, foi transformado em sociedade anónima de capitais exclusivamente públicos, designada por SAUDAÇOR – Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A., pelo Decreto Legislativo Regional n.º 41/2003/A, de 6 de Novembro.
+
+O diploma supra referido fixou como missão daquela sociedade, entre outras, a prestação de serviços de interesse económico geral na área da saúde, o planeamento e a gestão do sistema regional de saúde e dos respectivos sistemas de informação, infra-estruturas e instalações, bem como a realização de obras de construção, de conservação, de recuperação e de reconstrução de unidades e serviços de saúde.
+
+Para execução dos objectivos daquela sociedade, é fundamental dotá-la de recursos económicos essenciais à prossecução dos fins que originaram sua constituição.
+
+Assim, nos termos das alíneas c) e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+- Autorizar o Secretário Regional da Saúde a transferir para a SAUDAÇOR – Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, SA, de acordo com o regime de duodécimos, a dotação de € 209.077.089 (duzentos e nove milhões, setenta e sete mil, oitenta e nove euros), ou a que resultar de eventuais revisões, inscrita no Orçamento da Região Autónoma dos Açores para o ano de 2009, da rubrica “Serviço Regional de Saúde”, Departamento 07, Capítulo 04, Divisão 01, Código 04.01.01, alínea a), do Orçamento para 2009, da Secretaria Regional da Saúde – Serviço Regional de Saúde, ao abrigo do artigo 18.º da Lei n.º 79/98, de 24 de Novembro, em conjugação com o disposto na alínea e) do artigo
+
+18.º do Decreto Legislativo Regional n.º 6/2009/A, de 7 de Maio.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 18 de Maio de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

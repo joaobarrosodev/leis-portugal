@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1221'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-039-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/78-2003-31161211
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/78-2003-31161211
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 11ccf8f68c62a015cdb8e2b7265c27b99d602ab5fee0a4ed5466ad7a78b848b1
+  source_sha256: c374d1bae39786624ca02cc08a71ce70d14d67b93edadada4b2077016d316a1a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,43 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:48Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 78/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-039-S0.pdf)
+
+Considerando que se torna necessário proceder à alteração da Portaria n.º 68/99, de 19 de Agosto, com a redacção dada pelas Portarias n.º 68/2002, de 18 de Julho, e n.º 61//2003, de 31 de Julho, a fim de melhor enquadrar o regime de ajudas a conceder aos proprietários de bovinos portadores de tumores malignos.
+
+Assim, ao abrigo da alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+O artigo 6.º da Portaria n.º 68/2002, de 18 de Julho, é alterado, passando a ter a seguinte redacção:
+
+“Artigo 6.º
+
+Os pagamentos que faltam processar passam a ser suportados pela dotação inscrita no capítulo 40, programa 03 – diversificação agrícola, projecto 03.01 – diversificação da produção agrícola, do Plano de Investimentos da Secretaria Regional da Agricultura e Pescas.”
+
+###### Artigo 2.º
+
+O presente diploma entra em vigor no dia imediato ao da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 9 de Setembro de 2003.
+
+O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.

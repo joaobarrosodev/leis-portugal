@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '1332'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-045-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/38-2003-31161255
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/38-2003-31161255
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4755090427172b41f9067439de46ca2ceecd3ca11c0010bc8e5c50ec1eb4b2a5
+  source_sha256: 29256fed632d3e0e37db2e88a53e2d67b42920f8c1852e4e73e8a723b9073933
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:56Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 38/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-045-S0.pdf)
+
+A orgânica do Fundo Regional de Apoio às Actividades Económicas, aprovado pelo Decreto Regulamentar Regional n.º 12/2003/A, de 19 de Fevereiro, e constante do
+
+Anexo I a este diploma, prevê n.º 1 do artigo 8.º que os membros do Conselho de Administração possam exercer o cargo a tempo inteiro, em regime de tempo parcial ou de acumulação.
+
+Em conformidade com o disposto no n.º 5 do referido artigo
+
+8.º os membros do conselho de administração do FRAE têm direito às gratificações e abonos, pelo exercício do cargo em regime de tempo parcial ou de acumulação, que forem fixados por despacho conjunto dos secretários regionais com competência nas áreas das finanças da economia e da Administração Pública.
+
+Assim, ao abrigo do n.º 5 do artigo 8.º da Orgânica do Fundo Regional de Apoio às Actividades Económicas, aprovada e anexa ao Decreto Regulamentar Regional n.º 12//2003/A, de 19 de Fevereiro, determina-se:
+
+1 - O presidente e os vogais do conselho de administração que exerçam em regime de tempo parcial ou de acumulação têm direito a uma gratificação mensal correspondente a 40% da remuneração base dos cargos dirigentes, equiparados respectivamente a director de serviços e chefe de divisão.
+
+2 - Os membros do conselho de administração, quando se desloquem no exercício das suas funções, terão direito ao abono de transporte e ajudas de custo fixadas para os cargos que estão equiparados para efeitos de remuneração, nos termos do numero anterior.
+
+3 - É revogado o Despacho Normativo n.º 309/99, de 16 de Dezembro.
+
+4 - O presente despacho normativo produz efeitos a partir do dia 1 de Abril de 2003.
+
+30 de Junho de 2003. - O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral. - O Secretário Regional da Economia, Duarte José Botelho da Ponte. - A Secretária Regional Adjunta da Presidência, Cláudia Alexandra Cardoso Meneses da Costa.

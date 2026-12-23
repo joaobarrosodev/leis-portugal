@@ -17,17 +17,16 @@ official_date: '2019-12-19'
 publication_date: '2020-01-06'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 2//2020, de 2020-01-06, Pág. 112 - 112
-  number: 2//2020
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 2, de 2020-01-06, Pág. 112 - 112
+  number: '2'
   series: I
   supplement: null
   pages: 112-112
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2020/01/06/127816235.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -48,18 +47,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/11-2020-127816235
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:08:33Z'
+  retrieved_at: '2026-12-23T01:22:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5b5b62776330f784f342c5480299b753733ee0f1d4d3f8ca5ef6419e3606463a
+  source_sha256: c6edddaed823671ea53aba06c3ae04f39d476a54e38879a40b7647ec08703b7d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:08:33Z'
+  generated_at: '2026-12-23T01:22:06Z'
   notes: null
 reuse:
   status: permitted
@@ -75,15 +74,33 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:33Z'
+  checked_at: '2026-12-23T01:22:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Resolução n.º 11/2020
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Resolução do Conselho do Governo n.º 11/2020 de 6 de janeiro de 2020
+
+A Resolução do Conselho de Governo n.º 74/2018, de 20 de junho, deliberou proceder à alienação de participações sociais direta ou indiretamente detidas pela Região Autónoma dos Açores, encontrando-se, entre estas, a participação detida pela EDA - Electricidade dos Açores, S.A. no capital social da Norma-Açores, Sociedade de Estudos e Apoio ao Desenvolvimento Regional, S.A.
+
+Acolhendo um propósito expresso pelos próprios trabalhadores, a Resolução do Conselho de Governo n.º 108/2018, de 9 de outubro, veio permitir a venda de até 10% da participação social aos trabalhadores da Norma-Açores. As ações não adquiridas pelos trabalhadores foram integradas no lote de venda em concurso público.
+
+Ao procedimento concursal apresentou-se uma proposta, subscrita pelo agrupamento constituído pelas empresas Consulmar – Projectistas e Consultores, Lda., e Consulmar SGPS, S.A., a qual foi devidamente apreciada pelo júri. O preço oferecido por ação foi de € 35,47 (trinta e cinco euros e quarenta e sete cêntimos), num total de € 1.775.273,50 (um milhão, setecentos e setenta e cinco mil, duzentos e setenta e três euros e cinquenta cêntimos).
+
+O relatório final de avaliação da proposta, bem como os demais documentos instrutores do processo, foram apresentados à comissão especial de acompanhamento, tendo a mesma emitido o competente parecer a respeito da regularidade, imparcialidade e transparência. O processo foi também presente ao conselho fiscal para efeitos de declaração relativa ao cumprimento das disposições legais aplicáveis.
+
+Assim, nos termos das alíneas e) e h) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e do artigo 46.º do Decreto Legislativo Regional n.º 7/2008/A, de 24 e março, alterado pelos Decretos Legislativos Regionais n.os 17/2009/A, de 14 de outubro, 7/2011/A, de 22 de março, 2/2014, de 29 de janeiro, e 20/2014/A, de 30 de outubro, o Conselho do Governo resolve:
+
+1 - Autorizar a EDA - Electricidade dos Açores, S.A., a alienar ao agrupamento constituído pelas empresas Consulmar – Projectistas e Consultores, Lda., e Consulmar SGPS, S.A., 50.050 ações representativas de 62,5625% do capital social da Norma-Açores, Sociedade de Estudos e Apoio ao Desenvolvimento Regional, S.A., pelo preço de 1.775.273,50 € (um milhão setecentos e setenta e cinco mil, duzentos e setenta e três euros e cinquenta cêntimos).
+
+2 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 19 de dezembro de 2019. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '315'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/59-1978-31008908
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/59-1978-31008908
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5e7c2bf02598241ae557d07518082a47bf0d7e0941ce111cc54de2abe8b89bc9
+  source_sha256: 73ce560b754746d97f2ef4b9e7d2b29254b729a9553f6c7f6b4c4de7e1f5039d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:25Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 59/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-026-S0.pdf)
+
+— Considerando que os Cursos ministrados nos antigos Liceus e Escolas Técnicas se encontram unificados, ou a caminho disso;
+
+— Considerando que a actual designação. desses estabelecimentos de ensino passou a ser a de Escolas Secundárias, criando-se, assim, uma situação de plena uniformidade de situações; .
+
+— Considerando que a frequência escolar das antigas Escolas Técnicas da Região tem sofrido, progressivamente, uma quebra acentuadíssima;
+
+— Considerando que as condições em que se encontra o edifício do Liceu de Angra, suportando a presença de alunos pertencentes a três graus de ensino, têm, forçosamente, que encontrar uma solução adequada, a qual se deve enquadrar num verdadeiro aproveitamento racional das instalações escolares existentes na zona; í
+
+— Considerando que, de momento, a população escolar, a nível do ensino secundário, não justifica a sua dispersão “por: dois edifícios, acarretando prejuizos de ordem humana e material;
+
+— Considerando que é de absoluta necessidade resolver a situação dos alunos da Escola Preparatória Ciprião de Figueiredo, a qual funciona em condições péssimas;
+
+DETERMINO:
+
+No próximo ano lectivo dar-se-á a integração da Escola Industrial e Comercial de Angra do Heroísmo no Liceu Nacional de Angra do Heroismo.
+
+Um Decreto, a publicar no «Diário da República», regulamentará a criação da futura Escola Secundária de Angra do Heroísmo.
+
+Secretaria Regional da Educação e Cultura, 2 de Agosto de 1978. — O Secretário Regional da Educação e Cultura, José Guilherme Reis Leite.

@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '1135'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-031-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/106-2006-31351338
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/106-2006-31351338
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5d830876d049546254bdf08472b5dbcd4093123b5f5dfdaa992648b096d4c82e
+  source_sha256: 8ac5b2ea88bce27dd2349fb7290361330e82a24eda685b066589d099cb46ff00
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:27Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 106/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-031-S0.pdf)
+
+Através da Resolução nº 181/2005, de 24 de Novembro, foi aprovada a proposta da Atlânticoline, S.A., de organização do serviço público de transporte marítimo de passageiros e viaturas entre as ilhas da Região Autónoma dos Açores, no âmbito do contrato de gestão de serviços de interesse económico geral outorgado em 8 de Novembro de 2005.
+
+Esse plano organizacional previa a abertura e tramitação, sob a égide da Atlânticoline, S.A., de um concurso público internacional para a adjudicação do fornecimento do serviço público de transporte marítimo. Concluído esse mesmo procedimento, foi celebrado o correspondente contrato com a Transmaçor – Transportes Marítimos Açoreanos, Ldª., no quadro do qual esta sociedade se responsabilizou, para o cumprimento da prestação contratada, pela permanente disponibilização de dois navios.
+
+Sucede que a referida Transmaçor – Transportes Marítimos Açorianos, Ldª., não disponibilizou os dois navios nos termos contratualmente previstos – mas, de momento apenas um –, razão pela qual se impõe salvaguardar, de imediato, a continuidade e regularidade plenas do serviço público em causa. Nesse contexto, e ao abrigo do disposto na cláusula 1ª., nº 1, alínea a), do contrato de gestão de serviços de interesse económico geral celebrado com a Atlânticoline, S.A., esta entidade submeteu à aprovação do Governo Regional dos Açores um plano alternativo de salvaguarda do interesse público em causa, de duração temporária, justamente para minorar os inconvenientes da situação descrita.
+
+Assim, nos termos das alíneas b) e z) do artigo 60º do Estatuto Político-Administrativo da Região Autónoma dos Açores e da alínea a) do nº 1 da cláusula 1ª do referido contrato de gestão de serviços de interesse económico geral celebrado com a Atlânticoline, S.A., o Conselho do Governo resolve:
+
+1. Aprovar o plano alternativo de organização do serviço público de transporte marítimo de passageiros e de viaturas entre as ilhas da Região Autónoma dos Açores, apresentado pela Atlânticoline, S.A., para vigorar pelo período de tempo exclusivamente necessário para obviar aos inconvenientes do não cumprimento integral da obrigação assumida pela sociedade Transmaçor – Transportes Marítimos Açorianos, Ldª..
+
+2. Os encargos decorrentes da execução do plano alternativo referido no número anterior, sendo directamente suportados pela Atlânticoline, S.A., ficam abrangidos pelo disposto no nº 1 da cláusula 3ª do contrato de gestão de serviços de interesse económico geral em vigor, na parte não enquadrável na transferência cujo valor foi fixado nos termos do nº 2 do mesmo preceito.
+
+3. Ratificar todos os actos praticados pelo Conselho de Administração da Atlânticoline, S.A., com vista a dar execução imediata ao plano alternativo referido no nº 1 da presente Resolução, nos termos do disposto no nº 3 do artigo 137º do Código do Procedimento Administrativo.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 12 de Julho de 2006. - Pelo Presidente do Governo Regional, o Vice-Presidente do Governo Regional, Sérgio Humberto Rocha de Ávila.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '748'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/466-1987-30971981
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/466-1987-30971981
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d7f66bbd24febd01ef65ba1807518bd3deff642e1f5fd32cbd9788dabbb01053
+  source_sha256: 4ab5353bba8ccdb8f6d516105ea629b0b2b295d7c18ecc19250c4baca9779fc0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:15Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 466/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S0.pdf)
+
+A formação profissional tem sido uma das áreas a que o Governo Regional tem dado especial incremento, no intuito de dotar as estruturas produtivas de mão-de-obra cada vez mais qualificada.
+
+Considerando que o Gabinete Regional de Gestão do Fundo de Desemprego é o Organismo Regional vocacionado para o financiamento das despesas emergentes da formação profissional, o Governo tendo subjacente o disposto na alínea d-) do artigo 10º. do Decreto Regulamentar Regional nº. 41/82/A, resolve: .
+
+- Autorizar o Gabinete Regional de Gestão do Fundo de Desemprego a transferir para o Orçamento da Região Autónoma dos Açores o montante de Esc.
+
+221 000 000$00, sendo 56 000 000$00 parao financiamento de acções de formação profissional desenvolvidas no âmbito do Centro de Formação Profissional dos Açores e os restantes 165 000 000$00 para custear os encargos com as despesas de formação profissional previstos nos programas do Plano da Região Autónoma dos Açores.
+
+Aprovada em Conselho, Vila do Porto, 17 de Dezembro de 1987 - O Presidente do Governo -
+
+- João Bosco Mota Amaral.

@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '818'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-049-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-049-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/222-1985-30995225
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/222-1985-30995225
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-049-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bf6f44d657f6484cb5a2fb208b2fb9609c45f5c527f1738735d9f6d9c4142c5a
+  source_sha256: cb089a99140e82dd4c08bf306254d6994f37ce4cdbe74e13073454e608d661ac
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:32Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 222/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-049-S1.pdf)
+
+Considerando que há um ano a esta parte se tem verificado uma melhoria acentuada no estado sanitário do território do Continente Português, o que tem permitido um controle mais eficaz sobre algumas zoonoses ai existentes.
+
+Considerando que, no que respeita à espécie bovina, se considera possível levantar a proibição de entrada de animais na Região para casos pontuais, estudados caso a caso.
+
+Considerando ainda que poderá haver interesse para o desenvolvimento da Economia Regional na aquisição de reprodutores naquele território.
+
+Nestes termos determina-se:
+
+Artº. 1º. — Fica autorizada a entrada na Região de bovinos oriundos do Continente Português nas seguintes condições:
+
+1. Tenham nascido e permanecido até ao momento de embarque, na exploração de origem.
+
+2. À exploração de origem se localize em zona onde não grassem doenças infecto-contagibsas graves próprias da espécie, designadamente peripneumonia contagiosa e febre aftosa, e que, nela própria, nunca nenhum caso destas doenças tenha ocorrido.
+
+3. Obedeçam aos requisitos sanitários e zootécnicos a decidir, caso a caso, pela Secretaria Regional da Agricultura e Pescas.
+
+Anº. 2º. — A autorização mencionada no artigo 1º. fica condicionada aos seguintes trâmites:
+
+1. Apresentação pelo interessado de um requerimento dirigido ao Secretário Regional da Agricultura e Pescas, a dar entrada pela Direcção Regional de Veterinária, e do qual conste:
+
+a) Especificação dos animais a importar, mencionando expressamente a raça, idade, exploração de origem e seu endereço.
+
+b) Localização da exploração de destino e menção expressa da existência de local apropriado para realização de quarentena à chegada.
+
+c) Nome e morada do requerente.
+
+2. Aos Serviços Veterinários é facultada a possibilidade de, previamente, procederem à inspecção dos locais referidos na alínea b) do artigo 2º. sendo decisiva a sua informação técnica.
+
+3. A Direcção Regional de Veterinária ouvirá a Direcção Geral da Pecuária sobre as condições sanitárias da zona e exploração de origem.
+
+4. No caso de deferimento do requerimento mencionado no nº. 1 deste Artigo, será passada ao interessado, pela Direcção Regional de Veterinária, uma credencial comprovativa da autorização concedida que mencionará as condições sanitárias e zootécnicas a observar.
+
+Artº. 3º. — Mantém-se em vigor o Despacho Normativo 61/80 na parte que não é contrariada pelo presente Diploma.
+
+Artº.4º. — O presente Despacho Normativo entra em vigor à data da sua publicação.
+
+Secretarias Regionais das Finanças, da Agricultura e Pescas e do Comércio e Indústria, 9 de Dezembro de 1985. — O Secretário Regional das Finanças, Álvaro Cordeiro Dâmaso. — O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima. — O Secretário Regional do Comércio e Indústria, António Clemente Pereira da Costa Santos.

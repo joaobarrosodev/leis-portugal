@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '744'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/215-1996-30926381
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/215-1996-30926381
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7c7b94c1fbf97e5ce00e840f53ed702415a66592356277d83d0966b2be28f851
+  source_sha256: 115e8e40aed51a8e512b183c5cb83bf3321af3466b5860dd574f636fc888c1dc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:48Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 215/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-039-S0.pdf)
+
+Considerando a tendência para um crescimento de alunos ao nível do ensino secundário da ilha do Faial;
+
+Considerando que são insuficientes as actuais instalações, para este nível de ensino, e havendo carência, de salas específicas bem como de novas instalações desportivas escolares, que também estão ao serviço da comunidade;
+
+Considerando que as actuais instalações desportivas da ilha do Faial, nomeadamente as relacionadas com a prática do Atletismo e Futebol, se encontram desadequadas e insuficientes para a prática desportiva;
+
+Considerando o acentuado crescimento da actividade desportiva na ilha do Faial, associado a um crescente número de praticantes;
+
+Considerando, ainda, que o Programa Funcional para a nova Escola Secundária Geral e Básica da Horta e Complexo Desportivo, se encontra definido e aprovado pela Secretaria Regional da Educação e Cultura, e em condições de ser objecto de um concurso público internacional, para efeitos de elaboração de Projecto.
+
+Assim, ao abrigo do disposto nos artigos 7.º e 8.º do Decreto--Lei n.º 55/95, de 29 de Março, conjugados com a alinea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 18/196/A, de 12 de Abril, e ainda nos termos da alínea h) do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+?- Autorizar o lançamento de um concurso público, para execução do projecto para a Escola Secundária Geral e Básica da Horta e Complexo Desportivo, com o preço base de 60.000 contos e o prazo de execução de doze meses.
+
+2- A presente resoiução entra imediatamente em vigor.
+
+Aprovada em Conselho, Horta, 3 de Setembro de 1996.- O Presidente do Governo, Alberto Romão Madruga da Costa.

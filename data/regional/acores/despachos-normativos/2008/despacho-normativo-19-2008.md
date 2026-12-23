@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '760'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-043-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-043-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/19-2008-31489042
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/19-2008-31489042
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-043-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3828e6f9bfcb0f32830942b3068e8548856377a0155d16f67f4d373714196f84
+  source_sha256: 4831be3a14fc6c8d07883527a6421de004a74b446d91d0a86861c65b7320a42e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:20Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 19/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-043-S0.pdf)
+
+A fim de permitir o preenchimento dos lugares vagos no quadro de pessoal da Assembleia Legislativa da Região Autónoma dos Açores, tendo em vista assegurar o regular funcionamento dos serviços deste organismo, torna-se necessário proceder ao descongelamento de admissão, de acordo com os artigos 12º. e 13º. do Decreto-Lei nº. 41/84, de 3 de Fevereiro, aplicado à Região Autónoma dos Açores pelo Decreto Legislativo Regional nº. 5/87/A, de 26 de Maio.
+
+Assim, a Mesa da Assembleia Legislativa da Região Autónoma dos Açores, ao abrigo da alínea d), do artigo 14º., do Decreto Legislativo Regional nº. 54/2006/A, de 22 de Dezembro, resolve:
+
+Descongelar e autorizar a admissão para o quadro de pessoal da Assembleia Legislativa da Região Autónoma dos Açores, para o ano de 2008, de pessoal não vinculado à Administração, de acordo com o mapa seguinte:
+
+Grupo de Pessoal/Categoria Nº. de Lugares
+
+Pessoal de Informática
+
+Técnico de Informática 1
+
+Pessoal Técnico-Profissional
+
+Técnico-Profissional de Arquivo 1
+
+Pessoal Operário
+
+Montador Electricista 1
+
+Montador de Telecomunicações 1
+
+Pessoal Auxiliar
+
+Telefonista 1 (a)
+
+Auxiliar Administrativo 6 (b)
+
+Motorista de Ligeiros 1 (c)
+
+(a) - Delegação de São Miguel.
+
+(b) – Delegações de Santa Maria, Terceira, Graciosa, São Jorge, Pico e Flores (c) – Delegação da Terceira
+
+21 de Fevereiro de 2008. - O Presidente da Assembleia Legislativa da Região Autónoma dos Açores, Fernando Manuel Machado Menezes.

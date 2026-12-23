@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '993'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-030-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/59-2003-31148362
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/59-2003-31148362
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fdbf2bfed1a7dd6ac149ec41b66190162b366762b588c31ed7b7cb0501daa4cd
+  source_sha256: aaf1c992af13fc697c03bf86c579ec0055618fdfea64d606b62271721b76a709
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,47 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:47Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 59/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-030-S0.pdf)
+
+Considerando que pela Portaria n.º 26/2001, de 10 de Maio, alterada pela Portaria n.º 56/2001, de 30 de Agosto, foi aprovado o Regulamento de aplicação da Sub-Acção
+
+2.2.3.1 – Beneficiação do Sector Florestal, Acção 2.2.3 -
+
+- Apoio ao Sector Florestal, Medida 2.2 – Incentivos à Modernização e Diversificação do Sector Agro-Florestal, Eixo 2 – Incrementar a modernização da base produtiva tradicional, do PRODESA – Programa Operacional para o Desenvolvimento Económico e Social dos Açores;
+
+Considerando que, pela Portaria nº14/2003, de 13 de Maio, foram feitas algumas modificações ao referido Regulamento, em consequência das alterações ao complemento de programação do PRODESA, aprovadas na Comissão de Acompanhamento do PRODESA, a 7 de Junho de 2002;
+
+Considerando que esta Portaria é omissa quanto à data de produção de efeitos e a necessidade de que, face à natureza das alterações introduzidas, estes se reportem à data de entrada em vigor da Portaria nº26/2001, de 10 de Maio;
+
+Assim, ao abrigo do disposto na alínea a) do artigo 60º do Estatuto Político-Administrativo da Região autónoma dos Açores e na alínea a) do artigo 13º do Decreto Regulamentar Regional nº 33/2000/A, de 11 de Novembro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo Único
+
+É aditado um artigo 2.º à Portaria n.º 14/2003, de 13 de Maio, o qual tem a seguinte redacção:
+
+“Artigo 2.º
+
+A presente Portaria produz efeitos à data de entrada em vigor da Portaria nº26/2001, de 10 de Maio.”
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 2 de Junho de 2003.
+
+O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.

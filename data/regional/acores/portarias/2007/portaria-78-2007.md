@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '4658'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-106-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-106-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/78-2007-31452635
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/78-2007-31452635
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-106-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4348cb708698be941b9f6638784e6bcb6ecffc4708df76d9d89c5c370953b06d
+  source_sha256: 6955a18ebd04bc0a5a020c3866174c4d0d3176da801d1697c35487d64834c078
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,55 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:21Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 78/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-106-S0.pdf)
+
+Considerando que a Portaria n.º 9/2003, de 27 de Fevereiro, aplica, com as devidas adaptações, à Região Autónoma dos Açores, a Portaria n.º 1501/2002, de 12 de Dezembro, que aprovou o modelo de receitas médicas destinadas à prescrição de medicamentos, bem como as regras a que a mesma está sujeita.
+
+Considerando que nos termos do n.º 2 do artigo 5.º da Portaria n.º 9/2003, de 27 de Fevereiro, a receita médica é válida pelo prazo de quinze dias úteis, a contar da data da sua emissão, sem prejuízo do período de validade máxima de seis meses a que está sujeita a receita médica renovável, nos termos da alínea b) do n.º 1 do artigo 6.º da Portaria n.º 1501/2002, de 12 de Dezembro;
+
+Considerando que o alargamento ou redução do prazo de validade da receita médica, pode justificar-se, em circunstâncias excepcionais e devidamente fundamentadas;
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional do Assuntos Sociais, nos termos da alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º — Alteração
+
+O n.º 2 do artigo 5.º da Portaria n.º 9/2003, de 27 de Fevereiro, passa a ter a seguinte redacção:
+
+“Artigo 5.º
+
+2.A receita médica é válida pelo prazo de quinze dias úteis, a contar da data da sua emissão, salvo nos casos devidamente justificados, designadamente das receitas médicas renováveis, cuja validade máxima se encontra estabelecida na alínea b) do n.º 1 do artigo 6.º da Portaria n.º 1501/2002, de 12 de Dezembro.”.
+
+###### Artigo 2.º — Aditamento
+
+É aditado o n.º 3 ao artigo 5.º da Portaria n.º 9/2003, de 27 de Fevereiro, com a seguinte redacção:
+
+“Artigo 5.º
+
+3.A determinação dos casos em que se justifique a alteração do prazo de validade da receita médica, estabelecido no número anterior, faz-se por despacho do membro do Governo competente na área da Saúde.”.
+
+###### Artigo 3.º — Entrada em vigor
+
+A presente portaria entra em vigor na data da sua publicação.
+
+Secretaria Regional dos Assuntos Sociais.
+
+Assinada em 23 de Novembro de 2007.
+
+O Secretário Regional dos Assuntos Sociais, Domingos Manuel Cristiano Oliveira da Cunha.

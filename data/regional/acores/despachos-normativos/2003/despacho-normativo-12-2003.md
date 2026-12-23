@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '569'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-016-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/12-2003-31139238
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/12-2003-31139238
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 29c83adac6f952351ccbf8eacbecf39e59dba577eae1633441d6dd0c25b8cfe2
+  source_sha256: 63372fa2f076213fedf06bad665efb9ed04d7d4dfb2b33be9c4a4d39fc297413
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:53Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 12/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-016-S0.pdf)
+
+A circunstância de um número cada vez maior de pessoas estar a viver durante mais tempo representa uma enorme conquista social mas constitui, simultaneamente, um desafio aos actuais sistemas de cuidados de longo prazo e de solidariedade e segurança social, já que as projecções europeias apontam para um aumento radical do número de pessoas idosas nas próximas décadas.
+
+A garantia e promoção do bem-estar das pessoas, em especial das que estão em situação de especial debilidade, autonomia limitada ou incapacidade, como é o caso dos idosos, necessitando de ajuda na realização das tarefas da vida diária, conduz à necessidade dum quadro legal que constitua um incentivo à qualidade das respostas de apoio social vocacionadas para este extracto populacional, e um factor de inibição para aquelas que a não revistam.
+
+O Decreto-Lei n.º 133-A/97, de 30 de Maio, que definiu o regime de licenciamento e fiscalização da prestação de serviços privados e dos estabelecimentos em que sejam exercidas actividades de apoio social do âmbito da segurança social relativas, nomeadamente, a pessoas idosas, previu expressamente a respectiva aplicação às Regiões Autónomas, sem prejuízo de regulamentação própria em matéria de organização e funcionamento e da regionalização dos serviços de segurança social.
+
+Ao abrigo do seu artigo 46.º, que estatui que as normas que regulam as condições de instalação e funcionamento dos estabelecimentos constam de diplomas autónomos, foram estabelecidas pelo Despacho Normativo n.º 12/98, de 25 de Fevereiro, do Ministério do Trabalho e da Solidariedade, as condições a que devem obedecer a instalação e o funcionamento dos lares para idosos.
+
+Reconhecendo-se a sua validade para a Região Autónoma dos Açores, e com vista ao preenchimento da lacuna presentemente existente, estabelece-se a sua aplicação na Região, com as necessárias adaptações no que diz respeito às remissões legais e à organização regional da segurança social, tendo em consideração o estabelecido pelo Decreto Legislativo Regional n.º 11/87/A, de 26 de Junho, na redacção dada pelo Decreto Legislativo Regional n.º 39/2002/A, de 18 de Dezembro.
+
+Assim, ao abrigo do disposto na alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, determino o seguinte:
+
+1 - As normas que regulamentam as condições de instalação e funcionamento dos lares para idosos, bem como os respectivos Anexos, que fazem parte integrante do Despacho Normativo n.º 12/98, de 25 de Fevereiro, aplicam-se na Região Autónoma dos Açores, com as adaptações constantes do presente diploma.
+
+2 - As referências feitas ao centro regional competente na Norma XIX reportam-se, na Região Autónoma dos Açores, ao serviço local da divisão de acção social geograficamente competente do Instituto de Acção Social.
+
+3 - As referências feitas ao Decreto-Lei n.º 262/89, de 17 de Agosto, no n.º 3 da Ficha 13 do Anexo I reportam-se, na Região Autónoma dos Açores, ao Decreto Legislativo Regional n.º 13/2003/A, de 27 de Março.
+
+9 de Abril de 2003. - O Secretário Regional dos Assuntos Sociais, Francisco Manuel Coelho Lopes Cabral.

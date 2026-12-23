@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '487'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/120-1991-30951430
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/120-1991-30951430
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 86adba0448b7626a1796c0c0466a6de1683ddc9da695a34c2b0c7438de8852ee
+  source_sha256: 6b82a1244a4901e5e9958b072b7bcd00e8d01d42153e70e3b5590a052658e1e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,65 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:31Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 120/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-026-S0.pdf)
+
+Regulamento previsto no artigo 16.ºn.º6 do Decreto Legislativo Regional n.º 19/90/A, de 20 de Novembro (Transportes)
+
+Considerando a necessidade de dar cumprimento ao n.º 6 do artigo 16.º do Decreto Legislativo Regional n.º 19/90/A, de 20 de Novembro.
+
+Considerando a vantagem de estabelecer um critério equilibrado face à dispersão geográfica do arquipélago.
+
+Considerando ainda a necessidade de ser encontrado um modo eficaz para o processamento de despesas aliado à imprescindível previsão orçamental.
+
+A Mesa da Assembleia Legislativa Regional dos Açores, ouvida a Conferência dos Líderes Parlamentares, delibera o seguinte:
+
+1-Os Deputados em deslocação ao abrigo do n.º2 do artigo
+
+10.º do Estatuto dos Deputados têm direito às despesas de transporte nos seguintes termos:
+
+a) Aimportância diária global para as despesas de transportes é igual ao produto da multiplicação de 50km pelo quantitativo fixado pela leigeral da Função Pública, para o transporte em automóvel próprio;
+
+Designação
+
+Aquisição de bens de capital:
+
+Investimentos:
+
+Habitações
+
+Maquinaria e equipamento
+
+Total
+
+Reforços
+
+Inscrições
+
+(contos)
+
+Anulações
+
+(contos)
+
+b) O número de quilómetros estipulado na alínea anterior é de 120 para os concelhos de Povoação e Nordeste e de 10 para o Concelho do Corvo.
+
+2. Os quantitativos respeitantes a estas despesas de transportes serão processados nos boletins itinerários.
+
+3.0 presente regulamento produz efeitos a partir do dia 1 de Junho.
+
+31 de Maio de 1991. - O Presidente da Assembleia Legislativa Regional dos Açores, José Guilherme Reis Leite.

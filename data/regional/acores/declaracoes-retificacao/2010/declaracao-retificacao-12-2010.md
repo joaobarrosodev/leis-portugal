@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '2298'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-114-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-114-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/12-2010-31761215
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/12-2010-31761215
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-114-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e24bf273e91fbcc35e498ad730babffadc027aacfb0361bcffca02588e74eecb
+  source_sha256: 1d050989ea0d06c99ab22edbe6208144989d71f036c81b327ebb2b30f0071e2f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:59Z'
+  checked_at: '2026-12-23T01:23:29Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 12/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-114-S0.pdf)
+
+Considerando que a Portaria n.º 68/2010, de 7 de Julho, que aprova o regulamento das taxas devidas pelo registo dos certificados - declarações de conformidade regulamentar (DCR) e certificados de desempenho energético e da qualidade do ar interior nos edifícios (CE), no âmbito do sistema de certificação energética de edifícios (SCE), dos Açores. publicada no Jornal Oficial, I Série, n.º 109, de 7 de Julho de 2010, foi publicada com uma inexactidão, no artigo 3.º, do seu anexo, que se rectifica.
+
+“Anexo
+
+Artigo 3º
+
+Montante das taxas
+
+a) ….
+
+b) Onde se lê: … é de € 125,00 (cento e vinte euros);”, dever-se-á ler:
+
+“b) … é de € 125,00 (cento e vinte e cinco euros).”.
+
+8 de Julho de 2010. - O Secretário Regional do Ambiente e do Mar, José Gabriel do Álamo de Meneses.

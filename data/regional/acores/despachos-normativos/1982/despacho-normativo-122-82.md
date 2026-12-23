@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '355'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/122-1982-30997668
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/122-1982-30997668
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f56473953af9da79f1dd95c038190b34874bc9adf3ad2e04cd1f907b1ccacc8d
+  source_sha256: 0cd69e8e78b660e3c9b9eb9a0c6cb49edf0f5179fa8b7d4248ac08a92328924d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:44Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 122/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-039-S0.pdf)
+
+Nos termos do nº 2 do artº 27º do Decreto Regional nº 36, de 31 de Dezembro com a redacção que lhe foi introduzida pelo Decreto Regional nº 12/79/A, de 16 de Agosto, delego no Adjunto para a Administração Local Dr.
+
+Pedro dos Reis Pedroso de Lima a competência que me cabe em relação às matérias correntes da Direcção Regional de Administração Local e ainda para a prática dos seguintes actos:
+
+1 — Autorizar despesas com obras e aquisições de bens e serviços até 20 limite de 250 contos:
+
+2 — Despachar os requerimentos de importação de armas de caça:
+
+3 — Conceder licenças ao pessoal da D.R.A.L.. com excepção de licença ilimitada e de licenças sem vencimento;
+
+4 — Autorizar o gozo interpolado de licença para férias:
+
+S — Autorizar a passagem das certidoes a que se refere o arteM «.º do Dec.-Lei nº. 42 800, de 11 de Janeiro de
+
+6 — Promover a instauração de processos disciplinares e propór louvores ao pessoal da D.R.A.L.;
+
+7 — Designar os funcionários que hão-de prestar serviço em cada uma dos sectores da Direcção Regional;
+
+8 — Exercer as competências previstas no artº 2º do Decreto Regulamentar Regional nº 9/81/A, de 30 de Janeiro:
+
+9 — Despachar todos os processos e assuntos respeitantes a consultas. informações e pedidos sobre:
+
+a) Assuntos de carácter jurídico relacionados com as
+
+autarquias e os seus serviços;
+
+b) Recenseamento eleitoral e a realização de eleições;
+
+c) Quadros de pessoal dos órgãos das autarquias e respecticos servicos:
+
+d) Financas Locais;
+
+e) Investimentos intermunicipais.
+
+10 — Propor, no âmbito das atribuições da D.R.A.L., a realização de inspecções extradordinárias a e instauração de processos de sindicância e de inquéritos aos corpos administrativos e serviços das autarquias locais.
+
+Secretaria Regional da Administração Pública, em 13 de Outubro de 1982.
+
+Outubro de 1982. — O Secretário Regional da Administração Pública. Carlos Henrique Botelho Neves.

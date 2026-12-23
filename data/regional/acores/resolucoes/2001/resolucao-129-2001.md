@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '827'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-038-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/129-2001-31066221
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/129-2001-31066221
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 78740d032ede52c6f312ad6084a2b224c7608ad1931ca1654f70d4178cb33c66
+  source_sha256: 0efa79e5238b8850df21decad3a68ceda0f6bd70ccb14982375e2fc51449bd29
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:00Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 129/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-038-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um imóvel sito à Rua Recreio dos Artistas, freguesia da Sé, concelho de Angra do Heroísmo, denominado “Ermida do Espírito Santo”;
+
+Considerando que este imóvel não está a ser utilizado pela
+
+Considerando que a Diocese de Angra solicitou a sua cedência, a título precário e gratuito, comprometendo-se a manter a Ermida aberta ao culto e a visitas, assumindo igualmente as obras de conservação do imóvel;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1 – Autorizar, ao abrigo do Decreto-Lei n.º 24.489, de 13 de Setembro, a cedência, a título precário e gratuito, à Diocese de Angra, de um imóvel sito à Rua Recreio dos Artistas, freguesia da Sé, Angra do Heroísmo, denominado “Ermida do Espírito Santo”, inscrito na respectiva matriz predial sob o artigo 891º.;
+
+2 – Como contrapartida da cedência cabe à Diocese o encargo de conservação do imóvel ora cedido, mediante acordo da Direcção Regional dos Assuntos Culturais quanto às obras a realizar;
+
+3 – A Diocese de Angra compromete-se a manter aberta a Ermida a visitas, especialmente durante a época de Verão;
+
+4 – Sempre que a Secretaria Regional da Educação e Cultura solicite a sua utilização para eventos culturais compatíveis com a sua natureza de templo e não coincida com actos de culto, a Diocese de Angra compromete-se a disponibilizar a Ermida do Espírito Santo;
+
+5 – O imóvel reverterá para a posse da Região Autónoma dos Açores se não lhe for dado o fim a que se destina a presente cedência ou não for cumprida qualquer das condições a que fica sujeita.
+
+6 – O auto de cessão será elaborado pela Direcção de Serviços do Património.
+
+Aprovada em Conselho do Governo, Horta, 5 de Setembro de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

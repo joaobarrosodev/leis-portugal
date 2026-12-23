@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '878'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-046-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-046-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/253-1992-30936008
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/253-1992-30936008
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-046-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f1274c7b33594b37c6243f45682083be1cdaf93f0f9500eab39c9eeb9f8b8768
+  source_sha256: 9fe3adcd89e1482856156cc0640b6621eb5ca0c8201b4e0b92c611d1cbd73225
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:38Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 253/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-046-S1.pdf)
+
+Aleiorgânica do Governo dá ao Presidente a faculdade de delegar em qualquer membro do Governo a competência relativa aos organismos e serviços dependentes ou integrados na Presidência.
+
+O Subsecretário Regional da Comunicação Social coadjuvao Presidente do Governo é exerce acompetência que por este lhe for delegada.
+
+Importa, por isso, definir as suas competências, no exercício de funções do V Governo.
+
+Assim, ao abrigo do disposto no artigo 14.º e no n.º 4 do artigo 4.º do Decreto Legislativo Regional n.º 36/88/A, de 28 de Novembro, determino:
+
+1 - Delegar no Subsecretário Regional da Comunicação Social o exercício das seguintes competências:
+
+a) Coordenação das acções a desenvolver pelo Governo em matéria de Comunicação Social;
+
+b) Ampliação, gestão e execução dos esquemas de apoio à Comunicação Social;
+
+c) Coordenação dos serviços de imprensa e difusão da acção governativa do Governo;
+
+d) Coordenação dos serviços de edição do Jornal Oficial.
+
+2 - Delegar, igualmente, no Subsecretário Regional da Comunicação Social do poderes de orientação e superintendência relativos aos seguintes serviços:
+
+a) Gabinete de Imprensa dos Açores (GIA), Incluindo o serviço de Telecomunicações e as Delegações do GIA em Angra do Heroísmo e na Horta;
+
+b) Secção de Apoio ao Jornal Oficial.
+
+3-0 presente despacho normativo entra em vigor na data da sua publicação.
+
+5 de Novembro de 1992, - O Presidente do Governo, João Bosco Mota Amaral.

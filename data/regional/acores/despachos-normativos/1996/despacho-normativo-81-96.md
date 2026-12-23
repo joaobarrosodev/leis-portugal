@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '310'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/81-1996-30920870
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/81-1996-30920870
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 41390059bd2b45053eadd2aedaaf5382dc3438480466259d4d9bbbbf99aa4fd8
+  source_sha256: 839f210bbb3cff823ee8c8904e2bf3e01751b0b3d4bb4d27c57300782faba042
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,65 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:51Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 81/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-017-S0.pdf)
+
+Considerando a Portaria n.º 52/81, de 3 de Novembro, que regulamenta o exercício da pesca em águas interiores;
+
+Considerando as presentes existências de recursos piscícolas na ilha de São Miguel, particularmente nas lagoas das Sete Cidades e Furnas;
+
+Tendo em conta que as técnicas de pesca em concursos desportivos, e o estipulado nos respectivos estatutos, determinam a devolução de peixes capturados à água desde que apresentem condições de sobrevivência, não se afectando os recursos disponíveis;
+
+Assim, ao abrigo do artigo 4.º da Portaria n.º 52/81, de 3 de Novembro, determino o seguinte:
+
+1. Autorizo o calendário de concursos de pesca desportivana presente época, para a ilha de São Miguel, anexo ao presente despacho normativo.
+
+2. Este diploma entra em vigor, à data da sua publicação.
+
+9 de Abril de 1996. - O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.
+
+Anexo
+
+Realização de concursos de pesca desportiva em águas interiores
+
+96/4/21 Carpas e ruivos
+
+Sete Cidades
+
+96/5/5 Carpas e ruivos
+
+Fumas
+
+96/59/19
+
+Carpas e ruivos
+
+Sete Cidades
+
+Mista
+
+carpas, ruivos
+
+percas, sandres, lúcios
+
+96/6/30
+
+Fumas
+
+96/7114
+
+Sete Cidades

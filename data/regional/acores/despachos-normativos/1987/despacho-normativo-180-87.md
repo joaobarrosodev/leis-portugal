@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '630'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/180-1987-30967492
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/180-1987-30967492
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6067e45a5046a1770e860553877b71531aa7a1fb45a4bb212afef3e520847cd3
+  source_sha256: 7763358cc9831d4679a592833fdfe68829894c285fbfcf4bb1c76dff7b040e6e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:03Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 180/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf)
+
+Ao abrigo da resolução nº. 403/87 do Governo Regional dos Açores, de 15 de Outubro de 1987 e nos termos do artº. 3º. do Decreto Regulamentar Regional nº. 23/77/A, de 4 de Agosto, são efectuadas as seguintes transferências de verbas no orçamento da Presidência do Governo Regional em vigor:
+
+a E E ED DD SD
+
+» “ \* “ \* REFORÇOS / u .
+
+NDEP.CAP.MDIV.SDV.u C.E. N/AM DESIGNAÇÃO » INSCRIÇÕES \* ANULAÇÕES « ” \* \* \* (CONTOS) «\* (CONTOS) a
+
+A DR DD
+
+AE DA A DEE DD DD
+
+“ . \* ” +. “ “
+
+noz « “ \* PRESIDENCIA DO GOVERNO \* . \*
+
+. “ » “ “ \* “
+
+“ os « \* \* INSTITUTO KEGIUNAL DE APOIO AD SECTOR CUOFERATIVO “ \* \* “ “ \* “ “ “ \*
+
+“ “ “ » REMUNERAÇÕES CERTAS E PERMANENTES “ " \*
+
+” " “ » SALARIOS DO FESSOAt. EVENTUAL \* “ 20 +
+
+” “ “ \* CONTRIBUIÇÕES PARA INSTITUIÇÕES - FREVIDENCIA SOCIAL " 20 \* \* " » “ » BENS DURADOUROS - GUIROS \* “ 10 \*
+
+“ \* “ \* BENS NÃO DURADOUROS - COMKUSTIVEIS E LUBRIFICANTES \* “ 20 \* . \* “ » BENS NÃO DURADOUROS - CONSUMOS DE SECRETARIA \* 30 “ “ « “ » AQUISIÇÃO DE SERVIÇOS - LOLAÇÃO DE BENS . \* 50“ “ “ \* \* AQUISIÇÃO DE SERVICOS - IKANSFOKIES E COMUNICAÇÕES \* 150 \* “ “ \* \* \* AQUISIÇÃO DE SERVICOS NAL ESPECIFICADOS . . 100 \* “ \* \* “ ” .
+
+“ “ ” ” ” ” “
+
+. . . “ \* \* .
+
+« « ” ” “ “ «
+
+“ “ ” \* “ “
+
+\* “ \* \* PET atol dieta l dote o lodedndedod
+
+" . \* SOMA A TRANSFERENCIA DE VERBAS « 200 \* 200 »
+
+ida beldades RE ED E DD DE DD
+
+Presidência do Governo e Secretaria Regional das Finanças, 15 de Outubro de 1987 — O Presidente do Governo - João Bosco Mota Amaral - O Secretário Regional das Finanças - Raul Gomes dos Santos.
+
+ae tee eeeeeeeteeeeeeeeemem
+
+e e e ereto e er eee
+
+e eo e ee ee ee eee

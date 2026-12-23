@@ -23,12 +23,13 @@ publication:
   series: II
   supplement: null
   pages: 663-663
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2012-027-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2012-027-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/69-2012-31974232
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/69-2012-31974232
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2012-027-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fc5190eb81afc2a3300f7e8b6be6c2f4c9d6041d5c4f311bceeaf5778efaf745
+  source_sha256: 6ba8de2f091a2b9c854bf67d213ee49dc010bc4b7ae2afcf4d086fe86f2ab73d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:14Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 69/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2012-027-S0.pdf)
+
+Considerando que, pela Portaria n.º 392/2011, de 28 de março, foi estabelecido, para vigorar no ano 2011, uma redução do tarifário previsto para as inspeções e reinspeções obrigatórias de veículos que se realizassem na ilha das Flores;
+
+Considerando que, não obstante o investimento realizado na rede viária regional da ilha das Flores, ainda não foi possível superar todos os pressupostos que determinaram a redução daquele tarifário.
+
+Assim, ao abrigo da alínea g) do n.º 1 do artigo 227.º da Constituição, e das alíneas a) e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugados com a alínea c) do artigo 11.º do Decreto Regulamentar Regional n.º 25/2008/A, de 31 de Dezembro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Ciência, Tecnologia e Equipamentos, o seguinte:
+
+1 – Pelas inspeções e reinspeções obrigatórias de veículos que se realizem na ilha das Flores no ano 2012, a entidade autorizada a exercer atividade de inspeção de veículos nessa ilha cobrará apenas 90% do valor das tarifas em vigor na Região Autónoma dos Açores.
+
+2 – O diferencial de valor resultante da redução a que alude o número anterior será pago pelo Fundo Regional dos Transportes à entidade autorizada a exercer atividade de inspeção de veículos, mediante apresentação de nota de débito ou fatura, acompanhada dos documentos comprovativos das inspeções realizadas.
+
+3 – A presente portaria reporta os seus efeitos a 1 de janeiro de 2012.
+
+24 de janeiro de 2012. - O Secretário Regional da Ciência, Tecnologia e Equipamentos, José António Vieira da Silva Contente.

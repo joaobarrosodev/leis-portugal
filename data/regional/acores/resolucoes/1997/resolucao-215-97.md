@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '694'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/215-1997-30910919
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/215-1997-30910919
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e30af9f3a87ca69df1eb47fcb07a754a87c6c5b783a7cdb7ca5a2424d5af43ea
+  source_sha256: e9e6f2dc8df5916db912b9c62a552398ca0ac3f4d76cdd6c8d2eb45fa0804447
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:12Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 215/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-045-S0.pdf)
+
+Considerando que os valores apresentados para a empreitada de ampliação do Hospital da Horta, não justificam que a mesma seja realizada através do concurso público internacional.
+
+Considerando que o ponto 1 da Resolução n.º 148/97, de 31 de Julho, a denominação da empreitada de ampliação do Hospital da Horta não se encontra completa.
+
+Assim, ao abrigo da alínea 9) do n.º 1 do artigo 19 do Decreto Regulamentar Regional n.º 13-A/97/A e de acordo com o n.º 2-e) do artigo 7.º do Decreto-Lei n.º 55/95, de 29 de Março, o Conselho do Governo Regional resolve alterar o ponto 1 da Resolução n.º 148/97.
+
+1- Autorizar a abertura de concurso público para a empreitada de construção de um Bloco no Hospital da Horta para instalação de Serviços: Unidade de Cuidados Intermediários e Hemodiálise, incluindo a Hemato-oncologia, pelo preço base de 350 000 contos
+
+Aprovada em Conselho do Governo Regional, Horta, 9 de de Setembro de 1997.- O Presidente do Governo, Carlos Manuel Martins do Vale César.

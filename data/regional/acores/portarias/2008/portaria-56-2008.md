@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '2328'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-127-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-127-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/56-2008-31544782
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/56-2008-31544782
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-127-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f7a0445deb87dd8abc6a5215b106b5b745a934119bce36d836a4e2a5398adac6
+  source_sha256: b61f4dcf073449d19396ea6daba17f3dedf97c3966c2c75f324409584711db15
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,103 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 6
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:26Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 56/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-127-S0.pdf)
+
+Ao abrigo do disposto do nº 1 do artigo 15º de Decreto Legislativo Regional nº 11/92/A, de 15 de Abril, manda o Governo da Região Autónoma dos Açores pelo Secretário Regional da Agricultura e Florestas o seguinte:
+
+###### Artigo 1.º
+
+1-É aprovado o calendário venatório da Ilha do Pico, que consta do anexo à presente portaria e dela faz parte integrante.
+
+2-O calendário venatório aprovado nos termos do número anterior é válido para a época venatória de 2008/2009, a qual se inicia a 1 de Julho de 2008 e termina a 30 de Junho de
+
+###### Artigo 2.º
+
+1-O calendário venatório, constante do anexo à presente portaria, vigora em toda a Ilha do Pico, incluindo as áreas do Perímetro Florestal.
+
+2-São definidas duas zonas de caça para a Galinhola, delimitadas do seguinte modo:
+
+Zona A – Partindo do Centro de Saúde da Madalena do Pico, segue pela Estrada Regional Nº 3 (Estrada Longitudinal) até encontrar a Estrada Regional Nº 2 (Estrada Transversal), sítio ao Corre Água). Daqui segue para a costa Norte pela Estrada Regional Nº 2 (Estrada Transversal), até encontrar a Estrada Regional Nº 1-2º (São Roque do Pico) seguindo esta até ao ponte inicial de origem.
+
+Abrange as freguesias de São Roque do Pico, Santo António, Santa Luzia, Bandeiras e Madalena do Pico.
+
+Zona A1 – Partindo da Casa do Guarda do Corre Água no entroncamento, no sentido do Caminho Florestal da Serra do Topo, segue por este, passando pelas Reservas Florestais Naturais da Prainha, Lagoa do Caiado e do Caveiro, bem como pela Lagoa do Peixinho, Cabeço da Laje, Cabeço Escuro até encontrar a Estrada Regional nº 1-2ª (Altamora – Piedade). Segue pela Estrada Regional Nº 1-2ª até à Silveira continuando até ao ponte inicial da origem pela Estrada Regional Nº 2 (Estrada Transversal).
+
+Abrange as freguesias de Piedade, Calheta Nesquim, Ribeiras e parte da freguesia das Lages do Pico.
+
+3-É proibido a caça nas parcelas das áreas baldias de pastagem que estiverem ocupadas com animais em pastoreio.
+
+4-É definida uma zona de caça para a codorniz delimitada do seguinte modo:
+
+Partindo de uma linha traçada sobre o Caminho Municipal, paralelo à Estrada Regional Nº
+
+1-2ª entre o Km 66 e o Km 64, subindo pelo Caminho Municipal que se desenvolve para Norte, a Leste do Km 66, até encontrar o caminho particular que segue para Leste que entronca no Caminho Rural nº 40 (Meia Encosta da Almagreira) ao cruzamento com o Caminho Rural nº 32 (Caminho do Arrife), seguindo depois para Sul pelo Caminho Municipal conhecido vulgarmente pelo Caminho da Granja, até encontrar a via municipal, paralela à Estrada Regional, na localidade das Terras, a Leste do Km 64.
+
+###### Artigo 3.º
+
+1-Na época venatória 2008/2009, é restringida a caça às seguintes espécies:
+
+Galinhola – É permitida a caça pelo processo de “caça de salto”, aos Domingos, das 8:00 horas às 17:00 horas, com o limite máximo de 3 (três) peças por dia e caçador.
+
+Coelho – Permitida a caça todos os dias, sem limites de peças;
+
+Pombo-da-Rocha – Permitida a caça aos Sábados, Domingos, Feriados Nacionais e Regionais, das 8:00 horas às 17:00 horas, com o limite máximo de 10 (dez) peças por dia e por caçador.
+
+Narceja – Permitida a caça aos Domingos e Feriados Nacionais e Regionais, das 8:00 horas às 17:00 horas, com o limite máximo de 3 (três) peças por dia e por caçador.
+
+Codorniz - É permitida a caça ao Domingo, das 9:00 horas às 13:00 horas, pelo processo “de salto” com o limite máximo de 3 (três) peças por dia e caçador.
+
+Pato – É permitida a caça aos Sábados, Domingos e Feriados Nacionais e Regionais, com o limite máximo de 5 (cinco) peças por dia e por caçador.
+
+2-É proibido a caça ao pombo-da-rocha com utilização de barco.
+
+###### Artigo 4.º
+
+Na época venatória 2008/2009, é proibida a caça à perdiz-vermelha.
+
+###### Artigo 5.º
+
+É revogada a Portaria n.º 34/2007, de 21 de Junho.
+
+###### Artigo 6.º
+
+A presente portaria entra em vigor a 1 de Julho de 2008.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 30 de Junho de 2008.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.
+
+Anexo
+
+Calendário Venatório da Ilha do Pico
+
+Coelho – De 1 de Julho de 2008 a 30 de Junho de 2009.
+
+Galinhola – De 28 de Setembro a 30 de Novembro de 2008, nas zonas A e A1 definidas no nº 2 do Artigo 2º.
+
+Codorniz – No dia 7 de Dezembro, de 2008, na área definida no nº 4 do Artigo 2º.
+
+Narceja – De 28 de Setembro a 28 de Dezembro de 2008.
+
+Pato – De 28 de Setembro de 2008 a 22 de Fevereiro de 2009.
+
+Pombo-da-Rocha – De 28 de Setembro de 2008 a 22 de Fevereiro de 2009.

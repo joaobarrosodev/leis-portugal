@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '390'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/71-1999-31018371
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/71-1999-31018371
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ca9164e3c2540ac8f9bcfba72a151ef1298d71f93c21b47333f9f6b360a88744
+  source_sha256: a67e3659e3ee9473b070af70863056d25dd91944f1f663c6f90b6abce504a87d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:32Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 71/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf)
+
+Nos termos do Decreto-Lei n.º 278/82, de 20 de Julho, o pessoal das instituições de previdência foi integrado na função pública, sendo o tempo de serviço até então prestado considerado para todos os efeitos legais como prestado naquele regime, designadamente para efeitos de aposentação.
+
+O referido diploma definiu que ao Instituto de Gestão Financeira da Segurança Social caberia a responsabilidade pela assunção dos encargos com a parcela das pensões de aposentação e de sobrevivência relativos àquele pessoal, resultante da consideração desse tempo de serviço.
+
+O Decreto-Lei n.º 278/82, de 20 de Julho foi aplicado à Região Autónoma dos Açores através do Decreto Regulamentar Regional n.º 39/82/A, de 16 de Outubro, diploma este que não prevê qualquer definição do organismo que, na Região, assume estes encargos.
+
+Considerando que, dã aplicação do citado Decreto-Lei nº 278/82, de 20 de Julho, resulta que a assunção dos encargos com a parcela de aposentação dos funcionários oriundos de instituições de previdência do continente compete ao Instituto de Gestão Financeira da Segurança Social, independentemente do organismo da Administração - Central, Local ou Regional - em que se venha a verificar a aposentação desses funcionários;
+
+Considerando que na Região Autónoma dos Açores a organização da Segurança Social obedece a modelo distinto do que se verifica no Continente, competindo ao Instituto de Gestão de Regimes de Segurança Social a responsabilidade financeira no âmbito das prestações de segurança social;
+
+Assim, de acordo com o disposto no artigo 14.º do Decreto-Lei n.º 278/82, de 20 de Julho, adaptado à Região Autónoma dos Açores pelo Decreto Regulamentar Regional n.º 39/82/A, de 16 de Outubro, o Governo Regional resolve o seguinte:
+
+1. Os encargos com a parcela de aposentação devidos à Caixa Geral de Aposentações relativos aos funcionários que prestaram serviço em instituições de previdência da Região Autónoma dos Açores são da responsabilidade do Instituto de Gestão de Regimes de Segurança Social;
+
+2. O referido Instituto actuará de forma articulada com a Caixa Geral de Aposentações e com o Instituto de Gestão Financeira da Segurança Social para efeitos de regularização das situações pendentes.
+
+Aprovada em Conselho do Governo, Vila Nova do Corvo, 8 de Abril de 1999. - O Presidente do Governo , Carlos Manuel Martins do Vale César.

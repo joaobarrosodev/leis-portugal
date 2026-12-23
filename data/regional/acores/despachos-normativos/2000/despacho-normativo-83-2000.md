@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '545'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/83-2000-31073512
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/83-2000-31073512
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d56e3b4e068e88968665bc50fc54f1df689a9eabae0bd06004ae85c315b4e1a6
+  source_sha256: 1027890097f1becc66e5048194ecf0dfa770156ec6dc4ed1ff8d0b3607d149e6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,77 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:42Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 83/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-020-S0.pdf)
+
+Considerando que o Decreto Legislativo Regional n.º 29//99/A, de 31 de Julho, no seu artigo 34.º prevê que as regras para aplicação e configuração de anúncios e toldos serão estabelecidas no plano de salvaguarda e valorização;
+
+Considerando que o plano de salvaguarda e valorização, embora em fase de elaboração, ainda não se encontra aprovado e em vigor;
+
+Atendendo que o interesse dos particulares deve ser respeitado no que concerne aos seus pedidos de licenciamento de aplicação de anúncios e toldos;
+
+Considerando a conveniência de que esses anúncios e toldos, quando aplicados na zona classificada de Angra do Heroísmo, devam obedecer a critérios rigorosos de valorização e salvaguarda do património arquitectónico e urbanistico;
+
+Ouvida a Câmara Municipal de Angra do Heroismo, que deu parecer favorável;
+
+Assim, tendo em conta o disposto no n.º 1 do artigo 6.º do Decreto Legislativo Regional n.º 29/99/A, de 31 de Julho, determino que, até à entrada em vigor do plano de salvaguarda e valorização da zona classificada de Angra do Heroismo e sua zona de protecção, sejam aplicadas as seguintes normas para licenciamento de anúncios e toldos:
+
+Os anúncios, toldos e outros materiais publicitários fixos aos imóveis devem ser elementos de decoração da fachada, não se lhe sobrepondo nem a recobrindo excessivamente.
+
+Os materiais publicitários devem ser sugestivos, esteticamente agradáveis e possuir carácter individualizado, por forma a enriquecer o ambiente urbano.
+
+Cada estabelecimento comercial só pode possuir um dos seguintes elementos:
+
+a) Toldo recto retráctil com sanefa na frente;
+
+b) Anúncio paraleto e apenso à fachada;
+
+c) Anúncio em bandeira.
+
+Excepto em situações excepcionais, os elementos a que se refere o número anterior devem ser sempre colocados e fixados abaixo da cota do pavimento do 1.º andar e nunca fixos a elementos arquitectónicos significativos da composição da fachada, como sejam as varandas.
+
+Os toldos devem ter como cor base o branco, uma projecção máxima de 1 m quando totalmente estendidos, não podendo exceder os 3 m medidos na sua dimensão máxima paralela à fachada.
+
+Os anúncios devem ser executados em materiais duradouros, resistentes e de boa qualidade estética tais como:
+
+a) Madeira envernizada ou pintada;
+
+b) Aço inoxidável polido ou escovado;
+
+c) Ferro fundido, cobre ou latão.
+
+Não são permitidos anúncios construídos em caixa de material plástico ou alumínio, aceitando-se apenas a utilização de acrílico em situações excepcionais devidamente justificadas e de elevada qualidade estética.
+
+As dimensões dos anúncios devem ser ajustados aos condicionalismos do local, por forma a não possuírem dimensões exageradas nem se sobreporem à leitura da composição da fachada do imóvel.
+
+Os anúncios devem ser iluminados por um ponto de luz exterior e não possuir luz própria em caixa ou semelhante.
+
+Em situações excepcionais poderá ser autorizada a utilização de tubos ou outros elementos fluorescentes, tais como néon ou similares.
+
+Os anúncios não podem possuir elementos dinâmicos de iluminação, como sejam iluminação intermitente ou de cor ou intensidade variáveis.
+
+Não são permitidas as grandes manchas de informação com dimensões exageradas em toldos ou em anúncios.
+
+A publicidade de produtos ou marcas em toldos ou anúncios colocados no exterior do imóvel apenas poderá ser aceite quando se trate de lojas em regime de “franchising” e exclusivamente para o produto ou marca base.
+
+As farmácias, caixas bancárias automáticas e outros equipamentos ou instalações que devam ser especialmente assinalados para fácil localização podem beneficiar de formas específicas de anúncio a aprovar, para cada categoria, pelo Gabinete da Zona Classificada de Angra do Heroísmo.
+
+15. Os toldos, anúncios e outros materiais publicitários colocados na zona classificada de Angra do Heroísmo que não respeitem o presente regulamento devem ser removidos no prazo máximo de 1 ano contado da entrada em vigor do presente regulamento.
+
+16. O presente regulamento entra em vigor 30 dias após a sua publicação.
+
+4 de Maio de 2000. - O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Alamo de Meneses.

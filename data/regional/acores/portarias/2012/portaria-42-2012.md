@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1205'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-057-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-057-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/42-2012-31843714
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/42-2012-31843714
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-057-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0ca5def36bb18fb99158e2679e4a7a073db362ef249c109e1085212a843545d4
+  source_sha256: 9cca74cd2408d342418594d09857cb215bb78b080a69a0225fb4d0329657656e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:59Z'
+  checked_at: '2026-12-23T01:23:32Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 42/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-057-S0.pdf)
+
+Considerando que os trabalhadores da administração regional autónoma da Região Autónoma dos Açores afetos à Direção Regional da Cultura, da Presidência do Governo Regional, e aos seus serviços periféricos, nomeadamente os museus regionais e de ilha e as bibliotecas públicas e arquivos regionais, necessitam de um cartão que os identifique perante terceiros e do qual constem as prerrogativas e direitos do respetivo titular;
+
+Assim, manda o Governo Regional da Região Autónoma dos Açores, pelo Presidente do Governo Regional, nos termos da alínea b) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, da alínea e) do n.º 6 do artigo 5.º, e do n.º 1 do artigo 17.º, ambos do Decreto Regulamentar Regional n.º 25/2008/A, de 31 de dezembro, com as alterações introduzidas pelo Decreto Regulamentar Regional n.º 14/2011/A, de 6 de junho, o seguinte:
+
+1.º É aprovado o modelo do Cartão de Identificação dos trabalhadores da administração regional autónoma da Região Autónoma dos Açores afetos Direção Regional da Cultura e aos seus serviços periféricos, publicado em Anexo à presente Portaria, da qual faz parte integrante.
+
+2.º O Cartão de Identificação dos trabalhadores afetos Direção Regional da Cultura e aos seus serviços periféricos é assinado pelo diretor regional respetivo.
+
+3.º Os cartões são emitidos pela Divisão Administrativa e Financeira da Direção Regional da Cultura, que procede à respetiva numeração e registo.
+
+4.º Os cartões são em cartão plastificado, de cor azul, na forma retangular, com cantos arredondados, impressos em ambas as faces e com dimensões correspondentes à norma ISO 7810 (85,60 mm x 53,98 mm x 0,82 mm),
+
+5º. A frente do cartão contêm, no canto superior direito, o elemento gráfico correspondente ao logotipo da Direção Regional da Cultura, em cor branca e dourada, e no canto superior esquerdo o elemento gráfico correspondente ao açor, constante do selo oficial da Região Autónima dos Açores, bem como as menções, “Presidência do Governo Regional dos Açores” e “Direção Regional da Cultura”, sendo a letra utilizada do tipo “Arial”, em cor branca e como marca de água consta o logotipo da Direção Regional da Cultura o em tons de branco a 20%.
+
+6.º Do verso do cartão, como marca de água, consta o logotipo da Direção Regional da Cultura, em tons de azul a 70%.
+
+7.º Na frente do cartão constam o número do cartão de identificação, serviço a que se encontra afeto, nome, carreira e categoria do titular, a respetiva fotografia a cores e a assinatura a que se refere o n.º 2.
+
+8.º No verso do cartão é mencionada a Portaria que o aprova, o respetivo prazo de validade, e a assinatura a que se refere o n.º 2, sendo discriminadas as condições da sua utilização e as prerrogativas do funcionário.
+
+9.º Os cartões são válidos por um período de três anos, devendo, no entanto, ser obrigatoriamente devolvidos aos serviços competentes no caso do seu titular cessar o exercício das funções por virtude das quais o cartão lhe tenha sido atribuído.
+
+10.º Sem prejuízo do disposto no número anterior, o cartão é substituído sempre que se verifique qualquer alteração dos elementos nele contidos.
+
+11.º Em caso de extravio, destruição ou deterioração, é emitida uma segunda via com o mesmo número de emissão, procedendo-se, no entanto, à atualização dos dados constantes do anterior cartão, incluindo o prazo de validade.
+
+12.º Incorre em infração disciplinar o funcionário que proceda ao uso indevido do cartão ou que não efetue a sua devolução quando a tal esteja obrigado.
+
+13.º A presente Portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Presidência do Governo.
+
+Assinada em 5 de abril de 2011.
+
+O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Anexo
+
+Cartão de Identificação
+
+(frente)
+
+(verso)

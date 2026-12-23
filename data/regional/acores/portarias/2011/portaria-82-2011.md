@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 2511-2512
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-138-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-138-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/82-2011-31810758
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/82-2011-31810758
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-138-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c454582da9ecfa7ff2ab08e482bbe0f1ba3b02f69b5dd2058cb0151b2b90fec7
+  source_sha256: 202b1de9f4a7831012f85a7ed0e9de5c1f6aef44d7fd7aea54483f28a802ec55
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,61 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:53Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 82/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-138-S0.pdf)
+
+Considerando as ações a levar a efeito no âmbito do Plano de Erradicação da Tuberculose Bovina estabelecido de acordo com as exigências nessa matéria impostas pela Diretiva do Conselho 64/432/CEE de 26 de junho, relativamente as obediências de fiscalização sanitária, no que respeita em concreto ao comércio intracomunitário de animais das espécies bovina e suína;
+
+Considerando que a realização das intradermotuberculinizações, no âmbito do Plano de Erradicação da Tuberculose Bovina, bem como das respetivas disposições legais em vigor respeitante à sanidade animal, são especificamente efetuadas por Médicos Veterinários em animais bovinos com idade superior a 8 semanas;
+
+Considerando que, na ilha do Pico, a respetiva organização de produtores assegura, através dos seus serviços médico-veterinários de campo, a realização dessas tarefas o que representa um encargo financeiro significativo para as mesmas;
+
+Considerando que a manutenção e execução das ações para o integral cumprimento do Plano de Erradicação da Tuberculose Bovina tem uma importância fulcral para a economia regional, uma vez que contribui decisivamente para a segurança dos consumidores finais, garantindo a estabilidade do mercado de comercialização de carne bovina açoriana, bem como a proteção da imagem da produção agroalimentar regional;
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas, ao abrigo da alínea d) do n.º 1 do artigo 90.º Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º
+
+1. É fixada uma comparticipação financeira à organização de produtores da ilha do Pico, como contrapartida pela execução, através do seu serviço médico-veterinário de campo, das intradermotuberculinizações comparadas, ao efetivo bovino daquela ilha.
+
+2. A realização das intradermotuberculinizações comparadas será executada pela organização de produtores da ilha do Pico nos termos definidos em protocolo / regulamento a celebrar para o efeito com a Direção Regional do Desenvolvimento Agrário.
+
+###### Artigo 2.º
+
+Por cada intradermotuberculinização comparada efetuada em bovinos nas explorações, nos termos do artigo anterior, é atribuído o montante de 3,00 € (três euros) até ao limite de 17.500 (dezassete mil e quinhentos) bovinos.
+
+###### Artigo 3.º
+
+As comparticipações previstas na presente Portaria serão pagas à organização de produtores da ilha do Pico, por despacho do Secretário Regional da Agricultura e Florestas.
+
+###### Artigo 4.º
+
+Os encargos resultantes do estipulado na presente Portaria serão suportados pelo capítulo 40, programa 07 – Aumento da Competitividade dos Setores Agrícola e Florestal, Projeto 07.02
+
+– Modernização Explorações Agrícolas, Ação 7.2.1 Sanidade Animal, do orçamento da Secretaria Regional da Agricultura e Florestas, para o ano de 2011.
+
+###### Artigo 5.º
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação e produz efeitos a partir de 1 de Agosto de 2011.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 7 de Setembro de 2011.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

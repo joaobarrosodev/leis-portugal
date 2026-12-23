@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '951'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-028-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/53-2003-31148343
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/53-2003-31148343
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6e6c808b58852a25d9a48779f002fd35b2c4a9c8ab6ab9d87baa903a908f6e7c
+  source_sha256: a8003936d9f481f4b3d43d29236f558f2876acb705b2650f1bae04af6f4bd80c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,83 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:46Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 53/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-028-S0.pdf)
+
+De acordo com o disposto no artigo 51.º e seguintes do Regulamento de Concurso do Pessoal Docente da
+
+Educação Pré-escolar e Ensinos Básico e Secundário, aprovado pelo Decreto Legislativo Regional n.º 27/2003/A, de 9 de Junho, as unidades orgânicas do sistema educativo, depois de esgotada a lista de candidatos opositores ao recrutamento para contratação realizado pela Direcção Regional da Educação, e sempre que necessário, podem contratar indivíduos portadores de habilitação profissional, própria ou suficiente, considerada como tal pela legislação em vigor.
+
+Para eventuais situações de recurso à contratação de indivíduos sem habilitação legal para o exercício de funções docentes, torna-se necessário definir critérios de admissão e consequente ordenação desses candidatos, o que se faz pelo presente diploma.
+
+Por outro lado, tendo em conta a unificação de procedimentos de concurso entretanto operada, revogam-se os regulamentos específicos aplicáveis às áreas da educação física e da educação especial, regulamentos que entretanto já não se encontravam em aplicação.
+
+Foram ouvidas as organizações sindicais representativas do pessoal docente e os órgãos executivos das unidades orgânicas do sistema educativo.
+
+Assim, manda o Governo Regional, pelo Secretário Regional da Educação e Cultura, nos termos do artigo 52.º do Regulamento de Concurso do Pessoal Docente da Educação Pré-Escolar e Ensinos Básico e Secundário, aprovado pelo Decreto Legislativo Regional n.º 27/2003/A, de 9 de Junho, o seguinte:
+
+1. Ao abrigo do disposto no n.º 3 do artigo 51.º do Regulamento de Concurso do Pessoal Docente da Educação Pré-escolar e Ensinos Básico e Secundário, depois de esgotados os candidatos opositores ao recrutamento para contratação realizado na Direcção Regional da Educação, as unidades orgânicas podem contratar indivíduos que, nos termos da legislação relativa a habilitações profissionais ou académicas, sejam detentores de habilitação profissional, própria ou suficiente.
+
+2. Podem ainda ser contratados indivíduos sem habilitação legal para o grupo a que se candidatam ficando os mesmos ordenados a seguir aos candidatos detentores de habilitação suficiente nos termos dos números seguintes.
+
+3. Para efeitos de admissão, por grupo de docência, dos candidatos sem habilitação legal, são utilizados os seguintes critérios pela ordem que se segue:
+
+a) Habilitação profissional para a docência, com pelo menos dois anos de tempo de serviço na disciplina a que se candidatam;
+
+b) Habilitação de grau superior, com pelo menos dois anos de tempo de serviço na disciplina a que se candidatam;
+
+c) Habilitação de grau não superior, com experiência de pelo menos três anos de leccionação na disciplina a que se candidatam.
+
+4. Não podem ser admitidos a contratação candidatos que não se enquadrem em qualquer das alíneas constantes do número anterior.
+
+5. Em cada critério, para efeitos de ordenação, devem ser consideradas as seguintes prioridades:
+
+a) Tempo de serviço docente na disciplina a que concorre;
+
+b) Tempo global de serviço docente;
+
+c) Nota académica do curso ou das habilitações detidas;
+
+d) Idade.
+
+6. O tempo de serviço é sempre contado até ao dia 31 de Agosto que antecede a respectiva candidatura.
+
+7. Sem prejuízo das normas constantes na presente portaria, a tramitação processual do recrutamento para contratação de pessoal para o exercício de funções docentes, nomeadamente no que se refere a prazos, obedece aos mesmos procedimentos dos outros contratos previstos no Regulamento de Concurso do Pessoal Docente da Educação Préescolar e Ensinos Básico e Secundário.
+
+8. Aos contratados nos termos da presente portaria, colocados em regime de substituição temporária, que denunciem o contrato para aceitarem colocação no âmbito da sua habilitação, em horário completo ou mais favorável ou que ocorra até final do ano escolar não é aplicada a penalidade prevista no artigo 50.º do Regulamento de Concurso do Pessoal Docente da Educação Pré-escolar e Ensinos Básico e Secundário, aprovado pelo Decreto Legislativo Regional n.º 27/2003/A, de 9 de Junho.
+
+9. São revogados os seguintes regulamentos:
+
+a) Portaria n.º 38/88, de 12 de Julho;
+
+b) Portaria n.º 45/90, de 28 de Agosto;
+
+c) Portaria n.º 42/2000, de 6 de Julho;
+
+d) Portaria n.º 71/2001, de 6 de Dezembro;
+
+e) Despacho Normativo n.º 127/97, de 19 de Junho;
+
+f) Despacho Normativo n.º 74/99, de 15 de Abril.
+
+10. A presente portaria entra em vigor no dia imediato ao da sua publicação.
+
+Secretaria Regional da Educação e Cultura.
+
+Assinada em 30 de Junho de 2003.
+
+O Secretário Regional da Educação e Cultura, José Gabriel do Álamo Meneses.

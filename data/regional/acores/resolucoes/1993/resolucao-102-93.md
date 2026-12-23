@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '588'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/102-1993-30928727
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/102-1993-30928727
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4e7ba3a104c9fa7e2563f5ba5ccde3405a2d7995d4f782d0e63917a090e7812b
+  source_sha256: 83e43f9c14832898b28bb86a0a6e21968dede21cc277b41fa0f480d524abbca7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:20Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 102/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-039-S0.pdf)
+
+Considerando que a política energética prevê a criação das condições necessárias para assegurar a execução do projecto geotérmico de São Miguel, pelos efeitos positivos que se espera vir a ter no desenvolvimento económico da Região Autónoma dos Açores, através da sua condição para a produção de energia eléctrica;
+
+Considerando que o financiamento realizado está assegurado, carecendo, apenas, como garantia, do aval da Região;
+
+Considerando, ainda, que a proposta apresentada tem a concordância da Secretaria Regional das Finanças, Planeamento e Administração Pública.
+
+Assim, ao abrigo do disposto n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de Dezembro, o Governo resolve:
+
+1- Conceder um aval à SOGEO, SA, nas condições constantes da ficha técnica anexa, a qual faz parte integrante desta resolução.
+
+2- A presente resolução produz efeitos a partir de 28 de Maio de 1993.
+
+Aprovada em Conselho, Ponta Delgada, 21 de Setembro de 1993. - O Presidente do Governo, João Bosco Mota Amaral.
+
+Anexo
+
+Ficha técnica a que se refere o n.º 1 da resolução
+
+Mutuários: SOGEO, SA;
+
+Mutuante: Banco Comercial dos Açores, EP;
+
+Finalidade: Financiamento do Projecto Geotérmico de São Miguel (Fases Il e tl);
+
+Forma: Contrato de financiamento;
+
+Montante: 835 312 000$,
+
+Prazo: Sete anos;
+
+Data início: 28 de Maio de 1993;
+
+Plano de amortização: Dois anos de carência de capital e de juros, e cinco anos de reembolso em dez semestralidades iguais de capital, mais juros e encargos;
+
+Taxa: Indexada a 96% da taxa da APB para operações a 180 dias, arredondada para 1/8 superior, vigente no início da contagem de cada periodo semestral;
+
+Titulação: Livrança em caução de 100%, subscrita pela

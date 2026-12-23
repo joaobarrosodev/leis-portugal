@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '590'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-042-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/198-1984-30985942
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/198-1984-30985942
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9c497081fcd80be147e64e0ca81de5983d7572fe7ae95993887a571b1c5403b7
+  source_sha256: 40016c3a7116ba770991a54173581ddcf99b1804e71ff6fea47170780abdb4e5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,23 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:02Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 198/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-042-S0.pdf)
+
+Delego no Arquitecto Roberto Sérgio de Oliveira Leão. Director Regional de Habitação, Urbanismo e Ambiente, poderes para representar esta Secretaria Regional do Equipamento Social nos autos de posse administrativa das parcelas necessárias à «Construção de um conjunto habitacional, em Vila do Porto», de que foi autorizada a ser tomada por ela mesma, pela Resolução nº 183/84, aprovada em Conselho do Governo Regional de 10 de Agosto de 1984, publicada no Jornal Oficial nº 31, | Série, de 28 de Agosto de 1984, bem como suficientes poderes para intervir nos processos de expropriação, podendo assinar notificações e respectivos requerimentos, incluindo poderes para interpor eventuais recursos e tudo o mais que for necessário para o mencionado fim, podendo subdelegar tais poderes, no todo ou em parte, no Chefe da Divisão do Equipamento Social de Santa Maria. Engenheiro Civil Victorino Ventura dos Reis.
+
+Secretaria Regional do Equipamento Social, 1 de Outubro de 1984. — O Secretário Regional do Equipamento Social, Victor Manuel Lemos Macedo da Silva.

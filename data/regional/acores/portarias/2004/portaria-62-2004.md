@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '1060'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-029-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/62-2004-31200510
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/62-2004-31200510
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 86775a1721740099aef7ab784be3540a9ef6b58600a722effe88a4b9c95a59cd
+  source_sha256: 020a5f326c9385e4513ccd0548cde62ab9df704a2f45711a66f660792f18edd1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:56Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 62/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-029-S0.pdf)
+
+Considerando que pela Resolução n.º 72/2004, de 17 de Junho publicada na I Série do Jornal Oficial n.º 25, foi autorizado, através do IAMA, a atribuição de um subsídio reembolsável aos produtores de leite referenciados, candidatos em 2004, aos prémios previstos na Capitulo 7 do Titulo IV do Regulamento (CE) n.º 1782/2003, do Conselho de 29 de Setembro.
+
+Para o efeito é necessário definir os procedimentos a ter em conta para efectivar o pagamento do subsídio acima referido.
+
+Assim, de acordo com a Resolução n.º 72/2004, de 17 de Junho publicada na I Série do Jornal Oficial n.º 25 e ao abrigo do disposto no Anexo I ao Decreto Regulamentar Regional n.º 13/2000/A, de 8 de Maio e na alínea z) do Estatuto Politico Administrativo da Região Autónoma dos Açores, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+1. Só podem ser candidatos ao pagamento antecipado (subsídio reembolsável) os produtores que efectuaram a candidatura aos prémios aos produtos lácteos e pagamentos complementares.
+
+2. O valor do adiantamento é equivalente à ajuda a que têm direito por força da candidatura referida em
+
+1.e será calculado com base na informação em posse do IAMA, relativamente às Quantidades de Referência disponíveis em 31 de Março de 2004, podendo estas vir a ser alteradas, sem alterar no entanto o valor do subsidio reembolsável.
+
+3. Os produtores abrangidos pelos prémios aos produtos lácteos e pagamentos complementares deverão formalizar o seu pedido de pagamento antecipado em requerimento tipo a fornecer pelo IAMA até 16 de Julho.
+
+4. O reembolso ao IAMA do montante adiantado deverá ser efectuado pelos produtores logo que recebam do INGA os prémios aos produtos lácteos e os pagamentos complementares a que têm direito.
+
+5. Em caso de indeferimento da atribuição do subsídio por parte do INGA, o candidato ao respectivo apoio e beneficiário do adiantamento deverá, de forma imediata, restituir o valor recebido ao IAMA.
+
+6. Ao IAMA, compete definir a tramitação necessária à instrução dos processos de candidatura à antecipação do pagamento do subsídio e reembolso dos mesmos.
+
+7. A presente Portaria entra em vigor no dia 17 de Junho do ano em curso.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 17 de Junho de 2004.
+
+O Secretário Regional da Agricultura e Pescas, Vasco Ilídio Alves Cordeiro.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '41'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/23-2002-31075706
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/23-2002-31075706
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3dbe2299d906a4a1a5d16d7a30e2e987731e482540034218edd6c82a0e02a4b8
+  source_sha256: 84dcce2ec50a5b1a54b2a8b74bd4cebe01f50f2a3eaa891324df70f043a80a00
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,39 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:08Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 23/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf)
+
+O desenvolvimento e a urgente criação de valores contemporâneos no arquipélago dos Açores é indissociável de medidas de gestão do património histórico e tradicional das ilhas, que funciona como suporte da memória identitária e explicativa das especificidades dos diferentes processos evolutivos desta cultura insular.
+
+No século XIX, a paisagem da ilha de São Miguel, assim como a da ilha Terceira, foram profundamente transformadas pelo sistema produtivo de laranja exportada em larga escala para Inglaterra: quintas com quartéis protegidos por altos muros de pedra seca e assinaladas por torreões e mirantes; habitações urbanas de arquitectura neoclássica, com torres e varandas de sacada; parques, jardins, estufas e abastadas casas de quinta. No entanto, a cultura da laranja só é compreensível na pluralidade dos instrumentos de produção accionados e articulados pelos trabalhadores ao serviço dos grandes proprietários que se integravam nas redes de comércio atlântico.
+
+As monumentais calçadas de pedra seca, construções especializadas que permitiam a rápida e eficaz circulação de pesados transportes no interior das quintas de laranja, são instrumentos indispensáveis ao adequado funcionamento do sistema produtivo.
+
+A calçada-mirante da Canada dos Padres, na Vila da Lagoa, pelas suas características morfológicas singulares, pelo seu bom estado de conservação e por se situar numa área de expansão urbana deve ser preservada como elemento explicativo de um sistema técnico de produção agrária dominante no século XIX e como monumento à história do trabalho no arquipélago açoriano.
+
+A calçada-mirante tem significado cultural, tecnoagrário, arquitectónico e histórico, visto ser um instrumento característico do sistema técnico de produção de laranja para exportação no século XIX, associando, de forma singular, a especialização técnica (calçada) à função lúdica em espaço rural (miradouro) de acordo com as características ideosociais da época.
+
+Assim, nos termos do artigo 4.º do Decreto Regulamentar n.º 13/79/A, de 16 de Agosto, o Governo Regional resolve o seguinte:
+
+###### Artigo Único
+
+Classificar de Interesse Concelhio, a Calçada-Mirante da Quinta da Laranja (Séc. XIX), localizada na Canada dos Padres, Freguesia de Nossa Senhora do Rosário, Concelho da Lagoa, ilha de São Miguel.
+
+Aprovada em Conselho do Governo, Ponta Delgada , 19 de Dezembro de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

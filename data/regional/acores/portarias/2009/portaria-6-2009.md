@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '142'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-016-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6-2009-31591907
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6-2009-31591907
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e4f121792540ed101c03dbefed48fa23c35d136962a9b58cce9a55dc965859ff
+  source_sha256: 60ea531c722c8f36086b6cd41e208c70a01d874b9dfe1f6759b503aa75368ccf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:29Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 6/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-016-S0.pdf)
+
+Considerando que pelo Decreto Legislativo Regional n.º 5/2003/A, de 11 de Março (alterado pelo Decreto Legislativo Regional n.º 37/2008/A de 5 de Agosto), foi aprovado o regime específico de exercício de polícia administrativa a cargo da Região Autónoma dos Açores, em atenção às especificidades regionais e no que toca à delimitação de competências e ao estabelecimento de princípios de actuação, abrangendo, designadamente, as diversas actividades sujeitas a licenciamento nos termos do Decreto-Lei n.º 310/2002, de 18 de Dezembro, bem como o licenciamento de jogos que não sejam de fortuna ou azar nem modalidades afins;
+
+Considerando que pela Portaria n.º 71/2007, de 24 de Outubro de 2007 se define as modalidades de jogo lícito, as condições e tramitação do licenciamento do mesmo, aprovando-se os modelos de avisos relativos às proibições aplicáveis à respectiva prática nos estabelecimentos licenciados, à licença a emitir, fixando-se as taxas devidas pelo licenciamento;
+
+Considerando a necessidade de alterar o disposto no n.º 1, do artigo 5.º da Portaria n.º 71/2007, de 24 de Outubro de 2007 com vista a alargar o período de validade porque é concedida a licença para a prática de jogos lícitos;
+
+Considerando que urge proceder a pequenos aperfeiçoamentos ao disposto no artigo 8.º da Portaria n.º 71/2007, de 24 de Outubro de 2007, por forma a garantir uma melhor exequibilidade e compatibilização com o consagrado nos n.ºs 2 e 3 do artigo 6.º do Decreto Legislativo Regional n.º 5/2003/A, de 11 de Março;
+
+Considerando ainda a necessidade de alterar o disposto no artigo 11.º, mais concretamente o montante das taxas de funcionamento devidas em salas e casas de jogos lícitos assim como do período de tempo durante o qual a prática do jogo lícito acontece;
+
+Considerando que urge igualmente proceder, a alguns aperfeiçoamentos ao Anexo I da mesma Portaria de forma a que, do modelo de licença a emitir passe a constar a referência à data de emissão, à assinatura da entidade licenciadora e à conta;
+
+Assim, manda o Governo da Região Autónoma dos Açores, através do Vice-Presidente do Governo Regional, ao abrigo do disposto no n.º 2 do artigo 5.º, no n.º 5 do artigo 11.º e no n.º 1 do artigo 22.º do Decreto Legislativo Regional n.º 5/2003/A, de 11 de Março, na redacção dada pelo Decreto Legislativo Regional n.º 37/2008/A, de 5 de Agosto o seguinte:
+
+1-São alterados o n.º 1 do artigo 5.º, o artigo 8.º e o artigo 11.º bem como, o Anexo I da Portaria n.º 71/2007, de 24 de Outubro de 2007, nos seguintes termos:
+
+“Artigo 5.º
+
+Período de validade
+
+1-A licença para a prática de jogos lícitos tem a duração de dois anos, contados a partir do despacho da sua concessão.
+
+Artigo 8.º
+
+Prática de jogo lícito em estabelecimento de restauração
+
+O licenciamento de jogo lícito em estabelecimento de restauração só é permitido desde que o parecer prévio a que alude a alínea b) do nº 1 do artigo 4º não conclua pela conveniência de tais jogos decorrerem em recinto autónomo ou delimitado em relação à sala de alimentação e bebidas.
+
+Artigo 11.º
+
+Taxas
+
+1- Em casa e sala de jogos lícitos é devida a taxa de € 5 durante o período de funcionamento que medeia as 7 e as 24 horas.
+
+ANEXO I
+
+2- A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Vice-Presidência do Governo Regional.
+
+Assinada em 23 de Janeiro de 2009.
+
+O Vice-Presidente do Governo Regional, Sérgio Humberto Rocha de Ávila.

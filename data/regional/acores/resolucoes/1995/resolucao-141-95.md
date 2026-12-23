@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '516'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/141-1995-30924013
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/141-1995-30924013
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7d40927cf46bc68e1b8b98981d7da7917882c75ee9c5824e6fc224a4a4ab838a
+  source_sha256: c40cec597ea1deb7a5faaabe209f0f478aad2f8a8763fa53f7fad70255bee80a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:31Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 141/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-031-S0.pdf)
+
+Através da Resolução n.º 89/90, de 3 de Julho, o Govemo autorizou o lançamento do concurso público da empreitada
+
+de pavimentação em betão betuminoso da ER 3 - 2.º (transversal entre Santo António e Pico das Caldeirinhas) na ilha de São Jorge.
+
+Por seu turno, a referida empreitada foi adjudicada pela Resolução n.º 72/91, de 16 de Abril, à empresa Tecnovia, SA, pelo valor de 72 500 000$, acrescido de IVA, e com o prazo de quatro meses.
+
+Todavia as perturbações orçamentais verificadas nos anos de 1992 e 1993, assim como as restrições ainda constantes nos anos seguintes, produziram efeitos inevitáveis no plano de trabalhos, cronograma financeiro, prazo e custo global desta empreitada, incluindo os sobrecustos a suportar, destinados a compensar os efeitos das alterações de circunstâncias associadas às expectativas contratuais.
+
+Assim, no uso da faculdade conferida pela alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugada com a alínea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 2/95/A, de 6 de Fevereiro, o Governo resolve:
+
+1- Homologar o relatório referente à situação processual da empreitada de pavimentação em betão betuminoso da ER 3 - 2.º (transversal entre Santo António e Pico das Caldeirinhas) na ilha de São Jorge, reportado a 31 de Maio de 1995.
+
+2- Aprovar uma compensação no montante de
+
+10 597 695$, determinada pelos atrasos de
+
+pagamento explicitados no referido relatório.
+
+3- Aprovar, igualmente, a compensação global de 27188238, associada às alterações das circunstâncias explicitadas no já citado relatório.
+
+Aprovada em Conselho, Ponta Delgada, 17 de Julho de 1995. - O Presidente do Govemo, João Bosco Mota Amaral.

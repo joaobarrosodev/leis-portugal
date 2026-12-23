@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1311'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-051-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-051-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/113-2002-31114706
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/113-2002-31114706
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-051-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cd08dbe6d9982b2d7a44d21a09cde1a144b3844de2d304b25ff806d7d57c8aa0
+  source_sha256: 1a96f23c5035dd999b6956e13ad4ca69ddc3fa27259c8fcae97d6f1de1ac68b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:41Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 113/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-051-S0.pdf)
+
+O artigo 4.º da Portaria n.º 62/97, de 7 de Agosto, estabelece que a alteração do regime de funcionamento dos serviços, em termos de atribuição de regime de prevenção a profissionais de carreiras do sector da saúde, só se deve verificar quando o modelo em preparação estiver em condições de ser implementado ou quando a fundamentada alteração de circunstâncias o justifique.
+
+Ora, é com base neste último pressuposto que se torna necessário, extraordinariamente, regulamentar atribuições de regime de prevenção no Hospital da Horta e no Hospital de Santo Espírito de Angra do Heroísmo.
+
+Em relação ao Hospital da Horta, estando para muito breve a abertura de dois novos serviços, as unidades de hemodiálise e de cuidados intensivos, e considerando a escassez de profissionais de saúde nessas especialidades, e sendo serviços essenciais e da maior importância na sua área de referência, importa criar as condições consideradas necessárias à sua implementação e regular funcionamento.
+
+Quanto ao Hospital de Santo Espírito de Angra do Heroísmo, não obstante estarem já previstos as Unidades de Hematologia e de Urologia, só agora, no entanto, estão reunidas condições para captar pessoal médico devidamente habilitado e extremamente carenciado.
+
+Assim, manda o Governo Regional, nos termos do n.º 1 do artigo 31.º do Decreto Regional n.º 32/80/A, de 11 de Dezembro, pelos Secretários Regionais da Presidência para as Finanças e Planeamento e dos Assuntos Sociais, o seguinte:
+
+1.º
+
+É atribuído ao Hospital da Horta e ao Hospital de Santo Espírito de Angra do Heroísmo, o número de regimes de prevenção constantes dos mapas em anexo, a aditar aos mapas anexos à Portaria n.º 62/97, de 7 de Agosto.
+
+2.º
+
+A gestão dos regimes de prevenção é da competência dos conselhos de administração.
+
+3.º
+
+Da aplicação da presente portaria não pode resultar qualquer outro aumento de despesas com remunerações adicionais.
+
+4.º
+
+A presente portaria produz efeitos à data da sua aprovação.
+
+Secretaria Regional dos Assuntos Sociais e Secretário Regional da Presidência para as Finanças e Planeamento.
+
+Assinada em 1 de Outubro de 2002.
+
+A Secretária Regional dos Assuntos Sociais, Maria Fernanda da Silva Mendes. - O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral.
+
+Anexo
+
+Mapa I
+
+Prevenções para especialidades médicas
+
+Hospital da Horta:
+
+Cuidados Intensivos..............................................................1 Hemodiálise.............................................................................1 Hospital de Santo Espírito de Angra do Heroísmo Hematologia............................................................................1 Urologia...................................................................................1 Mapa Il
+
+Prevenções para enfermagem
+
+Hospital da Horta:
+
+Hemodiálise.............................................................................1

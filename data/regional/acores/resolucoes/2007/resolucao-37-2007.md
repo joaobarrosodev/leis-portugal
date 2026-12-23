@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '551'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-016-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/37-2007-31379933
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/37-2007-31379933
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 71c221851df966c736133edba86fcf00d6161f1ebb769424f773253f6155d013
+  source_sha256: 82bd7608e51c923a31517d3fd5ae550f1dd55b01146c688135bdf67c2eef2d6a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:36Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 37/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-016-S0.pdf)
+
+O Decreto Legislativo Regional n.º 30/2006/A, de 8 de Agosto, prevê a celebração de contratos-programas com associações sem fins lucrativos, com vista à realização de projectos de interesse público nos domínios da promoção e
+
+animação turísticas, da criação de uma oferta estruturada de animação turística, da qualificação da oferta turística da Região e para o suporte de estudos, monitorização e acompanhamento da actividade turística nos Açores;
+
+Considerando que o artigo 10.º, n.ºs 2 e 3, daquele diploma, estabelece que compete ao Conselho do Governo Regional fixar o limite máximo do montante global das comparticipações financeiras a atribuir, no quadro dos referidos contratos-programa, bem como estabelecer as fases de candidatura do sistema;
+
+Nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo, dos n.ºs 2 e 3 do artigo 10.º do Decreto Legislativo Regional n.º 30/2006/A, de 8 de Agosto, e da alínea a) do n.º 1 do artigo 17.º do Decreto Regulamentar Regional n.º 7/2007/A, de 9 de Março, o Conselho do Governo resolve:
+
+1. Fixar em 8.500.000,00 € (oito milhões e quinhentos mil euros) o limite máximo global das comparticipações financeiras a contratar no presente ano, ao abrigo das alíneas a), c) e d) do artigo 2.º do Decreto Legislativo Regional n.º 30/2006/A, de 8 de Agosto.
+
+2. No corrente ano, a única fase de candidaturas encerra 30 dias após a publicação da presente Resolução, à excepção das candidaturas oriundas das ilhas de Santa Maria, Graciosa, S. Jorge, Flores e Corvo cujo prazo termina no dia 31 de Dezembro de 2007.
+
+3. Autorizar a celebração dos contratos e delegar competências no Secretário Regional da Economia, com poderes de subdelegação, para aprovar a respectiva despesa e minutas e proceder à sua outorga, em nome e em representação da Região Autónoma dos Açores.
+
+4. Os encargos resultantes da celebração dos contratos-programa serão suportados pelo Programa
+
+12 – Desenvolvimento do Turismo e pelo Programa
+
+15 – Promoção do Investimento pelo orçamento do Fundo Regional de Apoio à Coesão e ao Desenvolvimento Económico, sendo para o efeito delegada competência no Secretário Regional da Economia, para autorizar a distribuição das verbas envolvidas por cada um dos orçamentos.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 3 de Abril de 2007. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

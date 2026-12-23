@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '768'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-027-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-027-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/25-b-1998-31016785
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/25-b-1998-31016785
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-027-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e98dcd38911980bebb4b33be43ea3bd7806a889fae2c1e1ea5cc645e519508b1
+  source_sha256: 13805af17143ee1e5c3ef186b4c170ab233db5007051f40c49c5347413bfa759
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,53 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:08Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 25-B/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-027-S2.pdf)
+
+Considerando a Portaria n.º 54/97, de 10 de Julho, que aprova o calendário venatório da ilha Graciosa para a época venatória de 1997/1998;
+
+Considerando que, de acordo com o disposto no n.º 6 do artigo 71.º da Portaria n.º 8/94, de 21 de Abril, esse calendário se mantém em vigor enquanto não for aprovado o calendário venatório respeitante à presente época;
+
+Considerando que tradicionalmente a caça ao coelho na Região Antónoma dos Açores abre num domingo;
+
+Assim, ao abrigo do disposto no n.º 1 do artigo 15.º do Decreto Legislativo Regional n.º 11/92/A, de 15 de Abril, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura, Pescas e Ambiente, o seguinte:
+
+###### Artigo 1.º
+
+É alterado o anexo da Portaria n.º 51/97, de 10 de Julho, passando a ter a seguinte redacção:
+
+“Anexo
+
+Calendário venatório
+
+Ilha Graciosa
+
+Coelho - de 5 de Julho a 28 de Fevereiro na zona definida
+
+non.º2 do artigo 2.º e de 5 de Julho a 30 de Junho na restante parte da ilha.
+
+###### Artigo 2.º
+
+A presente portaria entra imediatamente em vigor.
+
+Secretaria Regional da Agricultura, Pescas e Ambiente.
+
+Assinada em 1 de Julho de 1998.
+
+O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.

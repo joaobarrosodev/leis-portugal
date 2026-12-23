@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '325'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/94-1985-30977605
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/94-1985-30977605
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 334e6be1c7d710f1789389e1c89ac47c45326a64889917a4b8ddf5a07cb4cab3
+  source_sha256: 7a2d3cfd1949c8d5f006b8ab1006aa804854c7e7ffb4bc5c4b322b77be9d90cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:43Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 94/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-026-S0.pdf)
+
+O regime de cedência de terrenos destinados à construção de edifícios para habitação própria estabelecido pela Resolução nº 54/81, publicada no Jornal Oficial, | Série, de 9 de Junho, condiciona a transmissão ao cumprimento dos prazos acordados para G início e conclusão das obras, sob pena de reversão do terreno e edificações ou benfeitorias nele existentes para O património da Região.
+
+A condição acima referida não permite a possibilidade de aqueles bens ficarem a garantir as dívidas hipotecárias resultantes de empréstimos para financiamento da construção das habitações concedido por instituições de crédito competentes.
+
+O Governo Regional, no uso da competência que lhe é conferida pela alínea e) do artº 229º da Constituição e alínea g) do artº 44º do Estatuto Político Administrativo, resolve:
+
+1 — Permitir a constituição de hipotecas sobre os terrenos cedidos ou a ceder ao abrigo da Resolução nº 54/81, publicada no Jomal Oficial, | Série, de 9 de Junho, que sejam oferecidos em garantia das dívidas resultantes de empréstimos concedidos por instituições de crédito competentes para financiamento da construção das correspondentes habitações.
+
+2-— A subsistência das hipotecas referidas no número anterior é reconhecida mesmo no caso da reversão prevista no número 13 da Resolução nº 54/81, já mencionada, desde que sejam constituídas no prazo de dois anos contado da data da escritura de transmissão, respectiva.
+
+3 — A instituição de crédito a favor de quem a hipoteca for constituída fica obrigada a fiscalizar, durante o período de utilização do empréstimo, a aplicação do crédito concedido no fim em vista do qual foram cedidos os terrenos.
+
+Aprovada em Conselho, em 3 de Julho de 1985. — O Presidente do Governo Regional, João Bosco Mota Amaral.

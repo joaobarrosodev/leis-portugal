@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '779'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/162-1998-31016808
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/162-1998-31016808
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3d24ea0cc854bb70e25ec00d05f52c08de60111fca1c2719410c9ced1887f024
+  source_sha256: 3798f16d03af9fb3313e8974d01264fd6a9950b6a8a28543ead52e7f62546048
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:25Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 162/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-028-S0.pdf)
+
+Considerando o Regulamento (CE) n.º 951/97. do Conselho, de 20 de Maio, que altera o Regulamento (CEE) n.º 866/90, do Conselho, de 29 de Março, aplicado à Região nos termos da Portaria n.º 58/95. de 10 de Agosto:
+
+Considerando o disposto no artigo 6.º da Portaria n.º 58//95. de 10 de Agosto. sobre a comparticipação regional nos projectos de investimento e a consequente necessidade de transferir para o IFADAP as verbas inerentes à aplicação da referida regulamentação.
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 26-B/97/A, de 30 de Dezembro. o Governo Regional resolve o seguinte:
+
+1- Autorizar a transferência para a Delegação Regional do IFADAP. em Ponta Delgada, da quantia de 700 000 0008, destinada ao pagamento das despesas com a apiicação da actividade «Estruiura de Transformação e Comercialização» - Regulamento (CE) n.º 951/97, do Conselho de 20 de Maio, no âmbito do FEOGA - Secção Orientação.
+
+2- A despesa referida no ponto anterior será suportada pela dotação inscrita no orçamento privativo do Instituto de Alimentação e Mercados Agricolas (IAMA). programa 2 - apoio à transformação e comercialização de produtos agro-pecuários. projecto 02.01-
+
+- transformação e comercialização, código 08.02.03-
+
+- transferências dé capital - serviços autónomos:
+
+IFADAP.
+
+3- Apresente resolução entra imediatamente em vigor
+
+Aprovada em Conselho do Governo Regional. Vila do Porto
+
+- Santa Maria, 23 de Junho de 1998. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale Cesar.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '989'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-052-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/303-1986-30987480
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/303-1986-30987480
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9bd07c7cdb4b42c9676051e469d1ac2c7c85cc650a6c18259e311d9759941911
+  source_sha256: acf854ac2f6e1c3465652f2c248feeaf3c2e4d1274e52e5d8ce8aeddfd116286
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:25Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 303/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-052-S0.pdf)
+
+O temporal que assolou a Região Autónoma dos Açores no dia |5 de Fevereiro provocou elevados prejuizos no sector primário.
+
+Considerando que o Fundo Regional de Abastecimento como organismo de coordenação e intervenção económica se propõe executar programas com vista a minimizar os efeitos dali advindos.
+
+Considerando o Governo Regional que urge financiar tais programas, tendo subjacente a ocupação de mão--de-obra com todos os seus reflexos na vida social, encontrando-se previstos apoios na alinea i) do artigo
+
+3º. consubstanciado no artigo |2º. do Decreto Regional nº. 23/82/A de | de Setembro.
+
+Considerando que este tipo de financiamento se enquadra na alinea b) do artigo 3º. e artigo I0º. do Decreto Regulamentar Regional nº. 41/82/A de 9 de Novembro.
+
+O Governo, de acordo com o estipulado no nº. 2 do artigo 17º. do citado Decreto Regional nº. 23/82/A, resolve:
+
+Efectuar a transferência a fundo perdido de 127 000 000800 (cento e vinte e sete milhões de escucos) do Gabinete Regional de Gestão do Fundo de Desemprego para o Fundo Regional de Abastecimento, por forma a permitir a este conceder os apoios programados.
+
+Aprovada em Conselho, Santa Cruz das Flores, 27 de Novembro de 1986. — O Presidente do Governo, João Bosco Mota Amaral.

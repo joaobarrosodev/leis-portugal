@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2835'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-124-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-124-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/110-2012-31916352
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/110-2012-31916352
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-124-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 35650df377657cfd6fa546e03f45146e82144fb46ca6e3f49e8266d2128b088d
+  source_sha256: 7e636e72ea4eca3e5fe3aca786da106b63c8ab544a14a499add5021cd4a82913
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:56Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 110/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-124-S0.pdf)
+
+A Atlânticoline está incumbida de organizar a prestação do serviço público de transporte marítimo de passageiros e veículos entre as ilhas do Arquipélago dos Açores, nos termos do contrato de gestão de serviços de interesse económico geral celebrado com a Região Autónoma dos Açores, de modo a garantir a qualidade, continuidade e regularidade do serviço público de transporte marítimo.
+
+Considerando que os navios destinados ao transporte marítimo não se encontram livremente disponíveis no mercado devido às particularidades do tráfego inter-ilhas na Região Autónoma dos Açores;
+
+Considerando que, concluídos os contratos de fretamento existentes, se torna imperioso assegurar, em tempo útil, o fretamento de dois navios destinados a assegurar o transporte marítimo de passageiros e veículos entre as ilhas do arquipélago para os anos subsequentes.
+
+Considerando, por outro lado, que nos termos do contrato de gestão de serviços de interesse económico geral celebrado com a Região Autónoma dos Açores, a aprovação das peças do referido procedimento compete ao Governo Regional;
+
+Assim, nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo, do artigo 35.º do Código do Procedimento Administrativo e considerando o disposto no n.º 1 do artigo 31.º do Decreto Legislativo Regional n.º 7/2008/A, de 24 de março, o Conselho do Governo resolve:
+
+1. Delegar na Secretária Regional da Economia a competência para a aprovação das peças do procedimento de concurso público com publicidade internacional destinado ao fretamento de dois navios para o transporte marítimo de passageiros e veículos entre as ilhas do arquipélago dos Açores, durante os anos de 2013 e 2014, com eventual prorrogação para o ano de 2015.
+
+2. A presente resolução produz efeitos à data da sua aprovação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 20 de julho de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

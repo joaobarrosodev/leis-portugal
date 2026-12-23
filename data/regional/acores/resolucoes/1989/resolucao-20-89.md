@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '97'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/20-1989-30939860
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/20-1989-30939860
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 674b6f2bd9ec43a4719eca5680d6f3c31b70b3639cc82b5aeb995d051692fd01
+  source_sha256: ac4814b9683bb3985336047ff1373a595a9aa1cc535887c7eb76e9e941ea3f23
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:24Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 20/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-012-S0.pdf)
+
+Considerando a necessidade de incentivar as empresas
+
+a proporcionar a valorização profissional dos seus trabalhadores;
+
+Considerando, ainda, que o esforço que as empresas fazem nesse sentido deve ser em parte compensado, quando se verifique a impossibilidade de bomêxito apenas com rs recursos próprios.
+
+Assim:
+
+O Coverno resolve, ao abrigo daalínea /) do artigo
+
+9º, do ecreto Regional nº. 23/82/A, de 1 de Setembro, e nos termos do nº. 2 doartigo 17º. do mesmo diploma, conceder à firma VAZ & VAZ, BOR-DADOS ARTÍSTICOS, LD+., com sede ao Caminho Novo, nº. 15 - S.Pedro - Angra do Heroismo, um subsídio não reembolsável, no valor de 230 000$ a suportar pelo Gabinete de Gestão Financeira do Emprego, de acordo com a alínea a) do artigo 14º. do referido Decreto Regional, destinado a compensar a empresa por uma acção de formação profissional, no âmbito do bordado de lã.
+
+Aprovada em Conselho, Ponta Delgada, 1 de Março de 1989. O Presidente do Governo, João Bosco Mota Amaral.

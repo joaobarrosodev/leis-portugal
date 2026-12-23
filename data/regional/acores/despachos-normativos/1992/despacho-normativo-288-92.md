@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1016'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-050-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-050-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/288-1992-30936058
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/288-1992-30936058
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-050-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 544d09b28d4d099401e9d621f78f0a46ea565211a88e170a19f75d3a52e27404
+  source_sha256: 95301f9c4182c24389c8c8d70da684dfc2be1b832d9999404c0e750c39301168
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:41Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 288/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-050-S0.pdf)
+
+Ão abrigo do disposto no n.º 2, do artigo 1 1.º do Decreto Regulamentar Regional n.º 12/92/A, de 18 de Março e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional do Turismo e Ambiente:
+
+ISÉRIE - N.º 50: 10-12-1992 1017
+
+2D]D]—w—>———— A
+
+"DD € DS REFORÇOS Ed
+
+“E A ID CE. DESTGNAÇÕES ANLLAÇÕES +
+
+MP. PU. uv. INSCRIÇÕES! Is ”
+
+” ao SECRETARIA REGIONAL DO TURISHO E AMBIENTE = " “02 DIRECÇÃO REGIONAL DE TURISMO - -
+
+" oz DELEGAÇÕES DE TUPISHO = -
+
+Led 01.00.00 DESPESAS COM Q PESSOAL: ”
+
+” 01.01.00 REMUNERAÇÕES CEPTAS E PERMANENTES: .
+
+” O1.Ot.30 SUBSÍDIO DE REFEIÇÃO 0 ”
+
+” 61.02.00 ABONOS VARIRVEIS Ol EVENTUAIS: = ” fal oOl.cz.0s OUTROS AEONOS EM MUMERAFIO OU ESPECIE - ” B REMUNERAÇÃO COMPLEMENTAR 2)
+
+e = E DA ALTER Mp E BE. “
+
+17 de Novembro de 1992. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado.

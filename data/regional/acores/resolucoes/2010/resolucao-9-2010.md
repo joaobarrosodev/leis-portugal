@@ -25,12 +25,13 @@ publication:
   series: I
   supplement: null
   pages: '58'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-005-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/9-2010-31713788
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/9-2010-31713788
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 868c70e0a4d2a8ebf2b70d221154a19ba26a3e1ce7c865b1a5c4ea4b66f86597
+  source_sha256: 32862b9af8c44c15411136d47de285e11e3c1565aae3879b931de857e6aa3d5d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +76,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:19Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 9/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-005-S0.pdf)
+
+O artigo 51.º do Decreto Legislativo Regional n.º 12/2005/A, de 16 de Junho, alterado e republicado pelo Decreto Legislativo Regional n.º 35/2006/A, de 6 de Setembro, determina quais os órgãos da Administração e Gestão das Unidades Orgânicas do Sistema Educativo Regional, neles se incluindo o Conselho Administrativo.
+
+De acordo com o artigo 79.º do mesmo diploma, o referido Conselho Administrativo é composto pelo presidente do conselho executivo, que preside, pelo chefe de serviços de administração escolar e por um dos Vice-Presidentes do Conselho Executivo, para o efeito designado pelo seu presidente.
+
+Ao conselho administrativo, compete, designadamente, conforme o artigo 80.º do diploma em apreço, aprovar o projecto de orçamento anual, elaborar o relatório de contas de gerência e autorizar a realização de despesas e o respectivo pagamento, bem como fiscalizar a cobrança de receitas e verificar a legalidade da gestão financeira.
+
+Deste modo, e atentas as competências do Conselho Administrativo, a sua existência é imprescindível ao funcionamento das unidades orgânicas dependentes da Direcção Regional da Educação e Formação.
+
+Porém, a categoria de chefe de serviços de administração escolar, de acordo com o mapa VII anexo ao Decreto-Lei n.º 121/2008, de 11 de Julho, passou a carreira subsistente, sendo que, de acordo com o n.º 5 do artigo 106.º da Lei n.º 12-A/2008, de 27 de Fevereiro, não é possível recrutar ou recorrer a mobilidade de trabalhadores não integrados nas carreiras ou não titulares desta categoria para o exercício das funções que lhes correspondam, dispondo em idêntico sentido o n.º 5 do artigo 8.º do Decreto-Lei n.º 121/2008, de 11 de Julho.
+
+Face a esta imposição legal, deixa de ser possível, recorrer-se ao mecanismo do artigo 54.º do Estatuto do Pessoal Não Docente do Sistema Educativo Regional, aprovado pelo Decreto Legislativo Regional n.º 11/2006/A, de 21 de Março, ou seja, proceder-se à substituição do chefe de serviços de administração escolar, nas unidades orgânicas em que houve vacatura de lugar ou o respectivo titular se encontre temporariamente impedido.
+
+Por outro lado, os Quadros do Pessoal Não Docente do Sistema Educativo Regional, ainda não prevêem a nova categoria de coordenador técnico, de modo a permitir o recrutamento para esta categoria.
+
+O Conselho Administrativo não pode funcionar apenas com dois elementos quando o impedimento de um dos membros se torne definitivo, sendo necessário permitir o seu regular funcionamento.
+
+Assim,nos termos da alínea j) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1-Enquanto não for revisto o quadro legal existente, relativamente à possibilidade de outro trabalhador integrar o Conselho Administrativo, nas unidades orgânicas onde não existir chefe de serviços de administração escolar, ou existindo, se preveja a sua ausência para além de 30 dias, o conselho administrativo é composto pelo Presidente do Conselho Executivo, pelo Vice-Presidente designado pelo respectivo presidente e por um assistente técnico do quadro da respectiva Unidade Orgânica, designado pelo Presidente do Conselho Executivo para o efeito.
+
+2-No caso de se tratar de impedimento temporário esta designação só é válida até ao regresso do titular.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 5 de Janeiro de 2010. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

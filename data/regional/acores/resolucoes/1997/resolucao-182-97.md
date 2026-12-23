@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '614'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/182-1997-30910882
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/182-1997-30910882
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8898ed9f177535666db4a8646f5715a8a5b30662229bdeb1f2a9b1c0165d0027
+  source_sha256: 50c5bc6d7ce9169d21c95790a6812800a3ec8faa8d2934846f3697095e04d92a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:09Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 182/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-040-S0.pdf)
+
+Considerando que a Resolução n.º 100/97, de 15 de Maio veio permitir a alienação pela Região Autónoma dos Açores
+
+aos particulares do empedrado paralelepipedal regional, a extrair ou que se encontre nos estaleiros da Secretaria Regional da Habitação e Equipamentos, em consequência das obras de reabilitação de troços de estrada, por forma a afectuar-se o produto dessa receita à comparticipação nas despesas com a conservação e manutenção da rede viária regional;
+
+Considerando que esse empedrado destina-se aos particulares para fins decorativos;
+
+Considerando que existem algumas empresas de construção civil que, no âmbito da actividade comercial que desenvolvem, incluem a venda desse tipo de pedra;
+
+Considerando que importa prevenir a açambarcamento e a revenda dessa pedra com fins lucrativos;
+
+Nestes termos, ao abrigo do disposto no n.º 3 da Resolâção n.º 100/97, de 28 de Dezembro, no uso da competência que lhe é atribuída pela alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores o Governo Regional resolve:
+
+1- Proibir a venda de empedrado regional em paralelepípedos para fins comerciais, designadamente para revenda, bem como o respectivo açambarcamento.
+
+2- Os particulares adquirentes da referida pedra deverão mencionar, no acto de aquisição, a obra onde será feita a sua aplicação, de modo a permitir uma eventual fiscalização.
+
+3- Aviolação ao previsto no 8 1.º acarreta para os particulares a obrigação de restituir o empedrado adquirido, bem como a perda, a favor do Fundo Regional dos Transportes, da totalidade do preço.
+
+4- Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo Regional, Vila Franca do Campo, 5 de Setembro de 1997. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

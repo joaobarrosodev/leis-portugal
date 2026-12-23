@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '17'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-001-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-001-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-1994-30925819
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-1994-30925819
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-001-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f2904da81ac6b9338e9142ec04c49bac29606fe100315cc7ea1c6a03a43e2798
+  source_sha256: b3db3ca0abf751dce4cbad30753b60d961410a5832326e53bf4050b15bc1a0b6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:43Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 1/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-001-S0.pdf)
+
+Considerando que, pela Resolução nº 126/93, de 11 de Novembro, o Govemo confirmou o disposto nos n.ºs 1 e 2 da Resolução n£ 103/91, de 21 de Maio;
+
+Considerando que, pela mesma, se conferiu poderes ao director regional de Estradas para, em representação da Região Autónoma dos Açores, outorgar e assinar O aditamento ao contrato da variante de Ponta Delgada/Lagoa e sua ligação à cidade (Estrada Regional n.º 1-1.) - 1.4 fase;
+
+Considerando, ainda, que, de tal situação, deriva a necessidade de aprovação da minuta do dito aditamento ao contrato.
+
+Assim, ao abrigo do disposto nas alineas h) e 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugadas com o artigo 5.2 do Decreto Regulamentar Regional n.º 19/89/A, de 22 de Maio, e com a alinea
+
+9) do n2 1 do artigo 18.2 do Decreto Regulamentar Regional nº 16/93/A, de 3 de Setembro, o Governo resolve:
+
+1- Aprovar a minuta do aditamento ao contrato a que se refere o n.22 da Resolução n.º 126/93, de 11 de Setembro.
+
+2- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Horta, 17 de Dezembro de 1993.-
+
+- O Presidente do Governo, João Bosco Mota Amaral.

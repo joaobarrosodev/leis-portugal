@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 1799-1799
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-081-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-081-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/92-2017-107975387
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/92-2017-107975387
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-081-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 87a6fedace983bf5b60e593017ac94f15cbbe2ceef6a63405e9b38c2b7fef239
+  source_sha256: 406a74709fc06757b75821f89e1e6914f5c8923fcb1a09b6f298c62f2b0bc322
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:04Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 92/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-081-S0.pdf)
+
+Considerando que, pela Resolução n.º 98/2008, de 11 de julho, foi autorizada a cedência, à Santa Casa da Misericórdia de Ponta Delgada, a título definitivo e gratuito, entre outros, do prédio urbano, sito na Rua José Moniz, n.º 58, freguesia de Santa Cruz, concelho de Lagoa, inscrito na respetiva matriz predial sob o artigo 28 e descrito na Conservatória do Registo Predial sob o n.º 818/19920420;
+
+Considerando que a cedência do imóvel visou compensar a Santa Casa da Misericórdia de Ponta Delgada pela utilização, por parte da Região Autónoma dos Açores, do edifício do antigo Hospital de Ponta Delgada;
+
+Considerando o pedido efetuado pela cessionária e que o produto da alienação do imóvel reforça a capacidade de investimento da Santa Casa da Misericórdia em equipamentos sociais.
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1- Autorizar, ao abrigo do artigo 8.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, o levantamento das restrições ao direito de propriedade relativamente ao prédio urbano, com a área coberta de 49,28 m² e com a área descoberta de 125 m², sito na Rua José Moniz, n.º 58, freguesia de Santa Cruz, concelho de Lagoa, inscrito na respetiva matriz predial sob o artigo 28, com o valor patrimonial de € 14.492,93, e descrito na Conservatória do Registo Predial sob o n.º 818/19920420, cedido à Santa Casa da Misericórdia de Ponta Delgada a título definitivo e gratuito.
+
+2- O produto da alienação do imóvel deverá ser alocado ao investimento em equipamentos sociais.
+
+3- A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto, em 31 de julho de 2017. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto, em 31 de julho de 2017. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2183'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-108-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-108-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/93-2010-31761194
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/93-2010-31761194
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-108-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cd7ed7f14f6573484aa7a2c8490cc51f1be4e6cf91207757e166cdbc5988e4c2
+  source_sha256: b6eef1e740dfe571490cc3ad0fe84ba6a86e60d79d11f7abaf19648141db8764
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:26Z'
+  checked_at: '2026-12-23T01:23:29Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 93/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-108-S0.pdf)
+
+Considerando que a SPRHI – Sociedade de Promoção e Reabilitação de Habitação e Infra-Estruturas, S.A., sociedade constituída pelo Governo da Região Autónoma dos Açores, através do Decreto Legislativo Regional nº2/2003/A, de 5 de Fevereiro, tem como objecto a promoção, o planeamento, a construção, a fiscalização e a gestão de parques habitacionais e de outro património, assim como a realização de obras de recuperação, de construção e reconstrução de habitações, de requalificação urbanística e de outras infra-estruturas, nomeadamente em áreas abrangidas por catástrofes naturais e em áreas consideradas de risco;
+
+Considerando, a necessidade de financiar a empreitada de requalificação do bairro da Terra Chã na ilha Terceira e as obras de reabilitação e reparação do Património Habitacional Social da SPRHI,SA;
+
+Considerando que a SPRHI, S.A, necessita de recorrer ao crédito, com aval da Região, para garantir a execução dos referidos investimentos;
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de Dezembro, o Conselho do Governo resolve::
+
+1-Autorizar a concessão de um aval à SPRHI – Sociedade de Promoção e Reabilitação de Habitação e Infra-Estruturas, S.A. nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2-A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo Regional, na Madalena – Pico, em de 29 Junho de 2010.
+
+- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Ficha Técnica
+
+Mutuário: SPRHI – Sociedade de Promoção de Reabilitação de Habitação e Infra-estruturas, S.A;
+
+Mutuante: BANIF – Banco Internacional do Funchal, S.A..
+
+Sede Rua João Tavira, nº30, 9004-509 Funchal
+
+Capital Social 566 000 000€
+
+Número Único de Matricula e Pessoa Colectiva: 511 202 008
+
+Montante: 4.500.000,00 Euros ( Quatro milhões e quinhentos mil euros);
+
+Finalidade: Empreitada de requalificação do Bairro da Terra Chã na Ilha Terceira e obras de reabilitação e reparação do património habitacional da SPRHI,S.A.;
+
+Prazo Global: 7 anos nele se incluindo eventualmente, um período de carência de capital de um ano opcional;
+
+Período de utilização: Integral, a partir do momento em que se verifique a perfeição do contrato de empréstimo ;
+
+Taxa de Juro: O empréstimo vencerá juros a uma taxa nominal variável correspondente à média aritmética simples da Euribor ( base 360 dias) a 3 ou a 6 meses, apurada com referência ao mês imediatamente anterior ao do início de cada período de contagem de juros, arredondada para a milésima de ponto percentual mais próxima, acrescida de um spread de
+
+1.95% ;
+
+Periodicidade do pagamento dos juros: Durante o período de utilização e/ou de carência os juros serão calculados sobre o saldo devedor no final de cada dia e pagos postecipadamente com periodicidade trimestral ou semestral, consoante opção do cliente pelo período da taxa de juro;
+
+Reembolso: Findo o período de carência eventual, o empréstimo será reembolsado segundo o regime de prestações constantes de capital e juros com periodicidade trimestral ou semestral, consoante opção do cliente pelo período da taxa de juro;
+
+Comissões encargos e penalidades: Isenção total de comissões e encargos, nomeadamente, de gestão, de organização, de montagem, de imobilização, de cobrança, de portes ou de outros custos administrativos relativos ao serviço normal do empréstimo.
+
+Não aplicação de penalidade pela liquidação integral ou amortização parcial extraordinária do empréstimo, desde que o pedido seja dirigido ao BANIF com antecedência mínima de 7 dia úteis e, tratando-se de uma amortização parcial a ocorrência coincida num dia de pagamento de juros ;
+
+Garantias: Aval do Governo Regional dos Açores.

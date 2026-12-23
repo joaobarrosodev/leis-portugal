@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '886'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-067-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-067-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/35-2013-31958991
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/35-2013-31958991
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-067-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 24fbce9dff0aad6e5d3a98a2062157b1df15da0d0adee8df0d0f930b2bef268d
+  source_sha256: c148d5dad07e50e3660137eed6f5cc7b28bd985e6deaa8227db07e5c59c89308
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,63 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:09Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 35/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-067-S0.pdf)
+
+No âmbito do processo de revisão do Plano Diretor Municipal de Nordeste, que se encontra em fase de conclusão, a Câmara Municipal de Nordeste apresentou uma proposta de alteração de delimitação da reserva ecológica do município, com base no novo enquadramento legal definido no Regime Jurídico da Reserva Ecológica Nacional, estabelecido no Decreto-Lei n.º 166/2008, de 22 de agosto, retificado pela Declaração de Retificação n.º 63-B/2008, de 21 de outubro, alterado e republicado pelo Decreto-Lei n.º 239/2012, de 2 de novembro.
+
+O procedimento de alteração da delimitação da reserva ecológica para a área do município de Nordeste ocorreu simultaneamente com a Revisão do Plano Diretor Municipal de Nordeste, o qual foi aprovado pela Assembleia Municipal do Concelho de Nordeste, sob proposta da Câmara Municipal, nos termos do n.º 1 do artigo 79.º do Decreto-Lei n.º 380/99, de 22 de setembro, por aplicação direta do n.º 2 do artigo 184.º do Decreto Legislativo Regional n.º 35/2012/A, de 16 de agosto, conforme pelo Aviso n.º 4/2013, de 11 de janeiro.
+
+Atendendo a que ainda não foram publicadas as orientações estratégicas para a Região Autónoma dos Açores, a delimitação da reserva ecológica a nível municipal seguiu, nos termos do n.º 2 do artigo 41.º do Decreto-Lei n.º 166/2008, de 22 de agosto, na redação do
+
+Decreto-Lei n.º 239/2012, de 2 de novembro, o procedimento estabelecido no artigo 3.º do Decreto-Lei n.º 93/90, de 19 de março, na redação do Decreto-Lei n.º 180/2006, de 6 de setembro, bem como as disposições constantes no Decreto-Lei n.º 166/2008, de 22 de agosto, na redação do Decreto-Lei n.º 239/2012, de 2 de novembro.
+
+O desenvolvimento da proposta de delimitação da reserva ecológica do concelho de Nordeste, no âmbito do processo de revisão do Plano Diretor Municipal, foi acompanhado pela Secretaria Regional dos Recursos Naturais, em sede de Comissão de Acompanhamento, bem como pela Direção Regional do Ambiente, a qual se pronunciou favoravelmente à delimitação proposta pela autarquia.
+
+Assim, manda o Governo Regional dos Açores, pelo Secretário Regional dos Recursos Naturais, abrigo do disposto no n.º 2 do artigo 41.º do Decreto-Lei n.º 166/2008, de 22 de agosto, na redação do Decreto-Lei n.º 239/2012, de 2 de novembro, e na alínea d) do n.º 1 do artigo 89.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º — Objeto
+
+É aprovada a alteração à delimitação da Reserva Ecológica do concelho de Nordeste, com as áreas a integrar e a excluir identificadas nas plantas e nos quadros anexos à presente portaria, que constituem os anexos I, II e III, e dela fazem parte integrante.
+
+###### Artigo 2.º — Consulta
+
+As peças cartográficas referidas no artigo anterior, o quadro anexo e a memória descritiva da delimitação da Reserva Ecológica do concelho de Nordeste podem ser consultadas na Direção Regional do Ambiente.
+
+###### Artigo 3.º — Produção de efeitos
+
+A presente portaria opera os seus efeitos com a entrada em vigor da revisão do Plano Diretor Municipal do Nordeste.
+
+Secretaria Regional dos Recursos Naturais.
+
+Assinada em 18 de junho de 2013.
+
+O Secretário Regional dos Recursos Naturais, Luís Nuno da Ponte Neto de Viveiros.
+
+Anexo I
+
+Planta da Reserva Ecológica do município de Nordeste, com exclusões
+
+Anexo II
+
+Planta da Reserva Ecológica do município de Nordeste
+
+Anexo III
+
+Quadro anexo à delimitação da Reserva Ecológica do Concelho de Nordeste Áreas a desafetar da RE

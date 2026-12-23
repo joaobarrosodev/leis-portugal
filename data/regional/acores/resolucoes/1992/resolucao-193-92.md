@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '721'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/193-1992-30943064
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/193-1992-30943064
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 37addc2ff0dde3c1b30fc98f3aa78c868dc41e98c99126a3f547a67c6bf5dd6a
+  source_sha256: 10e7404f5222e9d47114ac047516319cebf03a731d9f25ad324133309c1a6d8a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:51Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 193/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-038-S0.pdf)
+
+Considerando a decisão de se solucionar o problema da drenagem pluvial da freguesia dos Arrifes, no concelho de Ponta Delgada;
+
+Considerando que parte do escoamento da bacia hidrográfica da Grota da Nordela drenará para a área afecta ao Aeroporto de Ponta Delgada;
+
+Ccrsiderando, ainda, não só a conveniência, mas também a necessidade, de sincronizar estes trabalhos com os das novas Aerogares, Plataforma e caminhos de circulação do dito Aeroporto, a serem iniciados pela ANA - EP, no próximo mês de Outubro.
+
+Assim, ao abrigo do disposto no n.º 3 do artigo 3.º do Decreto Regulamentar Regional n.º 19/89/A, de 22 de Maio, conjugado com a alínea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional nº 12/92/A, de 18 de Março, o Governo resolve:
+
+1- Aprovar o projecto de drenagem de águas pluviais da Freguesia dos Arrifes, concelho de Ponta Delgada.
+
+2- Autorizar a abertura de concurso público para a adjudicação da empreitada de drenagem de águas pluviais dos Arrifes, dentro do Aeroporto de Ponta Delgada - 1.º fase, no regime de série de preços, com a base de 191 668 790$, incluindo o IVA, e com o prazo de 550 dias para a execução da obra.
+
+3- Aprovar a minuta do anúncio para o mesmo concurso, a lançar pela direcção regional de Infraestruturas Portuárias e Aeroportuárias da Secretaria Regional da Habitação e Obras Públicas.
+
+Aprovada em Conselho, Ponta Delgada, 8 de Setembro de 1992. - O Presidente do Governo, João Bosco Mota Amaral.

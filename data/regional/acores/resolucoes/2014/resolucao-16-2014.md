@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '320'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-022-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/16-2014-31984157
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/16-2014-31984157
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4715d3afff56666bbc2126e8b4b922befa6872f2acd308522c797b7b0735f622
+  source_sha256: 4260cdba86f05bf8a094a9c2ed8f253ab38b796ec4af611415f6eb374d130d76
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:14Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 16/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-022-S0.pdf)
+
+Considerando que pela Resolução n.º 98/2013, de 3 de outubro, foi criado o programa PME Formação, o qual tem por objeto a qualificação dos recursos humanos em situações de crise empresarial, por forma a melhorar a sua situação profissional e empregabilidade, bem como aumentar a qualidade do tecido empresarial açoriano;
+
+Considerando que o referido programa abrange vários setores de atividade, dependentes de procura sazonal, como o turismo, a restauração e o comércio tradicional, ou setores afetados pela redução da procura, como o setor da construção civil;
+
+Considerando que, se torna necessário e pertinente incluir como destinatários do programa PME Formação as empresas do setor da organização de atividades de animação turística.
+
+Assim, nos termos das alíneas a) e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1- Alterar o artigo 4.º do regulamento do programa PME Formação, aprovado pela Resolução do Conselho do Governo n.º 98/2013, de 3 de outubro, o qual passa a ter a seguinte redação:
+
+“Artigo 4.º
+
+(Destinatários e condições de acesso)
+
+1- Podem beneficiar dos apoios do PME Formação as micro, pequenas e médias empresas com sede na Região Autónoma dos Açores, desde que reúnam cumulativamente os seguintes requisitos:
+
+a) Desenvolvam atividade enquadrada na lista de CAE (Classificação Portuguesa de Atividades Económicas), nos termos do Decreto-Lei n.º 381/2007, de 14 de novembro: Seção F
+
+– Construção (divisões 41, 42 e 43), Seção G – Comércio por grosso e a retalho (divisão 47), Seção I – Alojamento, restauração e similares (divisões 55 e 56) e Seção S - Outras atividades de serviços - especificamente - Subclasse 93293 - Organização de atividades de animação turística;
+
+b) (…)
+
+c) (…)
+
+d) (…)
+
+e (…)
+
+f) (…)
+
+2- A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, na Horta, em 10 de fevereiro de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '172'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-008-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-2005-31246285
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-2005-31246285
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e4729db151b8154b5aba47f424a25a3a74ed95a0ba383515d9b6bf8c68c5b578
+  source_sha256: 3d85490d003314233f405f00c6b62b55e52029b48bb30900ef3d399588c32c3f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,141 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:59Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 12/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-008-S0.pdf)
+
+Pela Portaria n.º 89/98, de 3 de Dezembro, e em conformidade com o sistema de certificação de produtos açorianos estabelecido no Decreto Legislativo Regional nº 7/88/A, de 22 de Março, foi criada e regulada a marca colectiva de origem “Artesanato dos Açores” e fixadas as condições da sua utilização.
+
+Desde logo, a marca “Artesanato dos Açores” passou a abranger os bordados e posteriormente as rendas e a tecelagem dos Açores.
+
+Feitas as indispensáveis pesquisas históricas e análises do mercado, entende-se estabelecer os benefícios da certificação ao miolo de figueira, actividade artesanal que nasceu na Ilha do Faial e que constitui também um importante legado da nossa cultura.
+
+Assim, manda o Governo Regional, pelo Secretário Regional da Economia, nos termos do Decreto Legislativo Regional n.º 7/88/A, de 22 de Março, designadamente do n.º 1 do seu artigo 3.º, e do artigo 10.º da Portaria n.º 89/98, de 3 de Dezembro, o seguinte:
+
+###### Artigo 1.º
+
+O artigo 5.º da Portaria n.º 89/98, de 3 de Dezembro, com a redacção dada pelas Portarias n.º 6/2000, de 27 de Janeiro, e n.º 32/2001, de 15 de Junho, passa a ter a seguinte redacção:
+
+“Artigo 5º
+
+Condições de certificação
+
+Os produtos constantes das seguintes alíneas são certificados, desde que preencham todos os requisitos de qualidade e execução definidos nos respectivos anexos ao presente diploma:
+
+a) “Bordados dos Açores” - Anexo A;
+
+b) “Rendas dos Açores” - Anexo B;
+
+c) “Tecelagem dos Açores” - Anexo C;
+
+d) “Artesanato dos Açores em Miolo de Figueira” -
+
+- Anexo D”.
+
+###### Artigo 2.º
+
+Ao diploma referido no artigo anterior é aditado o Anexo D, com o seguinte conteúdo:
+
+“Anexo D
+
+Artesanato dos Açores em Miolo de Figueira
+
+Entende-se por “Arte de trabalhar o Miolo de Figueira” actividade artesanal que é confeccionada à mão em todas as fases da sua execução.
+
+II
+
+Caracterização Formal
+
+O Artesanato dos Açores em “Miolo de Figueira”, inclui peças tridimensionais com motivos florais dispostos em arranjos ornamentais ou figurativos da cultura açoriana, conjugados numa composição de tonalidade branco-mate.
+
+Motivos florais Motivos figurativos
+
+Rosas
+
+Outras flores Figuras típicas do quotidiano Camélias
+
+Ramagem diversa de
+
+ornamentação
+
+Miniaturas de embarcações e de
+
+monumentos
+
+Hortênsias
+
+Motivos emblemáticos
+
+Açucenas Figuras religiosas
+
+Jarros
+
+Artefactos representativos da
+
+etnografia açoriana
+
+III
+
+Matéria-prima
+
+Miolo de figueira extraído dos troncos - “varas ou netos” -, que são os rebentos das figueiras existentes nas ilhas. É permitido, em alternativa o miolo de hortênsia, de azálea e de girassol, desde que não se alterem os aspectos formais e as técnicas de execução.
+
+IV
+
+Técnicas
+
+A partir dos troncos - “varas ou netos” - das figueiras exe-cutam-se moldes com o formato que se pretende. Estes são cortados em lâminas que irão formar as mais diversas composições.
+
+V
+
+Utensílios
+
+Utensílios Funcionalidade
+
+Tesoura de podar Amputar todos os nós dos ramos (netos/vara
+
+s) da
+
+figueira por forma a libertar o orifício onde se encontra o miolo.
+
+Cortadeira Serve de guia no corte do miolo para a obtenção de tiras, de espessura regular, no sentido longitudinal.
+
+Faca de cozinha Cortar tiras no sentido longitudinal, está associ ada
+
+à cortadeira.
+
+Lâmina de barba Esculpir os toros de miolo e, associada à régua, serve para cortar tiras no sentido longitudinal, seccionando-as em tiras finas.
+
+Régua de madeira Alinhar o corte de tiras ou fios e enrolá -los de forma
+
+a obter tiras de secção circular
+
+Navalha de barba Talhar longitudinalmente os toros de miolo, de forma a se obter moldes de folhas ou pétalas de flores e cortá-los, transversalmente, o mais fino possível (espessura inferior a uma folha de papel), a fim de se obterem as folhas e pétalas.
+
+Riscador Riscar ou furar pétalas/folhas ou tiras e auxiliar nas colagens de precisão.
+
+Pinça de corda de relógio Auxiliar nas colagens, segurando peças individuais, sem deixar marca.
+
+Lixa de madeira (fina) Peneirar o pó
+
+Cola à base de goma-arábica Unir os vários componentes Secretaria Regional da Economia.
+
+Assinada em 12 de Janeiro de 2005.
+
+O Secretário Regional da Economia, Duarte José Botelho da Ponte.

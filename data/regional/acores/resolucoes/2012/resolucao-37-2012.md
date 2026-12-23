@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '979'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-046-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/37-2012-31841986
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/37-2012-31841986
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: dbf6c66c513e51303ab54dfa97c888f78344e1b6a33b2cf659238347ae9f627a
+  source_sha256: c9720165c32a0e8bb8a6952deafad6d48980b79f475d5a5c3f41375171a436e7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:50Z'
+  checked_at: '2026-12-23T01:23:32Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 37/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-046-S0.pdf)
+
+Considerando que o Regulamento (CE) n.º 1234/2007, do Conselho, de 22 de outubro, que estabelece uma organização comum dos mercados agrícolas e disposições específicas para certos produtos agrícolas, veio criar um quadro transversal e uniforme de regras de reconhecimento de organizações de produtores, permitindo aos estados membros estabelecer regras de reconhecimento em setores diversos daqueles em que existiam já normas específicas para esse efeito.
+
+Considerando o quadro regulamentar para o reconhecimento de organizações de produtores e associações de organizações de produtores dos setores das produções vegetais e animais, constituídas por iniciativa dos produtores, que lhes permitam beneficiar de eventuais apoios públicos, quer sejam dirigidos para as próprias organizações, quer para os respetivos membros.
+
+Assim, nos termos das alíneas a) e l) n.º 1 do artigo 90.º do Estatuto Politico Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Designar como entidade competente, na Região Autónoma dos Açores, no âmbito do reconhecimento de organizações de produtores e associações de organizações de produtores, o IAMA – Instituto de Alimentação e Mercados Agrícolas.
+
+2. A presente Resolução produz efeitos no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto – Santa Maria, em 12 de março de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1001'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-028-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/62-2006-31351299
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/62-2006-31351299
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 99f4c21ce3b94ba8bfb5133b7351ff7adf284cc6acb7303229486719f77d3e07
+  source_sha256: a5dfa5239c744b3c22aac282b0e708eb4ae96dc800b261ebc86d434546cd6abc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,115 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:12Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 62/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-028-S0.pdf)
+
+Manda o Presidente do Governo Regional da Região Autónoma dos Açores, nos termos do n.º 1 do artigo 4.º do Decreto Legislativo Regional n.º 21/2006/A, o seguinte:
+
+###### Artigo 1.º
+
+O formulário para requerer a autorização para a utilização da bandeira, brasão de armas, selo e hino da Região para fins comerciais ou publicitários de natureza comercial consta do anexo à presente Portaria, de que é parte integrante.
+
+###### Artigo 2.º
+
+1 - O formulário do requerimento de candidatura está disponível no seguinte endereço electrónico: http://www.riac.gov.pt/
+
+2 - As candidaturas podem ser submetidas electronicamente através do seguinte endereço:
+
+http://www.azores.gov.pt/
+
+Ou enviadas para os seguintes endereços:
+
+gsrp@azores.gov.pt
+
+e
+
+riac@riac.gov.pt
+
+Presidência do Governo Regional.
+
+Assinada a 5 de Julho de 2006.
+
+O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Anexo
+
+Requerimento para autorização de utilização dos símbolos heráldicos da Região
+
+Exmo. Senhor
+
+Presidente do Governo Regional da Região Autónoma dos Açores
+
+Nome (1
+
+):\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Nome do representante social (2
+
+)\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+Nome dos restantes sócios (2
+
+): .......………………
+
+Bilhete de Identidade n.º ......................……..
+
+Data de emissão: ………………….
+
+Arquivo de Identificação:……………………
+
+Contribuinte n.º (3
+
+):…………………………
+
+Morada (4
+
+):…………………..
+
+Contacto telefónico:……………………..
+
+Declarando ter regularizadas as respectivas obrigações fiscais e as situações contributivas perante as instituições de previdência ou de segurança social.
+
+Vem requerer a V. Ex.ª ao abrigo do Decreto Legislativo Regional n.º 21/2006/A, de 7 de Junho, Regime jurídico da utilização dos símbolos heráldicos da Região Autónoma dos Açores, se digne conceder autorização para a utilização do(s) seguinte(s) símbolo(s) da Região:
+
+a) Bandeira %
+
+b) Brasão de Armas %
+
+c) Selo %
+
+d) Hino %
+
+A utilização do(s) símbolo(s) da Região tem fins:
+
+e) Comerciais %
+
+f) Publicitários de natureza comercial %
+
+Breve discrição dos conteúdos:………………….………….
+
+……..............................................……………………………….
+
+………………………………………………..............…………..
+
+Data: ……..................………….
+
+Assinatura (5
+
+):………………….

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '729'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/141-1998-31015234
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/141-1998-31015234
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 03e530de4c78828876acf5978983d13a771a1ee39da28654d9f5794f38f3a8f1
+  source_sha256: 46f05c424435bc89488d6bfa7b3ad13ac7c7313a052286e919aa94b6eaa73cfe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:21Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 141/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-026-S0.pdf)
+
+Considerando que a empreitada de construção do Hospital do Divino Espirito Santo se encontra concluída;
+
+Considerando que o funcionamento pleno daquela unidade de saúde só será possível após a aquisição de diverso equipamento e material;
+
+Assim, ao abrigo do disposto na alínea h) do Estatuto Político-Administrativo da Região Autónoma dos Açores e nos termos das disposições conjugadas dos artigos 7.º, 31.º e 32.º do Decreto-Lei n.º 55/95, de 29 de Março, com a redacção do Decreto-Lei n.º 80/96, de 21 de Junho, da alínea e) do n.º 1 do artigo 8.º do artigo 10.º, ambos do Decreto Legislativo Regional n.º 26-B/97/A, de 30 de Dezembro, o Governo Regional resolve o seguinte:
+
+1. Autorizar o conselho de administração do Hospital de Ponta Delgada a proceder à abertura de concurso público internacional para o fornecimento de mobiliário geral para o novo Hospital de Ponta Delgada no valor estimado de 700.000 contos;
+
+2. Aprovaro respectivo programa de concurso, caderno de encargos e de concurso;
+
+3. Aprovar, nos termos dos artigos 57.º e 65.º do Decreto-Lei n.º 55/95, de 29 de Março, a constituição proposta pelo conselho de administração do Hospital de Ponta Delgada para as comissões de abertura e de apreciação de propostas.
+
+4. Delegar, nos termos do n.º 5, do artigo 67.º, do Decreto-Lei n.º 55/95, de 29 de Março na Comissão de Análise de propostas a realização da audiência prévia dos concorrentes.
+
+Aprovada em Conselho do Governo, Madalena - Pico, 4 de Junho de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

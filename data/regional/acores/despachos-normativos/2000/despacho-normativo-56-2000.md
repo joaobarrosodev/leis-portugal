@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '316'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/56-2000-31057358
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/56-2000-31057358
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 114070b75b3d63df0350e64c5ea97a8d7135b080d44761e68b6a87123aa303e6
+  source_sha256: c1495fbc14edd8d46afc395a61464e3929e7c2f88b66ee7b2e520a3b16e25a6e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,81 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:36Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 56/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-007-S0.pdf)
+
+O Programa Eurodisseia, promovido pela Assembleia das Regiões, tem como objectivo estabelecer o intercâmbio de jovens das diferentes regiões da Europa através da frequência de um estágio profissional, que para além de proporcionar aos jovens uma experiência profissional lhes permite aprender a lingua e cultura de outras regiões da Europa.
+
+A grande adesão e estabilidade do programa Eurodisseia demonstradas, quer pelo facto da decisão da participação no mesmo não estar dependente de autorização do Conselho do Governo, quer pelo facto da Região Autónoma dos Açores ter sido incumbida para a realização do Forum das Regiões - Eurodisseia 2000, são factores determinantes para a sua continuidade.
+
+Assim, nos termos do n.ºs & e 6 da Resolução n.º 87/94, de 3 de Junho, com a redacção dada pela Resolução n.º 48/195, de 6 de Abril, determina-se o seguinte:
+
+1- No âmbito do programa Eurodisseia, a Secretaria Regional da Educação e Assuntos Sociais, através da Direcção Regional da Juventude, Emprego e Formação Profissional, promoverá, durante o ano 2000, o acolhimento de jovens provenientes de
+
+regiões europeias proporcionando-lhes um estágio de formação profissional em entidades públicas e privadas dos Açores, bem como a participação de jovens açorianos em estágios promovidos pelas entidades coordenadoras do programa, nas regiões da Europa que aderirem ao programa.
+
+O referido programa tem como destinatários jovens provenientes de regiões europeias e dos Açores com idades compreendidas entre os dezoito e trinta anos de idade.
+
+Os estágios de formação profissional nos Açores são proporcionados a nove jovens provenientes de regiões europeias e têm a duração média aproximada de quatro meses, nos quais se inclui a aprendizagem da cultura, da realidade sócio-econó mica dos Açores e a realização de um estágio profissional.
+
+Os jovens estrangeiros escolhidos pelas respectivas regiões serão posteriormente seleccionados pela Direcção Regional da Juventude, Emprego e Formação Profissional, tendo em conta os estágios disponiveis nos Açores.
+
+Aos jovens estagiários estrangeiros é assegurado:
+
+a) As despesas com o transporte de Lisboa até aos Açores e respectivo retorno, bem como as despesas inerentes a deslocações internas na ilha onde fiquem colocados que não sejam da responsabilidades de outras entidades;
+
+—— ml mm e AA
+
+b) O alojamento;
+
+c) Uma bolsa mensal correspondente a 100 000800;
+
+o) As despesas com o curso de português para aprendizagem da língua, cultura e realidade sócio-económica açoriana, incluindo-se as despesas relativas à monitoragem e outras consideradas indispensáveis à realização do curso.
+
+6 - No âmbito dos estágios a realizar nos Açores será celebrado um contrato de estágio de formação entre as entidades regionais que acolherem os jovens, o jovem estagiário e a Direcção Regional da Juventude, Emprego e Formação Profissional.
+
+? - As entidades regionais que acolherem jovens estagiários ficam obrigadas:
+
+a) Agarantir aos estagiários um seguro contra acidentes pessoais;
+
+b) Aelaborarem um programa de estágio adequado e nomearem o respectivo orientador;
+
+c) À assinatura do contrato de estágio de formação.
+
+8 - De acordo com o presente programa são admitidas e seleccionadas nove candidaturas de jovens açorianos que pretendam realizar um estágio profissional em qualquer das regiões que aderirem ao programa.
+
+9- As condições de estágio de jovens dos Açores em regiões da Europa, serão as oferecidas pelas regiões de acolhimento, assegurando a Direcção Regional da Juventude, Emprego e Formação Profissional a organização das respectivas candidaturas e as despesas referentes à passagem de avião Açores-Lisboa-Açores, em classe turística.
+
+10 -A organização e realização do Forum das Regiões
+
+- Eurodisseia 2000 fica a cargo da Direcção Regional da Juventude, Emprego Formação Profissional, a quem compete desencadear todos os procedimentos necessários à sua boa execução.
+
+11 -São suportados pelo orçamento do Gabinete de Gestão Financeira do Emprego todos os encargos financeiros decorrentes da execução do presente programa, nomeadamente:
+
+a) Os encargos referidos nos números 5 e 9 do presente despacho;
+
+b) Osencargosinerentes àimplementação e acompanhamento do programa, designadamente
+
+publicitação, expediente, despesas administrativas e deslocações;
+
+c) Os encargos com a participação dos Açores no Grupo de Trabalho nº 3 da Assembleia das Regiões da Europa;
+
+o) Os encargos com a realização do Forum das Regiões - Eurodisseia 2000, designadamente
+
+. Estada dos participantes, apoio logístico, aluguer de sala , secretariado e tradução simultânea.
+
+18 de Janeiro de 2000. - O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo Meneses.

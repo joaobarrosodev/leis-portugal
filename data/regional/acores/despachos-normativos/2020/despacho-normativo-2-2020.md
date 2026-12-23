@@ -21,17 +21,16 @@ official_date: '2020-01-22'
 publication_date: '2020-01-31'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 15/2020, de 2020-01-31, Pág. 552 - 553
-  number: 15/2020
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 15, de 2020-01-31, Pág. 552 - 553
+  number: '15'
   series: I
   supplement: null
   pages: 552-553
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2020/01/31/128761284.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -52,18 +51,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-2020-128761284
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:19:30Z'
+  retrieved_at: '2026-12-23T01:22:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 98110478d744d2fcf708aa5471f9b2dff4a1803936c375a1f9af0fbc8ad8b448
+  source_sha256: 3dd7770a65b264c61f835350c52d0e42d7514cd77fd08a49082af38b2028b36c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:19:30Z'
+  generated_at: '2026-12-23T01:22:02Z'
   notes: null
 reuse:
   status: permitted
@@ -79,15 +78,39 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:30Z'
+  checked_at: '2026-12-23T01:22:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Despacho Normativo n.º 2/2020
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Despacho Normativo n.º 2/2020 de 31 de janeiro de 2020
+
+Considerando que a Resolução do Conselho do Governo n.º 44/2019, de 29 de março, define os preços máximos dos produtos petrolíferos e energéticos na Região Autónoma dos Açores de modo a assegurar uma incidência fiscal média inferior à incidência fiscal média do continente português.
+
+Considerando que a Resolução n.º 46/96, de 21 de março, com as alterações introduzidas pelas Resoluções n.ºs 41/2001, de 12 de abril, e 4/2002, de 10 de janeiro, define as regras de criação de um sistema de controlo do abastecimento de gasóleo à agricultura e à pesca artesanal;
+
+Considerando que a Resolução n.º 20/2016, de 22 de janeiro, retificada pela Declaração de Retificação n.º 1/2016, de 1 de fevereiro, aprovou os mecanismos de comercialização do gasóleo colorido e marcado na Região Autónoma dos Açores, o qual só pode ser adquirido pelos beneficiários do sistema de abastecimento de gasóleo à agricultura e às pescas;
+
+Considerando que a comercialização do gasóleo colorido e marcado se iniciou a 1 de junho de 2016, conforme Despacho Normativo n.º 16/2016, de 27 de abril;
+
+Considerando as recentes variações no mercado internacional das cotações de referência dos produtos petrolíferos e energéticos e a importância do sector agrícola e do sector das pescas no contexto da economia regional, justifica-se proceder a um ajustamento no preço máximo de venda ao público do gasóleo colorido e marcado a adquirir pelos beneficiários do sistema de abastecimento de gasóleo à agricultura e às pescas.
+
+Assim, nos termos conjugados do artigo 3.º do Decreto Legislativo Regional n.º 6/91/A, de 8 de março, do n.º 1 da Resolução do Conselho do Governo n.º 44/2019, de 29 de março, do artigo 1.º da Portaria n.º 25/2018, de 23 de março, e do n.º 2 do artigo 2.º do anexo à Resolução n.º 15/2010, de 27 de janeiro, manda o Governo Regional pelo Vice-Presidente do Governo Regional e pelos Secretários Regionais dos Transportes e Obras Públicas, do Mar, Ciência e Tecnologia, da Energia, Ambiente e Turismo e da Agricultura e Florestas, o seguinte:
+
+1 - O preço máximo de venda ao público do gasóleo colorido e marcado consumido na agricultura é fixado em € 0,801 por litro.
+
+2  - O preço máximo de venda ao público do gasóleo colorido e marcado consumido na pesca artesanal é fixado em € 0,611 por litro.
+
+3 - O preço máximo de venda ao público do gasóleo colorido e marcado consumido pela frota de pesca costeira de convés fechado e do largo é fixado em € 0,611 por litro.
+
+4 - Os preços indicados nos n.ºs 1 e 2 incluem Impostos sobre o Valor Acrescentado (IVA), à taxa legal em vigor, enquanto o preço indicado no n.º 3 está isento de IVA, nos termos da alínea e) do artigo 14.º do Código do IVA (CIVA), e entram em vigor na Região Autónoma dos Açores a partir das zero horas do dia 1 de fevereiro de 2020.
+
+5 - É revogado o Despacho Normativo n.º 57/2019, de 27 de dezembro.
+
+22 de janeiro de 2020. - O Vice-Presidente do Governo Regional, Sérgio Humberto Rocha de Ávila. - A Secretária Regional dos Transportes e Obras Públicas, Ana Rego Costa Amorim da Cunha. - O Secretário Regional do Mar, Ciência e Tecnologia, Gui Manuel Machado Menezes. - A Secretária Regional da Energia, Ambiente e Turismo, Marta Isabel Vieira Guerreiro. - O Secretário Regional da Agricultura e Florestas, João António Ferreira Ponte.

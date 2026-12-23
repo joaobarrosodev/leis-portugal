@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '501'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/49-2001-31062317
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/49-2001-31062317
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 463e4410c87af0882d820913c178a93e00b0a48415b5337f7c24105de8edf594
+  source_sha256: 1031ea788942d1b647c5857bcae868317023398bb66614c9c150e145aa35ae07
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:24Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 49/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-029-S0.pdf)
+
+Considerando a-necessidade de os veículos ligeiros de passageiros, afectos ao regime de aluguer com condutor, deverem apresentar-se em conformidade com as disposições legais aplicáveis, especialmente no que se refere às condições de higiene e comodidade das viaturas e à documentação que obrigatoriamente as deve acompanhar;
+
+Atendendo ao facto de que as Inspecções Periódicas Obrigatórias a Veículos estarem, especifica e quase unicamente, orientadas para certificação das suas condições de segurança;
+
+Sendo anual a periodicidade das referidas inspecções periódicas obrigatórias, interessa verificar, durante o período intercalar, a manutenção das condições de boa utilização pelos utentes;
+
+De acordo com o conteúdo da Resolução n.º 13/2001/A da Assembleia Legislativa Regional, datada de 19/6, no sentido de ser mantida uma fiscalização dos táxis relativamente à apresentação, limpeza e qualidade dos serviços;
+
+Ao abrigo da alínea 9) do n.º 1 do artigo 227.º da Constituição, conjugado com a alínea a) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Habitação e Equipamentos, o seguinte:
+
+1.º- Decorridos seis meses após a data de realização da Inspecção Periódica Obrigatória, os veículos ligeiros de passageiros afectos ao regime de aluguer devem comparecer nos Serviços de Viação e Transportes Terrestres, para realização de uma Vistoria Administrativa;
+
+2º - Os veículos devem ser presentes à Vistoria Administrativa pelo titular, ou seu representante do Alvará acompanhados do Livrete, Titulo de Registo de Propriedade, Cópia Certificada do Alvará e Licença para o exercício da actividade, Ficha e Selo de Inspecção-Periódica Obrigatória válidos;
+
+3.º - Nessa vistoria administrativa serão verificadas as condições de higiene, comodidade e conforto a que as viaturas devem obedecer, designadamente: a limpeza externa, limpeza do habitáculo e do portabagagens, estado dos bancos, funcionamento do elevadores de vidros, abertura e fecho de portas de acesso e funcionamento do rádio-táxis (se na Licença estiver averbada o sua aplicação);
+
+4.º - Será também vistoriada a conformidade da documentação referida no anterior ponto 2. e do Certificado de Aptidão Profissional, bem como da cor e distintivos específicos do aluguer;
+
+5.º - A data de comparência dos veículos será acordada, embora com base no prazo referido no ponto 1., com as Associações de Taxistas da área, de modo e evitar tempos de espera;
+
+6.º - As vistorias administrativas podem ser realizadas por oficial administrativo, designado pelo superior hierárquico, e que deve recorrer a técnico dos Serviços, em caso de dúvida;
+
+7.º - Sendo o veículo aprovado nestas vistorias, o facto será averbado na Ficha de Inspecção e registado internamente, recolhendo-se também a quilometragem que, à data, estiver indicada;
+
+8.º - Não está fixada qualquer taxa para a realização destas Vistorias Administrativas;
+
+9.º - No caso de reprovação do veículo nas Vistorias Administrativas, ou no caso de não comparência, os Serviços de Viação e Transportes Terrestres deverão convocar o proprietário do veículo para requerer inspecção extraordinária, mediante pagamento da taxa de inspecção;
+
+10.º -A presente portaria entra em vigor oito dias após a sua publicação.
+
+Secretaria Regional da Habitação e Equipamentos.
+
+Assinada em 27 de Junho de 2001.
+
+O Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '176'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-1994-30924638
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-1994-30924638
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cd83013837a63e2f13676ecfef4b34e7dc8b6df5f982095524143215a21a5a74
+  source_sha256: 7a96d9d852bf84d958f2e58f94b9688e93971042c46fa0062bb202cead3d58f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,107 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:04Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 61/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-007-S0.pdf)
+
+Ao abrigo do disposto no n.22, do artigo 11.2, do Decreto Regulamentar Regional n.º 16/93/A, de 3 de Setembro e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional das Finanças, Planeamento e Administração Pública:
+
+o 8 0 0 O 0 0 0 O 0 O O O 0 0 0 0 5 1 006464400 6 0 0 0
+
+“DC DS = - REFORÇOS
+
+“E A ID C.E. NA = DESIGNAÇÕES = ANLAÇÕES = “PP. UU. = = INSCRIÇÕESCI) -
+
+e q O 0 0 O 0 0 0 1 0 0005.0040 000 060.0 0 0806 100 OR
+
+pn = - “
+
+“ - . “
+
+"03 = SECRETARIA REGIONAL DAS FINANÇAS, PLANEAMENTO E ADMINISTRAÇÃO PÚBLICA - -
+
+- = - -
+
+“0 = GABINETE DO SECRETARIO = “
+
+“ = = “
+
+- o = CENTRO CONUr DO GABINETE DO SECRETARIO - “ “ = = -
+
+- 02.00.00 = AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: . -
+
+- 02.02.00 = BENS DURADOUROS: = “
+
+- 02.02.06 = CONSUMOS DE SECRETARIA = 1 750 « “ 02.03.00 = AQUISIÇÃO DE SERVIÇOS: = -
+
+“ 02.03.02 = CONSEI DE BENS = soo ”
+
+- 02.03.06 = COMNICAÇÕES - 500 .
+
+- 02.03.10 = OUTROS SERVIÇOS = - 25 500 -
+
+- 04.00.00 = TRANSFERENCIAS CORRENTES: = "
+
+- 04.01.00 = ADMINISTRAÇÕES PUBLICAS: - .
+
+- 04.01.01 = ORÇAMENTO DO ESTADO = 25 000 » ” 06.00.00 = OUTRAS DESPESAS CORRENTES: - “
+
+- 06.03.00 = DIVERSAS = -
+
+- B = DIVERSAS - 2so “
+
+- 08.00.00 = TRANSFERENCIAS DE CAPITAL: = - « 08.04.00 | = INSTITUIÇÕES DE CREDITO: = "
+
+- 08.04.01 = INSTITUIÇÕES MONETARIAS PUBLICAS, EQUIPARADAS OU PARTICIPADAS = 100 000 u
+
+- 08.05.00 = EMPRESAS DE SEGUROS: - -
+
+- 08.05.01 = EMPRESAS PUBLICAS, EQUIPARADAS OU PARTICIPADAS - 100 000 “ « = = ”
+
+- oz \* DIRECÇÃO REGIONAL DO ORÇAMENTO E TESOURO = .
+
+« = . .
+
+- ot = CENTRO COMUM DA DIRECÇÃO REGIONAL DO ORÇAMENTO E TESOURO - «
+
+- - - ”
+
+“ 03.00.00 = DESPESAS COM Q PESSOAL: . “
+
+“ 03.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: = “ “ 0:.01.01 = PESSOAL DOS QUADROS . 106 =»
+
+- 01.01.06 = PESSOA EM QUALQUER DUTRA SITUAÇÃO = 168 - “ Oi.02.11 = SUBSIDIOS DE FERIAS E DE NATAL - 106 “ “ 01.03.00 = SEG A SOCIAL: - “
+
+“ 01.03.03 = PRESTAÇÕES COMPLEMENTARES - is «
+
+- 02.00.00 = AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: - “
+
+- 02.02.00 = BENS DURADOUROS: - -
+
+- 02.02.06 = CONSUMOS DE SECRETARIA - 1so .
+
+- = - .
+
+- = . meercemema mama mm
+
+” TOTAL DA ALTERAÇÃO NR. 100 = 127 021 127 021 «+
+
+oram tt pm 0 a
+
+eme mama
+
+28 de Dezembro de 1993. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Joaquim José Santos de Bastos e Silva.

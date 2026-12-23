@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '567'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/88-1988-30932924
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/88-1988-30932924
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3062ce5ef1989edc6379c91fce9366fdc5661fe855e76c7315f0d80671c57b3f
+  source_sha256: 6f581ef9a4308636b187895dbb9221b4989eaf0f1a3e30a0535eecb0b42ba41e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,85 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:31Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 88/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-031-S0.pdf)
+
+1. Nos termos dos artigos 13º. e 15%. do D-.L.
+
+42 800, de 11.01.60, e do artigo se, do D.L. 42 059, de 23.11.67, delego no Director Regional da Administração e Pessoal, Dr. Paulo Artur do Vale Garrido da Silva, a competência para a prática dos seguintes actos:
+
+1.1 - Celebração, prorrogação ou renovação dos contratos de pessoal, bem como a respectiva rescisão.
+
+1.2 - Autorizar a abertura de concursos de pessoal
+
+incluindo o concurso centralizado para carreiras comuns à administração regional.
+
+1.3 - Nomeação dos júris dos concursos.
+
+1.4 - Prorrogação dos prazos de admissão de candidaturas e de elaboração das listas de candidatos.
+
+1.5 - Fixação e prorrogação dos prazos de validade dos concursos.
+
+1.6 - Determinar o exercício de funções que dê lugar à reversão do vencimento de exercício e autorizar, em conformidade, O respectivo abono.
+
+1.7 - Autorizar a recuperação do vencimento deexerci— cio perdido.
+
+1.8 - Autorizar a concessão das licenças para férias, interpoladas ou não, por doença e sem vencimento até 90 dias.
+
+1.9 - Prorrogar o prazo de
+
+1.10 - Autorizar a celeb:
+
+e avença.
+
+1.11 - Nomeação e exoneração de pessoal, excepto do pessoal dirigente.
+
+1.12 - Autorizar a passagem ao regime de trabalho a tempo parcial e regressa ao de tempo completo.
+
+1.13 - Autorizar a prestação de trabalho extraordinário.
+
+1.14 - Autorizar os funcionários e agentes da direcção regional a comparecer em tribunal mediante requisição dos respectivos magistrados.
+
+1.15 - Autorizar o início do processo de aposentação, nos termos do artigo 84º. do respectivo Estatuto.
+
+osse.
+
+o de contratos de tarefa
+
+2 - Nos termos do disposto nos artigo 3º. 42. 6º. e 7º. do D. L. 48.059, de 23.11.67, fica autorizado O Director Regional de Administração e Pessoal a subdelegar nos funcionários do respectivo quadro de pessoal abrangidos pelo nº. 1 doartigo 2º. do mesmo diploma as seguintes competências:
+
+2.1 - Concessão de licenças por período não superior a trinta dias.
+
+2.2 - Concessão de licenças interpoladas
+
+2.3 - Autorização para Os funcionários tomares posse em local diferente daquele em que foram colocados.
+
+2.4 - Autorização para a passagem de certidões a que se refere o artigo 15%. do Decreto-Lei nº. 42 800, de 11.01.60.
+
+2.5 - Exarar nos processos de movimento de pessoal os despachos exigidos pelo seu desenvolvimento normal, subsequentes às decisões de abertura de concursos, admissão, nomeação, promoção ou transferência.
+
+2.6 - Execução dos despachos que ordenem a colocação e deslocação de funcionários dentro dos quadros a que pertencerem, bem como a prorrogação ou renovação anual dos contratos de pessoal e a concessão de diuturnidades.
+
+2.7 - Consultar os diversos serviços da respectiva Secretaria Regional e entidades particulares paraaobtenção de todos os elementos que julgue necessários à instrução dos processos.
+
+3 - O presente despacho entra em vigor na data da sua publicação.
+
+20 de Junho de 1988. O Secretário Regional da Administração Pública, António Manuel Goulart Lemos de Menezes.
+
+eee peer meet eee mm
+
+“e errar eme em

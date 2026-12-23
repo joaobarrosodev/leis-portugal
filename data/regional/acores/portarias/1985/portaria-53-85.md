@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '331'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/53-1985-30977597
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/53-1985-30977597
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1c0bcc5c66a836c3977f7909517d47a11183be85f1c08953c753b616ed4bdfb7
+  source_sha256: 7a2d3cfd1949c8d5f006b8ab1006aa804854c7e7ffb4bc5c4b322b77be9d90cb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,73 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:12Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 53/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-026-S0.pdf)
+
+Considerando que, apesar das modestas condições
+
+o“erecidas pelos iates açorianos no transporte de passageiros, eles prestam, principalmente nos meses de Junho a Setembro e particularmente no Grupo Central, um apreciável serviço de transporte marítimo;
+
+Considerando que as passagens aéreas obrigam a um elevado adicional de transporte terrestre, na deslocação das populações mais distantes dos aeroportos, designadamente das de Angra, Topo de S.Jorge, Piedade do Pico e Horta;
+
+Considerando que, no período de verão, os iates são uma alternativa desejável ao transporte entre as Ilhas do Grupo Central, que descongestioria o tráfego aéreo e satisfaz as populações de menores recursos financeirose,
+
+Considerando finalmente o aumento dos encargos com a exploração e com a conservação e manutenção dos referidos iates, impõe-se a necessidade de se pro-. ceder a uma revisão tarifária que cubra.o agravamento dos custos que têm vindo a verificar-se.
+
+Nestes termos, manda o Governo Regional dos Açores, pelas Secretarias Regionais dos “Transportes e Turismo e do Comércio e Indústria, ao abrigo da alinea
+
+d) do artº 229º da Constituição o seguinte:
+
+1º — Os preços dos transpor es marítimos de passageiros dos iates «Terra Alta», «Santo Amaro» e «Espirito Santo» passam a ser os constantes da tabela anexa ao prasente diploma.
+
+2º — Esta Portaria revoga a nº 34/84, de 4 de Abril de 1984 e entra imediatamente em vigor.
+
+Secretarias Regionais dos Transportes e Turismo e do Comércio e Indústria, 20 de Junho de 1985. — O Secretário Regional dos Transportes e Turismo, Tomaz Garcia Duarte Júnior. — O Secretário Regional do Comércio e Indústria, António Clemente Costa Santos.
+
+TABELA PASSAGENS DOS IATES AÇOREANOS
+
+Terceira-Graciosa
+
+Terceira-São Jorge (Calheta)
+
+Terceira-São Jorge (Velas)
+
+Terceira-Pico
+
+Terceira-Faial
+
+S.Jorge (Velas)-S.Joge (Calheta)
+
+-São Jorge (Calheta)-Pico
+
+São Jorge (Vel"s) -— Pico
+
+“São Jorge (Calheta). Faial
+
+São Jorge (Velas)-Faial
+
+Pico-Faial
+
+Graciosa-São Jorge (Velas)
+
+Graciosa-São Jorge (Calheta)
+
+Graciosa-Pico
+
+Graciosa-Faial
+
+São Miguel-Santa Maria

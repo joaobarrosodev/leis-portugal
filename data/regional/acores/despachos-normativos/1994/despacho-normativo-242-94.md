@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '710'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/242-1994-30920811
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/242-1994-30920811
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 113f78e1db4fc74eda2a15e93ce377c34019963d536108c82c61ca07622f60ae
+  source_sha256: 26a91def576d954b0c8c4077fc06a6cf8202e7809b6c510f6980f63b6e235229
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,89 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:46Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 242/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-045-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 1 1.º, do Decreto Regulamentar Regional n.º 1/94/A de 25 de Janeiro e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Saúde e Segurança Social:
+
+e A O 0 O O dt
+
+DC Ds - = REFORÇOS .
+
+“E A ID CE NA DESIGNAÇÕES - anuLações + -PF. uu. = = INSCRIÇÕESCI) .
+
+Der TUNNDL DMA GOA EEE a UU OUSADO RO AO A 1
+
+- - - a
+
+. - = “
+
+- vb = SECRETORIA REGIONAL DA SAUDE E SEGURANÇA SOCIAL . -
+
+- = - .
+
+o) = DESPESAS DO PLANO - “
+
+- = - -
+
+10 = SAÚDE = ”
+
+- . = .
+
+- es = APETRECHAMENTO = .
+
+- - - .
+
+- 11.00.00 = OUTRAS DESPESAS DE CAPITAL: . .
+
+- 11.02.00 = DIVERZAS - 1 iz
+
+- « - .
+
+- os = INFORMATIZAÇÃO = .
+
+- . - ,
+
+- 08.C0.00 = TRANSFERENCIAR DE CAPITAL: - “
+
+08.07.00 = ADMINI PUBLICAS: - .
+
+09.C2.03 = SERVIÇOS AUTONOMOS - .
+
+B = HOSPITAL DA HORTA “1 19 100 .
+
+- 11.00.00 = OUTRAS DESPESAS DE CAPITAL: = .
+
+- 11.02.00 = DIVERSAS . « 17 me «
+
+- = - .
+
+- = - .
+
+- - . “
+
+- = . .
+
+- . =. .
+
+- po ecceececeeceee come ememem ema
+
+- = TOTAL DA ALTERAÇÃO NR. 095 - 19 100 19 100 «
+
+e a 0 0 2 0 O 0 0 O 0 0 0 RS 0
+
+26 de Outubro de 1994. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Joaquim José Santos de Bastos e Silva.

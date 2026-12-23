@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '328'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-025-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-025-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/43-1984-30983525
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/43-1984-30983525
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-025-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6aea2271d85d453a065b2c2415066c35f313d4b69aabc124e70c45afa9360e10
+  source_sha256: c785c8fbcd50e0f941947d82d475165bb2a6d2a8ec315a1b1bc7e020642f294f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,57 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:21Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 43/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-025-S1.pdf)
+
+Onº.3 do artº. 1 do Regulamento da classificação de Serviço na função pública, aprovado pelo Decreto Regulamentar Regional nº. 11/84/A, de 8 de Março, estabelece que às carreiras em regime especial, nomeadamente áquelas a que se refere o artigo 24º. do Decreto-Leinº. 191-C/79, deverá ser aplicado, com as necessárias adaptações, o sistema de classificação de serviço consagrado naquele diploma legal.
+
+O Decreto Regulamentar Regional nº. 41/80/A, de 8 de Setembro, criou a carreira do pessoal das tegourarias da Região, com características próprias face à especial natureza das funções que lhe são confiadas.
+
+O artº. 9º. do diploma agora referido já previa o estabelecimento das regras sobre classificação de serviço, de acordo com os critérios em vigor para a função pública em geral.
+
+Nestes termos, ao abrigo do artº. 9º. do Decreto Regulamentar Regional nº. 41/80/A, de 8 de Setembro, e donº.3 do artº. 1º. do Decreto Regulamentar Regionalnº. 11/84/A, de 8 de Março. mandam os Secretários Regionais das Finanças e da Administração Pública c seguinte: Artigo 1º.
+
+1. Aclassificação de serviço do pcssoal das tesourarias da Região Autónoma dos Açores rege-se, em tudo o que não for expressamente contrariado pelo disposto nesta portaria, pelo Regulamento aprovada pelo Decreto Regulamentar Regional nº. 11/84/A; dede Março.
+
+2. A classificação de serviço aplica-se a todos os funcionários e agentes com categoria igual ou inferior a Tesoureiro de 1º. classe.
+
+###### Artigo 2.º
+
+1. Para efeitos de atribuição da classificação de serviço nos termos desta portaria, serão utilizadas fichas de notação aprovadas por portaria dos Secretários Regionais das Finanças e da Administração Pública, destinando-se:
+
+a) ficha nº. 1 ao pessoal dirigente:
+
+b) ficha nº. 2 ao pessoal técnico — exactor
+
+c) ficha nº. 3 ao pessoal auxiliar
+
+2. Enquanto não for publicada a portaria referida no nº. 1, serão utilizadas as fichas dos modelos anexos ao regulamento da classificação de serviço dos funcionários e agentes das tesourarias da fazenda pública, aprovado pela Portaria nº. 30/84, de 17 de Janeiro.
+
+3. As Pontuações de 5, 8. 13, 18 e 20 das fichas referidas no nº. 2 serão substituídas pelas 2,4.6,8€ 10. respectivamente. para efeitos da determinação da classificação quantitativa.
+
+###### Artigo 3.º
+
+A comissão paritária da Secretaria Regional das Finanças, exercerá também funções de órgão consultivo do Director Regional do Tesouro para efeito da classificação de serviço dos funcionários e agentes das tesourarias da Região, aos quais é reconhecido o direito de participar na eleição do representante dos notados naquela comissão.
+
+Secretarias Regionais das Finanças e da Administração Pública, 15 de Junho de 1984. — O Secretário Regional das Finanças, Álvaro Cordeiro Dâmaso. — O Secretário Regional da Administração Pública, Carlos Henrique Botelho Neves.
+
+—mmn
+
+o eee eee eee

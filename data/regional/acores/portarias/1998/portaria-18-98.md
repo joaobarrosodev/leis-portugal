@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '691'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-023-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/18-1998-31015187
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/18-1998-31015187
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 64d6d71b930832226fd572f5d8fcd9480fa3a893c3be91c20eab572faf8f4b45
+  source_sha256: 3ceae312b4a4b767917ea646c71d0c86d80c54d66019ee7d94ab308425c57922
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:05Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 18/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-023-S0.pdf)
+
+O Governo Regional tem procurado desenvolver de modo equilibrado o Serviço Regionãl de Saude, quer na criação de novas unidades de saúde. quer na modernização das unidades já existentes, quer ainda, no recrutamento de novos profissionais e actualização cientifica e técnica.
+
+Regulamentou. também. a deslocação de doentes na região, para o continente e para o estrangeiro. através da Portaria n.º 68/94. de 2 de Dezembro, e fomentou a cobertura assistencial, de âmbito hospitalar, das populações residentes em ilhas sem hospital. com a publicação da Ponaria nº 43
+
+97. de 26 de Junho.
+
+Contudo, os utentes do Serviço Regional de Saúde que restdem nas ilhas com hospital têm maior facilidade a acessibilidade as consultas das diferentes especialidades médico-cirúrgicas. tanto no sector público como no sector privado.
+
+Os utentes do Serviço Regional de Saúde ao recorrerem ao sector privado para consultas, exames complementares de diagnóstico e tratamentos beneficiam dos reembolsos dessas despesas conforme as tabelas de reembolsos em vigor nos centros de saúde.
+
+Considerando que os utentes do Serviço Regional de Saúde residentes em ilhas que não possuem hospitai ficam em desigualdade de direitos e acessibilidade relativamente aos restantes utentes.
+
+Considerando, também, que há utentes que residem temporariamente fora do seu domicílio efectivo - estudantes e outros
+
+Manda o Governo da Região Autónoma dos Açores pelo Secretário Regional da Educação e Assuntos Sociais, ao abrigo da atinea 9) do n.º 1, do artigo 227.º. da Constituição e da alínea c) do artigo 56.º do Estatuto Político-Administrativo da Região. o seguinte:
+
+1. Os utentes do Serviços Regional de Saúde que se destoquem da sua ilha de residência, na região, no continente e no estrangeiro, e não se encontrem abrangidos pela Portaria n.º 68/94, de 2 de Dezembro. têm direito, caso recorram a clinica privada para consultas exames complementares de diagnóstico e tratamentos a serem reembolsados dessas despesas pelas tabetas de «eembolsos em vigor na região
+
+Para efeito do reembolso previsto no numero anterior devem os utentes fazer prova das respectivas despesas apresentando os originais dos documentos passados em seu nome. junto dos centos de saúde da sua área de residência.
+
+3. Esta portaria produz efeitos a partir da data da sua publicação.
+
+no
+
+Secretaria Regional da Educação e Assuntos Sociais.
+
+Assinada em 15 de Maio de 1998
+
+O Secretário Regional da Educação e Assuntos Sociais.
+
+José Gabriel do Alamo de Meneses.

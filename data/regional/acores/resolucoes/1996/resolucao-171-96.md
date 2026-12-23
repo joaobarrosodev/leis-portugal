@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '638'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-034-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-034-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/171-1996-30924630
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/171-1996-30924630
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-034-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c337d25ea35daf341dbc39a06df194fb461dfb2bfd0f8f6b959417b06479603f
+  source_sha256: 710f279ae806997f52805e6569dd8d562223346c4c9a96d1f4154daed63eac5d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:37Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 171/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-034-S0.pdf)
+
+Considerando que, pela Resolução n.º 86/95, de 16 de Junho, o Governo autorizou o lançamento do concurso público para arrematação da empreitada de construção do laboratório para apoio ao programa do escaravelho japonês, em Angra do Heroísmo, cuja adjudicação foi objecto da Resolução n.º 186/195, de 9 de Novembro, pelo preço global de 173 905 2915, acrescido de IVA, e com o prazo de execução de 14 meses;
+
+Considerando os erros e omissões do projecto apresentados pelo adjudicatário, nos termos do artigo 11.º do Decreto-Lei n.º 405/93, de 10 de Dezembro.
+
+Considerando as avaliações efectuadas pelo projectista e pela fiscalização, relativamente à proposta apresentada pelo adjudicatário, Construtora Ideal da Terceira, Lda,, para execução da alteração ao projecto, a qual se considera, agora, em condições de ser aprovada.
+
+Assim, no uso dos poderes que lhe são conferidos pela alínea h) do artigo 56.º Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo da alinea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril, o Governo resolve:
+
+4- Aprovar os erros e omissões do projecto a realizar pelo adjudicatário, Construtora Ideal daTerceira, Lda., no valor de 5 798 312$, acrescido de IVA, e reportados a preços da proposta de Agosto de 1995.
+
+Aprovar a dispensa de celebração do adicional ao contrato escrito nos termos da alínea b) do n.º2 do artigo 13.º do Decreto-Lei n.º 55/95, de 29 de Março.
+
+Aprovada em Conselho, Ponta Delgada, 24 de Julho de 1996.- -O Presidente do Governo, Alberto Romão Madruga da Costa.

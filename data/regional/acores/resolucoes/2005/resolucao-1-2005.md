@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-001-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-001-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-2005-31223931
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-2005-31223931
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-001-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 14d1acaf5e9e06815e2760bed847bbb02ef191c616651e401ec03cff2d124a51
+  source_sha256: 921ab54978012cf34d1a17bbdeae6636a2ee79443a81fd382faef4daf65efc89
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:01Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 1/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-001-S0.pdf)
+
+Considerando que, de acordo com as normas comunitárias em vigor, no que diz respeito à ajuda aos produtores de leite em Portugal, foi reduzido o valor da mesma por litro de leite a partir de Junho de 1997;
+
+Considerando que, em consequência, se verificou o agravamento dos custos de produção da indústria e a necessidade de impedir que esse factor se reflicta no custo do preço do leite;
+
+Considerando que os elevados custos de energia eléctrica para a indústria são também um factor decisivo de oneração dos custos de produção;
+
+Considerando o compromisso de não afectar os rendimentos dos produtores à semelhança do que tem vindo a ser feito desde aquela data;
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e tendo em conta o disposto no artigo 2.º do Decreto Regulamentar Regional n.º 47/92/A, de 27 de Novembro, o Conselho do Governo resolve:
+
+1. Atribuir uma ajuda de 1.25€, por mil litros de leite, às indústrias de lacticínios das ilhas São Miguel, Terceira e Faial, de forma a comparticipar nos custos da energia eléctrica inerente à laboração.
+
+2. Os encargos inerentes à presente ajuda serão suportados pelo Programa 2 – Apoio à Transformação e Comercialização de Produtos Agro-pecuários, Projecto 02.01, Transformação e Comercialização, do Plano da Região.
+
+3. A presente resolução produz efeitos no dia seguinte ao da sua publicação e reportam-se ao período de 1 de Janeiro a 31 de Dezembro do ano 2004.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 21 de Dezembro de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

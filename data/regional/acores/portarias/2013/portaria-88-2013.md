@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2413'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-130-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-130-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/88-2013-31974255
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/88-2013-31974255
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-130-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8b329ed069439ea0ec1a7b2d52cadd032c4fd1ba58a40769f5b0353e1477fb1f
+  source_sha256: 699566b769c85e36dedbe71c5c7ae80841d71f4e21a49d7055da17b596401f64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,53 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:15Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 88/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-130-S0.pdf)
+
+Considerando que a portaria n.º 32/2011, de 11 de maio, veio alterar e republicar o anexo à portaria n.º 34/2010, de 1 de abril, retificada pela declaração n.º 2/2010, de 12 de abril, que por sua vez alterou e republicou o anexo à portaria n.º 27/2008, de 19 de março, retificada pela declaração de retificação n.º 6/2008, de 25 de junho, que estabelece o regulamento de aplicação da ação ajuda à inovação e qualidade das produções pecuárias açorianas;
+
+Considerando o elevado montante envolvido no âmbito dos pedidos de ajuda apresentados;
+
+Assim, ao abrigo do disposto nas alíneas c), do n.º 1, do artigo 89.º, e a), do n.º 1, do artigo 90, ambos do Estatuto Político-Administrativo da Região Autónoma dos Açores e no artigo
+
+13.º, do decreto regulamentar regional n.º 24/2012/A, de 27 de novembro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional dos Recursos Naturais, o seguinte:
+
+###### Artigo 1.º
+
+O artigo 11.º do anexo à Portaria n.º 32/2011, de 11 de maio, passa a ter a seguinte redação:
+
+“Artigo11.º
+
+(…)
+
+3.A aprovação das candidaturas compete ao Gestor do Programa, nos termos do disposto na resolução n.º 41/2007, de 26 de abril, no prazo máximo de 30 dias após a receção do parecer do Instituto de Alimentação e Mercados Agrícolas – IAMA.
+
+###### Artigo 2.º
+
+O montante máximo orçamental previsto no n.º 1, do artigo 7.º, do regulamento anexo à presente portaria é, para o ano de 2013, de 639.017,58€
+
+###### Artigo 3.º
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação e produz efeitos a 1 de janeiro de 2013.
+
+Secretaria Regional do Recursos Naturais.
+
+Assinada em 11 de novembro de 2013.
+
+O Secretário Regional dos Recursos Naturais, Luis Nuno da Ponte Neto de Viveiros.

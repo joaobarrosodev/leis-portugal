@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '204'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/47-1984-30969019
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/47-1984-30969019
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 94d942d9c4871de9b9de04063ff5ca75f68e1bcdb1066402300c4a3491bba0ce
+  source_sha256: 8674992c5682cd97d41eec7c879e71fc4fa5334e6ae435203de50d760f8d9525
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:09Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 47/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-012-S0.pdf)
+
+Ao abrigo do disposto no nº 1 do artigo 25º do Decreto Regulamentar Regional nº 15/82/A, de 29 de Março, e nº 1 do artigo 23º do Decreto Regulamentar Regional nº 36/83/A, de 16 de Agosto, determino:
+
+São regularizadas as renovações das nomeações dos professores profissionalizados não efectivos do ensino primário efectuadas para o ano lectivo de 1982--1983 e renovadas as nomeações para o ano lectivo em curso desde que as mesmas tenham decorrido das 1º é
+
+2º fases dos concursos, ou do preenchimento de vagas supervenientes em 1 de Outubro, previstos nos Decretos Regulamentares Regionais nº 15/82/A e 36/83/A, respectivamente de 29 de Março e 16 de Agosto, com dispensa de todas as formalidades legais, incluindo o visto do Tribunal de Contas, desde qque, cumulativa — mente:
+
+a) Não tenha havido quebra de vínculo com a Secretaria Regional da Educação e Cuitura;
+
+b) A nomeação anterior tenha sido formalizada.
+
+Secretaria Regional da Educação e Cultura, 16 de Março de 1984. — O Secretário Regional da Educação e Cultura. José Guilherme Reis Leite.

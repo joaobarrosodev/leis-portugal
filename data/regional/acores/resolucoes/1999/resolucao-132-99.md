@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '923'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/132-1999-31015852
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/132-1999-31015852
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fd8cfc276ef83c46a6a3ea3e20ac84c78d9b641c1a877c81c32c063a3c53b1a1
+  source_sha256: 25b35687ef706e87d7ef0351eb4452b1152f215bd708ddbae1991644c435a7a7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:24Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 132/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-032-S0.pdf)
+
+Considerando que, através da Resolução n.º 72/98, de 2 de Abril, o Governo Regional dos Açores decidiu alienar, mediante negociação particular, 92.600 acções representativas do capital social da Gracitur-Sociedade de Investimentos Turísticos da Graciosa SA;
+
+Considerando que nos termos do n.º 2 do artigo 16.º do anexo à referida resolução é exigida garantia bancária relativamente ao valor a ser pago a prazo;
+
+Considerando que aquela forma de garantia se traduz em encargos demasiado elevados para a empresa adjudicatária;
+
+Considerando, ainda, que podem ser encontradas outras formas de garantia, desde que fiquem assegurados os interesses da Região Autónoma dos Açores;
+
+Assim, ao abrigo do n.º 1, alínea h), do artigo 227.º da Constituição, e da alínea b), do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. On.º2 do artigo 16.º do anexo à Resolução n.º 72//98, de 2 de Abril, passa a ter a seguinte redacção:
+
+“2 — Relativamente ao valor a ser pago a prazo deverá ser prestada garantia bancária, admitindo-se, excepcionalmente, mediante autorização prévia do Secretário Regional da Presidência para as Finanças e Planeamento, a prestação de outras garantias reais.”
+
+2.A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 26 de Julho de 1999. — Pelo Presidente do Governo, Secretário Regional da Presidência para as Finanças e Pianeamento, Roberto de Sousa Rocha Amaral.

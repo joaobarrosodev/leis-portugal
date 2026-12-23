@@ -23,12 +23,13 @@ publication:
   series: II
   supplement: null
   pages: 798-798
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2010-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2010-032-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/1-2010-31920172
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/1-2010-31920172
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2010-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0c8d87c0bbd2017f12ae47bf22b3d6e85820e206aadef75165abb4ca8cfd0da1
+  source_sha256: d47e1e185449893851601914f84ccb360ee5bf3a043ec53efeb5b3bdaafc5f0c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,23 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:43Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 1/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2010-032-S0.pdf)
+
+De acordo com o disposto na alínea e) do n.º 6 do artigo 5.º do Decreto Regulamentar Regional n.º 25/2008/A de 31 de Dezembro, e nos termos e para os efeitos do disposto na alínea a) do n.º 6 e no n.º 10 do artigo 62.º do Estatuto dos Benefícios Fiscais, aprovado pelo Decreto-Lei n.º 215/89 de 1 de Julho, republicado e renumerado pelo Decreto-Lei n.º 108/2008 de 26 de Junho, declaro que a “DarCena - 1a Mostra de Teatro a Noroeste’ organizada pelo Pedra Mó Grupo de Teatro, se enquadra no referido estatuto e a sua actividade é de interesse cultural para a Região Autónoma dos Açores.
+
+5 de Fevereiro de 2010. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

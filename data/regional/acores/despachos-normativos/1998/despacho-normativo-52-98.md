@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '206'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/52-1998-31010374
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/52-1998-31010374
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3b25a0c3590260bebe44f313a6919d56f5519b5de776e51ab8e3ca6d6f7bba2d
+  source_sha256: b0fb02ca13224886b0c54d3c11a8cbf72fa26973d89745cf2408b89550f5c4b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:36Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 52/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-007-S0.pdf)
+
+O Despacho Normativo n.º 120/97, de 30 de Maio, criou um sistema de apoio financeiro aos comerciantes da freguesia
+
+da Ribeira Quente, consistindo na bonificação dos juros decorrentes do financiamento bancário à aquisição e manutenção de um stock de bens considerados de primeira necessidade, no período compreendido entre 1 de Maio e 31 de Dezembro de 1997.
+
+Nos termos no n.º 7.º do diploma supramencionado, no final do período de apoio, os comerciantes deveriam proceder à liquidação das respectivas contas correntes caucionadas perante a instituição de crédito envolvida na operação.
+
+Porém, considerando as dificuldades de tesouraria sentidas pelo comércio retalhista da freguesia da Ribeira Quente, situação esta decorrente, em parte da catástrofe de 31 de Outubro de 1997;
+
+Assim, nos termos da alínea 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, determino:
+
+1- O prazo a que se refere o n.º 7.º do Despacho Normativo n.º 120/97, de 30 de Maio, é prorrogado até 30 de Abril de 1998.
+
+2- É vedada qualquer utilização das contas correntes caucionadas autorizadas no âmbito deste sistema de apoio, no período compreendido entre 1 de Janeiro e 30 de Abril de 1998.
+
+3- O presente despacho normativo entra imediatamente em vigor.
+
+2 de Fevereiro de 1998. - O Secretário Regional da Economia, Duarte José Botelho da Ponte.

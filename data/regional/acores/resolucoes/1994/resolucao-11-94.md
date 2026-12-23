@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '102'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/11-1994-30925841
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/11-1994-30925841
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b11325749db9f5b639b691a7ce0b21d02c3633a6cc2bf433fa1bd5baa33a1da4
+  source_sha256: 78a89b5fdc87b648139e7a47cf33983342d285c62480f3cb155d0c175f4a39e0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:45Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 11/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-004-S0.pdf)
+
+Considerando que, por força da Resolução n.º 199/88, de 27 de Setembro, e ao abrigo do Decreto Legislativo Regional nº 3386/A, de 26 de Dezembro, foi atribuída à Região Autónoma dos Açores a titularidade dos bens imóveis que integram o património do IACAPS, existentes na Ilha de Santa Maria, nomeadamente, o edifício onde funcionam a secção agro-pecuária e a sede da Cooperativa Agrícola de Santa Maria;
+
+Considerando que a mesma resolução atribui o uso e fruição do referido edifício à mencionada cooperativa:
+
+Considerando, igualmente, que, face às actuais necessidades de desenvolvimento da agricultura mariense, esta cooperativa pretende ampliar e modemizar o edifício em causa, com a construção de uma unidade industrial de transformação de came, a ser financiada no âmbito do PROAGRI;
+
+Considerando, finalmente, que, para obter tal financiamento, é exigida a prova da titularidade do terreno, não dispondo a Cooperativa Agrícola de Santa Maria de meios financeiros que lhe permitam a sua aquisição.
+
+Assim, no uso da faculdade conferida pela alínea 4) do artigo 562 do Estatuto, o Governo resolve:
+
+- Ceder, a título definitivo e gratuito, à cooperativa Agrícola de Santa Maria o edifício onde funcionam a secção agro-pecuária e a sede da referida Cooperativa, sito ao lugar de Santo Antão, concelho de Vila do Porto, com uma área coberta de 257m2 e descoberta de 32243 m2, inscrito na matriz predial urbana sob o artigo 1415.º da respectiva Repartição de Finanças e descrito na Conservatória do Registo Predial do dito concelho, sob o n.º 00617/050689 - n.2 7018 a fl. 5 do livro B-28, a fim de que o mesmo seja ampliado e modemizado, com a construção de uma unidade industrial de transformação de came, a ser financiada no âmbito do PROAGRI.
+
+Inpa MN Dmae
+
+2- O edifício em causa reverterá para o património da Região, se não lhe for dado o fim a que se destina a neamento e Administração Pública, constitui título bastante para a realização dos necessários registos. presente cedência.
+
+Aprovada em Conselho, Angra do Heroismo, 12 de Janeiro
+
+3- O auto de cessão, a elaborar pelos serviços compe- de 1994. - O Presidente do Govemo, João Bosco Mota tentes da Secretaria Regional das Finanças, Pla- Amaral.

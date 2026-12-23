@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1409'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-050-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-050-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/328-1998-31020524
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/328-1998-31020524
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-050-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9d528f3193366bdf6fd3823266d2d945a8271a732a771df6e1d1e718f96a4e1e
+  source_sha256: e2be43d298f95096591b018721c04ac3c7683bd5b578ce99b94c7508fb58f4e6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:25Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 328/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-050-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 12.º, do Decreto Regulamentar Regional n.º 1-B/98/A, de 12 de Fevereiro, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Agricultura, Pescas e Ambiente:
+
+cer cacauecmecnecnrimenm CERCCCRn AR Rn n MEAN Rn L Annan nm E UM MA A Mn nn ORM RUA UR UM nn nn aim am nt te rm dem mam
+
+"Ec rs = REFORÇOS “
+
+“Ee IT [o DESIGNAÇÕES - ANULAÇÕES «
+
+\= INSCRIÇÕESCI) -
+
+SECRETARIA REGIONAL DA AGRICULTURA, PESCAS E AMBIENTE - a
+
+o! = GABINETE DO SECRETÁRIO = .
+
+[om] CENTRO COMUM DO GABINETE DO SECRETÁRIO = ”
+
+91.00.09 DESPESAS Com O PESSOAL: = “
+
+c1.01.00 REMUNERAÇÕES CERTAS E PERMANENTES: = “
+
+01.01.01 PESSOAL DOS QUADROS = 5 000 »
+
+o1.01.02 PESSOAL ALEM DOS QUADROS = 1000
+
+02.00.00 AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: - -
+
+02.03.00 AQUISIÇÃO DE SERVIÇOS: = -
+
+02.03.08 REPRESENTAÇÃO DOS SERVIÇOS = 3 000 -
+
+02.03.10 OUTROS SERVIÇOS = 3 000 ”
+
+\= - .
+
+- ”
+
+TOTAL DA ALTERAÇÃO NR. 154 = 6 000 E 005
+
+e A A O O 0 dm tm
+
+17 de Novembro de 1998. - O Director Regional do Orçamento e Tesouro, José António Gomes.

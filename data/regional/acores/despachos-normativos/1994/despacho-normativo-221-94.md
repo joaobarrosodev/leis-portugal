@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '655'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-042-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/221-1994-30920197
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/221-1994-30920197
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3e60b936634623216c92f42d05cc1b3da310d5a73c7564820f42953888828668
+  source_sha256: 07fe9c1e6a8a27740ce1d2c7bb7b57b2afa52ef85afe65fccf70fb4b3f4213cc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,65 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:36Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 221/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-042-S0.pdf)
+
+Ao abrigo do disposto no n.º2, do artigo 11.º, do Decreto Regulamentar Regional n.º 1/94/A de 25 de Janeiro e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Saúde e Segurança Social:
+
+PP Tso Err nro TP Toro erro Pt Dri era leandro asa oi onerar Le etate late etatedad
+
+.D CD'S = = REFORÇOS -
+
+“E A ID C.E. N/A = DESIGNAÇÕES = ANULAÇÕES = “PP. UU. = = INSCRIÇÕESCI) -
+
+e O O A 0 0d 0
+
+. = -
+
+«05 SECRETARIA REGIONAL DA SAUDE E SEGURANÇA SOCIAL = - “ - ”
+
+o GABINETE DO SECRETARIO = -
+
+” o1 CENTRO COMUM DO GABINETE DO SECRETARIO - -
+
+- » 01.00.00 DESPESAS COM O PESSOAL : = “
+
+- e1.01.00 REMUNERAÇÕES CERTAS E PERMANENTES: = “
+
+- o1.01.03 PESSOAL CONTRATADO A PRAZO = 150 “
+
+- CI.01.04 PESSOAL EM REGIME DE TAREFA OU DE AVENÇA ISO « . “
+
+- o = DIRECÇÃO REGIONAL DE SAUDE “
+
+- o! = CENTRO COMUM DA DIRECÇÃO REGIONAL DE SAUDE “
+
+- = ”
+
+- 01.00.00 = DESPESAS COM O PESSOAL : -
+
+- 01.03.00 = SEGURANÇA SOCIAL: “
+
+- 91.63.01 = ENCARGOS COM A SAUDE 1 s "
+
+- O1.03.03 = PRESTAÇÕES COMPLEMENTARES 5
+
+- = TOTAL DA ALTERAÇÃO NR. 076 155 ss +
+
+e A O O O O q q q 0 0 0 0 0 0 0 2 0 a
+
+14 de Setembro de 1994. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Joaquim José Santos de Bastos e Silva.

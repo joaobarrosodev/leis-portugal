@@ -19,17 +19,16 @@ official_date: '2019-07-12'
 publication_date: '2019-07-22'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 85/2019, de 2019-07-22, Pág. 2179 - 2179
-  number: 85/2019
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 85, de 2019-07-22, Pág. 2179 - 2179
+  number: '85'
   series: I
   supplement: null
   pages: 2179-2179
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2019/07/22/123368239.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -50,18 +49,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/portaria/52-2019-123368239
   consolidated_url: null
-  retrieved_at: '2026-10-23T18:45:15Z'
+  retrieved_at: '2026-12-23T01:21:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e263c0fdc37a8bacb46d2695f6df6598bf908d21d6e50097510ebbecf64ca53e
+  source_sha256: c15a32950e52869a0cd89edfba57d94aa48f0fac90223d37bc4065f40c58c979
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T18:45:15Z'
+  generated_at: '2026-12-23T01:21:33Z'
   notes: null
 reuse:
   status: permitted
@@ -77,15 +76,45 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:45:15Z'
+  checked_at: '2026-12-23T01:21:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Portaria n.º 52/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Portaria n.º 52/2019 de 22 de julho de 2019
+
+Considerando que, nos termos conjugados do n.º 1 com as alíneas a), b), i) e l) do n.º 2 do artigo 4.º do Decreto Legislativo Regional n.º 3/2018/A, de 22 de fevereiro, compete ao Governo Regional definir a política cinegética na Região, promover as medidas e ações necessárias à sua concretização, bem como estabelecer taxas relacionadas com a atividade cinegética e fixar ou reduzir, em condições especiais, os respetivos montantes;
+
+Considerando que os caçadores e as associações de caçadores, enquanto membros da sociedade civil, têm intervenção direta na execução da política cinegética definida pelo Governo Regional;
+
+Considerando que o sucesso da implementação de medidas de sensibilização e formação dos caçadores em matéria de conservação ambiental, utilização racional dos recursos cinegéticos, adoção de medidas de segurança e de boas práticas no exercício da caça, depende da existência de movimentos associativos pró-ativos e representativos dos caçadores;
+
+Considerando que muitos dos atuais caçadores com carta de caçador regional válida, não estarão filiados a uma associação ou clube de caçadores regional, sendo que em algumas ilhas essa filiação é ainda bastante reduzida;
+
+Considerando que na sequência da publicação da Portaria n.º 29/2014, de 30 de maio, cinco Associações de Caçadores reativaram a sua atividade, nas respetivas ilhas;
+
+Considerando que as taxas relativas à emissão de licenças de caça são fixadas por portaria conjunta dos membros do Governo Regional com competência em matéria cinegética e de finanças, nos termos do n.º 3 do artigo 16.º do Decreto Legislativo Regional n.º 3/2018/A, de 22 de fevereiro;
+
+Assim, tendo por objetivo fomentar e reforçar o associativismo dos caçadores na Região Autónoma dos Açores, enquanto instrumento fundamental à prossecução de uma gestão cinegética que se pretende sustentável e eficaz, nos termos da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, n.º 1 e alíneas a), b), i) e l) do n.º 2 do artigo 4.º do Decreto Legislativo Regional n.º 3/2018/A, de 22 de fevereiro, o Vice-Presidente do Governo Regional e o Secretário Regional da Agricultura e Florestas determinam:
+
+Artigo 1.º
+
+
+É concedido um desconto de 20% sobre o valor da taxa devida pela emissão de licença inicial de caça, aos caçadores que comprovem a sua filiação a um movimento associativo regional, legalmente constituído e em atividade na Região.
+
+Artigo 2.º
+
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Vice-Presidência do Governo, Emprego e Competitividade Empresarial e Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 12 de julho de 2019.
+
+O Vice-Presidente do Governo Regional dos Açores, Sérgio Humberto Rocha de Ávila. - O Secretário Regional da Agricultura e Florestas, João António Ferreira Ponte.

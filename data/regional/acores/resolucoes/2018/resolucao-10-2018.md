@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: 451-451
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-011-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/10-2018-114421517
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/10-2018-114421517
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 232a813f290c208680d73358528018ebeea682d3b456a4c153e9e8b2658b72b2
+  source_sha256: a350040fa11b87bb0236794038f35c5b0617b54102afaefcb090de89662a23a1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:10Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 10/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-011-S0.pdf)
+
+Considerando que o desenvolvimento de políticas de saúde que visem a promoção de estilos de vida saudáveis é um dos principais objetivos inscritos no Programa de Governo do XII Governo Regional dos Açores;
+
+Atendendo à importância crescente da responsabilização e envolvimento dos cidadãos nas políticas para a promoção da saúde e prevenção da doença;
+
+Considerando que a definição de uma estratégia conjunta para a promoção da literacia em saúde, no âmbito da promoção de estilos de vida saudáveis torna-se fundamental para garantir uma alteração de comportamentos que tem que ser trabalhada ao longo de várias gerações;
+
+Tendo em consideração a importância de prosseguir com a implementação do Plano Regional de Saúde, desenvolvendo e aprofundando as respetivas Áreas de Intervenção, bem como de proceder à divulgação de informação em Saúde com interesse para os cidadãos, tendo em vista a contínua melhoria dos indicadores de saúde da Região;
+
+Atendendo à necessidade de fortalecer a estrutura regional de prevenção e combate às dependências, assegurando, nesta área, uma política de maior proximidade;
+
+Assim, nos termos das alíneas ) e ) do artigo 90.º do Estatuto Político-Administrativo da Região a d
+
+Autónoma dos Açores o Conselho do Governo resolve:
+
+1- Criar o Fórum Regional Álcool e Saúde, constituindo, deste modo, uma plataforma representativa das entidades comprometidas com a minimização dos danos provocados pelo consumo nocivo de álcool, que visa a partilha, discussão e reflexão sobre conteúdos pertinentes no âmbito do álcool.
+
+2 - O Fórum Regional Álcool e Saúde é presidido pelo diretor regional da Prevenção e Combate às Dependências e é composto pelas entidades subscritoras da Carta de Compromisso, a qual é publicada em anexo à presente Resolução, dela fazendo parte integrante.
+
+3 - Compete aos serviços dependentes da Direção Regional da Prevenção e Combate às Dependências prestar o apoio técnico e administrativo ao funcionamento do Fórum Regional Álcool e Saúde.
+
+4 - As normas de funcionamento interno do Fórum Regional Álcool e Saúde constam de regulamento a aprovar pelo Fórum.
+
+5 - A presente resolução produz efeitos no dia da sua publicação.
+
+Aprovada em Conselho do Governo Regional, na Horta, em 17 de janeiro de 2017. - O Presidente do Governo Regional, .
+
+Vasco Ilídio Alves Cordeiro

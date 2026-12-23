@@ -23,12 +23,11 @@ publication:
   series: I
   supplement: null
   pages: 1040-1040
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2019/04/01/121875241.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -49,18 +48,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-2019-121875241
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:20:09Z'
+  retrieved_at: '2026-12-23T01:21:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: de579487fb62883ff5d18724c71c733176c929a7fda3bb766e49592bd32c5ec7
+  source_sha256: f64fcf9e7a4d4a30232af6d82a44aea13c03408fbac0bedcec5a3c422a6970e5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:20:09Z'
+  generated_at: '2026-12-23T01:21:10Z'
   notes: null
 reuse:
   status: permitted
@@ -76,15 +75,37 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:20:09Z'
+  checked_at: '2026-12-23T01:21:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 5/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Declaração de Retificação n.º 5/2019 de 1 de abril de 2019
+
+Considerando que a Resolução do Conselho do Governo n.º 44/2019, de 29 de março, publicada no n.º 37, da I série do Jornal Oficial, contém, no n.º 4, um erro material face à versão original;
+
+Assim, nos termos dos n.ºs 1 e 2, do artigo 5.º do Decreto Legislativo Regional n.º 25/2003/A, de 27 de maio, alterado e republicado pelo Decreto Legislativo Regional n.º 14/2007/A, de 25 de junho, e no uso dos poderes que me foram delegados pelo Despacho n.º 2805/2016, de 06 de dezembro, publicado no n.º 233 da II Série do Jornal Oficial, declara-se que:
+
+Onde se lê:
+
+“4 - Fixar os seguintes valores de referência da taxa média unitária anual do ISP aplicáveis na ilha de São Miguel em:
+
+a) € 610.000,00 (seiscentos e dez mil euros) por 1.000 litros, aplicável à gasolina com teor de chumbo igual ou inferior a 0,013 g por litro, classificada pelos códigos da Nomenclatura Combinada (NC) 2710 12 45;
+
+b) € 400.000,00 (quatrocentos mil euros) por 1.000 litros, aplicável ao gasóleo classificado pelos códigos da Nomenclatura Combinada (NC) 2710 19 43 a 27 10 19 48.”;
+
+Deve ler-se:
+
+“4 - Fixar os seguintes valores de referência da taxa média unitária anual do ISP aplicáveis na ilha de São Miguel em:
+
+a) € 610,000 (seiscentos e dez euros) por 1000 litros, aplicável à gasolina com teor de chumbo igual ou inferior a 0,013 g por litro, classificada pelos códigos da Nomenclatura Combinada (NC) 2710 12 45;
+
+b) € 400,000 (quatrocentos euros) por 1000 litros, aplicável ao gasóleo classificado pelos códigos da Nomenclatura Combinada (NC) 2710 19 43 a 27 10 19 48.”.
+
+29 de março de 2019. - A Chefe do Gabinete do Secretário Regional Adjunto da Presidência para os Assuntos Parlamentares, Lina Maria Cabral de Freitas.

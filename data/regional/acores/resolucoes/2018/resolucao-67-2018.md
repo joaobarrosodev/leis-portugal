@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: 1735-1736
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-071-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-071-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/67-2018-115357091
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/67-2018-115357091
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-071-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6e645d8d411c6934f14f7a263c46689b30165f3754dfd323b54323c39f1f0277
+  source_sha256: 47222d59e85a50cc750c68741a0e28e3f56b425c9b945b6a3a96f1085be222ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:15Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 67/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-071-S0.pdf)
+
+Considerando que a Ilhas de Valor, S.A. desenvolve a sua atividade no âmbito da promoção turística, nomeadamente na gestão e exploração de campos de golfe e de apoio ás empresas através de linhas de apoio às PME;
+
+Considerando que a referida empresa está a negociar a reestruturação de financiamentos de modo a reduzir custos e otimizar os seus recursos;
+
+Considerando que a operação de refinanciamento em causa não origina aumento do endividamento líquido;
+
+Considerando que a atribuição de um aval pela Região Autónoma dos Açores é condição necessária para efetivação da operação.
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, o Conselho do Governo resolve:
+
+1 - Autorizar a concessão de um aval à Ilhas de Valor, S.A. nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2 - Delegar no Vice-Presidente do Governo Regional a competência para autorizar alterações às condições da ficha técnica anexa à presente resolução, à exceção das relativas ao montante, à maturidade, ao indexante e ao , quando as mesmas se traduzam em aumentos. spread
+
+3 - A presente resolução entra em vigor no dia da sua publicação.
+
+Aprovada em Conselho do Governo Regional, nas Velas, em 29 de maio de 2018. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+FICHA TÉCNICA
+
+Mutuária: Ilhas de Valor, S.A.
+
+Mutuante: Novo Banco dos Açores, S.A.
+
+Finalidade: Reestruturação
+
+Montante: € 2.900.000,00 (dois milhões e novecentos mil euros)
+
+Prazo: dois anos
+
+Indexante: Euribor doze meses
+
+Spread: 1,75%
+
+Reembolso: duas prestações anuais, sendo a 1.ª de € 500.000,00 (quinhentos mil euros) e a 2.ª de € 2.400.000,00 (dois milhões e quatrocentos mil euros) Comissões: Montagem: isento; Gestão: 0,10%; Liquidação antecipada: isento;
+
+Amortizações parciais antecipadas: isento
+
+Garantias: Livrança subscrita pela empresa e aval da Região Autónoma dos Açores

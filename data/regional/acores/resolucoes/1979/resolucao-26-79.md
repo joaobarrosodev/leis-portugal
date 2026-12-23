@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '106'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/26-1979-30999334
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/26-1979-30999334
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0bea3ddcac279ef26452ce2cdaf7318fa93c1c15aa155df00c65f6aca1f9c94e
+  source_sha256: b56b6dbb6d40fa0081d765f73445303d6463a889106a1273684a0ac09710d7ce
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:19Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 26/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-013-S0.pdf)
+
+Foi recentemente estruturada a orgânica nacional que se ocupará das relações entre Portugal e as Comunidades Europeias.
+
+Sem prejuizo de se pugnar por uma presença efectiva da Região Autónoma dos Açores nessa orgânica, parece útil criar ao nível da administração regional uma comissão interdepartamental que possa vir a dispôr dos meios necessários ao tratamento técnico dos problemas que se porão à Região no âmbito das negociações e do próprio processo de adesão. .
+
+Pensa-se ainda que será necessário sensibilizar todas as entidades açoreanas para as questões comunitárias.
+
+Neste dominio, os parceiros sociais poderão desempenhar um papel importante.
+
+Assim, o Plenário do Governo Regional, reunido em Ponta Delgada, em 18 de Maio de 1979, resolve:
+
+1. E criada na Presidência do Governo Regional e na dependência do Secretário Regional Adjunto a Comissão Regional para a Integração Europeia.
+
+2. Fazem parte da Comissão representantes do Secretário Regional Adjunto da Presidência, que coordenará, e dos Secretários Regionais das Finanças, da Agricultura e Pescas, dos Transportes e Turismo e do Comércio é Indústria. Sempre que se considerar necessário, poderão ser solicitados a colaborar representantes de outras Secretarias Regionais e de outras entidades públicas ou privadas.
+
+3. À Comissão incumbe o acompanhamento dos trabalhos da Comissão Nacional para a Integração Europeia, bem como dar pareceres ao Governo Regional sobre os diversos aspectos das negociações em curso entre Portugal e as Comunidades Europeias que interessem, directa ou indirectamente, à Região Autónoma.
+
+4. Poderão ser destacados para constituir um Secretariado de apoio a Comissão os funcionários que forem considerados necessários ao seu funcionamento.
+
+Presidência do Governo Regional, 18 de Maio de 1979. — O Presidente do Governo Regional, João Bosco Mota Amaral.

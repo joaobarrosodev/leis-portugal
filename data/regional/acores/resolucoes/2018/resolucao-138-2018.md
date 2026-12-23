@@ -17,17 +17,16 @@ official_date: '2018-12-12'
 publication_date: '2018-12-20'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 154/2018, de 2018-12-20, Pág. 3316 - 3319
-  number: 154/2018
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 154, de 2018-12-20, Pág. 3316 - 3319
+  number: '154'
   series: I
   supplement: null
   pages: 3316-3319
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2018/12/20/117360782.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -48,18 +47,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/138-2018-117360782
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:08:21Z'
+  retrieved_at: '2026-12-23T01:21:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8fd5148ce62d40555543638ff0782673548b1c43528a09ed372f0f59c1128940
+  source_sha256: 063952e84b15cd74b5d849589f1695aff6c7b61d412d78064ebd324baed9c31c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:08:21Z'
+  generated_at: '2026-12-23T01:21:06Z'
   notes: null
 reuse:
   status: permitted
@@ -75,15 +74,40 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:21Z'
+  checked_at: '2026-12-23T01:21:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Resolução n.º 138/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Resolução do Conselho do Governo n.º 138/2018 de 20 de dezembro de 2018
+
+
+
+Considerando que o Governo Regional dos Açores tem desenvolvido um conjunto de medidas orientadas no sentido de potenciar formas de apoio à criação de emprego, através de apoios diretos, de natureza pecuniária, que podem contribuir de forma efetiva para a elevação sustentável do nível emprego;
+
+Considerando a necessidade de melhorar a ligação entre estes apoios e o emprego efetivamente gerado, bem como de estimular, de modo mais eficaz, a qualidade do emprego criado ao abrigo dos apoios;
+
+Considerando que um dos objetivos do Programa do XII Governo Regional assenta na criação de medidas de incentivo à inserção no mercado de trabalho e ao fomento da empregabilidade;
+
+Considerando, por fim, que importa introduzir algumas modificações no sentido de proceder a alguns ajustamentos, clarificar e agilizar procedimentos no programa de Fomento da Integração Laboral e Social – FILS;
+
+Assim, no uso das competências que lhe são conferidas nos termos das alíneas a) e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, das alíneas a) do artigo 2.º, b), c) e h) do artigo 3.º e do artigo 16.º do Decreto Legislativo Regional n.º 24/2010/A, de 22 de julho, o Conselho do Governo resolve:
+
+
+
+1- Alterar os artigos 5.º, 7.º, 10.º e 11.º do regulamento do programa de Fomento da Integração Laboral e Social – FILS, aprovado pela Resolução do Conselho do Governo n.º 139/2017 de 6 de dezembro, os quais passam a ter a seguinte redação:
+
+
+
+
+Anexos
+Anexo 1
+Anexo 2
+
+[Aceder ao PDF]

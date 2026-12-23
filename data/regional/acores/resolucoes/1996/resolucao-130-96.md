@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '410'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/130-1996-30923302
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/130-1996-30923302
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c3defa820dc354b8be634af4cd5f378d3288c0648f5aa53352637b83b771bcb7
+  source_sha256: 61b3c91d0873c53372581e1abf0526fb11518eacd23211cadea9ec134daeede2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:29Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 130/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-025-S0.pdf)
+
+Considerando que a Junta de Freguesia de São Pedro, no concelho de Ponta Delgada, ilha de São Miguel, solicitou a cedência de uma parcela de terreno, destinada à implantação da sua sede;
+
+Considerando que a Região Autónoma dos Açores é titular, na urbanização das Laranjeiras, de um lote de terreno, com a área de 682,10 m2, que se adequam à implantação do mencionado edifício.
+
+Assim, ao abrigo da alinea h) do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Autorizar a cedência, a titulo definitivo e gratuito, à Junta de Freguesia de São Pedro, concelho de Ponta Delgada, ilha de São Miguel, de um lote de terreno, com o n.º 107, com a área de 682,10 m2, sito à urbanização das Laranjeiras, omisso na matriz predial da freguesia de São Pedro, por se destinar a construção urbana, mas participado, e descrito na Conservatória do Registo Predial de Ponta Delgada com o número 00863/São Pedro.
+
+2- Acedência, agora autorizada, fica sujeita às seguintes condições:
+
+a) Acessionária terá de iniciar e concluir a construção nos prazos máximos de, respectivamente, dois e quatro anos, sob pena do lote cedido reverter para a
+
+b) Areversão a que se refere a alinea anterior será efectuada por despacho conjunto dos Secretários Regionais das Finanças, Planeamento e Administração Pública, e da Habitação, Obras Públicas, Transportes e Comunicações.
+
+3- Delegar nos Directores Regionais do Orçamento e Tesouro e da Habitação, ou em quem eles designem, poderes para outorgarem no auto de cessão, em nome e representação da Região Autónoma dos Açores.
+
+Aprovada em Conselho, Vila do Porto, Santa Maria, 5 de Junho de 1996. - O Presidente do Governo, Alberto Romão Madruga da Costa.

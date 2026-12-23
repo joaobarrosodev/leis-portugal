@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '61'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-004-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9-2005-31223965
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9-2005-31223965
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d4ae12b84d33acf0af0695acf464f423402e27846c9579a4e0700d83a9f3db97
+  source_sha256: 93a4a1243eaa2590e7887ff9175272630136d18726fb579d8f0949b7eef18285
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,51 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:00Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 9/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-004-S0.pdf)
+
+A Portaria n.º 18/98, de 4 de Junho, estabeleceu o direito dos utentes do Serviço Regional de Saúde ao reembolso das despesas de saúde, nas situações em que, por sua iniciativa e sem contar com o encaminhamento a que os centros de saúde estão obrigados quando os serviços públicos de saúde não têm capacidade de resposta.
+
+Entretanto, a referência efectuada nesse diploma à regulamentação da deslocação de doentes encaminhados pelo Serviço Regional de Saúde e da comparticipação nas despesas com alojamento, alimentação e transporte, nomeadamente a Portaria n.º 68/94, de 2 de Dezembro, tem suscitado algumas dúvidas de interpretação, quanto ao objecto do reembolso.
+
+Importa, portanto, clarificar essa matéria, tendo em conta os princípios que presidem à existência e organização do Serviço Regional de Saúde, a liberdade de escolha dos utentes e a complementariedade dos serviços privados de saúde.
+
+Assim, ao abrigo do disposto no n.º 2 do artigo 30º do Decreto Legislativo Regional n.º 28/99/A, de 31 de Julho, manda o Governo Regional, pelo seu Vice-Presidente e pelo Secretário Regional dos Assuntos Sociais, o seguinte:
+
+###### Artigo 1.º
+
+Os utentes do Serviço Regional de Saúde que, por sua iniciativa e sem a intervenção dos serviços públicos de saúde, recorram aos serviços privados de saúde, para consultas, exames complementares de diagnóstico e tratamentos, podem ser reembolsados das correspondentes despesas, nos montantes previstos nas tabelas de comparticipação em vigor na Região.
+
+###### Artigo 2.º
+
+Para efeitos do disposto no artigo anterior, os utentes devem apresentar os originais dos documentos comprovativos das despesas no Centro de Saúde da sua área de residência, no prazo máximo de 90 dias, contados consecutivamente.
+
+###### Artigo 3.º
+
+É revogada a Portaria n.º 18/98, de 4 de Junho.
+
+###### Artigo 4.º
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+O Vice-Presidente do Governo Regional e Secretaria Regional dos Assuntos Sociais.
+
+Assinada em 17 de Dezembro de 2004.
+
+O Vice-Presidente do Governo Regional dos Açores, Sérgio Humberto Rocha de Ávila. - O Secretário Regional dos Assuntos Sociais, Domingos Manuel Cristiano Oliveira da Cunha.

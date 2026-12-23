@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '820'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/75-2003-31148303
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/75-2003-31148303
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f3dbfc78b9ebb7a81198f0f802adb2cce34ecdb3f4e94e4e0a0a9ec45050a2ac
+  source_sha256: eece06353be5a77910102af1b72694e9f56d946590eaf4efcbac1c1a782735ff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:40Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 75/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um prédio urbano, constituído por casa de habitação, sito na Avenida D. Paulo José Tavares, 114, freguesia de Rabo de Peixe, concelho de Ribeira Grande, o qual se encontra abandonado e em estado de degradação avançado;
+
+Considerando que a Junta de Freguesia de Rabo de Peixe requereu a cedência do referido prédio, sem o qual não poderá concluir o processo de aquisição de uma parcela de terreno adjacente ao cemitério da freguesia, necessária à sua ampliação;
+
+Considerando, por último, que o prédio em causa não se encontra afecto a fins de utilidade pública, sendo, por isso, dispensável.
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Autorizar a cedência, a título definitivo e gratuito, à Freguesia de Rabo de Peixe, o prédio urbano, constituído por casa de habitação, sito à Avenida D. Paulo José Tavares, 114, concelho da Ribeira Grande, propriedade da Região Autónoma dos Açores, com a superfície coberta de 60 m2 e quintal de 50 m2, inscrito na respectiva matriz predial no artigo 36, e descrito na Conservatória do Registo Predial da Ribeira Grande com o número 688/Rabo de Peixe.
+
+2. A presente cedência destina-se a assegurar a concretização, por parte da Junta de Freguesia de Rabo de Peixe, do processo de aquisição de uma parcela de terreno adjacente ao cemitério da freguesia, necessária à sua ampliação.
+
+3. O não cumprimento do disposto no número anterior, determina a reversão do referido prédio para a Região Autónoma dos Açores, livre de quaisquer ónus e encargos.
+
+4. Delegar no Director Regional da Habitação, os poderes necessários para, em nome e representação da Região Autónoma dos Açores, outorgar o auto de cessão.
+
+5. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Velas -
+
+- São Jorge, 20 de Maio de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: 2622-2623
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-113-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-113-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/108-2018-116273681
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/108-2018-116273681
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-113-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:45:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ec693689a2988a0f8fcd1d7573586c44eec238d1fe7894198b3af7de1a56253c
+  source_sha256: dcb7fc5ce9bbbd93f8e7a21f50be871db3d7634f7b8529cb14b098e3bc59206f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,20 +73,59 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:45:07Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 108/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-113-S0.pdf)
+
+Considerando que a Portaria n.º 96/2018, de 3 de agosto, regulamenta a atribuição de um apoio extraordinário destinado a compensar as perdas na produção e/ou colheita das culturas do milho, hortícolas e tabaco das explorações afetadas pela acentuada e persistente diminuição de precipitação que se tem verificado na Região Autónoma dos Açores desde o início de março de 2018;
+
+Considerando que, nos termos do n.º 2 do artigo 5.º da Portaria n.º 96/2018, de 3 de agosto, a apresentação das candidaturas decorre durante 30 dias a contar da data da sua entrada em vigor;
+
+Considerando que o período de candidaturas abriu apenas a 6 de agosto de 2018, data em que se encontrava em funcionamento a aplicação informática para o efeito;
+
+Considerando a necessidade de ajustar o prazo para apresentação das candidaturas, de modo a não comprometer as expetativas e o interesse dos agricultores, torna-se necessário alterar a Portaria n.º 96 /2018, de 3 de agosto;
+
+Assim, manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Florestas nos termos da alínea ) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma d
+
+dos Açores, o seguinte:
+
+###### Artigo 1.º — Objeto
+
+A presente portaria procede à alteração da Portaria n.º 96/2018, de 3 de agosto, que regulamenta a atribuição de um apoio extraordinário destinado a compensar as perdas na produção e/ou colheita das culturas do milho, hortícolas e tabaco das explorações afetadas pela acentuada e persistente diminuição de precipitação que se tem verificado na Região Autónoma dos Açores desde o início de março de 2018.
+
+###### Artigo 2.º — Alteração à Portaria n.º 96/2018, de 3 de agosto
+
+É alterado o artigo 5.º da Portaria n.º 96/2018, de 3 de agosto, que passa a ter a seguinte redação:
+
+“Artigo 5.º
+
+[…]
+
+2 - O período para a apresentação das candidaturas decorre até ao dia 6 de setembro de 2018.
+
+###### Artigo 3.º — Entrada em vigor
+
+A presente portaria entra em vigor no dia da sua publicação.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 29 de agosto de 2018.
+
+O Secretário Regional da Agricultura e Florestas, .
+
+João António Ferreira Ponte

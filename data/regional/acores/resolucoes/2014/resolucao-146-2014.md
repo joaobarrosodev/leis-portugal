@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 1946-1947
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-111-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-111-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/146-2014-58973798
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/146-2014-58973798
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-111-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 17bb45a750ecd3a7250a6e9c142f9351126f4505e9bb1b7e668d3864bccaefd6
+  source_sha256: 07c3cfaef04536844ee9237e69d1c34cbd41820612c189437eb7da6b17d8849e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:23Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 146/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-111-S0.pdf)
+
+Considerando que a Aurora Social – Associação de Promoção de Emprego Apoiado tem desenvolvido atividades de grande relevância social, merecendo o reconhecimento do Governo Regional e a disponibilidade deste para manter e reforçar o apoio técnico e financeiro que lhe tem vindo a ser prestado;
+
+Considerando que, de acordo com os instrumentos de planeamento disponíveis, se revela necessário continuar a apoiar o desenvolvimento de atividades de apoio social, através da criação e requalificação de equipamentos que se constituam como respostas sociais de qualidade para apoio às pessoas com deficiência na freguesia São Sebastião, concelho Ponta Delgada, ilha de São Miguel, nomeadamente através da aquisição e reabilitação de imóvel para a instalação de um Centro de Apoio à Deficiência;
+
+Tendo presente que a referida empreitada de reabilitação do imóvel se encontra devidamente prevista na Carta Regional das Obras Públicas;
+
+Nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugadas com a alínea e) do n.º 1 do artigo 21.º do Decreto Legislativo Regional n.º 2/2014/A, de 29 de janeiro e com a alínea b) do artigo 46.º do Código de Ação Social dos Açores, aprovado pelo Decreto Legislativo Regional n.º 16/2012/A, de 4 de abril e alterado pelo Decreto Legislativo Regional n.º 21/2013/A, de 21 de novembro, o Conselho do Governo resolve:
+
+1- Autorizar a celebração de dois contratos de cooperação-valor investimento entre o Governo Regional e a Aurora Social – Associação de Promoção de Emprego Apoiado, prevendo uma comparticipação até ao valor de quatro milhões, trezentos e cinquenta mil euros, o primeiro com o objetivo de assegurar o financiamento necessário à aquisição de imóvel para a instalação de um Centro de Apoio à Deficiência, na freguesia de São Sebastião, concelho de Ponta Delgada, ilha de São Miguel que servirá a Aurora Social e a Associação Portuguesa para as Perturbações do Desenvolvimento e Autismo, e o segundo com vista a assegurar o financiamento necessário à reabilitação do citado imóvel, incluindo todas as despesas inerentes à preparação e execução daquela empreitada, bem como as despesas relativas à aquisição do equipamento necessário ao funcionamento da resposta social em causa.
+
+2- Delegar na Secretária Regional da Solidariedade Social os poderes necessários para, em nome e representação da Região Autónoma dos Açores, outorgar os contratos de cooperação valor – investimento anteriormente referidos e autorizar a correspondente despesa.
+
+3- A presente Resolução produz efeitos à data da sua aprovação.
+
+Aprovada em Conselho do Governo Regional, na Vila do Corvo, em 18 de setembro de 2014.
+
+- O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

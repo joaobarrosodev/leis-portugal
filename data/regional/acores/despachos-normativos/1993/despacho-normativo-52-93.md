@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '193'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-010-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/52-1993-30920866
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/52-1993-30920866
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 13e78d36fb600f474ba52954624d3161e96168cf0c63bc10154e45b1f2ba648e
+  source_sha256: db6e299f42a5db9ae2f8657b653187756d6d9edb3c02c9ae5024dd9ddd326776
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:50Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 52/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-010-S0.pdf)
+
+Considerando não estar contemplada nos Despachos Normativos n.ºs 118-€, 79/90 e 222/92, respectivamente de 17 de Outubro, 17 de Abril e 29 de Outubro, a carreira de técnico auxiliar de conservação e restauro existente no Centro de Estudo, Conservação e Restauro dos Açores, serviço depedente da Secretaria Regional da Educação e Cultura.
+
+Assim, os Secretários Regionais das Finanças e Planeamento, no uso de competência delegada e da Educação e Cultura aprovam, ao abrigo do disposto no n.º 2 do artigo 4.º do Decreto Legislativo Regional n.º 18/87/A, de 18de Novembro, um aditamento ao regulamento dos concursos para lugares de ingresso e acesso dos quadros de pessoal da Secretaria Regional da Educação e Cultura e serviços dependentes, anexo ao presente despacho, do qual faz parte integrante.
+
+3 de Dezembro de 1992. - O Secretário Regional das Finanças e Planeamento, no uso de competência delegada, Gualter José Andrade Furtado. - O Secretário Regional da Educação Cultura, Aurélio Henrique Silva Franco da Fonseca.
+
+MAPAI
+
+Pessoal Técnico auxiliar
+
+técnico-profissional
+
+de conservação e restauro
+
+Descrição genérica da função
+
+Executar, sob orientação trabalhos e
+
+restauros necessários à conservação
+
+e beneficiação de bens culturais.
+
+MAPAII
+
+Técnico auxiliar de
+
+conservação e restauro
+
+b) Entrevista
+
+a) Avaliação curricular (Ponderando a classificação do respectivo curso de formação)
+
+Avaliação
+
+curricular

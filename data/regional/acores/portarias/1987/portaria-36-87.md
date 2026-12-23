@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '411'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/36-1987-30964881
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/36-1987-30964881
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 07c5b9e5a9f63b0cb8370eade5dc73cde208642261a854e94b9997501a2e2c45
+  source_sha256: aa2a6635051929b7195e8159c42d630a6b235e0f030ca560c6f4ef16b9ae4b12
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:51Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 36/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-028-S0.pdf)
+
+O Decreto Legislativo Regional nº. 26/84/A de 28 de Agosto, veio aplicar á Região o Estatuto das Instituições Particulares de Solidariedade Social, aprovado pelo Decreto-Lei nº. 119/83, de 25 de Fevereiro, o qual prevê, no seuartigo 72., a organização de um registo daquelas instituições, a assegurar pela Secretaria Regional dos Assuntos Sociais.
+
+Aprovado o regulamento de registo pela Portaria nº.
+
+71/84, publicada no Jornal Oficial, | Série, nº. 42, de 13 de Novembro de 1984, sente-se hoje a necessidade de suspender aaplicação de um dos seus coman— dos normativos que fixa o prazo de 30 dias para que as Instituições Particulares de Solidariedade Social venham requerer O registo de determinados actos a ele sujeitos.
+
+Atendendo a que o registo das I.P.S.S. foiconstituído "ex novo” e que na sua esmagadora maioria, não têm tais instituições capacidade administrativa para cumprirem aquele prazo:
+
+Manda o Governo Regional dos Açores pelo Secretário Regional dos Assuntos Sociais, O seguinte:
+
+Artigo único: 1 - Fica suspensa a aplicação do prazo de 30 dias previsto no nº. 3 doartigo 9º. do Regulamento aprovado pela Portaria nº. 71/84.
+
+2 - Ficam igualmente suspensos os efeitos Jurídicos do incumprimento do prazo previsto no nº. 3 do artigo 9º., nomeadamente do previsto na alínea b) do artigo 13º. do Regulamento aprovado pela portaria nº. 71/84.
+
+3 - O disposto nos números anteriores tem aplicação retroactiva.
+
+4 - O disposto na presente Portaria entraem vigor no dia da sua publicação e por um período de 180 dias.
+
+- 1 de Junho de 1987 - O Secretário Regional dos Assuntos Sociais - Carlos Henrique da Costa Neves.
+
+eee eee eme
+
+O
+
+eo eee em em

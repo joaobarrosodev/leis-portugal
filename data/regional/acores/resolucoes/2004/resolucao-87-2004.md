@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '991'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-028-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/87-2004-31200492
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/87-2004-31200492
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2624cba497a261a51c08c6d89d098b1c5be7690a0b3ed4a4d0b113e4799c052f
+  source_sha256: 7a0b46d33eeb43da381a85774e5680e02e00f3d12acffcae715aab1fb6518461
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:55Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 87/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-028-S0.pdf)
+
+Considerando que a Sociedade Açoreana de Armazenagem de Gás, SA pretende ver concessionada uma área terrestre de 1.125 m2, integrada no domínio público da Região afecto à Administração dos Portos do Triângulo e do Grupo Ocidental, S.A. (APTO), tendo por fim a instalação de um miniparque de enchimento de gás de petróleo liquefeito (GPL) na ilha das Flores;
+
+Considerando que o uso privativo daquela parcela de terreno se reveste de particular interesse para o regular abastecimento das populações açorianas, designadamente para as ilhas do Grupo Ocidental, e para a melhoria das condições e de segurança no transporte daquele produto;
+
+Considerando que, em conformidade com o artigo 18.º, n.º 2, do Decreto-Lei n.º 468/71, de 5 de Novembro, os usos privativos que exijam a realização de investimentos em instalações fixas indesmontáveis podem ser outorgados mediante contrato administrativo de concessão, desde que sejam considerados de utilidade pública;
+
+Considerando que, de acordo com o artigo 19.º do mesmo diploma, são de utilidade pública os usos privativos que como tal forem declarados pelo Conselho de Governo.
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e para efeitos do disposto nos artigos 18.º, n.º 2, e 19.º do Decreto-Lei n.º 468/71, de 5 de Novembro, e do Decreto-Lei n.º 145/80, de 22 de Maio, o Conselho do Governo resolve:
+
+1. Declarar a utilidade pública do uso privativo pela empresa Sociedade Açoreana de Armazenagem de Gás, S.A., de uma parcela de terreno com a área de cerca de 1.125 m2, integrada no domínio público da Região afecto à Administração dos Portos do Triângulo e do Grupo Ocidental, S.A. (APTO), a qual se situa em terreno contíguo ao actual parque de armazenagem de combustíveis líquidos das Lajes das Flores, limitado a Norte por Lotaçor, a Sul pela estrada de acesso ao porto comercial, a poente pela instalação existente da empresa Petrogal e a nascente pela área portuária, identificada na planta anexa à presente resolução, da qual faz parte integrante, e que tem por fim a instalação de um miniparque de enchimento de gás de petróleo liquefeito (GPL).
+
+2. Delegar no Secretário Regional da Economia a competência para aprovar a minuta do contrato de
+
+concessão do uso privativo a celebrar entre a Administração dos Portos do Triângulo e do Grupo Ocidental, S.A. (APTO), e a Sociedade Açoreana de Armazenagem de Gás, S.A..
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 21 de Junho de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César. buição e venda de energia eléctrica, no âmbito do serviço público que lhe está acometido, nos termos do disposto no Decreto-Lei n.º 79/97, de 8 de Abril, e no respectivo contrato de concessão;
+
+Considerando que, para a prossecução do citado serviço público, e para acudir às crescentes necessidades de satisfação do consumo, é fundamental a instalação da Subestação de 60/10 kV do Aeroporto, essencial ao abastecimento de toda a zona poente da cidade de Ponta Delgada e freguesias limítrofes;
+
+Considerando que o atraso da sua instalação poderá conduzir a interrupções de fornecimento à referida zona, sendo por isso urgente a sua instalação;
+
+Considerando ainda que a localização da presente infra--estrutura nas parcelas a expropriar é a económica e tecnicamente mais viável por, designadamente, ficar centrada relativamente à distribuição de cargas com a nova configuração da rede de média tensão, poder socorrer parte da rede da Subestação de Ponta Delgada em caso de indisponibilidade desta unidade, permitir acessos fáceis para o transporte e instalação dos transformadores de potência com cerca de 40 toneladas cada um e por possuir corredores livres para a chegada das linhas de transporte a 60 kV e para as saídas subterrâneas de distribuição a 10 kV;
+
+Considerando, por último, que a concessionária tentou, sem êxito, a aquisição das referidas parcelas por via do direito privado e que cumpriu as demais formalidades previstas no Código das Expropriações;
+
+Nos termos da alínea b) do artigo 60.º do Estatuto Político--Administrativo da Região Autónoma dos Açores, em conjugação com o disposto nos artigos 90.º, n.º 1, 14.º, n.º 1, e 15.º, n.º 1, do Código das Expropriações, aprovado pela Lei n.º 168/99, de 18 de Setembro, o Conselho do Governo resolve:
+
+1. - Declarar a utilidade pública da expropriação das parcelas de terreno constantes do mapa de
+
+expropriações e da planta parcelar, cuja publicação se promove em anexo, necessárias à implantação da Subestação 60/10 kV do Aeroporto, sita à Av.
+
+João Paulo II, freguesia de São José, concelho de Ponta Delgada na Ilha de São Miguel.
+
+2. - Atribuir carácter de urgência à mencionada expropriação, face à importância da obra para o abastecimento de energia eléctrica à zona poente da cidade de Ponta Delgada e às freguesias limítrofes, bem como à necessidade de a concluir rapidamente, sob pena de interrupções e de falhas de fornecimento de energia eléctrica naquela zona.
+
+3. - Que os encargos financeiros com a expropriação sejam da responsabilidade da concessionária, que já demonstrou que os mesmos estão caucionados.
+
+4. - Autorizar a concessionária a tomar posse administrativa dos referidos terrenos, ao abrigo do disposto no n.º 1 do artigo 19.º do Código das Expropriações, por ser imprescindível para o interesse público e desenvolvimento dos trabalhos.
+
+5. - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 21 de Junho de 2004. - O Presidente Do Governo Regional, Carlos Manuel Martins do Vale César

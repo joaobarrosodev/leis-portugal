@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '181'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/25-1982-30993050
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/25-1982-30993050
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4e4b010944a63106918a2f3446e01a73d2653151749dd56db38ab884d1652260
+  source_sha256: 35924f6f9c1957fbeb25f590bf62a60fec58047453c46ac653d1443d835b2c8f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:23Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 25/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-016-S0.pdf)
+
+Considerando que, sem uma investigação e formação profissional adequadas, voltadas para as necessidades do desenvolvimento, não -é possível construir a indispensável modernização da agricultura e pecuária da Região;
+
+Considerando que o Departamento de Ciências Agrárias da Universidade dos Açores deve inserir-se e implementar-se com actividades de Investigação e Desenvolvimento. prestando à Comunidade Serviços de apoio laboratortal em aspectos não cobertos por outros órgãos Regionais:
+
+Considerando que o Departamento de Ciências Agrárias deve procurar preparar futuros licenciados, cabendo-lhe assim a missão que determinou a sua criação:
+
+Considerando que a preparaçao desses licenciados deve
+
+3bedecer às necessidades regionais, procurando adequar a estrutura do curriculum a este objectivo;
+
+Considerando que a acção do Departamento de Ciências Agrárias deverá ser complementar das acções dos Serviços das Secretarias Regionais no respeitante à Investigação e apoio à comunidade, procurando-se dar uma utilizaçao racional aos recursos humanas e materiáis disponíveis;
+
+Considerando que o Departamento de Ciências Agrárias dificilmente poderá tevar a efeito os objectivos propostos sem um adequado apoio exterior;
+
+Considerando ainda os documentos resultantes da visita do Prof. Doutor Vaz Portugal ao Departamento, a pedido. dos Secretários Regionais da Educacão e Cultura e da Agricultura e Pescas, e postenormente aprovados;
+
+Determina-se:
+
+1. Que o Departamento de Ciências Agrárias da Universidade dos Açores estabeleça um protocolo de cooperação com a Estação Zootécnica Nacional, em que devem ser zontemplados os aspectos referidos nas documentos acima ndicados.
+
+2. O referido protocolo deverá ter posteriormente submetido à aprovação dos Secretários Regionais da Educação e Cultyra e da Agricultura e Pescas.
+
+3. O Departamento de Ciências Agrárias obriga-se a cumprir com as orientações de âmbito científico e de ensino consignadas no protocolo.
+
+4. Os encargos financeiros decorrentes da celebração do protocolo serão suportados pelos orçamentos da Secretaria Regional da Agricultura e Pescas e da Universidade dos Açores.
+
+Secretarias Regionais da Educação e Cultura e da Agricultura e Pescas, 12 de Abril de 1982. — O Secretário Regional da Educação e Cultura, José Guilherme Reis Leite. -- O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

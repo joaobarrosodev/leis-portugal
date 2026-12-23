@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '470'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-034-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-034-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2010-31713833
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/16-2010-31713833
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-034-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ed8be13003b1405d8c9ef07253382abf915dbc0d27a0297fa1b0cdffc0a35e2c
+  source_sha256: 06b2d019400b676b16481907ccf84f50f6484ee9d90ce7f2b0e15e8cdfc963ce
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:40Z'
+  checked_at: '2026-12-23T01:23:29Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 16/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-034-S0.pdf)
+
+Os preços dos combustíveis têm incidência no custo de vida das populações, razão pela qual o Governo Regional procura que sejam os mais baixos possíveis.
+
+Considerando as variações do preço do petróleo no mercado internacional bem como a cotação do euro face ao dólar, justifica-se proceder a uma correcção no preço máximo de venda ao público do fuelóleo para a produção de electricidade.
+
+Assim, nos termos conjugados do artigo 3.º do Decreto Legislativo Regional n.º 6/91/A, de 8 de Março, n.º 1.º da Portaria n.º 73/2007, de 7 de Novembro, e n.º 3 do artigo 2.º do anexo à Resolução n.º 15/2010, de 27 de Janeiro, manda o Governo Regional pelo Secretário Regional da Economia e pelo Secretário Regional do Ambiente e do Mar, o seguinte:
+
+1-Fixar os seguintes preços máximos de venda ao público do fuelóleo para a produção de electricidade, fornecido a granel nas instalações das companhias distribuidoras em cada ilha:
+
+a)São Miguel – 437,11€/TM
+
+b)Terceira – 465,78€/TM
+
+c)Pico – 528,11€/TM
+
+d)Faial – 514,14€/TM
+
+2-Os preços agora fixados incluem Imposto sobre o Valor Acrescentado (IVA).
+
+3-É revogado o Despacho Normativo n.º 6/2010, de 29 de Janeiro.
+
+4-O presente despacho normativo produz efeitos a partir do dia 1 de Março de 2010.
+
+24 de Fevereiro de 2010. - O Secretário Regional da Economia, Vasco Ilídio Alves Cordeiro. - O Secretário Regional do Ambiente e do Mar, José Gabriel do Álamo Meneses.

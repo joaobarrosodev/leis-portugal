@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '740'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/226-1997-30910931
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/226-1997-30910931
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 860bd6bcf23815efd7a38e3e63dd5036ba73be06414044f0f828d7c55ea03716
+  source_sha256: 911bf38b86a67b1bd5a4e307b0b02c8199e343350bdf282b29ad7c0cf81d06dc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:13Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 226/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um prédio urbano sito ao Areeiro, freguesia de Capelo, na ilha do Faial, descrito na Conservatória do Registo Predial da Horta com o número 01866/Capelo e inscrito na respectiva matriz predial urbana com o artigo 68;
+
+Considerando que, o prédio “supra"identificado se encontra devoluto;
+
+Considerando, ainda, a solicitação pelo Clube Desportivo de Caça e Golfe do Faial, no sentido de lhes ser feita a cedência do imóvel em questão, para sede social;
+
+Assim, nos termos da alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve:
+
+1- Autorizar a cedência, a título definitivo e gratuito, ao Clube Desportivo de Caça e Golfe do Faial, do prédio urbano sito ao Areeiro, freguesia de Capelo, com a superfície coberta de 67 m2, descrito na Conservatória do Registo Predial da Horta com o número mil oitocentos e sessenta e seis e inscrito na respectiva matriz predial urbana com o artigo 68, nas seguintes condições:
+
+a) O prédio cedido destina-se exclusivamente à instalação da sede social do Clube Desportivo de Caça e Golfe do Faial, não podendo ser dado outro fim que o referido;
+
+b) A cessionária terá de iniciar e concluir as obras de recuperação nos prazos máximos de um e
+
+dois anos, sob pena do prédio ora cedido
+
+reverter para a Região Autónoma dos Açores;
+
+c) A reversão a que se refere a alinea anterior será efectuada por despacho conjunto dos
+
+Secretários Regionais da Presidência para as Finanças e Planeamento e da Habitação e
+
+Equipamentos.
+
+2- Delegar nos Directores Regionais do Orçamento e Tesouro e das Obras Públicas, ou em quem eles designem, poderes para outorgar no auto de cessão, em nome e representação da Região Autónoma dos Açores.
+
+Aprovada em Conselho do Governo Regional, Angra do Heroísmo, 24 de Outubro de 1997.- O Presidente do Governo, Carlos Manuel Martins do Vale César.
+
+ISERE-N 40-Ilhidol mM mm A

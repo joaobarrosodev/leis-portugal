@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1431'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-047-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/12-2004-31223916
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/12-2004-31223916
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7bb5dd912a4f8cb5ea5c90850c27c9cd78063d9516dd15e3603432df9b73df50
+  source_sha256: 38a78efcc85e66867afe1092f41a893adb7fcfda5cf0335c36a617e2558c4f9e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:31Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 12/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-047-S0.pdf)
+
+A Portaria n.º 33/2003, de 15 de Maio, que adopta medidas de aplicação para o disposto no artigo 23.º do Regulamento (CE) 1453/2001, do Conselho de 28 de Junho, publicada no Jornal Oficial, I série, n.º 20, de 15 de Maio de 2003, e rectificada pela Declaração n.º 2/2004, de 27 de Maio, no n.º 2 do seu artigo 3.º contém uma incorrecção de escrita que se rectifica:
+
+Assim, se lê:
+
+“Artigo 3.º
+
+2.Não haverá transferência de direitos de produções entre produtores.
+
+5.(…)”, deverá ler-se:
+
+“Artigo 3.º
+
+2.Não haverá transferência de direitos de produções entre produtores, excepto nos casos de transmissão de quota para o cônjuge sobrevivo, por morte do produtor.
+
+13 de Outubro de 2004. - O Secretário Regional da Agricultura e Pescas, Vasco Ilídio Alves Cordeiro.

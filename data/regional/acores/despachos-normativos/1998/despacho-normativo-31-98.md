@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '118'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/31-1998-31010344
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/31-1998-31010344
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9cd9d46a34bc4ca25a4452c10cd96bcfe51c2cee4646f0eca8d2f5656fd29771
+  source_sha256: 9b51f91c2a288a89719fcfdb64b64068a0671b6d5ff43fc5db030aa78bcea4b6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:34Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 31/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-005-S0.pdf)
+
+Tendo em consideração a nota técnica orientadora da Comissão Europeia sobre medicamentos derivados do plasma humano (Note for Guidance on Plasma-derived Medicinal Products - CPMP/BWP/269/95) e verificando-se a necessidade de organizar ficheiros hospitalares que registem, com rigor, a identificação dos lotes/fabricantes/distribuidores dos medicamentos hemoderivados e dos doentes aos quais são administradas unidades dos mesmos, a fim de que se possa, credivelmente, investigar a eventual relação de causalidade entre a administração terapêutica destes medicamentos e a detecção de doença infecciosa transmissível pelo sangue, determino:
+
+t- Devem ser registados todos os actos de requisição clínica, distribuição aos serviços e administração aos doentes de todos os medicamentos derivados do plasma humano.
+
+2- Os actos de requisição, distribuição e administração são registados em ficha cujo modelo consta do anexo ao despacho n.º 11 291/97 (2.º série), publicado no Diário da República, n.º 267, de 18 de Novembro de
+
+2.1 - Aficha referida no n.º 2 é de formato A4, constituída por três vias e impressão no rosto, sendo as duas primeiras vias autocopiativas e contendo a 3.º via instruções relativas ao preenchimento e utilização.
+
+Os conjuntos em triplicado das fichas referidas serão produzidos e agrupados em livro de
+
+exclusivo da Imprensa Nacionai-Casa da Moeda, EP. que o fornece mediante requisição aos Hospitais Regionais e ao Conselho da RAA da Ordem dos Médicos, conforme as suas áreas de intervenção e competência.
+
+As entidades referidas no n.º 2.2 procedem à distribuição dos livros de registo de distribuição/fadministração de acordo com as necessidades.
+
+2.4 - As unidades privadas de saúde que manuseiem este tipo de medicamentos requisitarão ao hospital da sua área de influência o livro de registo, cobrando o hospital dos utilizadores o respectivo custo.
+
+2.2
+
+9 de Janeiro de 1998. - O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo Meneses.

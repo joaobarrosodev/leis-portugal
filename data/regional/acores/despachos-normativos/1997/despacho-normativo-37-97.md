@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '64'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/37-1997-30907517
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/37-1997-30907517
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 72023f3e2136f60b78b2b3dcf285dbcb267eba3ae51198b4b69dd0e2864448f8
+  source_sha256: 26aeb58eb610ec1f0a6f7171034ae0300522f2bc321d60b25983984d81f2d19b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:28Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 37/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf)
+
+Incumbe ao Estado, às Regiões Autónomas e Autarquias proteger o utente os respectivos serviços, tanto mais que a retação estabelecida se conforma com uma relação de consumidor.
+
+Os bens, serviços e direitos fornecidos, prestados e transmitidos, pelos Organismos de Administração Pública estão sujeitos às mesmas regras que disciplinam as relações de consumo entre privados.
+
+De entre as medidas de carácter geral de relacionamento entre a Administração e o utente, neste caso encarado como consumidor, encontra-se o livro de reclamações, que passa, doravante, a ser obrigatório em todos os locais de atendimento de utentes do Serviço Regional de Saúde.
+
+Assim, ao abrigo da alínea 9), n.º 1, do artigo 229º da Constituição, determino o seguinte:
+
+1. Sem prejuízo do Despacho Normativo n.º 53/91, de 19 de Março, todos os serviços dependentes da Direcção Regional de Saúde ficam obrigados, a partir de 1 de Fevereiro de 1997, a possuir fivro de reclamações nos locais onde seja efectuado atendimento ao público, devendo a sua existência ser divulgada aos utentes de forma visível.
+
+2. Olivro de reclamações referido só pode ser utilizado depois de autenticado mediante o preenchimento dos termos de abertura e encerramento, a rubrica das folhas e a sua numeração.
+
+3. Notermo abertura deve fazer-se menção do número de ordem e do destino do livro, bem como do serviço a que pertence.
+
+4. No termo de encerramento deve mencionar-se O número de folhas do livro e a rubrica usada.
+
+5. A autenticação do livro de reclamações compete ao dirigente máximo do serviço.
+
+6. Das reclamações exaradas no livro, bem como quaisquer outras que incidam sobre o funcionamento do serviço, devem de imediato ser dado conhecimento aos respectivos órgãos de gestão e ser remetida cópia à Direcção Regional de Saúde, no prazo de cinco dias úteis após terem ido lavradas.
+
+No prazo acima referido, os serviços podem adoptar medidas rectificativas das situações objecto de reclamação, devendo, neste caso, comunicá-las conjuntamente com a respectiva reclamação.
+
+Serão realizadas auditorias nos termos da lei, se for caso disso.
+
+O reclamante deverá ser sempre informado da decisão que recaiu sobre a reclamação apresentada, dentro dos prazos previstos no Código de Procedimento Administrativo.
+
+O modelo de livro de reclamações é o adoptado a nível nacional.
+
+2 de Janeiro de 1997. - O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo Meneses.

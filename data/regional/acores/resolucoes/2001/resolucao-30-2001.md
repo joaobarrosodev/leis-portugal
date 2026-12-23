@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '258'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/30-2001-31057328
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/30-2001-31057328
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 720227288853696a3df0d3280ea58cf95e97cb6c8f01417dd2975a6c290672fb
+  source_sha256: 6dc7d92315d2360d75cf526617cc43a978fce2f786d3b82d7bf57aa37fd598b3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:47Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 30/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-015-S0.pdf)
+
+Considerando a importância da Marina de Angra do Heroismo para o desenvolvimento do sector turístico e da náutica de recreio;
+
+Considerando que a 1.º fase do empreendimento, correspondente à obra maritima e à instalação das infraestruturas no mar, está em vias de conclusão, tornando-se urgente proceder à construção dos edifícios de apoio e dos arranjos exteriores;
+
+Considerando que o projecto destes edifícios e dos arranjos exteriores foi objecto de apreciação por todas as entidades a que a lei obriga, tendo recebido pareceres favoráveis,
+
+Considerando que a UNESCO acompanhou todas as fases de elaboração do projecto;
+
+Considerando que o Porto de Recreio de Angra do Heroismo se encontra sob jurisdição da Junta Autónoma do Porto de Angra do Heroísmo;
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo do disposto na alínea e) do n.º 1 do artigo 10.º e no artigo 11.º
+
+do Decreto Legisiativo Regional n. 4/2000/A, de 18 de Janeiro, em conjugação com o disposto nos artigos 4.º, 27. e 79º nº 1 do Decreto-Lei n.º 197/99, de 8 de Junho, bem como com os artigos 48.º n.º 2 alinea a), 52.º, 59º, 60.º e
+
+62. do Decreto-Lei n.º 59/99. de 2 de Março, alterado pela Lei n.º 163/99, de 14 de Setembro, o Governo Regional resolve 6 seguinte:
+
+1. Autorizar a Junta Autónoma do Porto de Angra do Heroismo a proceder à abertura de um concurso público para adjudicação da empreitada de construção dos edifícios de apoio e arranjos exteriores do Porto de Recreio de Angra do Heroismo.
+
+2. Aprovar o projecto técnico, programa de concurso e caderno de encargos.
+
+3. Delegar na Comissão Administrativa da Junta Autónoma do Porto de Angra do Heroismo, com excepção dos poderes de adjudicação, as competências para, no âmbito do concurso referido no n.º 1, praticar todos os actos que, nos termos da lei, sejam cometidos à entidade adjudicante
+
+4. Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 29 de Março de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

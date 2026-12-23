@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '2743'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-145-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-145-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/116-2008-31544823
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/116-2008-31544823
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-145-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fd28f10184dcf5bf4c30d366bf32876b0657c9e9f8b7efe6896741e470b612ff
+  source_sha256: 479b633c3759edd7bb67600e4b9109445fe8acbcce9ff0c60c3e60b32cb05551
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:58Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 116/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-145-S0.pdf)
+
+O Governo Regional promoveu um conjunto de políticas orientadas para a redução efectiva das desvantagens estruturais das ilhas onde o investimento privado enfrenta maiores debilidades, como forma de atenuar tais condicionalismos e promover uma maior coesão económica, social e territorial;
+
+Considerando que a sociedade “Ilhas de Valor, S.A.”, cuja participação no capital social pela Região Autónoma dos Açores foi autorizada pela Resolução n.º 177/2005, de 24 de Novembro, tem também como missão a promoção do desenvolvimento económico, criando pólos de atracção ao investimento privado nas denominadas “ilhas da coesão”;
+
+Considerando que a “Ilhas de Valor, S.A.” foi incumbida de desenvolver os projectos de construção de dois hotéis, um na Ilha Graciosa e outro na Ilha das Flores e um campo de golfe em Santa Maria;
+
+Considerando que para a prossecução de tais objectivos se torna indispensável reforçar o capital social da referida sociedade;
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do disposto no artigo 5.º do Decreto Legislativo Regional n.º 17/2005/A, de 20 Julho, o Conselho do Governo resolve:
+
+1. Autorizar o aumento do capital social da sociedade “Ilhas de Valor, S.A.”, no montante de €
+
+2.500.000,00 (dois milhões e quinhentos mil euros) a subscrever pela Região Autónoma dos Açores, mandatando o representante da Região na assembleia-geral no sentido de aprovar este aumento de capital.
+
+2. O encargo referido no ponto anterior será suportado pelo capítulo 40, divisão 15: Promoção do Investimento e Coesão, subdivisão 01, acção C, Código 09.07.02 - Apoio à Coesão e Parcerias Público-Privadas, do Plano da Região.
+
+3. A presente resolução produz efeitos no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 21 de Julho de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

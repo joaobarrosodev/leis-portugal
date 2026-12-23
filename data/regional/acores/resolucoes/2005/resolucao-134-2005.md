@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '826'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-034-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-034-S1.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/134-2005-31282396
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/134-2005-31282396
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-034-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6f1c5c0f64763947b269527c2e175fbf3f1b54b49d3e0bbc914cfec917537910
+  source_sha256: 3135a177f69bbe227cefbf9c00aa2505f5aa75519900e310226811fd08e14678
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:12Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 134/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-034-S1.pdf)
+
+Pela Resolução n.º 102/2005, de 16 de Junho, o Governo Regional adjudicou à SATA – Gestão de Aeródromos, SA, a concessão de serviço público aeroportuário de apoio à aviação civil, nos aeródromos do Corvo, Graciosa, Pico, São Jorge e na Aerogare das Flores, pelo montante de 23.217.885,00 (vinte e três milhões, duzentos e dezassete mil, oitocentos e oitenta e cinco euros) e autorizou a realização da correspondente despesa.
+
+Considerando que no n.º 1 da referida Resolução n.º 102//2005, de 16 de Junho a repartição por anos económicos, por lapso, não corresponde ao total do encargo assumido;
+
+Considerando que deverão ser rectificados os montantes relativos à repartição daqueles encargos nos anos 2010, 2011 e 2012;
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Alterar o n.º 1 da Resolução n.º 102/2005, de 16 de Junho, nos seguintes termos:
+
+Ano 2005 – 1.062.193,50
+
+Ano 2006 – 2.167.594,00
+
+Ano 2007 – 2.231.719,00
+
+Ano 2008 – 2.246.670,50
+
+Ano 2009 – 2.262.467,00
+
+Ano 2010 – 2.306.428,50
+
+Ano 2011 – 2.351.269,00
+
+Ano 2012 – 2.397,006,00
+
+Ano 2013 – 2.443.658,00
+
+Ano 2014 – 2.491.243,50
+
+Ano 2015 – 1.257.636,00”.
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 23 de Agosto de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

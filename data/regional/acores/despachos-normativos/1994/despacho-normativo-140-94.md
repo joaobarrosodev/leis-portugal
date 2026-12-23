@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '433'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/140-1994-30915996
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/140-1994-30915996
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 39b7f54c9d0c0c95410062a8a54791859de4943744b109d5e24e2a55198ce98c
+  source_sha256: aa6c046ef44a50c8ed0ed4809942bada09e194bf401ce0241c1daeca349a46a2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:46Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 140/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-026-S0.pdf)
+
+Considerando a necessidade de manter um subsídio ao consumo do leite pasteurizado corrente, de modo a não agravar o custo de vida dos consumidores de fracos rendimentos, pelo Despacho Normativo nº 255/93, de 23 de Dezembro, foram concedidos subsídios por cada litro de leite pasteurizado corrente vendido nas ilhas de São Miguel,
+
+Terceira, São Jorge e Faial, tendo em conta o estabelecido no Regulamento (CEE) nº 3658/90, do Conselho, de 11 de Dezembro de 1990;
+
+Porém, o Regulamento (CEE) n.º 1260/94, da Comissão, de 31 de Maio de 1994, veio fixar novas taxas de conversão agricota do ECU, pelo que se torna necessário alterar os montantes anteriormente estabelecidos para aqueles subsídios;
+
+Tendo em conta o disposto no supracitado Regulamento (CEE) n.º 3658/90, do Conselho, de 11 de Dezembro de 1990, e ao abrigo do artigo 7.º da Portaria n.º 55/87, de 20 de Outubro, com a redacção dada pelo artigo 22 da Portaria nº 25/90, de 8 de Maio, determino:
+
+1- Conceder por cada litro de leite pasteurizado corrente vendido na Região Autónoma dos Açores um subsídio de:
+
+a) 9$94, na ilha de São Miguel;
+
+b) 12801, nas ilhas Terceira e São Jorge;
+
+c) 8888, na ilha do Faial.
+
+2- Os encargos emergentes do pagamento do referido subsídio serão suportados pelo orçamento privativo do Fundo Regional de Abastecimento.
+
+3- É revogado o Despacho Normativo nº 255/93, de 23 de Dezembro.
+
+4- O presente diploma produz efeitos a partir de 1 de Junho de 1994.
+
+14 de Junho de 1994. - O Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia, António José Gaspar da Silva.

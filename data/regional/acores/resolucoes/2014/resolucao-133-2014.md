@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: 1592-1593
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-091-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-091-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/133-2014-59191078
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/133-2014-59191078
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-091-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b81a48e163dcfedc13cdafdc90588fe6db4ff6c09bf84f9ad288f017dfb4b4ec
+  source_sha256: b495a80ec6a66463322cb6e1ddbbc4e7c614e1968ec2cc21c47f134973588a33
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:25Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 133/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-091-S0.pdf)
+
+O Plano Regional de Saúde é um documento estratégico que orienta e agrega as atividades essenciais à promoção da saúde.
+
+Da análise da vigência do Plano Regional da Saúde, nos últimos anos, obtêm-se resultados que evidenciam a melhoria dos níveis de saúde da população açoriana bem como, a sensibilização das unidades de saúde do Serviço Regional de Saúde e dos seus profissionais para a importância do planeamento em saúde.
+
+O Plano Regional da Saúde 2014-2016 integra e pretende dar continuidade às orientações estratégicas que constaram dos planos anteriores, assumindo como linhas orientadoras o Plano Nacional de Saúde 2012-2016, os programas de saúde prioritários a desenvolver a nível nacional, e a melhor evidência científica nacional e internacional, incorporando-se fatores de atualização e inovação, recomendações e ações visando promover o potencial de saúde dos cidadãos da Região Autónoma dos Açores.
+
+Este documento é estrategicamente orientador, visando o desenvolvimento de políticas intersectoriais concertadas, com a inerente cooperação interdepartamental, potenciando as sinergias existentes e promovendo a melhoria da saúde dos açorianos.
+
+O Plano Regional de Saúde 2014-2016 traça o perfil de saúde da população da Região Autónoma dos Açores, carateriza o seu estado de saúde e define estratégias regionais de saúde prioritárias, transversais e convergentes, no intuito de garantir cuidados integrados e globais, racionalizando recursos humanos e técnicos, designadamente a Estratégia Regional de Combate às Doenças Crónicas, a Estratégia Regional de Combate às Doenças Oncológicas, a Estratégia Regional de Combate às Doenças Cérebro cardiovasculares e a Estratégia Regional para a Promoção de Estilos de Vida Saudável e Prevenção de Comportamentos de Risco, que se encontram subdivididas em 18 Áreas de Intervenção, com ações formalmente enquadradas e respetivos indicadores.
+
+O Plano Regional de Saúde estabelece uma lógica para a identificação de ganhos em saúde, definindo indicadores e metas, com a finalidade de determinar a adequação entre as necessidades de saúde e a resposta do Serviço Regional de Saúde.
+
+Durante o período de consulta pública recebeu o contributo de diversas entidades e cidadãos.
+
+Assim, nos termos das alíneas a) e l) do n.º 1 do artigo 90.º e do n.º 4 do artigo 91.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e de acordo com o disposto no n.º 1 do artigo 50.º do Decreto Legislativo Regional n.º 28/99/A, de 31 de julho, com a
+
+redação que lhe foi dada pelo Decreto Legislativo Regional n.º 1/2010/A de 4 de janeiro, o Conselho do Governo resolve:
+
+1- Aprovar o Plano Regional de Saúde 2014 – 2016, que consta do Anexo I à presente Resolução, que dela faz parte integrante.
+
+2- Encarregar a Secretaria Regional da Saúde, através da Direção Regional da Saúde, de proceder à mais ampla publicitação do Plano Regional de Saúde, nomeadamente por todas as entidades, públicas e privadas, com intervenção e/ou responsabilidade na área da saúde.
+
+3- A operacionalização e a execução do Plano Regional de Saúde 2014 – 2016 obedece ao disposto no artigo 50.º do Decreto Legislativo Regional n.º 28/99/A, de 31 de julho, com a redação que lhe foi dada pelo Decreto Legislativo Regional n.º 1/2010/A, de 4 de janeiro.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 22 de julho 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+Plano Regional de Saúde 2014-2016
+
+está disponível através deste link:
+
+http://www.azores.gov.pt/JO/References/2014/14\_PlanoRegional%20de%20Saude%202014-2 016\_Redação%20Final.pdf

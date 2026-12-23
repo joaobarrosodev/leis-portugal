@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 1251-1251
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-053-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-053-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/44-2018-115187276
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/44-2018-115187276
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-053-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:45:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bcdfaa89700e0eacff5b4c4b3d703a68c46a0f95acc62f96525b3d8923b43166
+  source_sha256: 17f1a839979d17f46405a63a6207bfd87bf42e8213b5554480ab9d5a98ae5597
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:45:02Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 44/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-053-S0.pdf)
+
+O regime jurídico da apanha de espécies marinhas no Mar dos Açores está regulado pela Portaria n.º 1/2014, de 10 de janeiro, alterado e republicado pelas Portarias n.º 44/2014, de 8 de julho e 68/2016, de 1 de julho.
+
+O licenciamento para o exercício da apanha é válido para o ano civil da respetiva emissão.
+
+Verifica-se que, estando a decorrer a apreciação da proposta de alteração do regime legal, ainda não estão concluídos os processos referentes ao licenciamento para o exercício da apanha no ano 2018.
+
+Através da Portaria n.º 32/2018, de 29 de março foram consideradas automaticamente renovadas até 31 de maio de 2018, as licenças e autorizações de apanhador emitidas no ano 2017, para as espécies polvos, cracas, algas, búzios, caranguejos, ouriços e amêijoas.
+
+Acontece que, em 30 de abril de 2018, cessa o período de defeso relativo às espécies de lapas (
+
+– lapa brava –lapa mansa).
+
+Patella aspera e Patella candei
+
+Por outro lado, ao abrigo do artigo 11.º do Regime jurídico da apanha, anualmente, e por referência à emissão da licença de apanhador, são emitidas autorizações para utilização de embarcações no transporte dos apanhadores, dos utensílios, dos equipamentos e dos espécimes capturados no âmbito da apanha comercial.
+
+Assim, manda o Governo Regional, pelo Secretário Regional do Mar, Ciência e Tecnologia, nos termos da alínea a) do artigo 11.º do Decreto Regulamentar Regional n.º 9/2016/A, de 21 de novembro, conjugado com o artigo 42.º e 45.º do Decreto Legislativo Regional n.º 29/2010/A, de 9 de novembro, alterado e republicado pelo Decreto Legislativo Regional n.º 31/2102/A, de 6 de julho, atento o artigo 11. º do regulamento da apanha, o seguinte:
+
+1 - As licenças e autorizações de apanhador emitidas no ano 2017, para as espécies de lapas (Patella
+
+– lapa brava –lapa mansa), consideram-se automaticamente renovadas até 31
+
+aspera e Patella candei
+
+de maio de 2018.
+
+2 – Consideram-se igualmente renovadas até ao dia 31 de maio de 2018, as autorizações para utilização de embarcações no transporte dos apanhadores que tenham sido emitidas no ano 2017.
+
+3 - A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional do Mar, Ciência e Tecnologia.
+
+Assinada em 23 de abril de 2018.
+
+O Secretário Regional do Mar, Ciência e Tecnologia, .
+
+Gui Manuel Machado Menezes

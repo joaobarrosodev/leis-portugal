@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '960'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-063-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-063-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/31-2009-31617399
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/31-2009-31617399
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-063-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cdaba6f2f22283384ec5b5b0de32c52722f1762ff4d63d31dcaa324fb4cf554d
+  source_sha256: 74e9d31f2357289aeafd61a3424a52f0dca1fbeb947bb78a4e7ab48d35bd760c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,79 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:31Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 31/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-063-S0.pdf)
+
+O Governo Regional dos Açores, através da Resolução n.º 139/2000, de 17 de Agosto, alterada pela Resolução n.º 116/2006, de 21 de Setembro, determinou a elaboração dos Planos de Ordenamento da Orla Costeira das Ilhas de Santa Maria, Terceira, Graciosa, São Jorge, Pico, Faial, Flores e Corvo.
+
+Em cumprimento do disposto no n.º 1 do artigo 47º do Decreto-Lei n.º 380/99, de 22 de Setembro, alterado e republicado pelo Decreto-Lei n.º 310/2003, de 10 de Dezembro e pelo Decreto-Lei n.º 316/2007, de 19 de Setembro, aplicado à Região Autónoma dos Açores pelo Decreto Legislativo Regional n.º 14/2000/A, de 23 de Maio, alterado e republicado pelo Decreto Legislativo Regional n.º 24/2003/A, de 12 de Maio, foi publicada a Portaria n.º 29/2001, de 17 de Maio, alterada pela Portaria n.º 86/2005, de 9 de Dezembro, que aprova o regulamento das comissões mistas de coordenação, actuais comissões de acompanhamento, dos planos de ordenamento da orla costeira. Compete a estas comissões proceder ao acompanhamento assíduo e continuado da elaboração de um plano de ordenamento da orla costeira em função dos interesses a salvaguardar e da relevância das implicações técnicas a considerar.
+
+Considerando a alteração da estrutura orgânica de alguns departamentos do X Governo Regional dos Açores, aprovada através do Decreto Regulamentar Regional n.º 25/2008/A, de 31 de Dezembro, torna-se pertinente efectuar uma alteração à constituição da comissão de acompanhamento dos Planos de Ordenamento da Orla Costeira das ilhas do Pico e Faial, uma vez que os restantes planos mencionados na Resolução n.º 139/2000, de 17 de Agosto, alterada pela Resolução n.º 116/2006, de 21 de Setembro já se encontram aprovados.
+
+Manda o Governo Regional, pelo Secretário Regional do Ambiente e do Mar, nos termos do n.º 1 do artigo 47º do Decreto-Lei n.º 380/99, de 22 de Setembro, alterado e republicado pelo Decreto-Lei n.º 310/2003, de 10 de Dezembro, pelo Decreto-Lei n.º 316/2007, de 19 de Setembro e pelo Decreto-Lei n.º 46/2009, de 20 de Fevereiro, aplicado à Região Autónoma dos Açores pelo Decreto Legislativo Regional n.º 14/2000/A, de 23 de Maio, alterado e republicado pelo Decreto Legislativo Regional n.º 24/2003/A, de 12 de Maio, o seguinte:
+
+###### Artigo único
+
+Alteração à Portaria n.º 29/2001, de 17 de Maio, alterada pela Portaria n.º 86/2005, de 9 de Dezembro
+
+“Artigo 3º
+
+Constituição
+
+“1 – A Comissão de Acompanhamento é constituída por:
+
+a)Presidente, em representação directa do Secretário Regional do Ambiente e do Mar;
+
+b)Um representante da Secretaria Regional do Ambiente e do Mar;
+
+c)Um representante da Vice-Presidência do Governo Regional;
+
+d)Um representante da Secretaria Regional da Ciência, Tecnologia e Equipamentos;
+
+e)Um representante da Secretaria Regional da Economia;
+
+f)Um representante da Secretaria Regional do Trabalho e Solidariedade Social;
+
+g)Um representante da Secretaria Regional da Agricultura e Florestas;
+
+h)Um representante do Subsecretário Regional das Pescas;
+
+i)Um representante da Administração do Porto envolvida na ilha abrangida pelo plano;
+
+j)Um representante de cada Câmara Municipal envolvida na ilha abrangida pelo plano;
+
+l)Um representante do Laboratório Regional de Engenharia Civil;
+
+m)Um representante da Câmara do Comércio e Indústria dos Açores;
+
+n)Um representante de uma associação de defesa do ambiente que desenvolva a respectiva actividade na ilha abrangida pelo plano, ou, inexistindo, um representante de uma associação de defesa do ambiente que desenvolva a respectiva actividade a nível regional.
+
+2 – Os membros da Comissão de Acompanhamento referidos nas alíneas b) a m) do número anterior são designados por vogais.
+
+3 – (Revogado)
+
+4 – O representante da Organização Não Governamental de Ambiente (ONGA) referido na alínea m) do n.º 1 será designado, mediante convite, por despacho do Secretário Regional do Ambiente e do Mar, em função da representatividade da ONGA na ilha a que se reporta o Plano de Ordenamento da Orla Costeira.
+
+6 - (Revogado).
+
+Secretaria Regional do Ambiente e do Mar.
+
+Assinada a 14 de Abril de 2009.
+
+O Secretário Regional do Ambiente e do Mar, José Gabriel do Álamo de Meneses.

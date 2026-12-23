@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '734'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-021-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/63-2003-31148277
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/63-2003-31148277
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 70faa3153fc648450ae8cd27a715064ed1c5ba7b46c9849e2a9836be95823883
+  source_sha256: c4720d25522726a885aeaf8c09e678e47daf8a814baaf2088d9b46de769d4881
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:39Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 63/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-021-S0.pdf)
+
+A Resolução n.º 108/2001, de 2 de Agosto, fixou para o ano de 2001 o limite orçamental de 600.000 contos, para efeitos de concessão de apoio financeiro aos projectos aprovados no âmbito do SIDET – Subsistema para o Desenvolvimento do Turismo, e seleccionadas nos termos de n.º 1 do artigo 10.º do Decreto Regulamentar Regional n.º 4/2001/A, de 6 de Junho. Posteriormente, e com a mesma finalidade, a Resolução n.º 51/2003, de 17 de Abril, fixou para o ano de 2003 o limite orçamental de • 3.000.000.
+
+Entretanto, a Resolução n.º 194/2002, de 26 de Dezembro, determinou a substituição da componente reembolsável do incentivo do SIDET por pagamento de juros às instituições de crédito que celebrarem protocolos com a Secretaria Regional da Economia para a concessão dos correspondentes empréstimos, considerando que essa intervenção do sistema bancário permitirá um maior número de projectos aprovados naquele sistema de incentivos.
+
+Assim, no sentido de clarificar o âmbito de aplicação das Resoluções n.ºs 108/2001, de 2 de Agosto, e 51/2003, de 17 de Abril, e sob proposta do Secretário Regional da Economia, o Governo Regional resolve o seguinte:
+
+- Os limites orçamentais estabelecidos nas Resoluções n.ºs 108/2001, de 2 de Agosto, e 51/2003, de 17 de Abril, abrangem apenas os encargos emergentes do pagamento da componente não reembolsável do incentivo concedido pelo SIDET.
+
+Aprovada em Conselho do Governo Regional, Santa Cruz da Graciosa, 9 de Maio de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

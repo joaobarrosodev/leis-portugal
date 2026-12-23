@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '166'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/23-1986-30968260
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/23-1986-30968260
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 133526c71d44480ef242d561491d914c5dbf9312b3c9e8ab6031ded038182fba
+  source_sha256: dbf13d95f5366e46a6340cc3cc9af28da84b5a83c3c6d827e9e3d08bccd17927
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:57Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 23/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-013-S0.pdf)
+
+No âmbito da filosofia tendente à progressiva liberalização de margens de comercialização e preços, entendeu-se ser o momento adequado à revisão da Portaria n.º 80/83 de 2 de Novembro que fixava os coeficientes de aplicação directa até agora utilizados para a determinação do preço de venda das bebidas a cálice servidas nos estabelecimentos.
+
+Nestes termos manda o Govemo Regional dos Açores pelos Secretários Regionais do Comércio e Indústria e dos Transportes e Turismo ao abrigo da alinea d) do artigo 229.º da Constituição, o seguinte:
+
+1 — São livres os preços de venda ao publico das bebidas espirituosas e licorosas servidas a cálice para consumo nos estabelecimentos classificados e não classificados.
+
+2 — É obrigatória a afixação em local bem visivel da lista de preços de venda de todos os produtos ou Serviços.
+
+3 — Fica revogada a Portaria n.º 80/83 de 2 de Novembro
+
+Secretarias Regionais do Comércio e Indústria e dos Transportes e Turismo, 28 de Fevereiro de 1986. — (6) Secretário Regional dos Transportes e Turismo, Tomás Garcia Duarte Júnior. — O Secretário Regional do Comércio e Indústria, António Costa Santos.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1274'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-037-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/125-2004-31200555
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/125-2004-31200555
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a65f0e2f55cc43a7c6cde9777c6e9f72fac1ccc41879ce691969ab2bd0fd1953
+  source_sha256: 214da8f44f26d1f38c3721b98e2e583fe1904ef345b8a29c5c7325d0b959f2f2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:58Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 125/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-037-S0.pdf)
+
+A Região Autónoma dos Açores é proprietária de um pequeno prédio urbano, sito à Rua da Ribeira, na Ribeira Quente, concelho da Povoação, de que não necessita e ao qual não é dada qualquer utilização.
+
+O referido prédio confronta com o edifício da Lota daquela freguesia, razão pela qual, pela presente Resolução, se transfere a propriedade do mesmo para a empresa pública regional que gere as lotas da Região, tendo em vista a reutilização da área em que se encontra implantado.
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo do n.º 1 do artigo 1.º do Decreto-Lei n.º 97/70, de 13 de Março, conjugado com o n.º 3 do artigo 5.º do Decreto Legislativo Regional n.º 3/2004/A, de 28 de Janeiro, o Conselho do Governo resolve:
+
+1 - Ceder, a título definitivo e gratuito, à Lotaçor, EP, o prédio urbano, com a área total de 104 m2, sito à Rua da Ribeira, freguesia da Ribeira Quente, concelho da Povoação;
+
+2 - O prédio referido no número anterior encontra-se inscrito nos Serviços de Finanças da Povoação, em nome da Região, sob o artigo urbano 309.º, descrito na Conservatória do Registo Predial da Povoação com o n.º 251/101095, e inscrito a favor da Região pela inscrição G1, Ap. 02/101095;
+
+3 - A Lotaçor, EP, fica com o encargo de compensar o Fundo de Assistência Social dos Pescadores num montante correspondente a 50% do valor da última avaliação do imóvel, tendo em conta que aquele Fundo comparticipou na aquisição, pela Região, do citado imóvel, na mencionada percentagem;
+
+4 - O auto de cessão será elaborado pela Direcção de Serviços do Património, o qual constitui título bastante para efeitos de registo.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 30 de Agosto de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

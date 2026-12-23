@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '3443'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-153-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-153-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/140-2012-31920140
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/140-2012-31920140
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-153-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e83040864971dd0095f0dd4e6ae47889a01993db02c3838759908e024f0eea1e
+  source_sha256: e623882effd20d748deb5d7ca712fcae9f309c39fa59e8e8127ba8fe84ad6c60
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:59Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 140/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-153-S0.pdf)
+
+Considerando que a Santa Casa da Misericórdia de São Roque do Pico tem desenvolvido atividades de grande relevância social, merecendo o reconhecimento do Governo Regional e a disponibilidade deste para manter e reforçar o apoio técnico e financeiro que lhe tem vindo a ser prestado;
+
+Considerando que, de acordo com os instrumentos de planeamento disponíveis, se revela necessário continuar a apoiar o desenvolvimento de atividades de apoio social, através da criação equipamentos que se constituam como respostas sociais de qualidade para apoio a crianças e jovens na freguesia de São Roque, concelho de São Roque do Pico, ilha do Pico, nomeadamente através da criação de uma creche e atelier de tempos livres;
+
+Nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho de Governo resolve:
+
+Autorizar, ao abrigo da alínea e) do n.º 1 do artigo 20.º do Decreto Legislativo Regional n.º 3/2012/A, de 13 de janeiro, com as alterações introduzidas pelo Decreto Legislativo Regional nº 18/2012/A, de 18 de abril, a Secretária Regional do Trabalho e Solidariedade Social a celebrar, ao abrigo do disposto no Código de Ação Social dos Açores, aprovado pelo Decreto Legislativo Regional n.º 16/2012/A, de 4 de abril, um contrato de cooperação-valor investimento com a Santa Casa da Misericórdia de São Roque do Pico, prevendo uma comparticipação até ao valor de 1.950.000,00€ (um milhão e novecentos e cinquenta mil euros), com o objetivo de assegurar o financiamento necessário para a construção de uma creche e atelier de tempos livres, na freguesia de São Roque, concelho de São Roque do Pico, ilha do Pico, incluindo todas as despesas inerentes à preparação e execução daquela empreitada, bem como as despesas relativas à aquisição do equipamento necessário ao funcionamento das respostas sociais acima identificadas.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 26 de setembro de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

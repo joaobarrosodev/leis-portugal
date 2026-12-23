@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '508'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-043-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-043-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/147-1980-31003807
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/147-1980-31003807
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-043-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c5cde7d10e781d9dc9cae1897e10e5c63244f2befc8d8296c9f51c5d1e0381aa
+  source_sha256: 651290f09d92188b9c3cd1215769ed4ae96a22031fdd554c827bc205b651aca7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,85 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:38Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 147/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-043-S2.pdf)
+
+O Conselho do Governo Regional dos Açores, reunido em 27 de Fevereiro de 1980, resolveu conceder o aval da Região nos termos do Decreto-Regional nº 27/79/A, de 19 de Dezembro, a favor da INDUSTRIA AÇO, REANA TURÍSTICO-HOTELEIRA (LA.T.H.), S.A.R.L., até ao montante de 50 000 000$00 (cinquenta milhões de escudos) relativamente às garantias a prestar pelo Banco Nacional Ultramarino descritas na ficha técnica anexa à presente Resolução.
+
+Presidência do Governo Regional, 27 de Fevcreiro de 1980. — O Presidente do Governo Regional, João Bosco Mota Amaral.
+
+e ee em
+
+DDT: P E".
+
+\=
+
+PRESIDÊNCIA DO GNVFRNO REGIONAL
+
+Ficha Técnica
+
+1 — Garantia a crédito ducroire ,
+
+Montante: contravalor em escudos correspondente a 235 285 479 F.B.
+
+Período de utilização: 24 meses após a assinatura da convenção de crédito e
+
+segundo o plano da mesma.
+
+Reembolso: 14 semestralidades com um período de carência de 30 meses
+
+Condições do empréstimo: juro 7,75 por cento ao ano, comissão de compromisso 3 por mil ao ano;
+
+comissão de gestão 1 por
+
+cento fixo
+
+2 — Garantia a crédito financeiro
+
+Montante: contravalor em escudos correspondente
+
+a 8 000 000US dólares em
+
+. multidivisas
+
+Período de utilização: 24 meses após a assinatura da convenção
+
+Reembolso: 11 semestralidades com um período de carência de 36 meses
+
+Condições de empréstimo: juro — durante os 3 anos de carência: 3/4 por
+
+cento acima do Libor a 6
+
+meses e 7/8 por cento nos 5
+
+anos seguintes;
+
+comissão de compromisso:
+
+0,5 por cento ao ano
+
+comissão de gestão: 5/8 por
+
+cento fixo
+
+comissão de agente: US dólares, 8 000 por ano durante o.
+
+período de utilização; :
+
+US dólares 1500 por ano
+
+durante os 6 anos seguintes.

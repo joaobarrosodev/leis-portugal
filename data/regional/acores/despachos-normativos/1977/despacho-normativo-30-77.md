@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '114'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1977-010-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/30-1977-31005119
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/30-1977-31005119
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: dc0e319a9cb4aed548c27b9e6d696c2ba0643a25a4e99072876ccd5136226344
+  source_sha256: 7f78ddc0ebdb2fd547cb0ad387b9ee28659b7aa9c7a69ca29534c2b5b0298644
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:18Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 30/77
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1977-010-S0.pdf)
+
+1. Tendo em vista o que dispõe o n.º 10 do Despacho n.º 72/77, de 22 de Junho de 1977, publicado no «Diário da República» de 15 do corrente;
+
+I. a. atendendo à necessidade de proceder-se a uma revisão profunda e correcta da actual rede escolar do ensino primário da Região Autónoma dos Açores, a qual, em muitos
+
+casos, deverá merecer um tratamento particular, de modo a poder adaptar-se convenientemente aos seus condicionalismos geográficos;
+
+1. b. tendo em conta que a definição de uma política regional para esse sector exigirá um estudo ponderado e forçosamente demorado, que se não compadece com improvisações sempre nocivas:
+
+!, c. e acrescendo ao que fica dito a circunstância de que esta Secretaria Regional ainda não dispõe de uma estrutura orgânica que lhe permita orientar e desenvolver essa tarefa:
+
+2. Entendo conveniente e, por isso, determino às Direcsões Escolares desta Região Autónoma que, a título transitório, e com aplicação apenas no próximo ano lectivo, conservem, nas respectivas áreas de influência, as situações existentes em 1976/77, com excepção daquelas que, no seu prudente critério. e pela sua evidente premência, considerem, desde já, passíveis de reajustamento adequado.
+
+3. Estas últimas situações, a verificarem-se, serão ob-Jecto de propostas globais, minimamente fundamentadas, à apresentar imediatamente nesta Secretaria Regional, c a comunicar posteriormente à Direcção-Geral do Equipamento Escolar. com a decisão que sobre as mesmas recair.
+
+Secretaria Regional da Educação e Cultura. 28 de Julho de 1977. — O Secretário Regional. José Guilherme Reis Leite
+
+ES

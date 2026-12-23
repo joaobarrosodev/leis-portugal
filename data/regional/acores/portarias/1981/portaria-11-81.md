@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '107'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1981-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11-1981-30991449
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11-1981-30991449
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bc4b80c2582b1d2e6b8a1d2decdfc4fe3f286978b3b52976dd90494ec1ab8cef
+  source_sha256: 8c90a05c31c317e3ba8ed82ae5740e2ba796044c5ddbf7df945d8dc986a338e2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:28Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11/81
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1981-015-S0.pdf)
+
+ALTERA AS TARIFAS DOS TRANSPORTES
+
+DE PASSAGEIROS ENTRE AS ILHAS DO FAIAL E DO PICO
+
+A ultima revisão das taritas dos transportes maritimos de passageiros entre a Ilhas do Faial e do Pico toi etectuada pela Portaria n.º 2/80 de 21 de Fevereiro.
+
+Desde aquela data os diversos factores que intervém no custo de exploração daqueles transportes sofreram aumentos significativos pelo que se justifica o correspondente ajustamento ao preço daquelas tarifas.
+
+Nestes termos, manda o Governo Regional dos Açores, através das Secretarias Regionais dos Transportes e Turismo e do Comércio e Industria, ao abrigo do disposto na alinea c) do art.º 44 do Estatuto da Região Autónoma dos Açores, O seguinte:
+
+1 — Os preços dos transportes maritimos de passageiros entre as ilhas do Faial e Pico no serviço prestado pela Empresa das Lanchas do Pico, Lda passam a ser os seguintes:
+
+Horta;Portos da Madalena,
+
+Calhau
+
+Horta; São Mateus ...
+
+Horta; Prainha do Galeão ..
+
+Horta-Cais do Pico ................sissi sie
+
+2 — Os preços referidos no número anterior ja incluem o imposto de selo.
+
+3 — Esta Portaria entra em vigor na data da sua publicação.
+
+Secretarias Regionais dos Transportes e Turismo e do Comércio e Indústria, 13 de Abril de 1981. — O Secretário Regional dos Transportes e Turismo, Alberto Romão Madruga da Costa. — O Secretário Regional do Comercio e Industria Americo Natalino de Viveiros.

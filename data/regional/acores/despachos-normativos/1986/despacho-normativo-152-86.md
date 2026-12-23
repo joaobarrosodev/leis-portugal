@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '1012'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-053-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-053-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/152-1986-30988943
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/152-1986-30988943
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-053-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 093912ab050e312fd6081b3c315e05d174915be63893626a0a332c2ef955ed0d
+  source_sha256: 7c80333927d5101027247c3175a82c60b27c137e479e61aa7d00e70dba87b75c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:16Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 152/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-053-S2.pdf)
+
+Considerando que as medidas estabelecidas pelo Despacho Normativo nº. 74/86, publicado no Jornal Oficial ne. 27, 1 Série, de 8 de Julho, foram insuficientes para se conseguir uma redução da densidade do coelho na Ilha das Flores;
+
+Considerando os elevados prejuízos que continuam a ser causados nas culturas agrícolas, por aquela espécie;
+
+Considerando o disposto no nº. 1 do artigo 31º. do Decreto Legislativo Regional nº. 10/84/A, de 7 de Fevereiro;
+
+Determino que seja prorrogado até 31 de Dezembro do próximo ano, o Despacho Normativo nº. 74/86, de 4 de Junho.
+
+Secretaria Regional da Agricultura e Pescas, 18 de Dezembro de 1986 - O Secretário Regional da Agricultura e Pescas - Adolfo Ribeiro Lima.
+
+EAR CCREEERARRRERRR RREO
+
+1012020

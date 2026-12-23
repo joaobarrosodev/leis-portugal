@@ -28,12 +28,14 @@ publication:
   series: I
   supplement: null
   pages: '355'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-021-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -52,14 +54,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/60-1986-30970066
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/60-1986-30970066
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9b2a5f2b1c0408ba45550c5dfe10b555413e21694a2d5e8487d58d6ef066cc18
+  source_sha256: 4d6fad2707c2ce9093dd1cfb2e2a4152d6e467e66647f1aae5445c6548297593
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -78,18 +80,95 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:12Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 60/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-021-S0.pdf)
+
+Nos termos da alínea b) do nº. 1 do artigo 18º. do Decreto Legislativo Regional nº. 16/83/A de 28 de Abril e de acordo com o disposto no nº. 1 do artigo 31º. do Despacho Normativo nº. 117/84 de 31 de Julho, é aprovado o programa das provas de conhecimento para os concursos de ingresso, referentes às seguintes categorias:
+
+E? ICISTA DE 3º. CLASSE, MECÂNICO DE AU-DE 3º. CLASSE, LUBRIFICADOR DE 3º
+
+CLASSE, SERRALHEIRO DE 3º. CLASSE, FOGUEI-RO DE 3º. CLASSE, PINTOR DE 3º. CLASSE, PEDREIRO DE 3º. CLASSE, CARPINTEIRO DE 3º.
+
+» CAIADOR DE 3º. CLASSE, JARDINEIRO DE 3º. CLASSE.
+
+Prova escrita, com a duração de 1 hora e 30 minutos, constando de:
+
+1) Língua portuguesa:
+
+a) Pequena composição sobre tema dado;
+
+b) Resumo de texto dado;
+
+c) Passagem de tempo de frases dadas,
+
+d) Passagem de frases do discurso directo para o indirecto e vice-versa.
+
+2) Matemática:
+
+a) Operações elementares com números
+
+b) Resolução de problemas simples envolvendo pagamentos, trocas e outras situações similares.
+
+3) Conhecimentos específicos no âmbito das respectivas profissões.
+
+COZINHEIRO DE 2º. CLASSE E COZINHEIRO DE 3".
+
+CLASSE
+
+Prova escrita, com a duração de 1 hora, sobre:
+
+a) Limpeza e higiene;
+
+b) Temperos e preparação de alimentos;
+
+c) Elaboração de uma ementa.
+
+AUXILIAR DE ACÇÃO MÉDICA DE 3º. CLASSE, AJUDANTE DE ENFERMARIA DE 3º. CLASSE, MA-BARBEIRO-
+
+MENTAÇÃO DE 3º. CLASSE,
+
+VANDARIA DE 3º. CLASSE, ROUPEIRO DE 3º.
+
+CLASSE, DE 3º. CLASSE, FIEL AUXI-
+
+LIAR DE DE 3º. CLASSE E FIEL AUXILI-AR DE M DE 3º, CLASSE, AUXILIAR DE
+
+ARMAZE
+
+APOIO E VIGILÂNCIA DE 3º. CLASSE E SERVENTE.
+
+356, | SÉRIE NÚMERO 21
+
+Prova escrita, com a duração de 1 hora e 30 minutos, constando de:
+
+1) Língua portuguesa, constando de pequena composição, sobre tema relacionado com as
+
+respectivas funções.
+
+2) Matemática:
+
+a) Operações elementares com números
+
+) Resolução de problemas simples, envolvendo pagamentos, trocas e outras situações similares.
+
+3) Noções elementares sobre higiene e limpeza.
+
+Secretarias is dos Assuntos É Socas e a Admini ã úbli 18 de Março 1986. —
+
+Secretário Hegionai dos Assuntos Sociais, Carlos Henrique da Costa Neves. — O Secretário Regional da Administração Pública, António Manuel Goulart Lemos
+
+de Menezes.

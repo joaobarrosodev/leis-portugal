@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '321'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/47-1986-30970049
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/47-1986-30970049
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8ff077c65b367debb4e5bc7c3bc26d802b0f15abeb91553d22999da41c651497
+  source_sha256: e84f6e95f2d4e602a72939ae9dd8d578c9db33abccae529c15fc54f616d0bb10
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:00Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 47/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-020-S0.pdf)
+
+De acordo com o disposto nos artºs 24º., nº. 1, do Decreto Legislativo Regional nº. 10/84/A, de 7 de Fevereiro, e 40º. do Decreto Regulamentar Regional nº.
+
+4/85/A, de 27 de Março, há que proceder à aprovação e publicação do calendário venatório da ilha do Pico, para o período de 1986/87.
+
+Assim, manda o Governo Regional, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+Arte. 1º. — São definidos os seguintes períodos de caça:
+
+POMBO DA ROCHA — de 1 de Janeiro a 31 de Março e de 1 de Agosto a
+
+31 de Dezembro.
+
+POMBO TORCAZ — de 1 de Janeiro a 31 de Março e de 1 de Outubro a 31 de
+
+Dezembro.
+
+GALINHOLA — de 1 de Janeiro a 15 de Março e de 1
+
+de Novembro a 31 de Dezembro.
+
+NARCEJA — de 1 de Janeiro a 31 de Março e de 1 de Novembro a 31 de Dezembro.
+
+CODORNIZ — de 1 de Janeiro a 1 de Março.
+
+PATO — de 1 de Janeiro a 31 de Março e de 1 de Outubro a 31 de Dezembro.
+
+COELHO — Toda a época venatória.
+
+MELRO PRETO — Toda a época venatória.
+
+Astº. 2º. — A caça ao POMBO TORCAZ e CODOR-NIZ, só é permitida aos sábados, domingos, feriados nacionais e regionais.
+
+Arte. 3º. — A caça das espécies a seguir indicadas, fica restrita às seguintes limitações:
+
+POMBO TORCAZ, GALINHOLA E NARCEJA é proibida a caça em cada dia e por cada caçador, mais de 6 peças.
+
+CODORNIZ é proibida a caça em cada dia e por caçador, mais de 10 peças.
+
+Artº. 4º. — É proibido caçar à PERDIZ, durante a época venatória de 1986/87.
+
+Artº. 5º. — É revogada a Portaria nº. 42/85, de 11 de Junho.
+
+Secretaria Regional da Agricultura e Pescas, 30 de Abril de 1986. — O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

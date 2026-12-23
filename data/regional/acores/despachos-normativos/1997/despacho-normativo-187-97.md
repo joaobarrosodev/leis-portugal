@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '461'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-036-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-036-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/187-1997-30905520
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/187-1997-30905520
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-036-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9143cf0e80b71a6a39accd1b9532f7f30f4cc56f8141bc5e23eb74350d6b55d9
+  source_sha256: da7a224c41042cca1b0592c23f35c10913b5b6488c8932860adf6092fec8593c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,109 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:20Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 187/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-036-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º, do Decreto Regulamentar Regional n.º 18/96/A de 12 de Abril e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor, da Secretaria Regional da Habitação, Obras Públicas, Transportes e Comunicações:
+
+dd dd dd didi
+
+Dc REFOR:
+
+E A
+
+P.P
+
+meo
+
+s =
+
+o C.E. Na = DESIGNACDES ANULACDES ' v =
+
+INSCRICOES (I! x
+
+SSHSBSBAHEBBHDES DEE
+
+\*num
+
+i
+
+i
+
+E
+
+o
+
+É
+
+R
+
+É
+
+É
+
+:
+
+É
+
+É
+
+É
+
+É
+
+x = = x
+
+x = = x
+
+\*09 = SEC.REG. HABITACAO; OBRAS PUBLICAS, TRANSP. COMUN. = \* \* = = \*
+
+\* oq = GABINETE DO SECRETARIO = \* \* = = \*
+
+\* os = DELEGACAO DAS FLORES E CORVO = \* \* = = \*
+
+\* 01.00.00 = DESPESAS COM O PESSOAL: = \* \* 01.01.00 = REMUNERACDES CERTAS E PERMANENTES: = \* \* 01.01.01 PESSOAL DOS QUADROS = 3 000 \* \* 01.01.03 PESSOAL CONTRATADO à PRAZO = 2 000 + \* 01,01,10 SUBSIDIO DE REFEICAO = 1 000 \* + = \*
+
+\* o DIRECCAO REGIONAL DE ORDENAMENTO DO TERRITORIO E RECURSOS HIDRICOS = \* \* = \*
+
+x o CENTRO COMUM DIRECCAO REG. ORDENAMENTO DO FERRITORIO E RECURSOS = \* \* HIGRICOS = \*
+
+\* = \*
+
+\+ 01.00.00 DESPESAS COM O PESSOAL: = \* \* 01.01.00 REMUNERACDES CERTAS E PERMANENTES = \* + 01.01.01 PESSOAL DOS GUADR = 2 000 \* \* 01.01.03 PESSDAL CONTRATADO à PRAZO = 2 000 \* \* = \*
+
+\* = \*
+
+\* = \*
+
+\* = \*
+
+\* = +
+
+\* = \*
+
+\* = \*
+
+\* = +
+
+\* = TOTAL Cá ALTERACGO NR. Doc +
+
+PRE eae ação .
+
+TOTAL DAS ALTERAÇÕES E 20 usi uv RECORRER RARE ARRAES DSR vavcass
+
+6 de Agosto de 1997. - O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral.

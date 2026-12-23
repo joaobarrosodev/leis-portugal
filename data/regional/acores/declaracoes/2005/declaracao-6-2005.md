@@ -25,12 +25,13 @@ publication:
   series: I
   supplement: null
   pages: '446'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-021-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/6-2005-31271186
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/6-2005-31271186
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3cc30e09c8a704de87b82e90b2c00e78879c41eae7faf7551aa4b5360bab8c10
+  source_sha256: d5bfbfcb57bbe01b9d1fbb87a7ee1e9bde313ad8d34d72de99dae385ab3eced2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +76,25 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:32Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 6/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-021-S0.pdf)
+
+Anula a Portaria n.º 39/2005, que altera a Portaria n.º 9 / /2001, de 1 de Fevereiro, que aprova o Regulamento de Aplicação das Acções 2.2.1 – Apoio ao Investimento nas Explorações Agrícolas e 2.2.2 – Apoio à Instalação de Jovens Agricultores, Medida 2.2 – Incentivos à Modernização e Diversificação do Sector Agro-florestal, Eixo 2 – Incrementar a Modernização da Base Produtiva Tradicional, do PRODESA
+
+– Programa Operacional para o Desenvolvimento Económico e Social dos Açores, publicada no Jornal Oficial I Série, n. º 20, de 19 de Maio de 2005, porque foi enviada por lapso a portaria assinada no ano de 2004.
+
+19 de Maio de 2005. – O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

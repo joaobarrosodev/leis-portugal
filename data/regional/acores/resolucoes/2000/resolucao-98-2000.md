@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '559'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-021-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/98-2000-31073529
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/98-2000-31073529
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3e7a598a5aea1b60783248761980d405300f61c02c482dc3c65322ca1fb580cf
+  source_sha256: 60655a585b24b5e0b1f2bb666bdc56b21b17b25550b22d3cbe2a14c4db6b00de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:05Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 98/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-021-S0.pdf)
+
+Nos termos do n.º 2 do artigo 17.º do Decreto Legislativo Regional n.º 23/82/A, de 1 de Setembro, conjugado com o artigo 18.º da Portaria n.º 67/99, de 19 de Agosto, e sob proposta do Secretário Regional da Educação e Assuntos Sociais, o Governo Regional resolve o seguinte:
+
+1- Atnbutr à empresa Sotermáguinas — Sociedade Terceirense de Maquinas e Acessórios. Lda.. com sede na Canada Nova, freguesia de Santa Luzia, concelho
+
+de Angra do Heroísmo, contribuinte n.º 512 022 100, uma comparticipação financeira no valor de
+
+1 089 6608, pela contratação a termo certo de dois trabalhadores portadores de deficiência.
+
+2 - A comparticipação referida no número anterior é paga mensalmente e constitui encargo do Gabinete de Gestão Financeira do Emprego.
+
+Aprovada em Conselho do Governo, Horta, 12 de Maio de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

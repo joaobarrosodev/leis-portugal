@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '413'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/87-1991-30951402
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/87-1991-30951402
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4e6859c36ebf748756b73d79cf1a2369ce666a199283a7da1d521e2d0bb5946a
+  source_sha256: 9cc3430018bd5079a05607611a4ca3f81b1357848ab6f59e77fef3784d41aff1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,71 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:29Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 87/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-019-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º do Decreto Regulamentar Regional n.º 1/91/A, de 12 de Janeiro, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional das Finanças e Planeamento:
+
+PEER RR REAR
+
+\* \* \* REFORCOS /
+
+WDEP CAP. serv. suv. t CE. Nrnx PESIGNACAO \* INSCRICOES , ANULACÕES ,
+
+\+
+
+\* (CONTOS! % [CONTOS] 4
+
+nr
+
+» \* \*
+
+\* \* \* \* x h
+
+: .s \* \* , SECRETÓRIA REGIONAL DS FINANCAS E PLANEAMENTO \* \* \*
+
+\* \* \* \* \* \*
+
+\* ho \* \* CIR nO REGIONAL DE ESTUDOS E PLANEAMENTO \* \* \* \* \* \* \* \* \*
+
+t b o \* \* CENTRO COMUM Di DIRECCAD REGIONAL DE ESTUDOS E PLANEAMENTO \* \* \*
+
+\+ \* x \*
+
+\* \* \* 01.00.00 % DESPESAS COM O PESSOAL: x \* H + \* \* 01.01.00 k REMUNERACÕES CERTAS E PERMANENTES: \* \* \* \* \* \* 01.01.01 \* PESSOAL DOS GUADROS \* \* 116 \* \* \* \* 01.01.07 4 GROTIFICACDOES x 116 + \*
+
+\* \* \* \* x \* \*
+
+\* x \* + \* \* \*
+
+\> \* \* \* \* % \*
+
+\* + \* \* \* x \*
+
+\* « \* \* \* \* \*
+
+\* \* + \* , + x
+
+\* x \* \* x
+
+\* \* H \* eee
+
+\* \* \* TOTAL DO TRANSFERENCIA NR: 116 +
+
+RAR ore rr ba
+
+9 de Abril de 1991. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado.

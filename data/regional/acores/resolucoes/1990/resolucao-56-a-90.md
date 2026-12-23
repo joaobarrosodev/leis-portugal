@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '222'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-013-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-013-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/56-a-1990-30935354
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/56-a-1990-30935354
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-013-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b67ec8da3ac0ec1522c41d8b772df7dd966c8e9b37c3d9ed1ae7c7dde62649b9
+  source_sha256: 37ae4e3c4bcebd4a97a8787535c75ebeb27dbd13d257c64bba15043a53bc9679
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:00Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 56-A/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-013-S1.pdf)
+
+Compete ao Governo Regional dos Açores assumir os encargos resultantes da aplicação da regulamentação comunitária, no âmbito do FEOGA - Secção Orientação.
+
+Assim, ao abrigo do ponto 15 do Despacho Normativo n.º 50/89, de 2 de Maio, o Governo resolve:
+
+1 —- Autorizar a transferência paraa Delegação Regionai do IFADAP, em Ponta Delgada, da importância de 250.000 contos, destinada ao pagamento das despesas com a aplicação da regulamentação comunitária.
+
+2 - A-importância referida no ponto anterior será suportada pela dotação inscrita no programa 22 - desenvolvimento agrícola, classificação económica 05.02.03 E - subsídios - outras instituições de crédito - IFADAP, do Plano de Investimento da Secretaria Regional da Agricultura e Pescas.
+
+Aprovada em Conselho, Ponta Delgada, 8 de Março de 1990. - O Presidente do Governo, João Bosco Mota Amaral.

@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '732'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-047-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/55-1993-30924018
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/55-1993-30924018
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 15ead3a9d5e8cbd4d65f1b0b11bfdf7226839bb940949ac6400a43aaacb17612
+  source_sha256: 3d1edb57f90becbd6a3077f98285e3d4e90488636f744f921db0e980a0652cb0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,73 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:00Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 55/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-047-S0.pdf)
+
+A Portaria nº 76/91, de 19 de Dezembro, sujeitou a manteiga meio sal embalada em pacotes de 125 e 250 gramas e os queijos ilha e flamengo ao regime de preços declarados, no estádio de produção.
+
+Por outro lado, a Portaria n.º 73/91, de 19 de Dezembro, inseriu a manteiga meio sal embalada em pacotes de 125 e 250 gramas, os queijos ilha e flamengo, o bacalhau e a farinha para usos domésticos no regime de margens de comercialização fixadas, no estádio de comercialização.
+
+Considerando que o Govemo tem vindo a implementar uma política de progressiva liberalização de preços;
+
+Considerando que importa defender a concorrência pois a competição no mercado contribui para uma crescente ef ciência económica;
+
+Considerando que, para certos segmentos de mercado, se verificam condições de concorrencialidade satisfatórias;
+
+Considerando a necessidade de se efectuar um acompanhamento permanentemente do mercado de forma a evitar fenómenos de especulação na formação dos preços;
+
+Considerando que, pelas razões apontadas importa integrar os bens atrás referidos no regime de preços vígiados.
+
+Nestes termos, manda o Govemo da Região Autónoma dos Açores, pelos Secretários Regionais da Juventude, Emprego, Comércio, Indústria e Energia e da Agricultura e Pescas, ao abrigo do artigo 82 do Decreto Legislativo Regional n.º 6/91/A, de 8 de Março, o seguinte:
+
+12- É introduzido na lista anexa à Portaria n.º 75/91, de 19 de Dezembro, o aditamento constante do anexo à presente portaria.
+
+Os bens constantes do anexo à presente portaria são retirados do anexo da Portaria nº 76/91, de 19 de Dezembro, e do anexo da Portaria n.º 73/191, de 19 de Dezembro.
+
+32- A presente portaria entra imediatamente em vigor.
+
+Secretarias Regionais da Juventude, Emprego, Comércio, Indústria e Energia e da Agricultura e Pescas.
+
+Assinada em 16 de Novembro de 1993.
+
+O Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia, António José Gaspar da Siva. - O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.
+
+Anexo
+
+Da
+
+Bens
+
+0" "][[oOwíN—
+
+- Ovos (estádios de importação, produção e comercialização)
+
+- Farinha para usos domésticos (estádios de importação, produção e comercialização)
+
+- Massas alimentícias (estáuios de importação, produção e comercialização)
+
+importação)
+
+- Cimento (estádio de comercialização)
+
+- Queijos ilha e flamengo (estádios de importação, produção e comercialização)
+
+- Ferrovarão para betão (estádio de importação)
+
+- Manteiga (estádios de importação, produção e comercialização)
+
+- Azeite (estádio de importação)

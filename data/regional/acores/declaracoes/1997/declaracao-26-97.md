@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '599'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/26-1997-30897558
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/26-1997-30897558
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:03:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 64d71a8add89f01f0745bb09f66ae6208ae0d130363dd27c1e90b14ed24395df
+  source_sha256: 3a88f924835273d685d8a1fb2cecd857378774dd5ed1a6d95a69213151d9d8fc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:03:57Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 26/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-038-S0.pdf)
+
+A Portaria n.º 62/97, de 7 de Agosto, que regulamenta a prática do regime de prevenção nos serviços de saúde da Região, publicada no Jomal Oficial, | série, n.º 32, de 7 de Agosto de 1997, contém as seguintes incorrecções que se rectificam.
+
+Assim, onde se lê no mapa Il anexo.
+
+“(a) Duas prevenções cessão quando todos os serviços . funcionarem no novo edifício”,
+
+deverá ler-se:
+
+“(a) Duas prevenções cessam quando todos os serviços funcionarem no novo edifício.”.
+
+No Mapa VI anexo, onde se lê:
+
+“Centro de Saúde da Praia da Vitória:
+
+Radiologia 1 (b)
+
+Análises clínicas 1 (a)
+
+“Centro de Saúde de Santa Cruz da Graciosa:
+
+Radiologia 1 (a)
+
+Análises clínicas 1 (b).”,
+
+deverá ler-se:
+
+\*Centro de Saúde da Praia da Vitória:
+
+Radiologia 1 (b)
+
+Análises clínicas 1 (b)
+
+Centro de Saúde de Santa Cruz da Graciosa:
+
+Radiologia 1 (a)
+
+Análises clínicas 1 (a).”.
+
+11 de Setembro de 1997. - O Secretário-Geral, António de Oliveira Rodrigues.

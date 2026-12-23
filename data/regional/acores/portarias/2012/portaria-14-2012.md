@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '361'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-015-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14-2012-31833302
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14-2012-31833302
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6cbcfa9d6dd9b67bc3d7a2390c29ada6b4df673b6d7862450ce6d92a0557157e
+  source_sha256: febd4d2ed6da93b2357f0afe9c85a0c5274759afab4cc9989befdf630e0e2150
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:56Z'
+  checked_at: '2026-12-23T01:23:32Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 14/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-015-S0.pdf)
+
+Os quadros de pessoal docente devem ser revistos anualmente, de forma a permitir o ajustamento do número de lugares à satisfação das necessidades permanentes de pessoal docente nas unidades orgânicas do sistema educativo regional. No corrente ano, tal ajustamento é feito por redistribuição e extinção de alguns dos lugares de quadro existentes, diminuindo assim o total de lugares no conjunto dos quadros docentes.
+
+Face à evolução do número de alunos e à necessidade de serem tomadas medidas para uma rigorosa contenção das despesas públicas, foi também necessário proceder a alguns reajustamentos nos níveis e ciclos de ensino, e a uma análise circunstanciada das necessidades do sistema educativo regional com vista a dotar as unidades orgânicas dos lugares de quadro, determinados de acordo com o número de alunos e horários completos que garantam continuidade a médio prazo.
+
+Considerando a necessidade de extinção dos quadros de zona pedagógica à medida que vagarem, operada pelo Decreto Legislativo Regional n.º 21/2007/A, de 30 de agosto, mantém-se a necessidade de dotar as unidades orgânicas de lugares, com vista a integração progressiva dos docentes dos quadros de zona pedagógica.
+
+Assim:
+
+Manda o Governo Regional, pela Secretária Regional da Educação e Formação, nos termos do disposto no n.º 2 do artigo 43.º do Estatuto da Carreira Docente, aprovado pelo Decreto Legislativo Regional n.º 21/2007/A, de 30 de agosto, alterado e republicado pelos Decretos Legislativos Regionais n.ºs 4/2009/A e 11/2009/A, respetivamente de 20 de abril e 21 de julho, o seguinte:
+
+1. Os quadros de escola de pessoal docente da Educação Pré-Escolar e dos Ensinos Básico, Secundário e Artístico são os constantes dos mapas I, II e III, anexos à presente Portaria, da qual fazem parte integrante.
+
+2.O número de lugares, a extinguir quando vagarem, de cada um dos quadros de zona pedagógica da Educação Pré-Escolar e dos Ensinos Básico e Secundário consta do Mapa IV, anexo à presente Portaria, da qual faz parte integrante.
+
+3. A integração do pessoal docente nos quadros a que se refere o número 1 da presente portaria faz-se nos termos do disposto no Regulamento de Concurso do Pessoal Docente, aprovado pelo Decreto Legislativo Regional n.º 27/2003/A, de 9 de junho, alterado pelo Decreto Legislativo Regional n.º 21/2007/A, de 30 de agosto, alterado e republicado pelos Decretos Legislativos Regionais n.ºs 4/2009/A e 11/2009/A, respetivamente de 10 de abril e 21 de Julho, e considerando o disposto na Lei n.º 12-A/2008, de 27 de Fevereiro, retificada pela Declaração de Retificação n.º 22-A/2008, de 24 de abril, e alterada pela Leis n.ºs 64-A/2008, de 31 de dezembro, 3-B/2010, de 28 de abril, 34/2010, de 2 de Setembro, 55-A/2010, de 31 de dezembro, e 64-B/2011, de 30 de Dezembro, e pelo Decreto-Lei n.º 269/2009, de 30 de setembro, adaptada à Região Autónoma dos Açores pelo Decreto Legislativo Regional n.º 26/2008/A, de 24 de julho, alterado e republicado pelos Decretos Legislativos Regionais n.ºs 17/2009/A, de 14 de outubro, e 33/2010/A, de 18 de novembro, e Acórdão n.º 265/2011, de 27 de junho, do Tribunal Constitucional.
+
+4.É revogada a Portaria n.º 8/2011, de 3 de fevereiro.
+
+5.A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Educação e Formação.
+
+Assinada em 17 de janeiro de 2012.
+
+A Secretária Regional da Educação e Formação, Cláudia Alexandra Coelho Cardoso Meneses da Costa.
+
+Anexos

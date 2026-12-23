@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '780'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-049-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-049-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/260-1994-30920871
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/260-1994-30920871
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-049-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2c741a0aeff36b7453c2410b168fddbb8d5a85ffbfec25d1e2ba41bf010aa504
+  source_sha256: 1e689667390f4dd494284c7c871beeef5b7f916440b4f46cf126c43bb4c0a3c3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:51Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 260/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-049-S0.pdf)
+
+Nos termos do disposto no n.º 2 do artigo 1.º do Decreto--“Lein.º 420/80, de 29 de Setembro, no artigo 43.º do Decreto--Lei n.º 48912, de 18 de Março de 1969, e no n.º 2 do artigo
+
+160.º do Decreto-Lei n.º 422/89, de 2 de Dezembro, conjugados com o n.º 1 do Despacho Normativo n.º 1/94, de 6 de Janeiro, e mediante parecer favorável da Secretaria Regional das Finanças, Planeamento e Administração Pública, determino o seguinte:
+
+1- Renovar, pelo prazo de um ano, a autorização conferida, através do Despacho Normativo n.º 1/94, de 6 de Janeiro, ao Clube Desportivo Santa Clara, com sede na Rua Comandante Jaime de Sousa, 21, em Ponta Delgada, para explorar, na sua sede, uma modalidade de jogo denominada de tômbola, dado que se mantêm os pressupostos da emissão da
+
+licença anterior.
+
+2- A renovação agora autorizada fica sujeita à observância, por parte do Clube Desportivo Santa Clara, de todos os requisitos e demais condições constantes dos n.ºs 2 a 7 do já citado Despacho Normativo n.º 1/94.
+
+2 de Dezembro de 1994. - O Presidente do Governo, João Bosco Mota Amaral.

@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '863'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-023-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/45-2004-31189445
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/45-2004-31189445
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1a34e78dde6a0833e74faf541e45f30a303f2610d83fdeca4b9c8a8c7eaaf7e1
+  source_sha256: 61c1a217ef6d7d06d5f82a09d2e34d61924d6614325e31e8a320910f769f6a54
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:55Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 45/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-023-S0.pdf)
+
+de 3 d e Junho
+
+A Portaria n.º 20/89, de 18 de Abril, veio regular e uniformizar o regime de preços dos serviços de prevenção, praticados pelos piquetes dos corpos de bombeiros à descarga dos combustíveis transportados a granel nos diversos portos da Região Autónoma dos Açores, prevendo o seu artigo 2.º uma actualização da tabela de preços que lhe está anexa, com efeitos a partir de 1 de Janeiro de cada ano.
+
+Nestes termos, manda o Governo Regional, pelos Secretários Regionais da Presidência para as Finanças e Planeamento, da Habitação e Equipamentos e da Economia, ao abrigo do disposto no artigo 2.º da Portaria n.º 20/89, de 18 de Abril, conjugado com o disposto nos artigos 8.º, 10.º e
+
+12.º do Decreto Regulamentar Regional n.º 33/2000/A, de 11 de Novembro, o seguinte:
+
+1.º - Os preços a praticar pelas Associações de Bombeiros, como remuneração pela comparência, nos portos da Região, de piquetes de prevenção à descarga de combustíveis transportados a granel, passam a ser os constantes da tabela anexa à presente portaria.
+
+2.º - A presente portaria reporta os seu efeitos a 1 de Janeiro de 2004.
+
+Secretário Regional da Presidência para as Finanças e Planeamento e Secretarias Regionais da Habitação e Equipamentos e da Economia.
+
+Assinada em 22 de Abril de 2004.
+
+O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral. - O Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente. - O Secretário Regional da Economia, Duarte José Botelho da Ponte.
+
+Tabela de preços dos Serviços do Piquete de Bombeiros de Prevenção às descargas de combustível a granel
+
+PREÇO/HORA OU FRACÇÃO SUPERIOR A 15 MINUTOS (S/IVA) Dias úteis Sábados/Domingos/Feriados
+
+Períodos Períodos
+
+Diurno Nocturno Diurno Nocturno
+
+08H00/19H00 19H00/08H00 08H00/19H00 19H00/08H00 Líquidos 56,62 € 67,96 € 75,52 € 99,08 €
+
+Gás/Petróleo
+
+Liquefeito GPL 73,64 € 88,40 € 98,17 € 128,87 €

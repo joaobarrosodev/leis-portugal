@@ -21,12 +21,13 @@ publication:
   series: II
   supplement: null
   pages: 3023-3023
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2020-059-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-13).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2020-059-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/edital/1-2020-130645180
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/edital/1-2020-130645180
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2020-059-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-13T04:18:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e8812c8bd03458b1114ac80926a4be1a21618a4bbca07f88e2c1d644e563568f
+  source_sha256: fd96ff256b2507ccc0c73e9adbd52701415e6f4c92f65737f3b9616d51599de5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-13T04:18:16Z'
+  checked_at: '2026-12-23T01:23:39Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Edital n.º 1/2020
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2020-059-S0.pdf)
+
+Torna-se público que pela Deliberação n.º 157/2020/CMAH, de 20 de março, a Câmara Municipal deliberou colocar em consulta pública, termos da alínea k) do n.º 1 do artigo 33.º, do Regime Jurídico das Autarquias Locais, das Entidades Intermunicipais e do Associativismo Autárquico, aprovado pela Lei n.º 75/2013, de setembro, na redação mais atual dada pela Lei n.º 50/2018, de 16 de agosto, conjugado com o n.º 1 do artigo 98.º do CPA, pelo prazo de 30 dias, a partir do dia 25 de março, o Regulamento Municipal de Resíduos Urbanos e Limpeza Pública do Concelho de Angra do Heroísmo disponível em: https://angradoheroismo.pt/alteracao-ao-regulamento-municipal-de-residuos-urbanos-e-limpezapublica-do-concelho-de-angra-do-heroismo-em-consulta-publica/
+
+Os contributos devem ser endereçados para:
+
+Câmara Municipal de Angra do Heroísmo
+
+Praça Velha
+
+9701-857 Angra do Heroísmo
+
+ou
+
+angra@cmah.pt
+
+23 de março de 2020. - O Presidente da Câmara Municipal, José Gabriel do Álamo de Meneses.
+
+Portos dos Açores, S.A.

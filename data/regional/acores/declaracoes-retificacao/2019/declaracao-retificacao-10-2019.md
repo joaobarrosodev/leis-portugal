@@ -22,12 +22,11 @@ publication:
   series: I
   supplement: null
   pages: 2220-2222
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2019/07/25/123473747.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -48,18 +47,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-2019-123473747
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:20:09Z'
+  retrieved_at: '2026-12-23T01:21:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 72ebf9eae38bd6014ba38152a2e1e503f1c63b81c084055b53908be2974610f7
+  source_sha256: d5569da04f08c002a3b55022307db23a74895b6818ea3b5de803ee9a43dc6f7d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:20:09Z'
+  generated_at: '2026-12-23T01:21:08Z'
   notes: null
 reuse:
   status: permitted
@@ -75,15 +74,30 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:20:09Z'
+  checked_at: '2026-12-23T01:21:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 10/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Declaração de Retificação n.º 10/2019 de 25 de julho de 2019
+
+
+
+
+
+Nos termos dos n.ºs 1 e 2, do artigo 5.º do Decreto Legislativo Regional n.º 25/2003/A, de 27 de maio, alterado e republicado pelo Decreto Legislativo Regional n.º 14/2007/A, de 25 de junho, e no uso dos poderes que me foram delegados pelo Despacho n.º 2805/2016, de 06 de dezembro, publicado no n.º 233 da II Série do Jornal Oficial, declara-se que o Anexo da Portaria n.º 48/2019, de 1 de julho, que se encontra publicada no n.º 75, da I série, do Jornal Oficial, saiu com a seguinte inexatidão que, mediante declaração da entidade emitente, assim se retifica:
+
+
+
+Onde se lê:
+
+Anexos
+Anexo 1
+
+[Aceder ao PDF]

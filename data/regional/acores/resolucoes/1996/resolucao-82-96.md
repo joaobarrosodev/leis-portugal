@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '329'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-018-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-018-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/82-1996-30929506
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/82-1996-30929506
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-018-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5d722c1aa240e2c2bb3e52404e7ff5ae7c40c61474ffce85bb79452bcba228fe
+  source_sha256: 7120fdaab3577f9b166276bbcbab886c792f9f7bdeb236dfd0c1b66f5283aa7c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:26Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 82/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-018-S0.pdf)
+
+Considerando que a Secretaria Regional do Turismo e Ambiente necessita de um espaço, destinado a armazém da Delegação de Turismo em Lisboa, que seja preservado da humidade, para a devida conservação dos novos materiais promocionais em papel;
+
+Considerando que, com o arrendamento de um novo espaço, passa a ser dispensável a sala que aquela secretaria regional tem arrendada na Casa dos Açores em Lisboa;
+
+Considerando, por outro lado, que, de momento, se encontra disponível para arrendar um espaço sito à Rua Professor Mira Fernandes, Lote 184, Loja D, Freguesia do Beato, em Lisboa, propriedade da Turidac - Didáctica de Turismo, Lda., com a área de 178 m2;
+
+Considerando, finalmente, que o referido espaço tem uma boa localização, sendo relativamente central, com todas as vantagens inerentes.
+
+Assim, em execução do disposto no artigo 17.º do Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril, o Govemo resolve:
+
+1- Autorizar a Secretaria Regional do Turismo eAmbiente a celebrar o contrato de arrendamento do prédio urbano sito à Rua Professor Mira Fernandes, Lote 18 A, Loja D, freguesia do Beato, em Lisboa com o artigo matricial n.º 1601, que envolve o encargo mensal de 2750008. .
+
+2- Aprovar a respectiva minuta do contrato e delegar no Secretário Regional do Turismo eAmbiente os poderes para outorgar no mencionado contrato, em representação da Região Autónoma dos Açores.
+
+3- Este diploma entra imediatamente em vigor.
+
+Aprovada em Conselho, Vila Nova, Corvo, 19 de Abril de 1996.- O Presidente do Govemo, Alberto Madruga da Costa.

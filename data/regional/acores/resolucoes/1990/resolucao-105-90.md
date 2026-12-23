@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '388'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/105-1990-30942391
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/105-1990-30942391
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f2563fcc618961935c7dd971a973c4b1cf73f8ec27ab071755feb00de3a537a3
+  source_sha256: 364441aa7ea7ec99572aa009f90795965274e42a3e60e421c550964c09d331b4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,79 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:42Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 105/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-028-S0.pdf)
+
+A aplicação concreta de medidas de segurança contra incêndios, decorrente de instrumentos legais em vigor, como seja o regime instituído pelos Decretos-Leis n.º 61/90, de 1S de Fevereiro, e n.º 64/90, de 21 de Fevereiro, para estabelecimentos comerciais e edifícios de habitação, pressupõe que sejam previamente estudadas as necessárias adaptações, atendendo aos vários aspectos das competências e aos procedimentos práticos que se afiguram mais urgentes.
+
+Impõe-se, igualmente, a adaptação de medidas cautelares contra riscos de incêndio, adequadas às especificidades de centros urbanos antigos e deempreendimentos turísticos na Região, dependente de diploma regional que adapte as disposições contidas no Decreto Regulamentar n.º 8/89, de 21 de Março, easaprovadas pelo Decreto-Lei n.º 426/89, de 6 de Dezembro.
+
+Acresce, ainda, que, só com uma actuação articulada entre os vários departamentos regionais com competên-— cias legais nas matérias, se poderá alcançar os objectivos acima mencionados.
+
+Assim, ao abrigo do disposto no artigo 229.8, n.º 1, alínea g), da Constituição, o Governo resolve:
+
+1 - Criar um grupo de trabalho com o objectivo de elaborar as propostas de diplomas regionais que adaptem à Região as medidas de segurança contra incêndios.
+
+2 - O grupo de trabalho será constituído pelos seguintes elementos:
+
+a) Dois representantes da Secretaria Regional da Administração Interna, um dos quais serão inspector regional de Bombeiros, que coordenará;
+
+b) Um representante da Secretaria Regional da Educação e Cultura;
+
+c) Um representante da Secretaria Regional da Economia;
+
+d) Um representante da Secretaria Regional do Turismo e Ambiente;
+
+e) Dois representantes da Secretaria Regional da Habitação e Obras Públicas.
+
+aa DA
+
+P. trabalho
+
+468 413
+
+33R 100
+
+4s 281
+
+253 174
+
+89 700
+
+58 542
+
+329347
+
+172674 20
+
+312.000 165 600 ao
+
+37423 19.640 7
+
+uma 6475 8
+
+256.670 114403 4
+
+86 778 41450
+
+51054 28079
+
+3 - O grupo de trabalho deverá apresentar as propostas de diplomas no prazo de 180 dias, após a designação de todos os elementos que o integram.
+
+4 - O apoio logístico cadministrativo ao funcionamento do grupo de trabalho será prestado pela Secretaria Regional da Administração Interna.
+
+Aprovada em Conselho, Angra do Heroísmo, 20 de Junho de 1990. - O Presidente do Governo, João Bosco Mota Amaral.

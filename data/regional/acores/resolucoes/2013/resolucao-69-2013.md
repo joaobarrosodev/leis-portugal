@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '884'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-067-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-067-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/69-2013-31958988
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/69-2013-31958988
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-067-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bdf4992adf0b4ecb291ff6eb090d76889c80d84b33f06197fa0f1048f4647e51
+  source_sha256: c148d5dad07e50e3660137eed6f5cc7b28bd985e6deaa8227db07e5c59c89308
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:07Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 69/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-067-S0.pdf)
+
+O Decreto Legislativo Regional n.º 2/2013/A, de 22 de abril, que aprovou o Orçamento da Região Autónoma dos Açores para 2013, no seu artigo 33.º, autoriza o Governo Regional a conceder subsídios e outras formas de apoio a entidades públicas e privadas no âmbito de ações e projetos de desenvolvimento que visem a melhoria da qualidade de vida, tenham enquadramento nos objetivos do plano da Região, designadamente para construção e reabilitação de equipamentos e infraestruturas, e que revistam de interesse público;
+
+Considerando que foram requeridos à Secretaria Regional do Turismo e Transportes, por entidades públicas e privadas sem fins lucrativos, diversos apoios destinados à realização de obras e outros investimentos que contribuem para a promoção do desenvolvimento social e do bem-estar e qualidade de vida dos cidadãos, revestindo, por isso, inegável interesse público;
+
+Considerando que, nos termos dos n.ºs 5 e 6 do mencionado artigo 33.º, a concessão dos apoios é precedida de uma quantificação da despesa, devendo ser autorizada por resolução do Conselho do Governo Regional e formalizada mediante contrato-programa;
+
+Considerando, por fim, que alguns dos apoios a conceder terão uma execução plurianual, repartindo-se pelos anos económicos de 2013 e 2014.
+
+Assim, nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e do artigo 33.º do Decreto Legislativo Regional n.º 2/2013/A, de 22 de abril, o Conselho do Governo resolve:
+
+1- Autorizar a Secretaria Regional do Turismo e Transportes a conceder apoios financeiros a entidades públicas e privadas sem fins lucrativos, destinados à realização de obras diversas e outros investimentos de interesse público, no valor global de 2.357.646,00€.
+
+2- A despesa referida no número anterior será suportada pelas dotações do Capítulo 50, Programa 10, Projeto 15, Ação 2, e repartida pelos seguintes anos económicos:
+
+2013 – 1.600.900,00€;
+
+2014 – 756.746,00€.
+
+3- Os apoios financeiros a que se refere a presente resolução serão objeto de contrato-programa a celebrar as entidades beneficiárias e a Secretaria Regional do Turismo e Transportes, no qual devem ser previstos os direitos e obrigações das partes, as medidas de acompanhamento e controlo da aplicação do apoio concedido, bem como o regime sancionatório em caso de incumprimento.
+
+4- A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 12 de junho de 2013. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

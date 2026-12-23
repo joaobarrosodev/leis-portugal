@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '752'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/226-1996-30926416
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/226-1996-30926416
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cf9ecc8681be5004d12ad1606e15a4426b1abc37461a334390d08816a17848dd
+  source_sha256: 115e8e40aed51a8e512b183c5cb83bf3321af3466b5860dd574f636fc888c1dc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:51Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 226/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-039-S0.pdf)
+
+Ao abrigo do disposto no n.º 1 do artigo 2.º do Decreto-Lei
+
+n.º 124/94, de 18 de Maio, com a redacção dada pelo n.º 2 do
+
+artigo 41.º da Lei n.º 10-B/96, de 23 de Março, e tendo em
+
+conta o disposto no n.º 4 da Resolução n.º 225/96, de 26 de
+
+Setembro, o Governo resolve:
+
+1- Fixar as seguintes taxas do imposto sobre os produtos
+
+petrolíferos (ISP), aplicáveis na ilha de São Miguel:
+
+a) 910008, por 1000 |, aplicável à gasolina com teor
+
+de chumbo igual ou inferior a 0,013 g por litro,
+
+classificada pelos códigos da Nomenclatura
+
+Combinada (NC) 2710 00 27 a 2710 00 32;
+
+b) 955008, por 1000 |, aplicável à gasolina com teor a 271000 78, é fixada no limite mínimo previsto n.º 1 de chumbo superior a 0,013 g por litro, classifica- do artigo 2.º do Decreto-Lei n.º 124/94, de 18 de Maio, da pelos códigos NC 2710 00 34 a 2710 00 39; com a redacção dada pelo n.º 2 do artigo 41.º da Lei
+
+c) 150008, por 10001, aplicável ao petróleo, classi- n.º 10-B/96, de 23 de Março. ficado pelos códigos NC 2710 00 51 a 2710 00 59; 3- Apresente resolução entra em vigor no dia 1 de Outud) 265008, por 10001, aplicável ao gasóleo, classi- bro de 1996.
+
+ficado pelo código NC 2710 0069.
+
+Aprovada em Conselho, Angra do Heroismo, 16 de Setembro
+
+2- Ataxa aplicável ao fuelóleo com teor de enxofre supe- de 1996. - O Presidente do Governo, Alberto Romão Madruga rior a 1%, classificado pelos códigos NC 27100076 | da Costa.

@@ -17,17 +17,16 @@ official_date: '2019-09-17'
 publication_date: '2019-09-26'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 109/2019, de 2019-09-26, Pág. 2487 - 2488
-  number: 109/2019
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 109, de 2019-09-26, Pág. 2487 - 2488
+  number: '109'
   series: I
   supplement: null
   pages: 2487-2488
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2019/09/26/124973687.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -48,18 +47,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/102-2019-124973687
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:08:29Z'
+  retrieved_at: '2026-12-23T01:21:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7287c6dc44e4fcfce2d5abab2b0de9f4bbccac7e1d4b942a2dd91da47acdd167
+  source_sha256: e98c15ec836c6c3566c2cb5c8d7746163d7980e6ed88d65ab4b0a7bc9eaf0975
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:08:29Z'
+  generated_at: '2026-12-23T01:21:42Z'
   notes: null
 reuse:
   status: permitted
@@ -75,15 +74,34 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:29Z'
+  checked_at: '2026-12-23T01:21:42Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Resolução n.º 102/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Resolução do Conselho do Governo n.º 102/2019 de 26 de setembro de 2019
+
+O Muro das Nove Janelas, troço de um aqueduto entre a Lagoa do Canário e Ponta Delgada, sito na freguesia de Santo António, concelho de Ponta Delgada, constitui, no âmbito da conceção e qualidade construtiva utilitária da Região Autónoma, um exemplo de diferenciação, identidade, valorização territorial e de memória coletiva, a preservar e legar para as gerações futuras.
+
+Considerando que compete ao Governo dos Açores promover o investimento no estudo e preservação do património existente no Arquipélago e executar medidas cautelares de proteção e salvaguarda de bens imóveis do património regional, o Muro das Nove Janelas deve ser objeto de proteção através da sua classificação como bem imóvel de interesse público;
+
+Assim, nos termos do disposto nas alíneas a) e l) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e no n.º 1 do artigo 6.º do Decreto Legislativo Regional n.º 3/2015/A, de 4 de fevereiro, o Governo Regional resolve:
+
+1 - Classificar como bem imóvel de interesse público o Muro das Nove Janelas, freguesia de Santo António, concelho de Ponta Delgada.
+
+2 - A delimitação da área a classificar e da respetiva zona de proteção de cinquenta metros, estabelecida de acordo com n.º 1 do artigo 43.º da Lei n.º 107/2001, de 8 de setembro, por força do disposto no n.º 2 do artigo 30.º do Decreto Legislativo Regional n.º 3/2015/A, de 4 de fevereiro, consta da planta anexa à presente resolução e que dela faz parte integrante.
+
+3 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 17 de setembro de 2019. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+Anexos
+Anexo 1
+
+[Aceder ao PDF]

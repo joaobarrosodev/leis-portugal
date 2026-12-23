@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 1501-1502
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-064-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2016-064-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/106-2016-74173363
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/106-2016-74173363
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-064-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ea7699d98b72ef009f63eb4593340354f82daae90164753359828937b3402d76
+  source_sha256: 6ba9ef83598a5094b838bc81d0ab0a632757ec5acdc1a84d88d253ae7d0b387a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:48Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 106/2016
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2016-064-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária do lote 50 do loteamento dos Milagres, com a área de 266,12 m2, sito na Travessa dos Milagres, freguesia dos Arrifes, concelho de Ponta Delgada;
+
+Considerando que a Casa do Povo dos Arrifes solicitou a cedência, a título definitivo e gratuito, do lote acima identificado para implantação de um ginásio ao ar livre, no âmbito de um projeto apoiado pelo PRORURAL.
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, em conjugação com os artigos 6.º e seguintes do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, o Conselho do Governo resolve:
+
+1- Autorizar a cedência, a título definitivo e gratuito, à Casa do Povo dos Arrifes, do lote n.º 50 do loteamento dos Milagres, com a área de 266,12 m2, sito na Travessa dos Milagres, freguesia dos Arrifes, concelho de Ponta Delgada, inscrito na matriz predial urbana no artigo 3507.º, descrito na Conservatória do Registo Predial de Ponta Delgada sob o n.º 4268/20120403, e inscrito a favor da Região pela AP. 1 de 2006/01/25, Ap. 3 de 2006/01/25, AP. 10 2006/10/03 e AP. 11 de 2006/10/03, tendo por fim a implantação de um ginásio ao ar livre, de forma a promover o desporto e a ocupação de tempos livres, no âmbito de um projeto apoiado pelo PRORURAL;
+
+2- O lote de terreno ora cedido fica sujeito às restrições ao direito de propriedade previstas no artigo 8.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio.
+
+3- O auto de cessão, que será elaborado pela Direcção de Serviços do Património, constitui título bastante para efeitos de registo, cabendo ao Vice-Presidente do Governo Regional representar a Região no mesmo.
+
+4- A presente Resolução produz efeitos no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho.do Governo Regional, na Madalena, em 19 de maio de 2016. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

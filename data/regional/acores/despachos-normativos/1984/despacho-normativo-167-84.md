@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '488'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-037-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/167-1984-30985062
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/167-1984-30985062
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3e69cad9a10ec98f76adab932e6953c19e14fd64b5f3130606a99d1ed2cdb7f8
+  source_sha256: dbcbccbe8b7bc892ce90e5eb1b0e5a0ece2c0e6cb68f2542886a4b7b306aef5c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:00Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 167/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-037-S0.pdf)
+
+Considerando que o Decreto Legislativo Regional nº 3/84/A, de 13 de Janeiro, com a finalidade de controlar o crescimento dos efectivos da Administração Regional Autónoma dos Açores, congelou as admissões para lugares dos respectivos quadros ou além dos mesmos.
+
+Considerando a actuação da Secretaria Regional do Trabalho no domínio da formação profissional;
+
+Considerando que a referida actuação, determina a necessidade de dotar a Direcção Regional do Emprego
+
+e Formação Profissional dos Açores de pessoal;
+
+Nestes termos, determina-se, ao abrigo da alínea d)
+
+do nº 3 do artigo 2º do Decreto Legislativo Regional nº 3/84/A, de 13 de Janeiro, o seguinte:
+
+1 — É descongelada a admissão de pessoal para as seguintes carreiras da Secretaria Regional do Trabalho:
+
+a) Monitor de formação profissional de 2º classe
+
+— 2 lugares; .
+
+b) Técnico de emprego de 2º classe — 3 lugares
+
+2— O presente descongelamento tem a validade dos respectivos concursos de admissão.
+
+Presidência do Govemo e Secretarias Regionais dás Finanças e da Administração Pública, 5 de Setembro de 1984, — O Presidente do Governo Regional, João Bosco Mota Amaral. — O Secretário Regional das Finanças, Álvaro Cordeiro Dâmaso. — N Secretário Regional da Administração Pública, Carios Henrique Botelho Neves.

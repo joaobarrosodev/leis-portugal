@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '90'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7-1990-30932950
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7-1990-30932950
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f30b4f586378f93dae7f1647913a741010df68e68676b09dab8aa2285a41bb99
+  source_sha256: 3cba799a438ada723d69d93c49d25935f4e4d3c419427aac91110ddede392704
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:08Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-005-S0.pdf)
+
+Com o objectivo de racionalização dos contingentes portuários e consequente rendibilidade dos portos nacionais, foi estabelecido pela Portaria n.º 740/83, de 29 de Junho, um regime especial de reforma antecipada e bonificada dos trabalhadores portuários, que tem sido objecto de sucessivas prorrogações.
+
+Porque na Região Autónoma dos Açores também se verificavam os mesmos pressupostos que determinaram a criação daquele regime, idêntico procedimento tem sido adoptado pelo Governo da Região Autónoma dos Açores, sendo o último diploma emanado a Portaria n.º 11/89, de 14 de Março. «
+
+Tendo expirado em 31 de Dezembro de 1989a prorrogação operada por aquela Portaria e tendo em conta que os objectivos acima assinalados ainda não se encontram alcançados, torna-se necessário prolongar no tempo a aplicação daquele regime.
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais da Juventude e Recursos Humanos, da Saúde e Segurança Social, e da Economia, ao abrigo da alínea g) do n.º 1 do artigo
+
+229.8 da Constituição, o seguinte:
+
+1.º A vigência da Portaria n.º 70/86, de 14 de Outubro, é prorrogada até 31] de Dezembro de 1993.
+
+2.º O disposto no número anterior produz efeitos a partir do dia 1 de Janeiro de 1990.
+
+3.º Durante O prazo referido no número 1.8 não será permitida a admissão de novos trabalhadores no sector.
+
+Secretarias Regionais da Juventude e Recursos Humanos, da Saúde e Segurança Social e da Economia.
+
+Assinada em 2 de Janeiro de 1990.
+
+O Secretário Regional da Juventude e Recursos Humanos, Manuel Ribeiro Arruda. - O Secretário Regional da Saúde e Segurança Social, António Manuel Goulart Lemos de Meneses. - O Secretário Regional da Economia, Alvaro Cordeiro Dâmaso.
+
+ea ee rare temem
+
+[mm

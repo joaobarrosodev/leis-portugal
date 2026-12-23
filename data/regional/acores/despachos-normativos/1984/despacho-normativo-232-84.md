@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '658'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-045-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-045-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/232-1984-30986588
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/232-1984-30986588
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-045-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4b7f339d9cc50633023c6cfeef8b9e9c7180422e9f71d0df6168e7cdaa9afaca
+  source_sha256: 8820446a41cac364a2b767e116e6a26cba32589b74c9a3ac85ca0b38fec759b2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,151 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:05Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 232/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-045-S1.pdf)
+
+. = . transferências de verbas no orçamento da Secretaria Ao abrigo da resolução nº 253/84 do Govemo Regi- pa . onal dos Açores, de 27 de Setembro de 1984 e nos Regional das Finanças em vigor:
+
+( Contos )
+
+ANULAÇÕES
+
+REFORÇOS OU
+
+INSCRIÇÕES
+
+RUBRICAS
+
+SECRETARIA REGIONAL DAS
+
+14.00
+
+26.00
+
+27.00
+
+29.00
+
+30.00
+
+31.00
+
+38.00
+
+38.03
+
+38.03
+
+38.03
+
+44.00
+
+4h. 04
+
+44.09
+
+44.09
+
+14.00
+
+28.00
+
+30.00
+
+eae mei, e tm
+
+No.
+
+ES DE
+
+Ara
+
+(Contos)
+
+RUBRIGAS REFORÇOS OU INSCRIÇÕES
+
+FINANÇAS
+
+GABINETE DO SECRETÁRIO RE-GIONAL, SECRETARIA, GABINE TE TÉCNICO
+
+Deslocações-Compensação de “encargos
+
+Bens não duradouros-Consumos de secretaria
+
+Bens- não duradouros.Outros
+
+Aquisição de serviços-Locaição de bens
+
+Aquisição de serviços-Trans portes e comunicações Aquisição de serviços-Não especificados
+
+Transferências-Sector Públi co .
+
+Serviços. autôonomos
+
+Caixa Geral de Aposentações Serviços e estabelecimentos
+
+integrados no Serviço Regio nal de Saude
+
+Outras despesas correntes:
+
+Seguros de material
+
+Diversas:
+
+Outras provisões
+
+DELEGAÇÃO DA CONTABILIDADE PÚBLICA REGIONAL DE ANGRA DO HEROISMO
+
+Deslocações-Compensação de encargos
+
+“Aquisição de serviços-Encar gos das instalações
+
+Aquisição de serviços-Trans
+
+portes e comunicações
+
+DELEGAÇÃO DA CONTABILIDADE
+
+5 000
+
+251 063
+
+261 063
+
+Ne. REFORÇOS OU
+
+. ou, RUBRICAS INSCRIÇÕES Ala
+
+PÚBLICA REGIONAL DA HORTA
+
+( Contos )
+
+ANULAÇÕES
+
+Remunerações certas e perma
+
+nentes:
+
+Pessoal contratado não pertencente aos quadros
+
+01.04
+
+TOTAL 261 063
+
+Secretaria Regional das Finanças, 27 de Setembro de 1984. — O Secretário Regional das Finanças,
+
+Cordeiro Dâmaso.

@@ -74,11 +74,12 @@ O `rag/indice/indice-0712.sqlite` (checkout principal) leva o OCR do DRE e o `st
 
 Está tudo em [`reports/acores-texto.md`](reports/acores-texto.md). O catálogo do DRE não tinha texto nem PDF em 20.150 dos 23.980 registos. O DRE pôs entretanto texto em 364.
 
-- **Por aplicar no checkout principal:** os 273 em que a limpeza de nomes não cortou nada (`collect dre --refs reports/acores-texto-novo-sem-cortes.jsonl`). Depois valida-se e mede-se.
+- **Aplicados (23/12):** os 273 em que a limpeza de nomes não cortou nada (`collect dre --refs reports/acores-texto-novo-sem-cortes.jsonl`): 273 recolhidos, 0 falhas.
 - **Por rever:** 91 atos em que a limpeza cortou nomes ou não reconheceu muitas palavras. Os cortes automáticos também estragam topónimos («Madalena»).
 - **Recolhidos os números completos, desde 1977 (decisão do João, 22/12):** 17.364 dos 20.095 atos em falta estão cortados, 12.351 sem particulares à vista e 5.013 por rever. Os textos ficam em `recolhas/acores/`, fora do git. Até 2001 são OCR por corrigir, e os de 1977 a 1981 são os piores.
 - **Decidido (João, 23/12):** publicar todos os prontos, de 1977 a 2025, com aviso de OCR nos que vêm de digitalização. Não se pede cópia ao Jornal Oficial (João, 22/12).
-- **Por aplicar no checkout principal:** 12.048 textos (`collect joacores --aplicar FICHEIRO`; a lista está fora do git), depois dos 273 do DRE. Depois valida-se, mede-se e só então se mexe no índice.
+- **Aplicados (23/12):** 12.045 textos dos números completos (`collect joacores --aplicar FICHEIRO`; a lista está fora do git), 7.682 de OCR e 4.363 do próprio PDF. Saíram mais três depois de aplicados, por terem a morada de uma casa ligada a uma pessoa: voltaram a ter só os metadados. O acervo passou na validação sem erros.
+- **Falta:** medir e só então mexer no índice e publicar no Hugging Face.
 
 ## Texto em vigor contra o DRE: o que ficou por resolver (1/12)
 
@@ -188,6 +189,12 @@ O relatório está em `rag/resultados/lexifina-2026-12-01.md` (medido em local, 
   - **As outras recolhas não têm este defeito.** O DRE por datas dá código 1 com qualquer falha e volta a tentar o dia (os números 1 a 245 da 1.ª Série de 2026 estão todos no acervo, o que não prova que cada número esteja completo). O TC, a CNPD e a 2.ª Série releem a listagem inteira. Nestes três, uma falha parcial só ficava na lista de falhas; agora sai também um aviso.
 - **Lacunas conferidas:** uma falha nova não tem `nota`, e a execução fica a vermelho até alguém abrir a página, confirmar que é a fonte e escrever a nota (`reports/*_failures.jsonl`). É de propósito.
 - **3 só existem no sitemap** (o Regulamento n.º 470-A/2015, uma Declaração de Rectificação n.º 7/2022 `…-180477395` e o Decreto n.º 2069-D/1916, que é o 2609-D): não se sabe se existem; ficam com nota.
+- **Casos soltos, fechados a 23/12.** Dos 32 nacionais e 3 regionais que a comparação de 27/10 dava em falta, só a Declaração de Rectificação n.º 7/2022 `…-180477395` continua por identificar (ficha vazia no DRE, ver o ponto anterior). Os outros já estavam no acervo, quase todos com outra chave.
+  - **Ourém, Pombal e Vila de Rei:** publicam os regulamentos como editais, avisos e extratos, e não com o tipo «Regulamento». Da pesquisa do DR por emitente, com um assunto de regulamento, taxas, postura ou código de conduta, 205 já estavam no acervo e entraram os 177 que faltavam (projetos e consultas públicas incluídos). Vila de Rei só anuncia: o texto dos regulamentos está no site do município.
+  - **Os sitemaps do DRE não listam tudo:** 107 desses 177 não estão neles, entre eles o Edital n.º 242/2022 e a Deliberação n.º 129/2011, que são de tipos dados como completos. As percentagens de cobertura são face aos sitemaps, não face a tudo o que o DR publicou. Falta medir quanto falta no resto do país.
+  - **Tribunal Constitucional:** dos 13 acórdãos sem texto no site, o 652/2021 (extrato) e o 405/2004 vieram da 2.ª Série do DR. Os outros 11 não têm texto no site nem nas cópias do arquivo.pt que se conseguiram abrir, e o DR não os dá na pesquisa.
+- **2.ª Série de tipos que a atualização diária não pede, por decidir (João):** portarias, resoluções, despachos normativos e declarações de retificação da 2.ª Série, e o catálogo dos Açores, só entram com `collect dre --missing`. A 23/12 recolheram-se os que faltavam desde 27/10. Ficaram de fora 104 que o DR publica com nomes de pessoas (`reports/dre-2serie-com-nomes.jsonl`). Pôr estes tipos na atualização diária publicava esses nomes todos os dias. As deliberações, que já lá estão, também os trazem.
+- **Texto mudado por causa de dados pessoais (23/12):** o nome do recorrente no Acórdão n.º 405/2004 passou a iniciais, e saiu o endereço de correio de um trabalhador em avisos de Pombal. Cada registo di-lo em `notes`. Recolher outra vez estes registos repõe o original.
 
 ## Numeração dos artigos
 

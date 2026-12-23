@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '109'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-1989-30939870
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-1989-30939870
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7f19489556f0a54a137820edb2dfa0cb5d14cc1c37a3f7363e7b7d222831c173
+  source_sha256: 246f111544550b1063c92c64b415d623b219319e62bbf6a9bd3a59cf6fd616c6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:27Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-013-S0.pdf)
+
+Considerando que as telecomunicações são indispensáveis ao funcionamento do Serviço Regional de Protecção Civil dos Açores;
+
+Considerando ainda que, para esseefeito, é necessário pessoal que, trabalhando em regime de turnos, assegure durante 24h00 o referido sector.
+
+Nestes termos, manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais da Administração Interna e das Finanças e Planeamento, ao abrigo do nº. 1 do artigo 172. do Decreto-Lei nº.
+
+187/88, de 27 de Maio, o seguinte:
+
+É fixado em 25% o subsídio de turno a atribuir aos operadores de telecomunicações que prestam serviço em regime de turnos, com carácter permanente, no Serviço Regional de Protecção Civil dos Açores.
+
+3 de Março de 1989. O Secretário Regional da Administração Interna, Carlos Henrique da Costa Neves. O Secretário Regional das Finanças Plancamento, Gualter José Andrade Furtado.

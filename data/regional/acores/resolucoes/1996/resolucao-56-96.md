@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '218'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/56-1996-30928748
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/56-1996-30928748
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0af8eea001159b18c7db95d0c6d198d022bc9fb007670bddaaf1c0461bd6f2e3
+  source_sha256: c7289f5385ef9418b87560e6002b733ffa288ded93b2d3db362c65a031a8ab68
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:24Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 56/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-014-S0.pdf)
+
+Considerando que, através da Resolução n.º 100/93, de 23 de Setembro, o Governo definiu a afectação das verbas provenientes do Programa de Opções Específicas para fazer face ao Afastamento e à Insularidade da Madeira e dos Açores (Poseima), criado pela Decisão 91/315/CEE), do Conselho, de 26 de Junho de 1991, destinadas a compensar o sobrecusto do abastecimento petrolífero da Região;
+
+Considerando, por outro lado, que já foi recebida a totalidade da ajuda comunitária e que a Sociedade Geotérmica dos Açores (Sogeo), SA, apresentou um projecto de investimento, com o objectivo de complementar o financiamento da quarta sondagem geotérmica na zona de Cachaço--Lombadas (CL4), bem como as despesas inerentes à aquisição do equipamento de produção, justificativas do valor que perfaz 50% das verbas recebidas ao abrigo do Programa Poseima/Energia.
+
+Assim, nos termos do n.º 4 da Resolução n.º 100/93, de 23 de Setembro, o Governo resolve:
+
+1- Atribuir à Sociedade Geotérmica dos Açores - (Sogeo), SA, a comparticipação financeira, até ao montante de 729 755 683$, destinada a complementar o financiamento do furo geotérmico CL4, e as depesas inerentes à aquisição do equipamento de produção, de acordo com o projecto de investimento apresentado por aquela empresa.
+
+2- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Angra do Heroísmo, 20 de Março
+
+de 1996. - O Presidente do Governo, Alberto Romão Madruga da Costa.

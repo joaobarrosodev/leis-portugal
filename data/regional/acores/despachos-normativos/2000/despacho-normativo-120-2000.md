@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '978'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-044-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-044-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/120-2000-31091946
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/120-2000-31091946
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-044-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 318c59d2cbe4cdc7bc33761b272177025fe8f9104d3a7d1b2df5fae3be430c8e
+  source_sha256: a0a22972ac99f99599d9210da124f589eddf54ed273fa1ba9b5e2f5f6fb3d3b6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,87 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:48Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 120/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-044-S0.pdf)
+
+Por deliberação do conselho administrativo da Assembleia Legislativa Regional, na sua reunião de 13 de Setembro de 2000, foi autorizada a transferência de verbas no Orçamento para o ano 2000, que consta do mapa anexo.
+
+13 de Setembro de 2000. - O Presidente da Assembleia Legislativa Regional dos Açores, Humberto Trindade Borges de Melo.
+
+Código Designação inscrições Anulações (contos)
+
+Despesa
+
+01 01.00.00 Despesas com pessoal
+
+01.01.00 Remunerações certas e permanentes
+
+01.01.0105) Deputados 4.000
+
+01.01.07 Gratificações 10
+
+01.02.00 Abonos variáveis ou eventuais
+
+01.02.04 Ajudas de custo 6.510
+
+01.03.00 Segurança social
+
+01.03.04 Contribuições para a segurança social 2.500 “02.00.00 Aquisição de bens e serviços
+
+02.02.00 Bens não duradouros
+
+02.02.08 Consumos de secretaria 1.000
+
+02.03.00 Outros bens não duradouros 1.500
+
+02.03.01 Aguisição de serviços
+
+02.03.02 Encargos das instalações 10.000
+
+Designação
+
+Reforços
+
+inscrições
+
+(contos)
+
+Anulações
+
+02.03.06 Conservação de bens
+
+06.00.00 Comunicações
+
+06.03.00b) Outras despesas correntes
+
+06.03.0040) Apoio à actividade pariamentar
+
+06.03.00e) Cooperação parlamentar 7.000
+
+07.00.00 Custos sociais
+
+07.01.00 Aquisição de bens de capital
+
+07.01.03 Investimentos
+
+07.01.07 Edifícios 90.000
+
+07.01.08 Material de informática 35.000
+
+Maguinaria e equipamento 9.000
+
+Total - 103.510 103.510

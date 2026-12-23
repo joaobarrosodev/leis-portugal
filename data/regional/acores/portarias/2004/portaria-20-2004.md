@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '526'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-012-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/20-2004-31181263
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/20-2004-31181263
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6a3d110ccb78d8c319218dc70596e1d96f6ce69ca5cefc4fb71f9a3d47812682
+  source_sha256: 7976e34d4d52f5565c1b8ca663f3a07737104a58567b206e72d3f058f66a11d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,73 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:53Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 20/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-012-S0.pdf)
+
+O Decreto Legislativo Regional n.º 19/2001/A, de 12 de Novembro, alterado pelo Decreto Legislativo Regional n.º 16/2003/A, de 7 de Abril, procedeu à adaptação à Região Autónoma dos Açores do Estatuto do Artesão e da Unidade Produtiva Artesanal, constante do Decreto-Lei n.º 41/2001, de 9 de Fevereiro, alterado pelo Decreto-Lei n.º 110/2002, de 16 de Abril, cujo objectivo primordial consistiu na valorização e credibilização das actividades artesanais e na dignificação dos profissionais do sector.
+
+Importa agora regulamentar na Região as disposições contidas nos citados diplomas legais, à semelhança do que foi feito a nível nacional através da Portaria n.º 1193/2003, de 13 de Outubro, introduzindo algumas especificidades de regime ditadas pela realidade regional.
+
+Assim, ao abrigo da alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo, através do Secretário Regional da Economia, o seguinte:
+
+1.º
+
+Objecto
+
+A Portaria n.º 1193/2003, de 13 de Outubro, aplica-se na Região Autónoma dos Açores de acordo com as especificidades constantes do presente diploma.
+
+2.º
+
+Competências
+
+1 - As referências feitas na Portaria n.º 1193/2003, de 13 de Outubro, à Comissão Nacional para a Promoção dos Ofícios e das Microempresas Artesanais e ao respectivo grupo de trabalho reportam-se, na Região, ao Centro Regional de Apoio ao Artesanato, que actua na dependência da Secretaria Regional da Economia.
+
+2 - As referências feitas no ponto 2 do n.º 4 da Portaria n.º 1193/2003, de 13 de Outubro, à sede da Comissão referida no ponto anterior e às estruturas representativas dos artesãos e das unidades produtivas artesanais, reportam-
+
+-se na Região, respectivamente, ao Centro Regional de Apoio ao Artesanato e aos Serviços de Ilha da Secretaria Regional da Economia.
+
+3 - As referências feitas na Portaria n.º 1193/2003, de 13 de Outubro, ao Ministério da Agricultura, Desenvolvimento Rural e Pescas, reportam-se na Região à Direcção Regional do Desenvolvimento Agrário.
+
+4 - As referências feitas na Portaria n.º 1193/2003, de 13 de Outubro, ao Instituto Português de Conservação e Restauro reportam-se na Região à Direcção Regional de Cultura.
+
+3.º
+
+Procedimentos
+
+1- Os modelos de formulários e de cartas a que se referem os Anexos II, III, IV e V da Portaria n.º 1193/2003, de 13 de Outubro, são aplicáveis à Região de acordo com os modelos constantes dos Anexos I, II, III e IV à presente portaria.
+
+4.º
+
+Registo Regional do Artesanato
+
+1 - O Registo Regional do Artesanato estrutura-se de forma idêntica ao Regional Nacional de Artesanato.
+
+2 - Os elementos de informação constantes do Registo Regional são remetidos regularmente pelo Centro Regional de Apoio ao Artesanato à Comissão Nacional para a Promoção dos Ofícios e das Microempresas Artesanais, por forma a integrarem o Registo Nacional do Artesanato.
+
+Secretaria Regional da Economia.
+
+Assinada em 16 de Fevereiro de 2004.
+
+O Secretário Regional da Economia, Duarte José Botelho da Ponte.
+
+Anexo I
+
+Anexo II
+
+Anexo III
+
+Anexo IV

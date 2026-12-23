@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '398'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-024-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-024-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/85-1995-30929512
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/85-1995-30929512
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-024-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3fb0454420d8198afb1b4626ac2cf0b911c04620f8522b9a1102881f4f413290
+  source_sha256: dd0711ccc69c9053edea1f5c0217aff3e1a997a27a9e61e3fd87e514cb61dfd7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:27Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 85/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-024-S0.pdf)
+
+Considerando que, pela Resolução n.º 137/94, de 20 de Outubro, o Governo autorizou a abertura de um concurso público para, através da Secretaria Regional da Habitação, Obras Públicas, Transportes e Comunicações, se proceder à concessão da exploração da piscina natural da Maia, em Santa Maria, bem como aprovar a minuta do respectivo anúncio, programa de concurso e o caderno de encargos referentes ao mesmo;
+
+Considerando que o processo do referido concurso enfermava de deficiências técnicas, nomeadamente na redacção de algumas das cláusulas da minuta do contrato e na definição das obrigações do concedente.
+
+Assim, no uso das competências que lhe são conferidas pelas alíneas h) e 0) do artigo 56.º do Estatuto Político--Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Anular o concurso público para, através da Secretaria Regional da Habitação, Obras Públicas, Transportes e Comunicações, se proceder à concessão da exploração da piscina natural da Maia - Vila do Porto - Santa Maria, autorizado pela Resolução n.º 137/94, de 20 de Outubro.
+
+2- Considerar o concurso referido no número anterior, e agora anulado, como uma fase de pré-selecção do universo de candidatos à citada concessão.
+
+3- Autorizar a consulta, por negociação, de acordo com o disposto na alinea d) do n.º 1 e no n.º 5, do artigo 31.º do Decreto-Lei n.º 55/95, de 29 de Março, aos candidatos pré-seleccionados, nos termos do número anterior.
+
+4- Aprovar os pressupostos contratuais e a minuta do respectivo contrato.
+
+Aprovada em Conselho, Madalena, Pico, 8 de Junho de 1995. - O Presidente do Governo, João Bosco Mota Amaral.

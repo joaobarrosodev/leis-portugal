@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '980'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-044-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-044-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/35-2000-31104611
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/35-2000-31104611
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-044-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e7d71fb58c741180da14d8c500864571ae8ca8aaea06ccff3a6efe28476c9b02
+  source_sha256: a0a22972ac99f99599d9210da124f589eddf54ed273fa1ba9b5e2f5f6fb3d3b6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:23Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 35/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-044-S0.pdf)
+
+A Resolução n.º 162/2000, de 12 de Outubro, que aprova projectos de investimento nó âmbito do Subsistema de Apoio à Actividade Local dos Açores (SIRALA), publicado no Jornal Oficial, | série, n.º 41, de 12 de Outubro de 2000, p.945, contém uma incorrecção no incentivo atribuído ao promotor.
+
+Assim, onde se lê:
+
+“ Incentivo — 5 966 400800 “,
+
+deverá ler-se:
+
+“ Incentivo — 5 996 400$00 \*.
+
+24 de Outubro de 2000 . — O Secretário-Geral, António de Oliveira Rodrigues.

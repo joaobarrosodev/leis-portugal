@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '2'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-001-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-001-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/2-1978-31006285
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/2-1978-31006285
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-001-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 98153603448915c304949eba83f50f595a21015d160186c0e88d606a0dc5c8ad
+  source_sha256: da866a5df20aae58eab64fb1895e66da6785b4e4bdb63cab27c3b337f7aff770
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:48Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 2/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-001-S0.pdf)
+
+O Governo Regional reunido em 11 de Janeiro de 1978, levando em consideração que não existe, a nível.
+
+Açores, qualquer estabelecimento onde seja professado o ensino da música e dança e considerando ainda que, com o desaparecimento da Junta Geral de Ponta Delgada, a situação do Conservatório Regional daquela cidade, tem de ser necessariamente revista, uma vez que era daquele corpo Administrativo que provinham as mais importantes dotações para assegurar o seu funcionamento, resolveu:
+
+1— A Secretaria Regional de Educacão e Cultura . chama a sia responsabilidade da manutenção do Conservatório Regional:
+
+2 — O Conservatório passa a designar-se Consgrvatório Regional dos Açores, funcionamento em três secções, em Ponta Delgada, Angra do Heroísmo e Horta;
+
+3— A secção de Ponta Delgada será constituída pelo Conservatório Regional daquela cidade, que para o efeito cessa de existir como tal, integrando todo o seu património conforme deliberação tomada pela respectiva direcção, na nova estrutura;
+
+4— Os quadros de pessoal necessários ao regular e eficaz funcionamento do Conservatório Regional dos Açores serão aprovados por portaria conjunta do Secretário Regional da Educação e Cultura, Secretário Regional da Administração Pública e Secretário Regional de Finanças;
+
+5 — O funcionamento interno do Conservatório Re- -
+
+gional será regulado por portária regulamentar
+
+Secretário Regional da Educação e Cultura.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '676'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-044-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-044-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/61-1994-30925790
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/61-1994-30925790
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-044-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ceb93b048113f27f1bb5f8b265a9f31bc0d8a4003eb9b4e823b55884e0dda03f
+  source_sha256: 945eb2d28d6be1ae0d123c7c261ba32cbcb89b1202e818d2f080ab7d22cea76f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:06Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 61/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-044-S0.pdf)
+
+Considerando que a oferta de batata temporã de consumo excedeu largamente a quantidade fixada pela Portaria n.º 37//94, de 28 de Julho;
+
+Considerando que o mercado do continente português continua a ser o principal mercado de consumo;
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+\*º-Qn.º 1 do artigo 2.º da Portaria n.º 37/94, de 28 de Julho, passa a ter a seguinte redacção:
+
+“Artigo 2.º
+
+1.0 subsídio aplica-se a um quantitativo máximo de
+
+1.800 toneladas de batata de consumo e vigorará de 41 de Julho a 30 de Setembro de 1994."
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 18 de Outubro de 1994.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.
+
+Presidência do Govemo - Despacho Normativo n.º 205/94 - Aprova o orçamento do Instituto de Acção Social.
+
+Secretaria Regional da Agricultura e Pescas - Portaria n.º 52/94 - Regulamenta o regime de compensação dos custos suplementares, gerados pela ultraperifericidade,
+
+Foi publicado um suplemento ao Jornal Oficial, | série, | ao escoamento de determinados produtos da pesca dos n.º 39, de 29 de Setembro de 1994, inserindo o seguinte: Açores.
+
+Suplementos

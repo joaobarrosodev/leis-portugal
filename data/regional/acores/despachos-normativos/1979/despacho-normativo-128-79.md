@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '274'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/128-1979-31001543
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/128-1979-31001543
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bb92a1800d0ce01829d2b4df46130acfb077c13aca3e7fb4d38b66a11e1f3494
+  source_sha256: 361d31619195280d5971b1a1eec305015390f9157022cb6b968e479368c8882f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,157 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:01Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 128/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-031-S0.pdf)
+
+Ao abrigo da resolução n.º 106/79 do Governo Regional dos Açores, de 26 de Outubro de 1979 e nos termos do artigo 3.º do Decreto Regulamentar Regional n.º 23/77/A, de 4 de Agosto, são efectuadas as seguintes transferências de verbas no Orçamento da Secretaria Regional do Equipamento Social em vigor:
+
+DRÇOS
+
+CAP. |ART.| N.º | AL. RUBRICAS OU ANLLAÇÕES INSCRIÇÕES
+
+SECRETARIA REGIONAL DO EQUIPAMENTO SOCIAL 1 GABINETE DO SECRETÁRIO REGIONAL, GABINETE
+
+TÉENICO, DIRECÇÃO DOS SERVIÇOS LABORATORIAIS E REPARTIÇÃO DOS SERVIÇOS ADMINISTRATIVOS :
+
+Despesas correntes
+
+9 Deslocações-Compensação de encargos . 100 000800
+
+16 Bens não duradouros-Consumos de secretaria 100 000300
+
+20 Aquisição de serviços-Transportes e comunicações 500 000800
+
+2 Aquisição de serviços-Não especificados 390 000$00
+
+DIRECÇÃO REGIONAL DE OBRAS PÚBLICAS E EQUIPAMEN TO
+
+Despesas corr-ntes
+
+Prestações directas-Previdência social Outras prestações directas
+
+Bens duradouros
+
+20 000800
+
+40 000500
+
+Bens não duradouros-Alimentação, roupas e calçado 20 000840
+
+n :
+
+44 Aquisição de serviços-Transportes e comunicações a 200 000$00
+
+DIRECÇÃO DE OBRAS PÚBLICAS DE ANGRA DO HEROÍSMO]
+
+Despesas correntes
+
+Remunerações certas « permanentes
+
+Salários do pessoal eventual 30 U00SUO !
+
+I
+
+ue
+
+Horas extraordinarias tUU 000500
+
+Alimentação e alojamento
+
+Subsidio de refeição 50 000500
+
+Deslocações-Compensaçao de encargos 50 000500
+
+Bens duradouros 100 000500
+
+Bens não duradouros-Outros VM COUSOO Aquisição de serviços-Não especificados 150 UVUSOO
+
+DIRECÇÃO DE OBRAS PUBLICAS DA HORTA .
+
+Despesas correntes
+
+Bens duradouros . 10 000500 !
+
+Aquisição de serviços-Transportes e comunicações 100 000500 : :
+
+PARQUE DE MÁQUINAS DE PONTA DELGADA
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+4 Subsídios de férias e de Natal 200 Q0USC
+
+| Horas extraordinárias 30 00080U ,
+
+Prestações directas-Previdência social
+
+Iv
+
+AOS
+
+Deslocações-Compensação de encargos te V0OS00
+
+1 Abono de família | Zu DOOS0O |
+
+kens duradouros | 24 v00S0U
+
+Bens não duradouros-Consumos de secretaria 24 000S00
+
+DIRECÇÃO REGIONAL DE HABITAÇÃO, URBANISMO E AM BIENTE
+
+Despesas correntes
+
+57 | 1
+
+6s
+
+Transferências-Sector público , 2 do d00S0M
+
+PROGRAMA-ESTRAGOS CAUSADOS PELOS TEMPORAIS
+
+Despesas correntes
+
+Outras despesas correntes : 3 SOM CISCO
+
+Despesas de capital |
+
+Transferências-Sector Público 4 500 000800 |
+
+Outras despesas de capital
+
+i
+
+!
+
+. .
+
+INVESTIMENTOS DO PLANO |
+
+|
+
+Edo CURAS URLS
+
+TOTAL 390 QUOS0O ELTUTNTTR
+
+ADEDEZEMBRO DL ND
+
+Secretarias Ré
+
+ionais das Finanças e do Equipamento Social, 26 de Outubro de 1979. — O Secretário
+
+Regional das Finanças, Raul Gomes dos Santos. — O Secretário Regional do Equipamento Social, João Bemardo Pacheco Rodrigues. :

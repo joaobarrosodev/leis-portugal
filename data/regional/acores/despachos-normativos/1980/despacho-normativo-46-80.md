@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '221'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/46-1980-30997591
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/46-1980-30997591
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 92a4eeb5809e0f423382259bd8b96c0c8e7c62e8b66996cfa9453fa9fbd95c04
+  source_sha256: 57f23717b60602342881eb0bf5f71b5fcebd24a4b1354a300e29d67f859e346c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:42Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 46/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-020-S0.pdf)
+
+Considerando estarem reunidas as condições necessárias, com a reorganização do Serviço de doentes em Lisboa, para conseguir uma melhor eficácia do serviço e maior rapidez no tratamento dos doentes originários da Região.
+
+Considerando que a actualização das diárias concedidas com doentes e acompanhantes é fundamental para proporcionar aos mesmos uma satisfação mínima no respeitante a alojamento e alimentação.
+
+Determino que aos doentes e seus acompanhantes sejam atribuídas as quantias, até ao máximo de:
+
+Pensão completa -- 600$00
+
+Alojamento .. 350$00
+
+Estadia em casa de família . -. 300$00
+
+Almoço e jantar (cada) ... «. 130$00
+
+Secretaria Regional dos Assuntos Sociais, 8 de Maio de 1980. — O Secretário Regional dos Assuntos Sociais, Maria de Fátima da Silva Oliveira.

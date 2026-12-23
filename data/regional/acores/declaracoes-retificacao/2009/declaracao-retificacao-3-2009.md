@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '1604'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-082-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-082-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-2009-31617433
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-2009-31617433
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-082-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c1bc146fd5af1da67feda73b7ea9251fb100352a2ff84bfd8b480f932602506e
+  source_sha256: 9f779428c20a64ee4c2f57b767106b4f31cb58645679e24d1b3a123496da0287
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:58Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 3/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-082-S0.pdf)
+
+Considerando que no n.º 2 do artigo 4.º do Anexo constante da Resolução do Conselho do Governo n.º 82/2009, de 15 de Maio, que autoriza a celebração de um contrato-programa, entre a Região Autónoma dos Açores e a APIA – Agência para a Promoção do Investimento dos Açores, EPE, destinado a regular os termos em que esta fica habilitada a praticar os actos jurídicos e operações materiais correspondentes ao exercício das suas atribuições, publicada no Jornal Oficial, I série, n.º 77, de 15 de Maio de 2009, se verificou um lapso gramatical, nos termos do artigo 5.º do Decreto Legislativo Regional n.º 14/2007/A de 25 de Junho, procede-se à seguinte rectificação:
+
+Ponto Único:
+
+O n.º 2 do artigo 4.º do Anexo constante da Resolução n.º 82/2009, de 15 de Maio, passa a ler-se como se segue:
+
+“A RAA obriga-se a transferir a comparticipação financeira referida no número anterior até 31 de Maio de 2009.”
+
+15 de Maio de 2009. - O Chefe do Gabinete, Luis Jorge de Araújo Soares.

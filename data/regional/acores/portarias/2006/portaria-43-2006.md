@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '770'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-021-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/43-2006-31322756
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/43-2006-31322756
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 341ee4f26f6122609f307d51cd79d8458b89603273ce61faed0a01976855735c
+  source_sha256: cce0791f1d40a1209f9d9c23af434efc90e63e7748fc8070c06e605cd3989a57
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,87 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:11Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 43/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-021-S0.pdf)
+
+Considerando a Portaria n.º 23/2004, de 25 de Março, que regulamenta a ajuda ao abastecimento dos Açores em animais reprodutores de raça pura das espécies suína e ovina/caprina prevista no Regulamento (CE) n.º 1453/2001, do Conselho, de 28 de Junho de 2001;
+
+Considerando que é necessário proceder a algumas alterações ao regime ali previsto;
+
+Assim, ao abrigo da alínea a) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional dos Açores, pelos Secretários Regionais da Agricultura e Florestas e da Economia, determina o seguinte:
+
+###### Artigo 1.º
+
+As alíneas do n.º 2 do artigo 3.º da Portaria n.º 23/2004, de 25 de Março passam a ter a seguinte redacção:
+
+“Artigo 3.º
+
+a) ..........…......................................................................
+
+b) …................................................................................
+
+c) …................................................................................
+
+d) …................................................................................
+
+- .................................................................................
+
+- .................................................................................
+
+2– O pedido de emissão do certificado de ajuda deverá ser acompanhado com os seguintes elementos:
+
+a) …................................................................................
+
+b) …................................................................................
+
+c) …................................................................................
+
+d) Certificado de inscrição dos animais, relativamente aos quais se requer o pedido da ajuda,
+
+no Livro Genealógico da respectiva raça, no
+
+país de origem;
+
+e) O previsto na alínea anterior poderá, em situação devidamente justificada, ser substituído por
+
+certificado de inscrição dos animais no Registo Zootécnico da respectiva raça, desde que seja
+
+assegurada a pureza dos mesmos por declaração do respectivo Secretário Técnico;
+
+f) Compromisso escrito do requerente em manter os reprodutores adquiridos ao abrigo deste
+
+regime, por um período mínimo de dois anos,
+
+na sua exploração agrícola;
+
+g) Declaração a indicar a exploração ou explorações de destino dos animais;
+
+h) Declaração emitida pelos Serviços de Desenvolvimento Agrário das respectivas ilhas de que as raças que pretendem adquirir são as mais
+
+adequadas à Região.
+
+###### Artigo 2.º
+
+As alterações constantes da presente Portaria produzem efeitos a partir da data da sua assinatura.
+
+Secretarias Regionais da Economia e da Agricultura e Florestas.
+
+Assinada em 24 de Abril de 2006.
+
+O Secretário Regional da Economia, Duarte José Botelho da Ponte. - O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

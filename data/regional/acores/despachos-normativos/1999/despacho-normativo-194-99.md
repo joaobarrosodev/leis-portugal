@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1060'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/194-1999-31015807
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/194-1999-31015807
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6bdfec2f7039809b01e695bf4e826af3eebafacbd3246666c46e36f4342a7ab8
+  source_sha256: 871d3594ee700744e1ef69753623640c542ddb9a3454b9f7d0cafe0b92ae9890
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:02Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 194/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-035-S0.pdf)
+
+Nos termos do artigo 2.º do Decreto Legislativo Regional n.º 19-A/98/A, de 31 de Dezembro, do n.º 4 do artigo 4.º do Decreto Legislativo Regional n.º 29-A/96/A, de 3 de Dezembro, e do n.º 1 do artigo 7.º do Decreto Regulamentar Regional n.º 2-A/99/A, de 16 de Março, por proposta dos Secretários Regionais da Presidência para as Finanças e Planeamento e da tutela, determino:
+
+1.A aprovação dos orçamentos para 1999 dos seguintes serviços autónomos:
+
+Unidades: (Contos)
+
+Organismo Orçamento Receita Despesa
+
+Correntes Capital Contas Correntes Capital Contas
+
+de Ordem de Ordem
+
+Junta Autónoma do
+
+Porto de Ponta Delgada 1.º supl. -66.184 -343.066 - 60.450 -470.000 - Junta Autónoma
+
+do Porto de Angra do 132.370 - 79.000 53.370 -
+
+Heroismo 1.º supl. -
+
+Junta Autónoma
+
+do Porto da Horta 1.º supl. - 17.000 - 17.000 - -
+
+Fundo Escolar da
+
+Area Escolar de
+
+S. Carlos 1.º supl. - 3.829 - 600 3.229 -
+
+Fundo Escolar da
+
+Escola Básica 3/S
+
+da Ribeira Grande .º supl. 5.330 24.678 - 19.452 10.556 -
+
+25 de Agosto de 1999. - O Presidente do Governo, Carios Manuel Martins do Vale César.

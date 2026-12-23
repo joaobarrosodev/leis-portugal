@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '538'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/84-1988-30932914
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/84-1988-30932914
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0296bc256d080554efd69e703c79fe4db13fabb6042c3cb4a3976767c4573505
+  source_sha256: e4c11a375c08943f329704d3a98a7bcdb55ccdfe918dbc2c6a53d4e40ae77dfe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,75 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:31Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 84/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-029-S0.pdf)
+
+Considerando que as mensalidades praticadas pelos Estabelecimentos de Ensino Particular (E.F.Ps.) da Região são, anualmente, alteradas consoante as per tugens de aumento das Tabelas Salariais das C.C.
+
+Trabalho;
+
+Considerando que, por isso, se torna necessário proceder a algumas rectificações às comparticipações a conceder aos E.E.Ps. com Contratos Simples;
+
+Considerando que, face à inflação anual, se deve proceder, também, ao reajustamento do valor de cupitação máxima do agregado familiar.
+
+Assim:
+
+Determina-se, ao abrigo do nº 2 do artigo 103º do Decreto-Lei nº 553/80, de 21 de Novembro, aplicado à Região pelo Decreto Regulamentar Regional nº 35/81/A, de 21 de Julho, o seguinte:
+
+E —- A redução de mensalidade, a quese refereo ponto
+
+4.1] do Despacho Normativo nº 132/81, de 29 de Dezembro, será de:
+
+aj 2.000$ na Educação Pré-Escolar;
+
+bj 42004 nos Ensinos
+
+Secundário.
+
+Primário, Preparatório e
+
+2- O valor de capitação mensal, a que alude o ponto
+
+5.4 do mesmo Despacho Normativo, é fixado em
+
+10.000$.
+
+3 — Para O cálculo da capitação, serão aplicadas as disposições dos artigos 2º a 7º da Portarian? 49/87, de 25 de Agosto.
+
+4 - A redução, a que se refere o ponto 5 do jácitado Despacho Normativo nº 132/81, também poderá ser requerida pelos encarregados de educação de dois ou mais educandos e freguentarem os E.E.Ps. desde que a Ração do respectivo agregado familiar não exceda
+
+12.5008.
+
+Ss. A redução acima mencionada poderá atingir, por cada educando, um valor máximo de 1.000$, conforme se indica no quadro seguinte:
+
+li 000$01 |11 500$01 a | 12 000$01 a
+
+11 500$00 | 12 000$00 12 500$00
+
+2 3 3
+
+ou + ou +
+
+500%) 550$ | 4008$ 350%
+
+—— TO
+
+6 - São revogados os pontos 3, 4€e 4.1 do Despacho Normativo nº 75/85, de 2 de Julho, bem como o ponto 2 do Despacho Normativo nº 95/86, de 19 de Agosto.
+
+7 - O presente Despacho Normativo produz efeitos a partir do próximo ano lectivo de 1988/89, inclusivé.
+
+30 de Maio de 1988. O Secretário Regional das Finanças, Raúl Gomes dos Santos. O Secretário Regional da Educação e Cultura, António Maria Ornelas Ourique Mendes.

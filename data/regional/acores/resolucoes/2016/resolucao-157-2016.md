@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 4142-4143
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-148-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2016-148-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/157-2016-105589478
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/157-2016-105589478
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-148-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 38d81b87b4677fa16ff24502699284948fa1e4a644b19c719ee442d3951fc817
+  source_sha256: 7c0af16800a853eb78651d613e587ad36f300b4c01533f65b3572c5908a7fde6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:55Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 157/2016
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2016-148-S0.pdf)
+
+Considerando a Resolução do Conselho do Governo n.º 64/2016, de 30 de março, que criou uma linha de apoio destinada a compensar os encargos financeiros bancários, com juros e imposto de selo, relativos a empréstimos aplicados em investimentos nas explorações agrícolas da Região, designada por SAFIAGRI III;
+
+Considerando que a referida Resolução estabeleceu que o montante global do crédito abrangido pelo SAFIAGRI III não poderia exceder os € 80.000.000,00 (oitenta milhões de euros);
+
+Considerando que as candidaturas rececionadas no primeiro período perfazem um montante de aproximadamente €120.000.000,00 (cento e vinte milhões de euros);
+
+Considerando que o segundo período de candidaturas só terá lugar no ano de 2017.
+
+Nos termos das alíneas a) e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1- Alterar o n.º 6 da Resolução do Conselho do Governo n.º 64/2016, de 30 de março, que passa a ter a seguinte redação:
+
+“6- O montante global do crédito abrangido pelo SAFIAGRI III não pode exceder €
+
+140.000.000,00 (cento e quarenta milhões de euros).”
+
+2- A presente Resolução entra em vigor no dia seguinte ao da sua publicação e produz efeitos à data de entrada em vigor da Resolução do Conselho do Governo n.º 64/2016, de 30 de março.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 16 de dezembro de 2016. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

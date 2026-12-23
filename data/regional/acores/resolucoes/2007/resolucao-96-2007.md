@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '4038'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-059-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-059-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/96-2007-31452576
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/96-2007-31452576
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-059-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f04ac3055a007dd2d373c77e7cd25de39b33c663a06f7f2890e97ebb4d6c5c4f
+  source_sha256: c1494a90bcb557d97872a3d0d3e9f8c33dccecb0ec5861a2f088ca37fb73dea4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:41Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 96/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-059-S0.pdf)
+
+O Decreto Regulamentar Regional n.º 29/2000/A, de 13 de Setembro, veio regulamentar os apoios a conceder pela Administração Regional Autónoma ao funcionamento do Mercado Social de Emprego na Região Autónoma dos Açores.
+
+Considerando que, no âmbito duma política assente no emprego protegido, o referido diploma prevê a atribuição de apoios às Empresas de Inserção, nas modalidades de apoios ao funcionamento, ao investimento e à integração de trabalhadores.
+
+Nos termos do n.º 1 do artigo 7.º, em conjugação com o disposto nos artigos 17.º e seguintes do Decreto Regulamentar Regional n.º 29/2000/A, de 13 de Setembro, sob proposta do Secretário Regional da Educação e Ciência, e mediante o parecer favorável da Comissão Regional do Mercado Social de Emprego, o Conselho do Governo resolve:
+
+7. Atribuir à Norte Crescente – Associação de Desenvolvimento Local, I.P.S.S., pessoa colectiva n.º 512 078 424, com sede na Rua do Rosário, n.º 15, freguesia de Santo António, concelho de Ponta Delgada, à qual foi reconhecido o estatuto de empresa de inserção, no âmbito do Mercado Social de Emprego, um apoio financeiro no montante total de € 55.592,52 (Cinquenta e cinco mil, quinhentos e noventa e dois euros e cinquenta e dois cêntimos), referente ao processo de inserção de três desempregados em situação de desfavorecimento face ao mercado de trabalho, discriminado da seguinte forma:
+
+a) Apoio financeiro ao investimento
+
+i)Montante não reembolsável - € 15.507,42 (quinze mil quinhentos e sete euros e quarenta e dois cêntimos);
+
+ii)Montante reembolsável - € 7.753,70, sob a forma de empréstimo, sem juros, por sete anos, incluindo dois de carência (sete mil setecentos e cinquenta e três euros e setenta cêntimos).
+
+b) Apoio financeiro ao funcionamento
+
+i)Comparticipação da remuneração decorrente de três contratos de trabalho a termo certo com a duração de 24 meses - € 32.331,40 (trinta e dois mil trezentos e um euros e quarenta cêntimos) sendo ajustado em cada ano civil ao valor do salário mínimo, com o acréscimo previsto para a Região.
+
+8. Atribuir à CRESAÇOR – Cooperativa Regional de Economia Solidária, C.R.L, pessoa colectiva n.º 512 049 718, com sede na Rua de São João de Deus – Casa de Saúde de S. Miguel, freguesia de Fajã de Baixo, concelho de Ponta Delgada, à qual foi reconhecido o estatuto de empresa de inserção, no âmbito do Mercado Social de Emprego, um apoio financeiro no montante total de € 19.449,60 (Dezanove mil, quatrocentos e quarenta e nove euros e sessenta cêntimos), referente ao processo de integração de quatro desempregados em situação de desfavorecimento face ao mercado de trabalho, discriminado da seguinte forma:
+
+a) Prémio de integração
+
+i)Comparticipação da remuneração decorrente referente da integração de quatro trabalhadores mediante a conversão dos contratos de trabalho a termo em contratos de trabalho sem termo - € 19.449,60 (Dezanove mil, quatrocentos e quarenta e nove euros e sessenta cêntimos).
+
+9. Os apoios referidos nos números anteriores constituem encargo do orçamento privativo do Fundo Regional do Emprego.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 11 de Setembro de 2007. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

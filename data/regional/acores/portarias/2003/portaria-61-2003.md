@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1002'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-031-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/61-2003-31148366
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/61-2003-31148366
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 34c40c42e8b0ffcc7f932446909285e0fd49e147273a8fb199265cb5c7cf9f26
+  source_sha256: 2fd6c406020dfdf926dde94cd23f960baacf6eadbdcadf09d1fb9036cf2f808d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,49 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:47Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 61/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-031-S0.pdf)
+
+Considerando a Portaria n.º 68/99, de 10 de Agosto, com as alterações introduzidas pela Portaria n.º 82/99, de 25 de Novembro, Portaria n.º 19/2000, de 23 de Março, Portaria n.º 64/2000, de 14 de Setembro, Portaria n.º 34/2001, de 21 de Junho e Portaria n.º 68/2002, de 18 de Julho, que atribui uma comparticipação aos proprietários de bovinos portadores de tumores malignos;
+
+Considerando que é necessário proceder a algumas alterações do regime ali previsto;
+
+Assim, ao abrigo da alínea z) do artigo 60.º do Estatuto Político Administrativo da Região Autónoma dos Açores, manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+São alterados os artigos 1.º e 3.º da Portaria n.º 68/99, de 10 de Agosto, com as alterações introduzidas pela Portaria n.º 82/99, de 25 de Novembro, Portaria n.º 19/2000 de 23 de Março, Portaria n.º 64/2000 de 14 de Setembro, Portaria n.º 34/2001, de 21 de Junho e a Portaria n.º 68//2002, de 18 de Julho, que passa a ter a seguinte redacção:
+
+“Artigo 1º
+
+1 – Aos proprietários de bovinos portadores de tumores malignos, identificados externamente ou no matadouro e abatidos até 31 de Dezembro de 2001, é devida uma comparticipação financeira no valor de 300 •.
+
+Artigo 3.º
+
+Só estão abrangidos pela presente Portaria os bovinos abatidos ao abrigo do artigo 1.º, cujos requerimentos previstos no artigo anterior tenham dado entrada nos Serviços da Direcção Regional do Desenvolvimento Agrário, até à data da publicação da presente Portaria.”.
+
+###### Artigo 2.º
+
+O presente diploma entra em vigor no dia imediato ao da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 10 de Julho de 2003.
+
+O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.

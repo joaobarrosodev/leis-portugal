@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '207'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14-1991-30933612
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14-1991-30933612
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5ddbd0cbc763c823909473da5c7c6a71aee263682bfbf4f9a6c010a33962a7a8
+  source_sha256: ef7fa10f0629dc37a8a34a4c07bcb1124073d97505a5649321fea931228bdeab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,71 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:10Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-009-S0.pdf)
+
+Considerando a Portaria n.º 40/90, de 31 de Julho, que estabelece o calendário venatório para a ilha de São Miguel;
+
+Considerando a situação especial verificada com o coelho, o qual foi fortemente atingido por uma epidemia que o reduziu consideravelmente;
+
+Assim, ao abrigo do disposto no artigo 40.8, n.º 1, do Decreto Regulamentar Regional n.º 4/85/A, de 27 de Março, manda o
+
+Govemo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas o seguinte:
+
+###### Artigo 1.º
+
+O artiço 2.º da Portaria n.º 40/90, de 31 de Julho, passa a ter a seguinte redacção:
+
+“É definida uma zona de caça ao coelho, na área compreendida entre a Estrada Regional n.º 1 - 13 e as
+
+barrocas do mar, com excepção dos concelhos de Vila Franca do Campo, Povoação e Nordeste”.
+
+###### Artigo 2.º
+
+O anexo da Portaria n.º 40/90, de 31 de Julho, passa a ter a seguinte redacção:
+
+“Coelho - Toda a época venatória, apenas aos domingos.
+
+Narceja e pato - apenas aos domingos a contar do primeiro domingo de Novembro ao último domingo de Janeiro.
+
+Pombo da rocha - apenas aos domingos e feriados nacionais, até ao último domingo de Janeiro.
+
+Pombo da rocha - apenas aos domingos e feriados nacionais, até ao último domingo de Fevereiro”.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 31 de Janeiro de 1991.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.
+
+PRESIDÊNCIA DO CONSELHO
+
+DE MINISTROS
+
+Declaração
+
+Para os devidos efeitos se declara que o Decreto Regulamentar Regional n.º 1/91/A, publicado no Diário da República,
+
+14-B série, n.º 10, de 12 de Janeiro de 1991, cujo original se encontra arquivado nesta Secretaria-Geral, saiu com a seguinte inexactidão, que assim se rectfica:
+
+Ko artigo 14.º (Subsídios e adiantamentos), onde se lá:
+
+“A atribuição de subsídios a fundo perdido ou reembolsáveis a quaisquer entidades,” deve ler-se “A atribuição do subsídios reembolsáveis a quaisquer entidades,”. -
+
+Secretaria-Geral da Presidência do Conselho de Ministros, 21 de Janeiro de 1991. - O Secretário-Geral, França Martins.
