@@ -12,7 +12,7 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 - `scripts/ocr/cortar_nomes.py` (novo) corta só o que é de particulares e deixa o resto do diploma. O `aplicar_lidos.py` recusa uma lista que não tenha passado por ele.
 - `scripts/ocr/corte_duro.py` (novo) dá um segundo corte aos retidos: tudo o que tem forma de nome e não se prova público passa a iniciais.
 - `cortar_partes.py`: a assinatura deixa de incluir o texto que o OCR lhe colou, onde podia haver nomes.
-- Os 49.219 textos prontos entraram no `data/` a 23/12 (`reports/ocr-dre-1910-1959.md`). Os retidos por nomes continuam só com a ligação ao PDF.
+- Entraram no `data/` a 23/12 os textos de 62.383 dos 67.800 diplomas (92 %): 49.219 primeiro e os 13.164 que tinham nomes depois de um segundo corte (`reports/ocr-dre-1910-1959.md`). Os outros 5.417 continuam só com o sumário e a ligação ao PDF.
 
 ### Todos os atos da 2.ª Série recolhidos do DRE saem sem dados de particulares
 - A limpeza que só servia as portarias, resoluções, despachos normativos e retificações aplica-se agora a qualquer ato da 2.ª Série gravado por `collect dre` (também com `--ref`), pela atualização diária e pela recolha semanal dos consolidados, incluindo os ficheiros `.versoes.json`.
