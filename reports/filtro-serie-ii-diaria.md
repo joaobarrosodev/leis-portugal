@@ -66,16 +66,18 @@ Para ver se a correção deixava passar particulares, compararam-se as duas vers
 - As que estão ao pé de um cargo foram verificadas por programa (cargo público ou assinatura junto do nome). Leram-se as 135 que o programa não confirmou e 130 das outras, ao acaso.
 - **Não se viu nenhum nome de particular.** São titulares de cargos públicos, lugares, ruas, escolas, unidades de saúde e autores citados.
 
+Uma segunda correção deixou de cortar taxas («Cão de Companhia»), campos de formulários e escolas abreviadas em tabelas, com mais 3.594 passagens de volta. Ao vê-las apareceu uma **fuga**: um nome no fim da linha acima de quem abre ou assina o ato lia-se como parte desse nome e ficava à vista, numas execuções e noutras não. Foi corrigida e comparou-se outra vez: mudaram 36 dos 19.078 atos. Em pelo menos dois ficava um nome que não é de um titular de cargo público; os outros são sobretudo de titulares de cargos, prémios e equipamentos com nome de pessoa.
+
 Atos com algum corte, por tipo, com as regras finais:
 
 | Tipo | 2023 | 2024 | 2026 |
 |---|--:|--:|--:|
-| Deliberação | 490 de 618 | 661 de 824 | 732 de 882 |
-| Edital | 1.570 de 2.091 | 1.339 de 1.852 | 402 de 583 |
-| Regulamento | 377 de 1.335 | 427 de 1.476 | 479 de 1.685 |
-| Aviso | 258 de 330 | 292 de 359 | 231 de 272 |
+| Deliberação | 490 de 618 | 660 de 824 | 731 de 882 |
+| Edital | 1.568 de 2.091 | 1.337 de 1.852 | 401 de 583 |
+| Regulamento | 360 de 1.335 | 400 de 1.476 | 450 de 1.685 |
+| Aviso | 259 de 330 | 292 de 359 | 231 de 272 |
 | Aviso (extrato) | 52 de 136 | 81 de 193 | 64 de 136 |
-| Despacho | 257 de 466 | 170 de 283 | 52 de 97 |
+| Despacho | 257 de 466 | 167 de 283 | 52 de 97 |
 | Despacho (extrato) | 46 de 52 | 61 de 63 | 64 de 65 |
 | Declaração | 36 de 58 | 58 de 85 | 35 de 41 |
 
