@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '78'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/5-1999-31013787
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/5-1999-31013787
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:04:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 30fd57c1bf3766c07a4631ffc598366156edc5d0e063dafa08c325dd7157fdf8
+  source_sha256: dd256f54a0508c2506ebb1227d308218d4d9304e47e681b51cf6364d2b533fb4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,81 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:04:52Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 5/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-004-S0.pdf)
+
+O Despacho Normativo n.º 338/98, de 24 de Dezembro, que autoriza a transferência de verbas no orçamento em vigor da Assembleia Legislativa Regional publicado no Jornal Oficial, | série, n.º 52, de 24 de Dezembro de 1998, p. 1458 contém uma incorrecção que se rectifica. n
+
+Assim, onde se lê:
+
+Despesa
+
+ot 01.00.00 Despesas com pessoal
+
+01.02.00 Abonos variáveis ou eventuais
+
+01.02.02 Horas extraordinárias
+
+01.02.04 Ajudas de custo
+
+deverá ler-se:
+
+01.00.00
+
+01.02.00
+
+01.02.02
+
+01.02.04
+
+Despesas com pessoal
+
+Horas extraordinárias
+
+Ajudas de custo
+
+Designação
+
+Designação
+
+Despesa
+
+Abonos variáveis ou eventuais
+
+Reforços
+
+inscrições
+
+(contos)
+
+Anulações
+
+(contos)
+
+Reforços
+
+inscrições
+
+(contos)
+
+Anulações
+
+(contos)
+
+11 de Janeiro de 1999. — O Director de Serviços, L... F... R... X... M....
+
+tortboithdccmrMMo Ne

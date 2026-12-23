@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '254'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/113-1997-30901642
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/113-1997-30901642
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fb879bc75f1a711f006a5ca40dcafc223a6d75d911dca1f61d3ab2383bba6046
+  source_sha256: d3fa2dc618a08b92c167a9397a7f038ca56fb7be9e284c89177300c272589bbe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:13Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 113/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-019-S0.pdf)
+
+Considerando a elevada densidade do coelho bravo nas zonas do interior da ilha Terceira;
+
+Considerando a necessidade de ser poceder à correcção da sua densidade populacional, tendo em vista a salvaguarda das culturas agrícolas, silvícolas e pecuárias;
+
+Considerando que o calendário venatório, aprovado pela Portaria n.º 41/96, de 4 de Julho, bem como o Despacho Normativo n.º 179/96, de 5 de Setembro se revelaram insuficientes para evitar aqueles prejuízos;
+
+Assim, ao abrigo do n.º 7 do artigo 13.º da Portaria n.º 8/194, de 21 de Abril, determino o seguinte:
+
+1. É permitida, na ilha Terceira, a caça ao coelho com uso de candeio em todos os terrenos privados e nas áreas de pastagem do Perímetro Florestal, até 30 de Junho de 1997.
+
+2. É autorizada, até à mesma data, a captura do coelho com uso de "laço” nos terrenos de culturas situados na parte Oeste da ilha Terceira, na área delimitada a Poente pelo Pico C... V..., e caminhos
+
+florestais da C... V..., da R... e R...
+
+das Cinco, e a Norte pela R... da L..., caminho da Queimada - Arrochela, caminho do Tamujal -
+
+- C..., caminho da Caparica e Rua Longa até às barrocas do mar.
+
+3. É revogado o Despacho Normativo n.º 179/96, de 5 de Setembro.
+
+4. O presente diploma entra imediatamente em vigor.
+
+29 de Abril de 1997. - O Secretário Regional da Agricultura, Pescas e Ambiente, F... R... R... L....

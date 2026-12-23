@@ -22,12 +22,13 @@ publication:
   series: II
   supplement: null
   pages: 12002-12002
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2018-226-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2018-226-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/6-2018-117112585
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/6-2018-117112585
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2018-226-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fbfae480f638853bb7605bb002971fcaa2e28175b193760bab08595d29d1d10e
+  source_sha256: b03af028ee5f65d25ac46ba6a479a23f70096cbb2f6255d48fba5771105e71ca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:51Z'
+  checked_at: '2026-12-23T21:58:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 6/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2018-226-S0.pdf)
+
+Por despacho da Vogal do Conselho Diretivo do Instituto da Segurança Social dos Açores, IPRA, de 15 de novembro de 2018.
+
+Declaração (extrato)
+
+Declara-se, em conformidade com o disposto no Estatuto das Instituições Particulares de Solidariedade Social, aprovado pelo Decreto-Lei n.º 119/83, de 25 de fevereiro, na redação do Decreto-Lei n.º 172-A/2014, de 14 de novembro, adaptado pelo Decreto Legislativo Regional n.º 26/84/A, de 28 de agosto, à Região Autónoma dos Açores, e no Regulamento do Registo das Instituições Particulares de Solidariedade Social e Instituições Equiparadas, aprovado pela Portaria n.º 25/2014, de 21 de abril, que se procedeu ao registo definitivo por averbamento da alteração parcial dos estatutos do Centro Comunitário do Espírito Santo da Vila Nova, reconhecido como pessoa coletiva de utilidade pública, por despacho de autorização do registo do Diretor Regional da Solidariedade Social, datado 15 de novembro de 2018.
+
+O registo foi lavrado pelo averbamento n.º 1, à inscrição n.º 43, a fls. 50 do livro das Associações de Solidariedade Social, datado de 18 de novembro de 2018.
+
+20 de novembro de 2018. - A Vogal do Conselho Diretivo, .
+
+E... S...

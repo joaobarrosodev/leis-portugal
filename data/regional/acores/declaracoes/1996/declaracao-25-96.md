@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '734'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/25-1996-30897551
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/25-1996-30897551
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:03:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 55a820356e2439c6ae9555290a7fc75ecdb43109e6cc8c112d957184fd8eae2c
+  source_sha256: c30189a0225bd88d02198cfba601dbae64f587a038613a8af97dcd4c3b734991
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:03:55Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 25/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-038-S0.pdf)
+
+A Resolução n.º 184/96, de 29 de Agosto, que autoriza a adjudicação da empreitada de construção do porto de recreio de Angra do Heroismo, publicada no Jornal Oficial | série. n.º 35. de 29 de Agosto de 1996. p. 688, contém uma inexatidão no seu ponto 2 que se rectifica
+
+Assim, onde se lê:
+
+“2 - Autoriza a adjudicação à firma SOMAGUE - Sociedade de Construções SA, da empreitada de construção do porto de recreio de Angra do Heroismo, pelo preço de 1 549 987 5608 acrescidos do IVA, à taxa legal em vigor, no valor de 61 999 5028, e pelo prazo de execução de 24 meses.”,
+
+deverá ler-se:
+
+“2 - Autorizar a Junta Autónoma do Porto de Angra do Heroismo a adjudicar à firma SOMAGUE - Sociedade de Construções SA, a empreitada de construção do porto de recreio de Angra do Heroismo, pelo preço de 1 549 987 5608 acrescidos do IVA, à taxa legal em vigor, no valor de 61 999 5028, e pelo prazo de execução de 24 meses”.
+
+12 de Setembro de 1996.- O Secretário-Geral, R... N... S... L....

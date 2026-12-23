@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '958'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/50-2006-31351284
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/50-2006-31351284
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4d014c2eabf89fbc75454174d249012269bb86f498f78ae306d737dba33f587a
+  source_sha256: 623741b48554afa4b919e505634e5e8e993dabedfb00f41b74761874fb759b69
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,119 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 7
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:11Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 50/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-026-S0.pdf)
+
+Ao abrigo do disposto no n.º 1 do artigo 15.º de Decreto Legislativo Regional n.º 11/92/A de 15 de Abril, manda o Governo da Região Autónoma dos Açores pelo Secretário Regional da Agricultura e Florestas o seguinte:
+
+###### Artigo 1.º
+
+1 - É aprovado o calendário venatório da Ilha de Santa Maria, que consta do anexo à presente portaria e dela faz parte integrante.
+
+2 - O calendário venatório aprovado nos termos do número anterior é válido para a época venatória de 2006/2007, a qual se inicia a 1 de Julho de 2006 e termina a 30 de Junho de 2007.
+
+###### Artigo 2.º
+
+1 – O calendário venatório, constante do anexo à presente portaria, vigora em toda a Ilha de Santa Maria, incluindo as áreas do perímetro Florestal.
+
+2 – É definida uma zona de caça ao coelho, delimitada interiormente por uma linha que, partindo do C... da P...
+
+F..., segue pela Estrada Regional da P... até Almagreira, cruzamento do C... do M..., seguindo pela Estrada de Almagreira até ao cruzamento do Caminho das Courelas, derivando por este até à Estrada Regional de São Pedro, derivando por esta até ao cruzamento do C... da R... A... (Caminho da Copeira de São Pedro) seguindo por este até ao Caminho dos Piquinhos, derivando por este até à C... J... T..., cruzamento com a Estrada Regional, seguindo por esta, passando pelas Bananeiras até ao C... do R..., seguindo por este até às B... do M....
+
+3 – A zona definida na alínea 2 será designada por “Zona Alta”
+
+A zona exterior à definida na alínea 2 será designada por “Zona Baixa”
+
+###### Artigo 3.º
+
+1 - Na presente época venatória é restringida a caça às seguintes espécies:
+
+COELHO – São definidos 3 períodos de caça ao coelho:
+
+1.º Período
+
+Zona Alta – Às Quintas-Feiras, Domingos e Feriados Nacionais e Regionais, desde o nascer do sol até ao por do sol, com o limite de 15 (quinze) peças por dia e por caçador.
+
+2.º Período
+
+Zona Alta e Zona Baixa – Às Quintas-feiras, Domingos e Feriados Nacionais e Regionais, desde o nascer do sol até às 12 horas, com o limite de 10 (dez) peças por dia e por caçador.
+
+3.º Período
+
+Zona Alta – Às Quintas-Feiras, Domingos e Feriados Nacionais e Regionais, desde o nascer do sol até ao por do sol, com o limite máximo de 15 (quinze) peças por dia e por caçador.
+
+POMBO DA ROCHA – São definidos 3 períodos de caça ao pombo da rocha:
+
+1.º Período
+
+Zona Alta – Às Quintas-Feiras, Domingos e Feriados Nacionais e Regionais, desde o nascer do sol até ao por do sol, com o limite de 20 (Vinte) peças por dia e por caçador.
+
+2.º Período
+
+Zona Alta e Zona Baixa – Às Quintas-Feiras, Domingos e Feriados Nacionais e Regionais, desde o nascer do sol até às 12 horas, com o limite de 20 (vinte) peças por dia e por caçador.
+
+3.º Período
+
+Zona Alta – Às Quintas-Feiras, Domingos e Feriados Nacionais e Regionais, desde o nascer do sol até ao por do sol, com o limite máximo de 20 (Vinte) peças por dia e por caçador.
+
+P...
+
+Z... B...
+
+Às Quintas-Feiras, D... e Feriados Nacionais e Regionais, desde o nascer do sol até às 12 horas, com o limite máximo de 2 (duas) peças por dia e por caçador.
+
+2 – É proibida a caça ao pombo da rocha com utilização de barco.
+
+3 – Na presente época venatória é proibida a caça com uso de furão.
+
+###### Artigo 4.º
+
+É proibido todo e qualquer acto venatório na Reserva Integral de Caça, aprovada pelo Decreto Regulamentar Regional n.º 12/2001/A, de 26 de Outubro.
+
+###### Artigo 5.º
+
+Na época venatória 2006/2007, é proibida a caça da codorniz e da perdiz vermelha.
+
+###### Artigo 6.º
+
+É revogada a Portaria n.º 55/2005, de 30 de Junho.
+
+###### Artigo 7.º
+
+A presente portaria entra em vigor no dia 1 de Julho de Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 8 de Junho de 2006.
+
+O Secretário Regional da Agricultura e Florestas, Noé [nome].
+
+Anexo
+
+Calendário Venatório da Ilha de Santa M...
+
+C... e P... da R...:
+
+1.º Período – Do dia 1 de Julho de 2006 até ao último Domingo de Setembro, na zona delimitada no n.º 2 do artigo
+
+2.º (Zona Alta).
+
+2.º Período – Do primeiro Domingo de Outubro de 2006, até ao último Domingo de Dezembro, em toda a ilha, (Zona Alta e Zona Baixa).
+
+3.º Período – Do primeiro Domingo de Janeiro de 2007 até ao dia 30 de Junho na zona delimitada no n.º 2 da 2.º (Zona Alta).
+
+P... – Do primeiro Domingo de Outubro, de 2006, até ao ultimo Domingo de Dezembro, apenas na Zona Baixa.

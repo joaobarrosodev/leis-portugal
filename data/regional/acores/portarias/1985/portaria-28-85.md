@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '136'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/28-1985-30975162
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/28-1985-30975162
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d63084b0ac6f3986d9aa753f5413d26bbcdab6df0369ea56247ab0adce5245da
+  source_sha256: 401193ba87aba0881eec81ea539b12c07a93005e97802bd9589e17862b1b21a0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:08Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 28/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-015-S0.pdf)
+
+O aumento constante e progressivo dos factores de
+
+agravamento que intervém nos custos de exploração
+
+da Empresa das Lanchas do Pico, Lda. nomeadamente, salários, combustíveis e lubrificantes, impõem a necessidade de proceder à revisão do tarifário que vem
+
+sendo praticado por aquela Empresa, entre as ilhas do
+
+Faial e co Pico.
+
+Assim, manda o Governo Regional dos Açores, através das Secretarias Regionais dos Transportes e Turismo e do Comércio e Indústria, ao abrigo do disposto na alinea d) do artº. 229º. da Constituição, o seguinte:
+
+1 — O preço dos transportes marítimos de passageiros entre as ilhas do Faial e do Pico no serviço prestado pela Empresa de Lanchas do Pico,
+
+Lda., passa a ser, em cada um dos sentidos o
+
+seguinte:
+
+Horta — M... M... — Horta ........... 150800
+
+2 — Atarifa do número anterior inclui as importâncias
+
+relativas ao imposto de selo e taxas portuárias.
+
+3 — Este diploma entra em vigor a partir de 1 de Abril
+
+de 1985, conforme foi aprovado em Conselho do
+
+Governo de 27 de Março de 1985.
+
+Secretarias Regionais dos Transportes e Turismo e
+
+do Comércio e Indústria, 28 de Março de 1985. — O
+
+Secretário Regional dos Transportes e Turismo, [nome]. — O Secretário Regional do Comércio e Indústria, António Clemente da Costa Santos.

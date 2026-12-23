@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '424'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-036-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-036-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/112-1980-31002272
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/112-1980-31002272
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-036-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9bda1163eb5f0fecc9a530aec4480626872c109840f6fa9318db33e8f4d99f32
+  source_sha256: d034db6bb9700d561967215ec0326c49c2a8cff081060302d8df5457d961b657
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,73 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:05Z'
+  checked_at: '2026-12-23T21:58:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 112/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-036-S1.pdf)
+
+Ao abrigo do disposto nos art.ºs. n.ºs. 36.º e 51.º do Decreto-Lei n.º 149-A/78, de 19 de Junho, os Secretários Regionais das Finanças e do Comércio e Indústria determinam o seguinte:
+
+1— O tabaco produzido no Continente para o
+
+consumo na Região Autónoma dos Açores, terá Os preços que constam do mapa anexo.
+
+2 — As condições de comercialização do tabaco referido no número anterior são iguais às fixadas para o tabaco de idêntico tipo fiscal, produzido na Região Autónoma dos Açores para consumo na mesma.
+
+3 — O presente despacho entra em vigor no dia 1 de Outubro de 1980, e revoga o despacho conjunto dos Secretários Regionais das Finanças e do Comércio e Indústria de 20 de Agosto de 1979, publicado no Jornal Oficial, II Série, n.º 30 de 27 de Setembro de 1979.
+
+Secretarias Regionais das Finanças e do Comércio e Indústria, 30 de Setembro de 1980. — O Secretário Regional das Finanças, Raul Gomes dos Santos. — Ro) Secretário Regional do Comércio e Indústria, A...
+
+N... de V....
+
+S... REGIONAIS DAS FINANÇAS E DO COMÉRCIO E INDÚSTRIA
+
+ANEXO
+
+CIGARROS SEM FILTRO
+
+Português Suave
+
+20-20-20
+
+CIGARROS COM FILTRO NORMAL
+
+Porto
+
+Ritz
+
+SG
+
+SG V...
+
+R... K... S... N... K... S...
+
+SG G...
+
+C....
+
+S... G... «Pack»
+
+Português Suave (Long S...)
+
+CIGARROS COM FILTRO ESPECIAL
+
+S...
+
+S... Regionais das Finanças e do Comércio e Indústria, 30 de Setembro de 1980. — O Secretário Regional das Finanças, Raul Gomes dos Santos. — O Secretário Regional do Comércio e Indústria, A...
+
+N... de V....
+
+B... T... OA A— I:\<OÊf£?£rr fiIrõ=õRTZHHEWT?TÚUEEE

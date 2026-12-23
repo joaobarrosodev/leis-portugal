@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '726'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/201-1992-30943071
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/201-1992-30943071
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2d1675e2f8a8d4e19fa9308c5bdedc9afd6bfa5f457f5d9aebe499ad216ff295
+  source_sha256: 10e7404f5222e9d47114ac047516319cebf03a731d9f25ad324133309c1a6d8a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:52Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 201/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-038-S0.pdf)
+
+Considerando que a falta de terrenos devidamente urbanizados constitui sério entrave ao desenvolvimento do programa habitacional;
+
+Considerando que a cedência de terrenos em condições de preço que não ultrapasse os respectivos custos reais e os das infraestruturas que tiverem sido introduzidas, contribuirá para dinamizar a construção habitacional de carácter social;
+
+Considerando, por último, as negociações preliminares levadas a efeitos pela Secretaria Regional da Habitação e Obras Públicas, com base em orientações devidamente aprovadas.
+
+Assim, no uso da faculdade conferida pelo artigo 56.%, alinea h), do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Autorizar a cedência à Firma Construções C... &... C..., a título definitivo e ao abrigo do disposto no Decreto Legislativo Regional n.º 16/90/A, de 8 de Agosto, de seis parcelas de terreno, para a construção
+
+E
+
+E]
+
+tdttoltoOOolJ[———————————
+
+de outros tantos blocos multitamiliares, em regime de custos controlados, num total de 1 325,60 metros quadrados, a destacar do prédio sito ao ..., descrito na Conservatória do Registo Predial de Vila Franca do Campo com o n.º .../...
+
+e omisso na respectiva matriz predial, por se destinar a construção urbana.
+
+2- Os lotes acima citados têm, respectivamente, as seguintes áreas:
+
+Lote nº .... 226,20 m2
+
+Lote nº .... 226,20 m2
+
+Lote nº .... 226,20 m2
+
+Lote nº .... 194,80 m2
+
+Lote nº .... 226,20 m2
+
+tote nº 6. 226,20 m2
+
+3 - Aprovar a minuta do respectivo contrato de cessão, bem como os requisitos e condições que deverão ser observados, no tocante aos seguintes aspectos:
+
+a) Projecto;
+
+b) Caderno de encargos;
+
+c) Obrigações da Secretaria Regional da Habitação e Obras Públicas;
+
+d) Cometcialização das habitações e garagens, e preços de venda.
+
+4 - Delegar poderes nos directores regionais do Tesouro e da Habitação, para outorgarem no mencionado contrato é no auto de cessão dos referidos lotes de terreno, em nome e em representação da Região Autónoma dos Açores.
+
+Aprovada em Conselho, Ponta Delgada, 8 de Setembro de 1992. - O Presidente do Governo, João Bosco Mota Amaral,

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '166'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-013-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-013-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/23-a-1986-30968261
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/23-a-1986-30968261
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-013-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e58422ca5afca8a054a63a39f65612e21453650bfea10bca02bce2810d147bee
+  source_sha256: c7876d40fa19192a23f07bd8979d3921cd0280d2a5148412b3db8d6ebd1d7739
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,447 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:57Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 23-A/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-013-S1.pdf)
+
+Fixa os ovos valores de cornarcialização do tabaco manufacturado na Região.
+
+DE D... DTD CADA DIR [nome]
+
+SECRETARIAS REGIONAIS DAS FINANÇAS E DO COMERCIO E INDUSTRIA
+
+Portaria Nº. 23-4/86
+
+O substancial aumento verificado nos custos de produção do tabaco manufacturado, com especial incidência nas matérias primas e subsidiárias, exige que se proceda à revisão dos preços de venda ao público, de modo a reequilibrar a exploração das empresas regionais.
+
+Por outro lado, alterou-se as condições e margens de comercialização, ajustando-as, à situação real de tesouraria das empresas, nomeadamente no que respeita à periodicidade do pagamento dos impostos Ad.
+
+Valorem e Específico aplicados sobre o tabaco.
+
+A harmonização do regime tributário efectuado por força da adesão de Portugal à C.E.E., implicou também que se extinguissem as taxas que constituíam receita do Fundo Regional de Abastecimento de acordo com a Portaria Nº. 44/85.
+
+Nestes termos manda o Governo Regional dos Açores pelos Secretários Regionais das Finanças e do Comércio e Indústria ao abrigo da alínea d) do Artº.
+
+229º. da Constituição o seguinte:
+
+1º. A Comercialização do Tabaco Manufacturado na Região Autónoma dos Açores para consumo na mesma fica sujeita aos preços de venda ao público constantes do quadro | a IV anexos ao presente diploma.
+
+2º. As margens de comercialização a conceder pelos fabricantes na venda do produto para consumo na Região são os constantes do quadro V.
+
+4º. Este diploma entra em vigor no dia 15 de Abri de
+
+Secretarias Regionais das Finanças e do Comércio e Indústria, 2 de Abril de 1986. — O Secretário Regional das Finanças, [nome]. — O Secretário Regional do Comércio e Indústria, A... C...
+
+S....
+
+Q...
+
+PREÇOS DE VENDA AO PÚBLICO DOS CIGARROS
+
+Marcas
+
+Cigarros s/filtro:
+
+A...
+
+C...
+
+C...
+
+C...
+
+C...
+
+Popular
+
+Populares
+
+St? Justa
+
+S... R...
+
+S...? M... S... S. L... T... V... A... M... A... B... V... C... C... s/filtro
+
+E1 - R...
+
+Ilha Verde
+
+Insular
+
+S... C... C... c/filtro:
+
+Aeroporto
+
+Além Mar
+
+Alto M...
+
+M...
+
+(
+
+(
+
+(
+
+(
+
+(
+
+PR o o a
+
+8o
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+mm)
+
+(Unidade de Venda)
+
+Preço de Venda ao Público
+
+65$00
+
+65$00
+
+65$00
+
+65$00
+
+65$00
+
+65$00
+
+65$00
+
+65$00
+
+65$00
+
+65$00
+
+65$00
+
+65$00
+
+65$00
+
+65$00
+
+65$00
+
+82$50
+
+82$50
+
+82$50
+
+82$50
+
+82$50
+
+82$50
+
+82$50
+
+82$50
+
+82$50
+
+82$50
+
+95$00
+
+95$00
+
+95$00
+
+L... eee
+
+Alva (70 mm) 95$00 Apolo 20 C 70 mm) 95$00 Boa Viagem (70 mm) 95$00 C... ( 70 mm) 95$00 Casino (70 mm) 95$00 Curdos (70 mm) 95$00 F... (70 mm) 95$00 Gold F... (70 mm) 95$00 Insular C 70 mm) 95$00 M... (70 mm) 95$00 Stê Justa ( 70 mm) 95$00 Alto Mar ( 80 mm) 95$00 Apolo 20 ( 80 mm) 95$00 C... ( 80 mm) 95$00 Curdos ( 80 mm) 95$00 D... ( 80 mm) 95$00 E1 - R... ( 80 mm) 95$00 Século ( 80 mm) 95400 Tirol ( 80 mm) 95$00 075 ( 80 mm) 95$00 Aeroporto ( 84 mm) 97850 Além Mar ( 84 mm) 97$50 Casino ( 84 mm) 97$50 D... ( 84 mm) 97$50 Gold F... ( 84 mm) 97450 Apolo 20 Box ( 80 mm) 105$00 Ss G (70 mm) 105$00 S G G... ( 84 mm) 107$50 Apolo 20 Light ( 80 mm) 110$00 QUADRO!
+
+PREÇO DE VENDA AO PÚBLICO DE PICADOS (por unidades de venda) Marcas Embalagens até 25 Embalagem de 25g. ate 40g.
+
+Conquistador 45800 72850
+
+Combatente 45$00 72850
+
+E...
+
+F...
+
+F...
+
+M...
+
+N...
+
+P... E...
+
+P...
+
+P...
+
+P...
+
+O...
+
+R... de Sol
+
+S... E... D... F... O... G... F... M... N... P... G... M... A... L... L... G
+
+Limão V
+
+L... E.... C...
+
+N... a
+
+Nº 1 Ch,
+
+PREÇOS DE VENDAS AO PÚBLICO DE CHARUTOS E CIGARRILHAS (por unidade de venda)
+
+Marcas
+
+Estrelas
+
+C...
+
+P... DE VENDA AO PÚBLICO
+
+Embalagem 10 pg.
+
+25$00
+
+25$00
+
+25$00
+
+45$00
+
+45$00
+
+45$00
+
+45$00
+
+45$00
+
+45$00
+
+45$00
+
+45$00
+
+45$00
+
+45$00
+
+45$00
+
+60$00
+
+60$00
+
+QUADRO I4
+
+DE R...
+
+(Unidade de Venda)
+
+Embalagem 20 g.
+
+40$00
+
+40$00
+
+40$00
+
+40$00
+
+40$00
+
+40$00
+
+QUADRO IV
+
+60$00
+
+60$00
+
+60$00
+
+60$00
+
+60$00
+
+60$00
+
+60$00
+
+12$50
+
+16$00
+
+72$50
+
+72$50
+
+72$50
+
+72$50
+
+72$5€
+
+95$00
+
+95$00
+
+150$00
+
+150$00
+
+150$00
+
+Embalagem 50 g. Embalagem
+
+500 g.
+
+450$00
+
+450$00
+
+450$00
+
+450800
+
+450$00
+
+450$00
+
+450$00
+
+Preço de Venda ao Público
+
+166 (5
+
+ao a aaa Ee e ee
+
+D...
+
+C...
+
+I...
+
+Girafas
+
+Carioca
+
+Meia Coroa (Cigarrilhas) Princesa
+
+Meia Coroa (C...)
+
+Casino
+
+B...
+
+C...
+
+D. P...
+
+Q... V
+
+MARGENS DE COMERCIALIZAÇÃO DO TABACO MANUFACTURADO
+
+Canais de distribuição
+
+Grossista
+
+30 dias
+
+15 dias
+
+P... P...
+
+16$00
+
+17$50
+
+30$00
+
+40$00
+
+80$00
+
+85$00
+
+90$00
+
+90$00
+
+90$00

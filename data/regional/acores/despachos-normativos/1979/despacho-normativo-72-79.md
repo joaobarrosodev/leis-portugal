@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: null
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/72-1979-31000680
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/72-1979-31000680
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 54015d0c0ebda27450dbe2dcc88e09137d782500165af0712a4bca6aa9e58f85
+  source_sha256: 1b0b91764198703a8ddc120c41a75f8211a61fe9d044e8a5311e9906d66e28af
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,119 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:54Z'
+  checked_at: '2026-12-23T21:58:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 72/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-022-S0.pdf)
+
+Desde o início da sua actividade, procurou o Governo
+
+Regional estabelecer o equilíbrio entre as diversas forças produtivas dos Açores e defender intransigentemente a
+
+melhoria de qualidade da matéria-prima e dos produtos tinais, sem esquecef a racionalização dos custos de produção.
+
+Entrou em vigor a classificação do leite e, decorrido
+
+que é um ano de trabalho, torna-se necessário reflectir sobre o funcionamento do Serviço e estabelecer novas
+
+formas de classificação, pelas quais a valorização do
+
+leite seja feita a partir do extracto seco, em substituição
+
+O sistema até agora praticado.
+
+Concomitantemente torna-se necessário definir uma
+
+rede organizada de recolha, sem o que os objectivos da
+
+Classificação não serão por completo alcançados.
+
+O trabalho será elaborado por sub-comissões e analisado por uma Comissão Coordenadora, sendo depois apreciado e discutido com os produtores e com as
+
+empresas de lacticínios.
+
+im, e para cumprimento da orientação aqui sumariamente expressa, determina-se:
+
+1.º — Nomear três sub-comissões para o estudo da
+
+valorização do leite, na base do extracto seco,
+
+constituidas pelos seguintes elementos:
+
+S.M...
+
+D.... L... T... N... S... M...
+
+Dr. M... B...
+
+º Téc.-Agrário J... M... M... C... E... T....-Agrário C... A... M... A... S... A... A... T...
+
+Dr. J... L... A...
+
+Dr. Essa V... A... S... M E... T... À... i... S... .
+
+Eng.º Téc.-Agrário J... D... i... C... E... T....-Agrário J... M... R... B... F...
+
+Dr. A... L... C...
+
+Dr. M... A... R... R... C... C... R... E... M... &... R... 2...— A cada uma destas sub-comissões competirá elaborar um trabalho preliminar em que se
+
+foquem os pontos seguintes, e questões que
+
+com eles se relacionem:
+
+a) Análise crítica do sistema vigente de classificação
+
+te;
+
+b) Sistema de valorização do leite a partir do teor do
+
+extracto seco total, em substituição do actualmente
+
+utilizado na Região;
+
+c) Circuitos unificados da recolha de leite: — medidas
+
+a tomar e vantagens e desvantagens do sistema.
+
+3.º — Nomear uma Comissão Coordenadora, constituída pelos seguintes elementos:
+
+Dr. L... T... N... S... M...
+
+Dr. J... L... A...
+
+Dr. M... A... R... E... T....-Agrário J... M... M... C... E... T....-Agrário C... A... M... A... E... T....-Agrário J... M... R... B... 4... — À comissão Coordenadora competirá:
+
+a) Receber os trabalhos das sub-comissões:
+
+b) Apreciá-los e elaborar a redacção de um «Relatório» com as conclusões a que tiver chegado;
+
+c) Discutir essas conclusões com representantes da
+
+Lavoura e das empresas de lacticínios
+
+d) Elaborar o documento final, que servirá de base à
+
+Classificação do Leite na Região.
+
+5.º — Às sub-comissões é concedido o prazo de 30
+
+dias, a contar de 1 de Setembro, para apresentação dos trabalhos preliminares à Comissão Coordenadora, que terá 15 dias para a apresentação do documento final.
+
+Secretarias Regionais da Agricultura e Pescas e do
+
+Comércio e Indústria, 31 de Julho de 1979. — O
+
+Secretário Regional da Agricultura e Pescas, [nome]. — O Secretário Regional do Comércio e Indústria, [nome].

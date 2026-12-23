@@ -25,12 +25,13 @@ publication:
   series: II
   supplement: null
   pages: 979-979
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2021-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2021-021-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-2021-155939034
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-2021-155939034
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2021-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:20:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 67fe1c94a172088a3784c510f27a0164f63e98790fd87141cecb0ac8161638da
+  source_sha256: 1c9c66b5fd2d586202efd99ffa7200d5f29575b5a8d338fe8593a2569630d437
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +76,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:20:12Z'
+  checked_at: '2026-12-23T21:58:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 4/2021
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2021-021-S0.pdf)
+
+Considerando que o Despacho n.º 2108/2020, de 24 de dezembro, que nomeia em regime de comissão de serviço e pelo período de duração do mandato do Secretário Regional da Agricultura e do Desenvolvimento Rural, a Doutorada em Economia Agroalimentar, Mestre em Economia e Sociologia Agrária, Licenciada em Engenharia Zootécnica, E... L... D... G... S... S..., para exercer o cargo de Diretora Regional do Desenvolvimento Rural, publicado no Jornal Oficial, II Série, n.º 250, de 24 de dezembro de 2020, carece de correção por erro material, proveniente de divergência entre o texto original e o texto editado.
+
+Assim, nos termos dos n.ºs 1 e 2 do artigo 5.º do Decreto Legislativo Regional n.º 25/2003/A, de 27 de maio, alterado e republicado pelo Decreto Legislativo Regional n.º 14/2007/A, de 25 de junho, e pelo Decreto Legislativo Regional n.º 19/2020/A, de 31 de julho, e no uso dos poderes que me foram delegados pelo Despacho n.º 1992/2020, de 15 de dezembro, publicado no Jornal Oficial, II Série, n.º 243, de 15 de dezembro de 2020, declara-se que:
+
+No n.º 2 do Despacho n.º 2108/2020, de 24 de dezembro, onde se lê:
+
+“2.A nomeada mantém o seu lugar de origem e os direitos a ele inerentes, auferindo a remuneração mensal fixada na lei para os cargos de direção superior de 1.º grau, acrescida dos abonos e despesas de representação correspondentes ao cargo.”
+
+Deve ler-se:
+
+“2. Nos termos da faculdade prevista no n.º 3 do artigo 31.º e nos termos do disposto no n.º 2 do artigo 28.º da Lei n.º 2/2004, de 15 de janeiro, na sua redação atual, que estabelece o Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Central, Regional e Local do Estado, a nomeada mantém o seu lugar de origem e os direitos a ele inerentes, optando pelo vencimento desse mesmo lugar de origem, que é acrescido dos abonos e despesas de representação correspondentes ao cargo.”
+
+29 de janeiro de 2021. - O Chefe do Gabinete, P... do N... C....

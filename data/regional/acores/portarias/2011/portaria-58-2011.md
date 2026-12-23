@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '1736'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-099-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-099-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/58-2011-31810677
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/58-2011-31810677
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-099-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d0bb717cf75c531a5002af9812e9256ec68a35ceea693ba2f4e02d8f0a4e444d
+  source_sha256: b3aecafadcc70925c0e698b2f26f9fd8f278b1f8dff05c064363a5219756ca7b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,91 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:51Z'
+  checked_at: '2026-12-23T21:58:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 58/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-099-S0.pdf)
+
+Ao abrigo do disposto do n.º 4 do artigo 32.º de Decreto Regulamentar Regional n.º 4/2009/A, de 5 de Maio, manda o Governo da Região Autónoma dos Açores pelo Secretário Regional da Agricultura e Florestas o seguinte:
+
+###### Artigo 1.º
+
+1 - É aprovado o calendário venatório da Ilha Graciosa, que consta do anexo à presente portaria e dela faz parte integrante.
+
+2 - O calendário venatório aprovado nos termos do número anterior é válido para a época venatória de 2011/2012, a qual se inicia a 1 de Julho de 2011 e termina a 30 de Junho de
+
+###### Artigo 2.º
+
+1 – O calendário venatório, constante do anexo à presente portaria, vigora em toda a Ilha Graciosa, incluindo as áreas do Perímetro Florestal.
+
+2 – É definida uma zona de defeso para o coelho-bravo, delimitada pela estrada circundante ao topo da Caldeira.
+
+3 – São definidas duas zonas de defeso para a codorniz, delimitadas do seguinte modo:
+
+Zona 1 – Ribeirinha/G... D... pelo Caminho da Ribeirinha, Estrada ..., C... da S..., Canada da Serra, C... do M... G..., Caminho ... – S. Mateus/Fenais
+
+Delimitada pela Rua B... da F... do M..., Caminho do Meio da Fonte do Mato, Caminho das Furnas, Caminho de acesso à circundante da Caldeira, descida desta até aos Fenais, Rua ....º
+
+Na época venatória 2011/2012, é restringida a caça às seguintes espécies:
+
+Coelho – Permitida a caça todos os dias, com o limite máximo de 12 (Doze) peças, por dia e por caçador.
+
+Codorniz – Permitida a caça apenas aos Domingos, até às 12:00 horas, pelo processo de caça “de salto”, com cão de parar, com o limite de 6 (seis) peças por dia e por caçador.
+
+Narceja – Permitida a caça aos Domingos, pelo processo de caça “de salto” com o limite de 3 (três) peças por dia, por caçador.
+
+P... – Permitida a caça aos Domingos, Feriados Nacionais e Regionais, com o limite de 5 (cinco) peças por dia e por caçador.
+
+Pombo-da-Rocha – Permitida a caça aos Domingos, Feriados Nacionais e Regionais, pelo processo de caça “de espera”, com o limite máximo de 12 (doze) peças por dia e por caçador.
+
+###### Artigo 4.º
+
+1 - Na época venatória 2011/2012, é proibida a caça à galinhola e à perdiz-vermelha.
+
+2 – É proibida a caça à Codorniz nas zonas definidas no nº 3 do Artigo 2º.
+
+3 – É proibida a caça à Codorniz na Reserva Parcial de Caça, aprovada pelo Decreto Regulamentar Regional nº 29/2006/A, de 13 de Setembro.
+
+4 – É proibida a caça ao Pombo-da-Rocha com utilização de barco.
+
+###### Artigo 5.º
+
+É revogada a Portaria nº 61/2010, de 29 de Junho.
+
+###### Artigo 6.º
+
+A presente portaria entra em vigor a 1 de Julho de 2011.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 24 de Junho de 2011.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.
+
+ANEXO
+
+Calendário Venatório da Ilha Graciosa
+
+Coelho – De 1 de Julho de 2011 a 30 de Junho de 2012, em toda a ilha, com excepção da zona de defeso, definida no nº 2 do artigo 2º, onde apenas é permitida a caça de 1 de Julho a 30 de Dezembro de 2011.
+
+Codorniz – De 20 de Novembro de 2011 a 1 de Janeiro de 2012.
+
+Narceja – De 2 de Outubro a 27 de Novembro de 2011.
+
+P... – De 2 de Outubro de 2011 a 1 de Janeiro de 2012.
+
+Pombo-da-Rocha – De 31 de Julho de 2011 a 26 de Fevereiro de 2012.

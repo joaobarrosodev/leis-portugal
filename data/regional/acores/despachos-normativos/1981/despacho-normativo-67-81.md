@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '229'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1981-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/67-1981-31000038
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/67-1981-31000038
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 92e632d92fc1b48853956e6227c919111defc90c6722e507496b61ad5031b325
+  source_sha256: 59156d48981028451e193599bc801e95b42b18fd54d10eb80fb6758fa2daa2c3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,83 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:53Z'
+  checked_at: '2026-12-23T21:58:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 67/81
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1981-031-S0.pdf)
+
+Em execução da Resolução do Governo Regional nº
+
+77/81 e do Despacho Conjunto dos Secretários Regionais das Finanças e do Comércio e Indústria que especifica as condições de concessão do Aval da Região Autónoma dos Açores à Sociedade Marítima de Conservas Terceirense, Ldº, é necessário nomear o delegado da
+
+ria Regional do Comércio e Indústria junto
+
+daquela empresa, com vista ao exercício do controlo
+
+daquela operação no valor de 38 515 contos, que vão
+
+ser financiados pela banca, fixando, ao mesmo tempo,
+
+as directivas a cumprir.
+
+O montante da verba avalizada destina-se exclusivamente à aquisição de matéria-prima, transformação e comercialização de conservas de atum, decorrentes da
+
+safra de 1981.
+
+Nestes termos,
+
+1º — É nomeado delegado da Secretaria Regional dog
+
+IComércio e Indústria junto da S... M....
+
+tima de Conservas Terceirense, Ld\*, o Engenheiro Técnico J... M... R... B...
+
+2º— Ao delegado nomeado comperirá designadamente:
+
+a) Visar todos os documentos comprovativos
+
+de despesas para a afectivação de levantamentos por conta da operação avalisada;
+
+b) Assinar, conjuntamente com os representantes da empresa, todos os cheques para movimentação da respectiva conta bancária;
+
+\<) Acompanhar a execução dos programas de
+
+aquisição de matérias-primas e subsidiárias e
+
+de fabrico da totalidade do pescado adquirido ou a adquirir no ano em curso bem como ainda a comercialização das respectivas conservas, que serão armazenadas em local exclusivo visando os documentos referentes
+
+à mesma comercialização;
+
+d) Elaborar relatórios mensais, fazendo o ponto
+
+da situação, a apresentar à Secretaria Regional do Comércio e Indústria;
+
+e) Verificar as demais condições constantes do
+
+despacho acima referido, velando pelo seu
+
+cumprimento.
+
+3º — É fixado em 6 000$00 o montante da gratificação mensal a atribuir a delegado ora nomeado.
+
+4º — Este despacho entra imediatamente em vigor.
+
+Secretarias Regionais das Finanças e do Comércio e
+
+Indústria, 28 de Julho de 1981. — O Secretário Regional das Finanças, Raul Gomes dos Santos. — O Secretários Regional do Comércio e Indústria, A... N... no de V.... '
+
+ET ente eee
+
+E [][][][][]"——————————e—————ee— ee

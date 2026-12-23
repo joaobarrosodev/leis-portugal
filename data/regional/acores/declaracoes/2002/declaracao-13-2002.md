@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '553'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-018-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-018-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/13-2002-31086580
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/13-2002-31086580
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-018-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 56e605e78a03bfa2fa25aa794e1051f60611b97eb8f9bf22d070934916dcd946
+  source_sha256: 02752b2ff6e5355be4c37efc807f35e8907e5e664cb61d3f3736805bf5d27047
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:16Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 13/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-018-S0.pdf)
+
+A Resolução n.º 45/2002, de 14 de Março , que aprova projectos de investimento no âmbito do Subsistema para o Desenvolvimento Local (SIDEL), publicada no Jornal Oficial, I série, n.º 11, de 14 de Março de 2002, p. 316, contém nos mapas anexos algumas incorrecções que se rectificam.
+
+Assim, no Mapa I, no processo 920408, na coluna relativa a “ Aplicações Relevantes”, onde se lê
+
+“ 16.272,28 - 3 262 500 Esc.”,
+
+deverá ler-se:
+
+“ 13.166,05 - 2 639 557 Esc.”.
+
+No processo 960439, na coluna relativa a “ Aplicações Relevantes”, onde se lê:
+
+“ 43.545,06 - 8 730 000 Esc “,
+
+deverá ler-se
+
+“ 41.749,38 - 8 370 000 Esc.”; na coluna “ Incentivo” onde se lê:
+
+“ 30.481,54 - 6 111 000 Esc”,
+
+deverá ler-se:
+
+“ 29.224,57 - 5 859 000 Esc.”.
+
+No processo 960439, na coluna relativa a “Investimento”, onde se lê
+
+“34.593,01 - 6 935 275 Esc “,
+
+deverá ler-se:
+
+“ 34.583,03 - 6 933 275 Esc.”; na coluna “ Aplicações Relevantes” onde se lê
+
+“ 34.568,07 - 6 930 275 Esc”,
+
+deverá ler-se:
+
+“ 34.583,03 - 6 933 275 Esc.”.
+
+No Mapa II , no processo 920385, na coluna relativa ao “Promotor”, onde se lê:
+
+“ M... A... M... G..., E...”,
+
+deverá ler-se:
+
+“ M... A... M... G..., Herdeiros “.
+
+24 de Abril de 2002. – O Director Regional da Ciência e Tecnologia, H... S....

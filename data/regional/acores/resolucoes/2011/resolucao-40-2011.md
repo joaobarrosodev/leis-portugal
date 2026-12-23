@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '719'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-047-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/40-2011-31791859
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/40-2011-31791859
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: acab2597bef5702f9e80d6dc0622d28f4ad8d7a697fbc00c4d514a61344a7495
+  source_sha256: ab070b6f38851f3283c8c8c8012ea9b4654f3ce386ee065d9e90a9666d83e0ca
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:37Z'
+  checked_at: '2026-12-23T21:58:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 40/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-047-S0.pdf)
+
+Constitui preocupação do Governo Regional dos Açores, especialmente no contexto mais complexo que se vive no [morada], reforçar a informação, a transparência das contas públicas regionais, demonstrando simultaneamente a monitorização e o planeamento estratégico das mesmas num determinado horizonte temporal.
+
+Para o efeito, afigura-se importante passar a incluir também, na legislação do Orçamento anual da RAA, com a devida evidenciação, a demonstração de todos os compromissos financeiros a médio e longo prazo bem como da capacidade financeira para os satisfazer, o que melhorará certamente uma gestão adequada dos recursos disponíveis às despesas descritas.
+
+Considerando, pois, a necessidade de melhorar a programação e a previsibilidade da despesa pública, com vista à boa gestão orçamental,
+
+Nos termos da alínea c) do n.º 1 do artigo 90.º do Estatuto Politico Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1- Determinar que o Orçamento da Região Autónoma dos Açores passe a integrar um mapa com as responsabilidades contratuais plurianuais.
+
+2- A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 3 de Março de 2011. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

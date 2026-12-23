@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '950'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/76-1996-30922658
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/76-1996-30922658
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3471232762680a43bb98538d1b1b119097c6491748f2a663ed6b4e449b1d1138
+  source_sha256: 40f4aa42aa988840c93e94ac114aa0ac46dbd3a902b819d0903b8c842d3057fb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +73,81 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:54Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 76/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-045-S0.pdf)
+
+Considerando que, pela Portaria n.º 26/95, de 27 de Abril, foi aprovado o Regulamento de Aplicação das Actividades - “Investigação, Experimentação, e Demonstração (IED), Formação, Organização e Divulgação, que integram aAcção denominada Produção Agricola e Pecuária, da Medida Agricultura, no âmbito do PEDRAA II;
+
+Considerando que a compatibilidade deste texto com as normas comunitárias, nomeadamente em matéria de concorrência, exige que se efectuem algumas alterações, com vista à sua total conformidade com as propostas apresentadas pela Comissão;
+
+Assim, manda o Governo da Região Autónoma dos Açores, através do Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º — São alterados os artigos 43.º e 44.º do Regulamento
+
+aprovado pela Portaria n.º 26/95, de 27 de Abril. os quais passam a ter a seguinte redacção:
+
+“Artigo 43.º
+
+Despesas elegíveis
+
+As ajudas previstas nesta Secção podem incidir sobre as seguintes despesas:
+
+s 00
+
+.
+
+CV trevo sera carrera
+
+-
+
+\=
+
+"
+
+TOTAL De ALTERAÇÃO HR. 1%
+
+das Finanças, Planeamento e Administração Pública. B... M... C... E...[[[[—— mma "TO "TZU
+
+a) Estudos de mercado e de marketing: aquisição de serviços;
+
+b) Estudos de caracterização e avaliação da politica sectorial:
+
+- Aquisição de serviços;
+
+- Aquisição de hardware e software específico.
+
+Artigo 44.º
+
+Formae valor das ajudas
+
+As ajudas são atribuídas sob a forma de subvenção financeira a fundo perdido, no valor de:
+
+a) 85% das despesas elegíveis, no caso da alínea a) do artigo 41.8;
+
+b) 75% da despesa elegível, no caso da alinea b) do mesmo artigo.”
+
+###### Artigo 2.º
+
+A presente portaria produz efeitos à data de entrada em vigor da Portaria n.º 26/95, de 27 de Abril.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 10 de Outubro de 1996.
+
+O Secretário Regional a Agricultura e Pescas, [nome].

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '221'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/86-1997-30907572
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/86-1997-30907572
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 26eaefaea7fb1b63b55960a22b734b02a16bc0911164043905e997b6af50a0cb
+  source_sha256: 3127b733340d66e3d630895c42705def90d780df75fcf1255a8191784c2aed53
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:33Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 86/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-017-S0.pdf)
+
+Considerando o Decreto-Lei n.º 17/94, de 25 de Janeiro. o qual aprovou o Estatuto das Zonas Vitivinicolas da Região Autónoma dos Açores;
+
+Considerando que, por escritura pública celebrada em 22 de Agosto de 1995 e publicada no Jornal Oficial. ll série, n.º 18. de 29 de Setembro de 1995, toi constituída a Comissão Vitivinicola Regional dos Açores:
+
+Considerando a necessidade de proceder à nomeação do representante da Secretaria Regional da Agricultura, Pescas e Ambiente na referida comissão:
+
+Assim, ao abrigo da alínea a) do n.º 1 do artigo 4.º dos Estatutos da Comissão Vitivinicola Regional dos Açores. determino o seguinte:
+
+1. É designado representante da Secretaria Regional da Agricultura, Pescas e Ambiente na Comissão Vitivinicola Regional dos Açores o Eng.º E...
+
+E... A... F....
+
+2 de Abril de 1997. - O Secretário Regional da Agricultura, Pescas e Ambiente, F... R... R... L....
+
+S...
+
+Foi publicado um 3.º suplemento ao Jornal Oficial, I série, n.º 52, de 26 de Dezembro de 1996, inserindo o seguinte:
+
+Secretaria Regional da Agricultura, Pescas e Ambiente - -Portaria n.º 81/96 - Atribui um subsídio à comercialização de batata de consumo, destinada ao Continente e à Região Autónoma da Madeira.
+
+Foi publicado um suplemento ao Jornal Oficial, | série, n.º 5, de 30 de Janeiro de 1997, inserindo o seguinte:
+
+Depósito legal INH90/S9
+
+Tcda a correspondência, quer oficial, quer relativa a anúncios e a assinatura do Jornal Oficial, deve ser dirigida a Presidência do Governo, Secretário-Geral, Palácio da Conceição, 9500 Ponta Delgada, São Miguel (Açores).

@@ -22,12 +22,13 @@ publication:
   series: II
   supplement: null
   pages: 323-324
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2011-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-13).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2011-010-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/deliberacao/1-2011-31936601
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/deliberacao/1-2011-31936601
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2011-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-13T14:27:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9c2b3b8ed5dfcf356da486f437ab94f2d613debfb40ce23a72161b74a67bfc70
+  source_sha256: 85a35c24375aaeb7804161bf9a2a7d65957aa8a3320b14cc87d1bc7de7b90254
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-13T14:27:57Z'
+  checked_at: '2026-12-23T21:58:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Deliberação n.º 1/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2011-010-S0.pdf)
+
+Por despacho da Directora Regional da Solidariedade e Segurança Social, de 27 de Julho de Declaração (extracto) n.º 1/2011
+
+Declara-se, em conformidade com o disposto no Estatuto aprovado pelo Decreto-Lei n.º 119/83, de 25 de Fevereiro, adaptado pelo Decreto Legislativo Regional n.º 26/84/A, de 28 de Agosto à Região Autónoma dos Açores, e no Regulamento, que se procedeu ao registo definitivo dos estatutos da Instituição Particular de Solidariedade Social abaixo identificada, reconhecida como pessoa colectiva de utilidade pública, por despacho de autorização do registo da Directora Regional da Solidariedade e Segurança Social, datado de 27 de Julho de O registo foi lavrado pela inscrição n.º 118, a fls. 133 a 135 do livro das Associações de Solidariedade Social, e considera-se efectuado em 18 de Dezembro de 2006, nos termos do n.º 2 do art.º 9.º do Regulamento acima citado.
+
+Dos estatutos consta, nomeadamente, o seguinte:
+
+Denominação – ALERTA – Associação do Escutismo Católico dos Açores
+
+Sede – Rua ..., Freguesia da Santa Cruz, Concelho de P... da V...
+
+F... – 1 – Promover a formação integral dos jovens, com base no método criado por B... P... e na doutrina da I... C..., no voluntariado dos seus membros, para o efeito promovendo uma especial relação de parceria com a Junta Regional dos Açores, do Corpo Nacional de Escutas (CNE);
+
+2 – Criar as condições necessárias para um desenvolvimento harmonioso do CNE - Corpo Nacional de Escutas na Região, preparando-o para os desafios da educação, apoiando experiências inovadoras e motivando os responsáveis pela acção educativa e formativa nos vários níveis do CNE - Corpo Nacional de Escutas;
+
+3 – Promover actividades culturais, educativas, artísticas, recreativas, desportivas, de lazer e de intercâmbio por e para jovens;
+
+4 – Promover o apoio à infância e à juventude dos Açores, através de acções locais e regionais de intervenção directa de solidariedade social; fomentar políticas de protecção, formação e de inserção social e profissional;
+
+5 – Promover, apoiar e participar em actividades e desenvolver programas de educação ambiental e de protecção da natureza, descobrir e compreender a natureza e o ambiente, os seus equilíbrios e os perigos que os ameaçam;
+
+6 – Estimular, apoiar e divulgar estudos e trabalhos relativos às crianças e jovens dos Açores e sensibilizar a opinião pública no que toca aos problemas destas faixas etárias;
+
+7 – Promover seminários, colóquios e fomentar outras iniciativas que permitam o debate e a reflexão sobre estas temáticas, bem como colaborar em outras acções coincidentes com os seus objectivos, colaborando com instituições congéneres regionais, nacionais e internacionais;
+
+8 – Apoiar financeiramente o CNE - Corpo Nacional de Escutas na Região, contribuindo para a sua independência financeira.
+
+6 de Janeiro de 2011. – O Vogal do Conselho de Administração, A... F... V... M....

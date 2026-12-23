@@ -22,12 +22,13 @@ publication:
   series: II
   supplement: null
   pages: 8506-8506
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2011-244-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2011-244-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-2011-31940148
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-2011-31940148
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2011-244-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b221c60fe89282bf8d29a95c9b904f3b4d20a5e01f44074595aeb6b1967c58f7
+  source_sha256: d32b6fad93538c8093caa5882115d194f4b828c24eea281fe67c2d5756e9110f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:02Z'
+  checked_at: '2026-12-23T21:58:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 1/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2011-244-S0.pdf)
+
+O Plenário Geral do Tribunal de Contas, reunido em sessão de 14 de Dezembro de 2011, ao abrigo do disposto na alínea h) do artigo 75.º, conjugada com a alínea b) do artigo 104.º, e no n.º 4 do artigo 51.º, aplicado em articulação com o n.º 3 do artigo 107.º, todos da Lei n.º 98/97, de 26 de Agosto (LOPTC), delibera:
+
+1.Aprovar o programa anual de fiscalização prévia, concomitante e sucessiva da Secção Regional dos Açores do Tribunal de Contas (SRATC), para o ano de 2012, tendo presente os princípios fixados no Plano Trienal 2011-2013.
+
+2.Não dispensar de fiscalização prévia, em 2012, qualquer dos serviços ou organismos sujeitos à jurisdição e aos poderes de controlo financeiro daquela Secção Regional, não accionando a possibilidade prevista na alínea a) do n.º 1 do artigo 38.º da LOPTC.
+
+3.As freguesias da Região Autónoma dos Açores ficam dispensadas de remeter à SRATC as respectivas contas relativas ao ano económico de 2011, devendo enviar, nos prazos legais de prestação de contas, apenas os seguintes documentos:
+
+— Orçamento aprovado e respectivas modificações;
+
+— Mapa de fluxos de caixa;
+
+— Caracterização da entidade e o relatório de gestão;
+
+— Acta da reunião da junta de freguesia em que foram aprovados os documentos de prestação de contas;
+
+— Relação nominal dos responsáveis, relativa ao período a que se reporta a prestação de contas.
+
+4.As freguesias devem organizar e documentar as contas nos termos das Instruções aplicáveis, e mantê-las em arquivo no prazo fixado no artigo 70.º da LOPTC.
+
+Publique-se na II Série do Diário da República e na II Série do Jornal Oficial da Região Autónoma dos Açores, nos termos do artigo 9.º, n.º 2, alínea e), e n.º 3 da LOPTC.
+
+14 de Dezembro de 2011. O Conselheiro Presidente, G... d... M....

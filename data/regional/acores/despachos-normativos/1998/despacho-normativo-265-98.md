@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1102'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/265-1998-31019888
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/265-1998-31019888
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c57e1fb13b612b4d7ab5d2c67e55af96dc29288b2e708e37659547b0bde07eaa
+  source_sha256: 25b070767a38fbfec73e98b1a48b2f2d28f8367d9e8edad21ecf26904c5ace0e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:19Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 265/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-041-S0.pdf)
+
+Pelo Decreto Regulamentar Regional n.º 11/80/A, de 13 de Março, foi criado o Conservatório Regional de Angra do Heroismo, com o objectivo de ministrar o ensino regular da música a nível paralelo ao dos ensinos preparatório e secundário, dando aos seus alunos formação artística de base.
+
+Tem-se verificado ao longo dos anos não só que o número de alunos oriundos do concelho da Praia da Vitória tem aumentado, como também o impedimento de muitos outros desenvolverem as suas capacidades nesta área do saber, por falta de uma escola de música próxima da sua área residencial.
+
+Na impossibilidade de ser de imediato criada a escola que integrará o ensino artístico na Praia da Vitória, importa desde já utilizar o espaço disponibilizado pela escola básica dos
+
+2ºe 3.2 ciclos F... O... da C..., e implementar
+
+uma extensão do Conservatório de Angra do Heroísmo, de forma a proporcionar mais oportunidades na área da música a todos os alunos da P... da V....
+
+A..., nos termos do disposto nos artigos 7.º e 8.º do Decreto-Lei n.º 338/79, de 25 de Agosto, os Secretários Regionais da Presidência para as Finanças e Planeamento e da Educação e Assuntos Sociais, determinam:
+
+1. Écriada uma Extensão do Conservatório Regional de Angra do Heroismo para funcionar na Praia da
+
+Vitória, na escola básica dos 2.º e 3.º ciclos F... O... da C....
+
+2. A extensão agora criada vai ministrar cursos regulares de Formação Musical, Classe de Conjunto, Guitarra Clássica, Piano e Violino.
+
+3. Compete ao órgão de gestão do Conservatório recrutar os docentes necessários para assegurar a leccionação dos Cursos da Extensão.
+
+4. Todo o apoio logístico e de pessoal administrativo e auxiliar será prestado pela escola básica 2,3 F... O... da Câmara.
+
+5. O presente despacho normativo entra em vigor no
+
+dia seguinte ao da sua publicação.
+
+3 de Julho de 1998. - O Secretário Regionai da Presidência para as Finanças e Planeamento, [nome]. — O Secretário Regional da Educação e Assuntos Sociais, [nome].

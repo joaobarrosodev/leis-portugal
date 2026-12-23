@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '275'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/13-1999-31014567
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/13-1999-31014567
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:04:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c98ae9d13cb76be13c2bd4e8f13dd21c2c3e8a587fd9be7529972097eb5b9a26
+  source_sha256: 46b62fb345c10aa4fb8dc58afa4b8c4d0dadc1e5b6af78ca1062a7e78c0b0aef
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,85 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:04:55Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 13/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-012-S0.pdf)
+
+A Resolução n.º 40/99, de 4 de Março, que aprova projectos de investimento no âmbito do Subsistema de Apoio à Actividade Local dos Açores (SIRALA), publicada no Jorna!
+
+Oficial, | série, n.º 9, de 4 de Março de 1999, p. 227, contém algumas incorrecções que se rectificam.
+
+Assim, onde se lê:
+
+“ Mapa |“, em todos os quadros anexos à referida resolução:
+
+deverá passar a ler-se:
+
+“ Mapa |“ para o 1.º quadro, “ Mapa Il“ para o 2.º quadro e“ Mapa Il“ para o 3.º quadro de acordo com a ordem por que foram inicialmente publicados.
+
+Do“ Mapa li“, deverão ser eliminados os processos n.ºs 950166, 960343, 960353 e 960363, em virtude de já terem sido publicados através da Resolução n.º 229/98, de 5 de Novembro.
+
+No processo n.º 950227 — T... Dois Amigos, Lda. , na coluna “ Fundo Perdido “, onde se lê:
+
+“4 5721 0308$00 “;
+
+deverá passar a ler-se:
+
+“4 572 030800”.
+
+No processo n.º 950225 - J... A... B..., E..., na coluna “Pt. Final” onde se'lê:
+
+“76,00%”;
+
+deverá passar a ler-se:
+
+“75,00%”.
+
+No processo n.º 950223 - S... P... S... P..., E..., na coluna “Investimento e Aplicações Relevantes” onde se lê:
+
+“7 856 0088",
+
+deverá passar a ler-se:
+
+“7 856 158800”.
+
+e na coluna “F. Perdido” onde se lê:
+
+“5 184 965800";
+
+deverá passar a ler-se:
+
+“5 185 064$00”.
+
+No processo n.º 960366 - na coluna “Promotor” onde se lê “Jaçorotel - Com. e Equip. para Hotelaria” deverá passar a ter-se “Açorotel - Comercialização de Equipamento para Hotelaria, Indústria e Distribuição Alimentar, Lda”, na coluna “Aplicações Relevantes” onde se lê:
+
+“7 057 771800";
+
+2is
+
+deverá passar a ler-se:
+
+“6 016 071800”;
+
+e na coluna “Incentivo” onde se Iê:
+
+“4 469 686$00”.
+
+deverá passar a ler-se:
+
+“3 809 978$00”.
+
+18 de Março de 1999. - O Secretário-Geral, A... de O... R....

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '575'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/52-1988-30938410
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/52-1988-30938410
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5de967de222bcdf9edf39f158f9bfd42d842d3a1c6ec838f995d88f7d03b2cfb
+  source_sha256: 6f581ef9a4308636b187895dbb9221b4989eaf0f1a3e30a0535eecb0b42ba41e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,45 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:20Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 52/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-031-S0.pdf)
+
+Ao abrigo do disposto nos artigos 24º., nº. 1, do Decreto Legislativo Regional nº. 10/84/A, de 7 de Fevereiro, e 408., nº. 1 do Decreto Regulamentar Regional nº. 4/85/A, de 27 de Março, manda o Governo Regional, pelo Secretário Regional da Agricultura e Pescas, O seguinte:
+
+###### Artigo único
+
+É alterado o calendário anexo à Portaria nº. de 4 de Agosto:
+
+43/87
+
+20 de Junho de 1988. O Secretário Regional da Agricultura e Pescas, [nome].
+
+ANEXO
+
+Calendário Venatório
+
+(Ilha Graciosa)
+
+Codorniz - De 1 de Outubro a 28 de Fevereiro, todos os domingos, quintas-feiras e feriados nacionais e regionais.
+
+Coelho - 1 de Julho a 30 de Dezembro, na zona delimitada pelo artigo 2º. e toda a época venatória na restante parte da Ilha.
+
+P... da R... -... T... a época venatória.
+
+P... T... - 1 de Setembro a 31 de Outubro e 1 de Fevereiro a 31 de Março.

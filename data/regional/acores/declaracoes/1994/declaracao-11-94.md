@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '390'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-023-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/11-1994-30064526
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/11-1994-30064526
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:03:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0667d39ecd9455975e89de599f54b615814c626d73cd58b91abb590b5d5eb158
+  source_sha256: 35ec2867ca8da532901e07a2ac5e201bd1acc5891f90c25e26264db18812a09a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:03:35Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 11/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-023-S0.pdf)
+
+A Resolução n.º 31/94, de 24 de Fevereiro, que adjudica a empreitada de construção da envolvente a Ponta Delgada -
+
+- Nó de São Gonçalo/Aeroporto, publicada no Joma! Oficial, | série, nº 8, de 24 de Fevereiro de 1994, bem como a declaração de rectificação áquela resolução, publicada com
+
+o n.º 7/94, no Jornal Oficial, | série, n2 17, de 28 de Abril de 1994, contêm algumas inexactidões que se rectificam.
+
+Assim, no ponto 1 da referida resolução onde se Iê: “1 - [..] pela quantia actualizada de 1 872 921 357$, com referência a Novembro de 1993, a qual, acrescida do IVA à taxa legal de 12% perfaz o valor de 2 037 600 1338”, deverá ler-se: “1 - [..] pelo preço base de 1 749 037 414$, que, acrescido do IVA à taxa de 12%, perfaz o valor total de 1 958 921 904$”.
+
+Na declaração nº 7/94, de 28 de Abril, onde se lê: “A Resolução n.º 31/94, de 9 de Dezembro...”, deverá ler-se: “A Resolução n.º 31/94, de 24 de Fevereiro...” . A declaração nº 7/94, de 28 de Abril, é anulada.
+
+3 de Junho de 1994. - O Adjunto, J... M... C....

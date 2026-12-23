@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '754'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-023-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/30-2007-31421280
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/30-2007-31421280
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6a56801daf0f173755e73947739f190a39568f2ecda5a312d8e783ffa033338d
+  source_sha256: fdf69005cd3db46a089c53268291f0b9e5d1d9cf0e6a039d6566e5ec25e3694a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,97 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:17Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 30/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-023-S0.pdf)
+
+O Regulamento (CE) n.º 247/2006, do Conselho, de 30 de Janeiro de 2006, que estabelece medidas específicas no domínio agrícola a favor das Regiões Ultraperiféricas da União Europeia, criou um Regime Específico de Abastecimento em relação a alguns produtos agrícolas enumerados no anexo I do Tratado, essenciais para o consumo humano ou para o fabrico de outros produtos.
+
+Nos termos do segundo paragrafo do n.º 1 do artigo 24.º do citado Regulamento, foi elaborado um projecto de programa global, que inclui um plano de previsões de abastecimento das regiões ultraperiféricas, com indicação dos produtos, as respectivas quantidades e os montantes das ajudas para o abastecimento a partir da comunidade, e apresentado pelo Estado Português à Comissão Europeia Em conformidade com o n.º 3 do artigo 24.º do supramencionado regulamento, cada programa global é aplicável a partir da data em que a Comissão notifique o Estado-Membro da sua aprovação.
+
+A Comissão notificou o Estado Português em 4 de Abril de As normas de execução do Regime Específico de Abastecimento estão fixadas no Regulamento (CE) n.º 793/2006, da Comissão, de 12 de Abril de 2006.
+
+Assim, sem prejuízo da aplicação directa do Regulamento (CE) n.º 793/2006, da Comissão, de 12 de Abril de 2006, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Economia, ao abrigo da alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+1. São fixados os valores unitários da ajuda para as estimativas de abastecimento do Regime Específico de Abastecimento, conforme quadro anexo à presente portaria, da qual faz parte integrante.
+
+2. A presente portaria produz efeitos a partir de 4 de Abril de 2007.
+
+Secretaria Regional da Economia.
+
+Assinada em 22 de Maio de 2007.
+
+O Secretário Regional da Economia, [nome].
+
+Anexo
+
+Contingente – toneladas
+
+Código Produto
+
+Total Ajuda Imp./Isenção
+
+Ajuda unitária
+
+10019099 Trigo mole panificável 25.000 25.000 0 10019099
+
+10030090
+
+110710
+
+10070000
+
+10089010
+
+10059000
+
+12060099
+
+12010090
+
+10011000
+
+T... mole forrageiro
+
+C...
+
+C...
+
+M... S... T... M... S... G... S... S... T... D...
+
+175.000 142.200 32.800
+
+Total Cereais 200.000 167.200 32.800
+
+37,00 €
+
+100 630 Arroz branqueado 2.000 1.600 400 63,00 € 15099000
+
+15091090
+
+Azeite
+
+Azeite virgem
+
+------------------
+
+--------------
+
+68,00 €
+
+68,00 €
+
+17011210 Açúcar bruto beterraba 10.000 -------------- 10.000

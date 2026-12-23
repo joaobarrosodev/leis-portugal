@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '218'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/34-1978-31008207
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/34-1978-31008207
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0feb8a7c08aad9bc62e3bf1cf37b698cafe6e90e781204be875568ae0d0d69a8
+  source_sha256: 036ad16e48a4069911ce5cb181577aab3c9b27f128676e23a8df0bd62daa4156
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,77 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:57Z'
+  checked_at: '2026-12-23T21:58:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 34/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-015-S0.pdf)
+
+À produção de frango na Região sofreu nos últimos anos um incremento que ultrapassou largamente as necessidades da procura local, devendo-se o facto ao crescente surgimento de aviários industriais.
+
+Paralelamente a produção doméstica, como seria previsivel, não sofreu o decréscimo que uma produção em
+
+“Miudos de Frango, G... ou G...
+
+escala de mercado poderia impor, pelo que surgem com alguma frequência crises de procura pondo em perigo económico a actividade avicola industrial.
+
+Esta situação, que gera, por um lado, a necessidade de não incentivar a produção industrial enquanto não for encontrado o seu mercado mais conveniente, impõe, por outro lado, com o agravamento do preço dos alimentos concentrados, que são a base da alimentação avícola, medidas no sentido da revisão do preço de venda, sob pena.de por em perigo a viabilidade das actuais empresas do sector.
+
+Assim, nos termos da alinea c) do Art.º” 33.º do Estatuto Provisório da Região Autónoma dos Açores, manda o Governo Regional, através do Secretário Regional do Comércio e Indústria, o seguinte:
+
+1º — Ficam sujeitas ao regime de preços máximos a a carne de Frango, G... G... e ainda a
+
+carne de G... G..., preparados segundo o tipo «carcaça pronta a cozinhar».
+
+2.º — Os preços máximos de venda ao público são os seguintes:
+
+Frango (carcaça) com miudos .
+
+Frango (carcaça) sem miudos ..
+
+G... (carcaça) com miudos ...
+
+G... (carcaça) com miudos .
+
+67$50/K... T.../Kg
+
+54800/Kg
+
+É,
+
+3.º — Considera-se como «Frango» a carcaça cujo
+
+peso não exceda 1,400 quilogramas e que
+
+apresenta a configuração morfológica típica da carcaça de «Frangos de Carne».
+
+-4.º— A margem de comercialização do retalhista será de 5800 por quilograma de carcaça e de 4800 por quilograma de miudezas.
+
+5.º— Na venda de Frango, G... ou G... (carcaça) entre Ilhas o fornecedor será obrigado a descontar a margem para despesas de transporte no valor mínimo de 3$50 por quilograma-ou colocar os mesmos nos cais ou aeroporto da Ilha de destino dentro do preceituado nos números 2.º e
+
+4.º do presente diploma.
+
+6.º— Na venda ao retalhista é obrigatória a passagem pelo fornecedor ou vendedor da factura devidamente detalhada.
+
+0 Po .
+
+7.º — As infracções à presente portaria, nomeadamente o açambarcamento dos produtos tabelados, serão punidos nos termos da legislação em vigor.
+
+8.º — Este diploma entra em vigor na data da sua
+
+publicação.
+
+Secretaria Regional do Comércio e Indústria, 3 | de Maio de 1978. — O Secretário Regional do Comércio e Indústria, A... N... de V....
+
+S...

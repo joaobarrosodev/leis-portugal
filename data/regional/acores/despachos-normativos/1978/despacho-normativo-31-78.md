@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '260'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/31-1978-31008248
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/31-1978-31008248
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9fe62ff02149e7a21fd2728a5f1668e74c7bc0d9d114d4cb0889fd2994f2873e
+  source_sha256: eebf178a95b2483d85c04e178661a037323053f60e5608b449d9017a792ed61f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:23Z'
+  checked_at: '2026-12-23T21:58:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 31/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-019-S0.pdf)
+
+Na sequência do proposto na Portaria Regional n.º 45/77 de 30 de Dezembro de 1977 e do Despacho Conjunto das Secretarias Regionais da Agricultura e Pescas e do Comércio e Indústria de 1 de Março de 1978 e para ser dado início à Classificação do Leite na Ilha erceira determina-se o seguinte:
+
+1.º— Que seja iniciada a classificação do leite na Ilha Terceira instituindo-se para o efeito o Serviço de Classificação do Leite.
+
+2.º — São nomeados para constituir a Comissão Instaladora da Classificação de Leite os seguintes Técnicos:
+
+Dr. J... L... A...
+
+Dr. H... V... A... E... T... A... S... M...
+
+3.º— A Coordenação da Comissão Instaladora da Ilha Terceira será feita pelo Sr. Dr. J... L... A....
+
+4.º — No prazo de 30 dias será apresentado o organismo definitivo e plano de acção para o regular funcionamento do Serviço de Classificação de Leite naquela Ilha.
+
+5.º — A Comissão Instaladora de Classificação de Leite da Ilha Terceira ou o futuro Serviço dela derivado será coordenada a nível regional pelo Serviço que vier a ser criado na Orgânica desta Secretaria Regional.
+
+Secretarias Regionais da Agricultura e Pescas e do Comércio e Indústria, 17 de Junho de 1978. — O Secretário Regional da Agricultura e Pescas, [nome]. — O Secretário Regional do Comércio e Indústria, [nome].

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '129'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/25-1986-30967562
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/25-1986-30967562
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d6f3205a5a2007d01990f88b785561e6be2b4defe4410b1a909b0b387253094c
+  source_sha256: 179ea92a276aad83199cc10fedecdc0856626bc9dba6fc3c2a1576e6c08ec48a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:05Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 25/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-009-S0.pdf)
+
+Nos termos do número 2 do Artigo 18º. do Decreto
+
+Regulamentar Regional Nº. 20/85/A, de 20 de Dezembro de 1985, publicado no Diário da República Nº. 301, Série, de 31 de Dezembro de 1985 — 6º. Suplemento,
+
+delego no Chefe do meu Gabinete, Licenciado —
+
+J... A... P... B..., competência
+
+para autorização de despesas com obras ou aquisição
+
+de bens e serviços até ao limite de 1500 contos.
+
+Secretaria Regional da Educação e Cultura, 13 de
+
+Fevereiro de 1986. — O Secretário Regional de Educação e Cultura, [nome].

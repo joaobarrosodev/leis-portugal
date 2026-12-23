@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '116'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-1979-30999338
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/43-1979-30999338
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 51d2c1281ad2e8e4da4e65a46754c8b972b63192d3e3a23d0dd24f633c452067
+  source_sha256: b743e85c0d8fecda909af64ac98425fc0f9420d8bbc2a217bbdfcc26d01976d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:50Z'
+  checked_at: '2026-12-23T21:58:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 43/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-014-S0.pdf)
+
+Ao abrigo da Resolução n.º 27/79 do Governo Regional dos Açores de 21/5/79 e nos termos do art.º
+
+3.º do Decreto Regulamentar Regional n.º 23/77/A. de 4 de Agosto, são efectuadas as seguintes transferências de verbas no orçamento da Secretaria Regional dos | Transportes e Turismo em vigor:
+
+EEE
+
+SECRETARIA REGIONAL DOS TRANSPORTES E TURISMO
+
+Investimentos do Plano
+
+Programa-Apoio ao Transporte marítimo
+
+Despesas correntes
+
+Transferências-Empresas privadas 8 490 V00SUU
+
+Despesas de capital
+
+Activos financeiros-Empréstimos a médio e longo prazos Subsídios rembolsáveis .
+
+Empresa Açoreana de Transportes Marítimas, Ld.“ Empresa de Transportes Marítimos Graciosense Ld.\* Empresa das Lanchas do Pico Ld.\*
+
+Empresa T... S... P... E... J... S... N... F... A... J... P... e I...
+
+- Secretarias Regionais das Finanças e dos Transportes Secretário Regional dos Trahsportes e Turismo, M...
+
+" € Turismo, 21 de Maio de 1979. — O Secretário A... M... M... M...
+
+Regional das Finanças, [nome]. — O
+
+«Toda a correspondência, quer oficial,
+
+quer relativa a anúncios .e à assinaturas do Jornal Oficial deve ser dirigida à Secretaria da Presidência do Governo Regional dos
+
+Açores, Palácio da Conceição, Ponta Delgada, S. Miguel, Açores.»
+
+“AZ série » 0 ”
+
+ASSINATURAS «O preço dos anúncios é de 10$ a linha, As duas séries Ano 10008 Semestre ... acrescido do respectivo Imposto de Seio, A 1º série - os .
+
+3508 dependendo a sua publicação do paga-. mento antecipado a efectuar na Secretaria da Presidência do Governo Regional dos
+
+Açores.»
+
+Suplementos — preço por página, 1850
+
+Preço avulso — por página, 1850
+
+A estes valores acrescom es portes de correio

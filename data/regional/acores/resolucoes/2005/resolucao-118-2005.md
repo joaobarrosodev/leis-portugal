@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '722'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-029-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/118-2005-31271265
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/118-2005-31271265
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e7095dad19c43675ab71d9a2e506c0340da99b593de0bd4570327600bba34f55
+  source_sha256: 1ff2d1c14fde923686d977d1dbe18094e8a44d3155266b2ad2cfc9115d44ca1a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:11Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 118/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-029-S0.pdf)
+
+O Decreto Legislativo Regional n.º 14/2005/A, de 5 de Julho, aprovando o regime jurídico de apoio ao movimento associativo desportivo, consagrou no seu artigo 82.º um regime transitório para as épocas desportivas de 2004--2005 e de 2005 em que mantém em aplicação o estipulado no Decreto Legislativo Regional n.º 4/99/A, de 21 de Janeiro, no que respeita a prémios de classificação e subida de divisão e no apoio à utilização de atletas formados nos Açores.
+
+O Decreto Legislativo Regional n.º 8/99/A, de 22 de Março, e o Decreto Legislativo Regional n.º 4/99/A, de 21 de Janeiro, prevêem o quadro geral de apoios a prestar às actividades físicas e desportivas, permitem a celebração de contratos programa com entidades participantes em eventos desportivos com relevância turística;
+
+Considerando que as modalidades de futebol, basquetebol, voleibol, andebol, hóquei em patins, ténis de mesa, futsal e automobilismo, quando praticadas ao mais alto nível, podem contribuir para a promoção externa dos Açores;
+
+Considerando que a Resolução n.º 55/2005, de 7 de Abril, estabeleceu os critérios de selecção das associações desportivas ligadas àquelas modalidades, tendo em vista a celebração de contratos para a divulgação dos Açores;
+
+Assim, nos termos da alínea z) do artigo 60.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Autorizar, de acordo com os critérios estabelecidos no n.º 2 da Resolução n.º 55/2005, de 7 de Abril de 2005, e com a expressão pública da actividade de que se trata, a concessão, ao abrigo do artigo 2.º Decreto Legislativo Regional n.º 8/99/A, de 22 de Março, e dos artigos 2.º e 4.º do Decreto Legislativo Regional n.º 4/99/A, de 21 de Janeiro, por remissão do n.º 1 do artigo 82.º do Decreto Legislativo Regional n.º 14/2005/A, de 5 de Julho, relativamente à época desportiva 2005/2006, dos apoios financeiros constantes do quadro seguinte:
+
+CLUBES MODALIDADE MONTANTE (EUROS)
+
+CD Santa C... F... 2 000 000,00
+
+C. União Micaelense Futebol 100 000,00
+
+FC da M... F... 100 000,00
+
+CD Operário Futebol 100 000,00
+
+SC Lusitânia Basquetebol 375 000,00
+
+CJ Boa Viagem Basquetebol 36 000,00
+
+AA Alunos Voleibol 150 000,00
+
+CD Ribeirense Voleibol 35 000,00
+
+Sporting C. H... A... 200 000,00
+
+Candelária S. Clube Hóquei Patins 150 000,00
+
+L... e B... F... 15 000,00
+
+GDCS do Juncal Ténis de Mesa 3 000,00
+
+GDSR dos T... T... de M... 2 000,00
+
+[nome] 100 000,00
+
+Total 3 366 000,00

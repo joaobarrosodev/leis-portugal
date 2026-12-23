@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '81'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/1-1995-30064509
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/1-1995-30064509
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:03:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 542580777e41ed427714699925c60aebb0eae47762efa28f49e402ea0e43002a
+  source_sha256: 9a47d6b0d76762923a1bffe283ef90d14627e87b3a2751bda70a7c09c5859859
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:03:32Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 1/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-005-S0.pdf)
+
+A Portaria n.º 70/94, de 9 de Dezembro, que estabelece as regras do novo regime de quotas leiteiras, nos termos do Regulamento (CEE) n.º 3950/92, de 28 de Dezembro, publicada no Jornal Oficial, | série, n.º 49, p. 781, de 9 de Dezembro de 1994, contém uma inexactidão que se rectifica.
+
+Assim, na alínea d) do artigo 2.º, onde se lê:
+
+“d) No caso de projectos apresentados ao abrigo do Decreto-Lei n.º 81/91, de 19 de Fevereiro, o IAMA comunicará à Delegação Regional do IFADAP, no prazo de vinte dias a contar do fim do mês em causa, a lista dos produtores com quota provisória atribuída nos termos do presente diploma, comunicando o IFADAP ao IAMA, no prazo de trinta dias a contar da recepção da referida lista, quais os projectos aprovados e reprovados”, deverá ler--se:
+
+d) No caso de projectos apresentados ao abrigo do Regulamento (CEE) n.º 2328/91, de 15 de Julho, o IAMA comunicará à Delegação Regional do
+
+IFADAP no prazo de vinte dias a contar do fim do mês em causa, a lista dos produtores com quota provisória atribuída nos termos do presente diploma, comunicando o IFADAP ao IAMA, oportunamente, quais os projectos aprovados e reprovados;”.
+
+26 de Janeiro de 1995. - O Adjunto, J... M... C. B....

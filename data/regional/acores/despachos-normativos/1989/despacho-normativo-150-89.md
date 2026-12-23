@@ -25,12 +25,14 @@ publication:
   series: I
   supplement: null
   pages: '804'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-052-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,14 +51,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/150-1989-30947720
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/150-1989-30947720
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1ffec9bc8448f5436fef57e0d232918d732cb8c61941a3bce67bfe78c4b3d5c0
+  source_sha256: ffdb0d34a9f2bb4d49f8ea6957af827effcb273df0b6c83ab149cc60999ec495
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +77,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:08Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 150/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-052-S0.pdf)
+
+Considerando a necessidade de serem implementados
+
+os trabalhos de preparação da”Feira- Açores 90”, a efectuar na Ilha Terceira, determina-se o seguinte:
+
+1 - A organização da"Feira- Açores 90", ficaráa cargo
+
+de uma comissão permanente, presidida pelos Secretários Regionais da Juventude e Recursos Humanos, da Economia, da Agricultura e Pescas, do Turismo e
+
+Ambiente, da Habitação e Obras Públicas, e composta
+
+pelos seguintes elementos:
+
+Dr. D... P... S... da Secretaria Regional
+
+da Agricultura e Pescas, coordenador dos trabalhos;
+
+J... B... V..., representante da Secretaria
+
+Regional da Juventude e Recursos Humanos;
+
+Engenheiro técnico agrário A... F... S... M..., representante da Secretaria Regional da Economia;
+
+A... M... P... R... C... C...,
+
+representante da Secretaria Regional do Turismo e
+
+Ambiente; .
+
+E... J... B... do R..., representante da Secretaria Regional da Habitação e Obras Públicas.
+
+2 - A comissão permanente deverá também manter
+
+os mais estreitos contactos com os legítimos representantes das diferentes actividades económicas, por forma a obter destas organizações o apoio necessário à
+
+mobilização dos agentes económicos para a sua participação na “Feira-Açores 90".
+
+3 - Os encargos resultantes da organização da “Feira-
+
+Açores 90” são suportados por verba inscritas nos orçamentos das Secretarias Regionais envolvidas na organização da “Feira-Açores 90".
+
+28 de Novembro de 1989. - O Secretário Regional
+
+da Juventude e Recursos Humanos, [nome]. - O Secretário Regional da Economia, [nome]. - O Secretário Regional da Economia, Adolfo Ribeiro Lima. - O Secretário Regional do Turismo e Ambiente, [nome]. - O Secretário Regional da Habitação e Obras Públicas, [nome].
