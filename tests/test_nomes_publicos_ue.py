@@ -111,9 +111,28 @@ def test_private_list_needs_celex_and_word():
         ("vivia com a mãe em Bruxelas desde 1970", "vivia com a mãe em ... desde 1970"),
         ("reside em Bruxelas (Bélgica)", "reside em ... (Bélgica)"),
         ("nasceu em França", "nasceu em França"),
+        ("nascido em Agosto de 1914, trabalhou", "nascido em Agosto de 1914, trabalhou"),
+        ("situações nascidas antes da entrada em vigor do Regulamento", "situações nascidas antes da entrada em vigor do Regulamento"),
         ("reside em Estados-Membros diferentes", "reside em Estados-Membros diferentes"),
         ("votou em Bruxelas", "votou em Bruxelas"),
     ],
 )
 def test_the_town_where_someone_was_born_or_lives_is_cut(public, text, expected):
+    assert public.clean(text, "61990CC0099")[0] == expected
+
+
+@pytest.mark.parametrize(
+    ("text", "expected"),
+    [
+        ("no escritório de A... B..., 84, Grand-Rue, recorrente", "no escritório de A... B..., ..., recorrente"),
+        ("no escritório de A... B..., 34/B/IV Centre Louvigny, rue Philippe-II, recorrente", "no escritório de A... B..., ..., ..., recorrente"),
+        ("no escritório de A... B..., 22 Côte-d'Eich, recorrido", "no escritório de A... B..., ..., recorrido"),
+        ("no escritório de A... B..., 8, avenue de l'Arsenal, recorrido", "no escritório de A... B..., ..., recorrido"),
+        ("o advogado seguiu até à rue des Quatre-Bras ou voltou", "o advogado seguiu até à rue des Quatre-Bras ou voltou"),
+        ("a sociedade, com sede em 84, Grand-Rue, recorrente", "a sociedade, com sede em 84, Grand-Rue, recorrente"),
+        ("o advogado sustenta que, no decurso do prazo, a rue não conta", "o advogado sustenta que, no decurso do prazo, a rue não conta"),
+    ],
+)
+def test_the_address_of_a_lawyers_office_is_cut(public, text, expected):
+    public.reviewed |= {"Grand-Rue", "Louvigny", "Centre", "Philippe-II", "Côte-d'Eich", "Arsenal", "Quatre-Bras"}
     assert public.clean(text, "61990CC0099")[0] == expected

@@ -55,8 +55,16 @@ _HOME_AFTER_CUT = re.compile(r"\b(?:residentes?|domiciliad[oa]s?) (?:em|no|na) \
 _NOT_A_PLACE = {"Estado", "Estados", "Estado-Membro", "Estados-Membros", "Comunidade", "União", "Direito", "Tribunal", "Comissão", "Inglaterra", "Escócia"}
 # «nasceu em 1922 em Fulanópolis», «vivia com a mãe em Fulanópolis»: a terra onde alguém nasceu ou vive sai; o país fica.
 _LIVED = re.compile(
-    rf"(?P<label>\b(?:nasceu|nascid[oa]s?|resid(?:em?|iam?|iu|iram)|viv(?:em?|iam?|eu|eram)|moravam?)(?: (?:[{base._L}]+|\d{{4}})){{0,5}}? em (?:[{base._L}]+ d[aeo] )?)"
+    rf"(?P<label>\b(?:nasceu|nascid[oa]s?|resid(?:em?|iam?|iu|iram)|viv(?:em?|iam?|eu|eram)|moravam?)(?: (?!entrada )(?:[{base._L}]+|\d{{4}})){{0,5}}? em (?!vigor )(?:[{base._L}]+ d[aeo] )?)"
+    rf"(?!(?:Janeiro|Fevereiro|Março|Abril|Maio|Junho|Julho|Agosto|Setembro|Outubro|Novembro|Dezembro)\b|[{base._U}]{{4}})"
     rf"(?P<place>(?:Ste?\. ?)?{_ANY}(?:[ \-‑/](?:(?:{base._PART}|sur|am|an|bei|lez|lès)[ \-‑])*{_ANY})*)"
+)
+# «no escritório de A... B..., 84, Grand-Rue»: a morada do escritório de um advogado sai, mesmo quando a rua é um nome público.
+_LAWYERS_OFFICE = re.compile(
+    r"(?P<label>\b(?:[Ee]scritórios?|[Gg]abinete|[Dd]omicílio escolhido|[Aa]dvogad[oa]s?|avocat[\w-]*)\b(?!-geral)[^;\n]{0,130}?[ ,])"
+    r"(?P<place>(?:\d{1,3}(?:[ /]?(?:bis|IV|[A-Za-z]|\d)\b)*,? )?"
+    r"(?:Centre Louvigny|[Gg]rande?[-‑ '’]*[Rr]ue|[Cc][oô]te[-‑ ]d['’ ]*Eich|Val[-‑ ](?:Sainte|Ste)[-‑ ]Croix|(?:rue|bd\.|[Bb]oulevard|[Aa]venue|place|allée|viale|cours|quai|route)(?= (?:d[aeu]s? (?:la |l['’] ?)?|[dl]['’])?[A-ZÀ-Þ\d]))"
+    r"(?:(?! ou )[^,;:()\n]){0,45}+)(?! ou )"
 )
 _SURNAME_PART = re.compile(rf"{base._GAP}(?:d[aei]l(?:la|lo)?|v[ao]n|de la){base._GAP}")
 # O nome de um processo citado: «Fulano v Beltrano», «processo 12/75, Fulano», «Fulano/Hauptzollamt».
@@ -85,7 +93,7 @@ class PublicNames:
         self.lexicon, self.lowercase = lexicon, lowercase
         self.reviewed = {name for name in reviewed if re.fullmatch(r"[\w\-‑'’]+", name)}
         phrases = sorted(reviewed - self.reviewed, key=len, reverse=True)
-        self.phrases = re.compile("|".join(rf"(?<!\w){re.escape(phrase)}(?!\w)" for phrase in phrases)) if phrases else None
+        self.phrases = re.compile(rf"(?<!\w)(?:{'|'.join(map(re.escape, phrases))})(?!\w)") if phrases else None
         self.places = set(places)
         self.surnames = lexicon.known_surnames | lexicon.surnames
         self.firms = {word for name in lexicon.company_names for word in name.split()} | lexicon.company_leads
@@ -249,7 +257,14 @@ class PublicNames:
             changes.append(base.Change("residência", place, "..."))
             return match.group("label") + "..."
 
-        return _LIVED.sub(home, "".join([*pieces, text[last:]])), changes
+        def office(match: re.Match[str]) -> str:
+            changes.append(base.Change("morada", match.group("place"), "..."))
+            return match.group("label") + "..."
+
+        text = _LIVED.sub(home, "".join([*pieces, text[last:]]))
+        while (cut := _LAWYERS_OFFICE.sub(office, text)) != text:  # a mesma morada pode ter duas partes: «Centre Louvigny, rue Philippe-II»
+            text = cut
+        return text, changes
 
 
 def read_private(text: str) -> dict[str, set[str]]:

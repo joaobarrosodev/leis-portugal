@@ -156,7 +156,23 @@ Os intervalos de confiança de 95 % para os nomes são de cerca de 1 % a 10 % na
 
 Quem leu foi sempre o Claude, a partir de listas de nomes e não do texto corrido, por isso os números são um limite inferior. Os casos das duas amostras e as terras de residência que se encontraram com uma procura parecida foram cortados depois, sem nova medição.
 
+#### Segunda leitura das traduções e textos que já estavam em português
+
+A 23/12/2026 repetiu-se a leitura nas 4.546 traduções e fez-se a mesma nos 22.439 acórdãos e conclusões do Tribunal de Justiça que já tinham texto em português. Nestes leram-se duas listas de palavras, 8.768 nomes de processos citados, 718 nomes completos, 1.406 nomes com inicial e as linhas das partes. Mudaram 1.722 documentos. Juntou-se uma regra: sai a rua e o número do escritório dos advogados (cerca de 310 moradas nas traduções e 576 nos textos em português).
+
+| Amostra ao acaso | n | Com nome de um particular | Com morada, terra de nascimento ou de residência |
+|---|--:|--:|--:|
+| Traduções (semente 8101), depois da segunda leitura | 100 | 1 | nenhuma de particulares; 5 ou 6 com a morada ou a terra do escritório de um advogado |
+| Já em português (semente 2412), depois das duas primeiras listas | 100 | 5 | 2 |
+| Já em português (semente 3307), depois de todas as leituras | 100 | 1 | 0 |
+
+O intervalo de confiança de 95 % de 1 em 100 é de cerca de 0 % a 5 %. Nos textos em português não se mediu antes destes cortes, e a descida de 5 para 1 pode ainda ser em parte acaso. Os casos das três amostras foram cortados depois, sem nova medição. Valem as ressalvas de cima: quem leu foi o Claude, a partir de listas, e os números são um limite inferior.
+
+As amostras cobrem só o texto principal. Os títulos e os 481 documentos com relatório de audiência em anexo ainda tinham nomes já cortados no texto: passaram pelos mesmos cortes no fim, mas não foram medidos nem lidos por inteiro.
+
+Quase tudo o que restava estava em processos citados pelo apelido de uma parte que também é nome de firma, de terra ou de juiz, e que por isso passava por público. Estes cortes dos textos em português fizeram-se com listas de nomes reais, fora do git: `anonimizar-tjue` sozinho não os repete.
+
 ## O que falta
 
-- Baixar o que escapa na limpeza de nomes: pelo critério do projeto só pode ficar um primeiro nome solto, e ainda pode ficar algum apelido. Falta limpar as traduções do Tribunal Geral, da Função Pública e dos despachos, quando estiverem feitas. Nada se publica antes disso e do sim do João.
+- Baixar o que escapa na limpeza de nomes: pelo critério do projeto só pode ficar um primeiro nome solto, e ainda pode ficar algum apelido. Falta ler da mesma forma os textos em português do Tribunal Geral, da Função Pública e dos despachos (7.008), e as traduções deles quando estiverem feitas. Nada se publica antes disso e do sim do João.
 - A tradução, que o João decidiu a 23/12/2026 avançar já, como passo separado: guarda-se sempre o original, e a tradução fica marcada como automática e não oficial.
