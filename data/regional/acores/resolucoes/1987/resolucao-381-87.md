@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30967528:por
 title: Resolução n.º 381/87
 short_title: null
-summary: "Adjudica o fornecimento de mobiliário destinado à Escola Primária do tipo P3, de 16 salas de aula, na freguesia\
-  \ da Fajã de Baixo, concelho de Ponta Delgada às Indústrias de mobiliário \"ALBAR\" de Albino Matos.\0"
+summary: Adjudica o fornecimento de mobiliário destinado à Escola Primária do tipo P3, de 16 salas de aula, na freguesia da
+  Fajã de Baixo, concelho de Ponta Delgada às Indústrias de mobiliário "ALBAR" de [nome].
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

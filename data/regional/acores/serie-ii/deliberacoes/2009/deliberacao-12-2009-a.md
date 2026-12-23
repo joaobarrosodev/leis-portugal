@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2265276:por
 title: Deliberação n.º 12/2009/A
 short_title: null
-summary: Nomeação de Marília Maria Vieira da Silva Mendes
+summary: Nomeação de [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -84,6 +85,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 10 de Dezembro de 2008, foi autorizada a passagem ao regime de Técnica Especialista da Fala de 1.ª Classe, Escalão I, Índice 195.
 
-Marília Maria Vieira da Silva Mendes
+[nome]
 
 18 de Dezembro de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

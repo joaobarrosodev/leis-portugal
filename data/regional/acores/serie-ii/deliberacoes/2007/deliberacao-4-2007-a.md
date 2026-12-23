@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2133325:por
 title: Deliberação n.º 4/2007/A
 short_title: null
-summary: Nomeia a Dr.ª Ana Alexandra Carreiro Âmbar Correia Botelho e o Dr. Ricardo Manuel Bastos Rodrigues assistentes, área
-  de laboratório
+summary: Nomeia a Dr.ª [nome] e o Dr. [nome] assistentes, área de laboratório
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -84,6 +84,6 @@ validation:
 
 # Deliberação n.º 4/2007/A
 
-Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de 17 de Janeiro de 2007, foram a Dr.ª Ana Alexandra Carreiro Âmbar Correia Botelho e o Dr. Ricardo Manuel Bastos Rodrigues nomeados assistentes, área de laboratório, escalão 1, índice 120, da carreira de técnico superior de saúde.
+Por deliberação do conselho de administração do Hospital do Divino Espírito Santo de 17 de Janeiro de 2007, foram a Dr.ª [nome] e o Dr. [nome] nomeados assistentes, área de laboratório, escalão 1, índice 120, da carreira de técnico superior de saúde.
 
 25 de Janeiro de 2007. - O Administrador-Delegado, António Vasco Vieira Neto de Viveiros.

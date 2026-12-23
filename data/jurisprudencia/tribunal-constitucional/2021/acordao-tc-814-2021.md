@@ -697,7 +697,7 @@ Por outro lado, porque o tribunal a quo não valorou devida e suficientemente a 
 
 III.
 
-Sem prescindir do pedido principal de absolvição efetuado no artigo 54.º, não se pode deixar de sustentar que a medida da pena encontrada pelo tribunal"a quo" para o crime de burla qualificada (dois anos e seis meses) decorrente da recuperação do Mini Countryman, que foi recuperado intacto para o ofendido Nuno Edgar Tedim Barbosa, em Matosinhos, é excessiva.
+Sem prescindir do pedido principal de absolvição efetuado no artigo 54.º, não se pode deixar de sustentar que a medida da pena encontrada pelo tribunal"a quo" para o crime de burla qualificada (dois anos e seis meses) decorrente da recuperação do Mini Countryman, que foi recuperado intacto para o ofendido [nome], em Matosinhos, é excessiva.
 
 JJJ.
 

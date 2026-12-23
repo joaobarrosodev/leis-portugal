@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2371712:por
 title: Deliberação n.º 24/2009/A
 short_title: null
-summary: Progressão à categoria de assistente graduado da carreira médica de clínica geral e familiar do assistente Dr. José
-  Manuel Ávila Serpa
+summary: Progressão à categoria de assistente graduado da carreira médica de clínica geral e familiar do assistente Dr. [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -27,7 +26,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -94,7 +94,7 @@ validation:
 
 Por deliberação do Conselho de Administração da Unidade de Saúde de Ilha do Pico de 30 de Dezembro de 2008.
 
-Foi homologada a acta da avaliação curricular que concedeu a progressão à categoria de assistente graduado da carreira médica de clínica geral e familiar, do Quadro Regional de Ilha do Pico, afecto à Unidade de Saúde de Ilha do Pico, nos termos da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 06 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, ao Assistente Dr. José Manuel Ávila Serpa, para o escalão 3, índice 170, com efeitos reportados a 01 de Fevereiro de 1999, data em que perfez oito anos de antiguidade na categoria.
+Foi homologada a acta da avaliação curricular que concedeu a progressão à categoria de assistente graduado da carreira médica de clínica geral e familiar, do Quadro Regional de Ilha do Pico, afecto à Unidade de Saúde de Ilha do Pico, nos termos da alínea b) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 73/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425), de 06 de Março, com a nova redacção dada pelo [Decreto-Lei n.º 210/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-1991-658474), de 12 de Junho, ao Assistente Dr. [nome], para o escalão 3, índice 170, com efeitos reportados a 01 de Fevereiro de 1999, data em que perfez oito anos de antiguidade na categoria.
 
 Não é objecto de fiscalização prévia do Tribunal de Contas por força da Lei 98/97, de 26 de Agosto.
 

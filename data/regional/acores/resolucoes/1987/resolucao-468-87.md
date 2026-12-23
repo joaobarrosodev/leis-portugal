@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30971983:por
 title: Resolução n.º 468/87
 short_title: null
-summary: "Concede à firma de Manuel Silva Lucas, Largo Dr. Machado Pires, freguesia de Biscoitos, concelho de Praia da Vitória,\
-  \ um subsidio não reembolsável no valor de Esc. 100.000$00.\0"
+summary: Concede à firma de [nome], [morada], concelho de Praia da Vitória, um subsidio não reembolsável no valor de Esc.
+  100.000$00.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

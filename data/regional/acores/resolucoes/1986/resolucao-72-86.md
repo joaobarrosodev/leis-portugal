@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30969034:por
 title: Resolução n.º 72/86
 short_title: null
-summary: "Concede à Firma \"Manuel Correia Bettencourt\" um subsidio a fundo perdido, destinado a compensar a Empresa, pelo\
-  \ emprego dum deficiente físico-motor.\0"
+summary: Concede à Firma "[nome]" um subsidio a fundo perdido, destinado a compensar a Empresa, pelo emprego dum deficiente
+  físico-motor.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

@@ -249,7 +249,7 @@ O ora, reclamante foi julgado e condenado pelo Juízo Central Criminal de Loures
 
 Para a condenação do arguido, ora recorrente, foram considerados provados que o mesmo, com os demais coarguidos perpetrou o crime pelo qual acabaram condenados.
 
-O arguido alegou a sua inocência, uma vez que nada teve a ver com os factos que levaram à morte do ofendido Fábio, admitindo contudo ter estado no local no dia em que os factos ocorreram, assim como dezenas de pessoas pois ali decorria uma festa.
+O arguido alegou a sua inocência, uma vez que nada teve a ver com os factos que levaram à morte do ofendido [nome], admitindo contudo ter estado no local no dia em que os factos ocorreram, assim como dezenas de pessoas pois ali decorria uma festa.
 
 Na verdade, o recorrente foi condenado por uma decisão que não consegue individualizar quais os concretos factos que lhe são imputados, qual a sua participação no crime de que vinha acusado, em clara violação do princípio da presunção da inocência, assim como do princípio in dúbio pró reo, pois em caso de dúvida, deve o Tribunal decidir a favor e não contra o arguido, situação que o Supremo Tribunal se recusou conhecer.
 

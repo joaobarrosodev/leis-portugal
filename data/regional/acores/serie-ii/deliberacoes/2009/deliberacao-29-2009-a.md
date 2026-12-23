@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1121887:por
 title: Deliberação n.º 29/2009/A
 short_title: null
-summary: Técnicos de análises clínicas de 1.ª classe, escalão 1, índice 128, Filipe José Pereira Santos e Marta Rosário Cristino
-  Silva Ventura
+summary: Técnicos de análises clínicas de 1.ª classe, escalão 1, índice 128, [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -26,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -85,8 +85,8 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital Divino Espírito Santo de Ponta Delgada E.P.E., de 21 de Janeiro de 2009, foram nomeados Técnicos Análises Clínicas e Saúde Pública de 1.ª Classe, Escalão 1, Índice 128
 
-Filipe José Pereira Santos
+[nome]
 
-Marta Rosário Cristino Silva Ventura
+[nome]
 
 26 de Janeiro de 2009. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

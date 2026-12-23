@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30967542:por
 title: Resolução n.º 18/86
 short_title: null
-summary: "Autoriza a professora do ensino básico, Luzia da Glória Ferreira Lima, na situação de aposentada, a exercer funções\
-  \ docentes na escola nº2, da Sede do Concelho de São Roque do Pico.\0"
+summary: Autoriza a professora do ensino básico, [nome], na situação de aposentada, a exercer funções docentes na escola nº2,
+  da Sede do Concelho de São Roque do Pico.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +28,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

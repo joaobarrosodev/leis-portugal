@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:30970692:por
 title: Resolução n.º 98/86
 short_title: null
-summary: "Concede a José Aguiar Fontes um subsídio a titulo de empréstimo sem juros.\0"
+summary: Concede a [nome] um subsídio a titulo de empréstimo sem juros.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -27,6 +27,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

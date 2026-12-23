@@ -187,7 +187,7 @@ DA INCONSTITUCIONALIDADE NORMATIVA INVOCADA
 
 18. Sendo que o teste realizado foi após, seguramente, uma hora de o arguido ter ingerido aquela bebida.
 
-19. Assim, atenta a factualidade descrita e a presença da esposa do arguido, bem como do seu filho Hugo, presentes no local do acidente, cabia ao Tribunal proceder à sua inquirição, por forma atestar os factos que por mera presunção foram dados como assentes.
+19. Assim, atenta a factualidade descrita e a presença da esposa do arguido, bem como do seu filho [nome], presentes no local do acidente, cabia ao Tribunal proceder à sua inquirição, por forma atestar os factos que por mera presunção foram dados como assentes.
 
 20. Com efeito, tais testemunhas são conhecedoras de factos importantes e determinantes para a descoberta da verdade material.
 

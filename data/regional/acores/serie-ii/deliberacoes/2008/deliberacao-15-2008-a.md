@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:956788:por
 title: Deliberação n.º 15/2008/A
 short_title: null
-summary: Cessação de funções da enfermeira Florbela Peixoto
+summary: Cessação de funções da enfermeira [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -84,6 +85,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada EPE de 20 de Fevereiro de 2008, foi autorizado o início de funções no Hospital Reynaldo dos Santos com efeitos a 10 de Março de 2008, à Enfermeira Graduada:
 
-Florbela Conceição Teixeira Peixoto.
+[nome].
 
 25 de Março de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

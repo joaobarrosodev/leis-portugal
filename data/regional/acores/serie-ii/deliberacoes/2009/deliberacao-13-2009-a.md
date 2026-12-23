@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2265277:por
 title: Deliberação n.º 13/2009/A
 short_title: null
-summary: Nomeação de Estrela da Graça Gomes de Almeida Ferreira
+summary: Nomeação de [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -84,6 +85,6 @@ validation:
 
 Por deliberação do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada, E. P. E., de 29 de Outubro de 2008, foi autorizada a passagem ao regime de Técnica Especialista de Cardiopneumologia, Escalão II, Índice 185.
 
-Estrela da Graça Gomes de Almeida Ferreira
+[nome]
 
 18 de Dezembro de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

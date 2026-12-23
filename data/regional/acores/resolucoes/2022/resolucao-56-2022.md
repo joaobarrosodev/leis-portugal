@@ -5,8 +5,8 @@ title: Resolução n.º 56/2022
 short_title: null
 summary: Aprova as deliberações e conclusões constantes das atas do Conselho de Administração da Lotaçor – Serviço de Lotas
   dos Açores, S.A. e do Conselho de Administração da Santa Catarina – Indústria Conserveira, S.A., ambas de 30 de março de
-  2022, designadamente a decisão de adjudicação da proposta apresentada pelo Agrupamento Concorrente, constituído por Rogério
-  Paulo Veiros e por Freitasmar – Produtos Alimentares, S.A..
+  2022, designadamente a decisão de adjudicação da proposta apresentada pelo Agrupamento Concorrente, constituído por [nome]
+  e por Freitasmar – Produtos Alimentares, S.A..
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,7 +28,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -101,7 +102,7 @@ Os Conselhos de Administração da Lotaçor, S.A. – Serviço de Lotas dos Aço
 
 Em cumprimento com as regras concursais aprovadas e com as regras legais aplicáveis, o júri do concurso público internacional procedeu à elaboração do relatório preliminar de avaliação das propostas, tendo sido concedido o direito de audiência prévia aos concorrentes, e tendo sido, a final, proferido o relatório final de avaliação das propostas.
 
-Da análise do relatório final de avaliação das propostas, verifica-se que a respetiva apreciação conduz à decisão de adjudicação da proposta apresentada pelo agrupamento concorrente constituído por Rogério Paulo Veiros e por Freitasmar – Produtos Alimentares, S.A., atento o maior mérito da mesma, em função do modelo de avaliação das propostas, aprovado no âmbito do concurso público internacional.
+Da análise do relatório final de avaliação das propostas, verifica-se que a respetiva apreciação conduz à decisão de adjudicação da proposta apresentada pelo agrupamento concorrente constituído por [nome] e por Freitasmar – Produtos Alimentares, S.A., atento o maior mérito da mesma, em função do modelo de avaliação das propostas, aprovado no âmbito do concurso público internacional.
 
 Em 24 de março de 2022, a comissão especial de acompanhamento do processo do concurso público internacional de Santa Catarina emitiu o seu parecer, nos termos do previsto na alínea a) do n.º 2 do artigo 30.º do Decreto Legislativo Regional n.º 15-A/2021/A, de 31 de maio, que encontra correspondência na alínea a) do n.º 2 do artigo 21.º do Decreto Legislativo Regional n.º 38/2021/A, de 23 de dezembro, que aprova o orçamento da Região Autónoma dos Açores para o ano de 2022, e no artigo 20.º da Lei n.º 11/90, de 5 de abril, na redação dada pela Lei n.º 50/2011, de 13 de setembro.
 
@@ -109,7 +110,7 @@ Em 30 de março de 2022, o Conselho de Administração da Lotaçor – Serviço 
 
 Assim, nos termos do disposto nas alíneas d) e e) do artigo 90.º do Estatuto Político Administrativo da Região Autónoma dos Açores, bem como do disposto no artigo 21.º do Decreto Legislativo Regional n.º 38/2021/A, de 23 de dezembro, e do artigo 46.º do Decreto Legislativo Regional n.º 7/2008/A, de 24 de março, que aprova o regime jurídico do setor público empresarial da Região Autónoma dos Açores, na sua redação em vigor, o Conselho do Governo resolve:
 
-1 – Aprovar as deliberações e conclusões constantes das atas do Conselho de Administração da Lotaçor – Serviço de Lotas dos Açores, S.A. e do Conselho de Administração da Santa Catarina – Indústria Conserveira, S.A., ambas de 30 de março de 2022, designadamente a decisão de adjudicação da proposta apresentada pelo Agrupamento Concorrente constituído por Rogério Paulo Veiros e por Freitasmar – Produtos Alimentares, S.A..
+1 – Aprovar as deliberações e conclusões constantes das atas do Conselho de Administração da Lotaçor – Serviço de Lotas dos Açores, S.A. e do Conselho de Administração da Santa Catarina – Indústria Conserveira, S.A., ambas de 30 de março de 2022, designadamente a decisão de adjudicação da proposta apresentada pelo Agrupamento Concorrente constituído por [nome] e por Freitasmar – Produtos Alimentares, S.A..
 
 2 – Aprovar a minuta do contrato da cessão da exploração da unidade fabril de Santa Catarina, sita na ilha de São Jorge, com a possibilidade de exercício de opção de compra, no final do período de exploração, da totalidade das ações representativas do capital social da Santa Catarina – Indústria Conserveira, S.A., a ser enviada ao adjudicatário para aceitação, anexa à presente resolução, que dela faz parte integrante.
 

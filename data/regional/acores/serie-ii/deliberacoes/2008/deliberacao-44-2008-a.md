@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1073160:por
 title: Deliberação n.º 44/2008/A
 short_title: null
-summary: Exoneração da enfermeira Ana Bela Dias Figueira
+summary: Exoneração da enfermeira [nome]
 jurisdiction: regional
 territory: acores
 document_type: deliberacao
@@ -25,7 +25,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -82,6 +83,6 @@ validation:
 
 # Deliberação n.º 44/2008/A
 
-Por deliberação de 13 de Agosto de 2008 do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada E.P.E, foi autorizada a exoneração da Enfermeira Graduada, Ana Bela Dias Figueira, com efeitos a 21 de Agosto de 2008.
+Por deliberação de 13 de Agosto de 2008 do Conselho de Administração do Hospital do Divino Espírito Santo de Ponta Delgada E.P.E, foi autorizada a exoneração da Enfermeira Graduada, [nome], com efeitos a 21 de Agosto de 2008.
 
 21 de Agosto de 2008. - O Vogal do Conselho de Administração, Arlindo Gomes Martins Mano.

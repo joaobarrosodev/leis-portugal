@@ -4,9 +4,9 @@ id: pt:dre:206800902:por
 title: Resolução n.º 8/2023
 short_title: null
 summary: Aprova um apoio financeiro, no montante de 3.342,15 € (três mil, trezentos e quarenta e dois euros e quinze cêntimos),
-  a atribuir a Álvaro José Raposo Barbosa, decorrente de danos provocados pelo fenómeno meteorológico extremo ocorrido na
-  freguesia de Feteiras, concelho de Ponta Delgada, ilha de São Miguel, no dia 31 de dezembro de 2021. Anula o apoio financeiro
-  atribuído através do anexo da Resolução do Conselho do Governo Regional n.º 186/2022, de 16 de novembro.
+  a atribuir a [nome], decorrente de danos provocados pelo fenómeno meteorológico extremo ocorrido na freguesia de Feteiras,
+  concelho de Ponta Delgada, ilha de São Miguel, no dia 31 de dezembro de 2021. Anula o apoio financeiro atribuído através
+  do anexo da Resolução do Conselho do Governo Regional n.º 186/2022, de 16 de novembro.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,7 +28,8 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -97,17 +98,17 @@ Através da Resolução do Conselho do Governo n.º 154/2022, de 5 de setembro, 
 
 De acordo com o n.º 1 do artigo 19.º do Decreto Regulamentar Regional n.º 12/2022/A, de 30 de agosto, que regulamenta o regime jurídico-financeiro de apoio à emergência climática, os apoios requeridos no âmbito daquele diploma são aprovados por resolução do Conselho do Governo Regional, sob proposta da comissão de análise das candidaturas ao apoio.
 
-Ora, através da Resolução do Conselho do Governo n.º 186/2022, de 16 de novembro, publicada em Jornal Oficial, I Série, n.º 149, de 16 de novembro de 2022, foi concedido um apoio financeiro, no valor de 1.544,25 € (mil quinhentos e quarenta e quatro euros e vinte e cinco cêntimos), ao candidato Álvaro José Raposo Barbosa.
+Ora, através da Resolução do Conselho do Governo n.º 186/2022, de 16 de novembro, publicada em Jornal Oficial, I Série, n.º 149, de 16 de novembro de 2022, foi concedido um apoio financeiro, no valor de 1.544,25 € (mil quinhentos e quarenta e quatro euros e vinte e cinco cêntimos), ao candidato [nome].
 
 Sucede, porém, que a comissão de análise das candidaturas ao apoio detetou a existência de um lapso na análise da candidatura em apreço, termos em que procedeu à sua reapreciação. Em sequência do referido apurou-se que o montante do apoio a conceder é efetivamente de 3.342,15 € (três mil trezentos e quarenta e dois euros e quinze cêntimos) e não de 1.544,25 € (mil quinhentos e quarenta e quatro euros e vinte e cinco cêntimos).
 
 Assim, nos termos do disposto na alínea l) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, do n.º 2, do artigo 165.º, conjugado com o n.º 1 do artigo 168.º, com o n.º 1 do artigo 169.º, e com o n.º 1 do artigo 170.º. todos do Código do Procedimento Administrativo, aprovado pelo Decreto Lei n.º 4/2015, de 7 de janeiro de 2015, e do disposto no n.º 1 do artigo 19.º do Decreto Regulamentar Regional n.º 12/2022/A, de 30 de agosto, que regulamenta o regime jurídico-financeiro de apoio à emergência climática, o Conselho do Governo resolve:
 
-1 – Aprovar um apoio financeiro, no montante de 3.342,15 € (três mil, trezentos e quarenta e dois euros e quinze cêntimos), a atribuir a Álvaro José Raposo Barbosa, decorrente de danos provocados pelo fenómeno meteorológico extremo ocorrido na freguesia de Feteiras, concelho de Ponta Delgada, ilha de São Miguel, no dia 31 de dezembro de 2021.
+1 – Aprovar um apoio financeiro, no montante de 3.342,15 € (três mil, trezentos e quarenta e dois euros e quinze cêntimos), a atribuir a [nome], decorrente de danos provocados pelo fenómeno meteorológico extremo ocorrido na freguesia de Feteiras, concelho de Ponta Delgada, ilha de São Miguel, no dia 31 de dezembro de 2021.
 
 2 – Os encargos com o apoio financeiro decorrente do fenómeno meteorológico extremo referido no n.º 1 são suportados através da dotação inscrita no Capítulo 50, Programa 09, Projeto 01, Ação 20 do Plano de Investimentos da Secretaria Regional do Ambiente e Alterações Climáticas.
 
-3 – Anular o apoio financeiro, no montante de 1.544,25 € (mil, quinhentos e quarenta e quatro euros e vinte e cinco cêntimos), atribuído a Álvaro José Raposo Barbosa, através da Resolução do Conselho do Governo Regional n.º 186/2022, de 16 de novembro, publicada em Jornal Oficial, I Série, n.º 149, de 16 de novembro de 2022.
+3 – Anular o apoio financeiro, no montante de 1.544,25 € (mil, quinhentos e quarenta e quatro euros e vinte e cinco cêntimos), atribuído a [nome], através da Resolução do Conselho do Governo Regional n.º 186/2022, de 16 de novembro, publicada em Jornal Oficial, I Série, n.º 149, de 16 de novembro de 2022.
 
 4 – A presente resolução produz efeitos no dia seguinte à data da sua publicação.
 

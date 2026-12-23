@@ -4,8 +4,8 @@ id: pt:dre:159792500:por
 title: Declaração de Rectificação n.º 12/2021
 short_title: null
 summary: Retifica o Despacho n.º 541/2021 de 16 de março de 2021, publicado no Jornal Oficial, II série, n.º 52, referente
-  à designação da trabalhadora Tânia Filipa Raposo Leite Lima para apoiar o Diretor Regional dos Transportes Aéreos e Marítimos,
-  exercendo funções de secretariado.
+  à designação da trabalhadora [nome] para apoiar o Diretor Regional dos Transportes Aéreos e Marítimos, exercendo funções
+  de secretariado.
 jurisdiction: regional
 territory: acores
 document_type: declaracao-retificacao
@@ -29,6 +29,7 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

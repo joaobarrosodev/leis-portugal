@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:31223935:por
 title: Resolução n.º 5/2005
 short_title: null
-summary: "Autoriza a permuta do prédio urbano, destinado à habitação, sito no Lameiro, loteamento de Castelo Branco, freguesia\
-  \ de Castelo Branco, propriedade da Região Autónoma dos Açores, pelo prédio urbano, destinado à habitação, sito na Canada\
-  \ de D. Catarina, nº 35, freguesia de Castelo Branco, concelho da Horta.\0"
+summary: Autoriza a permuta do prédio urbano, destinado à habitação, sito no Lameiro, loteamento de Castelo Branco, freguesia
+  de Castelo Branco, propriedade da Região Autónoma dos Açores, pelo prédio urbano, destinado à habitação, [morada], freguesia
+  de Castelo Branco, concelho da Horta.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -29,6 +29,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

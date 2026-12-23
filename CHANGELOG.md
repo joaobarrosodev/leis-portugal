@@ -7,9 +7,25 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 ## 2026-12-23
 
 ### Diário da República de 1910 a 1959: texto por OCR automático
-- `scripts/ocr/aplicar_lidos.py` (novo) põe texto de OCR **sem correção** nos registos que só tinham o PDF. O corpo começa por «Texto obtido por OCR automático do PDF oficial, sem revisão», e `article_structure.extraction_method` é «OCR automático do PDF oficial, sem revisão»: quem quiser só textos revistos filtra por aqui.
+- `scripts/ocr/aplicar_lidos.py` (novo) põe texto de OCR **sem correção** nos registos que só tinham o PDF. O corpo começa por «Texto obtido por OCR automático do PDF oficial, sem revisão»; nos que tinham nomes, moradas ou números de particulares, o aviso e a nota dizem que foram cortados (nomes em iniciais), e `article_structure.extraction_method` é «OCR automático do PDF oficial, sem revisão»: quem quiser só textos revistos filtra por aqui.
 - `source.content_url` e `integrity.source_sha256` passam a ser os do PDF.
+- `scripts/ocr/cortar_nomes.py` (novo) corta só o que é de particulares e deixa o resto do diploma. O `aplicar_lidos.py` recusa uma lista que não tenha passado por ele.
+- `cortar_partes.py`: a assinatura deixa de incluir o texto que o OCR lhe colou, onde podia haver nomes.
 - O `data/` só muda quando a lista for aplicada no checkout principal (`reports/ocr-dre-1910-1959.md`).
+
+### Sumários sem dados de particulares
+- `reports/sumarios-sem-particulares.jsonl` (novo) tem o sumário a gravar em 289 registos dos Açores, com `[nome]`, `[morada]` ou `[número]` no lugar do que se cortou. O `summary` destes registos deixa de ser igual ao da fonte, e o texto perde os mesmos dados. `notes` diz que houve cortes.
+- A lista aplica-se a cada gravação: uma nova recolha não volta a pôr os dados. O `data/` só muda com `scripts/aplicar_sumarios_limpos.py`, no checkout principal.
+
+### Portarias da 2.ª Série de 2015 a 2021
+- 3.882 portarias que faltavam, porque os sitemaps do DRE não as listam. Em 7, os nomes de particulares passaram a iniciais e o registo di-lo em `notes`. Ficam de fora 1.546 (`reports/serie-ii-por-recolher.md`).
+
+### 2.ª Série do DR: índice por número do Diário
+- `collect dre-serie2 indice|contar|textos` (novo) lê o sumário de cada número da 2.ª Série e recolhe os textos por classe para `recolhas/dr-serie2/`, fora do git. Não escreve no `data/`.
+- O README deixa de usar os sitemaps do DRE como total da legislação portuguesa, porque não listam muitos atos da 2.ª Série (`reports/serie-ii-por-recolher.md`).
+
+### Contagens do site, do README e do COMUNICACAO.md
+- `leis-portugal contagens` (novo) acerta-as pelo `reports/coverage.json`. Corre a seguir ao `reports` na atualização diária e na recolha semanal, que passam a publicar também estes ficheiros, e o site volta a ser publicado no fim de cada uma.
 
 ### Jornal Oficial dos Açores: texto dos números completos
 - `collect joacores --aplicar FICHEIRO` (novo) põe o texto do número completo do jornal nos registos em que o DRE não tem texto nem PDF. `publication.pdf_url`, `source.content_url` e `integrity.source_sha256` passam a ser os do PDF **do número inteiro**, e não só do ato.

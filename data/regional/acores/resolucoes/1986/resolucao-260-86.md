@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:30982035:por
 title: Resolução n.º 260/86
 short_title: null
-summary: "Autoriza a celebração entre a Região Autónoma dos Açores e a firma José Almério de Brum Macedo, do contrato para\
-  \ execução da empreitada de ampliação do Hospital de Lajes do Pico, incluindo instalação eléctrica, na Vila das Lajes -\
-  \ Ilha do Pico.\0"
+summary: Autoriza a celebração entre a Região Autónoma dos Açores e a firma [nome], do contrato para execução da empreitada
+  de ampliação do Hospital de Lajes do Pico, incluindo instalação eléctrica, na Vila das Lajes - Ilha do Pico.
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -29,6 +28,7 @@ end_of_validity_date: null
 legal_status: not_in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original

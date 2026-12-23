@@ -165,11 +165,11 @@ O ora recorrente, como pai, exerce de facto o poder paternal sobre o menor, esta
 
 Não obstante estar recluso, reúne todos os esforços para auxiliar a sua companheira, e mãe do menor, seja a nível financeiro, dando as quantias que lhe são possíveis, seja mantendo o máximo de contacto entre os três, nas visitas.
 
-Tanto o arguido como a sua companheira vivem como se de cônjuges se tratassem, não obstante a situação prisional daquele, sendo o núcleo familiar constituído por eles e o filho Diego.
+Tanto o arguido como a sua companheira vivem como se de cônjuges se tratassem, não obstante a situação prisional daquele, sendo o núcleo familiar constituído por eles e o filho [nome].
 
 Ainda que se julgasse absolutamente desnecessário, requereu-se a regulação do poder paternal do menor de forma a ser homologada junto do Tribunal de Família e Menores da Amadora, tendo sido improcedente por se dar como provado que “não existe rutura familiar entre os progenitores do menor, devendo-se a separação física apenas à reclusão do requerido” e que “quando os progenitores não se encontrem unidos pelo matrimónio, como é o caso, o exercício das responsabilidades parentais pertence a ambos os pais”.
 
-Provou-se igualmente que “os progenitores mantêm entre si o seu relacionamento, existem visitas semanais no EP e tomam em conjunto as decisões relativas ao filho menor Diego, não existindo a vontade de fazer cessar a sua relação”.
+Provou-se igualmente que “os progenitores mantêm entre si o seu relacionamento, existem visitas semanais no EP e tomam em conjunto as decisões relativas ao filho menor [nome], não existindo a vontade de fazer cessar a sua relação”.
 
 De facto, como refere o artigo 135.º, alínea c), da Lei n.º 23/2007, de 4 de julho, “não podem ser expulsos do País os cidadãos estrangeiros que tenham filhos menores, nacionais de Estado terceiro, residentes em território português, sobre os quais exerçam efetivamente o poder paternal e a quem assegurem o sustento e a educação”.
 

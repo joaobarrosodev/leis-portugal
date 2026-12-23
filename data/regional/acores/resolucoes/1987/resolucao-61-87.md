@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:30961912:por
 title: Resolução n.º 61/87
 short_title: null
-summary: "Atribui ao Licenciado Helder Guerreiro Marques da Silva o apartamento T2, 3º Esquerdo, do Bloco 4, da Rua Marcelino\
-  \ Lima.\0"
+summary: Atribui ao Licenciado [nome] o apartamento T2, [morada].
 jurisdiction: regional
 territory: acores
 document_type: resolucao
@@ -28,6 +27,7 @@ end_of_validity_date: null
 legal_status: in_force
 notes:
 - 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
