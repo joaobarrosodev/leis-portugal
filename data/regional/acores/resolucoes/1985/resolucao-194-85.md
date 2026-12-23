@@ -22,13 +22,15 @@ publication:
   series: I
   supplement: null
   pages: '656'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-043-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-043-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/194-1985-30991436
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/194-1985-30991436
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-043-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9068c7e30100e2ea5396e6279f6aafd4279472480e6a42d732b57d05b6a47d70
+  source_sha256: 66fe5c66488efdaafd0f84dbd066c90093da29282a1f4e184bbcdb9fecad44f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:43Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 194/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-043-S0.pdf)
+
+Tendo en: consideração os resultados do concurso
+
+público para aquisição de equipamento destinado ao
+
+Programa de Desenvolvimento Agro-Pecuário da Ilha
+
+do Pico, o Conselho de Governo, resolve:
+
+— Adjudicar a aquisição de um tractor semi-reboque.
+
+da marca S..., à firma [nome], Lda., de
+
+Angra do Heroísmo, pela quantia de 7.750.000$00 (sete milhões setecentos e cinquenta mil escudos).
+
+Aprovada em Conselho de Governo, em 23 de Outubro de 1985. — O Presidente do Governo Regional.
+
+[nome].

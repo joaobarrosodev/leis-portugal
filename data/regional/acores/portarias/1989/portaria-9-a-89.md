@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '66'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-009-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-009-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9-a-1989-30939828
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9-a-1989-30939828
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-009-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b8509186ed375170cbfdd2bb08a0f77a6b23bfc4a2bd282e1ef6331067f8ed8f
+  source_sha256: 3a285965df9b8c23359cb75b4d7d5fbd5b13128654c6e9a2eaac3620dcdefc3a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:26Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9-A/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-009-S2.pdf)
+
+Considerando a necessidade de actualizar as tarifas de transporte marítimo de passageiros em consequência do agravamento dos custos de exploração, designadamente de pessoal, seguros, manutenção e conservação;
+
+Manda o Governc da Região Autónoma dos Açores, pelo Secretário Regional da Economia, ao abrigo da alínea d) doartigo 229º da Constituição, o seguinte:
+
+12 São aplicadas as seguintes tarifas nos percursos indicados ou vice-versa:
+
+Angra do Heroismo/
+
+/ Praia da Graciosa
+
+[Calheta de S. J.....
+
+Í... de S. Jorge....
+
+/S. R... P....
+
+/H... P... da G.../
+
+(Velas de S. Jorge.. . 1.760$
+
+(Calheta de S. Jorge. 2.240$
+
+/S. R... P.... 2.000
+
+/Horta.... . 2.240
+
+Velas de S. Jorge/
+
+(Calheta de S. Jorge 4708
+
+/S. R... P.....
+
+[H...
+
+C... de S. Jorge/
+
+1S. R... P................................. 700 tHorta .........escennneecentreecerereerrearcranra 1.410 São R... P.../Horta....................... 820$ M... P.../ Horta......................... 235$ Ponta Delgada/ Vila do Porto................ 2.550$
+
+2º. Este diploma entra em vigor no dia 1 de Março de 1989.
+
+20 de Fevereiro de 1989. O Secretário Regional da Economia, [nome]. -

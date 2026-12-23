@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '428'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S4.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S4.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/153-1983-30982962
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/153-1983-30982962
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S4.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 241eaa3420f5c17088c429f6251b1f41cb4fb4647be4160e5b6b35944d534b61
+  source_sha256: 163c5dbbcb01eaf77f3491ae33addb265de3f9702689330267a6a6ac232fdd2d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:54Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 153/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S4.pdf)
+
+Delego no Chefe de Divisão do Equipamento Social
+
+je S.Jorge, Engenheiro Civil A... A... H... S..., a competência e poderes para tomar posse administrativa da empreitada da obra de Construção da
+
+Estalagem das Velas, adjudicada à Firma J... R...,
+
+Indústrias e Comércio, S.A.R.L.., e de que esta Secretaria Regional foi autorizada a tomar posse administrativa dos trabalhos, incluindo terrenos consignados ou ocupados, materiais, estaleiro, ferramentas, máquinas e veículos, por Resolução do Conselho do Governo Regional de 13 de Outubro de 1983, assinando toda a correspondência e demais documentos relativos âquee acto, assim como proceder ao respectivo inventário, do qual será lavrado o correspondente auto.
+
+Secretaria Regional do Equipamento Social, 14 de
+
+Novembro de 1983. — O Secretário Regional do Equipamento Social, Victor Manuel Lemos Macedo da
+
+ilva.
+
+la o A do eo aa e a a Li aa] Ei ay

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '269'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/6-1996-30898765
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/6-1996-30898765
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:04:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 095631509ce7527ce78e76ebc584b35e84f8ee0856e8fa753f784d76a75cefab
+  source_sha256: b16aabfbccae12e774a88392eae1885fe01fbf75e40644a48d102c4c256248c1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:04:14Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 6/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-015-S0.pdf)
+
+A Portaria n.º 11/96, de 7 de Março, que actualiza os subsídios de invalidez e velhice a atribuir pelo Fundo Regional de Acção Escolar, publicada no Jornal Oficial, I série, n.º 10, de 7 de Março de 1996, p. 170, contém uma inexactidão que importa rectificar.
+
+Assim, no primeiro parágrafo onde se lê:
+
+“Os subsídios de invalidez e velhice não sofreram qualquer actualização durante os anos de 1995 e 1995”
+
+deverá ler-se:
+
+“Os subsídios de invalidez e velhice não sofreram qualquer
+
+actualização durante os anos de 1994 e 1995.”.
+
+3 de Abril de 1996. - O Secretári-Geral, A... N... S... L....

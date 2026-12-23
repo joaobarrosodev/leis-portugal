@@ -25,12 +25,14 @@ publication:
   series: I
   supplement: null
   pages: '680'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-047-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,14 +51,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/194-1987-30970022
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/194-1987-30970022
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e8a4e79e6e58c1035bca64536a700a9834fd3248650ff97a0ac7309144ee543b
+  source_sha256: 7e54a2fd1b3061d17cb42c96b95a6168273f48b59bb7a2a69404e25e0a54694c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +77,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:10Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 194/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-047-S0.pdf)
+
+Considerando a necessidade de serem implementados os trabalhos de preparação da "Feira-Açores 88”, a efectuar na Ilha de São Miguel, determina-se o
+
+seguinte:
+
+1. A organização da"Feira- Açores 88”, ficaráa cargo de uma Comissão Permanente, presidida pelos Secretários Regionais do Trabalho, Agricultura e Pescas, Comércio e Indústria, Transportes e Turismo e Equipamento Social, e composta pelos seguintes elementos: :
+
+- Engº. Técnico Agrário A... S... A... S..., coordenador dos trabalhos.
+
+- J... B... V..., representante da Secretaria Regional do Trabalho.
+
+- D.... N... B... dos S... B... S... e
+
+E.... A... M... A... C... M...
+
+da P..., representante da Secretaria Regional da Agricultura e Pescas.
+
+- Engº?s. H... T... B... de M... e L...
+
+H... E... A... R..., representantes da
+
+Secretaria Regional do Comércio e Indústria.
+
+- C... T... R..., representante da Secretaria Regional dos Transportes e Turismo.
+
+- A... P... M... de L... C...
+
+B...; representante da Secretaria Regional do Equipamento Social.
+
+2. A Comissão Permanente poderá propor a agregação dos elementos que achar indispensáveis ao bom prosseguimento dos seus trabalhos.
+
+3. A Comissão Permanente deverá também manter os mais estreitos contactos com os legítimos representantes das diferentes actividades económicas, por forma a obter destas organizações o apoio necessário à mobilização dos agentes econômicos para a sua participação na "Feira-Açores 88”.
+
+4. Os encargos resultantes da organização da"Feira-Açores 88" são suportados por verbas inscritas nos Orçamentos das Secretarias Regionais envolvidas na realização da "Feira-Açores 88”.
+
+- 12 de Novembro de 1987 - O Secretário Regional do Trabalho - M... R... A... O Secretário
+
+Regional da Agricultura e Pescas - [nome] - O Secretário Regional do Comércio e Indústria
+
+- A... C... S... - O Secretário Regional dos Transportes e Turismo - [nome] -
+
+O Secretário Regional do Equipamento Social - [nome].

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '778'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2002-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/53-2002-31098777
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/53-2002-31098777
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 58aa01a0dbcd6076ecabcfc05cce0c5b07143adfa3acbf4362f5fba877e03d1d
+  source_sha256: 9f304742704c2546c71770ae61d627a552190bdc09f0500b1975b17caa9d9864
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,85 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 7
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:36Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 53/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-025-S0.pdf)
+
+Ao abrigo do disposto no n.º 1 do artigo 15.º de Decreto Legislativo Regional n.º 11/92/A de 15 de Abril, manda o Governo da Região Autónoma dos Açores pelo Secretário Regional da Agricultura e Pescas o seguinte:
+
+###### Artigo 1.º
+
+1 - É aprovado o calendário venatório da ilha de Santa Maria, que consta do anexo à presente portaria e dela faz parte integrante.
+
+2- O calendário venatório aprovado nos termos do número anterior é válido para a época venatória de 2002/2003, a qual se inicia a 1 de Julho de 2002 e termina a 30 de Junho de 2003.
+
+###### Artigo 2.º
+
+1-0 calendário venatório, constante do anexo à presente portaria, vigora em toda a ilha de Santa Maria, incluindo as áreas do perímetro Florestal.
+
+2— É definida uma zona de caça ao coelho, delimitada interiormente por uma linha que, partindo do C... da P...
+
+F..., segue pela Estrada Regional da P... até Almagreira, cruzamento do C... do M..., seguindo pela Estrada de Almagreira até ao cruzamento do Caminho das Courelas, derivando por este até à Estrada Regional de São Pedro, derivando por esta até ao cruzamento do C... da R...
+
+A... (Caminho da Copeira de São Pedro) seguindo por este até ao Caminho dos Piquinhos, derivando por este até à C... J... T..., cruzamento com a Estrada Regional, seguindo por esta, passando pelas Bananeiras até ao C... do R..., seguindo por este até às B... do M....
+
+###### Artigo 3.º
+
+1 - Na presente época venatória é restringida a caça às seguintes espécies:
+
+C... — Permitida a caça apenas às Q... F..., D..., Feriados Nacionais e Regionais com o limite máximo de 10 (Dez) peças por dia e por caçador.
+
+P... R... — Permitida a caça apenas às Q...
+
+F..., D..., Feriados Nacionais e Regionais com o limite máximo de 15(quinze) peças por dia e por caçador.
+
+2 É proibida a caça ao pombo da rocha com utilização de barco.
+
+3- Na presente época venatória é proibida a caça com uso de furão.
+
+###### Artigo 4.º — É proibido todo e qualquer acto venatório na Reserva
+
+Integral de Caça, aprovada pelo Decreto Regulamentar Regional n.º 12/2001/A, de 26 de Outubro.
+
+###### Artigo 5.º
+
+Na época venatória 2002/2003, é proibida a caça da codorniz e da perdiz.
+
+###### Artigo 6.º
+
+É revogada a Portaria n.º 36/2001, de 28 de Junho.
+
+###### Artigo 7.º — A presente portaria entra em vigor no dia 1 de Julho de
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 5 de Junho de 2002.
+
+O Secretário Regional da Agricultura e Pescas, [nome].
+
+Anexo
+
+Calendário Venatório da Ilha de Santa M...
+
+C... - Durante toda a época venatória, na zona delimitada no n.º 2 do artigo 2.º.
+
+Do primeiro Domingo de Outubro, até ao último Domingo de Dezembro na restante parte da Ilha.
+
+P... P... R... — Do primeiro Domingo de
+
+Outubro, até ao último Domingo de Dezembro.

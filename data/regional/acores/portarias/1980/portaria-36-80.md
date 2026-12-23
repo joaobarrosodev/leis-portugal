@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '185'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-018-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-018-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/36-1980-30995177
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/36-1980-30995177
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-018-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f5cd1fdb46101f549f74a143592e9fcb12a7efd7dfa4ed430a140ddded143d09
+  source_sha256: c40ffd9338b714ea14187e10fa7403893d56987761a7ea99204068fd5b59ac9c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,109 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:37Z'
+  checked_at: '2026-12-23T21:58:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 36/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-018-S0.pdf)
+
+FIXA AS TARIFAS DO NAVIO «PONTA DELGADA»
+
+E DOS [nome]
+
+A última revisão das tarifas dos transportes marítimos de passageiros do navio «Ponta Delgada» e dos lates foi
+
+efectuada em Março de 1979, e constou apenas de uma ligeira rectificação às tabelas aprovadas em Novembro e 1971.
+
+O aumento constante e progressivo dos diversos componentes que intervéem na definição dos custos dos referidos transportes é evidente.
+
+Por outro lado o número de passageiros transportados não têm evoluído, continuando a verificar-se uma sub-ocupação dos navios durante cerca de oito meses em cada ano.
+
+Assim, há que proceder a uma pequena actualização das tarifas aplicáveis, com vista à redução dos prejuízos das explorações.
+
+Nestes termos, manda o Governo Regional dos Açores, através das Secretarias Regionais dos Transportes e Turismo e do Comércio e Indústria, ao abrigo do disposto na alínea c) do artigo 33.º do Estatuto Provisório da Região Autónoma dos Açores, o seguinte:
+
+1 — Os preços dos transportes marítimos de passageiros do navio «Ponta Delgada» passam a ser os constantes da Tabela I anexa ao presente diploma.
+
+2 — Pela utilização de camarotes passarão a ser cobradas as seguintes taxas por pessoa e por dia/noite:
+
+Camarotes de 6 pessoas (TC) .................... 200$00 Camarotes de 4 pesssoas (TC) ................... 250$00 Camarotes de 2 pessoas (TC) ............ 300$00 Camarotes de 2 pessoas (TA) .................... 3508$00
+
+3 — Os preços dos transportes marítimos de passageiros dos iates «SANTO AMARO», «TERRA ALTA», «ESPÍRITO SANTO», «SANTO ANTÓNIO», e «SE-N... DA GUIA», passam a ser os constantes da
+
+Tabela Il anexa à presente portaria.
+
+4— O presente diploma entre em vigor na data da sua publicação.
+
+Secretarias Regionais dos Transportes e Turismo e do Comércio e indústria, 10 de Abril de 1980. — O Secretário Regional dos Transportes e Turismo, [nome]. — O Secretário Regional do
+
+Comércio e Indústria, A... N... V....
+
+E.../CORVO
+
+| aysssu] SAL 735500 | 980810]
+
+430$00
+
+L... J... 3
+
+95$80 | SAL. | 430800] 495380 | SAL. |
+
+M
+
+NEM ALIMENTAÇÃO DO N/M
+
+«PONTA DELGADA»
+
+o
+
+TABELA 1
+
+TABELA DE PASSAGENS SEM ALOJAMENTO
+
+ECA MEC ETA ER ET
+
+T...
+
+SAL BASE [OTA] |
+
+SAL. 230500 | 295550 |
+
+E... | TERRA]
+
+CALHETA/S..
+
+E «SENHORA DA GUIA»
+
+TABELA II
+
+TABELA PASSAGENS DOS IATES
+
+.«S.AMARO», «TERRA ALTA»,
+
+«ESPIRITO S...», «S... A...»
+
+VEL.S.JORGE
+
+$
+
+350800
+
+GRACIOSA
+
+|)
+
+SAL.
+
+MIL.

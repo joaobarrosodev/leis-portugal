@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '725'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-037-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/180-1996-30916039
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/180-1996-30916039
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 62b1717679d4cbbd62d9869cf332080b0501c04f4f3aef60c1b31d6789a9dded
+  source_sha256: 09e448cd013c616e3e2ef938369fecb6c8d30e00e4bb34e60fbffa66914aaa15
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,173 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:50Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 180/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-037-S0.pdf)
+
+O regime geral de recrutamento e selecção de pessoal para os quadros da Administração Pública, aprovado pelo Decreto-Lei n.º 498/88, de 30 de Dezembro, foi aplicado com adaptações à Região Autónoma dos Açores pelo Decreto Legislativo Regional n.º 3/94/A, de 29 de Janeiro.
+
+Recentemente, através do Decreto-Lei n.º 215/95, de 22 de Agosto, aquele diploma nacional sofreu diversas alterações, sendo de destacar o artigo 26.º, que exige o recurso a provas de conhecimento nos concursos de ingresso.
+
+Deste modo, tendo em conta a necessária compatibilização daquele normativo legal com o Despacho Normativo n.º 105/193, de 11 de Junho, alterado pelo Despacho Normativo n.º 213/
+
+| [quadro com dados de particulares retirado] 29 de Agosto de 1996, p. 695, contém no seu anexo, inexactidões quanto à numeração dos seus artigos.
+
+Assim, rectifica-se que o artigo 5.º, deverá ser entendido como artigo 4.º; o artigo 6.º, deverá ser o artigo 5.º, e, por fim, o artigo 7.º deverá ser entendido como artigo 6.º.
+
+6 de Setembro de 1996. - O Secretário-Geral, R... N... S... L....
+
+193, de 11 de Novembro, que regulamenta os concursos para lugares de ingresso e acesso das carreiras técnicas superiores, técnicas, técnico-profissionais e pessoal de informática da Direcção Regional de Estudos e Planeamento dos Açores, importa proceder à alteração dos respectivos métodos de selecção de modo a incluir as provas de conhecimento e proceder à sua regulamentação.
+
+Assim, nos termos do n.º 1 do artigo 2.º do Decreto Legislativo Regional n.º 3/94/A, de 29 de Janeiro, determino que:
+
+Artigo 1.º - Os métodos de selecção a utilizar nos concursos para provimento nas categorias de ingresso para as carreiras do quadro da Direcção Regional de Estudos e Planeamento dos Açores, à excepção do pessoal administrativo, operário e auxiliar, são os seguintes:
+
+a) Prova de conhecimentos;
+
+b) Avaliação curricular;
+
+c) Entrevista.
+
+D——————— THEN o dt tar tido
+
+2 - Na avaliação curricular ponderar-se-ão:
+
+a) Habilitação académica;
+
+b) Formação profissional complementar;
+
+c) Experiência profissional.
+
+3 - A ordenação final dos candidatos resultará da média aritmética simples das classificações obtidas nas três provas.
+
+Artigo 2.º - Os programas de provas de conhecimento para ingresso nas carreiras a que se refere o artigo anterior constam em anexo ao presente despacho normativo do qual fazem parte integrante.
+
+Artigo 3.º - As actuais provas de conhecimentos, mantém--se em vigor.
+
+Artigo 4.º - O presente despacho normativo entra em vigor na data da sua publicação.
+
+20 de Agosto de 1996. - A Secretária Regional das Finanças, Planeamento e Administração Pública, B... M...
+
+C... A... de M... C....
+
+P... da prova de conhecimentos do concurso de ingresso para técnicos superiores
+
+1. Nos concursos de ingresso para lugares de técnico superior, a prova de conhecimentos prevista, reveste a natureza de prova escrita e tem a duração de 1 hora e 30 minutos, com tolerância de 30 minutos.
+
+2. A prova escrita incide, no todo ou em parte, sobre as seguintes matérias:
+
+- Enquadramento politico administrativo da realidade sócio-económica da Região Autónoma dos Açores - As autonomias regionais na Constituição Portuguesa, Estatuto Político-Administrativo da Região Autónoma dos Açores, Orgânica Regional de Planeamento;
+
+- Planeamento e Programação: metodologias e fases, caracterização/diagnóstico, prospectiva, políticas e instrumentos de desenvolvimento;
+
+- Análise Económica: circuito económico, agentes e mercados, acompanhamento da conjuntura;
+
+- Demografia e Sociedade: análise (teoria e técnicas), instituições e dinâmicas sociais;
+
+- Análise de Projectos de Investimento: estrutura financeira da empresa, análise de rendibilidade, avaliação de projectos (óptica financeira e económica);
+
+- Análise Regional: conceitos, instrumentos de caracterização inter e intraregionais e organização do espaço.
+
+3. Na realização da prova é permitida a consulta de textos de que os candidatos deverão encontrar-se munidos.
+
+4. À prova é atribuida uma classificação de zero a vinte valores, sendo indicada a cotação atribuída a cada uma das questões, cuja classificação final é arredondada até às centésimas.
+
+Programa da prova de conhecimentos do concurso de ingresso para técnico-adjunto de arquivo
+
+1. No concurso de ingresso para lugares de técnico-adjunto de arquivo, a prova de conhecimentos prevista no presente despacho normativo reveste a natureza de prova escrita e tem a duração de uma hora e trinta minutos.
+
+2. A prova escrita, com o objectivo de avaliar o nível de conhecimentos académicos e profissionais dos candidatos, incidirá designadamente sobre as seguintes matérias:
+
+- Gestão de documentos;
+
+- Registo e averbamento de registos;
+
+- Descrição de documentos;
+
+- Acondicionamento de documentos;
+
+- Aplicação de normas de funcionamento de arquivo:
+
+- Circuito de documentos;
+
+- Emissão de certidões.
+
+3- À prova é atribuída uma classificação de zero a vinte valores, sendo indicada a cotação atribuida a cada uma das questões, cuja classificação final será arredondada até às centésimas.
+
+Programa da prova de conhecimentos do concurso de ingresso para técnico-adjunto de biblioteca e documentação
+
+1. No concurso de ingresso para lugares de técnico-adjunto de biblioteca e documentação, a prova de conhecimentos reveste a natureza de prova escrita e tem a duração de uma hora.
+
+2. À prova escrita, com o objectivo de avaliar o nivel de conhecimentos académicos e profissionais dos candidatos, incidirá designadamente sobre as seguintes matérias:
+
+- Registo e catalogação de espécies bibliográficas;
+
+- Classificação e pesquisa bibliográfica;
+
+- Actualização e alimentação de catálogos (ficheiros) bibliográficos;
+
+- Circuitos de serviço de empréstimo;
+
+- Montagem de exposições.
+
+3. À prova é atribuída uma classificação de zero a vinte valores, sendo indicada a cotação atribuida a cada uma das questões, cuja classificação final será arredondada até às centésimas.
+
+Programa da prova de conhecimentos do concurso de ingresso para operador de sistema
+
+1. A prova de conhecimentos para ingresso na carreira de operador de sistema consta de uma prova teórico-prática, com a duração máxima de duas horas e qual incidirá sobre as seguintes matérias:
+
+a) Identificação e descrição dos principais componentes de um computador;
+
+b) Identificação dos principais equipamentos periféricos;
+
+c) Reconhecimento e manuseamento básico dos principais produtos de software, (tratamento de texto, de folha de cálculo e bases de dados), para
+
+utilizadores;
+
+d) Conhecimentos básicos para utilização de um microcomputador;
+
+e) Conhecimentos que permitam a criação e salvaguarda de ficheiros, em microcomputador.
+
+2. À prova é atribuída uma classificação de zero a vinte valores, sendo indicada a cotação atribuída a cada uma das questões, cuja classificação final será arredondada até às centésimas.
+
+Programa da prova de conhecimentos do concurso de ingresso para programador
+
+1. A prova de conhecimentos para ingresso na carreira de programador consta de uma prova teórico-prática, com a duração máxima de duas horas a qual incidirá sobre as seguintes matérias:
+
+a) Identificação das principais linguagens de programação;
+
+b) Identificação das técnicas básicas de programação;
+
+c) Reconhecimento das principais bases de dados;
+
+d) Conhecimentos básicos que permitam desenvolver uma base de dados, em microcomputador.
+
+2. À prova é atribuida uma classificação de zero a vinte valores, sendo indicada a cotação atribuída a cada uma das questões, cuja classificação final será arredondada até às centésimas.
+
+Programa da prova de conhecimentos do concurso de ingresso para técnico superior de informática
+
+1. A prova de conhecimentos para ingresso na carreira de técnico superior de informática consta de uma prova teórico--prática, com a duração máxima de duas horas e qual incidirá sobre as seguintes matérias:
+
+a) Identificação e descrição das principais tecnologias de informação;
+
+b) Identificação das principais medidas a adoptar na implementação das tecnologias de informação num organismo;
+
+c) Conhecimentos básicos que permitem identificar as áreas de planeamento e análise de sistemas de informação, de desenvolvimento de sistemas de informação e aplicações, e de infra-estruturas
+
+“tecnológicas.
+
+2. À prova é atribuida uma classificação de zero a vinte valores, sendo indicada a cotação atribuída a cada uma das questões, cuja classificação final será arredondada até às centésimas.

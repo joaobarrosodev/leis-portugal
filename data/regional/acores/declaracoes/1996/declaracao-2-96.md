@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '74'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/2-1996-30897507
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/2-1996-30897507
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:03:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2233c994ced7e935a43f25041a29a186f5983c743edd6ae16d12cd910e8ffab6
+  source_sha256: 4f3c627e59bf7fd7b967886ed5dc7d88430f7fcaa059d5e33567e3e40c585942
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:03:48Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 2/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-005-S0.pdf)
+
+A Portaria n.º 2/96, de 4 de Janeiro, que prorroga o prazo de atribuição das ajudas instituídas pelas Portarias n.ºs 45/195, 76/95 e 79/95, de 13 de Julho, 9 de Novembro e 16 de Novembro, respectivamente, e aitera as quantidades máximas previstas no n.º 2 da Portaria n.º 74/95, de 26 de Outubro e no n.º 3 da Portaria n.º 76/95, de 9 de Novembro, publicada no Jornal Oficial, | série, n.º 1, de 4 de Janeiro de 1996, p.4, contém algumas incorrecções que importa rectificar.
+
+Assim, no último parágrafo do preâmbulo, onde se lê:
+
+“Assim, manda o Governo da Região Autónoma dos
+
+Açores, pelo Serviço Regional da Agricultura e Pescas, da alínea 0) do artigo 56.º do Estatuto Político - Administrativo dos Açores o seguinte:..”, deverá ler-se:
+
+“Assim, manda o Governo Regional dos Açores, ao abrigo da alínea 0), do artigo 56.º do Estatuto Político - Administrativo dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:...”.
+
+No Sumário, onde se lê:
+
+“Prorroga o prazo de atribuição das ajudas instituídas pelas Portarias n.º 45/95, 78/95 e 79/95, de 13 de Julho, 9 de Novembro e 16 de Novembro, respectivamente, e altera as qualidades máximas previstas no n.º 2 da Portaria n.º 74//95,de 26 de Outubro e no n.º 3 da Portaria n.º 76/95, de 9 de Novembro”, deverá ler-se:
+
+“Prorroga o prazo de atribuição das ajudas instituídas pelas Portarias n.ºs 45/95, 76/95 e 79/95, de 13 de Julho, 9 de Novembro e 16 de Novembro, respectivamente, e altera as quantidades previstas no n.º 2 da Portaria n.º 74/95, de 26 de Outubro e no n.º 3 da Portaria n.º 76/95, de 9 de Novembro”.
+
+25 de Janeiro de 1996. O Secretário-Geral, R... N... S... L....

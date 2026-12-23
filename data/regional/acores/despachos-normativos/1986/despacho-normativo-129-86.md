@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '907'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-047-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/129-1986-30982047
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/129-1986-30982047
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3697bcfe05eea0bd912008b448e15acad39a956b960f73b56648e38c53a2e498
+  source_sha256: 02605d2c35d95cb78470ad69c74f848609365d4df79466cc0087681e864d4e62
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:50Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 129/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-047-S0.pdf)
+
+Delego no Engenheiro F... J... V... C... SA
+
+do. Director Regional de Obras Públicas e Equipamento, poderes para representar esta Secretaria Regional do Equipamento Social nos autos de posse administrativa das parcelas necessárias a construção do novo Hospital de Ponta Delgada, no concelho de Ponta
+
+Delgada, de que foi autorizada a ser tomada por ela
+
+mesma, pela Resolução nº. 279/85, aprovada em
+
+Conselho do Governo Regional de |8 de Dezembro de
+
+1985, publicada no Jornal Oficial nº. 49,2º. Suplemento,
+
+| Série, de 31 de Dezembro também de 1985, bem como
+
+suficientes poderes para Intervir nos processos de expropriação, podendo assinar notificações e respectivos requerimentos, incluindo poderes para interpor eventuais recursos e tudo o mais que for necessário para O mencionado fim.
+
+É revogado o Despacho Normativo nº. 217/85, publicado no Jornal Oficial nº. 49. | Série, de 3! de Dezembro de 1985.
+
+Secretaria Regional do Equipamento Social, 20 de
+
+Qutubro de 1986. — O Secretário Regional do Equipamento Social, G... da S... D....
+
+S... D... O... T...
+
+dn

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '860'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-042-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/29-2001-31066245
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/29-2001-31066245
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9ca2fccd5f00a57c55c9613314c6bea79c18d67f03e53f667e27c85a71a58dfd
+  source_sha256: af09d973a72f2ecdc956fb1270ee8cc6be8a2c78f8f9989a455e9ae547e3c916
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,147 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:12Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 29/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-042-S0.pdf)
+
+A Resolução n.º 120/2001, de 6 de Setembro, que aprova os projectos de investimento no âmbito do Subsistema de Apoio à Actividade Local dos Açores (SIRALA), publicada no Jornal Oficial, I série, n.º 36, de 6 de Setembro de 2001, p. 812, contém algumas incorrecções no quadro anexo, que se rectificam através da publicação do referido quadro já devidamente rectificado:
+
+11 de Outubro de 2001 . – O Director Regional da Ciência e Tecnologia, H... S....
+
+SIRAA - Sistema de Incentivos da Região Autónoma dos Açores SIRALA - Subsistema de Apoio à Actividade Local Mapa
+
+Promotor Localização Actividade Investimento Aplicações
+
+relevantes
+
+Postos
+
+trabalho
+
+Pont.
+
+final
+
+920340
+
+920341
+
+920351
+
+960519
+
+960540
+
+950297
+
+920215
+
+Restaurante Servi-Flor, L....
+
+R... S..., L....
+
+P... de S..., Alojamentos Turísticos, Lda.
+
+G... S... M..., E.... a) F... M... C..., E.... a) P... do P... - Comércio de Combustíveis e Pneus, Lda. b) M... A... N... C..., E.... b) Total
+
+Santa Cruz das Flores
+
+Santa C... das F...
+
+H... - Faial
+
+Vila Franca do Campo
+
+Ponta D...
+
+P... da V...
+
+H... - Faial
+
+Pensões com restaurante Bares
+
+Pensões sem restaurante Com ret. out. estab. n.e. c/pred. prod. alim., bebidas e tabaco Com ret. electrod., aparelhos de rário, tv e vídeo Manutenção e reparação de veículos automóveis Carpintaria
+
+19.924.872,00
+
+9.988.000,00
+
+19.978.260,00
+
+8.272.910,00
+
+9.844.430,00
+
+9.996.600,00
+
+6.504.893,00
+
+84.509.965,00
+
+12.413.195,00
+
+6.192.560,00
+
+13.984.782,00
+
+4.798.288,00
+
+5.400.651,00
+
+7.474.950,00
+
+3.675.265,00
+
+53.939.691,00
+
+62,30%
+
+62,00%
+
+70,00%
+
+58,00%
+
+56,67%
+
+75,00%
+
+56,50%
+
+Incentivo
+
+N.º proc.
+
+19.924.872,00
+
+9.988.000,00
+
+19.978.260,00
+
+8.272.910,00
+
+9.530.000,00
+
+9.966.600,00
+
+6.504.893,00
+
+84.165.535,00
+
+a) Condicionado à regularização do cadastro comercial
+
+b) Condicionado ao licenciamento industrial

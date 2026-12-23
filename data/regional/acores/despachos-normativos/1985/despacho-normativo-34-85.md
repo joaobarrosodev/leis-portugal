@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '71'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-010-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/34-1985-30975106
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/34-1985-30975106
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b5ea0a8d7d2abb4e045abf30701ed9ef0394eb12a933e300267af65890f0fb05
+  source_sha256: 73ca976547ee92d0b3804e1995c5299a06a633b8aef3aa9f88263523fc707b84
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:28Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 34/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-010-S0.pdf)
+
+Delego no Engenheiro Civil J... F... L... A..., Director de Serviços de Equipamento, poderes para representar esta Secretaria Regional do
+
+Equipamento Social nos autos de posse administrativa
+
+das parcelas de terreno necessárias aos trabalhos de
+
+«Ampliação do Aeroporto de São Miguel» de que foi
+
+autorizada a ser tomada por ela mesma, pela Resolução nº. 166/83. aprovada em Conselho do Governo Regional de 27 de Setembro de 1983, publicada no
+
+[nome].. A... H... HC O... BH
+
+Jornal Oficial nº 40, 1 Série, de 25 de Outubro também
+
+de 1983, bem como suficientes poderes para intervir
+
+nos processos de expropriação, podendo assinar notificações e respectivos requerimentos, incluindo poderes para interpor eventuais recursos e tudo o mais que for
+
+necessário para o mencionado fim.
+
+É revogado o despacho normativo nº. 20/84, publicado no Jornal Oficial nº. 4, I Série, de 14 de Fevereiro de
+
+Secretaria Regional do Equipamento Social, 22 de
+
+Fevereiro de 1985. — O Secretário Regional do Equipamento Social, Germano da Silva Domingos.

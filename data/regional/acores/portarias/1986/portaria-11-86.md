@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '130'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11-1986-30967566
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11-1986-30967566
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3e7b87710fb01c7aded90bc5c231999996023ba87df18e9e4b75dc1c76bd61b6
+  source_sha256: 179ea92a276aad83199cc10fedecdc0856626bc9dba6fc3c2a1576e6c08ec48a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,117 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:56Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-009-S0.pdf)
+
+ALTERA O TARIFÁRIO DOS A...
+
+L... DE PASSAGEIROS COM CONDUTOR
+
+Otarifário aplicável ao regime de aluguer de veículos ligeiros de passageiros, com ou sem distintivo e côr padrão, na modalidade com condutor, é o constante da Portaria nº. 26/85, de 7 Maio.
+
+Tendo-se entretanto, verificado agravamentos nos componentes da estrutura de custos de exploração, além do IVA, torna-se necessário proceder a uma revisão do sistema tarifário em causa.
+
+Nestes termos, manda o Governo Regional dos Açores, através das Secretarias Regionais dos Transportes e Turismo e do Comércio e Indústria, ao abrigo do disposto na alinea d) do artigo 229º. da Constituição, o seguinte:
+
+1.Os serviços de transportes de passageiros em veículos automóveis ligeiros de aluguer serão remunerados de acordo com as tabelas seguintes:
+
+TABELAI
+
+SERVIÇO À HORA
+
+A) Automóveis de aluguer com distintivo e côr padrão A... DE QUATRO LUGARES
+
+A primeira hora ou fracção
+
+Cada meia hora ou fracção ....
+
+A... DE SEIS LUGARES
+
+A primeira hora ou fracção
+
+Cada meia hora ou fracção ....
+
+B) Automóveis de aluguer sem distintivo e côr padrão A... DE QUATRO LUGARES
+
+A primeira hora ou fracção
+
+Cada meia hora ou fracção ....
+
+A... DE SEIS LUGARES
+
+À primeira hora ou fracção
+
+Cada meia hora ou fracção
+
+TABELA Il
+
+SERVIÇO AO QUILÓMETRO
+
+A) Automóveis de aluguer com distintivo e côr padrão A... DE QUATRO LUGARES
+
+Por quilómetro ou fracção ........ 22850
+
+Minimo de cobrança ............................ 140$00 AUTOMÓVEIS DE SEIS LUGARES
+
+Por quilómetro ou fracção ..
+
+Mínimo de cobrança
+
+B) Automóveis de aluguer sem distintivo e côr padrão A... DE QUATRO LUGARES
+
+Por quilómetro ou fracção ..
+
+Minimo de cobrança
+
+A... DE SEIS LUGARES
+
+Por quilómetro ou fracção ....
+
+Minimo de cobrança
+
+2. O minimo de cobrança dá direito à utilização pelo utente de um percurso de 3 quilómetros, em ida e volta.
+
+Este mínimo de cobrança será sempre adicionado ao valor resultante da aplicação do tarifário, agora aprovado, ao número de quilómetro aiém de três.
+
+3. O serviço à hora só é permitido em serviços prestados por ocasião de espectáculos públicos (incluindo ida, espera e retorno), casamentos, baptizados e enterros ou em transportes de excursionistas e noutros casos especiais a fixar pelas Câmaras Municipais.
+
+4. No serviço de transporte de passageiros em veiculos automóveis ligeiros, em regime de aluguer ao quilómetro, a espera será cobrada à razão de 6$50 por minuto ou fracção.
+
+5. Para efeitos de cobrança, o percurso dos serviços de aluguer ao quilómetro começa a ser contado no local em que se encontrar o veículo à disposição do público e, se o utente der por terminado o serviço fora desse local, deverá incluir-se no preço final o percurso do retomo pelo caminho mais curto.
+
+6. Nos automóveis ligeiros ae passageiros de aluguer é obrigatório o transporte de bagagem gratuito dos utentes até ao peso de 30 Kg, o transporte e bagagem de peso superior fica sujeito a uma sobretaxa, a acordar mediante ajuste prévio, que não poderá exceder os limites seguintes:
+
+a) em percursos urbanos
+
+b) em percursos interurbanos ..
+
+7. O serviço noctumo, entendendo-se como tal todo aquele efectuado entre as 22h00 e as 06h00, fica sujeito a uma sobretaxa de 20%.
+
+8. As transgressões às disposições dos números anteriores serão punidas nos termos da alínea e) do artigo 211º. do Regulamento de Transportes em Automóveis, aprovado pelo Decreto nº. 37 272, de 31 de Dezembro de 1948, observando-se em todos os casos o disposto no corpo do artigo 218º. do Governo. referido Regulamento.
+
+. Secretarias Regionais dos Transportes e Turismo e
+
+9. Fica revogada a Portaria nº. 26/85, de 7 de Maio. do Comércio e Indústria, 21 de Fevereiro de 1986. — O Secretário Regional dos Transportes e Turismo, T...
+
+10. Este diploma entra em vigora partirde 10Ode M... D... J.... — me O Secretário Regional do Comércio e de 1986, conforme foi aprovado em Conselho do Indústria, [nome].
+
+000020007 02900000000000000P0 CONTO M... C... TCA
+
+132 ——————————————————e ee,
+
+e

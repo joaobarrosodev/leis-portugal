@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '818'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-049-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-049-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/226-1985-30995229
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/226-1985-30995229
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-049-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0cab9e335b798c428b70b10bf0e6abe544d6fa29c61b59b0910f356d9d9c3660
+  source_sha256: cb089a99140e82dd4c08bf306254d6994f37ce4cdbe74e13073454e608d661ac
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,65 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:32Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 226/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-049-S1.pdf)
+
+Considerando a necessidade de serem implementados os trabalhos de preparação da Feira «Açores 86 — Agricultura — Indústria — Ambiente», a efectuar na ilha
+
+do Faial, determina-se o seguinte:
+
+1.A organização da Feira ficará a cargo de uma
+
+Comissão Permanente, presidida pelos Secretários Regionais da Agricultura e Pescas, Comércio e Indústria e Equipamento Social e composta pelos
+
+seguintes elementos:
+
+— Dr. M... F... R... V..., da Secretaria
+
+Regional da Agricultura e Pescas, coordenador dos
+
+trabalhos;
+
+— Eng. Agrónomo M... N... G... O..., representante da Secretaria Regional da Agricultura e Pescas;
+
+— Eng. Téc. A... M... F... S...,
+
+representante da Secretaria Regional da Agricultura e Pescas;
+
+— Eng. Téc. A... J... D... S..., representante
+
+da Secretaria Regionai do Comércio e indústria;
+
+— Arquitecto A... M... M... N..., representante da Secretaria Regional do Equipamento Social.
+
+2.A Comissão Permanente poderá propor a agregação dos elementos que achar indispensáveis ao bom prosseguimento dos seus trabalhos.
+
+3. A Comissão Permanente deverá também .nanter
+
+os mais estreitos contactos com as Câmaras do
+
+Comércio e Associações de Agricultores, por
+
+forma a obter destas organizações o apoio necessário à mobilização dos diferentes agentes económicos para a sua participação na Feira «Açores
+
+4. Os encargos resultantes da organização da Feira
+
+são suportados por verbas inscritas nos Orçamentos das Secretarias Regionais da Agricultura e Pescas, Comércio e Indústria e Equipamento
+
+Social.
+
+Secretarias Regionais da Agricultura e Pescas, Comércio e Indústria e do Equipamento Social, 16 de Dezembro de 1985. — O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima. — O Secretário Regional do Comércio e Industria, A... C... S.... — O Secretário Regional do Equipamento Social, Germano da Silva Domingos.

@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '422'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-048-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-048-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/141-1983-30982938
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/141-1983-30982938
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-048-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ee4edd4d9cf2f08d6763651622634476199df51ab8ca9c0fc08a3573ba18cb97
+  source_sha256: d033009ea7298a430a3c2f2b27408cf6fd52a5ab2279805d1e894935d7c02d2c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:53Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 141/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-048-S0.pdf)
+
+1. Nos termos da Resolução nº 165/83, de 25 de
+
+Outubro, são designados vogais da Comissão Instaladora do Programa de Desenvolvimento Agro-Pecuário do Pico o Eng. Agrónomo J... H... B... S... D..., que coordena, o Dr. J... C... S... C... N..., o Eng. Agrónomo E... E... A... F... e o Eng. Tec. Agrário M... J... P... S....
+
+2. A Comissão Instaladora deverá apresentar os elementos previstos na Resolução referida, no prazo de 90 dias a partir da data da publicação do presente despacho.
+
+3. Os membros da Comissão Instaladora, receberão
+
+mensalmente uma gratificação correspondente a 25%
+
+do vencimento atribuído à letra A do funciohalismo
+
+público.
+
+4. Os vogais que não residirem na ilha do Pico têm
+
+direito a transportes e ajudas de custo legais, nas
+
+deslocações que tenham de fazer para a referida Ilha.
+
+Presidência do Governo, Secretarias Regionais das
+
+Finanças da Administração Pública e da Agricultura e
+
+Pescas, 25 de Novembro de 1983. — O Secretário
+
+Regional Adjunto, J... N... L.... — O Secretário Regional das Finanças, Álvaro Cordeiro Dâmaso. — O Secretário Regional da Administração Pública,
+
+C... H... B... N.... — O Secretário Regional da Agricuitura e Pescas, Adolfo Ribeiro Lima.

@@ -23,12 +23,13 @@ publication:
   series: II
   supplement: null
   pages: 1101-1102
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2008-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2008-033-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/59-2008-31955248
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/59-2008-31955248
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2008-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4202c7debba2382f16f769869296b4dfe3bbc5345b116b3dfb3a86cde9e2c694
+  source_sha256: 702255a171ce62f64953fd54330d09f964a5ec8d148ceded6a961b54b484b927
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:09Z'
+  checked_at: '2026-12-23T21:58:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 59/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2008-033-S0.pdf)
+
+Considerando a construção de novos complexos desportivos nas Escolas Secundária Dr.
+
+M... A..., na H..., ilha do Faial e Básica e Secundária T... B..., em Angra do Heroísmo, Ilha Terceira;
+
+Considerando que as escolas não estão vocacionadas para a gestão de complexos desportivos com esta tipologia e dimensão;
+
+Assim, em cumprimento do disposto no artigo 54.º do Decreto Regulamentar Regional n.º 2/2007/A, de 30 Janeiro e Decreto Regulamentar Regional n.º 15/2007/A, de 13 Julho, e alínea
+
+b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo Regional, pelo Secretário Regional da Educação e Ciência, o seguinte:
+
+1. Os Complexos Desportivos das Escolas M... A... T... B... são integrados nos Parques Desportivos das Ilhas do Faial e Terceira, respectivamente, ficando sob administração directa dos serviços executivos periféricos da Direcção Regional do Desporto.
+
+2. Integram o Complexo Desportivo Dr. M... A... na H..., ilha do Faial as seguintes instalações:
+
+- Pavilhão Desportivo em piso de madeira
+
+- Sala de Ginástica em piso de madeira
+
+- Sala de Desportos de Combate
+
+- Polidesportivo coberto exterior em piso sintético
+
+- Polidesportivo exterior em relva sintética de 60mx40m
+
+- Piscina Coberta de 25 m
+
+3. Integram o Complexo Desportivo Complexo Desportivo T... B... em Angra do Heroísmo, Ilha Terceira as seguintes instalações:
+
+- Pavilhão Desportivo em piso de madeira
+
+- Piscina Coberta e aquecida de dimensões reduzidas 16mX9m
+
+- Sala de Ginástica em piso de madeira
+
+- Sala de Desportos de Combate
+
+- Polidesportivo exterior coberto em piso sintético
+
+- Polidesportivo exterior em relva sintética de 40mX20m
+
+- Pista de Atletismo em piso sintético de 200 m
+
+31 de Janeiro de 2008. - O Secretário Regional da Educação e Ciência, [nome].

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '194'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-1985-30976417
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-1985-30976417
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e1d301825a6cb00daf6de18c4c5c2192791698684dbaad19c707427b633f50ed
+  source_sha256: 66998d1cdc0a42c0350de5716d814572ded1ce93bada63e89b785baf63a95862
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:33Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 61/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-019-S0.pdf)
+
+1 — O conteúdo funcional da carreira de pessoal
+
+Técnico, prevista no quadro do pessoal da
+
+Secretaria Regional do Equipamento Social e
+
+definida genericamente no mapa | anexo ao
+
+regulamento dos concursos para lugares de ingresso e acesso aos respectivos quadros de pessoal e referido no nº. 1 do seu artigo 5º.,
+
+aprovado pelo Despacho Normativo nº. 172/84,
+
+de 3 de Setembro de 1984 e publicado no Jornal
+
+Oficial nº. 37, | Série, de 9 de Outubro do
+
+mesmo ano, não corresponde às efectivas necessidades daquela Secretaria Regional.
+
+2 — Pelas razões referidas no número anterior e em
+
+conformidade com o disposto na alínea b), donº.
+
+1, do artigo 18º., do Decreto Legislativo Regional nº. 16/83/A, de 28 de Abril, se procede à alteração do conteúdo funcional da carreira do
+
+pessoal com a categoria de Técnico e que, genericamente, passa a ser a que consta do mapa |, anexo ao presente despacho.
+
+Secretarias Regionais da Administração Pública e do
+
+Equipamento Social, 14 de Março de 1985. — O Sacretário Regional da Administração Publica, A... '... G... L... M.... — O Secretário Regional do Equipamento Social, Germano da Silva Domingos.
+
+do e sistematizando dados,
+
+tendo em vista a preparação
+
+mia e relações públicas.

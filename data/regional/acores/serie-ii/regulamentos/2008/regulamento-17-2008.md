@@ -22,12 +22,13 @@ publication:
   series: II
   supplement: null
   pages: 4741-4742
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2008-111-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-13).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2008-111-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/regulamento/17-2008-31960386
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/regulamento/17-2008-31960386
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2008-111-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-13T08:25:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 352caf1dc1e042b1bf6d0191323ef609ba56e98a1c0738b9f19c20b11d93a1f2
+  source_sha256: efae1700878b8d347e293e814558394cc01a39299e59c3479c4ee369e1965937
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-13T08:25:39Z'
+  checked_at: '2026-12-23T21:58:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Regulamento n.º 17/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2008-111-S0.pdf)
+
+1 – Nos termos do artigo 5.º do Decreto-Lei n.º 259/98, de 18 de Agosto, determino:
+
+a) O horário de funcionamento da Biblioteca Pública e Arquivo Regional de Ponta Delgada inicia-se no período de Inverno às 09:00 horas e termina às 19:00 horas, de segunda a horas está encerrada aos Sábados.
+
+b) O atendimento dos utentes faz-se de Inverno, Sala de Leitura, empréstimo, reservados, e juvenil/multimédia entre as 09:00 e as 19:00 horas, Sala de leitura infantil, das 09:30 às 17:30 horas de Segunda a Sexta-feira, Sábados, das 14:00 às 19:00 horas. De Verão, Sala de Leitura, empréstimo, reservados, e juvenil/multimédia entre as 09:00 e as 17:00 horas, Sala de leitura infantil, das 09:00 às 17:00 horas de Segunda a Sexta-feira, Sábados, encerrada.
+
+c) É aprovado periodicamente pelo Director da Biblioteca Pública e Arquivo Regional de Ponta Delgada, uma escala de serviço de atendimento e apoio ao público.
+
+2 – Nos termos do n.º 2 e alínea a) do n.º 1 do artigo 6.º do Decreto-Lei n.º 259/98, de 18 de Agosto, após consulta aos funcionários e agentes envolvidos, através das suas organizações representativas, aprovo o Regulamento Interno em anexo, referente aos regimes e horários de trabalho dos serviços indicados na alínea a) do numero anterior:
+
+1- Regulamento Interno:
+
+1.º O regime geral da prestação do trabalho na Biblioteca Pública e Arquivo Regional de Ponta Delgada está sujeito ao cumprimento do horário diário, nos termos dos artigos seguintes.
+
+2.º São adoptadas as seguintes modalidades de horário de trabalho:
+
+a) Horário rígido;
+
+b) Horário desfasado;
+
+c) Horário flexível;
+
+d) Horários específicos.
+
+3.º O horário flexível é o praticado pela generalidade dos trabalhadores, estando sujeito às seguintes regras:
+
+a) A prestação de trabalho decorre entre as 09:00 e as 19:00;
+
+b) A plataforma fixa da manhã ocorre entre as 10 e as 12 horas e a da tarde entre as 14 horas e 30 minutos e as 16 horas e 30 minutos;
+
+c) O cumprimento da duração do trabalho é aferido ao mês.
+
+4.º Se necessário, para o pessoal da Secção Administrativa afecto ao serviço de Arquivo e o pessoal adstrito ao atendimento do público será adoptado pelo respectivo responsável o horário rígido ou o horário desfasado, temporária ou permanentemente.
+
+5.º As regras aplicáveis aos horários específicos são determinadas no despacho que os fixar, com respeito pelos princípios e normas aplicáveis.
+
+6.º Quando, no âmbito dos horários específicos, for adoptada a jornada contínua, a redução do período normal de trabalho é de uma hora.
+
+7.º Os trabalhadores podem utilizar até sete horas de dispensa em cada mês, para compensar atrasos pontuais na chegada ao serviço, ou saídas autorizadas durante o período de trabalho, não podendo em cada dia ultrapassar o limite máximo de uma hora.
+
+8.º O disposto no artigo anterior é aplicável aos trabalhadores que praticam o horário flexível relativamente às saídas autorizadas durante o período de trabalho e na aferição mensal do cumprimento do horário, mas não compensam atrasos na chegada ou antecipações na saída que coincidam com as plataformas fixas.
+
+9.º As deficiências da marcação pontométrica e os atrasos e saídas que não respeitem as condições indicadas nos dois artigos anteriores são regularizadas pelo superior hierárquico, desde que as considere justificadas.
+
+10.º Nas situações em que se pretenda atingir objectivos concretos, em prazos determináveis, o responsável pelo serviço em causa poderá dispensar o cumprimento do horário, em despacho fundamentado, nas condições referidas no n.º 2 do artigo 23.º do Decreto-Lei n.º 259/98, de 18 de Agosto, que deve ser comunicado ao interessado e à Secção de Apoio Administrativo.
+
+11.º O presente despacho produz efeitos a partir de 01 de Junho de 2008.
+
+28 de Maio de 2008. – O Subdirector Regional da Cultura, C... A... R... M... M....

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '557'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/17-1996-30897481
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/17-1996-30897481
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:03:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 183cc7f13b58f312d051075671d960d3bbdef98490571b04715671b2e79c57e6
+  source_sha256: f78d3ba1eddbf6598b8a5e27c1547fc766a0ce4fa5c1a37e4160166cb6c42df1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,87 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:03:44Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 17/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-030-S0.pdf)
+
+. deverá ler-se: “(...) habilitação suficiente que desejem (...),”.
+
+O Despacho Normativo n.º 117/96, publicado no Jornal
+
+Oficial, | série, n.º 27, de 4 de julho de 1996 que regulamenta o concurso de professores e agentes de ensino dos 2.º e 3.º ciclos do ensino básico e do ensino secundário, para preenchimento dos horários ainda disponíveis após a 2.º parte do concurso contém algumas inexactidões, que se rectificam:
+
+No ponto 3 do referido despacho normativo onde se lê: “São postas as vagas (...).”,
+
+deverá ler-se: “São postas a concurso as vagas (...).”.
+
+No ponto 4, onde se lê: “(...) habilitações própria (...).”,
+
+deverá ler-se: "(...) habilitação própria (...).”.
+
+No ponto 8.2., onde se lê: “(...)poderão concorrer (...) No máximo de dois grupos (...) na qualidade (...)”,
+
+deverá ler-se: “(...) podem concorrer (...), no máximo a dois grupos (...), e na qualidade (...).”.
+
+No ponto 11.2., onde se lê: “(...) interpretação (...).”, deverá ler-se: “(...) interposição (...).”.
+
+No ponto 11.5., onde se lê: (...) dois dias da sua afixação
+
+deverá ler-se: “(...)dois dias a contar da sua afixação (...).”.
+
+No ponto 16, onde se lê: “(...) complemento (...).”,
+
+deverá ler-se: “(...) completamento (...).”.
+
+No ponto 16.7., onde se lê: “(...) sufiente (...).”, deverá ler-se: “(...) suficiente (...).”.
+
+No ponto 17.2., onde se lê: \*(...) profssores (...).”,
+
+deverá ler-se: “(...) professores (...).”.
+
+No ponto 20., onde se lê: "(...) n.º 18 (...) necessidades (...).”, deverá ler-se: “(...) n.º 17 (...) necessidade (..).”.
+
+No ponto 22.2., onde se lê: “(...) artigo (...).”,
+
+deverá ler-se: “(...) artigos (...)”.
+
+No ponto 22.3.4., onde se lê: “(...) tiverem (...).”,
+
+deverá ler-se: “(...) tiveram (...).”.
+
+No ponto 23., onde se lê: “(...) oss (...) leciconação (...).”. deverá ler-se: “os (...) leccionação (...).”.
+
+Notitulo do Anexo, onde se lê: "(...) utilizados (...).”,
+
+deverá ler-se: “(...) utilizados (...).”.
+
+No ponto 6 do Anexo, onde se lê: “(...) de grau superior (...).”, deverá ler-se: “(...) de grau não superior (...).”.
+
+No ponto 7 do Anexo, onde se lê: “(...) sem experiência pedagógica sem ter leccionado a disciplina (...).”,
+
+deverá ler-se: “(...) sem experiência pedagógica na disciplina
+
+E)”.
+
+No ponto 9 do Anexo, onde se lê: “(...) com experiência pedagógica (...).”,
+
+deverá ler-se: “(...) sem experiência pedagógica (...).”.
+
+No ponto 10 do Anexo, onde se lê: “(...) de grau superior (...).”,
+
+deverá ler-se: “(...) de grau não superior (...).”.
+
+19 de Julho de 1996. - O Secretário-Geral, R... N... S... L....

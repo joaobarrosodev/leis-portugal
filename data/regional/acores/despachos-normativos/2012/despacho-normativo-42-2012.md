@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2047'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-091-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-091-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/42-2012-31910404
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/42-2012-31910404
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-091-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5025600bebd995aef78e8b9452d70c0d5342c9b8f5f5a8d349c4ba4dc0ac7ef5
+  source_sha256: 6474c820026142d8e9b325d967c4e732681f0c6c28fac92e5280b0a44c018410
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:57Z'
+  checked_at: '2026-12-23T21:58:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 42/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-091-S0.pdf)
+
+Considerando que a Resolução n.º 46/96, de 21 de março, com as alterações introduzidas pelas Resoluções n.ºs 41/2001, de 12 de abril, e 4/2002, de 10 de janeiro, define as regras de criação de um sistema de controlo do abastecimento de gasóleo à agricultura e à pesca artesanal;
+
+Considerando que a Resolução n.º 44/2001, de 12 de abril, criou um sistema de apoio ao abastecimento de gasóleo à frota de pesca costeira de convés fechado, e do largo;
+
+Considerando as variações registadas no preço do petróleo no mercado internacional e a importância do sector das pescas na economia regional, justifica-se proceder a um ajustamento do preço de venda ao público do gasóleo consumido na pesca;
+
+Nestes termos, manda o Governo da Região Autónoma dos Açores pelo Secretário Regional da Economia e Subsecretário Regional das Pescas, ao abrigo do n.º 1 da Portaria n.º 24/2011, de 13 de abril, o seguinte:
+
+1 - O preço máximo de venda ao público do gasóleo, consumido na pesca artesanal é fixado em € 0,74 por litro.
+
+2 - O preço máximo de venda ao público do gasóleo, consumido pela frota de pesca costeira de convés fechado e do largo é fixado em € 0,64 por litro.
+
+3 - O presente despacho normativo entra em vigor às zero horas do dia 14 de junho de 2012.
+
+4 - É revogado o Despacho Normativo n.º39/2012, de1 de junho.
+
+11 de junho de 2012. - A Secretária Regional da Economia, Luísa Maria Estrela Rego Miranda Schanderl. - O Subsecretário Regional das Pescas, M... L... P....
+
+P... DO CONSELHO DE MINISTROS - SECRETARIA-GERAL
+
+Declaração de Retificação ao Diário da República n.º 28/2012 de 4 de Junho de 2012 Nos termos das disposições conjugadas da alínea r) do n.º 2 do artigo 2.º e do artigo 11.º do Decreto-Lei n.º 4/2012, de 16 de janeiro, declara-se que o Decreto Legislativo Regional dos Açores n.º 17/2012/A, de 11 de abril, publicado no Diário da República, 1.ª série, n.º 72, de 11 de abril de 2012, saiu com as seguintes inexatidões que mediante declaração da entidade emitente assim se retificam:
+
+1 - No preâmbulo do diploma, na parte «II - Estrutura física e demográfica», no 13.º parágrafo, onde se lê:
+
+«com os dados dos Censos de 2001,»
+
+deve ler-se:
+
+«com os dados dos censos 2001,».
+
+2 - No artigo 2.º, onde se lê:
+
+«A delimitação territorial da cidade da Lagoa integra as freguesias de Nossa Senhora do [nome], tendo por limites, a norte, a Canada Nova do Pópulo, norte da Estrada ..., 1.ª (Atalhada), Av. do Eng.º L... A... M... M... M... (N... da L...), limite da via rápida Ponta Delgada - Vila Franca do Campo, Nó da Guia ao F... (Terras de Dentro), troço da Rua do Dr. J... P... V... à T... M..., norte da Estrada Regional ao Convento dos Frades, troço da Rua de M... S... P... à Canada da Fita, a sul, B... do M... (orla marítima), a nascente, a Grota do Cemitério (Santa Cruz), Estrada ..., 1.ª e a sul da Rua da Quintã e a poente, limite do concelho da Lagoa, com o limite do concelho de Ponta Delgada (Bairro Vila Mar, Instalação Industrial, Rua do Padre D... da S... C...).»
+
+deve ler-se:
+
+«A delimitação territorial da cidade da Lagoa integra as freguesias de Nossa Senhora do [nome], tendo por limites, a norte, a Canada Nova do Pópulo, norte da Estrada ..., 1.ª (Atalhada), Av. Eng.º L... A... M... M... M... (N... da L...), limite da via rápida Ponta Delgada - Vila Franca do Campo, Nó da Guia ao F... (Terras de Dentro), troço da Rua Dr. J... P... V... à T... M..., norte da Estrada Regional ao Convento dos Frades, troço da Rua de M... S... P... à Canada da Fita, a sul, B... do M... (orla marítima), a nascente, a Grota do Cemitério (Santa Cruz), Estrada ..., 1.ª e a sul da Rua da Quintã e a poente, limite do concelho da Lagoa, com o limite do concelho de Ponta Delgada (Bairro Vila Mar, Instalação Industrial, Rua Padre D... da S... C...).»
+
+Secretaria-Geral, 31 de maio de 2012. - O Secretário-Geral, J... M... B... S... R....

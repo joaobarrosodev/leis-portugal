@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '61'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/1-1996-30064510
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/1-1996-30064510
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:03:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7c9830a0900bcf88874b99c462b98f41531a72cf282540edfa247bdb14023400
+  source_sha256: 5e608012dcb889c372b08116da39e434ff3759b83d64922597aac4eecea2a717
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:03:32Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 1/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-004-S0.pdf)
+
+A Portaria n.º 3/96, de 4 de Janeiro, que regulamenta a aplicação das Taxas de Reestruturação Portuária, publicada no Jornal Oficial, | série, n.º 1, de 4 de Janeiro de 1996, p.5, contém algumas incorrecções que importa rectificar.
+
+Assim, no artigo 6.º onde se lê:
+
+“Artigo 6.º - O cimento descarregado em terminal próprio
+
+não se encontra sujeito às taxas de reestruturação portuária”, deverá ler-se:
+
+“Artigo 6.º - O cimento descarregado em terminal próprio fica sujeito à taxa de reestruturação portuária de 40$00 (quarenta escudos) por tonelada”.
+
+No Anexo Il da referida portaria onde se lê:
+
+“Anexo Il - TRP por movimento
+
+“Taxa por contentor" e “Taxa por viatura”, deverá ler-se:
+
+“Anexo Il - TRP por movimento
+
+“Taxa para baldeação” e “Taxa de tráfego local”.
+
+19 de Janeiro de 1996. - O Secretário-Geral, R... N... S... L....

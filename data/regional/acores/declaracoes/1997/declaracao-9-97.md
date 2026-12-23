@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '214'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/9-1997-30900492
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/9-1997-30900492
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:04:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 16814164e782d65258feea58461cdcc9d3b7bb4d8bda29708f9dd9f3be6c1db5
+  source_sha256: 860adb07605fa25088db0a1536de6b30b45f55511e3d1303d0fa773b3012139f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:04:19Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 9/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-016-S0.pdf)
+
+A Resolução n.º 32/97, de 13 de Março, que adjudica a empreitada de construção e beneficiação dos caminhos agricolas CP1, CP8, CP9, CS7, CSM e CS18 da Bacia Leiteira do Paúl, na ilha Terceira, publicada no Jornal Oficial, Isérie, n.º 11, de 13 de Março de 1997, p. 126, contém uma inexactidão relativamente ao valor mencionado que se rectifica.
+
+Assim onde se lê:
+
+“Adjudicar à empresa J... R... F.... SA........ , pelo custo total de 145 511 2208........;
+
+deverá ler-se:
+
+“Adjudicar à empresa J... R... F..., SA........, pelo custo total de 145 673 5858........ ”.
+
+10 de Abril de 1997. - O Secretário-Geral, [nome].
+
+[WWW ST
+
+\>>>" o"

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '675'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-019-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/10-2003-31139260
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/10-2003-31139260
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: de2a4c236579ff0be36fcc48c334e39b06ca596299e495b775d7e3b401ca452b
+  source_sha256: 04198553285e1eec30c41051f944ed6a8b27fbee02fdcda78aa0e7dc542a6d56
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:27Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 10/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-019-S0.pdf)
+
+A Resolução n.º 200/2002, de 26 de Dezembro, que atribui um apoio financeiro no âmbito de uma Iniciativa Local de Emprego (ILE) publicada no Jornal Oficial, I série, n.º 52, de 26 de Dezembro de 2002, contém uma incorrecção no que respeita ao nome do beneficiário.
+
+Assim, no Sumário da resolução onde se lê:
+
+“P... J... L... F... M... F...”,
+
+deverá ler-se:
+
+“P... J... L... F... M... F...…”.
+
+No n.º 1 da resolução, onde se lê:
+
+“P... J... L... F... M... F...”,
+
+deverá ler-se:
+
+“P... J... L... F... M... F....”.
+
+30 de Abril de 2003. – O Director Regional da Ciência e Tecnologia, H... S....
+
+deverá ler-se:
+
+“06.02.03 f)”.
+
+21 de Abril de 2003. - O Chefe de Gabinete, G...
+
+P... de S....

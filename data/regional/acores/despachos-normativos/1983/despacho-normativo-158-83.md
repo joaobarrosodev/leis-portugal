@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '428'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S5.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S5.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/158-1983-30982967
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/158-1983-30982967
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S5.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 96861f0aa9c6528bd8e2e8f55871df7c86f3688d6bb42c4deb0b55e4d4e4230c
+  source_sha256: fb452ac962ede493b390b448a42fd93750501a1e256c71c0bbd2759e777bc4db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,95 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:55Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 158/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S5.pdf)
+
+Considerando que há todo o interesse para a Região Autónoma dos Açores em acompanhar as experiências piloto que têm lugar em algumas Escolas Secundárias do Pais e que visam o relança nento do Ensino Técnico-Profissional;
+
+Considerando que está terminado um estudo prelim:-
+
+nar efectuado localmente nas escolas onde existem
+
+condições humanas e materiais para se efectuar uma
+
+tal experiência.
+
+Nestes termos,
+
+1. Determina-se a criação da Comissão Regional
+
+para o Ensino Técnico-Profissional na Região Autónoma dos Açores, cuja composição é a seguinte:
+
+— L... A... H... S... F... da
+
+F..., da Secretaria Regional da Educação e
+
+Cultura, que coordenará.
+
+— Professor Doutor J... P... T.... do D... de C... A... da Universidade dos Açores.
+
+— “L... L... S... de S... R..., Técnico
+
+Superior Principal da Secretaria Regiona! do Trabalho.
+
+— Engenheiro Técnico J... L... M... M....
+
+P... E... do 2º Grupo B da Escola Secundária Domingos Rebelo.
+
+— J... N... C... de M.... P... E... do 8º Grupo A da Escola Secundária de Angra do Heroismo.
+
+2. Cabe à Comissão Regional para 9 Ensino Jécnico-Profissional:
+
+a) Participar na planificação geral do Ensino Técnico-Profissional. pelo estudo das carências de formação destes níveis nas diferentes áreas ocupacionais. no âmbito geográfico da sua acção. da possibilidade e oportunidade da criação de novos
+
+cursos e da manutenção dos existentes. bem
+
+como da adequação dos planos de estudos e
+
+programas às necessidades reais do respectivo
+
+mercado de trabalho:
+
+bi Propôr à Secretaria Regional da Educação e
+
+Cultura a criação de cursos técnico-profissionais
+
+ou profissionais e as alterações a introduz'r na
+
+rede escolar e noutros aspectos das experiências
+
+em curso:
+
+cy Apoiar e acompanhar o lançamento desta experiência. em estreita colaboração com a Secretaria Regional da Educação e Cultura:
+
+qd" Participar na avaliação das experiências em
+
+curso na sua área. propondo as medidas adequadas para o bom funcionamento deste tipo de ensaio
+
+3. Compete em especial ao Coordenador da Comissão Regional para o Ensino Técnico-Profissional:
+
+a» Dingir e coordenar os trabalhos da Comissão
+
+tr Assegurar a ligação entre a Comissão Regiona: e
+
+os orgãos directivos dos estabelecimentos de ensino em que funcioraT as exnenências do Ensino
+
+Técnico-Profissional. bem como com os respectivos professores responsáveis. podendo para o efeito participar em reuniões na escola ou convocar reuniões com os professores responsáveis da sua zona
+
+Secretaria Regional da Educação e Cultura. 21 de
+
+Dezembro de 1983. — O Secretário Regional da Educação e Cultura. [nome].

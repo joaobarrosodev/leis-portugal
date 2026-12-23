@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '498'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/96-1994-30928704
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/96-1994-30928704
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 584890baf52b2eaa01ed429b88e3340c9e6ba7184006ee9e1fe60cc7afce6570
+  source_sha256: 20985608b92667ec613847e271e5dbf73acbbf9c79348358c98d9d68bc8f0342
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:15Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 96/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-030-S0.pdf)
+
+Encontrando-se já elaborado o projecto para a instalação de parte das infraestruturas físicas necessárias, no Perímetro de Ordenamento Agrário da Bacia do P... -... T..., criado pela Portaria n.º 17/92, de 30 de Abril.
+
+Assim, ao abrigo do disposto no n.º 3 do artigo 3.º do Decreto Regulamentar Regional n.º 19/89/A, de 22 de Maio, o Governo resolve:
+
+1- Autorizar a abertura de um concurso público para a arrematação da empreitada de construção e beneficiação dos caminhos principais C.P.3 e C.P.5 e dos caminhos secundários C.8.4, €.8.5, C.S.6, €.5.9,C.8.10,€.8.128C.S.13 da Bacia Leiteira do P... -... T... pelo preço de 232 000 0008 e com prazo máximo de execução de 420 dias.
+
+2- A presente Resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Lajes das Flores, 13 de Julho de 1994. - O Presidente do Governo, em exercício, [nome].

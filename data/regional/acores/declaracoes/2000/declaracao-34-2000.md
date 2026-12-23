@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '979'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-044-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-044-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/34-2000-31104610
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/34-2000-31104610
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-044-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4dad40bd1414468ef4cc23f3264b0aee3893353ce1c86e50e378a47019400359
+  source_sha256: a0a22972ac99f99599d9210da124f589eddf54ed273fa1ba9b5e2f5f6fb3d3b6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,77 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:22Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 34/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-044-S0.pdf)
+
+A Resolução n.º 127/2000, de 17 de Agosto, que aprova projectos de investimento no âmbito do Subsistema de Apoio à Actividade Local dos Açores ( SIRALA ) publicada no Jornal Oficial, | série, n.º 33, de 17 de Agosto de 2000, contém algumas incorrecções, no quadro anexo, à referida resolução.
+
+Assim, é publicado de novo o referido mapa já devidamente rectificado.
+
+SIRAA - Sistema de Incentivos da Região Autónoma dos Açores SIRALA - Subsistema de Apoio à Actividade Local
+
+Mapa
+
+Nº
+
+Promotor Localização
+
+processo
+
+Actividade
+
+Postos | Pont
+
+Aplicações Incentivo
+
+investimento
+
+relevantes | trabalho | final
+
+920281
+
+E... N... A..., Horta
+
+F..., de Móveis e Estofos, Lda a)
+
+L... M... E... B... T..., E... bj
+
+950264 Praia da Vitória
+
+a) Condicionado à regularização do licenciamento industrial;
+
+Fabricação de mobiliário e outro ind. transt.
+
+Actividade de mecânica geral - serralharia
+
+12.115.847,00
+
+19.745.240,00] 18.945.240,00
+
+12.464.408,00
+
+24.580.225,00
+
+\*9.967.424,00] 16,619.210,00
+
+39.712.684,00] 33.584.450,00] 5 |
+
+b) Com exclusão da viatura, por não estar demonstrado a imprescinbilidade da mesma na actividade de apoio, conforme prescreve a alinea 1) do artigo 6.º do Decreto Legislativo
+
+Regional n.º 2/95/A, de 20 de Fevereiro.
+
+18 de Outubro de 2000. - O Secretário-Geral, A... O... R....

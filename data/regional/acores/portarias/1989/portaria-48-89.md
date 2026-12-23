@@ -25,12 +25,14 @@ publication:
   series: I
   supplement: null
   pages: '307'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,14 +51,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/48-1989-30942449
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/48-1989-30942449
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 286352559aacf038b406d1ae0832b2c9f25712e051e15f9acce931037288430b
+  source_sha256: 4ad660e910a14ae4c4346b76e5a8a032352c6c36ae049d3b0bc42511d1899d39
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,20 +75,41 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:36Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 48/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-030-S0.pdf)
+
+Com o objectivo de obviar a certas dificuldades verificadas na aplicação da Portaria n.º 20/86, de 1 de Abril.
+
+Manda o Governo Regional, pelos Secretários Regionais das Finanças e do Planeamento, da Economia e da Agricultura e Pescas, O seguinte:
+
+###### Artigo 1.º
+
+O ponto 1.º da Portaria citada passaa ter a seguinte redacção:
+
+"Os armadores de navios de pesca que descarreguem o pescado nos portos da Região Autónoma dos Açores e que, alternativamente, tenham registado aqueles navios nestes portos ou tenham celebrado contratos de fornecimento de pescado com pessoas singulares ou colectivas, domiciliadas ou sediadas na Região, beneficiam do regime de reexportação no abastecimento de gasóleo aos navios referidos".
+
+###### Artigo 2.º
+
+Este diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretarias Regionais das Finanças e do Planeamento, da Economia e da Agricultura e Pescas.
+
+Assinada em 21 de Abril de 1989. - O Secretário Regional das Finanças e do Planeamento, [nome]. O Secretário Regional da Economia, [nome]. O Secretário
+
+pegional da Agricultura e Pescas, A... R... i....

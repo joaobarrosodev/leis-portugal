@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '231'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/5-1994-30898754
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/5-1994-30898754
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:04:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 333e3399d03c9ab78a74ade8d16002a3de0ed6929a6a17d3989c1da65b4e9665
+  source_sha256: 4ade686d8cb7f5ffa811081b5cb372d515f9da73ac603b5f1555dfbae2ef41df
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:04:12Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 5/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-012-S0.pdf)
+
+O Despacho Normativo n.º 168/92, de 13 de Agosto, que aprova o plano de curso de formação para ingresso na carreira de técnico auxiliar de conservação e restauro, publicado no Jomal Oficial, | série, n2 33, de 13 de Agosto de 1992, contém uma inexactidão que assim se rectifica.
+
+Onde se lê: “.. Estágio - 300 horas.”, deverá ler-se: “...
+
+Estágio - 600 horas.”.
+
+1 de Março de 1994. - A Directora de Serviços de Coordenação e da Acção Cultural, M... G... Á... S... V... C....
+
+S...
+
+Foi publicado um suplemento ao Jornal Oficial, , I série, n2 4, de 27 de Janeiro de 1994, inserindo o seguinte:
+
+Presidência do Govemo - Resolução nº 13/94 - Autoriza a Secretaria Regionai da Agricultura e Pescas e conceder um subsídio à Associação Nacional dos Industriais de Lacticínios - Açores -
+
+- (A... - Açores).
+
+Presidência do Governo - Resolução n.º 14/94 - Nomeia o coordenador das Comissões Técnica e Consultiva do Plano Re-

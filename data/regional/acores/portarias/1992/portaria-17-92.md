@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '348'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-018-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-018-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17-1992-30949642
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17-1992-30949642
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-018-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 55798ceb6b71e71d3728044bfe62c0ce2998a237703bc89f3abdb9d49b19e51d
+  source_sha256: 71779dc0fa94407974dce448bfee2eb24d381dae4e3c54ee74cb8d83f0e1e70b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:47Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-018-S0.pdf)
+
+Considerando que o ordenamento do espaço rural constitui uma prioridade essencial para o desenvolvimento do meio tural;
+
+Considerando as conclusões resultantes dos estudos preliminares levados a efeito pelo IROA nas bacias. leiteiras do Paúl na Terceira, Ponta Delgada. e Lagoa em São Miguel, que demonstram a existência de estrangulamentos estruturais e infraestruturais, que condicionam o exercício da actividade agrícola e a sua necessária modernização.
+
+Assim, ao abrigo do disposto no artigo 162 do Decreto Legislativo Regional n.º 7/86/A, de 25 de Fevereiro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+1.º São criados os perímetros de ordenamento agrário da Bacia Leiteira do P... -... T... com a área de 3500 ha, da Bacia Leiteira de Ponta Delgada - São Miguel com a área de 4 000 ha e Lagoa - São Miguel com a área de 1 000 ha, cuja localização consta da planta anexa ao presente diploma e que dele faz parte integrante.
+
+Deve o IROA promover o estudo definitivo e a elaboração de projectos, no sentido de levar a cabo, de forma integrada, nestas árgas, operações de emparcelamento rural e de instalação de infraestruturas físicas (caminhos agrícolas, abastecimento de água e electrificação agrícola).
+
+o
+
+Secretaria Regional da Agricultura e Pescas,
+
+Assinada em 15 de Abril de 1992.
+
+O Secretário Regional da Agricultura e Pescas, A...
+
+R... L... to ”
+
+EEE
+
+ESSA
+
+A à
+
+.
+
+MG MAD mia
+
+e uu
+
+il ;
+
+ia ij VS
+
+ir
+
+a o e
+
+l so
+
+q o no EN
+
+BACIA LEITEIRA DE PONTA DELGADA
+
+S...
+
+DD]D]][————w)..

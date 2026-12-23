@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '208'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-021-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/48-1982-30993887
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/48-1982-30993887
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a2f38f605eb728b8da847d11750d445884c21e11d65496c8636cfcca3fa04cb3
+  source_sha256: 3666483e31d824cf1c31f81598d74f4c125036adc7c7da7009020722f5cdef40
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:25Z'
+  checked_at: '2026-12-23T21:58:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 48/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-021-S0.pdf)
+
+Considerando que a semelhança de características entre os mares da Madeira e dos Açores levanta problemas e dificuldades análogos em ambas as Regiões Autónomas;
+
+Tendo em consideração que, no quadro da ki e das instituições, cabe aos orgãos de governo próprio das Regiões dar resposta a tais problemas e dificuldades;
+
+Atendendo a que o desenvolvimento da pesca € das demais actividades com esta relacionadas apresenta imímeros aspectos de interesse comum a ambas as Regiões Autónomas;
+
+Considerando ser de admitir que importantes economias de meios podem resultar da cooperação e do diálogo frequente entre os Governos das Regiões Autónomas, convindo, portanto, aprofundar o estudo das medidas que, no domínio da pesca, se mostre aconselhável tomar em conjunto;
+
+Considerando que, na sequência da recente reunião realizada entre os Secretários Regionais da Agricultura e Pescas dos Açores e da Madeira decorre a necessidade da criação de uma comissão conjunta destinada à análise dos problemas do sector com incidência nas duas Regiões Autónomas;
+
+Determino o seguinte: -
+
+1. É criada uma comissão conjunta de pescas cujo objectivo será à análise dos problemas comuns e a apresentação de medidas julgadas convenientes a ser tomadas pelos Govemos das Regiões Autónomas dos Açores e da M...::- ra
+
+2. Da comissão conjunta de pescas farão parte, representação da Secretaria Regional da Agricultura e Pescas dos Açores, os seguintes elementos:
+
+Dr. L... C... O... Q...
+
+3. A comissão conjunta deverá apresentar, no prazo de 90 dias a contar da publicação do presente despacho, um estudo de medidas de natureza legislativa, financeira, técnica ou outra que se revelem necessárias no domínio da pesca e que possam ser tomadas em comum por ambos os Govemos Regionais.
+
+4. A coordenação da actividade dos elementos da Região Autónoma dos Açores é assegurada pela Direcção Regional das Pescas da Secretaria Regional da Agricultura e Pescas.
+
+Secretaria Regional da Agricultura e Pescas, 21 de Maio de 1982. — O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

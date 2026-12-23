@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '85'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/44-1993-30920823
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/44-1993-30920823
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1be17c9466d83bb4ff861abfc4ae6cd8746d7337d144379ac202b63c2e9333c9
+  source_sha256: 8d5065be67b27d67c5f0f72778618c000b69efac58a1732888dec7e280801259
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:47Z'
+  checked_at: '2026-12-23T21:58:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 44/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-005-S0.pdf)
+
+Considerando o facto de ter sido empossado nas funções
+
+de Secretário Regional das Finanças, Planeamento e Administração Pública;
+
+Considerando não ter sido ainda alterada a estrutura fixada no Decreto Regulamentar Regional n.º 10/90/A, de 19 de Março, da agora extinta Secretaria Regional da Administração Interna;
+
+Considerando, finalmente, que importa assegurar a plena normalidade funcional dos serviços em causa, determino o seguinte:
+
+1- Delegar nos funcionários do quadro de pessoal da Repartição dos Serviços Administrativos da ex--Secretaria Regional da Administração Interna, abaixo designados, competência para a concessão de passaporte comum:
+
+- L... P... P... P... -chefe de repartição dos serviços administrativos - serviços centrais em Angra do Heroismo;
+
+- L... M... F... A... M... L... -
+
+-chefe de delegação da repartição dos serviços administrativos em Ponta Delgada;
+
+- J... C... S... A... - chefe de
+
+delegação da repartição dos serviços
+
+administrativos na Horta.
+
+2- Nas suas ausências e impedimentos, exercerão as competências referidas no ponto anterioros seguintes funcionários:
+
+- L... S... B... T... C... -
+
+-chefe de secção da repartição dos serviços administrativos - serviços centrais em Angra do Heroísmo;
+
+- M... E... C... O... M... A...
+
+- oficial administrativo principal da delegação da repartição dos serviços administrativos em Ponta Delgada;
+
+- M... G... A... S... T... - 1.º oficialda delegação da repartição dos serviços
+
+administrativos na Horta.
+
+18 de Janeiro de 1993. - O Secretário Regional das Finanças, Planeamento e Administração Pública, [nome].

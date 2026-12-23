@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '707'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/29-1995-30897573
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/29-1995-30897573
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:03:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 905ecfa00e9e06fd67eb515c1850290a27e7bbeee6f0faa411e7573c1e8ff265
+  source_sha256: 802fb5deefad3008235c82eac4fac48cc7657b58130962aae67c19bec68ba929
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:03:59Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 29/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-041-S0.pdf)
+
+É rectificada a Portaria n.º 49/95, de 27 de Julho, que fixa os benefícios sociais escolares e comparticipações aos alunos para o ano lectivo de 1995/96, publicada no Jornal Oficial, | série, n.º 30, de 27 de Julho de 1995, p. 500, onde se lê:
+
+Escalões capitação
+
+A - Até 17 500$00
+
+B- De 17 501$00 até 22 000$00 C - De 22 501$00 até 27 500$00
+
+deverá ler-se:
+
+Escalões capitação
+
+A - Até 17 500$00
+
+B- De 17 501$00 até 22 000$00 € - De 22 501$00 até 27 500$00
+
+Bonificações/acções
+
+Alimentação Livros e M... E...
+
+100$00 por refeição 10 000$00 35$00 por refeição 8 000$00 75800 por refeição 12 000$00
+
+Bonificações/acções
+
+Livros e M.... E...
+
+12 000800
+
+10 000$00
+
+8 000800
+
+: ç:
+
+75$00 por refeição
+
+35$00 por reteição
+
+28 de Setembro de 1995. - O Chefe de Repartição, J... P....

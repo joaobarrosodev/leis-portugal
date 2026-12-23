@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '240'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-028-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-028-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/46-1979-31001502
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/46-1979-31001502
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-028-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8545a45decdc612f4c56fecb690c5f3e9c1552bd159854029f84c87ae05ac5c3
+  source_sha256: 7034de29be2064246bc25319bfb317f9a5dfa38cd3a0832c876282a5677efa34
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,247 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:47Z'
+  checked_at: '2026-12-23T21:58:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 46/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-028-S1.pdf)
+
+Ouvidas as Assembleias Municipais, ao abrigo do art. 1. Na Região Autónoma dos Açores, pata o am
+
+9.º do Decreto Regional n.º 11/77/A, de 20 de Maio, — agrícola de 1979/80, os valores máximos das rendas a manda o Governo Regional dos Açores, pelo Sectetário praticar nos novos arrendamentos de prédios rústicos Regional da Agricultura e Pescas, o seguinte: . são us abaixo descriminados:
+
+Angra do Heroismo
+
+1.000$00 pur aiqueire (a)
+
+1.250800 por alqueire (b)
+
+Calheta
+
+Terra lavradia
+
+Terrenos de pastagem
+
+1.500$0U pur alqueire
+
+10.200$00 de pastagem para uma vaca
+
+C...
+
+T... de pastagem na zona alta
+
+Terrenos de pastagem e cultivo na zona média Terrenos de cultivo na zona baixa
+
+300800 por alqueire
+
+400$00 pur alqueire
+
+500$00 pur alqueire
+
+H... L...
+
+1.000$00 pur alqueire
+
+1.300$00 por alqueire
+
+1.000$00 por alqueire
+
+700$00 por alqueire
+
+1.300$00 por alqueire
+
+900800 por alqueire
+
+600$00 por alqueire
+
+1.100$00 pur alqueire
+
+700$00 por alqueire
+
+Terrenos de cultivo de 1.º classe Terrenos de cultivo de 2.º classe Terrenos de cultivo de 3.º classe Terrenos de pastagem de 1.º classe Terrenos de pastagem de 2.º classe Terrenos de pastagem de 3.º classe Terrenos de vinha com outras culturas Terrenos de vinha
+
+Lajes das Flores
+
+Terra lavradia
+
+Terra de pasto
+
+1.000$00 por alqueire
+
+800800 por alqueire
+
+Lajes do Pico
+
+Terrenos sem produção especifica Terrenos lavradios
+
+Terrenos de pastagem média Terrenos de pastagem alta
+
+Terrenos de pastagem baixa Terrenos de vinha
+
+220800 pur alqueire
+
+1.320$00 pur alqueire
+
+550$00 por alqueire
+
+495$00 por alqueire
+
+440800 por alqueire
+
+330800 por alqueire
+
+lena .
+
+Terra lavradia .. 500$00 pur alqueire Terrenus de pastagem 200800 pur alqueire Nordeste 2.000$00 pour alqueire
+
+Ponta Delgada
+
+” Terrenos de cultivo de 1.º classe Terrenos de cultivo de 2.º classe Terrenos de cultivo de 3.º classe Terrenos de Pastagem de 1.º classe Terrenos de pastagem de 2.º classe Terrenos de pastagem de 3.º classe
+
+1.400$00 pur alqueire
+
+1.100$00 por alqueire
+
+850800 pur alqueire
+
+1.700$00 pur alqueire
+
+1.200$00 pur alqueire
+
+850800 pur alqueire
+
+Povoação
+
+Terra de 1.º classe
+
+Terra de 2.º classe
+
+Terra de 3.º classe
+
+Terra de 4.º classe
+
+1.500$U0 por alqueire
+
+1.200$00 por alqueire
+
+1.000$00 por alqueire
+
+750$00 pur alqueire
+
+P... da V...
+
+1.500$00 por alqueire
+
+Ribeira Grande
+
+Terrenos de 1.º classe
+
+Terrenos de 2.º classe
+
+Terrenos de 3.º classe
+
+1.600$00 por alqueire
+
+1.200$00 py alqueire ”
+
+900800 por alqueire”
+
+Santa Cruz das Flores
+
+Terra lavradia
+
+Terreno de pastagem
+
+Santa Cruz da Graciosa
+
+S.Roque do Pico
+
+Terrenos de pastagem alta
+
+Terrenos de pastagem de meia encosta Terra lavradia
+
+Velas
+
+Terra lavradia
+
+Terrenos de pastagem
+
+Vila Franca do Campo
+
+Terrenos de cultura de 1.º classe Terrenos de cultura de 2.º classe Terrenos de cultura de 3.º classe Terrenos de pastagem de 1.º classe Terrenos de pastagem de 2.º classe Terrenos de pastagem de 3.º classe
+
+Vila do Porto
+
+Terrenos de cultura
+
+Terrenos de pastagem não melhorada Terrenos de pastagem melhorada
+
+(a) Na zona que vai das Freguesias de S.Mateus e Terra Chã (inclusivé) até à Freguesia dos Altares.
+
+(b) Na zona que vai da Freguesia de S.Pedro até à Freguesia de S.Sebastião.
+
+2. Os valures das rendas fixadas em géneros, seja qual “fur a sua espécie e qualidade, nunca poderão ultrapassar os valores máximos estabelecidos no número 1 desta Portaria. .
+
+3. No estabelecimento dv valor das rendas, quer por acordo entre rendeiro e senhoriu, quer pelo Tribunal, deverão ser tomadas. sempre em' conta vs seguintes tactores: . ,
+
+a; C... e classe das terras; | by Tipos de cultura ou exploração predominante e seus graus de rendabilidade;
+
+1.100$00 por alqueire
+
+700$00 pur alqueire
+
+800$00 pur alqueire
+
+4008$00 por alqueire
+
+850$00 por 2lqueire
+
+2.040$00 por alqueire
+
+680$00 por alqueire
+
+6.800$00 por pastagem para uma vaca
+
+1.200$00 pur alqueire
+
+800800 por alqueire
+
+300800 por alqueire
+
+1.500$00 por alqueire
+
+1.200$00 por alqueire
+
+600300 por alqueire
+
+500$00 pur alqueire
+
+200$00 por alqueire
+
+500800 por alqueire
+
+c) Localização dus prédios e vias de acesso;
+
+d) Melhoras e benefeitorias introduzidas pelo senhorio que possam influenciar na rendabilidade dos prédios;
+
+e) Construções e edificações úteis av aproveitamento da terra tendo em vista o fim a que se destina a exploração;
+
+£) Outros factores relacionados com formas de aproveitamento das terras e susceptíveis de contribuir para a fixação da renda. .
+
+Secretaria Regional da Agricultura e Pescas, 30 de Setembro de 1979. — O Secretário Regional da Agricultura e Pescas, E... de M... M... da S....
+
+A... pata A a Da a ti tata mta ta ad ———————— a
+
+IEEE SE EEE EA [E a att a Cass aa ti 240 (4

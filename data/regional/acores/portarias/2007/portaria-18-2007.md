@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '454'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-013-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/18-2007-31379919
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/18-2007-31379919
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f420e804faa40f2c4640812649e6bdf9b2af54ef29e37ce259247549e8a9f917
+  source_sha256: c1c195b4944a5ba9432581983b7d326bf77f3cf9e6ed74c87fd745ebe4c356de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,181 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:16Z'
+  checked_at: '2026-12-23T21:58:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 18/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-013-S0.pdf)
+
+Considerando que, nos termos do n.º 3 da Portaria n.º 37//2005 de 28 de Abril, a tabela de preços a praticar pelo Serviço Regional de Saúde é actualizada anualmente de acordo com taxa de inflação regional para a área da Saúde verificada no ano anterior;
+
+Considerando que ali se determina que a citada actualização produz efeitos ao dia 1 do mês seguinte ao da sua publicação pelo Serviço Regional de Estatística dos Açores, o que veio a acontecer em Janeiro de 2007;
+
+Considerando dessa forma, a necessidade de se proceder à actualização da tabela constante da Portaria n.º 37/2005, de 28 de Abril;
+
+Considerando ainda a necessidade de se alterar a remissão para a Portaria n.º 123/2003, revogada pela Portaria n.º 567/2006 de 12 de Junho com as alterações constantes da Portaria n.º 110-A/2007 de 23 de Janeiro;
+
+Assim, nos termos do n.º 1 do artigo 30.º do Decreto Legislativo Regional n.º 28/99/A, de 31 de Julho, alterado pelo Decreto Legislativo Regional n.º 2/07/A de 24 de Janeiro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional dos Assuntos Sociais, o seguinte:
+
+1. É aprovada a tabela de preços a praticar pelo Serviço Regional de Saúde para o ano de 2007, constante do anexo I à presente portaria, da qual faz parte integrante.
+
+2. É revogada a tabela de preços praticada na Portaria n.º 37/2005, de 28 de Abril.
+
+3. A presente portaria entra em vigor no dia seguinte ao da sua publicação, produzindo efeitos 1 de Fevereiro de 2007.
+
+Secretaria Regional dos Assuntos Sociais.
+
+Assinada em 16 de Março de 2007.
+
+O Secretário Regional dos Assuntos Sociais, [nome].
+
+Anexo I
+
+Tabela de preços
+
+Suplementos em Quarto Particular
+
+1. Diárias de Internamento
+
+Em regime de
+
+Enfermaria Privado Semi privado
+
+1.1. Hospitais
+
+313,64 € ou
+
+1,2 x GDH
+
+125,46 € 41,82 €
+
+1.2.
+
+Centros de Saúde e Unidades de
+
+Saúde de Ilha
+
+99,32 € 125,46 € 41,82 €
+
+1.3.
+
+Unidade de cuidados intensivos
+
+oficialmente reconhecida
+
+648,20 € ou
+
+1,2 x GDH
+
+125,46 € 41,82 €
+
+1.4.
+
+Aos acompanhantes, com
+
+alojamento e pequeno almoço
+
+20,91 € 10,45 € 10,45 €
+
+1.5.
+
+Aos acompanhantes, com
+
+alojamento e alimentação
+
+20,91 € 26,14 € 26,14 €
+
+2. Diárias em Hospital de Dia Valor
+
+2.1. Psiquiatria 26,14€
+
+2.2. Quimioterapia 41,82 €
+
+Anexo II
+
+(…)
+
+###### Artigo 4.º
+
+(…..)
+
+…………………………………………........................................................................................................................................................
+
+a) …………………….............................................................................................................................................................................
+
+b) ………………………………….........................................................................................................................................................
+
+c) No caso das diárias de internamento, em regime de enfermaria, constantes do ponto 1 da tabela de preços, os hospitais regionais podem optar pela facturação de acordo com a Tabela dos Grupos de Diagnóstico Homogéneo (GDH) e com o respectivo Regulamento do diploma que aprova as tabelas de preços a praticar pelo SNS, acrescidos de uma taxa de 20%;
+
+d) …..................................................................................................................………………………………………….......................
+
+2.3. Outras diárias 73,18 €
+
+3. Consultas Valor
+
+3.1. Em Hospitais 43,91 €
+
+3.2.
+
+Em Centros de Saúde, Unidades de Saúde de Ilha e Centro de Oncologia dos Açores
+
+16,73 €
+
+3.3. Nos Serviços de Atendimento Permanente 20,91 €
+
+4. Urgências Valor
+
+4.1. Em Hospitais 104,55 €
+
+5. Serviços ao Domicílio Valor
+
+5.1. Fornecimento de oxigénio 24,57 €
+
+5.2. Dia de tratamento 27,18 €
+
+6. Outros Serviços prestados Valor
+
+6.1.
+
+Verificação domiciliária de doença, efectuada pelos Centros de Saúde ou Unidades de Saúde de Ilha
+
+16,73 €
+
+6.2.
+
+Realização de Juntas Médicas (“N” corresponde ao número de médicos intervenientes)
+
+N x 16,73 €
+
+6.3.
+
+Meios Auxiliares de Diagnóstico e Terapêutica e outros actos (a acrescer apenas aos valores previstos nos pontos 2, 3, 4 e 5 da presente tabela)
+
+1,2 x (preço de acordo com as Tabelas de
+
+meios complementares de diagnóstico e
+
+terapêutica de acordo com o diploma que
+
+aprova as tabelas de preços a praticar pelo SNS)
+
+6.4.
+
+Transportes em equipamento da Força Aérea Portuguesa, aviões comerciais e em ambulâncias De acordo com o respectivo custo
+
+Na parte superior do quadro, onde se lê «Programa Regional de Acções Inovadoras – PRAI-Açores» deve ler-se «Ponto de situação a 12 de Maio de 2006».
+
+Secretaria-Geral da Presidência do Conselho de Ministros, 8 de Março de 2007. - Pelo Secretário-Geral, a Secretária--Geral-Adjunta, A... A....

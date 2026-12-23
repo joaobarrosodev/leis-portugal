@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '141'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/36-1979-30999373
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/36-1979-30999373
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 445de23d4709650465256c3448bc2097c5ff0ce4f9239245906c41d7bfb0071e
+  source_sha256: 1f90f418de0be861b0845b07ee0ab52a54207e307685cdf362bf6c098145225b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,115 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:45Z'
+  checked_at: '2026-12-23T21:58:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 36/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-017-S0.pdf)
+
+Manda o Governo Regional dos Açores pelo Secretário Regional da Administração Pública, ouvida a Direcção Regional dos Transportes Terrestres:
+
+Aprovar as alterações, abaixo designadas, a introduzir no Regulamento Interno da Federação de Municípios da Ilha das Flores:
+
+«O artigo 1.º passa a ter a seguinte redacção:
+
+Art“ |. — A Federação dos Municipios da Ilha das Flores criada pelo Decreto-Lei número quarenta e sete mil seiscentos trinta e três de doze de Abril de mil novecentos e sessenta e sete, tem por objecto a exploração, sob a forma industrial, das obras de aproveitamento hidroeléctrico e das redes de distribuição em alta e baixa tensão executadas ao abrigo do Decreto-Lei número quarenta e seis mil cento oitenta e nove, de dezasseis de Fevereiro de mil novecentos sessenta e cinco e transporte colectivo de pessoas e mercadorias.
+
+$ único em
+
+Ào artigo 4.º é aditado o número 13.º, com a seguinte redacção:
+
+Are” 4. — Compete a Comissao Administrativa:
+
+13.º — Deliberar sobre carreiras, horários e tarifas dos transportes colectivos de pessoas e mercadorias.
+
+$ ÚNICO sos sir rrerererererereserereserenenensaracesrsererenenreca
+
+O húmero 8 do artigo 8.º, passa a ter a seguinte
+
+redacção:
+
+Art, 3." — Para desempenho das suas atribuições de
+
+gerência compete ao Conselho de Administração:
+
+.º — Requerer a comarticipação financeira do Esta do ou do Governo Regional, para a realização das suas obras ou aquisição de material;
+
+Ao capítulo 4.º é aditado a Secção Terceira com seguinte redacção:
+
+Cap 4.
+
+Dos Serviços da Federação.
+
+Secção Terceira.
+
+Serviço de Exploração de Transportes Colectivos de Pessoas e Mercadorias.
+
+Art. 26º — A. — O Serviço de exploração de transporte colectivo de pessoas e mercadorias é constituido por dois departamentos:
+
+1.º — Departamento de manutenção que abrange, designadamente, os combustíveis, lubrificantes peças sobresselentes, pneus, estação de serviço e
+
+oficina.
+
+2.º — Departamento de tráfego que abrange as carreiras, horários, escalas e fiscalização.
+
+Art” 260 — €C — Compete ao departamento de manutenção:
+
+1º — Assegurar as existências de combustíveis,
+
+lubrificantes, peças sobresselentes, pneus e manter o normal funcionamento da estação e oficina.
+
+2.º — Efectuar todos os trabalhos de reparação e conservação do equipamento e do material.
+
+Art.º 26º — C — Compete ao departamento de
+
+tráfego:
+
+1.º — Assegurar o regular funcionamento das carreiras e dar cumprimento aos horários.
+
+2.º — Fiscalizar a regularidade na execução das normas e disciplina dos serviços e cumprimento nas tarifas».
+
+Secretaria Regional da Administração Pública, 15 de Junho de 1979. — O Secretário Regional da Administração Pública, José Mendes Melo Alves.
+
+SECRETARIA REGIONAL DO COMÉCIO E
+
+INDUSTRIA
+
+Despacho Normativo 37/79
+
+Em execução da Resolução do Governo Regional n.º 28/79 e nos termos do Despacho Conjunto das Secretarias Regionais das Finanças e do Comércio e Indústria que especifica as condições de concessão do aval da Região Autónoma dos Açores à empresa, é necessário nomear o Delegado da Secretaria Regional do Comércio e Indústria, junto da Sociedade Corretora Ld.? com vista ao exercício do controlo daquela operação, no valor de
+
+30.000 contos, que vão ser financiados pela Banda, fixando, ao mesmo tempo, as directivas a cumprir.
+
+O montante desta verba, destina-se exclusivamente à aquisição de matéria-prima, transformação e comercialização de conservas de atum, decorrente da safra de
+
+Nestes termos, compete ao Delegado a responsabilidade de fiscalização da aplicação da verba de 30.000 zontos, devendo pautar o seu procedimento, nos seguintes termos: ,
+
+1 — A conta do Banco será movimentada exclusivamente por cheques nos quais, deve obrigatoriamente constar a sua assinatura.
+
+2 — A mercadoria proveniente desta safra será armazenada em local exclusivo:
+
+3 — A comercialização das respectivas conservas, será tiscalizada e todos os documentos serão devidamente assinados.
+
+4 — Compete ao Delegado elaborar relatórios mensais a enviar à Secretaria Regional do Comércio e Indústria, fazendo o ponto da situação.
+
+5 — A empresa deverá manter informada a Secretaria Regional do Comércio e Indústria da evolução da campanha. -
+
+6 — Para o referido cargo é nomeado o licenciado em Finanças J... F... T... V....
+
+7 — Este despacho entra imediatamente em vigor.
+
+Secretaria Regional do Comércio e Indústria, 22 de Junho de 1979. — O Secretário Regional do Comércio e Indústria, A... N... de V....
+
+L... Mm

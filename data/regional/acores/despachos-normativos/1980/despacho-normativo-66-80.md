@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '260'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-024-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-024-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/66-1980-30997641
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/66-1980-30997641
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-024-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c41ff95b0949c1af4f1da538920b6c3bf793c45e1a4b0c803e38cfba7e2341dd
+  source_sha256: f1c25895d262a5ba9291a7fd82e742e0e7af59c63dd270bd378bbe6e9f3b4e0a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,95 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:43Z'
+  checked_at: '2026-12-23T21:58:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 66/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-024-S0.pdf)
+
+Ao abrigo da resolução n.º 60/80 do Governo Regio- de4de Agosto, são efectuadas as seguintes transferências nal dos Açores, de 1 de Julho de 1980 e nos termos do art.º 3.º do Decreto Regulamentar Regional n.º 23/77/A, de verbas no Orçamento da Secretaria Regional dos Assuntos Sociais em vigor:
+
+SOCIAIS
+
+SECRETARIA REGIONAL DOS ASSUNTOS
+
+GABINETE DO SECRETÁRIO REGIONAL, SECRE-TARIA
+
+Remunerações certas e permanentes:
+
+Pessoal dos quadros aprovados por lei Remunerações do pessoal diverso 15 DE JULHO DE 1980 l 261
+
+REFORÇOS
+
+- OU.
+
+INSCRIÇÕES
+
+\* DIRECÇÃO REGIONAL DE SAÚDE
+
+Remunerações certas e permanentes: di lei
+
+Pessoal dos quadros aprovados por lei 00 000800
+
+INSPECÇÃO DE SAÚDE DE PONTA DELGADA
+
+Remunerações certas e permanentes:
+
+Pessoal dos quadros aprovados por lei Salários do pessoal eventual Remunerações do pessoal diverso
+
+62 000500
+
+320 000$00
+
+LABORATÓRIO DE ANÁLISES CLÍNICAS DA HORTA
+
+Remunerações certas e permanentes:
+
+Pessoal dos quadros aprovados por lei Contribuições para instituições — Previdência social 7 000800
+
+DIRECÇÃO REGIONAL DA SEGURANÇA SOCIAL
+
+Contribuições para instituições — Previdência social Deslocações — Compensação de encargos
+
+DELEGAÇÃO DE EMIGRAÇÃO DE PONTA DELGADA
+
+Remunerações certas e permanentes:
+
+Pessoal dos quadros aprovados por lei Diuturnidades
+
+DELEGAÇÃO DE EMIGRAÇÃO DA HORTA
+
+Remunerações certas e permanentes:
+
+Remunerações do pessoal diverso Deslocações — Compensação de encargos
+
+DESPESAS DO PLANO |
+
+PROGRAMA 9 — FIXAÇÃO DO P...
+
+DE S...
+
+Transferências — Sector público Serviços autónomos
+
+Outras despesas de capital
+
+Diversas
+
+6 500 000800
+
+6 500 000800
+
+7 954 000800 7 [número]
+
+das Finanças, [nome]. — O Secretário «p-onal dos Assuntos Sociais, M... F... S... X....

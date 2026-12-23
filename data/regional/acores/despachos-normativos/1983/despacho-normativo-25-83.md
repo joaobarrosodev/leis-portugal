@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '20'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-010-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/25-1983-30975731
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/25-1983-30975731
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ca19de254f0cd5805cea7b440d7c19a470da7f4f42291613496514baa0075b3c
+  source_sha256: d53947088397842c0e91bc268422c8ba1a44648d392ca9d879bbac2ef7f06bb1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:32Z'
+  checked_at: '2026-12-23T21:58:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 25/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-010-S0.pdf)
+
+No prosseguimento da execução de uma política energética que aponta para um redução significativa do grau de dependência em que nos encontramos actualmente, através nomeadamente do desenvolvimento dos recursos hídricos e geotérmicos para a produção de electricidade, considera-se de ponderar a viabilidde do aproveitamento de estrumes para a produção de biogás e sua ulterior utilização, quer directamente quer na produção de electricidade.
+
+Tendo como objectivo não só reduzir os encargos com energia das empresas e explorações agro-pecuárias regionais, como também proporcionar-lhes formas de auto--abastecimento pelo aproveitamento de estrumes, impõe-se:
+
+1.º — Estudar o emprego da biomassa como alternativa economicamente viável na produção de biogás
+
+para consumo directo e produção de energia
+
+léctrica;
+
+2.º — Estudar a possibilidade tecnológica do aproveitamento industrial dos resíduos sólidos resultantes da produção de biogás, como componentes de
+
+fertilizantes orgânicos, visando a redução do eme.
+
+prego exagerado de adubos químicos, em ordem a
+
+melhorar simultâneamente a capacidade produtiva
+
+dos solos agricolas;
+
+3.º — Inventariar as explorações agro-pecuárias regionais em condições de nelas se proceder à produção de biogás:
+
+4.º — Avaliar as respectivas necessidades energéticas, e
+
+5.º — Avaliar qualitativa e quantitativamente os estrumes disponíveis, em ordem ao cômputo previsional da energia susceptível de ser obtida pela respectiva utilização.
+
+Para desempenho das tarefas acima enumeradas, nomeio um Grupo de Trabalho composto pelos seguintes técnicos:
+
+— Engenheiro Agrónomo J... M... R... C...,
+
+que coordenará a actividade do Grupo;
+
+— Engenheiro Zootécnico L... H... R...,
+
+ambos desta Secretaria Regional, e
+
+— Engenheiro E... V... de B..., da Universidade
+
+dos Açores.
+
+"D....
+
+Na elaboração e acompanhamento dos trabalhos, colabo- | apresentação do relatório preliminar das actividades desenrará, a tempo parcial, como consultor especializado, o volvidas.
+
+Engenheiro J... T... R..., da Sociedade Técnica Açoriana, Ld.4, Secretaria Regional do Comércio e Indústria. 3 de Março
+
+de 1983. — O Secretário Regional do Comércio e Indústria, Fixo ao Grupo ora nomeado o prazo de 60 dias para A... N... de V....
+
+E... A A a ES Aa + aa tes nim,
