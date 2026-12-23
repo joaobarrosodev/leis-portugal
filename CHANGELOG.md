@@ -6,9 +6,14 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 
 ## 2026-12-23
 
+### Todos os atos da 2.ª Série recolhidos do DRE saem sem dados de particulares
+- A limpeza que só servia as portarias, resoluções, despachos normativos e retificações aplica-se agora a qualquer ato da 2.ª Série gravado por `collect dre` (também com `--ref`), pela atualização diária e pela recolha semanal dos consolidados, incluindo os ficheiros `.versoes.json`.
+- No lugar do que se corta ficam `[nome]`, `[número]`, `[morada]` ou `[data]`, em vez de iniciais e «...». `notes` diz que houve cortes.
+- Os atos que já estão no `data/` só mudam quando voltarem a ser gravados. Medição e ressalvas em `reports/filtro-serie-ii-diaria.md`.
+
 ### Atualização diária: mais quatro tipos da 2.ª Série
 - `collect dre-serie2-diaria --from --to` (novo, também na atualização diária) junta ao `data/` as portarias, resoluções, despachos normativos e declarações de retificação da 2.ª Série. Lê o sumário de cada número do Diário, e não os sitemaps.
-- O ato aparece sempre. Os nomes de particulares passam a iniciais e os outros dados pessoais a «...», e o registo di-lo em `notes`. Medição e ressalvas em `reports/filtro-serie-ii-diaria.md`.
+- O ato aparece sempre. Os dados de particulares são cortados (ver a entrada anterior), e o registo di-lo em `notes`. Medição e ressalvas em `reports/filtro-serie-ii-diaria.md`.
 - Um ato em que ainda sobre algum dado depois do corte fica em `reports/dre-2serie-com-nomes.jsonl`, sem os nomes, e o `collect dre --missing` e o `--referenced` não o trazem. As falhas ficam em `reports/dre_serie2_diaria_failures.jsonl` (novo).
 - `config/palavras-institucionais.txt` (novo) e `config/palavras-comuns.txt`: palavras do Diário que a limpeza usa, feitas por `scripts/vocabulario_dre.py`.
 
