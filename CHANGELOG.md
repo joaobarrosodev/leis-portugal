@@ -6,6 +6,11 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 
 ## 2026-12-23
 
+### Diário da República de 1910 a 1959: texto por OCR automático
+- `scripts/ocr/aplicar_lidos.py` (novo) põe texto de OCR **sem correção** nos registos que só tinham o PDF. O corpo começa por «Texto obtido por OCR automático do PDF oficial, sem revisão», e `article_structure.extraction_method` é «OCR automático do PDF oficial, sem revisão»: quem quiser só textos revistos filtra por aqui.
+- `source.content_url` e `integrity.source_sha256` passam a ser os do PDF.
+- O `data/` só muda quando a lista for aplicada no checkout principal (`reports/ocr-dre-1910-1959.md`).
+
 ### Jornal Oficial dos Açores: texto dos números completos
 - `collect joacores --aplicar FICHEIRO` (novo) põe o texto do número completo do jornal nos registos em que o DRE não tem texto nem PDF. `publication.pdf_url`, `source.content_url` e `integrity.source_sha256` passam a ser os do PDF **do número inteiro**, e não só do ato.
 - Cada um destes registos diz de onde vem o texto, no corpo, em `notes` e em `validation.warnings`: «Texto obtido por OCR do PDF oficial» nos números digitalizados, «Texto tirado do PDF do número completo» nos outros.
