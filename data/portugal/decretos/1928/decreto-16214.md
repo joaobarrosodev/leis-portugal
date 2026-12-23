@@ -106,7 +106,7 @@ Artigo 1.º A delimitação dentro da faixa do domínio público marítimo da pr
 
 Primeiro ponto — situado a 60 metros a poente do cunhal oeste do edifício pertencente a J. L... B... e no seu alinhamento, lado norte, da Rua Dezassete. Daqui corro a linha para norte até o segundo ponto.
 
-Segundo ponto — situado a 45 metros a poente do cunhal oeste do edifício pertencente a António Sereno & C.º e no seu alinhamento, lado sul, na Rua Treze. Daqui continua a linha para o norte até o terceiro ponto.
+Segundo ponto — situado a 45 metros a poente do cunhal oeste do edifício pertencente a A... S... & C.º e no seu alinhamento, lado sul, na Rua Treze. Daqui continua a linha para o norte até o terceiro ponto.
 
 Terceiro ponto — situado a 31 metros a poente do cunhal oeste do muro do quintal quo cerca a casa de C... M..., e no seu alinhamento, lado sul, da Rua Sete. Daqui a linha prolonga-se para o norte, até o limite do concelho. Do primeiro ponto parte a linha para o sul até o quarto ponto. . Quarto ponto — situado a 24 metros a poente do cunhal oeste do muro, lado norte, da Rua Vinte e Cinco e seu alinhamento. Daqui continua a linha para o sul até o quinto ponto. .
 
