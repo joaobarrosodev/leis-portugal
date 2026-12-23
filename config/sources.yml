@@ -121,6 +121,26 @@ sources:
     limits:
       known: "Não há API: páginas HTML geradas do Word. A jurisprudência do site não tem carácter autêntico. As decisões sumárias não estão incluídas."
       rate_limit_policy: "1 pedido por segundo, com novas tentativas exponenciais em erros 5xx/429."
+  - id: tribunal-contas
+    name: Tribunal de Contas
+    jurisdiction: portugal
+    publisher: Tribunal de Contas
+    homepage: https://www.tcontas.pt/
+    access:
+      type: html-listing
+      metadata_endpoint: https://www.tcontas.pt/pt-pt/ProdutosTC/{coleção}/_api/web/GetList('{coleção}/Documents')/items
+      content_endpoint: https://www.tcontas.pt/pt-pt/ProdutosTC/{coleção}/Documents/{ano}/{ficheiro}.pdf
+    status:
+      operational: operational
+      last_verified_at: "2026-12-23"
+      verified_scope: "Acórdãos, sentenças e decisões das 15 coleções do site (1.ª Secção em plenário e em subsecção, 2.ª e 3.ª Secções, Secções Regionais dos Açores e da Madeira, Plenário Geral), 2.737 documentos com texto do PDF ou por OCR, todos com os dados de particulares cortados pela regra mais dura (só ficam os magistrados, os autores de doutrina citados, as entidades e as empresas)."
+    reuse:
+      status: permitted_with_conditions
+      reference: https://www.tcontas.pt/
+      summary: "O site não tem termos de uso nem licença (verificado a 19/12/2026). O texto das decisões não é protegido pelo direito de autor (artigo 8.º, n.º 1, do CDADC) e reutiliza-se ao abrigo da Lei n.º 26/2016, com citação da fonte. A versão oficial é a do Tribunal; o texto aqui tem os dados de particulares cortados e o PDF original está ligado em cada registo."
+    limits:
+      known: "Não há API pública documentada: a REST do SharePoint do site, aberta, e os PDF. Parte dos PDF antigos é digitalizada e o texto vem do OCR, com erros. Os dados de pessoas que não são titulares de cargos públicos ficam cortados: iniciais em vez do nome, [morada] em vez da morada e da terra de residência, [data] em vez da data de nascimento."
+      rate_limit_policy: "1 pedido por segundo, com novas tentativas exponenciais em erros 5xx/429."
   - id: camaras-municipais
     name: Sites das câmaras municipais
     jurisdiction: municipal
