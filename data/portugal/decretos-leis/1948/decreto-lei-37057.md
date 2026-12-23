@@ -118,77 +118,77 @@ Quadro permanente da Secretaria-Geral do Ministério das Obras Públicas
 
 Chefe da Secretaria (chefe de secção) (1):
 
-Américo Salvador Coutinho.
+[nome].
 
 Bibliotecário-arquivista (1):
 
-Manuel Santos Estevens.
+[nome].
 
 Primeiro-oficial (1):
 
-Jaime Pires de Bastos.
+[nome].
 
 Segundo-oficial (1):
 
-Carlos Soares Brandão Krus.
+[nome].
 
 Terceiros-oficiais (2):
 
-Teodoro Augusto da Silva.
+[nome].
 
 1 vaga.
 
 Dactilógrafos (2):
 
-Emília de Oliveira Maia.
+[nome].
 
-Lúcia Augusta Góis.
+[nome].
 
 Telefonistas (2):
 
-Maria da Glória Barbudo.
+[nome].
 
-Etelvina Marques.
+[nome].
 
 Contínuos de 1.ª classe (2):
 
-Francisco Saraiva.
+[nome].
 
-Joaquim Marques da Silva.
+[nome].
 
 Contínuos de 2.ª classe (3):
 
-Manuel Soares.
+[nome].
 
-José Maria Antunes Teixeira.
+[nome].
 
-Argentino Rodrigues.
+[nome].
 
 Correio do Ministro (1):
 
-Jorge Henrique Dias.
+[nome].
 
 Condutores de automóveis (2):
 
-Joaquim Marques.
+[nome].
 
-Joaquim Moreira.
+[nome].
 
 Guarda-portão (2):
 
-Ernesto da Silva.
+[nome].
 
-José Dias.
+[nome].
 
 Serventes (2):
 
-Francisco Dias.
+[nome].
 
-João da Cruz.
+[nome].
 
 Guarda das instalações sanitárias (1):
 
-Pedro de Almeida e Silva.
+[nome].
 
 Ministério das Obras Públicas, 14 de Setembro de 1948. — O Ministro das Obras Públicas, José Frederico do Casal Ribeiro Ulrich.
 
@@ -198,38 +198,38 @@ Quadro do pessoal da Secretaria do Conselho Superior de Obras Públicas
 
 Agente técnico de engenharia civil de 3.ª classe (1):
 
-José Monteiro.
+[nome].
 
 Primeiro-oficial (1):
 
-Alfredo Damião Torcato Franco.
+[nome].
 
 Segundo-oficial (1):
 
-João Pedro de Pimentel Mosca da Rocha Calisto.
+[nome].
 
 Terceiro-oficial (1):
 
-António da Silva Serôdio.
+[nome].
 
 Dactilógrafos (3):
 
-Maria Letícia Pastorini de Bastos y Lago.
+[nome].
 
-Mercedes Ferreira Sanches.
+[nome].
 
 1 vaga.
 
 Continuo de 1.ª classe (1):
 
-José Francisco Machado.
+[nome].
 
 Contínuo de 2.ª classe (1):
 
-Isaurindo Augusto de Sousa Mascarenhas.
+[nome].
 
 Servente (1):
 
-Eduardo Saraiva.
+[nome].
 
 Ministério das Obras Públicas, 14 de Setembro de 1948. — O Ministro das Obras Públicas, José Frederico do Casal Ribeiro Ulrich.

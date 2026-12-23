@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:448902:por
 title: Decreto-Lei n.º 24557
 short_title: null
-summary: Abre um crédito destinado ao pagamento dos vencimentos do tesoureiro da Fazenda Pública, Artur Pinto da Costa, a
+summary: Abre um crédito destinado ao pagamento dos vencimentos do tesoureiro da Fazenda Pública, [nome], a
   partir de 1 de Setembro de 1934
 jurisdiction: portugal
 territory: null
@@ -101,7 +101,7 @@ validation:
 
 Usando da faculdade conferida pela 2.ª parte do n.º 2.º do artigo 108.º da Constituïção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
 
-Artigo 1.º E aberto no Ministério das Finanças, a favor do mesmo Ministério, um crédito especial da quantia de 6.285$, destinado ao pagamento, nos termos da alínea a) do artigo 2.º do decreto n.º 14:192, de 12 de Agosto de 1927, dos vencimentos do tesoureiro da Fazenda Pública, Artur Pinto da Costa, a partir de 1 de Setembro de 1934, devendo a mesma importância ser adicionada à verba de 3:210.990$, inscrita no n.º 1) do artigo 168.º, capítulo 11.º, do orçamento do Ministério das Finanças decretado para o ano económico de 1934-1935, para seu refôrço.
+Artigo 1.º E aberto no Ministério das Finanças, a favor do mesmo Ministério, um crédito especial da quantia de 6.285$, destinado ao pagamento, nos termos da alínea a) do artigo 2.º do decreto n.º 14:192, de 12 de Agosto de 1927, dos vencimentos do tesoureiro da Fazenda Pública, [nome], a partir de 1 de Setembro de 1934, devendo a mesma importância ser adicionada à verba de 3:210.990$, inscrita no n.º 1) do artigo 168.º, capítulo 11.º, do orçamento do Ministério das Finanças decretado para o ano económico de 1934-1935, para seu refôrço.
 
 Art. 2.º Fica autorizada a 2.ª Repartição da Direcção Geral da Contabilidade Pública a mandar satisfazer, independentemente de todas e quaisquer formalidades, os vencimentos a que alude o artigo 1.º do presente decreto, em conta da verba de 3:210.990$, no mesmo artigo referida, e o suplemento de exercício que corresponder aos aludidos vencimentos, pela verba do orçamento do Ministério das Finanças em vigor no actual ano económico destinada a despesas do Cofre Geral de Emolumentos do mesmo Ministério.
 
