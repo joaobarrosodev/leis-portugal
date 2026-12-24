@@ -4,6 +4,11 @@ Alterações ao formato dos dados, aos comandos e aos ficheiros gerados que poss
 
 O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_document.schema.json) (`schema_version: '1.0'`). Uma alteração incompatível ao esquema muda a versão e fica assinalada aqui como **incompatível**.
 
+## 2026-12-24
+
+### Coletor dos pareceres do Conselho Consultivo da PGR
+- `collect pgr` (novo) recolhe os cerca de 5.850 pareceres de www.ministeriopublico.pt para `recolhas/pgr/pareceres.jsonl`, fora do git. Não escreve no `data/`: antes de publicar falta a limpeza de nomes e a sua medição. Numa amostra ao acaso de 102, só 21 tinham texto integral, nenhum anterior a 1989.
+
 ## 2026-12-23
 
 ### Diário da República de 1910 a 1959: texto por OCR automático
