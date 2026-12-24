@@ -140,3 +140,9 @@ def test_renamed_action_names_the_declared_actions():
     client, _, _ = _client(responses)
     with pytest.raises(DreApiError, match="DataActionOutraCoisa"):
         DreClient(DreSession(client)).documents_by_date("2026-10-20")
+
+
+def test_resposta_202_sem_dados_espera_e_repete():
+    client, _, sleeps = _client([FakeResponse(202), FakeResponse(200, {"ok": True})], max_retries=3)
+    assert client.get("https://example.org").json() == {"ok": True}
+    assert sleeps == [2]

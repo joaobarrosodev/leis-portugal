@@ -39,6 +39,7 @@ export = [
 ]
 # Limpeza de nomes nas recolhas de decisões (`leis-portugal anonimizar`); o modelo instala-se à parte:
 # python -m spacy download pt_core_news_lg
+# Para `leis-portugal anonimizar-tjue`, que só o usa nos textos em grego: python -m spacy download el_core_news_md
 anonimizar = [
   "spacy>=3.7"
 ]
