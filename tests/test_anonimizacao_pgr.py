@@ -38,7 +38,7 @@ def limpa(vocabulary):
         ("O referido Joaquim Mendonça foi punido.", ["Mendonça"]),
         ("A Joaquim Mendonça, Lda. faliu. Pediu-o Joaquim Mendonça ontem.", ["Pediu-o Joaquim"]),
         ("Mora na Rua das Camélias, n.º 12, Lisboa. A casa das Camélias, 12, foi penhorada.", ["Camélias, 12"]),
-        ("A credora Maria Manuela Flores Ferreira reclamou.", ["Manuela", "Flores", "Ferreira"]),
+        ("A credora Rita Flores Mendonça reclamou.", ["Rita", "Flores", "Mendonça"]),
     ],
 )
 def test_corta_os_particulares(limpa, text, left):

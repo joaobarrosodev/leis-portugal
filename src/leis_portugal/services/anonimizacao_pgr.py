@@ -171,7 +171,7 @@ def mentions(text: str, vocabulary: Vocabulary, entities: Iterable[tuple[int, in
                 word, link = item[2], bool(re.fullmatch(_LINK, item[2]))
                 rest = [w for _, _, w in words[i + 1 :] if not re.fullmatch(_LINK, w)]
                 two_people = word in ("e", "E") and size >= 2 and len(rest) >= 2
-                # «Maria Manuela Flores Ferreira»: uma palavra comum no meio de um nome é um apelido.
+                # «Rita Flores Mendonça»: uma palavra comum no meio de um nome é um apelido.
                 inside = size >= 1 and bool(rest) and vocabulary.is_name(_title(rest[0])) and _title(word) not in comum._NOT_NAME
                 if not two_people and (group if link else inside or not vocabulary.is_plain(_title(word), first=not group)):
                     group.append(item)
@@ -319,7 +319,7 @@ def clean(
         if is_public(name):
             kept_words.update(name.split())
         else:
-            # O que vem colado a seguir e tem maiúscula é ainda do nome («João António Temporão Pais»).
+            # O que vem colado a seguir e tem maiúscula é ainda do nome («Joaquim Tavares Mendonça»).
             end = mention.end
             end = _whole_name(text, end)
             cuts.append((mention.start, end, "nome"))
@@ -341,7 +341,7 @@ def clean(
         word = _title(match.group(group))
         if vocabulary.is_name(word) and not vocabulary.is_plain(word) and word.lower() not in vocabulary.words | vocabulary.places and word not in kept_words:
             cuts.append((*match.span(group), "resto"))
-    # O apelido solto de quem se cortou («o Vitorino», «Nóbrega»), se não for também o de um autor citado no texto.
+    # O apelido solto de quem se cortou («o Mendonça»), se não for também o de um autor citado no texto.
     # Sem um papel de particular, só a seguir a um tratamento: «Costa» também é a do Estoril.
     for surname in {person[-1] for person, _ in people if person} - kept_words:
         if vocabulary.is_plain(surname) or (surname.lower() in vocabulary.words and surname.lower() in text):
