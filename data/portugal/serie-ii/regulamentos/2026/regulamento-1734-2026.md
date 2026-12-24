@@ -25,9 +25,7 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -108,7 +106,7 @@ Regulamento de Apoio ao Empreendedor de Miranda do Corvo
 
 Preâmbulo
 
-O Município de Miranda do Corvo assume a atração e fixação de investimento empresarial como eixo central da sua estratégia de desenvolvimento económico, criação de emprego e fixação de população. As zonas industriais da [nome] constituem instrumentos privilegiados dessa estratégia.
+O Município de Miranda do Corvo assume a atração e fixação de investimento empresarial como eixo central da sua estratégia de desenvolvimento económico, criação de emprego e fixação de população. As zonas industriais da Pereira e de Vale Marelo constituem instrumentos privilegiados dessa estratégia.
 
 A experiência de aplicação do regime em vigor evidenciou que a venda dos lotes exclusivamente por hasta pública, associada a um regime de bonificação complexo e apurado apenas após a licitação, gera incerteza quanto ao preço e afasta investidores. Em sentido inverso, concelhos de referência na captação de investimento adotaram modelos de preço certo e venda direta, mais simples e transparentes.
 
@@ -138,7 +136,7 @@ O presente Regulamento tem como normas habilitantes o artigo 241.º da Constitui
 
 a) Zona Industrial da Pereira;
 
-b) Zona Industrial de Vale [nome].
+b) Zona Industrial de Vale Marelo.
 
 2 - Os lotes destinam-se à instalação de unidades industriais, comerciais e de prestação de serviços, bem como de infraestruturas de apoio à atividade económica, admitindo-se a instalação de estabelecimentos industriais de tipo 1, 2 e 3 e de estabelecimentos de armazenagem, comércio, serviços e equipamentos de apoio.
 
@@ -200,7 +198,7 @@ b) Hasta pública, sempre que a Câmara Municipal a considere necessária e opor
 
 a) Zona Industrial da Pereira: 3,25 €/m²;
 
-b) Zona Industrial de Vale [nome]: 3,25 €/m².
+b) Zona Industrial de Vale Marelo: 3,25 €/m².
 
 7 - Em hasta pública, o preço fixado nos termos dos números anteriores constitui o valor base de licitação.
 

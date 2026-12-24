@@ -25,9 +25,7 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -308,7 +306,7 @@ Os cidadãos que não concordem com a forma de adaptação das propostas a proje
 
 2 - Cada participante apenas poderá votar uma vez, em cada fase, selecionando, obrigatoriamente, três projetos, um em cada uma das áreas territoriais distintas. As áreas territoriais agrupam as freguesias do Concelho da seguinte forma:
 
-a) Zona Nascente: [nome], Fenais D’Ajuda, Lomba da Maia, Maia, S. Brás e Porto Formoso;
+a) Zona Nascente: Lomba de S. Pedro, Fenais D’Ajuda, Lomba da Maia, Maia, S. Brás e Porto Formoso;
 
 b) Zona Centro: Ribeirinha, Matriz, Conceição, Santa Bárbara e Ribeira Seca;
 

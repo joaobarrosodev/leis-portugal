@@ -254,7 +254,7 @@ Zona/Nível II: Pico da Pedra, Rabo de Peixe e Calhetas - 45 euros;
 
 Zona/Nível III: Santa Bárbara, Ribeirinha, Maia e Porto Formoso - 35 euros
 
-Zona/Nível IV: Lomba da Maia, S. Brás, [nome], Fenais da Ajuda - 20 euros
+Zona/Nível IV: Lomba da Maia, S. Brás, Lomba de S. Pedro, Fenais da Ajuda - 20 euros
 
 3 - Cálculo do valor de C2 em euros - quando a operação de loteamento preveja a criação de lotes cujas construções a edificar criem servidões e acessibilidades diretas para arruamento(s) existente(s), devidamente pavimentado(s) e infraestruturado(s), será devida uma compensação a pagar ao Município, que resulta da seguinte fórmula:
 

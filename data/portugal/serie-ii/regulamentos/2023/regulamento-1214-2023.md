@@ -297,7 +297,7 @@ A horta comunitária consiste num terreno delimitado e dividido em parcelas, que
 
 ###### Artigo 3.º — Atribuição das Parcelas
 
-1 - O Município de Penalva do Castelo seleciona os candidatos em lista de espera para cada [nome], por ordem de inscrição tendo em conta os princípios de:
+1 - O Município de Penalva do Castelo seleciona os candidatos em lista de espera para cada Horta Comunitária, por ordem de inscrição tendo em conta os princípios de:
 
 I) Ordem de apresentação da candidatura;
 
@@ -313,7 +313,7 @@ III) Residência na freguesia.
 
 O acordo de utilização de cada parcela da horta comunitária vigorará por 1 (um) ano, a contar da data da sua assinatura, sendo automaticamente renovado por iguais períodos, até ao limite máximo de 10 anos, salvo em caso de denúncia por qualquer uma das partes.
 
-###### Artigo 5.º — Organização da [nome]
+###### Artigo 5.º — Organização da Horta Comunitária
 
 A horta comunitária é organizada com a delimitação das áreas de atividade seguintes:
 
@@ -321,9 +321,9 @@ a) Parcela: área de terreno cultivável;
 
 b) Áreas de grupo: espaços onde estão localizados os equipamentos de uso comum;
 
-c) Áreas de passagem: caminhos e outras áreas que permitem a circulação na "[nome]", as quais devem estar sempre desimpedidas e em bom estado de conservação.
+c) Áreas de passagem: caminhos e outras áreas que permitem a circulação na "Horta Comunitária", as quais devem estar sempre desimpedidas e em bom estado de conservação.
 
-###### Artigo 6.º — Direitos dos [nome]
+###### Artigo 6.º — Direitos dos Horticultores da Horta Comunitária
 
 Além dos direitos gerais e comuns estabelecidos no artigo 4.º do Regulamento, os horticultores da horta comunitária têm ainda os direitos seguintes:
 
@@ -331,7 +331,7 @@ Além dos direitos gerais e comuns estabelecidos no artigo 4.º do Regulamento, 
 
 2 - A participar em decisões que respeitem ao grupo de horticultores.
 
-###### Artigo 7.º — Deveres dos [nome]
+###### Artigo 7.º — Deveres dos Horticultores da Horta Comunitária
 
 1 - Além da observância dos deveres gerais e comuns dos utilizadores, estabelecidos no artigo 5.º do Regulamento, os horticultores das parcelas integrantes da horta comunitária têm ainda os deveres seguintes:
 
@@ -353,7 +353,7 @@ h) Não plantar árvores ou arbustos invasoras. Não utilizar o espaço das hort
 
 i) Não levar animais para a horta comunitária, exceto cães guia.
 
-2 - O Tutor da [nome] estará presente nas visitas de acompanhamento, tendo o dever de informar o gestor sempre que verifique ou tome conhecimento de qualquer situação anómala.
+2 - O Tutor da Horta Comunitária estará presente nas visitas de acompanhamento, tendo o dever de informar o gestor sempre que verifique ou tome conhecimento de qualquer situação anómala.
 
 ###### Artigo 8.º — Produtos cultivados
 

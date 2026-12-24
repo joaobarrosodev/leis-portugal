@@ -131,7 +131,7 @@ d) Estimular o gosto pelas práticas agrícolas saudáveis para consumo, constit
 
 No âmbito deste projeto, entende-se por:
 
-[nome] - espaço cultivado, dividido em talhões, sem a utilização de produtos químicos, em meio de produção biológica.
+Horta Biológica - espaço cultivado, dividido em talhões, sem a utilização de produtos químicos, em meio de produção biológica.
 
 Talhão - espaço demarcado fisicamente para cultivo sem a utilização de produtos químicos, em meio de produção biológica, destinado a um único utilizador.
 
@@ -145,7 +145,7 @@ Acordo de utilização - documento outorgado entre o Município de Penafiel e o 
 
 Equipamentos de uso comum - constituem equipamentos de uso comum abrigos de ferramentas, mesas e bancos.
 
-###### Artigo 4.º — Organização geral da [nome]
+###### Artigo 4.º — Organização geral da Horta Urbana
 
 1 - A Horta 1 é constituída por vinte e dois (22) talhões com 50 m2.
 
@@ -155,7 +155,7 @@ a) Área de abrigo comunitário, que inclui cacifos individuais para armazenamen
 
 b) Zonas de circulação e pontos de acesso a água de rega;
 
-As instalações da [nome] funcionam todos os dias da semana, com horário livre.
+As instalações da Horta Urbana funcionam todos os dias da semana, com horário livre.
 
 ###### Artigo 5.º — Publicitação da abertura do procedimento de candidatura
 

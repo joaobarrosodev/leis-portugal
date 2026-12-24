@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1207303112:por
 title: Regulamento n.º 1737/2026
 short_title: null
-summary: Regulamento da [nome] do Município de Santarém.
+summary: Regulamento da Horta Comunitária do Município de Santarém.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,9 +25,7 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -100,29 +98,29 @@ validation:
 
 # Regulamento n.º 1737/2026
 
-João Francisco Ferreira Teixeira Leite, Presidente da Câmara Municipal de Santarém, torna público, nos termos e para efeitos das disposições conjugadas na alínea t), do n.º 1, do artigo 35.º e artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e do artigo 139.º do Código do Procedimento Administrativo, publicado com o [Decreto-Lei n.º 4/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2025-906249927), de 7 de janeiro, na sua atual redação, que a Assembleia Municipal, na sua sessão de 29 de setembro de 2026, deliberou, por unanimidade, e conforme proposta da Câmara Municipal datada de 24 de agosto de 2026, aprovar o Regulamento da [nome] do Município de Santarém.
+João Francisco Ferreira Teixeira Leite, Presidente da Câmara Municipal de Santarém, torna público, nos termos e para efeitos das disposições conjugadas na alínea t), do n.º 1, do artigo 35.º e artigo 56.º do Anexo I da [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro e do artigo 139.º do Código do Procedimento Administrativo, publicado com o [Decreto-Lei n.º 4/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2025-906249927), de 7 de janeiro, na sua atual redação, que a Assembleia Municipal, na sua sessão de 29 de setembro de 2026, deliberou, por unanimidade, e conforme proposta da Câmara Municipal datada de 24 de agosto de 2026, aprovar o Regulamento da Horta Comunitária do Município de Santarém.
 
 Para conhecimento geral se mandou publicar este aviso na 2.ª série do Diário da República e proceder à sua divulgação através da colocação de editais nos lugares de estilo habituais e no sítio da Internet da Câmara Municipal de Santarém.
 
 5 de novembro de 2026. - O Presidente da Câmara Municipal de Santarém, João Francisco Ferreira Teixeira Leite.
 
-Regulamento da [nome] do Município de Santarém
+Regulamento da Horta Comunitária do Município de Santarém
 
 Preâmbulo
 
 As hortas comunitárias assumem, na grande maioria das vezes, um papel fundamental no que respeita ao aumento e diversificação dos recursos alimentares das famílias, numa lógica de complementaridade do rendimento familiar, promovendo ainda a criação de hábitos alimentares saudáveis. Além disso, estes espaços de lazer têm um enorme potencial sociocultural, permitindo um incremento da qualidade de vida das pessoas beneficiárias e a valorização da componente ambiental e de ligação ao campo e ao mundo rural.
 
-Assim, entendemos que é de grande potencial a criação de hortas, as quais passarão a designar-se, no singular, por “[nome]”, de manutenção participada pelos munícipes, fomentando o espírito comunitário e a apropriação qualificada do espaço público, onde diferentes gerações convivam e troquem experiências.
+Assim, entendemos que é de grande potencial a criação de hortas, as quais passarão a designar-se, no singular, por “Horta Comunitária”, de manutenção participada pelos munícipes, fomentando o espírito comunitário e a apropriação qualificada do espaço público, onde diferentes gerações convivam e troquem experiências.
 
 Faz sentido impulsionar, nestes espaços, a agricultura biológica, como forma de garantir a sustentabilidade ambiental do Projeto, bem como a produção de espécies de vegetais/hortícolas, locais e sazonais, mais saudáveis para os horticultores.
 
-A implementação da [nome] vem também promover a valorização de espaços, propriedade do Município, que se encontram sem utilização, e que apresentam potencial de cultivo.
+A implementação da Horta Comunitária vem também promover a valorização de espaços, propriedade do Município, que se encontram sem utilização, e que apresentam potencial de cultivo.
 
 Nestes espaços, os munícipes que não possuem terreno próprio poderão cultivar produtos hortícolas, constituindo um complemento ao orçamento familiar.
 
-O Projeto [nome] contempla ainda uma forte componente educativa, promovendo, em espaço próprio, ações de formação sobre técnicas de agricultura biológica, compostagem e promoção ambiental.
+O Projeto Horta Comunitária contempla ainda uma forte componente educativa, promovendo, em espaço próprio, ações de formação sobre técnicas de agricultura biológica, compostagem e promoção ambiental.
 
-A elaboração e entrada em vigor do Regulamento da [nome] do Município de Santarém reveste interesse devido à necessidade de regulamentação das linhas orientadoras/regras de atribuição, participação e gestão da horta comunitária.
+A elaboração e entrada em vigor do Regulamento da Horta Comunitária do Município de Santarém reveste interesse devido à necessidade de regulamentação das linhas orientadoras/regras de atribuição, participação e gestão da horta comunitária.
 
 A criação de uma horta comunitária requer um investimento inicial do Município na infraestrutura com a preparação do terreno, construção de canteiros, sistemas de irrigação, cercas e portas/portões e um anexo.
 
@@ -140,13 +138,13 @@ O presente Regulamento tem como legislação habilitante o artigo 241.º da Cons
 
 ###### Artigo 2.º — Objeto
 
-O presente Regulamento estabelece as regras de atribuição, participação e funcionamento da [nome] do Município de Santarém.
+O presente Regulamento estabelece as regras de atribuição, participação e funcionamento da Horta Comunitária do Município de Santarém.
 
 ###### Artigo 3.º — Conceitos
 
 No âmbito do presente Regulamento entende-se por:
 
-a) [nome] - «Espaço cedido pelo Município, composto por um conjunto de talhões destinados à prática agrícola, de acordo com os princípios da agricultura biológica, equipados com pontos de rega, zonas de compostagem, casa abrigo para arrumação dos utensílios agrícolas e área comum de lazer»;
+a) Horta Comunitária - «Espaço cedido pelo Município, composto por um conjunto de talhões destinados à prática agrícola, de acordo com os princípios da agricultura biológica, equipados com pontos de rega, zonas de compostagem, casa abrigo para arrumação dos utensílios agrícolas e área comum de lazer»;
 
 b) Agricultura biológica - «Modo de produção agrícola sem recurso a fertilizantes e/ou pesticidas químicos de síntese, que tem como principais objetivos a proteção da biodiversidade e dos ecossistemas naturais, a melhoria da qualidade dos solos, e o cultivo de produtos que garantam a proteção da saúde, de acordo com o Modo de Produção Biológico segundo o Regulamento (CE) n.º 834/2007 do Conselho, de 28 de junho de 2007, ou outra legislação que o revogue, e cultivados pelos/as munícipes segundo as regras que constam neste regulamento»;
 
@@ -154,7 +152,7 @@ c) Utilizador - «Pessoa individual que cultiva e mantém cultivado o talhão qu
 
 d) Formador - «Pessoa com formação adequada em agricultura biológica»;
 
-e) Gestor - «Pessoa nomeada pelo Município que fica responsável pela gestão do espaço e das atividades na [nome]»;
+e) Gestor - «Pessoa nomeada pelo Município que fica responsável pela gestão do espaço e das atividades na Horta Comunitária»;
 
 f) Talhão - «Parcela de terreno cultivável, demarcada fisicamente, de uso individual ou familiar, gerido com base num modelo comunitário participativo com pressupostos de inclusão, solidariedade intergeracional, do exercício da cidadania e da subsidiariedade, podendo assumir o termo simplificado de “horta”»;
 
@@ -170,7 +168,7 @@ k) Equipamentos de utilização comum - «Conjunto de objetos, utensílios, ferr
 
 ###### Artigo 4.º — Objetivos
 
-O projeto [nome] tem como objetivos:
+O projeto Horta Comunitária tem como objetivos:
 
 a) Fomentar a prática da horticultura biológica como atividade de lazer, a valorização da biodiversidade e de sementes locais e o uso eficiente e sustentável do solo, da água e da energia;
 
@@ -194,11 +192,11 @@ j) Promover valores e/ou atividades que se insiram no espírito refletido nas al
 
 ###### Artigo 5.º — Localização
 
-A [nome] localiza-se em terrenos da propriedade do Município de Santarém.
+A Horta Comunitária localiza-se em terrenos da propriedade do Município de Santarém.
 
-###### Artigo 6.º — Organização da [nome]
+###### Artigo 6.º — Organização da Horta Comunitária
 
-A [nome] é constituída por áreas de atividade delimitadas, designadamente:
+A Horta Comunitária é constituída por áreas de atividade delimitadas, designadamente:
 
 a) Talhões, com área adequada para pequenas culturas e que podem ser partilhados por elementos do mesmo agregado familiar, cumprindo estes os mesmos direitos e deveres do presente regulamento;
 
@@ -210,13 +208,13 @@ d) Casa abrigo para guardar as alfaias agrícolas e outros equipamentos de traba
 
 e) Área de circulação, descanso e convívio.
 
-###### Artigo 7.º — Gestão da [nome]
+###### Artigo 7.º — Gestão da Horta Comunitária
 
-1 - A gestão da [nome] é da responsabilidade do Município de Santarém.
+1 - A gestão da Horta Comunitária é da responsabilidade do Município de Santarém.
 
 2 - Ao Município cabe assegurar, nos termos do presente regulamento:
 
-a) A gestão global da [nome];
+a) A gestão global da Horta Comunitária;
 
 b) A seleção dos utilizadores da Horta;
 
@@ -234,7 +232,7 @@ h) O controlo das condições de manutenção e limpeza dos respetivos talhões,
 
 ###### Artigo 8.º — Condições de Utilizador
 
-São condições de utilizador da [nome]:
+São condições de utilizador da Horta Comunitária:
 
 a) Ter mais de 18 anos de idade;
 
@@ -384,16 +382,16 @@ O presente Regulamento entra em vigor no dia seguinte ao da sua publicação no 
 
 Requerimento de Candidatura
 
-[nome]
+Horta Comunitária
 
-Conforme artigo 9.º do Regulamento da [nome] do Município de Santarém
+Conforme artigo 9.º do Regulamento da Horta Comunitária do Município de Santarém
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1207303112/1207303036.png) |
 | --- |
 
 Declaração de Compromisso
 
-Conforme artigo 11.º do Regulamento da [nome] do Município de Santarém
+Conforme artigo 11.º do Regulamento da Horta Comunitária do Município de Santarém
 
 | ![A imagem não se encontra disponível.](https://files.diariodarepublica.pt/images/1207303112/1207303037.png) |
 | --- |

@@ -195,7 +195,7 @@ a) Fazer o acolhimento dos residentes, apresentar o Delegado e demais colegas, d
 
 b) Efetuar o controlo de todas as admissões e saídas que ocorram na Residência Universitária, assegurando o cumprimento dos procedimentos internamente definidos e o disposto no n.º 6 do artigo 7.º e do n.º 1 do artigo 9.º;
 
-c) Confirmar a permanência dos residentes na [morada] e comunicar ao Serviço com competência para a gestão dos alojamentos as ausências durante um longo período;
+c) Confirmar a permanência dos residentes na Residência Universitária e comunicar ao Serviço com competência para a gestão dos alojamentos as ausências durante um longo período;
 
 d) Coordenar o pessoal afeto à Residência Universitária, distribuindo as tarefas e zelando pelo seu cumprimento;
 

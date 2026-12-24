@@ -148,7 +148,7 @@ b) Quanto à análise que é feita dos preços comparados e da forma de cálculo
 
 Conclui-se, assim, não haver alterações significativas ao teor do Regulamento, propostas pelo público.
 
-Contudo, proceder a alguns reajustamentos, aliás pouco significativos, na tabela de preços, tendo em consideração opiniões transmitidas informalmente (designadamente na Nauticampo onde o Regulamento foi divulgado), e uma análise comparativa mais aprofundada com preçários praticados em outros equipamentos análogos (nomeadamente da área de jurisdição da APL e na [nome]).
+Contudo, proceder a alguns reajustamentos, aliás pouco significativos, na tabela de preços, tendo em consideração opiniões transmitidas informalmente (designadamente na Nauticampo onde o Regulamento foi divulgado), e uma análise comparativa mais aprofundada com preçários praticados em outros equipamentos análogos (nomeadamente da área de jurisdição da APL e na Marina de Cascais).
 
 Assim, entendeu-se:
 

@@ -34,9 +34,7 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -301,9 +299,9 @@ c) Declaração do Instituto de Emprego da Madeira, que ateste que o candidato(a
 
 d) Última declaração de IRS ou certidão emitida pelo Serviço de Finanças competente comprovativa da dispensa de entrega da declaração de IRS, quando aplicável.
 
-2 - Cada agregado familiar só poderá beneficiar de um talhão, no conjunto de todas as hortas municipais, não sendo permitida a atribuição de mais do que uma [nome] a cada agregado familiar.
+2 - Cada agregado familiar só poderá beneficiar de um talhão, no conjunto de todas as hortas municipais, não sendo permitida a atribuição de mais do que uma Horta Urbana a cada agregado familiar.
 
-3 - Sem prejuízo de eventuais alterações na orgânica dos Serviços do Município do Funchal, compete à Divisão de Jardins e Espaços Verdes Urbanos incluir as inscrições na lista de candidatos(as) a uma [nome], a qual será atualizada e disponibilizada no site eletrónico da autarquia, ficando igualmente para consulta dos interessados na Loja do Munícipe ou noutro local a designar pelos serviços competentes.
+3 - Sem prejuízo de eventuais alterações na orgânica dos Serviços do Município do Funchal, compete à Divisão de Jardins e Espaços Verdes Urbanos incluir as inscrições na lista de candidatos(as) a uma Horta Municipal, a qual será atualizada e disponibilizada no site eletrónico da autarquia, ficando igualmente para consulta dos interessados na Loja do Munícipe ou noutro local a designar pelos serviços competentes.
 
 4 - Sempre que a lista de candidatos(as) em espera para integrar este programa atinja o número de 50 suspendem-se as inscrições até novo anúncio de abertura a decidir pelo Presidente da Câmara Municipal ou do Vereador com competências delegadas.
 
@@ -335,7 +333,7 @@ Todos os candidatos(as) admitidos(as) ao concurso serão notificados da decisão
 
 1 - A utilização das Hortas Urbanas será atribuída pelo período máximo de 2 anos, com a possibilidade de renovação no mês de março, mediante a assinatura de um novo Acordo de Utilização, nos termos previstos no Capítulo seguinte.
 
-2 - A não assinatura do Acordo de Utilização, por parte do interessado(a), no prazo que vier a ser fixado para o efeito ou até ao dia 31 de março, em caso de renovação, determina a caducidade automática do direito à utilização, devendo a [nome] ser entregue à entidade gestora nos termos previstos neste regulamento.
+2 - A não assinatura do Acordo de Utilização, por parte do interessado(a), no prazo que vier a ser fixado para o efeito ou até ao dia 31 de março, em caso de renovação, determina a caducidade automática do direito à utilização, devendo a Horta Urbana ser entregue à entidade gestora nos termos previstos neste regulamento.
 
 ###### Artigo 13.º — Bolsa de candidatos
 
@@ -355,7 +353,7 @@ Todos os candidatos(as) admitidos(as) ao concurso serão notificados da decisão
 
 4 - Os utilizadores(as) interessados(as) na renovação devem deslocar-se à entidade gestora, durante o mês de março de cada ano, para manifestar a sua intenção de renovação e assinar um novo Acordo de Utilização, procedendo ainda à atualização dos seus dados pessoais e de contacto.
 
-5 - Os utilizadores(as) que não assinarem um novo Acordo de Utilização e/ou que não atualizem os seus dados pessoais e de contacto, até ao dia 31 de março, ficam imediatamente obrigados(as) a entregar a [nome] à entidade gestora nos termos previstos neste regulamento.
+5 - Os utilizadores(as) que não assinarem um novo Acordo de Utilização e/ou que não atualizem os seus dados pessoais e de contacto, até ao dia 31 de março, ficam imediatamente obrigados(as) a entregar a Horta Urbana à entidade gestora nos termos previstos neste regulamento.
 
 6 - A minuta do Acordo de Utilização anexa ao presente regulamento poderá ser alterada por despacho do Presidente da Câmara Municipal ou do Vereador com competências delegadas.
 
@@ -501,9 +499,9 @@ c) Prazo concedido para desocupação da horta urbana.
 
 5 - O utilizador(a) tem, igualmente, a faculdade de rescindir o Acordo de Utilização, devendo informar a entidade gestora com a antecedência de 20 dias úteis da data de libertação do espaço.
 
-6 - A rescisão que tem por motivo o incumprimento do presente regulamento, implica a impossibilidade deste utilizador(a) voltar a candidatar-se à atribuição de uma nova [nome].
+6 - A rescisão que tem por motivo o incumprimento do presente regulamento, implica a impossibilidade deste utilizador(a) voltar a candidatar-se à atribuição de uma nova Horta Urbana.
 
-###### Artigo 24.º — Restituição da [nome]
+###### Artigo 24.º — Restituição da Horta Urbana
 
 1 - Nas situações expostas no artigo anterior e nas situações de caducidade do direito à utilização da horta urbana, o utilizador(a) fica obrigado(a) a restituir a horta urbana nas mesmas condições em que esta lhe foi entregue, salvaguardado o uso normal advindo da sua utilização.
 

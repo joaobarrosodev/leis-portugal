@@ -2689,7 +2689,7 @@ d) A utilização de vegetação autóctone para a regeneração natural, foment
 
 Tratando-se de uma área sensível e de interesse paisagístico, deve ser considerada não edificável, sem prejuízo da criação de equipamentos de apoio, sempre de cariz amovível e obrigatoriamente pouco intrusivos, adotando-se os parâmetros estabelecidos nos artigos 76.º e 77.º
 
-UOPG 12,13,14 e 15 - Parques Empresariais [nome], de Arcozelo, do Vale do Homem e de Oleiros
+UOPG 12,13,14 e 15 - Parques Empresariais do Neiva, de Arcozelo, do Vale do Homem e de Oleiros
 
 1 - Objetivos Programáticos:
 

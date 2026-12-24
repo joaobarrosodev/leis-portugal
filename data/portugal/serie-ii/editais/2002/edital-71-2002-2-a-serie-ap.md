@@ -610,7 +610,7 @@ Estrada da Porta do Tomâm, dois sentidos (Alto dos Cabaços), EN 110 e Rua Prin
 
 Estrada que liga a EN 110 à EN 356 (antes do Centro Cultural de Cabaços, sentido Alvaiázere-Cabaços, nos dois sentidos;
 
-[nome] à EN 110 e Zona Industrial de Tróia;
+[nome] de Cabaços à EN 110 e Zona Industrial de Tróia;
 
 Estrada da Venda do Henrique com a que vem de Arega;
 

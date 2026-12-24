@@ -25,9 +25,7 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -216,13 +214,13 @@ Os prédios urbanos construídos, ampliados, melhorados ou adquiridos a título 
 
 1 - Os prédios urbanos destinados a habitação própria e permanente do seu proprietário e que correspondam ao seu domicílio fiscal, beneficiam da redução em 33,3 % da taxa do Imposto Municipal sobre Imóveis vigente em cada ano.
 
-2 - Para efeitos do presente regulamento, consideram-se habitação permanente dos residentes em [morada], os prédios urbanos que, a 31 de dezembro do ano anterior ao do reconhecimento do benefício fiscal, verifiquem cumulativamente os seguintes pressupostos:
+2 - Para efeitos do presente regulamento, consideram-se habitação permanente dos residentes em Esposende, os prédios urbanos que, a 31 de dezembro do ano anterior ao do reconhecimento do benefício fiscal, verifiquem cumulativamente os seguintes pressupostos:
 
 a) Prédios cuja afetação seja exclusivamente habitacional;
 
 b) Prédios cujo sujeito passivo de IMI, corresponda a pessoas singulares ou heranças indivisas;
 
-3 - O ato de classificação de habitação permanente dos residentes em [morada] é realizado oficiosamente pela Câmara Municipal, mediante a consulta dos elementos disponibilizados oficiosamente pela Autoridade Tributária e Aduaneira, e que permitam a sua validação pelos serviços do Município, reportada a 31 de dezembro de cada ano.
+3 - O ato de classificação de habitação permanente dos residentes em Esposende é realizado oficiosamente pela Câmara Municipal, mediante a consulta dos elementos disponibilizados oficiosamente pela Autoridade Tributária e Aduaneira, e que permitam a sua validação pelos serviços do Município, reportada a 31 de dezembro de cada ano.
 
 4 - O domicílio fiscal dos beneficiários do presente regulamento e a localização dos prédios constante das inscrições matriciais devem conter os elementos relativos à morada, devidamente atualizados, designadamente: denominações toponímicas, número de polícia e código postal.
 

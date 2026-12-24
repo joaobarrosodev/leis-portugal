@@ -25,9 +25,7 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -88,6 +86,6 @@ validation:
 
 # Declaração n.º 98/2002 (2.ª série)
 
-Declaração n.º 98/2002 (2.ª série). - Torna-se público que o Plano de Urbanização da Zona Industrial do [nome], no município de Felgueiras, ratificado pela [Resolução do Conselho de Ministros n.º 41-A/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/41-a-2002-158628), publicada no Diário da República, 1.ª série-B, n.º 57, de 8 de Março de 2002 foi registado por esta Direcção-Geral em 21 de Março de 2002, com o n.º 01.13.03.29/01.02-P. U.
+Declaração n.º 98/2002 (2.ª série). - Torna-se público que o Plano de Urbanização da Zona Industrial do Pinhal da Rebela-Várzea, no município de Felgueiras, ratificado pela [Resolução do Conselho de Ministros n.º 41-A/2002](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/41-a-2002-158628), publicada no Diário da República, 1.ª série-B, n.º 57, de 8 de Março de 2002 foi registado por esta Direcção-Geral em 21 de Março de 2002, com o n.º 01.13.03.29/01.02-P. U.
 
 26 de Março de 2002. - Pelo Director-Geral, o Subdirector-Geral, José Diniz Freire.

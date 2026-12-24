@@ -34,9 +34,7 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -201,7 +199,7 @@ Circulação automóvel fora do período de cargas e descargas
 
 3 - No período compreendido entre as 20 e as 8 horas, a circulação faz-se no sentido previsto no número anterior, estando a zona sujeita a trânsito condicionado equipada com um sistema pinos retractáveis que permitem o acesso às entidades mencionadas no n.º 1 do presente artigo, mediante o uso de cartão de acesso ou de comando.
 
-4 - No que concerne ao sentido do trânsito o descrito no artigo anterior não se aplica aos residentes na [morada], cujo acesso se faz pela Rua do Dr. Joaquim Cotta.
+4 - No que concerne ao sentido do trânsito o descrito no artigo anterior não se aplica aos residentes na Travessa do Cerrado, cujo acesso se faz pela Rua do Dr. Joaquim Cotta.
 
 ### CAPÍTULO III — Cartões de acesso, comandos e cartões de residentes
 

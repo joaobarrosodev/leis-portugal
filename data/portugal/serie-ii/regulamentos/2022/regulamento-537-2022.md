@@ -25,9 +25,7 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -160,7 +158,7 @@ c) Áreas de circulação - Permitem a circulação no espaço Hortas Municipais
 
 d) Horta espontânea - Hortas urbanas desenvolvidas informalmente e de forma arbitrária por cidadãos em terrenos municipais;
 
-e) [nome] - Espaço composto por parcelas destinadas à prática agrícola sustentável, equipado com pontos de rega, zonas de compostagem, casa abrigo para arrumação dos utensílios agrícolas cuja utilização será disponibilizada nos termos do presente regulamento;
+e) Horta Municipal - Espaço composto por parcelas destinadas à prática agrícola sustentável, equipado com pontos de rega, zonas de compostagem, casa abrigo para arrumação dos utensílios agrícolas cuja utilização será disponibilizada nos termos do presente regulamento;
 
 f) Parcela - Unidade de terreno demarcado pela Câmara Municipal do Entroncamento, numerada de 1 a n, destinada a cada utilizador para o desenvolvimento de culturas hortícolas.
 

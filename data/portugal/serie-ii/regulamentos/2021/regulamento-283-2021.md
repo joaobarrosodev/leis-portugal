@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:160072279:por
 title: Regulamento n.º 283/2021
 short_title: null
-summary: Regulamento da [nome] do Município de Faro
+summary: Regulamento da Horta Comunitária do Município de Faro
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,9 +35,7 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -102,7 +100,7 @@ validation:
 
 # Regulamento n.º 283/2021
 
-Regulamento da [nome] do Município de Faro
+Regulamento da Horta Comunitária do Município de Faro
 
 Rogério Bacalhau Coelho, Presidente da Câmara Municipal de Faro, torna público que o regulamento referido em título, foi aprovado em reunião da Câmara Municipal de 02/11/2020 e em sessão extraordinária da Assembleia Municipal de 19/02/2020, tendo sido o respetivo projeto de regulamento precedido de apreciação pública, nos termos dos artigos 100.º e 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, mediante publicação no Diário da República, 2.ª série, n.º 229, de 24/11/2020.
 
@@ -112,21 +110,21 @@ E para constar e legais efeitos se lavrou o presente edital, o qual vai ser afix
 
 3 de março de 2021. - O Presidente da Câmara Municipal, Rogério Bacalhau Coelho.
 
-Regulamento da [nome] do Município de Faro
+Regulamento da Horta Comunitária do Município de Faro
 
 Preâmbulo
 
-A criação e implementação da [nome] pelo Município de Faro, de desígnio e índole social e económico, visa proporcionar aos cidadãos, em especial aos mais carenciados, a possibilidade de cultivarem e assim poderem usufruir de produtos agrícolas frescos, produzidos por si e para seu agregado familiar.
+A criação e implementação da Horta Comunitária pelo Município de Faro, de desígnio e índole social e económico, visa proporcionar aos cidadãos, em especial aos mais carenciados, a possibilidade de cultivarem e assim poderem usufruir de produtos agrícolas frescos, produzidos por si e para seu agregado familiar.
 
-A [nome] do Município de Faro, como equipamento social de utilização totalmente gratuita, permite poupança à economia dos agregados familiares e uma forte conexão ecológica, social e económica entre os habitantes do Município e a prática de várias atividades agrícolas sustentáveis, predominando a horticultura em modo biológico, com o objetivo de satisfazer as necessidades da população e contribuir para a integração da comunidade nos contextos social e ambiental, justificando, pela sua relevância social e comunitária, um apoio e incentivo consistentes, para a promoção da saúde e da qualidade de vida dos seus utilizadores, através da mudança de comportamentos, que se traduzem em hábitos de vida mais saudáveis, favorecendo o contacto com a natureza enquanto forma de evitar o sedentarismo e motivando a introdução de boas práticas.
+A Horta Comunitária do Município de Faro, como equipamento social de utilização totalmente gratuita, permite poupança à economia dos agregados familiares e uma forte conexão ecológica, social e económica entre os habitantes do Município e a prática de várias atividades agrícolas sustentáveis, predominando a horticultura em modo biológico, com o objetivo de satisfazer as necessidades da população e contribuir para a integração da comunidade nos contextos social e ambiental, justificando, pela sua relevância social e comunitária, um apoio e incentivo consistentes, para a promoção da saúde e da qualidade de vida dos seus utilizadores, através da mudança de comportamentos, que se traduzem em hábitos de vida mais saudáveis, favorecendo o contacto com a natureza enquanto forma de evitar o sedentarismo e motivando a introdução de boas práticas.
 
-Este regulamento visa, ainda e também, promover a articulação de atuação da administração e o cidadão em torno de uma causa social, fomentando o bem-estar social comum e o económico dos utilizadores da [nome], e estimula a prática de uma agricultura biológica e compostagem caseira, ao mesmo tempo que fomenta uma conduta de alimentação saudável e sustentável dos cidadãos.
+Este regulamento visa, ainda e também, promover a articulação de atuação da administração e o cidadão em torno de uma causa social, fomentando o bem-estar social comum e o económico dos utilizadores da Horta Comunitária, e estimula a prática de uma agricultura biológica e compostagem caseira, ao mesmo tempo que fomenta uma conduta de alimentação saudável e sustentável dos cidadãos.
 
 Numa ponderação de custos e benefícios, salienta-se a maximização dos benefícios decorrentes da prática da agricultura para o ambiente e qualidade de vida das pessoas, o estímulo da integração e convivência social entre pessoas com variadas idades, aptidões físicas e heranças culturais, a promoção das boas práticas ambientais, nomeadamente o aproveitamento dos resíduos orgânicos, contribuindo assim para melhorar o ambiente, fomentando a agricultura em modo de produção biológica, com cultivo de alimentos saudáveis.
 
-A utilização da [nome] do Município de Faro requer o cumprimento das regras estabelecidas no presente Regulamento.
+A utilização da Horta Comunitária do Município de Faro requer o cumprimento das regras estabelecidas no presente Regulamento.
 
-Assim, tendo por normas habilitantes as disposições conjugadas do n.º 7 do artigo 112.º e do artigo 241.º da Constituição da República Portuguesa, e ao abrigo do disposto na alínea k) do n.º 1 do artigo 33.º e na alínea g) do n.º 1 do artigo 25.º do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, é elaborado o projeto de Regulamento da [nome] do Município de Faro, que se submete a aprovação da Câmara Municipal e posterior aprovação da Assembleia Municipal, precedida de discussão pública para os efeitos previstos no 101.º do Código de Procedimento Administrativo.
+Assim, tendo por normas habilitantes as disposições conjugadas do n.º 7 do artigo 112.º e do artigo 241.º da Constituição da República Portuguesa, e ao abrigo do disposto na alínea k) do n.º 1 do artigo 33.º e na alínea g) do n.º 1 do artigo 25.º do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, é elaborado o projeto de Regulamento da Horta Comunitária do Município de Faro, que se submete a aprovação da Câmara Municipal e posterior aprovação da Assembleia Municipal, precedida de discussão pública para os efeitos previstos no 101.º do Código de Procedimento Administrativo.
 
 O presente Regulamento foi aprovado em reunião da Câmara Municipal de 02/11/2020 e posteriormente, em sessão da Assembleia Municipal de 19/02/2020, tendo sido o respetivo projeto de regulamento submetido a apreciação pública, nos termos do artigo 101.º do Código do Procedimento Administrativo, aprovado pelo [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, mediante publicação no Diário da República, 2.ª série, n.º 229, de 24 de novembro de 2020.
 
@@ -134,15 +132,15 @@ O presente Regulamento foi aprovado em reunião da Câmara Municipal de 02/11/20
 
 ###### Artigo 1.º — Lei habilitante
 
-O Regulamento da [nome] do Município de Faro, tem como Lei Habilitante o n.º 7 do artigo 112.º e artigo 241.º da Constituição da República Portuguesa, a alínea k) do n.º 1 do artigo 33.º e a alínea g) do n.º 1 do artigo 25.º do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
+O Regulamento da Horta Comunitária do Município de Faro, tem como Lei Habilitante o n.º 7 do artigo 112.º e artigo 241.º da Constituição da República Portuguesa, a alínea k) do n.º 1 do artigo 33.º e a alínea g) do n.º 1 do artigo 25.º do Regime Jurídico das Autarquias Locais, aprovado pela [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro.
 
 ###### Artigo 2.º — Âmbito e Objeto
 
-O presente Regulamento estabelece as regras de atribuição, participação e funcionamento da [nome] do Município de Faro.
+O presente Regulamento estabelece as regras de atribuição, participação e funcionamento da Horta Comunitária do Município de Faro.
 
 ###### Artigo 3.º — Definições
 
-No âmbito do Regulamento da [nome] do Município de Faro, entende-se por:
+No âmbito do Regulamento da Horta Comunitária do Município de Faro, entende-se por:
 
 a) Agregado Familiar - Conjunto de pessoas que vivem em economia comum e que tenham entre si os seguintes laços:
 
@@ -156,9 +154,9 @@ iv) Adotados restritamente e os menores confiados administrativamente ou judicia
 
 b) Economia Comum - Situação de pessoas que vivam em comunhão de mesa e habitação há pelo menos dois anos e tenham estabelecido uma vivência em comum de entreajuda ou partilha de recursos.
 
-c) Equipa Gestora da [nome] - Conjunto de indivíduos designados pela Câmara Municipal de Faro e pela Direção Regional de Agricultura e Pescas do Algarve para a gestão da [nome] nas várias áreas de intervenção.
+c) Equipa Gestora da Horta Comunitária - Conjunto de indivíduos designados pela Câmara Municipal de Faro e pela Direção Regional de Agricultura e Pescas do Algarve para a gestão da Horta Comunitária nas várias áreas de intervenção.
 
-d) Estrutura de uso comum - Estrutura onde os utilizadores poderão colocar os equipamentos utilizados no cultivo dos talhões da [nome].
+d) Estrutura de uso comum - Estrutura onde os utilizadores poderão colocar os equipamentos utilizados no cultivo dos talhões da Horta Comunitária.
 
 e) Horta - Espaço composto por talhões destinados à prática agrícola de acordo com os princípios da agricultura biológica equipados com pontos de rega, zonas de compostagem e casa abrigo para arrumação dos utensílios agrícolas, cuja utilização será disponibilizada nos termos do presente Regulamento.
 
@@ -174,7 +172,7 @@ j) Utilizador - Pessoa a quem é atribuído gratuitamente um talhão, segundo cr
 
 ###### Artigo 4.º — Objetivos
 
-A [nome] do Município de Faro tem por objetivos:
+A Horta Comunitária do Município de Faro tem por objetivos:
 
 a) Reforçar o apoio às famílias do Município;
 
@@ -194,13 +192,13 @@ h) Fomentar o consumo e a produção local de forma sustentável, atendendo aos 
 
 ###### Artigo 5.º — Localização
 
-1 - A [nome] localiza-se na União de Freguesias de Faro (Sé e São Pedro), no sítio do Patacão, no Concelho de Faro, num terreno de propriedade da Direção Regional de Agricultura e Pescas do Algarve, ocupando uma parcela de 2.500 m2.
+1 - A Horta Comunitária de Faro localiza-se na União de Freguesias de Faro (Sé e São Pedro), no sítio do Patacão, no Concelho de Faro, num terreno de propriedade da Direção Regional de Agricultura e Pescas do Algarve, ocupando uma parcela de 2.500 m2.
 
-2 - A localização da [nome] poderá, a todo o momento, e mediante comunicação prévia do Município, ser alterada para local a indicar.
+2 - A localização da Horta Comunitária de Faro poderá, a todo o momento, e mediante comunicação prévia do Município, ser alterada para local a indicar.
 
 ###### Artigo 6.º — Organização do espaço
 
-1 - A [nome] está dotada de várias zonas, devidamente identificadas, com destaque para:
+1 - A Horta Comunitária de Faro está dotada de várias zonas, devidamente identificadas, com destaque para:
 
 a) Terreno da Horta, dividido em 26 talhões, com área adequada para pequenas culturas (entre 50 e 60m2 cada);
 
@@ -222,19 +220,19 @@ b) 75 % destinados aos munícipes residentes e recenseados no concelho de Faro h
 
 ###### Artigo 7.º — Gestão
 
-1 - A gestão da [nome] está a cargo de uma Equipa Gestora da [nome] constituída por:
+1 - A gestão da Horta Comunitária de Faro está a cargo de uma Equipa Gestora da Horta Comunitária constituída por:
 
 a) Um representante do Departamento de Desenvolvimento Social e Educação - Divisão de Desenvolvimento Social e Políticas Participativas;
 
 b) Um representante do Departamento de Infraestruturas e Urbanismo.
 
-2 - À Equipa Gestora da [nome] cabe assegurar:
+2 - À Equipa Gestora da Horta Comunitária cabe assegurar:
 
 a) Através do representante da Divisão de Desenvolvimento Social e Políticas Participativas, a gestão das candidaturas, a atribuição dos talhões e renovações, elaboração e assinatura do acordo com os utilizadores;
 
 b) Efetuar a gestão do espaço, promovendo pelo menos uma visita semestral ao mesmo.
 
-3 - A Equipa Gestora da [nome] deve reunir sempre que tal se justifique, para assegurar o bom funcionamento da [nome].
+3 - A Equipa Gestora da Horta Comunitária deve reunir sempre que tal se justifique, para assegurar o bom funcionamento da Horta Comunitária.
 
 ### CAPÍTULO II — Divulgação do período de candidaturas e apresentação de candidaturas
 
@@ -248,9 +246,9 @@ O período de candidaturas para atribuição de talhões será divulgado atravé
 
 ###### Artigo 9.º — Candidaturas e condições de acesso
 
-1 - Podem candidatar-se a utilizadores da [nome] quaisquer munícipes residentes e recenseados no concelho de Faro há mais de três anos. Podem ainda candidatar-se Instituições de âmbito social, com sede social em Faro, ou que desenvolvam a sua atividade em prol dos munícipes do concelho.
+1 - Podem candidatar-se a utilizadores da Horta Comunitária de Faro quaisquer munícipes residentes e recenseados no concelho de Faro há mais de três anos. Podem ainda candidatar-se Instituições de âmbito social, com sede social em Faro, ou que desenvolvam a sua atividade em prol dos munícipes do concelho.
 
-2 - Os interessados em candidatar-se à [nome] devem preencher a ficha de candidatura para agregados familiares, ou ficha de candidatura para instituições, conforme o caso, a disponibilizar na página oficial da Câmara Municipal de Faro.
+2 - Os interessados em candidatar-se à Horta Comunitária devem preencher a ficha de candidatura para agregados familiares, ou ficha de candidatura para instituições, conforme o caso, a disponibilizar na página oficial da Câmara Municipal de Faro.
 
 3 - As fichas de candidatura deverão ser apresentadas no Balcão Único, na Loja do Cidadão, sito no Largo Dr. Francisco Sá Carneiro, 8000-151 Faro; no Departamento de Desenvolvimento Social da Câmara Municipal de Faro, sito na Praça José Afonso, n.º 1, r/c, 8000-173 Faro, ou enviadas para o email: dis@cm-faro.pt.
 
@@ -344,7 +342,7 @@ N = total dos elementos do agregado familiar
 
 2 - Em caso de desistência do talhão cultivado, o desistente será substituído pelo candidato ordenado imediatamente a seguir na lista de ordenação final, caso a desistência ocorra no período em que a listagem se encontre em vigor;
 
-3 - As desistências serão publicitadas no painel informativo junto da [nome];
+3 - As desistências serão publicitadas no painel informativo junto da Horta Comunitária;
 
 4 - Em caso de desistência sem comunicação à equipa gestora, o utilizador perde o direito ao talhão, não se podendo voltar a candidatura por um período de 24 meses, e sendo o mesmo atribuído de acordo com o disposto no artigo 12.º
 
@@ -368,7 +366,7 @@ N = total dos elementos do agregado familiar
 
 ###### Artigo 17.º — Rescisão do Acordo de Utilização
 
-1 - Em caso de se verificar o incumprimento de qualquer norma prevista no presente regulamento, a Equipa Gestora da [nome] notificará o utilizador, dando-lhe um prazo de dez dias úteis, a contar da receção da notificação, para retificar a situação;
+1 - Em caso de se verificar o incumprimento de qualquer norma prevista no presente regulamento, a Equipa Gestora da Horta Comunitária notificará o utilizador, dando-lhe um prazo de dez dias úteis, a contar da receção da notificação, para retificar a situação;
 
 2 - Constituí fundamento da rescisão do Acordo de Utilização do talhão, por parte do Município, sem direito à atribuição de qualquer indemnização, a não regularização pelo utilizador das situações de incumprimentos de que o mesmo venha a ser notificado;
 
@@ -378,7 +376,7 @@ N = total dos elementos do agregado familiar
 
 5 - O abandono do talhão atribuído, pelo utilizador, sem aviso prévio, constituí fundamento para rescisão do acordo de utilização, por parte do Município;
 
-6 - O utilizador poderá, a todo o tempo, rescindir o acordo de utilização mediante informação escrita dirigida à Equipa Gestora da [nome], com antecedência de 30 (trinta) dias de calendário.
+6 - O utilizador poderá, a todo o tempo, rescindir o acordo de utilização mediante informação escrita dirigida à Equipa Gestora da Horta Comunitária, com antecedência de 30 (trinta) dias de calendário.
 
 7 - Nos casos previstos nos números anteriores, a disponibilidade do talhão reverte novamente para o Município de Faro, não podendo o seu uso ser cedido pelo utilizador a terceiros.
 
@@ -386,7 +384,7 @@ N = total dos elementos do agregado familiar
 
 9 - Em caso de rescisão do acordo de utilização, por parte do Município, o utilizador fica impedido de voltar a candidatar-se à atribuição de novos talhões, nos termos do presente regulamento, por um período de 24 meses.
 
-### CAPÍTULO III — Utilização dos talhões da [nome]
+### CAPÍTULO III — Utilização dos talhões da Horta Comunitária
 
 ###### Artigo 18.º — Regras de Utilização
 
@@ -406,7 +404,7 @@ e) Não são admitidas alterações às características básicas das infraestru
 
 f) Não são permitidos atos contrários à ordem pública e ao interesse dos utilizadores em geral, incluindo a invasão dos talhões de terceiros, salvo se devida e comprovadamente autorizados ou em casos de força maior;
 
-g) Não é permitida a circulação de qualquer veículo motorizado, sem autorização da Equipa Gestora da [nome];
+g) Não é permitida a circulação de qualquer veículo motorizado, sem autorização da Equipa Gestora da Horta Comunitária;
 
 h) Não é permitida a venda ou exposição de quaisquer produtos no local da Horta;
 
@@ -418,7 +416,7 @@ k) Não é permitido o recurso a terceiros para o cultivo da parcela, com exceç
 
 l) Não é permitido o uso ou maneio de qualquer tipo de produtos fitofarmacêuticos em desrespeito do princípio da proteção integrada, devendo utilizar-se produtos homologados, nas épocas adequadas, para uma maior eficácia;
 
-m) Não é permitido a introdução ou acondicionamento, no interior da [nome] de quaisquer bens, objetos e materiais que não sejam associados à produção agrícola;
+m) Não é permitido a introdução ou acondicionamento, no interior da Horta Comunitária de quaisquer bens, objetos e materiais que não sejam associados à produção agrícola;
 
 n) Não é permitida a colocação de portões e correntes nos caminhos de acesso entre talhões.
 
@@ -426,7 +424,7 @@ n) Não é permitida a colocação de portões e correntes nos caminhos de acess
 
 ###### Artigo 19.º — Acesso
 
-1 - O acesso à [nome] será feito da seguinte forma:
+1 - O acesso à Horta Comunitária será feito da seguinte forma:
 
 a) Nos dias úteis, a entrada e saída será efetuada pelo portão principal da Direção Regional de Agricultura e Pescas do Algarve;
 
@@ -472,9 +470,9 @@ h) Limitar o acesso à horta, aos familiares do seu agregado familiar;
 
 i) Divulgar e disseminar as práticas da compostagem caseira, agricultura biológica e de consumo sustentável;
 
-j) Não facultar a chave do portão de acesso à horta Comunitária a terceiros e, aquando do términus da utilização do talhão atribuído, entregar a chave à Equipa Gestora da [nome];
+j) Não facultar a chave do portão de acesso à horta Comunitária a terceiros e, aquando do términus da utilização do talhão atribuído, entregar a chave à Equipa Gestora da Horta Comunitária;
 
-k) Informar a Equipa Gestora da [nome] de qualquer situação que possa comprometer o normal funcionamento da Horta;
+k) Informar a Equipa Gestora da Horta Comunitária de qualquer situação que possa comprometer o normal funcionamento da Horta;
 
 l) Garantir a limpeza e manutenção dos talhões atribuídos, incluindo os compostores, o material de rega, as áreas de grupo e de passagem;
 
@@ -492,41 +490,41 @@ q) Assumir a total responsabilidade sobre acidentes pessoais ou provocados a ter
 
 ###### Artigo 22.º — Fiscalização e Penalidades
 
-1 - A fiscalização do disposto no presente Regulamento compete à Equipa Gestora da [nome].
+1 - A fiscalização do disposto no presente Regulamento compete à Equipa Gestora da Horta Comunitária.
 
 2 - O incumprimento pelo Utilizador do disposto no presente Regulamento, pode levar à rescisão unilateral do Acordo de Utilização, por parte da Câmara Municipal de Faro, sem que o incumpridor tenha direito a qualquer indemnização.
 
 ###### Artigo 23.º — Dúvidas e omissões
 
-A decisão de casos omissos e dúvidas suscitadas na interpretação e aplicação do presente Regulamento pertence à Equipa Gestora da [nome].
+A decisão de casos omissos e dúvidas suscitadas na interpretação e aplicação do presente Regulamento pertence à Equipa Gestora da Horta Comunitária.
 
 ###### Artigo 24.º — Anexos
 
-O Acordo de Utilização do Talhão e a Planta da [nome] constam dos anexos I e II respetivamente, ao presente Regulamento, e dele fazem parte integrante.
+O Acordo de Utilização do Talhão e a Planta da Horta Comunitária constam dos anexos I e II respetivamente, ao presente Regulamento, e dele fazem parte integrante.
 
 ###### Artigo 25.º — Entrada em vigor
 
 O presente Regulamento entra em vigor 15 dias após a sua publicação.
 
-## ANEXO I — [nome]
+## ANEXO I — Horta Comunitária de Faro
 
 Acordo de Utilização do talhão n.º ___ [...]
 
-Entre a Câmara Municipal de Faro, representada por ___ e o utilizador: ___, contribuinte fiscal n.º ___, residente em ___, 8000-000 Faro, é estabelecido o presente acordo de utilização, nos termos do Regulamento da [nome].
+Entre a Câmara Municipal de Faro, representada por ___ e o utilizador: ___, contribuinte fiscal n.º ___, residente em ___, 8000-000 Faro, é estabelecido o presente acordo de utilização, nos termos do Regulamento da Horta Comunitária de Faro.
 
 Cláusula Primeira
 
-Através do presente acordo, a Câmara Municipal de Faro disponibiliza nesta data ao utilizador acima identificado, um talhão de terreno preparado para o cultivo em modo biológico/tradicional, na [nome].
+Através do presente acordo, a Câmara Municipal de Faro disponibiliza nesta data ao utilizador acima identificado, um talhão de terreno preparado para o cultivo em modo biológico/tradicional, na Horta Comunitária de Faro.
 
 Cláusula Segunda
 
-O utilizador aceita a atribuição efetuada e assume a partir desta data a responsabilidade pela correta utilização do talhão, bem como das chaves do portão de acesso à [nome] e da casa abrigo, que recebe no ato de assinatura do presente acordo.
+O utilizador aceita a atribuição efetuada e assume a partir desta data a responsabilidade pela correta utilização do talhão, bem como das chaves do portão de acesso à Horta Comunitária de Faro e da casa abrigo, que recebe no ato de assinatura do presente acordo.
 
 Cláusula Terceira
 
 Este acordo de utilização é válido pelo prazo de um ano a contar desta data e renova-se automaticamente por igual período, podendo cessar nos termos do Regulamento.
 
-O utilizador declara ter perfeito conhecimento do Regulamento da [nome] e declara aceitar as condições expressas no mesmo.
+O utilizador declara ter perfeito conhecimento do Regulamento da Horta Comunitária de Faro e declara aceitar as condições expressas no mesmo.
 
 Faro, ___ (data)
 
@@ -538,9 +536,9 @@ O Utilizador
 
 ___
 
-Anexo: Cópia do Regulamento da [nome]
+Anexo: Cópia do Regulamento da Horta Comunitária de Faro
 
-## ANEXO II — Planta da [nome]
+## ANEXO II — Planta da Horta Comunitária
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2021/03/058000000/0024600256.pdf)
 

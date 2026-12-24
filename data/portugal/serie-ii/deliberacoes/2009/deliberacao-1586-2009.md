@@ -124,7 +124,7 @@ Secretaria;
 
 2 Zonas de Parques de recreio;
 
-1 Campo de Jogos e 1 [nome].
+1 Campo de Jogos e 1 Horta Pedagógica.
 
 2.º Seja aprovado o Projecto de Execução, junto como Anexo I, Caderno de Encargos e Convite e demais peças integrantes do processo.
 
@@ -164,7 +164,7 @@ Secretaria;
 
 2 Zonas de Parques de recreio;
 
-1 Campo de Jogos e 1 [nome].
+1 Campo de Jogos e 1 Horta Pedagógica.
 
 O atrás exposto torna indispensável evitar qualquer atraso na execução da obra, sendo assim de considerá-la como eixo prioritário para a "Modernização do Parque Escolar", contemplado na alínea a) do artigo 1.º do Decreto-Lei 34/2009 de 6 de Fevereiro, classificação essa que permite a escolha do procedimento nos termos do n.º 5 da citada norma, que no caso se justifica ser o do Ajuste Directo, previsto no artigo 5.º do mesmo diploma.
 
@@ -220,7 +220,7 @@ Secretaria;
 
 2 Zonas de Parques de recreio;
 
-1 Campo de Jogos e 1 [nome].
+1 Campo de Jogos e 1 Horta Pedagógica.
 
 2.º Seja aprovado o Projecto de Execução, junto como Anexo I, Caderno de Encargos e Convite e demais peças integrantes do processo.
 

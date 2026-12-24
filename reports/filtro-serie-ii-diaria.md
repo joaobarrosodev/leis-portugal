@@ -99,3 +99,9 @@ Atos com algum corte, por tipo, com as regras finais:
 ## Ensaio com o DRE
 
 A 23/12, numa pasta à parte, com os números de 21 e 22 de dezembro de 2026: 12 atos listados, 12 gravados, 4 deles com cortes, 0 por publicar, 0 falhas, em 72 segundos. Li os 12 e não ficou nenhum dado de particulares. Um tinha um corte a mais («Sem IVA», no cabeçalho de uma tabela), já corrigido. Com o filtro anterior, 5 destes 12 ficavam de fora.
+
+## Primeira atualização diária e cortes a mais
+
+A 24/12/2026 a atualização diária gravou 39 atos da 2.ª Série, sem falhas nem atos retidos. Procurei neles nomes, números e moradas (por expressões, com um só leitor; os regulamentos não foram lidos por inteiro) e não encontrei nenhum dado de particulares. Em 6 dos 19 regulamentos havia cortes a mais: «Horta Comunitária», «Marina do Porto», terras em «Zona Industrial de …», uma freguesia, «residentes em» um concelho inteiro e o rótulo do Cartão de Cidadão num formulário.
+
+A regra passou a deixar estas expressões. Comparei as duas versões nos 2.831 atos já cortados que as podiam ter (texto anterior à limpeza): mudam 131, que recuperaram o texto. Li as palavras que voltaram e nenhuma é de um particular. Num outro ato (`edital-950-2024`) o texto atual não coincide com o esperado, e ficou como estava. Os históricos `.versoes.json` não foram revistos.

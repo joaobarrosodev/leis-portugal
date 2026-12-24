@@ -25,9 +25,7 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -456,7 +454,7 @@ A utilização de qualquer um destes espaços fica sujeita a autorização prév
 
 Nome completo: ___
 
-[nome], quando necessário: ___
+N.º de Cartão de Cidadão ou outro documento de identificação, quando necessário: ___
 
 NIF: ___
 

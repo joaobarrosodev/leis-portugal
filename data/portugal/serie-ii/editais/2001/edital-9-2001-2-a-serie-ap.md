@@ -802,7 +802,7 @@ Quarteira...Vilamoura - Avenida [morada]
 
 Quarteira...Vilamoura - Aldeia do Mar...4
 
-Quarteira...Vilamoura - [nome]...3
+Quarteira...Vilamoura - Marina de Vilamoura...3
 
 Quarteira...Duas Sentinelas - Aqua Show...4
 

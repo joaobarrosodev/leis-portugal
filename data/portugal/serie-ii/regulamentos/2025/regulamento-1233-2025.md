@@ -4490,7 +4490,7 @@ Artigo D-8/10.º
 
 4 - [...]
 
-5 - Os residentes na [morada] onde exista estacionamento autorizado e devidamente sinalizado, estarão dispensados do pagamento da taxa de acesso desde que tenham os seus veículos devidamente estacionados nos locais identificados para esse efeito.
+5 - Os residentes na ZAAC onde exista estacionamento autorizado e devidamente sinalizado, estarão dispensados do pagamento da taxa de acesso desde que tenham os seus veículos devidamente estacionados nos locais identificados para esse efeito.
 
 Artigo D-8/11.º
 
@@ -14813,7 +14813,7 @@ b) Permissão de acesso, em simultâneo, de número de veículos coincidente com
 
 c) Possibilidade de registo de um número de veículos coincidente com o número de lugares de estacionamento que comprovadamente detenha na sua propriedade ou em propriedade arrendada.
 
-5 - Os residentes na [morada] onde exista estacionamento autorizado e devidamente sinalizado, estarão dispensados do pagamento da taxa de acesso desde que tenham os seus veículos devidamente estacionados nos locais identificados para esse efeito.
+5 - Os residentes na ZAAC onde exista estacionamento autorizado e devidamente sinalizado, estarão dispensados do pagamento da taxa de acesso desde que tenham os seus veículos devidamente estacionados nos locais identificados para esse efeito.
 
 ###### Artigo D-8/11.º — Acesso por veículo de outras pessoas
 

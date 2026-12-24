@@ -81,8 +81,8 @@ relationships:
   date: '2009-04-15'
 - type: amended_by
   target: pt:dre:114944581:por
-  label: Tornada pública a alteração e republicação do Plano de Pormenor da Zona Industrial de [nome], Município de Mira pelo(a)
-    Aviso n.º 4311/2018 - Diário da República n.º 64/2018, Série II de 2018-04-02
+  label: Tornada pública a alteração e republicação do Plano de Pormenor da Zona Industrial de Mira Polo II, Município de
+    Mira pelo(a) Aviso n.º 4311/2018 - Diário da República n.º 64/2018, Série II de 2018-04-02
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/aviso/4311-2018-114944581
   date: '2018-04-02'
 - type: cites

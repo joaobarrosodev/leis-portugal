@@ -295,3 +295,29 @@ def test_o_curriculo_pedido_numa_lista_de_documentos_nao_corta_o_resto_do_ato() 
 def test_o_percurso_sai_ate_ao_anexo_seguinte() -> None:
     text = "## ANEXO I — Nota curricular\n\nLicenciatura em Direito.\n\n## ANEXO II — Quadro\n\nValor da taxa."
     assert atos_com_pessoas.clean(text)[0] == text.replace("Licenciatura em Direito.", "[…]")
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Aprova o Regulamento da Horta Comunitária do Município de Santarém.",
+        "Aprova o Regulamento de Tarifas da Marina do Porto da Figueira da Foz.",
+        "As zonas industriais da Pereira e de Vale Marelo têm lotes para venda.",
+        "a) Zona Nascente: Lomba de S. Pedro, Fenais da Ajuda e Maia;",
+        "Nome completo: ___\nN.º de Cartão de Cidadão ou outro documento de identificação: ___",
+        "2 - A habitação permanente dos residentes em Esposende tem isenção.",
+    ],
+)
+def test_nomes_de_coisas_e_de_terras_que_parecem_de_pessoas_ficam(text: str) -> None:
+    assert atos_com_pessoas.clean(text)[0] == text
+
+
+@pytest.mark.parametrize(
+    ("text", "expected"),
+    [
+        ("Autoriza a licença de Marina do Carmo Quintela.", "Autoriza a licença de [nome]."),
+        ("Zulmira Xarepe e Belmiro Quintela, residentes em Esposende.", "[nome], residentes em [morada]."),
+    ],
+)
+def test_as_pessoas_com_palavras_iguais_continuam_a_sair(text: str, expected: str) -> None:
+    assert atos_com_pessoas.clean(text)[0] == expected

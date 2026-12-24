@@ -88,7 +88,7 @@ validation:
 
 # Edital n.º 399/2006 - AP
 
-José Santos Marques, presidente da Câmara Municipal de Oleiros, faz saber que em 28 de Julho a Câmara Municipal de Oleiros deliberou elaborar a alteração do Plano de Pormenor da Zona Industrial do [nome], em Oleiros, fixando o prazo de execução em 90 dias. A área de intervenção deste Plano encontra-se delimitada na seguinte planta:
+José Santos Marques, presidente da Câmara Municipal de Oleiros, faz saber que em 28 de Julho a Câmara Municipal de Oleiros deliberou elaborar a alteração do Plano de Pormenor da Zona Industrial do Açude Pinto, em Oleiros, fixando o prazo de execução em 90 dias. A área de intervenção deste Plano encontra-se delimitada na seguinte planta:
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2006/09/184073000/0001900020.pdf)
 

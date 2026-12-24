@@ -35,9 +35,7 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -564,9 +562,9 @@ a) Cumprimentos das restantes condições estabelecidas no artigo 14.º do Regul
 
 b) O atraso no pagamento de qualquer das prestações, por mais de 30 dias, implicará o imediato vencimento de todas as prestações vincendas e a instrução do competente processo de execução fiscal administrativo, para cobrança do montante em dívida, juros moratórios e custas fiscais.
 
-###### Artigo 28.º — Pagamento em prestações das taxas de ocupação dos lotes do parque empresarial da [nome]
+###### Artigo 28.º — Pagamento em prestações das taxas de ocupação dos lotes do parque empresarial da Praia Norte
 
-1 - As taxas de ocupação dos lotes do parque empresarial da [nome] poderão ser liquidadas, em prestações mensais, até um máximo de 12 (doze), sucessivas e de igual montante.
+1 - As taxas de ocupação dos lotes do parque empresarial da Praia Norte poderão ser liquidadas, em prestações mensais, até um máximo de 12 (doze), sucessivas e de igual montante.
 
 2 - O montante das 11 prestações deferidas não sofrerá qualquer agravamento.
 
