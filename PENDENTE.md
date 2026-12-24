@@ -38,6 +38,11 @@ São os diplomas em vigor de 1910 a 1959 que o DRE só tinha em PDF digitalizado
     - **6 cartas orgânicas de 1917 voltaram a estar em vigor** (o Decreto n.º 5779, de 1919, declara-as em vigor e revoga o 4627): ficam;
     - **2 erros de relação no DRE** (o 3261 está no lugar do 3621, o 3473 no lugar do 3382): ficam;
     - **7 ficam como o DRE os dá, com o motivo no relatório:** 2 parciais (9306, 21702), 1 duvidoso (15798, art. 7.º tratado como vigente até 1996), 2 com a ressalva do art. 6.º do DL 347/81 (19281, 20944) e 2 cuja condição o acervo não confirma (Portaria 10134, Decreto 3026).
+- **Todos os que faltavam lidos a 23/12 por OCR automático, sem correção** (João, 23/12): os 67.800 nacionais só com PDF, incluindo os 3.439 que o filtro saltou. O relatório é `reports/ocr-dre-1910-1959.md`. **Não se volta a fazer.** Em aberto:
+  - os 49.219 prontos estão no `data/` desde 23/12, com os dados de particulares cortados. Tinham escapado nomes em 34 diplomas: corrigidos no mesmo dia, mas ficam no histórico do git. O João decidiu deixá-los públicos e corrigir cada nome que se encontre;
+  - **os 13.164 retidos por nomes:** levaram um segundo corte, que tira tudo o que tem forma de nome e não se prova público, e leram-se os nomes que sobraram. Em amostras novas: 0 com apelido em 900 de 1915 a 1959 (9.807 diplomas) e 2 em 300 de 1910 a 1914 (3.357), já corrigidos. Cortaram-se ainda 438 localidades de residência. Publicados no `data/` a 23/12, com o sim do João. Pode ter escapado algum nome: corrige-se cada um que se encontre;
+  - **os 775 com OCR mau** e os 4.642 sem texto: ficam com a ligação ao PDF;
+  - **o índice não leva estes textos** sem uma medição.
 - **O Sonnet não compensa** (João, 1/12): gasta só menos 15 % de tokens e acrescenta texto que não está no diploma.
 
 ## Índice reconstruído a 1/12: local, não publicado
@@ -85,7 +90,7 @@ Está tudo em [`reports/acores-texto.md`](reports/acores-texto.md). O catálogo 
 - **Aplicados (23/12):** 12.045 textos dos números completos (`collect joacores --aplicar FICHEIRO`; a lista está fora do git), 7.682 de OCR e 4.363 do próprio PDF. Saíram mais três depois de aplicados, por terem a morada de uma casa ligada a uma pessoa: voltaram a ter só os metadados. O acervo passou na validação sem erros.
 - **Limpos (23/12):** 2.329 dos 5.013 por rever, com os nomes, números e moradas de particulares cortados. **Decidido (João, 23/12):** publicar só os 583 que não falam de particulares. Leram-se por inteiro (Claude, uma só leitura): entraram 575 (commit d7a5983020b), 3 já tinham o texto do DRE e 5 ficaram de lado na dúvida. Os outros 1.746 ficam guardados, fora do git, e só saem com novo sim. A limpeza também corta lugares e escolas com nome de pessoa.
 - **Continuam retidos:** 2.451 com o OCR ilegível e 233 com currículos, mapas de proprietários, moradas de emigrantes ou nomes que a regra não consegue tirar.
-- **Sumários com particulares (23/12):** o DRE publica sumários que dizem a quem foi dada uma casa, um empréstimo ou uma licença. São 289 nos Açores. A correção (`reports/sumarios-sem-particulares.jsonl`) está aplicada no `data/` desde 23/12, com `scripts/aplicar_sumarios_limpos.py`. **Por decidir (João):** o histórico do git, a exportação de 27/11 (tem os 289) e o Hugging Face (tem 84). O resto do acervo, sobretudo a 2.ª Série nacional, não foi visto.
+- **Sumários com particulares (23/12):** o DRE publica sumários que dizem a quem foi dada uma casa, um empréstimo ou uma licença. São 289 nos Açores. A correção (`reports/sumarios-sem-particulares.jsonl`) está aplicada no `data/` desde 23/12, com `scripts/aplicar_sumarios_limpos.py`. **Por decidir (João):** o histórico do git, a exportação de 27/11 (tem os 289) e o Hugging Face (tem 84). Mais 765 da 1.ª Série de 1910 a 1959 foram corrigidos a 23/12 (`reports/ocr-dre-1910-1959.md`). O resto do acervo nacional, sobretudo a 2.ª Série, não foi visto.
 - **Falta:** medir e só então mexer no índice e publicar no Hugging Face.
 
 ## Texto em vigor contra o DRE: o que ficou por resolver (1/12)

@@ -6,6 +6,14 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 
 ## 2026-12-23
 
+### Diário da República de 1910 a 1959: texto por OCR automático
+- `scripts/ocr/aplicar_lidos.py` (novo) põe texto de OCR **sem correção** nos registos que só tinham o PDF. O corpo começa por «Texto obtido por OCR automático do PDF oficial, sem revisão»; nos que tinham nomes, moradas ou números de particulares, o aviso e a nota dizem que foram cortados (nomes em iniciais), e `article_structure.extraction_method` é «OCR automático do PDF oficial, sem revisão»: quem quiser só textos revistos filtra por aqui.
+- `source.content_url` e `integrity.source_sha256` passam a ser os do PDF.
+- `scripts/ocr/cortar_nomes.py` (novo) corta só o que é de particulares e deixa o resto do diploma. O `aplicar_lidos.py` recusa uma lista que não tenha passado por ele.
+- `scripts/ocr/corte_duro.py` (novo) dá um segundo corte aos retidos: tudo o que tem forma de nome e não se prova público passa a iniciais.
+- `cortar_partes.py`: a assinatura deixa de incluir o texto que o OCR lhe colou, onde podia haver nomes.
+- Entraram no `data/` a 23/12 os textos de 62.383 dos 67.800 diplomas (92 %): 49.219 primeiro e os 13.164 que tinham nomes depois de um segundo corte (`reports/ocr-dre-1910-1959.md`). Os outros 5.417 continuam só com o sumário e a ligação ao PDF.
+
 ### Todos os atos da 2.ª Série recolhidos do DRE saem sem dados de particulares
 - A limpeza que só servia as portarias, resoluções, despachos normativos e retificações aplica-se agora a qualquer ato da 2.ª Série gravado por `collect dre` (também com `--ref`), pela atualização diária e pela recolha semanal dos consolidados, incluindo os ficheiros `.versoes.json`.
 - No lugar do que se corta ficam `[nome]`, `[número]`, `[morada]` ou `[data]`, em vez de iniciais e «...». `notes` diz que houve cortes.
