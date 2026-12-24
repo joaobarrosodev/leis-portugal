@@ -31,10 +31,12 @@ _COUNTRY_MARK = "\ue000"
 
 _UP = "A-ZÀ-ÖØ-Ý"
 _LOW = "a-zà-öø-ÿ"
-_WORD = rf"(?:[{_UP}][{_LOW}]+(?:-[{_UP}][{_LOW}]+)?|[{_UP}]{{2,}}|[{_UP}]\.)"
+# Uma letra que a fonte estragou no meio da palavra («Jos\ufffd», «AntÛnio») não pode esconder o nome.
+_BAD = rf"[{_UP}\ufffd?¿¡´`¨~^§£¢¤](?=[{_LOW}])|[\ufffdÈÉÛÙÌ]"
+_WORD = rf"(?:[{_UP}](?:[{_LOW}]|{_BAD})*[{_LOW}](?:{_BAD})?(?:-[{_UP}][{_LOW}]+)?|[{_UP}]{{2,}}|[{_UP}]\.)"
 _LINK = r"(?:d[aeo]s?|D[AEO]S?|e|E|del|von|van|di|y)"
 # Duas ou mais palavras de nome, com o espaço ou a mudança de linha entre elas («J. J. Gomes Canotilho», «PIRES DE LIMA»).
-_SEQUENCE = re.compile(rf"(?<![\w.]){_WORD}(?:\s*(?<=[.\s])(?:{_LINK}\s+)?{_WORD})+(?!\w)")
+_SEQUENCE = re.compile(rf"(?<![\w.]){_WORD}(?:\s*(?<=[.\s])(?:{_LINK}\s+)?{_WORD})+(?=\d{{0,3}}(?!\w))")
 
 _RANK = (
     r"soldados?|(?:1\.?[ºo]|2\.?[ºo]|primeiro|segundo|ex-1\.?[ºo])?\s*(?:cabo|sarg(?:ento|\.)?|furriel)|furriel|alferes|tenente(?:-coronel)?|"
@@ -61,8 +63,10 @@ _WORK_AFTER = re.compile(
     re.I,
 )
 _CITED_BEFORE = re.compile(
-    r"(?:\b(?:cfr|cf|vide|v|apud|in|por\s+todos|veja-se|vejam-se|ver|também|ainda|nomeadamente|designadamente|outros|segundo|conforme|"
-    r"ensina\w*|escrev\w+|refer\w+|afirm\w+|sustent\w+|defend\w+|entend\w+|salient\w+|sublinh\w+|observ\w+|not[ao]\w*|acentua\w*|consider\w+|"
+    r"(?:\b(?:cfr|cf|vide|v|apud|por\s+todos|veja-se|vejam-se|"
+    # «o referido Fulano» não é uma citação: só contam os verbos no presente e no pretérito.
+    r"ensinam?|ensinou|escrevem?|escreveu|referem?|referiu|afirmam?|afirmou|sustentam?|sustentou|defendem?|defendeu|entendem?|"
+    r"salientam?|sublinham?|observam?|acentuam?|"
     r"(?:li[çc][ãa]o|opini[ãa]o|ensinamento|palavras|express[ãa]o|dizer|tese|posi[çc][ãa]o|autoria|tradu[çc][ãa]o|anota[çc][ãa]o|pensamento|"
     r"f[óo]rmula|constru[çc][ãa]o|doutrina|obra|homenagem\s+a[o]?)(?:\s+d[eoa])?)\b\.?|\bcfr\.?,?|\[\d+\]\)?|\(\d+\)|\bProf(?:essor)?(?:a|es)?\.?(?:\s+Doutor[a]?)?)\s*[:,;]?\s*$",
     re.I,
@@ -81,12 +85,24 @@ _THING_BEFORE = re.compile(
     r"Vila|Quinta|Porto|Ponte|Palácio|Casa|Sociedade|Empresa|Companhia|Banco|Estádio|Teatro|Concelho|Freguesia|Lei|Código)\s+(?:d[aeo]s?\s+)?$"
 )
 _THING = re.compile(r"(?:V\.\s*Ex|S\.\s+[A-Z]|Santa\s|Santo\s|São\s|Quinta\s|Igreja\s|Os\s|As\s|Ao\s)")
+_OFFICE_AFTER = re.compile(
+    r"^\s*[,(–-]\s*(?:(?:então|à\s+data|actual|atual|antigo|ex-?)\s+)?(?:Ministr[oa]|Secret[áa]ri[oa]\s+de\s+Estado|Procurador(?:a)?(?:-|\s)Geral|"
+    r"(?:Juiz(?:a)?\s+)?Conselheir[oa]|(?:Juiz(?:a)?\s+)?Desembargador(?:a)?|Presidente\s+d[ao]\s+(?:Rep[úu]blica|Assembleia\s+da|Governo|Supremo|Tribunal)|"
+    r"Provedor(?:a)?\s+de\s+Justi[çc]a|Deputad[oa])"
+)
 _COMPANY_AFTER = re.compile(r"^\s*(?:,?\s*(?:&|S\.?\s?A\b|S\.?A\.?R\.?L|L\.?da|Limitada|Unipessoal|Filhos|Irm[ãa]os|E\.?\s?P\.?))")
 _RANK_SURNAME = re.compile(
     rf"\b(?P<rank>(?i:{_RANK}))\s+(?:(?:de|do)\s+[{_UP}][{_LOW}]{{2,}}[.ªº]*\s+)?(?P<name>[{_UP}](?:[{_LOW}]{{2,}}|[{_UP}]{{3,}}))(?!\w)"
 )
 _RANK_INITIALS = re.compile(rf"\b(?i:{_RANK})\s+(?P<name>[A-Z]{{2,4}}|(?:[A-Z]\.\s?){{2,4}})(?=\s*[,;)]|\s+\(\.\.\.\))")
 _MILITARY_ACRONYMS = {"NM", "NIM", "SAR", "SAS", "INF", "ART", "CAV", "ENG", "PSP", "GNR", "QP", "QC", "PQ", "PILAV", "RD", "MMA", "OPC", "FZ", "FZE", "GF"}
+# O número de um guarda ou soldado identifica-o tanto como o nome.
+_RANK_NUMBER = re.compile(rf"\b(?i:guardas?|agentes?|{_RANK})(?:\s+(?i:principal|provis[óo]rio|\(\.\.\.\)))?,?\s+(?i:n\.?\s?[ºo°]\.?|NM|NIM|NIP)\s*(?P<name>\d[\d./-]*\d)")
+# O apelido que sobra ao lado de um corte da própria PGR: «(...) Mendonça», «Mendonça (...)».
+_BESIDE_CUT = re.compile(
+    rf"\(\.\.\.\)\s+(?:d[aeo]s?\s+|e\s+)?(?P<after>[{_UP}](?:[{_LOW}]{{2,}}|[{_UP}]{{3,}}))(?!\w)|(?<!\w)(?P<before>[{_UP}](?:[{_LOW}]{{2,}}|[{_UP}]{{3,}}))\s+(?:d[aeo]s?\s+)?\(\.\.\.\)"
+)
+_STREET = re.compile(rf"(?:^|\b(?:Rua|Avenida|Av\.|Travessa|Largo|Praceta|Beco|Bairro|Urbaniza[çc][ãa]o|Quinta|Lugar|S[íi]tio)\s+)(?:d[aeo]s?\s+)?(?P<name>[{_UP}][\w.]+(?:\s+(?:d[aeo]s?\s+|e\s+)?[{_UP}][\w.]+)*)")
 _RANK_WORD = re.compile(rf"(?:{_RANK}|p[áa]ra\w*|comando|inf\w*|art\w*|cav\w*|eng\w*|general|miliciano|graduado)$", re.I)
 _TREATMENT = r"(?:Sr\.?ª?|Dr\.?ª?|Dra\.?|Eng\.?[ºª]?|Senhora?|Lic\.?)\s+"
 _NEXT_WORD = re.compile(rf"\s+(?:d[aeo]s?\s+)?((?:[{_UP}][{_LOW}]+|[{_UP}]{{3,}}))(?!\w)")
@@ -142,6 +158,7 @@ def mentions(text: str, vocabulary: Vocabulary, entities: Iterable[tuple[int, in
     """As sequências com forma de nome de pessoa. Com `entities` (spaCy), também os nomes que não estão nas listas."""
     spans = [(start, end) for start, end, _ in entities]
     found = []
+    listed = -1  # onde acaba o último nome de uma lista de particulares («os guardas Fulano e Sicrano»)
     for match in _SEQUENCE.finditer(text):
         words = [(m.start() + match.start(), m.end() + match.start(), m.group(0)) for m in re.finditer(r"[^\s.]+\.?", match.group(0))]
         words = [item for item in words if item[2] != "."]
@@ -166,7 +183,14 @@ def mentions(text: str, vocabulary: Vocabulary, entities: Iterable[tuple[int, in
                 start, end = group[0][0], group[-1][1]
                 known = any(vocabulary.is_name(word) for word in content)
                 seen = any(s < end and e > start for s, e in spans)
-                if (known or seen) and not all(comum._PSEUDO.fullmatch(word) for _, _, word in group):
+                # «Adoeceu Joaquim Mendonça»: o verbo do início da frase não é do nome.
+                if size >= 3 and re.search(r"(?:^|[.!?:;»”\"\n])\s*$", text[max(0, start - 5) : start]):
+                    if not vocabulary.is_name(content[0]) and len(content) > 1 and content[1] in comum.FIRST_NAMES:
+                        start = group[1][0]
+                role = _PRIVATE_BEFORE.search(text[max(0, start - 60) : start])
+                role = role or (0 <= listed < start and re.fullmatch(r"\s*(?:[,;]|\be\b)\s*(?:\be\s+)?", text[listed:start]))
+                listed = end if role else listed
+                if (known or seen or role) and not all(comum._PSEUDO.fullmatch(word) for _, _, word in group):
                     found.append(Mention(start, end, text[start:end]))
             group = []
     return found
@@ -182,20 +206,19 @@ def _in_bibliography(text: str, mention: Mention) -> bool:
 
 def _context(text: str, mention: Mention) -> str:
     """«privado», «publico» ou «» (sem prova) para uma ocorrência."""
-    before, after = text[max(0, mention.start - 60) : mention.start], text[mention.end : mention.end + 320]
+    before, after = text[max(0, mention.start - 60) : mention.start], re.sub(r"^\d{1,3}(?=\W)", "", text[mention.end : mention.end + 320])
     if _THING.match(mention.name) or _THING_BEFORE.search(before) or _COMPANY_AFTER.search(after):
         return "coisa"
     if _PRIVATE_BEFORE.search(before):
         return "privado"
-    if _OFFICE_BEFORE.search(before) or _MP_AFTER.search(after) or _SIGNATURE_AFTER.search(after):
+    if _OFFICE_BEFORE.search(before) or _OFFICE_AFTER.match(after) or _MP_AFTER.search(after) or _SIGNATURE_AFTER.search(after):
         return "publico"
     if _CITED_AFTER.search(after) or _WORK_AFTER.search(after) or _CITED_BEFORE.search(before) or _in_bibliography(text, mention):
         return "publico"
     return ""
 
 
-def cited_names(text: str, found: list[Mention]) -> tuple[set[str], set[str]]:
-    """Os nomes com prova de serem públicos neste texto e os que aparecem com um papel de particular."""
+def _contexts(text: str, found: list[Mention]) -> list[str]:
     contexts = [_context(text, mention) for mention in found]
     # «FULANO e SICRANO, Direito…», «Fulano/Sicrano»: o coautor de um autor citado também é citado.
     for order in (range(len(found) - 1), range(len(found) - 2, -1, -1)):
@@ -204,9 +227,27 @@ def cited_names(text: str, found: list[Mention]) -> tuple[set[str], set[str]]:
             if joined and "publico" in (contexts[i], contexts[i + 1]):
                 for j in (i, i + 1):
                     contexts[j] = contexts[j] or "publico"
-    public = {key(m.name) for m, c in zip(found, contexts, strict=True) if c in ("publico", "coisa")}
+    # «os guardas Fulano e Sicrano», «requerentes: Fulano; Sicrano; ...»: o papel é de todos os da lista.
+    for i in range(len(found) - 1):
+        if contexts[i] == "privado" and not contexts[i + 1]:
+            if re.fullmatch(r"[\s\d,;.ºª)(–-]*(?:\be\b)?\s*", text[found[i].end : found[i + 1].start]):
+                contexts[i + 1] = "privado"
+    return contexts
+
+
+def cited_names(text: str, found: list[Mention]) -> tuple[set[str], set[str]]:
+    """Os nomes com prova de serem públicos neste texto e os que aparecem com um papel de particular."""
+    contexts = _contexts(text, found)
+    # O nome de uma rua ou de uma empresa («coisa») fica onde está, mas não prova que a pessoa seja pública.
+    public = {key(m.name) for m, c in zip(found, contexts, strict=True) if c == "publico"}
     private = {key(m.name) for m, c in zip(found, contexts, strict=True) if c == "privado"}
     return public, private
+
+
+def _is_surname_of(short: str, full: str) -> bool:
+    """O nome inteiro, ou só os apelidos do fim: «Gomes Canotilho», mas não «José Canotilho», que pode ser outra pessoa."""
+    a, b = short.split(), full.split()
+    return a == b or (len(a) >= 2 and b[-len(a) :] == a and a[0] not in comum.FIRST_NAMES)
 
 
 def officials_of(record: dict) -> set[str]:
@@ -231,6 +272,12 @@ def public_across(documents: Iterable[tuple[set[str], set[str]]], officials: set
     return names | officials
 
 
+def _whole_name(text: str, end: int) -> int:
+    while (more := _NEXT_WORD.match(text, end)) and _title(more.group(1)) not in comum._NOT_NAME:
+        end = more.end()
+    return end
+
+
 def clean(
     text: str | None,
     *,
@@ -238,37 +285,43 @@ def clean(
     public: set[str],
     officials: set[str],
     entities: Iterable[tuple[int, int, str]] = (),
+    signers: set[str] = frozenset(),
 ) -> tuple[str | None, list[tuple[str, str]]]:
-    """O texto sem os particulares e a lista (tipo, o que se tirou)."""
+    """O texto sem os particulares e a lista (tipo, o que se tirou). `signers` são os magistrados deste parecer."""
     if not text:
         return text, []
     found = mentions(text, vocabulary, entities)
+    contexts = _contexts(text, found)
     here, private = cited_names(text, found)
-    known = {name.split()[-1]: [] for name in here | public if name}
-    for name in here | public:
-        if name:
-            known[name.split()[-1]].append(name)
+    elsewhere: dict[str, list[str]] = {}
+    for name in public | officials:
+        elsewhere.setdefault(name.split()[-1], []).append(name)
 
     def is_public(name: str) -> bool:
-        same = known.get(name.split()[-1], []) if name else []
-        if any(_same_person(name, other) and other in officials for other in same):
+        if not name:
+            return False
+        if name in officials or any(_same_person(name, other) for other in signers):
             return True
         if any(_same_person(name, other) or _same_person(other, name) for other in private):
             return False
-        return any(_same_person(name, other) or (len(other.split()) >= 2 and _same_person(other, name)) for other in same)
+        # Neste texto basta parecer-se com um nome citado; de outros pareceres tem de ser o mesmo nome.
+        if any(_same_person(name, other) or (len(other.split()) >= 2 and _same_person(other, name)) for other in here):
+            return True
+        return any(_is_surname_of(name, other) for other in elsewhere.get(name.split()[-1], []))
 
     cuts: list[tuple[int, int, str]] = []
     people: list[tuple[list[str], bool]] = []  # o nome e se vinha com um papel de particular
     kept_words: set[str] = set()
-    for mention in found:
+    for mention, context in zip(found, contexts, strict=True):
         name = key(mention.name)
+        if context == "coisa":
+            continue
         if is_public(name):
             kept_words.update(name.split())
         else:
             # O que vem colado a seguir e tem maiúscula é ainda do nome («João António Temporão Pais»).
             end = mention.end
-            while (more := _NEXT_WORD.match(text, end)) and _title(more.group(1)) not in comum._NOT_NAME:
-                end = more.end()
+            end = _whole_name(text, end)
             cuts.append((mention.start, end, "nome"))
             people.append((key(text[mention.start : end]).split(), name in private))
     for match in _RANK_SURNAME.finditer(text):
@@ -276,11 +329,18 @@ def clean(
         if _RANK_WORD.match(word):
             continue
         if vocabulary.is_name(word) or (not vocabulary.is_plain(word) and word.lower() not in text):
-            cuts.append((*match.span("name"), "posto"))
-            people.append(([word], True))
+            end = _whole_name(text, match.end("name"))
+            cuts.append((match.start("name"), end, "posto"))
+            people.append((key(text[match.start("name") : end]).split(), True))
     for match in _RANK_INITIALS.finditer(text):
         if re.sub(r"\W", "", match.group("name")) not in _MILITARY_ACRONYMS:
             cuts.append((*match.span("name"), "iniciais"))
+    cuts.extend((*match.span("name"), "numero") for match in _RANK_NUMBER.finditer(text))
+    for match in _BESIDE_CUT.finditer(text):
+        group = "after" if match.group("after") else "before"
+        word = _title(match.group(group))
+        if vocabulary.is_name(word) and not vocabulary.is_plain(word) and word.lower() not in vocabulary.words | vocabulary.places and word not in kept_words:
+            cuts.append((*match.span(group), "resto"))
     # O apelido solto de quem se cortou («o Vitorino», «Nóbrega»), se não for também o de um autor citado no texto.
     # Sem um papel de particular, só a seguir a um tratamento: «Costa» também é a do Estoril.
     for surname in {person[-1] for person, _ in people if person} - kept_words:
@@ -299,4 +359,9 @@ def clean(
     text = "".join([*pieces, text[position:]])
     # «residente no País» é uma condição da lei, não uma morada.
     text, identifiers = comum.remove_identifiers(re.sub(r"\bPaís\b", _COUNTRY_MARK, text))
+    # Uma morada que se cortou não pode ficar escrita de outra forma mais à frente.
+    streets = {m.group("name") for kind, value in identifiers if kind in ("morada", "residencia") for m in [_STREET.search(value)] if m}
+    for street in streets:
+        text, count = re.subn(rf"\b{re.escape(street)}(?!\w)(?:,?\s*(?:n\.?\s?[ºo°]\.?\s*)?\d+[\w.ºª-]*)?", CUT, text)
+        identifiers += [("morada", street)] * count
     return text.replace(_COUNTRY_MARK, "País"), removed + [(kind, value.replace(_COUNTRY_MARK, "País")) for kind, value in identifiers]

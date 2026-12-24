@@ -31,6 +31,13 @@ def limpa(vocabulary):
         ("Foi ouvido o 2.º Sarg. Mendonça, em serviço.", ["Mendonça"]),
         ("O soldado RT, com o diagnóstico de surdez.", ["RT"]),
         ("Veio pedir a reforma Joaquim Tavares Mendonça, em 1990.", ["Joaquim", "Tavares", "Mendonça"]),
+        ("Ficaram feridos os guardas Joaquim Mendonça e Zulmar Xiquelim.", ["Mendonça", "Zulmar", "Xiquelim"]),
+        ("Agrediu o guarda n.º 1234/567 na esquadra.", ["1234"]),
+        ("São requerentes: Joaquim Mendonça; Rita Tavares; Ant\ufffdnio Lemos.", ["Mendonça", "Tavares", "Lemos"]),
+        ("Morreu a vítima (...) Mendonça no local.", ["Mendonça"]),
+        ("O referido Joaquim Mendonça foi punido.", ["Mendonça"]),
+        ("A Joaquim Mendonça, Lda. faliu. Pediu-o Joaquim Mendonça ontem.", ["Pediu-o Joaquim"]),
+        ("Mora na Rua das Camélias, n.º 12, Lisboa. A casa das Camélias, 12, foi penhorada.", ["Camélias, 12"]),
         ("A credora Maria Manuela Flores Ferreira reclamou.", ["Manuela", "Flores", "Ferreira"]),
     ],
 )
@@ -45,6 +52,8 @@ def test_corta_os_particulares(limpa, text, left):
     [
         "Como ensina JOAQUIM TAVARES MENDONÇA, Direito Administrativo, Almedina, 1999, pág. 30.",
         "Disse o Deputado Joaquim Mendonça (PS) no debate.",
+        "Neste sentido JOAQUIM TAVARES MENDONÇA12, Direito Administrativo, Almedina, 1999, pág. 30.",
+        "Falou Joaquim Mendonça, Ministro da Justiça, no debate.",
         "O Ministro Joaquim Mendonça homologou o parecer.",
         "A verba destina-se a estudantes residentes no País e na Região Autónoma.",
         "A Rua Joaquim Mendonça pertence ao domínio público.",
@@ -52,6 +61,12 @@ def test_corta_os_particulares(limpa, text, left):
 )
 def test_deixa_os_nomes_publicos(limpa, text):
     assert limpa(text) == text
+
+
+def test_nome_parecido_com_um_autor_de_outro_parecer_nao_fica(vocabulary):
+    public = {"Joaquim Tavares Mendonça"}
+    text = clean("Adoeceu Joaquim Mendonça. Leia-se Tavares Mendonça.", vocabulary=vocabulary, public=public, officials=set())[0]
+    assert text == "Adoeceu (...). Leia-se Tavares Mendonça."
 
 
 def test_magistrado_fica_e_o_particular_com_papel_perde_a_citacao(limpa, vocabulary):

@@ -67,6 +67,7 @@ def run(args) -> int:
         for record in _records(args.entrada):
             total += 1
             changes = []
+            signers = officials_of(record)
             for name in FIELDS:
                 record[name], cuts = clean(
                     record.get(name),
@@ -74,6 +75,7 @@ def run(args) -> int:
                     public=public,
                     officials=officials,
                     entities=cache.get(record["id"], {}).get(name, ()),
+                    signers=signers,
                 )
                 changes += [{"campo": name, "tipo": kind, "original": original} for kind, original in cuts]
             if changes:
