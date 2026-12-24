@@ -36,6 +36,18 @@ from dataclasses import dataclass, field
 
 # --- identificadores --------------------------------------------------------------------------
 
+_MONTHS = (
+    r"(?:janeiro|fevereiro|mar[çc]o|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro|"
+    r"jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)\.?"
+)
+# 12-03-1961, 12/03/61, 22-05- 1999, 1965.04.12, 3 de Maio de 2001, 3 Mar 85, .../.../1957
+_DATE = (
+    r"(?:\d{1,2}\s?[./-]\s?\d{1,2}\s?[./-]\s?\d{2,4}|\d{4}[./-]\d{1,2}[./-]\d{1,2}"
+    rf"|\d{{1,2}}(?:\.?º)?\s+(?:de\s+)?(?i:{_MONTHS})\s+(?:de\s+)?(?:\d{{4}}|\d{{2}}\b)"
+    r"|(?:\.{2,}|…)\s?/\s?(?:\.{2,}|…)\s?/\s?\d{4})"
+)
+_PLACE_WORD = r"(?:[A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-z]{0,2}\.|[A-ZÁÉÍÓÚÂÊÔÃÕÇ][\wÀ-ÿ'-]*)"  # «S.», «Dr.», «Av.» ou uma palavra
+
 _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
     ("email", re.compile(r"\b[\w.+-]+@[\w-]+(?:\.[\w-]+)+\b")),
     ("iban", re.compile(r"\b[A-Z]{2}\d{2}(?:\s?[\dA-Z]{4}){4,7}(?:\s?[\dA-Z]{1,3})?\b")),
@@ -61,23 +73,27 @@ _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
     ("carta_conducao", re.compile(r"(?i:\bcarta\s+de\s+condu[çc][ãa]o\b\D{0,25})([A-Z]{0,2}-?\d{5,9}(?:\s?\d)?)\b")),
     (
         "nascimento",
+        # «nasceu em 12-03-1961», «nasceram respectivamente em 1965.04.12 e 1968.09.30», «nascido a 3 Mar 85 em
+        # Vila Chã», «nasceu em .../.../1957»: saem a data (ou as datas) e a terra a seguir.
         re.compile(
-            r"(?i:\b(?:nascid[oa]s?\s+(?:a|em|no\s+dia|aos)\s+|data\s+de\s+nascimento\W{0,5}|n\.\s+(?=\d))(?:dia\s+)?)"
-            r"(\d{1,2}[./-]\d{1,2}[./-]\d{2,4}|\d{1,2}(?:\.?º)?\s+de\s+[A-Za-zçÇ]+\s+de\s+\d{4})"
+            r"(?i:\b(?:nasce(?:u|ram)|nascid[oa]s?|data\s+de\s+nascimento|n\.\s+(?=\d))"
+            r"(?:\s+(?:respe(?:c)?tivamente|no\s+dia|em|a|aos|no|dia|de))*\W{0,5}(?:dia\s+)?)"
+            rf"((?:\.{{3}}|…)?\s*(?:e\s+)?{_DATE}(?:\s*(?:,|e)\s*{_DATE})*"
+            rf"(?:,?[ \t]+em[ \t]+{_PLACE_WORD}(?:[ \t]+(?:d[aoe]s?[ \t]+)?{_PLACE_WORD}){{0,4}})?)"
         ),
     ),
     ("ip", re.compile(r"(?i:\b(?:endere[çc]o\s+(?:de\s+)?)?IP\b\D{0,15})((?:\d{1,3}\.){3}\d{1,3})\b")),
     (
         "artigo_matricial",
         re.compile(
-            r"(?i:\b(?:artigos?\s+(?:matriciais?\s+)?(?:urban[oa]s?|r[úu]stic[oa]s?|matriciais?)|inscrit[oa]s?\s+na\s+matriz[^.;\d]{0,60}?"
-            r"(?:sob\s+(?:o\s+)?)?(?:artigos?)?)\s*(?:n\.?\s?[º°o]s?\.?\s*)?)(\d[\d/-]*(?:\s*(?:,|e)\s*\d[\d/-]*)*)"
+            r"(?i:\b(?:artigos?\s+(?:matriciais?\s+)?(?:urban[oa]s?|r[úu]stic[oa]s?|matriciais?)|(?:inscrit[oa]s?\s+na\s+|respe(?:c)?tiva\s+)?matriz[^.;\d]{0,60}?"
+            r"(?:sob\s+(?:o\s+)?)?(?:artigos?|art\.?[º°]?)?|inscrit[oa]s?\s+no\s+art(?:igo|\.)?[º°]?)\s*(?:n\.?\s?[º°o]s?\.?\s*)?\.{0,4})(\d[\d/-]*(?:\s*(?:,|e)\s*\d[\d/-]*)*)"
         ),
     ),
     (
         "descricao_predial",
         re.compile(
-            r"(?i:\b(?:descrit[oa]s?\s+na\s+(?:Conservat[óo]ria|CRP)[^.;]{0,80}?|descri[çc][ãa]o\s+predial\s*)"
+            r"(?i:\b(?:descrit[oa]s?\s+na\s+(?:Conservat[óo]ria|CRP|CPR|C\.?\s?R\.?\s?Predial)[^.;]{0,80}?|descrit[oa]s?\s+com\s+|descri[çc][ãa]o\s+predial\s*)"
             r"(?:sob\s+(?:o\s+)?)?(?:a\s+)?(?:ficha\s*)?(?:n\.?\s?[º°o]\.?\s*)?)(\d+(?:/\d+)?)"
         ),
     ),
@@ -88,10 +104,30 @@ _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
     (
         "conta",
         re.compile(
-            r"(?i:\b(?:conta(?:\s+banc[áa]ria|\s+de\s+dep[óo]sitos?(?:\s+[àa]\s+ordem)?)?|NIB)\s+(?:n\.?\s?[º°o]s?\.?\s*)?)"
-            r"(\d[\d\s-]{5,23}\d)\b"
+            r"(?i:\b(?:conta(?:\s+banc[áa]ria|\s+de\s+dep[óo]sitos?(?:\s+[àa]\s+ordem)?)?|NIB)\s+(?:n\.?\s?[º°o]s?\.?\s*)?"
+            r"(?:D/O\s+)?)"
+            r"(\d[\d\s/.-]{1,23}\d(?:,?\s+a(?:c)?tualmente\s+\d[\d\s/.-]{4,23}\d)?)\b"
         ),
     ),
+    # Números que identificam bens de uma pessoa (verificação às cegas de 24/12/2026): apólice, cheque, quadro e
+    # motor de um veículo, número de série, matrícula estrangeira ou parcial, identificador num endereço.
+    ("apolice", re.compile(r"(?i:\bap[óo]lices?\s+(?:n\.?\s?[º°o]s?\.?\s*)?)(\d[\d.\s/-]{3,22}\d)")),
+    ("cheque", re.compile(r"(?i:\bcheques?\s+(?:n\.?\s?[º°o]s?\.?\s*)?)(\d{5,})")),
+    (
+        "numero_de_serie",
+        re.compile(
+            r"(?i:\b(?:quadro|motor|chassi[sz]?|s[ée]rie|cart[ãa]o\s+SIM)\s+(?:n\.?\s?[º°o]s?\.?\s*)?)"
+            r"((?=[\w.-]*\d)[A-Z0-9][A-Z0-9.-]{3,}[A-Z0-9])"
+        ),
+    ),
+    (
+        "matricula_texto",
+        re.compile(
+            r"(?i:\bmatr[íi]culas?\s+(?:n\.?\s?[º°o]s?\.?\s*)?(?:[A-ZÁÉÍÓÚ][a-zà-ÿ]+\s+)?)"
+            r"((?:[A-Z0-9]{1,3}|\.\.)\s?[-–]\s?(?:[A-Z0-9]{1,3}|\.\.)(?:\s?[-–]\s?(?:[A-Z0-9]{1,3}|\.\.))?|[A-Z]{1,3}\d{3,7}|\d{3,7}[A-Z]{1,3})(?![\w])"
+        ),
+    ),
+    ("url_id", re.compile(r"(?i:\b(?:player|user|perfil|profile|cliente)[_-]?id[/=])(\d+)")),
     (
         "morada",
         # «Rua Cónego Barreiros, n.º 12», «Avenida da República 45»: a palavra com maiúscula, o nome com maiúscula
@@ -107,10 +143,20 @@ _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
 
 # «residente no Vale do Barreiro, n.º 20, Soutocico, Arrabal, Leiria»: sai tudo o que vem a seguir, pedaço a
 # pedaço (nomes com maiúscula, números, as reticências que a DGSI já lá pôs), até à primeira palavra comum.
-_PLACE_WORD = r"(?:[A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-z]{0,2}\.|[A-ZÁÉÍÓÚÂÊÔÃÕÇ][\wÀ-ÿ'-]*)"  # «S.», «Dr.», «Av.» ou uma palavra
-_PLACE_CHUNK = (
-    rf"(?:{_PLACE_WORD}(?:[ \t]+(?:d[aoe]s?[ \t]+|e[ \t]+)?{_PLACE_WORD})*(?:,?[ \t]*(?:n\.?[ \t]?[º°o][ \t]*)?\d{{1,4}}[A-Za-z]?\b)?"
-    r"|n\.?\s?[º°o]\s*\d+[\w/-]*|\d{1,4}(?:-\d{3})?[A-Za-z]?\b|[…]+\.?|\.{3,})"
+# Depois da palavra que anuncia a residência, sai tudo o que parece morada, pedaço a pedaço: nomes com
+# maiúscula, números, as reticências que a fonte já lá pôs («residente na ... …, n.º …, Valongo») e as palavras
+# de morada em minúscula (rua, n.º, hab., r/c, concelho de…), até à primeira palavra comum («instaurou»).
+_ADDRESS_WORD = (
+    r"(?i:rua|av\.?|avenida|travessa|largo|lugar|bairro|n\.?[ \t]?[º°o]s?\.?|hab\.?|habita[çc][ãa]o|r/c|rc|"
+    r"esq\.?|dto\.?|dt\.?|direito|esquerdo|frente|andar|lote|bloco|cave|concelho|freguesia|cidade|estado|"
+    r"d[aoe]s?|em|no|na|nos|nas)(?![\wÀ-ÿ])"
+)
+_PLACE_TOKEN = (
+    rf"(?:\.{{2,}}|…+\.?|(?<=[ \t])\.(?=[ \t]*[,–A-ZÁÉÍÓÚ…-])|\d[\wº°ª./-]*|[A-ZÁÉÍÓÚÂÊÔÃÕÇ][\wÀ-ÿ'./-]*(?<![.])|{_ADDRESS_WORD})"
+)
+_PLACE_TAIL = rf"{_PLACE_TOKEN}(?:[ \t]*[,–/-]?[ \t]*{_PLACE_TOKEN}){{0,30}}"
+_TRAILING_ADDRESS = re.compile(
+    r"(?:[ \t]*[,–/-]?[ \t]*(?i:d[aoe]s?|em|no|na|nos|nas|concelho|freguesia|cidade|estado|lugar|rua|av\.?|avenida)(?![\wÀ-ÿ]))+[ \t]*$"
 )
 _IDENTIFIERS.insert(
     0,
@@ -118,9 +164,13 @@ _IDENTIFIERS.insert(
         "residencia",
         re.compile(
             r"(?i:\b(?:residentes?|domiciliad[oa]s?|morador(?:a|es|as)?|com\s+domic[íi]lio|com\s+resid[êe]ncia|"
-            r"reside|residia|residem|residiam|vive|vivia)\s+(?:habitualmente\s+|actualmente\s+|atualmente\s+)?"
-            r"(?:no|na|nos|nas|em|ao|à)\s+)"
-            rf"({_PLACE_CHUNK}(?:[ \t]*,[ \t]*{_PLACE_CHUNK})*)"
+            r"reside|residia|residem|residiam|vive|vivia|vivem|viviam|a\s+viver|"
+            r"(?:passando|passou|passaram|passa|passam)\s+a\s+residir|fixa(?:ndo|ram|ou)?(?:\s+ambos)?\s+resid[êe]ncia|"
+            r"resid[êe]ncia,?\s+sita|sit[oa]s?(?:\s+também)?|situad[oa]s?|naturais|natural|lugar)"
+            r"(?:[^\n.;]{0,60}?,)?"
+            r"\s+(?:habitualmente\s+|actualmente\s+|atualmente\s+|também\s+)?"
+            r"(?:no|na|nos|nas|em|ao|à|de)\s+)"
+            rf"({_PLACE_TAIL})"
         ),
     ),
 )
@@ -148,6 +198,11 @@ _KEEP_PREFIX = {
     "beneficiario",
     "mecanografico",
     "licenca_arma",
+    "apolice",
+    "cheque",
+    "numero_de_serie",
+    "matricula_texto",
+    "url_id",
 }
 
 
@@ -157,13 +212,21 @@ def remove_identifiers(text: str) -> tuple[str, list[tuple[str, str]]]:
     for kind, pattern in _IDENTIFIERS:
 
         def replace(match: re.Match[str], kind=kind) -> str:
-            if kind == "residencia" and match.group(1) in _COUNTRIES:
-                return match.group(0)  # «residente em França» não identifica ninguém e conta para o direito
+            whole = match.group(0)
+            tail = ""
+            if kind == "residencia":
+                if re.split(r"[ \t]*[,–(]|[ \t]+-[ \t]", match.group(1))[0].rstrip(" .;") in _COUNTRIES:
+                    return whole  # «residente em França» não identifica ninguém e conta para o direito
+                # As preposições e vírgulas do fim («…, Valongo, em que») não são morada: voltam ao texto.
+                trailing = _TRAILING_ADDRESS.search(match.group(1))
+                if trailing and trailing.start():
+                    tail = match.group(1)[trailing.start() :]
             if kind in _KEEP_PREFIX and match.lastindex:
-                found.append((kind, match.group(1)))
                 start, end = match.span(1)
+                end -= len(tail)
+                found.append((kind, match.string[start:end]))
                 whole_start = match.start()
-                return match.group(0)[: start - whole_start] + "..." + match.group(0)[end - whole_start :]
+                return whole[: start - whole_start] + "..." + whole[end - whole_start :]
             found.append((kind, match.group(0)))
             return "..."
 
@@ -449,9 +512,7 @@ _SALARY_ROW = re.compile(
     rf"(?:\b\d{{1,3}}|\bTOTAL)\s+(?P<name>{_NAME})\s+(?:\([a-z]\)\s+)?(?:\d{{2}}[-/]\d{{2}}[-/]\d{{4}}\s+)?(?:Venc|V\.\.\.|S\. F/N)"
 )
 _DATED_ROW = re.compile(rf"\b\d{{2}}[-/]\d{{2}}[-/]\d{{4}}\s+(?P<name>{_NAME})")
-_UPPER_BEFORE_ROLE = re.compile(
-    rf"(?P<name>{_UPPER_NAME}),?\s+(?i:arguid[oa]|demandad[oa]|requerente|recorrente|respondente|exponente)\b"
-)
+_UPPER_BEFORE_ROLE = re.compile(rf"(?P<name>{_UPPER_NAME}),?\s+(?i:arguid[oa]|demandad[oa]|requerente|recorrente|respondente|exponente)\b")
 _ROLE_THEN_UNIT = re.compile(
     rf"(?i:chefe\s+d[eao]\s+(?:divis[ãa]o|servi[çc]o|sec[çc][ãa]o|departamento)|diret(?:or|ora)\s+d[eao]\s+(?:departamento|servi[çc]os?))"
     rf"\s+d[ao]\s+(?:Divis[ãa]o|Departamento|Servi[çc]os?|Sec[çc][ãa]o|Unidade|N[úu]cleo)\b[^,.;:\n]{{0,80}}?\s(?P<name>{_NAME})"
@@ -620,7 +681,9 @@ def _replace_labelled_names(text: str, replacements: list[Replacement]) -> str:
         if "..." in value and not re.search(_CAP + r"\s+" + _CAP, value) or _COMPANY.search(value) or re.fullmatch(r"[\W\d]*", value):
             return match.group(0)
         words = [word.title() for word in re.findall(r"[^\W\d_]+", value)]
-        if not words or (not is_first_name(words[0]) and not re.fullmatch(_CAP + r"(?:\s+(?:d[aoe]s?\s+|e\s+)?" + _CAP + r")+", value.title())):
+        if not words or (
+            not is_first_name(words[0]) and not re.fullmatch(_CAP + r"(?:\s+(?:d[aoe]s?\s+|e\s+)?" + _CAP + r")+", value.title())
+        ):
             return match.group(0)
         replacement = _to_initials(value)
         replacements.append(Replacement("rotulo", value, replacement))
@@ -678,7 +741,11 @@ def _replace_introduced_names(text: str, replacements: list[Replacement]) -> str
     def replace(match: re.Match[str]) -> str:
         name = match.group("name")
         words = _words(name)
-        if words[0] in _NOT_NAME or _COMPANY.search(name) or words[0] in {"Presidente", "Secretário", "Secretária", "Diretor", "Director", "Diretora", "Directora"}:
+        if (
+            words[0] in _NOT_NAME
+            or _COMPANY.search(name)
+            or words[0] in {"Presidente", "Secretário", "Secretária", "Diretor", "Director", "Diretora", "Directora"}
+        ):
             return match.group(0)
         # Uma palavra só depois de «Sr.» pode ser um cargo («Sr. Vereador»): só sai se for nome próprio ou apelido.
         if len(words) == 1 and not (is_first_name(words[0]) or words[0] in SURNAMES):

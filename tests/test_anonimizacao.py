@@ -297,7 +297,7 @@ def test_nomes_sem_papel_em_tabelas_e_cargos_longe():
         "TOTAL Jesus Belmonte (h) V... atual 532,08 €. "
         "18.150,00 24-03-2009 Rui Tomás Penedo Quintela Realização de eventos. "
         "«TOMÁS RUI PENEDO BARRETO, Arguido no processo acima referenciado». "
-        "nomeadamente o Chefe de Divisão da Divisão de Gestão de Recursos José Tomás Mourato\", e outros. "
+        'nomeadamente o Chefe de Divisão da Divisão de Gestão de Recursos José Tomás Mourato", e outros. '
         "Foi elaborada pela técnica superior Céu Tavira a Informação."
     )
     clean, _ = anonymize(text)
@@ -306,3 +306,81 @@ def test_nomes_sem_papel_em_tabelas_e_cargos_longe():
     assert "Divisão de Gestão de Recursos" in clean
     juiz = "Mais se decide o que consta. Lisboa, 28-11-2012 Tomás Mourato Belmonte (Relator) e mais texto da decisão."
     assert "Tomás Mourato Belmonte" in anonymize(juiz)[0]
+
+
+def test_localidade_de_residencia_depois_da_morada_tapada():
+    # Padrões da verificação às cegas de 24/12/2026 (200 acórdãos da DGSI limpos): a rua saía, a terra ficava.
+    casos = [
+        ("C…, solteiro, maior, residente na ... …, nº …, …, …. - … …, Valongo, em que foi decretada", "Valongo"),
+        ("B………. e esposa C………., residentes na ... ………., …, hab. .., Gondomar, requereram ao abrigo", "Gondomar"),
+        ("a testemunha KK, residente na ... ..., ..., .... ...., ..., Paredes, referiu o que ocorreu", "Paredes"),
+        ("O recorrente B………, residente na ..., n.º …., no Marco de Canaveses, na qualidade de chamado", "Canaveses"),
+        ("AA, residente na rua ..., ..., Rio Tinto, Gondomar, intentou procedimento contra BB", "Rio Tinto"),
+        ("contra C…, residente na ... …, … – . C Tras/ ….-… Amarante, e D…, residente", "Amarante"),
+        ("I………., residente em ... de ………., Concelho de Felgueiras, transferiu a responsabilidade", "Felgueiras"),
+        ("filha de EE e de FF, residente na ... ..... , ..., Lavadores, Vila Nova de Gaia; imputando a ambos", "Lavadores"),
+        ("BB, titular do N.I.F. ..., residente em ... ..., ..., ... Penafiel. - Procedemos agora", "Penafiel"),
+        ("aquela era pertença sua e da sua irmã N…, actualmente a viver em Espinho, s) Com espanto", "Espinho"),
+        ("vindo então para Portugal, fixando ambos residência em ..., Matosinhos, aí explorando um restaurante", "Matosinhos"),
+        ("DD veio do Brasil, passando a residir com o arguido e com a mãe, em ..., Valongo. Em data", "Valongo"),
+        ("seguindo para o interior da sua residência, sita também no lugar de Fonte Arcada; 8. A sachola", "Fonte Arcada"),
+        ("vive com uma sua tia e irmão, no lugar de Sanfins, não frequentou a escola", "Sanfins"),
+        ("o agregado familiar reside na ... ..., ..., ... ..., Lousada, correspondente a uma habitação", "Lousada"),
+        ("Reside na habitação dos progenitores da companheira, situada na Travessa ..., ..., ... Trofa. O agregado", "Trofa"),
+        ("a aquisição do prédio urbano, sito em Cabanas, Tavira, composto de casa de habitação", "Cabanas"),
+        ("solteiro, nascido a 3 Mar 85 em Vila Chã, mariscador, filho de BB", "Vila Chã"),
+        ("a autora (A.) reside com os seus pais no ........ do prédio sito na Rua ............., nº ...., no Bonfim – resposta", "Bonfim"),
+    ]
+    for text, place in casos:
+        clean, found = remove_identifiers(text)
+        assert place not in clean, (place, clean)
+    # O resto da frase fica.
+    clean, _ = remove_identifiers(casos[0][0])
+    assert clean.endswith(", em que foi decretada")
+    # Um país não identifica ninguém, nem a lei que se segue.
+    for text in ("Era residente em França.\nFoi ouvido.", "uma testemunha que reside atualmente na Suíça – H… - que"):
+        assert remove_identifiers(text)[0] == text
+
+
+def test_datas_de_nascimento_em_todos_os_formatos():
+    casos = [
+        ("1. Autora nasceu em 12-03-1961 2. No dia", "12-03-1961"),
+        ("o Recorrente nasceu no dia 04-11-1990, tendo 27 anos à data", "04-11-1990"),
+        ("tendo o BB então 17 anos de idade, pois nasceu em 3 de Maio de 2001, sendo que", "Maio de 2001"),
+        ("Os apresentantes nasceram respectivamente em 1965.04.12 e 1968.09.30 e são casados", "1968.09.30"),
+        ("O menor nasceu no dia 21-07-2009 (art. 3.º); 4.", "21-07-2009"),
+        ("A) O menor D… nasceu em 14/02/2012, nesta data os progenitores", "14/02/2012"),
+        ("- D… nasceu a 2 de Junho de 2015 e foi registado como filho", "Junho de 2015"),
+        ("pelos dois filhos menores do casal, nascidos em ... e 9 de Outubro de 2010, e pelo pai", "Outubro de 2010"),
+        ("A Requerente B......... nasceu em 22-05- 1999 e é filha do Requerido.", "1999"),
+        ("O autor AA nasceu em .../.../1957 e a Autora CC nasceu em .../.../1960.", "1957"),
+        ("AA, solteiro, nascido a 3 Mar 85 em Vila Chã, mariscador", "Mar 85"),
+    ]
+    for text, value in casos:
+        clean, _ = remove_identifiers(text)
+        assert value not in clean, (value, clean)
+    assert "Decreto-Lei n.º 12/2001, de 3 de Maio de 2001" in remove_identifiers("Decreto-Lei n.º 12/2001, de 3 de Maio de 2001")[0]
+
+
+def test_numeros_que_identificam_bens_de_particulares():
+    casos = [
+        ("transferido, por via da apólice 0045.10.123.456, para a demandada", "0045.10.123.456"),
+        ("titulado pela apólice nº 45 1234567, do ramo multirriscos", "1234567"),
+        ("por crédito na conta de Depósitos à Ordem n.º 123, actualmente 45678901234, o montante", "45678901234"),
+        ("eram titulares da conta de depósitos à ordem n.º D/O 123/45/678901-2, sediada no balcão", "678901-2"),
+        ("eram titulares da conta D/O 123/45/67890-1, sediada no balcão", "67890-1"),
+        ("prédio esse que está descrito na CPR de Viseu, sob o nº 01234/190598, estando", "01234/190598"),
+        ("um motociclo de marca Yamaha, cor preta, com matrícula Espanha AB12345, quadro n.º 4XY-123456, em bom estado", "AB12345"),
+        ("um motociclo, quadro n.º 4XY-123456, em bom estado", "4XY-123456"),
+        ("O Réu entregou à Autora o cheque n.º 12345678901, da Caixa", "12345678901"),
+        ("[disponível em https://www.fpf.pt/Jogadores/Ficha-de-Jogador/playerId/1234567], ou seja", "1234567"),
+        ("com o aparcamento n.º 3, inscrita na respetiva matriz sob o art.º 1234.º (…)", "1234"),
+        ("o prédio rústico inscrito na matriz sob o art. 567º, com a restituição", "567"),
+        ("o veículo com a matrícula ..-..-ZX, marca BMW", "ZX"),
+        ("um GPS, marca ..., com o n.º de série 4AB123456, de cor preta", "4AB123456"),
+    ]
+    for text, value in casos:
+        clean, _ = remove_identifiers(text)
+        assert value not in clean, (value, clean)
+    lei = "nos termos do artigo 1305.º do Código Civil e do art. 21.º, n.º 1, da Lei n.º 23/2007"
+    assert remove_identifiers(lei)[0] == lei
