@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "sources": [
     {
       "id": "eurlex-cellar",
@@ -9,7 +9,7 @@
       "last_verified_at": "2026-10-26",
       "verified_scope": "Descoberta por data de publicação no JO (incluindo a publicação ato a ato desde 2023), recolha por CELEX e dos regulamentos, diretivas e decisões referidos por documentos do acervo; texto do JO ou consolidado, histórico de versões consolidadas, EuroVoc, autores e relações nos dois sentidos.",
       "reuse_status": "permitted_with_conditions",
-      "documents_in_repository": 127391
+      "documents_in_repository": 127396
     },
     {
       "id": "dre",
@@ -19,7 +19,7 @@
       "last_verified_at": "2026-10-26",
       "verified_scope": "1.ª Série por data de publicação (lista do dia, detalhe, texto formatado, alterações/retificações da análise jurídica e descritores); documentos em falta e documentos referidos encontrados pelos sitemaps públicos (todas as séries); catálogo do Jornal Oficial dos Açores; legislação consolidada com histórico de versões (sitemap, cronologia e texto em cada data).",
       "reuse_status": "permitted",
-      "documents_in_repository": 410762
+      "documents_in_repository": 410813
     },
     {
       "id": "parlamento",
@@ -59,6 +59,26 @@
       "last_verified_at": "2026-11-12",
       "verified_scope": "Acórdãos de 1983 a 2026: listagens anuais em blocos de 100 (processo, formação, espécie, data e relator) e o texto HTML de cada acórdão; ligação ao registo do DRE quando o acórdão foi publicado no Diário da República.",
       "reuse_status": "restricted",
+      "documents_in_repository": 0
+    },
+    {
+      "id": "tribunal-contas",
+      "name": "Tribunal de Contas",
+      "jurisdiction": "portugal",
+      "operational_status": "operational",
+      "last_verified_at": "2026-12-23",
+      "verified_scope": "Acórdãos, sentenças e decisões das 15 coleções do site (1.ª Secção em plenário e em subsecção, 2.ª e 3.ª Secções, Secções Regionais dos Açores e da Madeira, Plenário Geral), 2.737 documentos com texto do PDF ou por OCR, todos com os dados de particulares cortados pela regra mais dura (só ficam os magistrados, os autores de doutrina citados, as entidades e as empresas).",
+      "reuse_status": "permitted_with_conditions",
+      "documents_in_repository": 0
+    },
+    {
+      "id": "camaras-municipais",
+      "name": "Sites das câmaras municipais",
+      "jurisdiction": "municipal",
+      "operational_status": "operational",
+      "last_verified_at": "2026-12-23",
+      "verified_scope": "Documentos das páginas de regulamentos de 58 câmaras que usam a plataforma da Wiremaze, recolhidos a 23/12/2026: 4.678, dos quais 4.520 publicados (os outros ficaram retidos por poderem ter nomes, por estarem mal lidos ou por não terem texto).",
+      "reuse_status": "unresolved",
       "documents_in_repository": 0
     }
   ]

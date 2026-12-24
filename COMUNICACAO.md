@@ -47,7 +47,7 @@ Contagens do acervo conferidas a 23 de dezembro de 2026 com o [`reports/COBERTUR
 |---|---|---|
 | "Responde a 95% das perguntas de um advogado" | Os 95% contam só as perguntas a que responde. Não foi testado com perguntas de advogados e nenhum jurista reviu as respostas. | "Quando responde, acerta em cerca de 95%" |
 | "Substitui um advogado", "aconselhamento jurídico", "consulta jurídica", "advogado virtual", "analisa o teu caso", "diz-te o que fazer" | Promover atos de advogados sem estar autorizado é contraordenação (Lei n.º 10/2024, art. 12.º); ver a secção abaixo. A aplicação não analisa casos, e o fluxo de caso do repositório é experimental. No modo público, só explica a lei. | "Ajuda a encontrar o que diz a lei, com o artigo e a fonte" |
-| "Toda a legislação portuguesa" | Falta legislação local, parte da 2.ª Série e o texto de cerca de 20 mil diplomas antigos que só existem em PDF digitalizado. | "Praticamente toda a 1.ª Série desde 1833" |
+| "Toda a legislação portuguesa" | Falta legislação local, parte da 2.ª Série e o texto de cerca de 7 mil diplomas antigos que só existem em PDF digitalizado. | "Praticamente toda a 1.ª Série desde 1833" |
 | "Texto oficial" ou "versão oficial" | O texto em vigor produzido pelo projeto não tem valor oficial. A fonte oficial é o Diário da República. | "Com ligação à fonte oficial" |
 | "Validado por juristas" | As respostas foram julgadas por modelos de IA, às cegas, e não por juristas. | "Medido às cegas" |
 | "Sem erros" ou "100%" | Nenhuma medição dá 100% em perguntas novas, e a conversão automática pode ter erros. | O número medido, com a ressalva |
@@ -100,7 +100,7 @@ Descrição:
 >
 > Cada registo liga à fonte oficial. Os diplomas estão ligados entre si por cerca de 1,6 milhões de relações (alterações, revogações, citações, transposições), e cerca de 10 mil têm o histórico de versões, para se ler a lei como estava numa data. Atualiza-se todos os dias a partir do Diário da República Eletrónico e do EUR-Lex.
 >
-> Não é a legislação toda: falta legislação local, parte da 2.ª Série e o texto de cerca de 20 mil diplomas que só existem em PDF digitalizado. Os textos não têm valor oficial: a versão que faz fé é a do Diário da República. Não é aconselhamento jurídico.
+> Não é a legislação toda: falta legislação local, parte da 2.ª Série e o texto de cerca de 7 mil diplomas que só existem em PDF digitalizado. Os textos não têm valor oficial: a versão que faz fé é a do Diário da República. Não é aconselhamento jurídico.
 
 Recursos a juntar:
 
