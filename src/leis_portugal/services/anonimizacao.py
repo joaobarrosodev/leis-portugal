@@ -47,7 +47,7 @@ _DATE = (
     r"|(?:\.{2,}|…)\s?/\s?(?:\.{2,}|…)\s?/\s?\d{4})"
 )
 _PLACE_WORD = r"(?:[A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-z]{0,2}\.|[A-ZÁÉÍÓÚÂÊÔÃÕÇ][\wÀ-ÿ'-]*)"  # «S.», «Dr.», «Av.» ou uma palavra
-_NUM = r"(?:(?:n\.?\s?[º°o]s?\.?|n\.|nr\.?|n[úu]mero)\s*)"  # «n.º», «nº.», «n.», «nr.», «número»
+_NUM = r"(?:(?:n\.?\s?[º°o]s?\.?|n\.s\.|n\.|nr\.?|n[úu]mero)\s*)"  # «n.º», «nº.», «n.o», «n.s.», «n.», «nr.», «número»
 # Um ponto que não acaba a frase: o das abreviaturas curtas («S. João», «Vila N. de Gaia», «fls.»).
 _NOT_STOP = r"(?:[^.;\n]|(?<=\b\w)\.|(?<=\b\w\w)\.|(?<=\bfls)\.)"
 # Depois do número, uma referência a uma lei não é um bem de ninguém («artigo 50.º e ss. do CP»).
@@ -57,7 +57,14 @@ _NOT_LAW = (
 )
 
 _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
-    ("email", re.compile(r"\b[\w.+-]+@[\w-]+(?:\.[\w-]+)+\b")),
+    # O endereço de um serviço público fica (Segurança Social, tribunais, ministérios…).
+    (
+        "email",
+        re.compile(
+            r"\b[\w.+-]+@(?!(?:[\w-]+\.)*(?:gov\.pt|seg-social\.pt|mj\.pt|tribunais\.org\.pt|csm\.org\.pt|pgr\.pt|oa\.pt|dgsi\.pt|igfej\.pt)\b)"
+            r"[\w-]+(?:\.[\w-]+)+\b"
+        ),
+    ),
     ("iban", re.compile(r"\b[A-Z]{2}\d{2}(?:\s?[\dA-Z]{4}){4,7}(?:\s?[\dA-Z]{1,3})?\b")),
     ("cartao", re.compile(r"\b\d{4}[ -]?\d{4}[ -]?\d{4}[ -]?\d{4}\b")),
     ("cartao_cidadao", re.compile(r"\b\d{8}\s?\d\s?[A-Z0-9]{2}\d\b")),
@@ -75,7 +82,12 @@ _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
     ),
     # Uma vírgula ao lado só protege um número com casas decimais («…,15»); numa lista «207008815,207018115» são dois.
     ("telefone", re.compile(r"(?<![\w/.-])(?<!\b\d,)(?:\+351\s?)?(?:2\d|9[1236])\d\s?\d{3}\s?\d{3}(?![\w]|[/.-]\d|,\d{1,2}(?!\d))")),
-    ("matricula", re.compile(r"\b(?!CJ-|BMJ)(?:[A-Z]{2}-\d{2}-\d{2}|\d{2}-[A-Z]{2}-\d{2}|\d{2}-\d{2}-[A-Z]{2}|[A-Z]{2}-\d{2}-[A-Z]{2})\b")),
+    (
+        "matricula",
+        re.compile(
+            r"(?<!/)(?<!/ )\b(?!CJ-|BMJ)(?:\d-[A-Z]{3}-\d{2}-\d{2}|[A-Z]{2}-\d{2}-\d{2}|\d{2}-[A-Z]{2}-\d{2}|\d{2}-\d{2}-[A-Z]{2}|[A-Z]{2}-\d{2}-[A-Z]{2})\b"
+        ),
+    ),
     ("codigo_postal", re.compile(r"\b\d{4}-\d{3}\b")),
     ("utente", re.compile(r"(?i:\b(?:n[úu]mero\s+de\s+utente|utente(?:\s+do\s+SNS)?|SNS)\b\D{0,20})(\d{9})\b")),
     ("carta_conducao", re.compile(r"(?i:\bcarta\s+de\s+condu[çc][ãa]o\b\D{0,25})([A-Z]{0,2}-?\d{5,9}(?:\s?\d)?)\b")),
@@ -85,9 +97,9 @@ _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
         # Vila Chã», «nasceu em .../.../1957»: saem a data (ou as datas) e a terra a seguir.
         re.compile(
             r"(?i:\b(?:nasce(?:u|ram|ra|ram)|nascid[oa]s?|data\s+de\s+nascimento|(?<!processo )(?<!proc\. )(?<!proc )n\.\s+(?=\d))"
-            r"(?:[\s,]+(?:respe(?:c)?tivamente|no\s+dia|em|a|aos|no|dia|de))*\W{0,5}(?:dia\s+)?)"
-            rf"((?:\.{{3}}|…)?\s*(?:e\s+)?{_DATE}(?:\s*(?:,|e)\s*{_DATE})*"
-            rf"(?:,?[ \t]+em[ \t]+{_PLACE_WORD}(?:[ \t]+(?:d[aoe]s?[ \t]+)?{_PLACE_WORD}){{0,4}})?)"
+            rf"(?:[\s,]+(?:respe(?:c)?tivamente|no\s+dia|em|a|aos|no|dia|de|n[ao]s?\s+(?-i:{_PLACE_WORD})(?:\s+(?-i:{_PLACE_WORD}))?))*\W{{0,5}}(?:dia\s+)?)"
+            rf"((?:(?:\.{{3}}|…)\s*(?:e\s+)?(?:{_DATE})?|{_DATE})(?:\s*(?:,|e)\s*{_DATE})*"
+            rf"(?:,?[ \t]+(?:em|n[ao]s?)[ \t]+(?-i:{_PLACE_WORD})(?:[ \t]*,?[ \t]+(?:d[aoe]s?[ \t]+)?(?-i:{_PLACE_WORD})){{0,6}})?)"
         ),
     ),
     (
@@ -107,20 +119,21 @@ _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
         re.compile(
             r"(?i:\b(?:artigos?\s+(?:matriciais?\s+)?(?:urban[oa]s?|r[úu]stic[oa]s?|matriciais?)|(?:inscrit[oa]s?\s+na\s+|respe(?:c)?tiva\s+)?matriz"
             r"(?:[^.;\d\n]|(?<=\b\w)\.|(?<=\b\w\w)\.){0,80}?"
-            r"(?:sob\s+(?:os?\s+)?(?:artigos?|art\.?[º°]?s?)?|artigos?|art\.?[º°]?s?)|inscrit[oa]s?\s+no\s+art(?:igo|\.)?[º°]?|anterior\s+artigo(?:\s+matricial)?|"
+            r"(?:sob\s+(?:os?\s+)?(?:artigos?|art\.?(?:[º°o]s?)?)?|artigos?|art\.?(?:[º°o]s?)?)|inscrit[oa]s?\s+(?:no|sob\s+o)\s+art(?:igo|\.)?[º°]?|(?:anterior|a(?:c)?tual)\s+artigo(?:\s+matricial)?|"
+            r"sob\s+os?\s+art(?:igos?|\.?(?:[º°o]s?)?)\s*(?=\d+(?![\d/]|\s*\.?\s?[º°])(?:\s?-\s?[A-Z]\b)?\s+(?:urbano|r[úu]stico|e\s+\d|,|d[aoe]\s+(?:freguesia|matriz|sec)))|"
             r"Reparti[çc][ãa]o\s+de\s+Finan[çc]as[^.;\d\n]{0,40}?sob\s+(?:os?\s+)?art(?:igos?|\.?[º°]?))"
-            r"\s*(?:n\.?\s?[º°o]s?\.?\s*)?\.{0,4})(\d[\d/.-]*(?:\s*(?:,|e)\s*\d[\d/.-]*)*(?:\s*,?\s*da\s+sec[çc][ãa]o\s+[A-Z0-9]{1,3}\b)?)"
-            + _NOT_LAW
+            r"\s*(?:n\.?\s?[º°o]s?\.?\s*)?\.{0,4})(\d[\d/.-]*(?:\s?-\s?[A-Z]\b)?(?:\s+(?:NIP|ARV|urbano|r[úu]stico))?(?:\s*(?:,|e)\s*\d[\d/.-]*(?:\s?-\s?[A-Z]\b)?(?:\s+(?:NIP|ARV|urbano|r[úu]stico))?)*"
+            r"(?:\s*,?\s*da\s+sec[çc][ãa]o\s+[A-Z0-9]{1,3}\b)?)" + _NOT_LAW
         ),
     ),
     (
         "descricao_predial",
         re.compile(
-            r"(?i:\b(?:descrit[oa]s?\s+(?:na|no)\s+(?:\(?\d\.?\s?ª\)?\s+)?(?:Conservat[óo]ria|CRP|CPR|C\.?\s?R\.?\s?Predial|Registo\s+Predial)"
+            r"(?i:\b(?:descrit[oa]s?\s+(?:na|no)\s+(?:\(?[\di]\.?\s?[ªa]\)?\s+)?(?:Conservat[óo]ria|CRP|CPR|C\.?\s?R\.?\s?Predial|Registo\s+Predial)"
             rf"{_NOT_STOP}{{0,80}}?(?:sob\s+(?:o\s+)?(?:a\s+)?(?:ficha\s*)?{_NUM}?|(?:ficha\s*){_NUM}?|{_NUM})"
             r"|descrit[oa]s?\s+sob\s+(?:o\s+)?(?:a\s+)?(?:ficha\s*)?" + _NUM + r"?|descrit[oa]s?\s+com\s+(?:o\s+)?" + _NUM + r"?"
             r"|descri[çc][ãa]o\s+predial\s*" + _NUM + r"?|\bficha\s+" + _NUM + r"))"
-            r"(\d+(?:/\d+)?(?:\s*,\s*(?:a\s+)?fls\.?\s*\d+(?:\s*v\.?)?)?(?:\s*,\s*(?:do\s+)?Livro\s+[A-Z]?-?\s?\d+)?)(?!\d|,\d)"
+            r"(\d+(?:/\d+)?(?:\s?[/–-]\s?(?:[A-Z]\b|(?-i:[A-ZÁÉÍÓÚ][a-zà-ÿ]+)))?(?:\s*,\s*(?:a\s+)?fls\.?\s*\d+(?:\s*v\.?)?)?(?:\s*,?\s*(?:do\s+)?Livro\s+[A-Z]?-?\s?\d+)?)(?!\d|,\d)"
         ),
     ),
     ("beneficiario", re.compile(r"(?i:\bbenefici[áa]rio\s+(?:n\.?\s?[º°o]\.?\s*)?)(\d{6,})\b")),
@@ -130,7 +143,7 @@ _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
     (
         "conta",
         re.compile(
-            r"(?i:\b(?:contas?(?:\s+(?:banc[áa]rias?|de\s+dep[óo]sitos?|[àa]\s+ordem|a\s+prazo|poupan[çc]a|corrente|com\s+o))*|NIB)\s+(?:n\.?\s?[º°o]s?\.?\s*|n\.\s*|nr\.?\s*)?"
+            r"(?i:\b(?:contas?(?:\s+(?:banc[áa]rias?|de\s+dep[óo]sitos?|[àa]\s+ordem|a\s+prazo|poupan[çc]a|corrente|com\s+o))*(?:\s+titulad[ao]s?\s+(?:pel[oa]s?|por)[^.;\n\d]{1,40}?,?)?|NIB)\s+(?:n\.?\s?[º°o]s?\.?\s*|n\.\s*|nr\.?\s*)?"
             r"(?:D/O\s+)?)"
             r"(\d[\d\s/.-]{1,23}\d(?:,?\s+a(?:c)?tualmente\s+\d[\d\s/.-]{4,23}\d)?(?:\s+e\s+\d[\d/.-]{1,23}\d)*)\b"
         ),
@@ -143,13 +156,35 @@ _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
         # …», «processo clínico n.º …», «com o PIN …», «cartão …».
         "numero_de_contrato",
         re.compile(
-            r"(?i:\b(?:empr[ée]stimos?|contratos?\s+de\s+(?:cr[ée]dito|m[úu]tuo|empr[ée]stimo|leasing|loca[çc][ãa]o\s+financeira)[^.;\n]{0,40}?|"
-            r"certificados?\s+de\s+aforro[^.;\n]{0,25}?|aderente|processo\s+cl[íi]nico|PIN|cart[õoã]o(?:es)?(?:\s+(?:de\s+cr[ée]dito|de\s+d[ée]bito|multibanco|banc[áa]rio))?)\s+(?:com\s+o\s+)?"
+            r"(?i:\b(?:(?:contratos?\s+de\s+(?:cr[ée]dito|m[úu]tuo|empr[ée]stimo|leasing|loca[çc][ãa]o\s+financeira)|certificados?\s+de\s+aforro)[^.;\n]{0,40}?"
             + _NUM
-            + r"?)(\d[\d\s.-]{2,22}\d)(?![\d,]|\.\d|\s*[º°ª]|\s*(?:€|euros|dígitos|algarismos|%))"
+            + r"|(?:empr[ée]stimos?|aderente|processo\s+cl[íi]nico|PIN|cart[õoã]o(?:es)?(?:\s+(?:de\s+cr[ée]dito|de\s+d[ée]bito|multibanco|banc[áa]rio))?)\s+(?:com\s+o\s+)?"
+            + _NUM
+            + r"?))(\d[\d\s.-]{2,22}\d)(?![\d,]|\.\d|\s*[º°ª]|\s*(?:€|euros|dígitos|algarismos|%))"
         ),
     ),
-    ("referencia", re.compile(r"(?i:\brefer[êe]ncia\s+" + _NUM + r"?)(\d{6,})\b")),
+    # «utilizador do telemóvel n.º …», «números de telemóvel … e …», «n. o de telemóvel …», «com o n.º de arma …»
+    (
+        "telemovel",
+        re.compile(
+            r"(?i:\b(?:telem[óo]ve(?:l|is)\s+" + _NUM + r"?|n[úu]meros?\s+de\s+telem[óo]ve(?:l|is)\s+|n\.?\s?[º°o]\s+de\s+telem[óo]vel\s+))"
+            r"(9\d(?:\s?\d){7}(?:\s*(?:,|e)\s*9\d(?:\s?\d){7})*)\b"
+        ),
+    ),
+    (
+        "arma",
+        re.compile(
+            r"(?i:\b(?:n\.?\s?[º°o]?\s*de\s+arma|n\.?\s?[º°o\"]?\s*(?=[\w/-]*\d[\w/-]*\s+inscrito\s+no\s+cano)))\s*([A-Z0-9][\w/-]*\d[\w/-]*)"
+        ),
+    ),
+    # «conhecido pelas alcunhas de «…», «Zé Pequeno»»: a alcunha diz quem é.
+    (
+        "alcunha",
+        re.compile(
+            r"(?i:\b(?:alcunhas?|conhecid[oa]s?\s+(?:por|como)|apelidad[oa]\s+de)\s+(?:de\s+)?(?:o\s+|a\s+)?)"
+            r"((?:«[^»\n]{1,40}»|\"[^\"\n]{1,40}\"|“[^”\n]{1,40}”)(?:\s*(?:,|e|ou)\s*(?:«[^»\n]{1,40}»|\"[^\"\n]{1,40}\"|“[^”\n]{1,40}”))*)"
+        ),
+    ),
     ("cheque", re.compile(r"(?i:\bcheques?\s+(?:n\.?\s?[º°o]s?\.?\s*)?)(\d{5,})")),
     (
         "numero_de_serie",
@@ -201,14 +236,15 @@ _IDENTIFIERS.insert(
     (
         "residencia",
         re.compile(
-            r"(?i:\b(?:residentes?|domiciliad[oa]s?|morador(?:a|es|as)?|com\s+domic[íi]lio|com\s+resid[êe]ncia|"
-            r"reside|residia|residem|residiam|residir|residirem|residindo|vive|vivia|vivem|viviam|a\s+viver|morava|moravam|morando|"
+            r"(?i:\b(?:(?:inicialmente\s+)?residentes?|domiciliad[oa]s?|morador(?:a|as)?|moradores(?!\s+d[aoe]s?\s)|com\s+domic[íi]lio|com\s+resid[êe]ncia|"
+            r"[áa]rea\s+de\s+resid[êe]ncia(?:\s+d[aoe]s?\s+\S+)?|resid[êe]ncia\s+d[aoe]s?\s+\S+|"
+            r"reside|residia|residem|residiam|residiram|residir|residirem|residindo|vive|vivia|vivem|viviam|a\s+viver|morava|moravam|morando|"
             r"(?:passando|passou|passaram|passa|passam)\s+a\s+residir|fix(?:a|am|ando|aram|ou|ar)(?:\s+(?:a\s+sua|ambos))?\s+(?:a\s+)?resid[êe]ncia|"
             r"identidade\s+e\s+resid[êe]ncia|resid[êe]ncia,?\s+sita|sit[oa]s?(?:\s+também)?|situad[oa]s?|naturais|natural|"
             r"(?<!ter )(?<!teve )(?<!tem )(?<!tido )(?<!tenha )(?<!tiveram )(?<!tivesse )(?<!terá )(?<!dar )(?<!deu )(?<!dado )(?<!há )lugar)"
             r"(?:[^\n.;]{0,60}?,)?"
             r"\s+(?:habitualmente\s+|actualmente\s+|atualmente\s+|também\s+|sozinh[oa]s?\s+|s[óo]\s+)?\(?"
-            r"(?:no|na|nos|nas|em|ao|à|de)\s+)"
+            r"(?:no|na|nos|nas|em|ao|à|de|da|do|das|dos)\s+)"
             rf"({_PLACE_TAIL})"
         ),
     ),
@@ -236,7 +272,14 @@ _COUNTRIES = set(
 }
 # Um tribunal, uma comarca, um distrito ou uma data a seguir a «em» não são a terra de uma pessoa.
 _NOT_RESIDENCE_BEFORE = re.compile(
-    r"(?i:\b(?:comarca|distrito\s+judicial|distrito|ju[íi]zo|ju[íi]zos|tribunal|rela[çc][ãa]o|inst[âa]ncia|conservat[óo]ria|sec[çc][ãa]o))\s+(?:d[aoe]s?\s+)?$"
+    r"(?i:\b(?:comarca|distrito\s+judicial|distrito|ju[íi]zo|ju[íi]zos|tribunal|rela[çc][ãa]o|inst[âa]ncia|conservat[óo]ria|sec[çc][ãa]o|"
+    r"cart[óo]rio(?:\s+notarial)?|c[âa]mara\s+municipal|munic[íi]pio|junta\s+de\s+freguesia|(?:servi[çc]o|reparti[çc][ãa]o)\s+de\s+finan[çc]as|"
+    r"hospital|centro\s+hospitalar|universidade|faculdade|esquadra|posto|destacamento|comando|diocese|par[óo]quia|santa\s+casa|"
+    r"pol[íi]cia|ministério\s+p[úu]blico|procuradoria|DIAP|estabelecimento\s+prisional|EP|aeroporto|porto\s+de|estação|cidade))\s+(?:d[aoe]s?\s+)?$"
+)
+_INSTITUTION_START = re.compile(
+    r"(?:Tribunal|Cart[óo]rio|Conservat[óo]ria|C[âa]mara|Munic[íi]pio|Junta|Servi[çc]o|Reparti[çc][ãa]o|Hospital|Centro\s+Hospitalar|"
+    r"Universidade|Faculdade|Esquadra|Posto|Minist[ée]rio|Procuradoria|DIAP|Estabelecimento|Escola|Agrupamento|Instituto|Banco|Caixa|CTT)\b"
 )
 _DATE_START = re.compile(rf"(?:{_DATE}|\d{{4}}\b|\d{{1,2}}\s+de\s+(?i:{_MONTHS}))")
 
@@ -264,7 +307,9 @@ _KEEP_PREFIX = {
     "matricula_texto",
     "url_id",
     "numero_de_contrato",
-    "referencia",
+    "telemovel",
+    "arma",
+    "alcunha",
     "nascimento_antes",
     "maioridade",
     "maioridade_antes",
@@ -291,6 +336,7 @@ def remove_identifiers(text: str) -> tuple[str, list[tuple[str, str]]]:
                     return whole  # «residente em França», «Estado de Connecticut / EUA» não identificam ninguém
                 if (
                     _DATE_START.match(place)  # «a audiência teve lugar em 12.03.2001», «no dia 3 de Maio»
+                    or _INSTITUTION_START.match(place)  # «intentou, no Tribunal do Trabalho de …»
                     or not re.search(r"[A-ZÁÉÍÓÚÂÊÔÃÕÇ\d…]|\.\.", place)  # «situado em frente à porta», «na cave»
                     or _NOT_RESIDENCE_BEFORE.search(match.string[max(0, match.start(1) - 40) : match.start(1)])
                 ):
@@ -730,7 +776,73 @@ def anonymize(
     text = _replace_introduced_names(text, replacements)
     text, identifiers = remove_identifiers(text)
     replacements.extend(Replacement(kind, value, "...") for kind, value in identifiers)
+    text = _repeat_cuts(text, replacements)
     return text, replacements
+
+
+# Uma regra de contexto só corta onde a frase a anuncia («residente em Valbom»); a mesma terra, o mesmo número ou o
+# mesmo apelido voltam noutro ponto do acórdão sem a palavra que os anuncia (2.ª verificação às cegas: 197 de 2.321
+# substituições). Depois do corte, saem também as outras vezes, menos no nome de um tribunal ou de outra entidade.
+_PLACE_KINDS = {"residencia", "nascimento"}
+_NUMBER_KINDS = {
+    "matricula",
+    "matricula_texto",
+    "descricao_predial",
+    "artigo_matricial",
+    "conta",
+    "telefone",
+    "telemovel",
+    "nif",
+    "cheque",
+    "apolice",
+    "imei",
+    "numero_de_contrato",
+    "numero_de_serie",
+    "cartao_cidadao",
+    "identificacao",
+}
+_NOT_A_PLACE = set(
+    """Rua Avenida Av Travessa Largo Praça Praceta Estrada Lugar Bairro Urbanização Quinta Norte Sul Este Oeste Esq Dto
+    Concelho Freguesia Cidade Estado Vila Casa Bloco Lote Andar Cave Direito Esquerdo Frente Edifício Apartamento""".split()
+)
+
+
+def _repeat_cuts(text: str, replacements: list[Replacement]) -> str:
+    tail = signature_start(text)
+    targets: dict[str, tuple[str, str]] = {}
+    for item in list(replacements):
+        if item.kind in _PLACE_KINDS:
+            for place in re.findall(rf"{_CAP}(?:[ \t]+(?:d[aoe]s?[ \t]+)?{_CAP})*", item.original):
+                if len(place) >= 4 and place not in _COUNTRIES and place.split()[0] not in _NOT_A_PLACE and place not in _NOT_NAME:
+                    targets[place] = ("...", item.kind)
+        elif item.kind in _NUMBER_KINDS:
+            for number in re.findall(r"\d[\d/.\s-]*\d", item.original):
+                if len(re.sub(r"\D", "", number)) >= 5:
+                    targets[number.strip()] = ("...", item.kind)
+        elif item.kind == "alcunha":
+            for nickname in re.findall(r"[«\"“]([^»\"”\n]{3,40})[»\"”]", item.original):
+                targets[nickname] = ("...", item.kind)
+        elif item.kind == "apelido_pseudonimo":
+            targets[item.original] = (item.replacement, item.kind)
+    for value, (replacement, kind) in sorted(targets.items(), key=lambda pair: len(pair[0]), reverse=True):
+        flexible = r"\s+".join(re.escape(part) for part in value.split())
+        pattern = re.compile(rf"(?<![\w]){flexible}(?![\w])")
+
+        def replace(match: re.Match[str], replacement: str = replacement, kind: str = kind) -> str:
+            before = match.string[max(0, match.start() - 60) : match.start()]
+            after = match.string[match.end() : match.end() + 30]
+            if kind in _PLACE_KINDS or kind == "apelido_pseudonimo":
+                if match.start() >= tail:
+                    return match.group(0)  # «Porto, 12 de março de 2020» na assinatura é a terra do tribunal
+                if _NOT_RESIDENCE_BEFORE.search(before) or re.search(rf"{_CAP}[ \t]+(?:d[aoe]s?[ \t]+)?$", before):
+                    return match.group(0)  # «Comarca de Valbom», «Luís Quintela»: outra coisa ou outra pessoa
+                if re.match(rf"[ \t]+(?:d[aoe]s?[ \t]+)?{_CAP}", after):
+                    return match.group(0)
+            replacements.append(Replacement(f"repetido_{kind}", match.group(0), replacement))
+            return replacement
+
+        text = pattern.sub(replace, text)
+    return text
 
 
 # Nas fichas de sociedades (IV Série do JORAM) os nomes vêm em maiúsculas ou depois de um rótulo («Nome/Firma: …»),
@@ -886,6 +998,11 @@ _SURNAME_AFTER_PSEUDONYM = re.compile(
 )
 
 
+_FIRM_AFTER = re.compile(
+    r"[\w\s.,–-]{0,25}?(?:\bS\.?\s?A\b|\bLda\b|\bL\.da|\bUnipessoal|\bSociedade|\bSGPS|\bLimitada|&|\bCompanhia|\bSeguros|\bBanco|”|\")"
+)
+
+
 def _replace_surname_after_pseudonym(text: str, replacements: list[Replacement]) -> str:
     tail = signature_start(text)
 
@@ -893,12 +1010,15 @@ def _replace_surname_after_pseudonym(text: str, replacements: list[Replacement])
         rest = match.group("rest")
         if match.start("rest") >= tail:
             return match.group(0)
+        before = match.string[max(0, match.start() - 3) : match.start()]
+        after = match.string[match.end() : match.end() + 40]
+        if re.search(r"[“\"«]\s*$", before) or _FIRM_AFTER.match(rest + after):
+            return match.group(0)  # dentro de uma firma: «“GG Portugal, S.A.”», «DD Silva Sociedade de Advogados»
         kept = []
         for word in re.findall(_CAP, rest):
-            if word in _NOT_NAME or len(word) < 3 or word in {"Lda", "Limitada", "Unipessoal", "Seguros", "Banco"}:
+            # Só um apelido conhecido: «II Volume», «I Série», «II Fundamentação» e as palavras das firmas ficam.
+            if word in _NOT_NAME or len(word) < 3 or word not in SURNAMES:
                 break
-            if word not in SURNAMES and re.search(rf"(?<![\w]){re.escape(word.lower())}(?![\w])", text):
-                break  # palavra comum («AA Recorrente»)
             kept.append(word)
         if not kept:
             return match.group(0)

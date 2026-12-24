@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from pathlib import Path
 
 from leis_portugal.cli import main
 from leis_portugal.services.anonimizacao import PublicNames, anonymize, initials, list_entities, remove_identifiers
@@ -455,3 +456,49 @@ def test_amostra_conta_os_processos_da_recolha_inteira(tmp_path):
     argumentos = ["anonimizar", "--entrada", str(amostra), "--saida", str(saida), "--sem-ner", "--minimo-processos", "3"]
     assert main([*argumentos, "--contar-em", str(inteira), "--entidades-de", str(inteira / ".entidades")]) == 0
     assert "Albano Quaresma" in (saida / "jstj.jsonl").read_text(encoding="utf-8")
+
+
+def test_terceira_amostra_as_cegas_da_dgsi():
+    # Padrões da 3.ª verificação às cegas (24/12/2026, n=198), com nomes, terras e números inventados.
+    from leis_portugal.services.anonimizacao import load_surnames
+
+    load_surnames(Path(__file__).resolve().parents[1] / "config" / "apelidos.txt")
+    cortar = [
+        ("prédio descrito na 1a Conservatória do Registo Predial de Braga sob o n.°01234 do Livro 56", "01234"),
+        ("descrito sob o n.º 345/19980101 – B, e", "345/19980101"),
+        ("descrito sob o n° 4455/Gualtar, e", "Gualtar"),
+        ("inscrito sob o art. 678-A e", "678"),
+        ("sob os art.os 345 urbano e 346 rústico", "346"),
+        ("o actual artigo 2345.º urbano da união das freguesias", "2345"),
+        ("conta titulada pela Autora, n.o 0123456789", "0123456789"),
+        ("utilizador do telemóvel n.º 912 345 678", "345"),
+        ("utilizador dos números de telemóvel 912345678 e 934567890", "934567890"),
+        ("com o n. o de arma 12345B", "12345B"),
+        ("o ciclomotor 1-ABC-12-34", "1-ABC-12-34"),
+        ("residiram em Ponte da Barca.", "Barca"),
+        ("natural da freguesia ..., concelho da Maia.", "Maia"),
+        ("nascido a ..., na Freguesia de Vilar, Barcelos.", "Barcelos"),
+        ("O menor FF nasceu na Suíça em 3 de Maio de 2010.", "2010"),
+        ("conhecido pelas alcunhas de «Zé Pequeno», «Pardal»", "Pardal"),
+        ("AA, residente em Valbom. Mais tarde, em Valbom, encontrou", "Valbom"),
+        ("a arguida AA Quintela encontrou o Quintela.", "Quintela"),
+        ("veículo matrícula 12-AB-34; o 12-AB-34 seguia", "12-AB-34"),
+    ]
+    for text, value in cortar:
+        clean, _ = anonymize(text)
+        assert value not in clean, (value, clean)
+    ficar = [
+        "os moradores de Fonte Velha, compartes do baldio",
+        "“GG Portugal, S.A.”",
+        "II Volume, p. 3",
+        "DD Ferreira Sociedade de Advogados",
+        "intentou, no Tribunal do Trabalho de Braga, a acção",
+        "lavrado no Cartório Notarial de Braga",
+        "Doc. n.º 10/ IX-36-10",
+        "por email para geral@seg-social.pt",
+        "subscritos em Junho de 2005",
+        "AA, residente em Valbom. Tribunal Judicial da Comarca de Valbom",
+    ]
+    for text in ficar:
+        clean, _ = anonymize(text)
+        assert text.split(".")[-1].strip() in clean if text.startswith("AA, residente") else clean == text, (text, clean)
