@@ -34,9 +34,7 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -129,7 +127,7 @@ Pelo que, a Assembleia Municipal, na sessão ordinária realizada em 23 de fever
 
 ###### Artigo 1.º — Objeto
 
-O presente regulamento estabelece as regras de funcionamento, participação e visita das Hortas Urbanas [nome].
+O presente regulamento estabelece as regras de funcionamento, participação e visita das Hortas Urbanas do Cartaxo.
 
 ###### Artigo 2.º — Objetivos
 
@@ -155,13 +153,13 @@ h) Possibilitar a realização de atividades, onde é possível redescobrir os v
 
 ###### Artigo 3.º — Localização
 
-1 - O projeto Hortas Urbanas [nome] será desenvolvido em parcelas de terrenos municipais ou de terceiros, as quais serão divulgadas à medida que forem sendo disponibilizados espaços adequados.
+1 - O projeto Hortas Urbanas do Cartaxo será desenvolvido em parcelas de terrenos municipais ou de terceiros, as quais serão divulgadas à medida que forem sendo disponibilizados espaços adequados.
 
 2 - Os terrenos onde serão implantadas as hortas são propriedade do Município do Cartaxo ou de terceiros que os disponibilizem para o efeito.
 
 ###### Artigo 4.º — Horário de funcionamento
 
-1 - As instalações da [nome] funcionam todos os dias da semana, das 08 horas às 21 horas e 30 minutos durante o horário de verão (entre o último domingo de março e o último domingo de outubro) e das 08 horas às 18 horas durante o horário de inverno (entre o último domingo de outubro e o último domingo de março).
+1 - As instalações da Horta Urbana funcionam todos os dias da semana, das 08 horas às 21 horas e 30 minutos durante o horário de verão (entre o último domingo de março e o último domingo de outubro) e das 08 horas às 18 horas durante o horário de inverno (entre o último domingo de outubro e o último domingo de março).
 
 2 - O horário de funcionamento encontra-se afixado e em lugar visível no exterior deste espaço municipal.
 

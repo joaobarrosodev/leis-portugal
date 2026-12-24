@@ -152,9 +152,9 @@ Pode candidatar-se a Utilizador das Hortas Urbanas qualquer Freguês, maior de i
 
 ###### Artigo 6.º — Atribuição das Hortas Urbanas
 
-1 - Aplicados os critérios de seleção, será aprovada a atribuição da [nome], pela Junta de Freguesia, mediante proposta do Presidente da Junta.
+1 - Aplicados os critérios de seleção, será aprovada a atribuição da Horta Urbana, pela Junta de Freguesia, mediante proposta do Presidente da Junta.
 
-2 - A atribuição, da [nome] renova -se, por períodos anuais, termo do prazo de um ano sobre a data em que adquiriu a condição de Utilizador ou se renovou a atribuição da [nome]
+2 - A atribuição, da Horta Urbana renova -se, por períodos anuais, termo do prazo de um ano sobre a data em que adquiriu a condição de Utilizador ou se renovou a atribuição da Horta Urbana
 
 ###### Artigo 7.º — Taxas
 
@@ -164,7 +164,7 @@ A taxa mensal devida pela ocupação das hortas urbanas é a prevista na Tabela 
 
 Os Utilizadores têm direito:
 
-a) A dispor de uma [nome] de terreno cultivável, com aproximadamente 150 m², para a prática de agricultura;
+a) A dispor de uma Horta Urbana de terreno cultivável, com aproximadamente 150 m², para a prática de agricultura;
 
 b) Ao uso comum de recursos, espaços e materiais, para a prática da atividade agrícola (sistemas de água);
 

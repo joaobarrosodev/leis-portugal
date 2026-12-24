@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1144095273:por
 title: Regulamento n.º 843/2026
 short_title: null
-summary: Aprova o Regulamento de Funcionamento da [nome].
+summary: Aprova o Regulamento de Funcionamento da Horta Comunitária.
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -34,9 +34,7 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -93,29 +91,29 @@ validation:
 
 # Regulamento n.º 843/2026
 
-Regulamento de Funcionamento da [nome]
+Regulamento de Funcionamento da Horta Comunitária
 
 Preâmbulo
 
-A [nome] da Freguesia de Praia da Vitória (Santa Cruz), concelho da Praia da Vitória, constitui-se, desde a sua criação, como um projeto de referência no âmbito da promoção da coesão social, da sustentabilidade ambiental e da melhoria da qualidade de vida da população. Ao longo de mais de uma década de funcionamento, este espaço tem vindo a proporcionar o acesso a práticas agrícolas sustentáveis, ao contacto com a natureza e ao reforço dos laços de solidariedade e entreajuda.
+A Horta Comunitária da Freguesia de Praia da Vitória (Santa Cruz), concelho da Praia da Vitória, constitui-se, desde a sua criação, como um projeto de referência no âmbito da promoção da coesão social, da sustentabilidade ambiental e da melhoria da qualidade de vida da população. Ao longo de mais de uma década de funcionamento, este espaço tem vindo a proporcionar o acesso a práticas agrícolas sustentáveis, ao contacto com a natureza e ao reforço dos laços de solidariedade e entreajuda.
 
 Decorridos cerca de onze anos sobre a sua implementação, importa proceder à atualização do respetivo regulamento, adequando-o à evolução da realidade social, às novas dinâmicas de utilização do espaço e às exigências atuais em matéria de gestão, sustentabilidade e participação cívica. A experiência adquirida ao longo deste período permite, assim, consolidar boas práticas, introduzir melhorias no funcionamento e garantir uma utilização mais eficiente, equitativa e responsável deste recurso comunitário.
 
-A [nome] continua a assumir um papel relevante na promoção de estilos de vida saudáveis, na valorização ambiental e na educação para a sustentabilidade, mantendo igualmente a sua vocação social, nomeadamente no apoio a cidadãos em situação de maior vulnerabilidade. Paralelamente, reforça-se a sua dimensão pedagógica e comunitária, enquanto espaço de aprendizagem, partilha de conhecimentos e promoção de cidadania ativa.
+A Horta Comunitária continua a assumir um papel relevante na promoção de estilos de vida saudáveis, na valorização ambiental e na educação para a sustentabilidade, mantendo igualmente a sua vocação social, nomeadamente no apoio a cidadãos em situação de maior vulnerabilidade. Paralelamente, reforça-se a sua dimensão pedagógica e comunitária, enquanto espaço de aprendizagem, partilha de conhecimentos e promoção de cidadania ativa.
 
-Neste contexto, e no âmbito das atribuições e competências das autarquias locais, designadamente no apoio a atividades de interesse social e na promoção do bem-estar das populações, a Junta de Freguesia de Praia da Vitória (Santa Cruz) entende ser necessário proceder à revisão do Regulamento de Funcionamento da [nome], garantindo a sua adequação às atuais necessidades e desafios.
+Neste contexto, e no âmbito das atribuições e competências das autarquias locais, designadamente no apoio a atividades de interesse social e na promoção do bem-estar das populações, a Junta de Freguesia de Praia da Vitória (Santa Cruz) entende ser necessário proceder à revisão do Regulamento de Funcionamento da Horta Comunitária, garantindo a sua adequação às atuais necessidades e desafios.
 
 Assim, ao abrigo do disposto nos artigos 112.º e 241.º da Constituição da República Portuguesa, bem como da legislação aplicável às autarquias locais, é elaborado o presente regulamento, o qual será submetido à aprovação dos órgãos competentes, nos termos legais em vigor.
 
 ###### Artigo 1.º — Objeto e Âmbito de Aplicação
 
-O presente regulamento estabelece as regras de participação e funcionamento da [nome] que se traduz na atribuição de lotes para cultivo de hortas, bem como as condições de utilização do equipamento à disposição dos utilizadores.
+O presente regulamento estabelece as regras de participação e funcionamento da Horta Comunitária que se traduz na atribuição de lotes para cultivo de hortas, bem como as condições de utilização do equipamento à disposição dos utilizadores.
 
 ###### Artigo 2.º — Caracterização e Objetivos
 
-1 - A [nome] consiste em lotes de terreno, propriedade da Junta de Freguesia, divididos em parcelas de utilização individual, que são cedidos aos interessados para criação de uma horta.
+1 - A Horta Comunitária consiste em lotes de terreno, propriedade da Junta de Freguesia, divididos em parcelas de utilização individual, que são cedidos aos interessados para criação de uma horta.
 
-2 - A [nome] tem como objetivos:
+2 - A Horta Comunitária tem como objetivos:
 
 a) Fortificar o sentimento de pertença local e promoção da identidade cultural e coletiva da comunidade;
 
@@ -143,7 +141,7 @@ d) Feira ou mercado social - Visa potenciar a criação de feiras destinadas à 
 
 ###### Artigo 4.º — Destinatários
 
-1 - Podem candidatar-se ao projeto da [nome] todos os residentes na Freguesia de Praia da Vitória (Santa Cruz) desde que demonstrem o interesse pela utilização das boas práticas ambientais e agrícolas, mediante preenchimento da ficha de candidatura a disponibilizar pela Junta de Freguesia.
+1 - Podem candidatar-se ao projeto da Horta Comunitária todos os residentes na Freguesia de Praia da Vitória (Santa Cruz) desde que demonstrem o interesse pela utilização das boas práticas ambientais e agrícolas, mediante preenchimento da ficha de candidatura a disponibilizar pela Junta de Freguesia.
 
 2 - São candidatos preferenciais à atribuição efetiva de lote:
 
@@ -271,7 +269,7 @@ n) Abandonar a parcela, considerando-se para o efeito, a ausência não justific
 
 ###### Artigo 10.º — Acordo de Utilização
 
-1 - A participação na [nome] implica a aceitação das normas do presente regulamento e a assinatura do Acordo de Utilização.
+1 - A participação na Horta Comunitária implica a aceitação das normas do presente regulamento e a assinatura do Acordo de Utilização.
 
 2 - O acordo de utilização celebrado ao abrigo do presente regulamento, será válido por um ano, a contar da data da sua assinatura, sendo passível de renovação por iguais períodos, sempre a pedido do utilizador.
 
@@ -283,7 +281,7 @@ n) Abandonar a parcela, considerando-se para o efeito, a ausência não justific
 
 ###### Artigo 11.º — Voluntário
 
-1 - Entende-se por voluntário o indivíduo que, é utilizador da [nome], que mantém os espaços comuns e que é o elo de ligação entre a Junta de Freguesia e os utilizadores da Horta, não sendo remunerado para o efeito.
+1 - Entende-se por voluntário o indivíduo que, é utilizador da Horta Comunitária, que mantém os espaços comuns e que é o elo de ligação entre a Junta de Freguesia e os utilizadores da Horta, não sendo remunerado para o efeito.
 
 2 - De forma a valorizar o trabalho voluntário, o mesmo fica isento do pagamento do consumo de água das suas parcelas, até 30m3 mensais.
 
@@ -293,7 +291,7 @@ n) Abandonar a parcela, considerando-se para o efeito, a ausência não justific
 
 ###### Artigo 12.º — Fiscalização e Penalidades
 
-1 - A fiscalização do disposto no regulamento compete aos funcionários afetos ao Projeto da [nome].
+1 - A fiscalização do disposto no regulamento compete aos funcionários afetos ao Projeto da Horta Comunitária.
 
 2 - O incumprimento pelo utilizador do disposto no presente regulamento, nomeadamente nos artigos 7.º e 8.º, pode levar à rescisão unilateral do Acordo de Utilização, por parte da Junta de Freguesia, sem que o incumpridor tenha direito a qualquer indemnização.
 
@@ -305,7 +303,7 @@ As dúvidas suscitadas na aplicação do presente regulamento, bem como as omiss
 
 ###### Artigo 14.º — Norma Revogatória
 
-Com a entrada em vigor do presente regulamento é revogado o anterior regulamento da [nome] e todas as disposições sobre a mesma matéria, na medida em que forem contrárias ao disposto no presente diploma.
+Com a entrada em vigor do presente regulamento é revogado o anterior regulamento da Horta Comunitária e todas as disposições sobre a mesma matéria, na medida em que forem contrárias ao disposto no presente diploma.
 
 ###### Artigo 15.º — Entrada em Vigor
 

@@ -34,9 +34,7 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -337,7 +335,7 @@ b) A entidade a quem se dirige a candidatura;
 
 c) A morada para entrega de candidaturas;
 
-d) A planta de localização e implantação da [nome], com número de parcelas e respetivas áreas;
+d) A planta de localização e implantação da Horta Comunitária, com número de parcelas e respetivas áreas;
 
 e) O modo de formalização das mesmas;
 

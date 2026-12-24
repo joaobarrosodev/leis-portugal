@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:116821055:por
 title: Declaração n.º 44/2018
 short_title: null
-summary: Correção material do quadro da Suspensão do Plano de Pormenor da Zona Industrial de [nome] do Plano Diretor Municipal
-  de Mira
+summary: Correção material do quadro da Suspensão do Plano de Pormenor da Zona Industrial de Mira e Parcial do Plano Diretor
+  Municipal de Mira
 jurisdiction: portugal
 territory: null
 document_type: declaracao
@@ -26,9 +26,7 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -99,7 +97,7 @@ validation:
 
 Raul José Rei Soares de Almeida, Presidente da Câmara Municipal de Mira, declara:
 
-Que a Câmara Municipal de Mira, em reunião ordinária de 09 de agosto de 2018 deliberou por unanimidade, em cumprimento de disposto no n.º 2 do artigo 122.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio que consubstancia o Regime Jurídico dos Instrumentos de Gestão Territorial, que se irá proceder, nos termos do disposto na alínea d) do n.º 1 do artigo 122.º do supramencionado diploma legal, à correção material, por correção de lapsos gramaticais, ortográficos, de cálculo ou de natureza análoga do Quadro da Suspensão do Plano de Pormenor da Zona Industrial de [nome] do Plano Diretor Municipal de Mira e estabelecimento de Medidas Preventivas - [Aviso n.º 6605/2018](https://diariodarepublica.pt/dr/detalhe/aviso/6605-2018-115333389), de 17 de maio e [Aviso n.º 7713/2018](https://diariodarepublica.pt/dr/detalhe/aviso/7713-2018-115472427), de 08 de junho, o qual segue em anexo.
+Que a Câmara Municipal de Mira, em reunião ordinária de 09 de agosto de 2018 deliberou por unanimidade, em cumprimento de disposto no n.º 2 do artigo 122.º do [Decreto-Lei n.º 80/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743), de 14 de maio que consubstancia o Regime Jurídico dos Instrumentos de Gestão Territorial, que se irá proceder, nos termos do disposto na alínea d) do n.º 1 do artigo 122.º do supramencionado diploma legal, à correção material, por correção de lapsos gramaticais, ortográficos, de cálculo ou de natureza análoga do Quadro da Suspensão do Plano de Pormenor da Zona Industrial de Mira e Parcial do Plano Diretor Municipal de Mira e estabelecimento de Medidas Preventivas - [Aviso n.º 6605/2018](https://diariodarepublica.pt/dr/detalhe/aviso/6605-2018-115333389), de 17 de maio e [Aviso n.º 7713/2018](https://diariodarepublica.pt/dr/detalhe/aviso/7713-2018-115472427), de 08 de junho, o qual segue em anexo.
 
 Mais declara que foi deliberado submeter o assunto à Assembleia Municipal, a qual o aprovou, por unanimidade, em sessão ordinária realizada em 27 de setembro de 2018.
 

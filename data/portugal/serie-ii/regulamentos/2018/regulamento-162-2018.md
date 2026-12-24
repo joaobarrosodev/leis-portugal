@@ -178,7 +178,7 @@ h) Gestor do projeto - trabalhador do Município responsável pela gestão do es
 
 i) Grupo de Utilizadores - Conjunto de utilizadores que partilham equipamentos de utilização comum;
 
-j) [nome]/Comunitária - Espaço cultivado sem a utilização de qualquer produto químico de síntese, através do uso de práticas agrícolas tradicionais e ou em meio de produção biológica;
+j) Horta Urbana/Comunitária - Espaço cultivado sem a utilização de qualquer produto químico de síntese, através do uso de práticas agrícolas tradicionais e ou em meio de produção biológica;
 
 k) Hortas/talhões pedagógicos - Espaço destinado à formação dos utilizadores, onde se realizam ações de formação, educação e sensibilização;
 

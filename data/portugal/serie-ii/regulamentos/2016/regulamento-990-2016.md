@@ -25,9 +25,7 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -484,7 +482,7 @@ A Residência comemora o seu aniversário a 31 de janeiro.
 
 ###### Artigo 15.º — Plano de segurança interno da URMB
 
-O "Anexo IX - Responsabilidades dos Residentes em [morada]", do Plano de Segurança interna da RESAS, que se junta, é parte integrante deste Regulamento.
+O "Anexo IX - Responsabilidades dos Residentes em SCI", do Plano de Segurança interna da RESAS, que se junta, é parte integrante deste Regulamento.
 
 ###### Artigo 16.º — Disposições Finais
 
@@ -498,7 +496,7 @@ Aprovado em Reunião de CAS em 4 de julho de 2016
 
 Plano de segurança interno da URMB
 
-## ANEXO IX — Responsabilidades dos residentes em [morada]
+## ANEXO IX — Responsabilidades dos residentes em SCI
 
 Os residentes devem cumprir os procedimentos de exploração e utilização definidos pelo Responsável de Segurança para a URMB e reportar qualquer falha, anomalia ou sugestão de melhoria.
 

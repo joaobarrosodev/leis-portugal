@@ -2685,7 +2685,7 @@ Matrícula e inscrição
 
 2 - No ato de matrícula, o IPS pode solicitar aos/às candidatos/as os originais da documentação submetida no formulário online da DGES, quando existam dúvidas sobre a sua autenticidade.
 
-3 - Candidatos/as residentes nas [morada] e da Madeira podem realizar a matrícula e inscrição no prazo especial fixado por despacho do/a Diretor/a-Geral do Ensino Superior, desde que, até ao fim do prazo normal, entreguem, no Gabinete de Acesso ao Ensino Superior da Região Autónoma respetiva, uma declaração de intenção de matrícula e inscrição na vaga em que foram colocados/as.
+3 - Candidatos/as residentes nas Regiões Autónomas dos Açores e da Madeira podem realizar a matrícula e inscrição no prazo especial fixado por despacho do/a Diretor/a-Geral do Ensino Superior, desde que, até ao fim do prazo normal, entreguem, no Gabinete de Acesso ao Ensino Superior da Região Autónoma respetiva, uma declaração de intenção de matrícula e inscrição na vaga em que foram colocados/as.
 
 4 - Os responsáveis pelos Gabinetes de Acesso ao Ensino Superior das Regiões Autónomas respetivas remetem as declarações a que se refere o número anterior às instituições de ensino superior em causa no prazo fixado por despacho do/a Diretor/a-Geral do Ensino Superior.
 

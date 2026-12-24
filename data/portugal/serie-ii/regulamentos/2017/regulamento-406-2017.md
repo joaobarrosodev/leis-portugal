@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:107791351:por
 title: Regulamento n.º 406/2017
 short_title: null
-summary: Regulamento da [nome] da Figueira da Foz
+summary: Regulamento da Marina do Porto da Figueira da Foz
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -25,9 +25,7 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -95,17 +93,17 @@ validation:
 
 # Regulamento n.º 406/2017
 
-O Conselho de Administração da APFF - Administração do Porto da Figueira da Foz, S. A., no uso das competências que lhe são conferidas pelo artigo 4.º do [Decreto-Lei n.º 210/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2008-439131), de 3 de novembro e pela alínea c) do n.º 2, do artigo 11.º dos Estatutos que lhe são anexos, na sua reunião de 20 de julho de 2017, deliberou aprovar o Regulamento da [nome] da Figueira da Foz, em anexo.
+O Conselho de Administração da APFF - Administração do Porto da Figueira da Foz, S. A., no uso das competências que lhe são conferidas pelo artigo 4.º do [Decreto-Lei n.º 210/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2008-439131), de 3 de novembro e pela alínea c) do n.º 2, do artigo 11.º dos Estatutos que lhe são anexos, na sua reunião de 20 de julho de 2017, deliberou aprovar o Regulamento da Marina do Porto da Figueira da Foz, em anexo.
 
 24 de julho de 2017. - O Presidente do Conselho de Administração, João Pedro Tarujo de Almeida Braga da Cruz.
 
-Regulamento da [nome] da Figueira da Foz
+Regulamento da Marina do Porto da Figueira da Foz
 
 ### CAPÍTULO I — Disposições gerais
 
 ###### Artigo 1.º — Objeto
 
-O presente Regulamento estabelece as regras e procedimentos a observar na utilização e exploração da [nome] da Figueira da Foz, doravante designada por "Marina".
+O presente Regulamento estabelece as regras e procedimentos a observar na utilização e exploração da Marina do Porto da Figueira da Foz, doravante designada por "Marina".
 
 ###### Artigo 2.º — Âmbito
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:2553695:por
 title: Regulamento n.º 467/2012
 short_title: null
-summary: Regulamento Municipal de Gestão e Funcionamento da [nome]
+summary: Regulamento Municipal de Gestão e Funcionamento da Horta Pedagógica e Comunitária de Vizela
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -35,9 +35,7 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -110,19 +108,19 @@ validation:
 
 # Regulamento n.º 467/2012
 
-Para os devidos efeitos se torna público que o Regulamento Municipal de Gestão e Funcionamento da [nome], aprovado em Reunião de Câmara de 02 de agosto de 2012 e na sessão de Assembleia Municipal de 21 setembro 2012.
+Para os devidos efeitos se torna público que o Regulamento Municipal de Gestão e Funcionamento da Horta Pedagógica e Comunitária de Vizela, aprovado em Reunião de Câmara de 02 de agosto de 2012 e na sessão de Assembleia Municipal de 21 setembro 2012.
 
 26 de setembro de 2012. - O Presidente da Câmara, Dinis Manuel da Silva Costa.
 
-Regulamento Municipal de Gestão e Funcionamento da [nome]
+Regulamento Municipal de Gestão e Funcionamento da Horta Pedagógica e Comunitária de Vizela
 
 Preâmbulo
 
-Num Concelho em que a aposta fundamental passa pelo crescimento sustentável, a edificação de uma [nome] acaba por ser mais um passo no caminho do desenvolvimento ecológico. A criação de espaços verdes é primordial ao bem-estar das populações e, sendo Vizela uma referência na aposta da qualidade de vida, este novo espaço vem trazer um novo dinamismo social à Cidade.
+Num Concelho em que a aposta fundamental passa pelo crescimento sustentável, a edificação de uma Horta Pedagógica acaba por ser mais um passo no caminho do desenvolvimento ecológico. A criação de espaços verdes é primordial ao bem-estar das populações e, sendo Vizela uma referência na aposta da qualidade de vida, este novo espaço vem trazer um novo dinamismo social à Cidade.
 
 Uma das premissas adjacentes ao título de Cittaslow é o desenvolvimento sustentado através do que a natureza tem de melhor para oferecer. E, numa altura de crise, a produção de alimentos poderá traduzir-se numa mais-valia fundamental para os vizelenses, que têm, assim, um espaço para o cultivo de bens agrícolas de forma saudável e biológica.
 
-Numa dicotomia entre a consciência ambiental e a responsabilidade social, a [nome] pretende ser, assim, um local de descontração e socialização. Indissociáveis, a preservação do meio-ambiente e o altruísmo de cada um de nós, para que o ar que respiramos e a terra de onde provêm os nossos alimentos sejam, cada vez mais, livres de poluição, terão que ser a base do nosso pensamento diário.
+Numa dicotomia entre a consciência ambiental e a responsabilidade social, a Horta Pedagógica de Vizela pretende ser, assim, um local de descontração e socialização. Indissociáveis, a preservação do meio-ambiente e o altruísmo de cada um de nós, para que o ar que respiramos e a terra de onde provêm os nossos alimentos sejam, cada vez mais, livres de poluição, terão que ser a base do nosso pensamento diário.
 
 Assim, faz sentido potenciar espaços de agricultura tradicional e biológica, como forma de garantir a sustentabilidade ambiental dos espaços. Em Vizela, apostamos, ainda, na componente social, disponibilizando talhões a agregados familiares com carências económicas e a instituições particulares de Solidariedade Social.
 
@@ -136,11 +134,11 @@ O presente Regulamento é elaborado ao abrigo do disposto no artigo 241.º da Co
 
 ###### Artigo 2.º — Objeto
 
-O presente Regulamento estabelece as regras de participação, visita e funcionamento da [nome], adiante designada por [nome], propriedade do Município de Vizela.
+O presente Regulamento estabelece as regras de participação, visita e funcionamento da Horta Pedagógica e Comunitária de Vizela, adiante designada por Horta Pedagógica, propriedade do Município de Vizela.
 
 ###### Artigo 3.º — Finalidade
 
-A [nome] tem como finalidade:
+A Horta Pedagógica tem como finalidade:
 
 a) Sensibilizar e educar a população para o respeito pela natureza, em particular pela defesa do ambiente;
 
@@ -156,9 +154,9 @@ a) Aprendiz - pessoa ou entidade que vai aprender a arte de cultivar de acordo c
 
 b) Gestor - pessoa ou entidade responsável pela gestão do espaço;
 
-c) [nome] - espaço cultivado sem a utilização de produtos químicos de síntese, em meio de produção biológica e promovendo os ecossistemas naturais;
+c) Horta Biológica - espaço cultivado sem a utilização de produtos químicos de síntese, em meio de produção biológica e promovendo os ecossistemas naturais;
 
-d) [nome] - espaço organizado em que se cultivam legumes, hortaliças, plantas aromáticas e medicinais e espécies frutícolas, e se promovem ações de informação e sensibilização, constituindo um instrumento de educação ambiental e de ensino das ciências da natureza, através de trabalho e convívio na horta;
+d) Horta Pedagógica - espaço organizado em que se cultivam legumes, hortaliças, plantas aromáticas e medicinais e espécies frutícolas, e se promovem ações de informação e sensibilização, constituindo um instrumento de educação ambiental e de ensino das ciências da natureza, através de trabalho e convívio na horta;
 
 e) Talhão - terreno demarcado fisicamente para a cultura;
 
@@ -166,67 +164,67 @@ f) Utilizador - pessoa que cultiva e mantém o talhão que lhe foi atribuído cu
 
 ###### Artigo 5.º — Localização
 
-A [nome] localiza-se na Quinta da Barrosa, Rua Amália Rodrigues, freguesia de Caldas de Vizela (S. Miguel), concelho de Vizela, e possui uma área de 5.443,00 m2.
+A Horta Pedagógica localiza-se na Quinta da Barrosa, Rua Amália Rodrigues, freguesia de Caldas de Vizela (S. Miguel), concelho de Vizela, e possui uma área de 5.443,00 m2.
 
 ###### Artigo 6.º — Horário de funcionamento e de visita
 
-1 - As instalações da [nome] funcionam todos os dias da semana, no horário das 08.00 às 18.00, podendo ser ajustadas em função das necessidades.
+1 - As instalações da Horta Pedagógica funcionam todos os dias da semana, no horário das 08.00 às 18.00, podendo ser ajustadas em função das necessidades.
 
 2 - O horário de funcionamento encontra-se afixado em lugar visível no exterior deste espaço municipal.
 
-3 - As visitas de grupo, no âmbito de atividades de [nome], poderão ser condicionadas a horários específicos e sujeitas a marcação prévia.
+3 - As visitas de grupo, no âmbito de atividades de Horta Pedagógicas, poderão ser condicionadas a horários específicos e sujeitas a marcação prévia.
 
-### Capítulo II — Organização e funcionamento da [nome]
+### Capítulo II — Organização e funcionamento da Horta Pedagógica
 
 #### Secção I — Disposições gerais
 
 ###### Artigo 7.º — Equipa de Educação/Animação
 
-O planeamento das atividades pedagógicas e lúdicas da [nome] é assegurado pelos serviços do Município de Vizela.
+O planeamento das atividades pedagógicas e lúdicas da Horta Pedagógica é assegurado pelos serviços do Município de Vizela.
 
-###### Artigo 8.º — Programação de Atividades da [nome]
+###### Artigo 8.º — Programação de Atividades da Horta Pedagógica
 
-1 - A [nome] disponibiliza ao longo do ano diversas atividades, organizadas segundo uma programação, as quais são classificadas como oferta regular, semanas temáticas e datas comemorativas, respetivamente.
+1 - A Horta Pedagógica disponibiliza ao longo do ano diversas atividades, organizadas segundo uma programação, as quais são classificadas como oferta regular, semanas temáticas e datas comemorativas, respetivamente.
 
-2 - A Programação da [nome] apresenta-se ao público dividida em três grandes grupos:
+2 - A Programação da Horta Pedagógica apresenta-se ao público dividida em três grandes grupos:
 
 a) Atividades destinadas ao público escolar, associativo ou similar;
 
 b) Atividades destinadas às famílias e ao público em geral;
 
-c) Programa de festas na [nome].
+c) Programa de festas na Horta Pedagógica.
 
-3 - A responsabilidade da preparação e organização dos eventos na [nome] é da competência dos Serviços do Município de Vizela.
+3 - A responsabilidade da preparação e organização dos eventos na Horta Pedagógica é da competência dos Serviços do Município de Vizela.
 
 ###### Artigo 9.º — Participação e inscrição
 
-1 - Qualquer cidadão pode candidatar-se, através de inscrição, para que lhe seja atribuído um talhão na [nome] para cultivar legumes, hortaliças, entre outras espécies vegetais, produzindo bens, preferencialmente, para consumo próprio.
+1 - Qualquer cidadão pode candidatar-se, através de inscrição, para que lhe seja atribuído um talhão na Horta Pedagógica para cultivar legumes, hortaliças, entre outras espécies vegetais, produzindo bens, preferencialmente, para consumo próprio.
 
-2 - A [nome] dispõe de um plano de atividades, agendadas e divulgadas nos meios de informação do Município de Vizela, sendo que o público interessado deve efetuar a sua inscrição contactando os serviços responsáveis até 5 dias úteis antes do início da atividade, e é efetivada após confirmação escrita (via e-mail ou fax) pelos serviços.
+2 - A Horta Pedagógica dispõe de um plano de atividades, agendadas e divulgadas nos meios de informação do Município de Vizela, sendo que o público interessado deve efetuar a sua inscrição contactando os serviços responsáveis até 5 dias úteis antes do início da atividade, e é efetivada após confirmação escrita (via e-mail ou fax) pelos serviços.
 
 3 - O número máximo de participantes em cada atividade será definido mediante o tipo de programa a desenvolver.
 
-###### Artigo 10.º — Vigilância e Acompanhamento das Atividades na [nome]
+###### Artigo 10.º — Vigilância e Acompanhamento das Atividades na Horta Pedagógica
 
 1 - Os grupos de visitantes, menores de 12 anos, devem fazer-se acompanhar de um adulto que se responsabilize pela sua vigilância e segurança.
 
-2 - Os pais, educadores ou outros acompanhantes das crianças, devem permanecer junto destas enquanto estiverem envolvidas nas atividades que ali se realizem, e zelar para que não perturbem o normal funcionamento da [nome].
+2 - Os pais, educadores ou outros acompanhantes das crianças, devem permanecer junto destas enquanto estiverem envolvidas nas atividades que ali se realizem, e zelar para que não perturbem o normal funcionamento da Horta Pedagógica.
 
-###### Artigo 11.º — Organização Geral do Recinto da [nome]
+###### Artigo 11.º — Organização Geral do Recinto da Horta Pedagógica
 
-1 - A organização do espaço da [nome] está diretamente relacionada com as finalidades definidas no artigo 3.º do presente Regulamento.
+1 - A organização do espaço da Horta Pedagógica está diretamente relacionada com as finalidades definidas no artigo 3.º do presente Regulamento.
 
-2 - O espaço da [nome] está dotado de várias zonas e equipamentos, designadamente:
+2 - O espaço da Horta Pedagógica está dotado de várias zonas e equipamentos, designadamente:
 
-a) A receção, onde se disponibiliza um formulário próprio, em que os visitantes e utilizadores deverão expor as sugestões, relativas a quaisquer aspetos, que envolvam o funcionamento da [nome];
+a) A receção, onde se disponibiliza um formulário próprio, em que os visitantes e utilizadores deverão expor as sugestões, relativas a quaisquer aspetos, que envolvam o funcionamento da Horta Pedagógica;
 
 b) A sala de atividades lúdicas para a realização de múltiplas atividades, exposições temáticas e ateliers/oficinas de trabalho monitorizados por um técnico especializado;
 
-c) O armazém, onde se guarda a maquinaria e as ferramentas de uso da [nome];
+c) O armazém, onde se guarda a maquinaria e as ferramentas de uso da Horta Pedagógica;
 
 d) Os canteiros, onde se efetuarão tarefas de preparar a terra, semear, mondar, sachar e regar e onde o visitante e o utilizador podem, desta forma, acompanhar o crescimento e a maturação das espécies hortícolas, frutícolas, aromáticas e medicinais;
 
-e) O cantinho da compostagem, é constituído por um espaço que alberga um ou mais compostores e que permite aos visitantes e utilizadores observar o processo de decomposição de resíduos orgânicos, chamado "composto", para o subsequente enriquecimento do solo da [nome].
+e) O cantinho da compostagem, é constituído por um espaço que alberga um ou mais compostores e que permite aos visitantes e utilizadores observar o processo de decomposição de resíduos orgânicos, chamado "composto", para o subsequente enriquecimento do solo da Horta Pedagógica.
 
 f) O pomar, onde existirão várias espécies arbustivas e subarbustivas da região;
 
@@ -238,17 +236,17 @@ h) Zona de circulação, descanso e convívio/lazer.
 
 1 - A cada utilizador será atribuído um talhão, de acordo com a Planta Anexo I ao presente Regulamento.
 
-2 - A delimitação de cada talhão é efetuada pelos responsáveis da [nome].
+2 - A delimitação de cada talhão é efetuada pelos responsáveis da Horta Pedagógica.
 
-###### Artigo 13.º — Destino dos produtos cultivados na [nome]
+###### Artigo 13.º — Destino dos produtos cultivados na Horta Pedagógica
 
 1 - Os produtos cultivados pelos Serviços do Município de Vizela serão entregues ao Programa Alimentar, para apoiar famílias carenciadas.
 
-2 - Os produtos cultivados pelos utilizadores deverão ser, preferencialmente, utilizados para consumo próprio, sendo, por isso, proibida a sua venda no espaço da [nome].
+2 - Os produtos cultivados pelos utilizadores deverão ser, preferencialmente, utilizados para consumo próprio, sendo, por isso, proibida a sua venda no espaço da Horta Pedagógica.
 
 ###### Artigo 14.º — Apoio geral aos visitantes e utilizadores
 
-1 - Serão disponibilizadas, na [nome], as condições adequadas à realização das atividades agendadas no âmbito da formação.
+1 - Serão disponibilizadas, na Horta Pedagógica, as condições adequadas à realização das atividades agendadas no âmbito da formação.
 
 2 - As sementes e plantas serão fornecidas gratuitamente, de acordo com a disponibilidade dos serviços, às Escolas do Concelho, após apresentação prévia do necessário requerimento que deverá ser acompanhado de uma breve memória descritiva do projeto pedagógico que pretendem desenvolver.
 
@@ -292,7 +290,7 @@ e) Utilizar a água de rega de forma racional;
 
 f) Dar início às práticas agrícolas até 1 mês após entrega do talhão e respetiva assinatura do Acordo de Utilização, mantendo a horta em produção;
 
-g) Acatar e respeitar todas as recomendações e indicações prestadas pelo pessoal de serviço na [nome];
+g) Acatar e respeitar todas as recomendações e indicações prestadas pelo pessoal de serviço na Horta Pedagógica;
 
 h) Divulgar e disseminar as práticas de compostagem caseira, agricultura biológica e consumo sustentável;
 
@@ -316,17 +314,17 @@ q) Avisar os responsáveis se verificarem qualquer irregularidade que contrarie 
 
 r) Executar as tarefas de acordo com as indicações do gestor quando se encontrem a participar nas atividades de compostagem;
 
-s) Informar, de imediato, o pessoal de serviço na [nome], em caso de acidente;
+s) Informar, de imediato, o pessoal de serviço na Horta Pedagógica, em caso de acidente;
 
-t) Assumir a total responsabilidade pelos acidentes pessoais ou provocados a terceiros, no âmbito da utilização da [nome].
+t) Assumir a total responsabilidade pelos acidentes pessoais ou provocados a terceiros, no âmbito da utilização da Horta Pedagógica.
 
-2 - Os pais, educadores ou outros acompanhantes de crianças devem permanecer junto destas e zelar para que não perturbem o normal funcionamento da [nome].
+2 - Os pais, educadores ou outros acompanhantes de crianças devem permanecer junto destas e zelar para que não perturbem o normal funcionamento da Horta Pedagógica.
 
-3 - Os visitantes devem permanecer nas zonas de circulação e de descaço/lazer, só podendo aceder aos talhões ou outras zonas específicas da [nome], mediante autorização do respetivo utilizador, coordenador, gestor ou representante.
+3 - Os visitantes devem permanecer nas zonas de circulação e de descaço/lazer, só podendo aceder aos talhões ou outras zonas específicas da Horta Pedagógica, mediante autorização do respetivo utilizador, coordenador, gestor ou representante.
 
 ###### Artigo 17.º — Proibições
 
-1 - Nos espaços da [nome] não é permitida:
+1 - Nos espaços da Horta Pedagógica não é permitida:
 
 a) A entrada no recinto a pessoas acompanhadas de animais de estimação, com exceção de cães-guia;
 
@@ -338,7 +336,7 @@ d) A instalação de árvores ou arbustos de grande porte;
 
 e) A circulação pelos espaços de acesso restrito, nomeadamente no edifício de apoio (gabinetes de trabalho) e nos espaços cultivados;
 
-f) A entrada e circulação na [nome] de qualquer veículo motorizado, sem autorização do Município de Vizela;
+f) A entrada e circulação na Horta Pedagógica de qualquer veículo motorizado, sem autorização do Município de Vizela;
 
 g) A edificação de quaisquer estruturas ou pavimentos impermeáveis;
 
@@ -354,21 +352,21 @@ l) Recorrer a terceiros para o cultivo do talhão, com a exceção de membros do
 
 m) Ceder o talhão a terceiros.
 
-2 - Quem ingressar no recinto da [nome] de forma ilegal ou provocar distúrbios de qualquer ordem está obrigado a abandonar o mesmo.
+2 - Quem ingressar no recinto da Horta Pedagógica de forma ilegal ou provocar distúrbios de qualquer ordem está obrigado a abandonar o mesmo.
 
-### Capítulo III — Utilização da [nome]
+### Capítulo III — Utilização da Horta Pedagógica
 
 #### Secção I — Disposições gerais
 
 ###### Artigo 18.º — Condições de admissão
 
-1 - Pode candidatar-se a utilizador da [nome] qualquer cidadão residente no Município de Vizela, com o limite máximo de um talhão por agregado familiar, escola ou instituição, que pretenda ter uma horta biológica para produção de bens para consumo próprio.
+1 - Pode candidatar-se a utilizador da Horta Pedagógica qualquer cidadão residente no Município de Vizela, com o limite máximo de um talhão por agregado familiar, escola ou instituição, que pretenda ter uma horta biológica para produção de bens para consumo próprio.
 
 2 - Os candidatos a utilizadores poderão fazer a sua inscrição, presencialmente, no edifício do Turismo (Rua Dr. Alfredo Pinto) ou no edifício dos serviços (Rua Dr. Abílio Torres), ou via internet, preenchendo o formulário Anexo II ao presente Regulamento.
 
 ###### Artigo 19.º — Seleção dos utilizadores
 
-1 - A aceitação dos candidatos é da responsabilidade dos Serviços do Município de Vizela, que podem recusar qualquer inscrição que não se ajuste ao âmbito da atividade realizada na [nome].
+1 - A aceitação dos candidatos é da responsabilidade dos Serviços do Município de Vizela, que podem recusar qualquer inscrição que não se ajuste ao âmbito da atividade realizada na Horta Pedagógica.
 
 2 - A seleção dos utilizadores será efetuada de acordo com os seguintes critérios:
 
@@ -392,9 +390,9 @@ c) Educação.
 
 ###### Artigo 20.º — Normas
 
-1 - Os visitantes da [nome] devem cumprir as normas constantes deste Regulamento.
+1 - Os visitantes da Horta Pedagógica devem cumprir as normas constantes deste Regulamento.
 
-2 - A participação dos utilizadores da [nome] implica a aceitação das normas do presente Regulamento, a assinatura de um Acordo de Utilização, bem como a renúncia a qualquer tipo de indemnização por quaisquer benfeitorias, eventualmente, introduzidas no talhão concedido.
+2 - A participação dos utilizadores da Horta Pedagógica implica a aceitação das normas do presente Regulamento, a assinatura de um Acordo de Utilização, bem como a renúncia a qualquer tipo de indemnização por quaisquer benfeitorias, eventualmente, introduzidas no talhão concedido.
 
 3 - O Município de Vizela não se responsabiliza sob qualquer forma pelos prejuízos decorrentes da ocorrência de eventuais furtos, roubos ou atos de vandalismo praticados por terceiros, os quais deverão ser participados às forças de segurança pública.
 
@@ -416,7 +414,7 @@ A utilização de um talhão de terreno cultivável constante do presente Regula
 
 ###### Artigo 23.º — Pagamento das Taxas
 
-1 - Os utilizadores da [nome] devem proceder ao pagamento das respetivas taxas junto da Tesouraria do Município de Vizela, sendo o pagamento referente ao primeiro ano de utilização, efetuado antes do início da mesma.
+1 - Os utilizadores da Horta Pedagógica devem proceder ao pagamento das respetivas taxas junto da Tesouraria do Município de Vizela, sendo o pagamento referente ao primeiro ano de utilização, efetuado antes do início da mesma.
 
 2 - Os pagamentos em atraso sofrerão os acréscimos previstos no Regulamento e Tabela de Taxas Municipais.
 
@@ -436,7 +434,7 @@ b) Instituições de Solidariedade Social.
 
 ###### Artigo 25.º — Fiscalização
 
-A fiscalização do disposto, no presente Regulamento, compete aos funcionários ao serviço da [nome].
+A fiscalização do disposto, no presente Regulamento, compete aos funcionários ao serviço da Horta Pedagógica.
 
 ###### Artigo 26.º — Contraordenações
 
@@ -470,7 +468,7 @@ Com a entrada em vigor do presente Regulamento, ficam automaticamente revogadas 
 
 O presente Regulamento entra em vigor 15 dias após a sua publicação, nos termos da lei.
 
-Pedido de Concessão de talhão na [nome]
+Pedido de Concessão de talhão na Horta Pedagógica
 
 [(ver documento original)](https://files.diariodarepublica.pt/2s/2012/11/217000000/3679536798.pdf)
 

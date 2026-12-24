@@ -129,7 +129,7 @@ Nota Justificativa
 
 O presente regulamento atualiza e uniformiza as regras de acesso e de utilização dos talhões hortícolas em parques hortícolas municipais, considerados equipamentos de serviço à população.
 
-O Município de Almada conta atualmente com 4 (quatro) Hortas Municipais em São João Caparica, na Quinta do Texugo, no Laranjeiro e na Quinta do Almaraz, estando em preparação a abertura da [nome] da Costa de Caparica, integrada no projeto do Agroparque das Terras da Costa e Mar. Outras localizações estão previstas.
+O Município de Almada conta atualmente com 4 (quatro) Hortas Municipais em São João Caparica, na Quinta do Texugo, no Laranjeiro e na Quinta do Almaraz, estando em preparação a abertura da Horta Municipal da Costa de Caparica, integrada no projeto do Agroparque das Terras da Costa e Mar. Outras localizações estão previstas.
 
 No âmbito da administração local, a [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, na sua atual redação, que aprova o Regime Jurídico das Autarquias Locais (RJAL), atribui aos municípios competência para administrar e dispor dos bens integrantes do seu domínio público e do seu domínio privado, bem como para licenciar a respetiva utilização por terceiros. Esta competência abrange a autorização de ocupações e utilizações do espaço público ou de bens municipais para fins diversos, incluindo atividades agrícolas ou de cultivo.
 
@@ -305,7 +305,7 @@ d) O período de receção de propostas, que não pode ser inferior a 20 (vinte)
 
 ###### Artigo 7.º — Critérios de ordenação dos candidatos
 
-1 - A ordenação dos candidatos à atribuição de um talhão hortícola é efetuada unicamente com base numa lista ordenada por ordem crescente (da menor para a maior) da distância linear entre a morada de residência fiscal ou morada da sede no caso de se tratar de pessoa coletiva e o centroide gerado para cada [nome], medida em software de informação geográfica.
+1 - A ordenação dos candidatos à atribuição de um talhão hortícola é efetuada unicamente com base numa lista ordenada por ordem crescente (da menor para a maior) da distância linear entre a morada de residência fiscal ou morada da sede no caso de se tratar de pessoa coletiva e o centroide gerado para cada Horta Municipal, medida em software de informação geográfica.
 
 2 - Em caso de empate, é privilegiado o candidato que se inclua no n.º 2 do artigo 10.º e que tenha submetido juntamente com o formulário os documentos comprovativos da sua condição (constantes no n.º 3 do artigo 10.º).
 
@@ -689,7 +689,7 @@ Quais? (Ex: RSI, Complemento Solidário, etc.)
 
 Algum membro do seu agregado familiar oÉ também candidato à atribuição de talhão neste ano? [Sim/Não]
 
-Já tem um talhão atribuído numa qualquer [nome] do Município de Almada? [Sim/Não]
+Já tem um talhão atribuído numa qualquer Horta Municipal do Município de Almada? [Sim/Não]
 
 3 - Candidatura e Experiência Agrícola
 
@@ -765,7 +765,7 @@ O Utilizador,
 
 ___ ___ ___ ___ ___
 
-## ANEXO III — Minuta de Rescisão do Acordo de Utilização de [nome]
+## ANEXO III — Minuta de Rescisão do Acordo de Utilização de Horta Municipal
 
 Assunto: Cessação/Rescisão do Acordo de Utilização de Talhão n.º ___, localizado no Parque Hortícola de ___.
 
@@ -789,9 +789,9 @@ Pelo Município de Almada (conforme deliberado pela proposta ___ em reunião de 
 
 1 - Características do espaço destinado às Hortas/Talhões hortícolas
 
-a) A [nome] está localizada na Travessa do Castelo, na União de freguesias Almada, Cova da Piedade, Pragal e Cacilhas;
+a) A Horta Municipal do Sítio Arqueológico da Quinta do Almaraz está localizada na Travessa do Castelo, na União de freguesias Almada, Cova da Piedade, Pragal e Cacilhas;
 
-b) A [nome] tem uma área de implantação aproximada de 7200 m2;
+b) A Horta Municipal do Sítio Arqueológico da Quinta do Almaraz tem uma área de implantação aproximada de 7200 m2;
 
 c) A área para uso agrícola é aproximadamente de 6000 m2;
 
@@ -838,13 +838,13 @@ A implantação de Hortas Municipais no espaço do Sítio Arqueológico da Quint
 
 3.2.4 - A edificação, instalação ou permanência de quaisquer estruturas fixas ou amovíveis, permanentes ou temporárias, designadamente estufas, estufins, abrigos, roulottes, atrelados, estruturas em plástico, pedra, cartão, chapa, madeira ou outros materiais precários, bem como quaisquer elementos que desqualifiquem o espaço, nos talhões, caminhos ou restantes áreas do sítio arqueológico, salvo autorização expressa da Câmara Municipal de Almada.
 
-3.3 - Deveres específicos adicionais para os utilizadores da [nome] (acompanhantes, visitantes ou utilizadores das hortas municipais)
+3.3 - Deveres específicos adicionais para os utilizadores da Horta Municipal do Sítio Arqueológico da Quinta do Almaraz (acompanhantes, visitantes ou utilizadores das hortas municipais)
 
-3.3.1 - Cumprir uma utilização respeitosa do espaço da [nome], principalmente no que respeita à relação com os elementos arqueológicos associados à presença histórica de outras culturas na região de Almada e presentes neste espaço;
+3.3.1 - Cumprir uma utilização respeitosa do espaço da Horta Municipal, principalmente no que respeita à relação com os elementos arqueológicos associados à presença histórica de outras culturas na região de Almada e presentes neste espaço;
 
-3.3.2 - Não descaracterizar o espaço da [nome] ou o talhão sob qualquer forma com colocação de, por ex., vasos, potes, uso de pedras como ornamentos, blocos de cimento ou tijolo, baldes;
+3.3.2 - Não descaracterizar o espaço da Horta Municipal ou o talhão sob qualquer forma com colocação de, por ex., vasos, potes, uso de pedras como ornamentos, blocos de cimento ou tijolo, baldes;
 
-3.3.3 - Não descaracterizar o espaço da [nome] ou o talhão deixando fardos de palha, pilhas de estrume ensacadas ou a céu aberto durante mais do que 7 dias consecutivos por aplicar;
+3.3.3 - Não descaracterizar o espaço da Horta Municipal ou o talhão deixando fardos de palha, pilhas de estrume ensacadas ou a céu aberto durante mais do que 7 dias consecutivos por aplicar;
 
 3.3.4 - Abster-se de circular fora das áreas designadas ou de aceder a qualquer área técnica ou expositiva, mantendo uma atitude vigilante pela proteção geral deste património comum;
 

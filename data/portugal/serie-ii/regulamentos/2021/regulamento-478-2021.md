@@ -35,9 +35,7 @@ entry_into_force:
   end_rule: null
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Dados de particulares cortados pelo leis-portugal: no lugar deles ficam as marcas [nome], [número], [morada] ou [data],
-  e as notas curriculares são trocadas por reticências. O resto do texto é o do Diário da República.'
+notes: []
 language: por
 version:
   kind: original
@@ -252,7 +250,7 @@ B - Critério de ligação à freguesia
 
 5 - O início da atividade deve ter lugar num prazo máximo de dez dias úteis contados da aquisição da qualidade de Utilizador.
 
-6 - A atribuição, a título precário, dos talhões de cultivo renova-se, por períodos anuais, com o pagamento da respetiva taxa pelo Utilizador nos dez dias úteis anteriores ao termo do prazo de um ano sobre a data em que adquiriu a condição de Utilizador ou se renovou a atribuição da [nome].
+6 - A atribuição, a título precário, dos talhões de cultivo renova-se, por períodos anuais, com o pagamento da respetiva taxa pelo Utilizador nos dez dias úteis anteriores ao termo do prazo de um ano sobre a data em que adquiriu a condição de Utilizador ou se renovou a atribuição da Horta Urbana.
 
 ###### Artigo 8.º — Reserva para atribuição de hortas urbanas
 
@@ -372,9 +370,9 @@ Agricultura Urbana - Atividade, praticada em meio urbano, que inclui o cultivo d
 
 Agricultura Biológica - Modo de produção agrícola sem recurso a fertilizantes e/ou pesticidas químicos de síntese, que tem como principais objetivos a proteção da biodiversidade e dos ecossistemas, a melhoria da qualidade dos solos, e o cultivo de produtos que garantam a proteção da saúde dos consumidores e a sua soberania alimentar.
 
-[nome] - Talhão de cultivo, em meio urbano, sujeito a técnicas de produção não mecanizadas e destinado à produção agrícola (doravante também designadas simplesmente por "Hortas".).
+Horta Urbana - Talhão de cultivo, em meio urbano, sujeito a técnicas de produção não mecanizadas e destinado à produção agrícola (doravante também designadas simplesmente por "Hortas".).
 
-Hortas sociais - [nome] quando o rendimento mensal per capita do agregado familiar seja igual ou inferior a 80 % do indexante dos apoios sociais, podendo-se presumir que a sua finalidade é a satisfação de parte das necessidades alimentares do respetivo Utilizador e agregado, servindo, desta forma, de complemento ao seu rendimento familiar.
+Hortas sociais - Horta Urbana quando o rendimento mensal per capita do agregado familiar seja igual ou inferior a 80 % do indexante dos apoios sociais, podendo-se presumir que a sua finalidade é a satisfação de parte das necessidades alimentares do respetivo Utilizador e agregado, servindo, desta forma, de complemento ao seu rendimento familiar.
 
 Parque Hortícola - Conjunto de hortas urbanas integradas numa unidade homogénea e delimitada.
 

@@ -1092,7 +1092,7 @@ d) Constituem exceção às alíneas anteriores os silos, depósitos de água ou
 
 1 - As Áreas Industriais integradas na classe dos Solos de Urbanização Programada destinam-se exclusivamente às atividades industriais e suas funções complementares.
 
-2 - Como Solos de Urbanização Programada - Áreas Industriais Associadas, é proposta a Área Industrial de [nome].
+2 - Como Solos de Urbanização Programada - Áreas Industriais Associadas, é proposta a Área Industrial de Portela de Unhais.
 
 3 - Para a Área referida no número anterior, aplicam-se as seguintes disposições:
 

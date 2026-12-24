@@ -1156,7 +1156,7 @@ d) Nível 3.
 
 ###### Artigo 23.º — Rede e espaços canais ferroviários
 
-1 - A rede ferroviária do concelho de Lagos é constituída pelo troço [nome]/Portimão, pela estação ferroviária de Lagos e pelo apeadeiro da Meia Praia.
+1 - A rede ferroviária do concelho de Lagos é constituída pelo troço Lagos/Portimão, pela estação ferroviária de Lagos e pelo apeadeiro da Meia Praia.
 
 2 - Dentro dos espaços canais da rede ferroviária aplica-se o disposto na legislação relativa ao domínio público ferroviário.
 
@@ -2028,7 +2028,7 @@ b) Terminal rodoviário de Lagos;
 
 c) Porto de pesca de Lagos;
 
-d) [nome] e restante área de jurisdição portuária;
+d) Marina de Lagos e restante área de jurisdição portuária;
 
 e) Estação ferroviária de Lagos;
 

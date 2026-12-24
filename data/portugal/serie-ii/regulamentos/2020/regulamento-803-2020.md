@@ -585,7 +585,7 @@ As coimas a aplicar pelo não cumprimento do presente Regulamento são aquelas q
 
 ###### Artigo 44.º — Desmantelamento por requerimento
 
-Os titulares de veículos que tenham sido objeto de remoção nos termos do artigo anterior, ou os residentes em [morada] cujos veículos se encontrem em fim de vida ou noutra situação justificativa, podem requer, através de impresso próprio à Parques Tejo a sua entrega e desmantelamento, nos termos legais, ficando isentos do pagamento das respetivas taxas.
+Os titulares de veículos que tenham sido objeto de remoção nos termos do artigo anterior, ou os residentes em ZEDL cujos veículos se encontrem em fim de vida ou noutra situação justificativa, podem requer, através de impresso próprio à Parques Tejo a sua entrega e desmantelamento, nos termos legais, ficando isentos do pagamento das respetivas taxas.
 
 ### CAPÍTULO VIII — Disposições finais
 

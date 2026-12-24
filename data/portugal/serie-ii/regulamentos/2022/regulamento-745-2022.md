@@ -343,7 +343,7 @@ NIF/NIPC___Freguesia:___Telefone/telemóvel:___
 
 I.
 
-Nome: ___ [nome]: ___
+Nome: ___ N.º do Microchip: ___
 
 Local de Alojamento: ___
 
@@ -353,7 +353,7 @@ Idade:___Porte:___ Cor:___
 
 II.
 
-Nome: ___ [nome]: ___
+Nome: ___ N.º do Microchip: ___
 
 Local de Alojamento: ___
 
@@ -363,7 +363,7 @@ Idade: ___ Porte: ___ Cor: ___
 
 III.
 
-Nome: ___ [nome]: ___
+Nome: ___ N.º do Microchip: ___
 
 Local de Alojamento: ___
 

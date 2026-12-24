@@ -131,7 +131,7 @@ Podem beneficiar do apoio social e incentivo à fixação de pessoas e famílias
 
 ###### Artigo 4.º — Requisitos de acesso e condições gerais
 
-1 - Podem aceder a este programa os residentes nas [morada] de Parreira e Chouto, desde que satisfaçam as seguintes condições:
+1 - Podem aceder a este programa os residentes nas Freguesias de Parreira e Chouto, desde que satisfaçam as seguintes condições:
 
 a) Tenham idade igual ou inferior a 40 anos, e sejam recenseados na freguesia;
 

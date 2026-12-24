@@ -103,13 +103,13 @@ validation:
 
 Regulamento de Tarifas da Nova [nome]
 
-A exploração e utilização da Nova [nome], localizada numa área devidamente delimitada de parcela do domínio público hídrico, no anteporto de Vilamoura, foi objeto de concessão pela Docapesca - Portos e Lotas, S. A. (doravante designada “Concedente”), mediante contrato de concessão celebrado em 11 de agosto de 2023 com a sociedade Pódio Navegante, S. A. (doravante designada “Concessionária”).
+A exploração e utilização da Nova Marina de Vilamoura, localizada numa área devidamente delimitada de parcela do domínio público hídrico, no anteporto de Vilamoura, foi objeto de concessão pela Docapesca - Portos e Lotas, S. A. (doravante designada “Concedente”), mediante contrato de concessão celebrado em 11 de agosto de 2023 com a sociedade Pódio Navegante, S. A. (doravante designada “Concessionária”).
 
 O referido contrato foi celebrado na sequência de um procedimento de iniciativa particular, divulgado através do Edital n.º VM-QU/01/2023, de 9 de junho de 2023, publicado em 19 de junho de 2023 no Diário da República, 2.ª série, n.º 117, Parte G, página 162, por meio do [Anúncio n.º 126/2023](https://diariodarepublica.pt/dr/detalhe/anuncio/126-2023-214523723), ao abrigo do disposto na alínea a) do n.º 1 do artigo 23.º do [Decreto-Lei n.º 226-A/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2007-340237), de 31 de maio, e autorizado por deliberação do Conselho de Administração datada de 9 de junho de 2023.
 
-Em cumprimento das obrigações previstas no Contrato de Concessão, a Concessionária elaborou o Regulamento de Exploração e Utilização da Nova [nome], publicado em 18 de novembro de 2024, sob o n.º 1326/2024, na 2.ª série do Diário da República.
+Em cumprimento das obrigações previstas no Contrato de Concessão, a Concessionária elaborou o Regulamento de Exploração e Utilização da Nova Marina de Vilamoura, publicado em 18 de novembro de 2024, sob o n.º 1326/2024, na 2.ª série do Diário da República.
 
-O artigo 18.º do referido Regulamento estabelece a existência de um Regulamento de Tarifas da Nova [nome] (doravante designado “Regulamento”), destinado a regular a aplicação das tarifas aprovadas pela entidade Concedente.
+O artigo 18.º do referido Regulamento estabelece a existência de um Regulamento de Tarifas da Nova Marina de Vilamoura (doravante designado “Regulamento”), destinado a regular a aplicação das tarifas aprovadas pela entidade Concedente.
 
 A Concessionária submeteu à Concedente a proposta de Regulamento, tendo esta aprovado o documento. Após a aprovação, o Regulamento foi submetido a consulta pública, nos termos do artigo 101.º do Código do Procedimento Administrativo.
 
@@ -189,7 +189,7 @@ n) Estadia de 20 (vinte) anos - Período de 20 (vinte) anos indivisível;
 
 3 - A Tabela de Preços será atualizada anualmente pela Concessionária após aprovação autoridade competente que supervisiona a concessão.
 
-4 - Os tarifários máximos aplicáveis serão revistos, anualmente, em conformidade com o disposto na cláusula 24.ª do contrato de concessão para a utilização de parcela do Domínio Público Hídrico sita no [nome], celebrado no dia 11 de agosto de 2023
+4 - Os tarifários máximos aplicáveis serão revistos, anualmente, em conformidade com o disposto na cláusula 24.ª do contrato de concessão para a utilização de parcela do Domínio Público Hídrico sita no Anteporto da Marina de Vilamoura, celebrado no dia 11 de agosto de 2023
 
 5 - Aos valores das tarifas constantes da Tabela de Preços, acresce o IVA - Imposto sobre o Valor Acrescentado, nos termos da legislação em vigor.
 

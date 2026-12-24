@@ -118,7 +118,7 @@ A exploração e utilização da Nova [nome], numa área devidamente limitada de
 
 O Contrato de Concessão foi celebrado na sequência de procedimento de iniciativa particular, divulgado através do Edital n.º VM-QU/01/2023, de 09 de junho de 2023, publicado no dia 19.06.2023, no DR, 2.ª série, N.º 117, Parte G, pág. 162, através do [Anúncio n.º 126/2023](https://diariodarepublica.pt/dr/detalhe/anuncio/126-2023-214523723), ao abrigo do disposto na alínea a) do n.º 1 do artigo 23.º do Decreto-Lei n.0 226-A/2007, de 31 de maio, autorizado por deliberação de 09.06.2023, do Conselho de Administração.
 
-Nessa qualidade, a Pódio Navegante, S.A tem um conjunto de deveres e poderes que resultam do contrato de concessão, nomeadamente a utilização privativa de uma parcela do domínio público hídrico, sita no [nome], em Vilamoura, em área de jurisdição da Concedente Docapesca - Portos e Lotas, S. A., destinada à ocupação de uma área molhada para estacionamento de embarcações de recreio e outra para implantação de uma estrutura de suporte (deck) destinada a zona comercial, com uma área total de 116.575 m2.
+Nessa qualidade, a Pódio Navegante, S.A tem um conjunto de deveres e poderes que resultam do contrato de concessão, nomeadamente a utilização privativa de uma parcela do domínio público hídrico, sita no Anteporto da Marina de Vilamoura, em Vilamoura, em área de jurisdição da Concedente Docapesca - Portos e Lotas, S. A., destinada à ocupação de uma área molhada para estacionamento de embarcações de recreio e outra para implantação de uma estrutura de suporte (deck) destinada a zona comercial, com uma área total de 116.575 m2.
 
 A Pódio Navegante, S. A., tem a responsabilidade de aprovar, um Regulamento de Utilização e Exploração da Nova [nome], que discipline todo o conjunto de relações que resultam do apoio à navegação e do abrigo portuário de embarcações de recreio, preservando a qualidade dos equipamentos e serviços prestados e estabelecendo normas de acesso, de utilização e de permanência no espaço da Nova Marina.
 
@@ -132,7 +132,7 @@ Assim:
 
 ###### Artigo 1.º — Objeto
 
-1 - A exploração, gestão e utilização do [nome] (“Concessão”) está atribuída à sociedade Pódio Navegante, S. A., nos termos do Contrato de Concessão para Utilização de Parcela do Domínio Público Marítimo, sita no [nome] (“Nova [nome]”), celebrado no dia 11 de agosto de 2023 com a Docapesca - Portos e Lotas, S. A. (“Contrato de Concessão”).
+1 - A exploração, gestão e utilização do Anteporto da Marina de Vilamoura (“Concessão”) está atribuída à sociedade Pódio Navegante, S. A., nos termos do Contrato de Concessão para Utilização de Parcela do Domínio Público Marítimo, sita no Anteporto da Marina de Vilamoura (“Nova [nome]”), celebrado no dia 11 de agosto de 2023 com a Docapesca - Portos e Lotas, S. A. (“Contrato de Concessão”).
 
 2 - A zona da Concessão compreende uma área total de 116.575,00 m2, incluindo uma área molhada para estacionamento de embarcações de recreio, com 115.135,00 m2, e outra para implantação de uma estrutura de suporte (deck) destinada a zona comercial, com 1.440,00 m2 (conforme delimitadas na planta que constitui o Anexo I ao presente Regulamento) (“Zona da Concessão”).
 
@@ -156,7 +156,7 @@ a) Concessionária: a Sociedade Pódio Navegante, S. A., detentora da Concessão
 
 b) Direção do Porto: atribuída à direção da Concessionária;
 
-c) Porto: o porto de recreio a localizar no atual [nome] - a Nova [nome];
+c) Porto: o porto de recreio a localizar no atual Anteporto da Marina de Vilamoura - a Nova [nome];
 
 d) Posto de Amarração: local de amarração da embarcação, baseado em classes consoante as dimensões máximas das embarcações, em termos de comprimento (fora a fora) e boca, integrando acessórios e extras;
 
@@ -602,7 +602,7 @@ g) A cedência não autorizada dos direitos emergentes dos contratos celebrados 
 
 a) Por mensagem de correio eletrónico remetida para o endereço dos serviços do Porto disponibilizado para esse efeito;
 
-b) Por carta registada dirigida para a sede da Concessionária sita em Avenida da Rocha Baixinha, Escritórios [nome], Vilamoura, 8125-409 Quarteira.
+b) Por carta registada dirigida para a sede da Concessionária sita em Avenida da Rocha Baixinha, Escritórios Marina de Vilamoura, Vilamoura, 8125-409 Quarteira.
 
 3 - A Concessionária poderá dirigir comunicações ou notificações aos utentes do Porto através de uma das seguintes vias:
 

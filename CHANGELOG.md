@@ -18,6 +18,7 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 - A limpeza que só servia as portarias, resoluções, despachos normativos e retificações aplica-se agora a qualquer ato da 2.ª Série gravado por `collect dre` (também com `--ref`), pela atualização diária e pela recolha semanal dos consolidados, incluindo os ficheiros `.versoes.json`.
 - No lugar do que se corta ficam `[nome]`, `[número]`, `[morada]` ou `[data]`, em vez de iniciais e «...». `notes` diz que houve cortes.
 - Os atos que já estão no `data/` só mudam quando voltarem a ser gravados. Medição e ressalvas em `reports/filtro-serie-ii-diaria.md`.
+- A 24/12/2026 a regra deixou de cortar expressões como «Horta Comunitária», «Marina do Porto» ou o nome de uma zona industrial, e 137 atos recuperaram essas palavras.
 
 ### Atualização diária: mais quatro tipos da 2.ª Série
 - `collect dre-serie2-diaria --from --to` (novo, também na atualização diária) junta ao `data/` as portarias, resoluções, despachos normativos e declarações de retificação da 2.ª Série. Lê o sumário de cada número do Diário, e não os sitemaps.

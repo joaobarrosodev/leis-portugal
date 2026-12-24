@@ -111,7 +111,7 @@ Regulamento do Cartão Jovem Municipal
 
 Preâmbulo
 
-O Cartão Jovem Municipal é uma iniciativa que concede aos jovens munícipes um conjunto alargado de vantagens que promovem a mobilidade e a aquisição de serviços em áreas como o turismo, o desporto, a ocupação de tempos livres, as tecnologias de informação, entre outras, contendo condições específicas para os residentes em [morada].
+O Cartão Jovem Municipal é uma iniciativa que concede aos jovens munícipes um conjunto alargado de vantagens que promovem a mobilidade e a aquisição de serviços em áreas como o turismo, o desporto, a ocupação de tempos livres, as tecnologias de informação, entre outras, contendo condições específicas para os residentes em Tábua.
 
 As vantagens do Cartão Jovem Municipal têm a particularidade de poderem ser utilizadas no Município, em Portugal e nos Países da União Europeia.
 

@@ -282,7 +282,7 @@ _HERITAGE = re.compile(r"(?i)zona\s+(?:especial|geral)\s+de\s+prote[çc][ãa]o|\
 _LIVES_THERE = re.compile(r"(?i)\b(?:resid\w+|morador\w*|domic\w+|morada\s+(?:d[oa]\s+(?:candidat|trabalhador|requerente))|habita[çc][ãa]o|propriet[áa]ri\w+|herdeir\w+|fra[çc][ãa]o)\b")
 
 
-_NOT_ONE_RESIDENT = re.compile(r"(?i)(?:n[ãa]o|popula[çc][ãa]o|pessoas|cidad[ãa]os|utentes|alunos|fam[íi]lias|estudantes|crian[çc]as)\s+$")
+_NOT_ONE_RESIDENT = re.compile(r"(?i)(?:n[ãa]o|popula[çc][ãa]o|pessoas|cidad[ãa]os|utentes|alunos|fam[íi]lias|estudantes|crian[çc]as|(?<!\w)(?:os|as|dos|das|aos|às))\s+$")
 _OFFICIAL_DOMAIN = re.compile(
     r"(?i)@(?:[\w-]+\.)*(?:gov\.pt|min-?\.?saude\.pt|(?:cm|jf|uf|freguesia|municipio)[.-][\w-]+\.pt|"
     r"[\w-]*(?:ul|up|uc|ua|uminho|ubi|ualg|uevora|utad|iscte|ips?\w*|tcontas|parlamento|tribunais|dgpc|mil|psp|gnr)[\w-]*\.(?:pt|org\.pt|edu\.pt))$"
@@ -381,7 +381,7 @@ _SAINT = re.compile(
 )
 # «União das Freguesias de Arrentela e Aldeia de Baixo», «freguesias de Olaia, Paço e Ribeira Branca»: até onde for a lista.
 _PARISHES = re.compile(
-    rf"(?i:freguesias?|concelhos?|munic[íi]pios?|lugar(?:es)?|povoaç(?:ão|ões))[ \t]+d[aeo]s?[ \t]+(?P<places>{_CAP}(?:(?:[ \t]+(?:{_LINK}[ \t]+){{0,2}}|,[ \t]+)(?:{_CAP}|S\.))*)"
+    rf"(?i:freguesias?|concelhos?|munic[íi]pios?|lugar(?:es)?|povoaç(?:ão|ões)|(?:zonas?|áreas?|parques?)[ \t]+(?:industria(?:l|is)|empresaria(?:l|is)))[ \t]+d[aeo]s?[ \t]+(?P<places>{_CAP}(?:(?:[ \t]+(?:{_LINK}[ \t]+){{0,2}}|,[ \t]+)(?:{_CAP}|S\.))*)"
 )
 # Ruas, escolas, hospitais, monumentos e bolsas com o nome destas pessoas, já mortas e conhecidas de todos.
 _EPONYM = re.compile(
@@ -442,7 +442,7 @@ _NOT_PEOPLE = re.compile(
     r"\b(?:C(?:ão|ães|ANÍDEOS?|ÃO|ÃES)(?:[ \t]+(?:d[eao]s?|DE)\b)?(?:[ \t]+(?:Companhia|Caça|Guia|Guarda|Perigos[oa]s?|Potencialmente|COMPANHIA|CAÇA|GUIA|PERIGOSOS?|POTENCIALMENTE))+|"
     r"[Dd]omingos(?:,| e)(?: dias)? [Ff]eriados|(?:Natal(?: e)?(?: dos)? )?[Ss]antos [Pp]opulares(?: e(?: de| do)? Natal)?|Times New Roman|IVA(?: e)?(?: Imposto(?: de)? Selo| Incluído)|"
     r"Médio Ave|Ria Formosa|Marcos? Geodésicos?|Pit Bull(?: Terrier)?|Bela Vista|Infante D\. Henrique|Motas? de Água|Creche Feliz|Late Bottled Vintage|Reserva Ruby|Joia de Inscrição|Abu Dhabi|"
-    r"Águas(?: e(?: Drenagem de)? Águas)? Residuais|Região Autónoma d[ao]s? \w+|REGIÃO AUTÓNOMA D[AO]S? \w+|ESTADO-MAIOR D[AO] \w+|Terminale Bac \w+|Código Postal|Bac(?:calauréat)? Technologique)\b"
+    r"Águas(?: e(?: Drenagem de)? Águas)? Residuais|Região Autónoma d[ao]s? \w+|REGIÃO AUTÓNOMA D[AO]S? \w+|ESTADO-MAIOR D[AO] \w+|Terminale Bac \w+|Código Postal|Hortas? (?:Comunitárias?|Urbanas?|Socia(?:l|is)|Biológicas?|Pedagógicas?|Solidárias?|Municipa(?:l|is))|Marina d[aeo] (?:Porto|Cascais|Lagos|Oeiras|Vilamoura|Albufeira|Portimão|Funchal|Horta|Tróia|Parque das Nações)|Bac(?:calauréat)? Technologique)\b"
 )
 _SHORT_SCHOOL = re.compile(
     r"(?<![\w.])(?:AGRUP|AG VERT|AG ESC|ESC|SEC|SECUND|BÁS|BAS|EXT|EXTERNATO|COL|COLÉGIO|INST|FAC|GAB|SERV INTERM|SERV MUNIC|EMP|AGERE|ES|EB|EBI|JI|HOSP|CENT)[ \t]+[A-ZÀ-Þ][A-ZÀ-Þ. ’'-]*[A-ZÀ-Þ.](?!\w)"
@@ -534,7 +534,7 @@ _RANK_NUMBER = re.compile(rf"(?<![\w.,/])(?P<number>{_NUMBER})[ ,()]{{1,3}}{_MIL
 # «Número: 36146», na linha antes de «NOME:», e «Agente M/137909», nas listas de promoções.
 _LISTED_NUMBER = re.compile(r"\b[Nn][úu]mero:\s*(?P<number>\d{3,9})(?=\s*(?:NOME|Nome)\b)|\bN\.\s?[ºo°]\s+Ordem:\s*(?P<order>\d+(?:/\d+)?)|(?<!\w)M/(?P<badge>\d{4,8})\b")
 _LABELLED_NUMBER = re.compile(rf"\b(?:NIM|NIP|NII|NMEC|[Nn]\.\s?[ºo°]\s+mecanogr[áa]fico|[Nn][úu]mero\s+mecanogr[áa]fico)\W{{1,4}}(?P<number>{_NUMBER})")
-_LABELLED_NAME = re.compile(r"\b(?:[Nn]ome(?:\s+completo)?)\s*:\s*(?!Contacto|Morada|NIF|Data)(?P<name>[A-ZÀ-Þ][^\n|;:«»()\d/_]{2,90}?)(?=\s*(?:[\n|;:«»()\d]|\.\s|\.$|,\s*[a-z]|$))")
+_LABELLED_NAME = re.compile(r"\b(?:[Nn]ome(?:\s+completo)?)\s*:\s*(?!Contacto|Morada|NIF|Data|N\.[ºo°])(?P<name>[A-ZÀ-Þ][^\n|;:«»()\d/_]{2,90}?)(?=\s*(?:[\n|;:«»()\d]|\.\s|\.$|,\s*[a-z]|$))")
 # «revisor oficial de contas n.º 1675», «registado na CMVM com o n.º 20161285», «cédula profissional n.º 1234L»: o número leva à pessoa.
 _IN_REGISTER = r"[^\n;»\d]{0,90}?(?:n\.\s?[ºo°]|n[úu]mero)\s*(?P<number>\d[\d ./-]*\d(?:-?[A-Z]\b)?)"
 _REGISTERED = re.compile(

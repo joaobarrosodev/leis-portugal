@@ -752,7 +752,7 @@ Entidade competente para autorização acima desse limite: ___
 
 Nome: ___
 
-[nome]: ___
+N.º mecanográfico: ___
 
 Categoria/Função: ___
 

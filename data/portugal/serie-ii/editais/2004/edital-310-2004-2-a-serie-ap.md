@@ -94,7 +94,7 @@ validation:
 
 Edital n.º 310/2004 (2.ª série) - AP. - Alteração ao Plano de Pormenor da Zona Industrial da [nome]. - Ângelo João Guarda Verdades de Sá, presidente da Câmara Municipal de Borba:
 
-Torna público, em cumprimento do disposto no n.º 1 do artigo 74.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, que a Câmara Municipal na sua reunião ordinária pública de 1 de Março de 2004, deliberou proceder à alteração do Plano de Pormenor da Zona Industrial da [nome].
+Torna público, em cumprimento do disposto no n.º 1 do artigo 74.º do [Decreto-Lei n.º 380/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019), de 22 de Setembro, alterado pelo [Decreto-Lei n.º 310/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), de 10 de Dezembro, que a Câmara Municipal na sua reunião ordinária pública de 1 de Março de 2004, deliberou proceder à alteração do Plano de Pormenor da Zona Industrial da Cruz de Cisto.
 
 O prazo para elaboração da proposta de Plano é de 30 dias.
 

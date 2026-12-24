@@ -110,11 +110,11 @@ Nota Justificativa
 
 O Município de Albergaria-a-Velha acredita que a atividade agrícola, materializada sob a forma de hortas biológicas, pode ser um importante instrumento na educação para a nutrição, segurança alimentar e sustentabilidade ambiental. As hortas biológicas são espaços onde as famílias podem cultivar, a título gratuito e precário, os seus produtos hortícolas de forma biológica e sustentável. Em simultâneo, contribuem para a poupança dos agregados familiares, promovem a economia circular e atuam na requalificação de espaços urbanos desagregados, contribuindo para uma cidade mais verde e sustentável.
 
-Através da experiência piloto da [nome], o Município de Albergaria-a-Velha impulsionou a criação da primeira horta comunitária biológica do concelho, onde foram implementados vinte e oito talhões acessíveis a toda a comunidade, quatro dos quais sob a forma de canteiros elevados, especialmente destinados a pessoas com mobilidade condicionada.
+Através da experiência piloto da Horta Biológica da Lapa, o Município de Albergaria-a-Velha impulsionou a criação da primeira horta comunitária biológica do concelho, onde foram implementados vinte e oito talhões acessíveis a toda a comunidade, quatro dos quais sob a forma de canteiros elevados, especialmente destinados a pessoas com mobilidade condicionada.
 
-Atendendo ao sucesso da iniciativa, é desejável assegurar a continuidade do funcionamento da [nome] e, ainda, projetar a criação de uma rede de hortas biológicas no concelho, com o objetivo responder ativamente à crescente procura de espaços para instalação de hortas de cultivo em modo biológico, o que está alinhado com o Eixo 4 (Envolvimento Social) da Estratégia Municipal de Sustentabilidade de Albergaria-a-Velha.
+Atendendo ao sucesso da iniciativa, é desejável assegurar a continuidade do funcionamento da Horta Biológica da Lapa e, ainda, projetar a criação de uma rede de hortas biológicas no concelho, com o objetivo responder ativamente à crescente procura de espaços para instalação de hortas de cultivo em modo biológico, o que está alinhado com o Eixo 4 (Envolvimento Social) da Estratégia Municipal de Sustentabilidade de Albergaria-a-Velha.
 
-Com efeito, justifica-se a necessidade de regulamentação municipal das condições de utilização e funcionamento das hortas biológicas no Município de Albergaria-a-Velha, a qual deverá incluir os conhecimentos e os resultados da experiência piloto da [nome].
+Com efeito, justifica-se a necessidade de regulamentação municipal das condições de utilização e funcionamento das hortas biológicas no Município de Albergaria-a-Velha, a qual deverá incluir os conhecimentos e os resultados da experiência piloto da Horta Biológica da Lapa.
 
 Assim, no uso da atribuição genérica dos municípios em matérias de equipamento rural e urbano e ambiente, previstas respetivamente nas alíneas a) e k) do artigo 23.º do Anexo I à [Lei n.º 75/2013](https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023), de 12 de setembro, que aprova o Regime Jurídico das Autarquias Locais (RJAL), bem como o disposto nas alíneas k) e ee) do n.º 1 do artigo 33.º do mesmo diploma, o Município, em conformidade com as disposições conjugadas dos artigos 112.º, n.º 7 e 241.º da Constituição da República Portuguesa (CRP), da alínea g) do n.º 1 do artigo 25.º do RJAL, aprovou o Regulamento da Utilização e Funcionamento das Hortas Biológicas do Município de Albergaria-a-Velha.
 
@@ -226,7 +226,7 @@ c) Em caso de empate a atribuição do talhão será efetuada por ordem de regis
 
 O presente regulamento entra em vigor após a aprovação, pela Assembleia Municipal, no primeiro dia útil do mês seguinte ao da publicação no Diário da República, sem prejuízo de igual divulgação no sítio institucional da Câmara Municipal de Albergaria-a-Velha, devendo também ser afixado nos vários Serviços Municipais.
 
-## ANEXO I — Modelo de Acordo de Utilização de Talhão da [nome]
+## ANEXO I — Modelo de Acordo de Utilização de Talhão da Horta Biológica
 
 (a que se refere o n.º 2 do artigo 5.º)
 
@@ -240,7 +240,7 @@ Município de Albergaria-a-Velha, com sede na Praça Comendador Ferreira Tavares
 
 (nome completo), residente em, portador do B.I./C.C. n.º , contribuinte fiscal n.º ;
 
-É celebrado o presente Acordo de Utilização de Talhão na [nome] que está sujeito às seguintes cláusulas:
+É celebrado o presente Acordo de Utilização de Talhão na Horta Biológica que está sujeito às seguintes cláusulas:
 
 Cláusula 1.ª
 
