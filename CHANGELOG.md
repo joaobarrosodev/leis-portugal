@@ -8,6 +8,7 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 
 ### Coletor dos pareceres do Conselho Consultivo da PGR
 - `collect pgr` (novo) recolhe os cerca de 5.850 pareceres de www.ministeriopublico.pt para `recolhas/pgr/pareceres.jsonl`, fora do git. Não escreve no `data/`: antes de publicar falta a limpeza de nomes e a sua medição. Numa amostra ao acaso de 102, só 21 tinham texto integral, nenhum anterior a 1989.
+- `anonimizar-pgr` (novo) limpa essa recolha com uma regra própria: um nome só fica se for de um magistrado do parecer, de um autor citado ou de quem fala com o cargo; os outros passam a «(...)». Mexe só nas conclusões e no texto. `substituicoes.jsonl` tem os nomes originais e fica só na pasta local.
 
 ## 2026-12-23
 
