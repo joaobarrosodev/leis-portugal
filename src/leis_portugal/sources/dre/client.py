@@ -35,7 +35,8 @@ _CSRF_PATTERNS = (
     r'"X-CSRFToken","([^"]+)"',
     r'csrfTokenValue\s*=\s*"([^"]+)"',
 )
-_SITEMAP_REF = re.compile(r"/dr/(?:detalhe|legislacao-consolidada|analise-juridica/[^/]+)/([^/]+)/([^/?#]+)")
+# Há caminhos com «???» no lugar do número do ato (`/dr/detalhe/parecer/???-2003-3070073`).
+_SITEMAP_REF = re.compile(r"/dr/(?:detalhe|legislacao-consolidada|analise-juridica/[^/]+)/([^/]+)/((?:\?+-)?[^/?#]+)")
 
 _VIEW_HOME = "Home.home"
 _VIEW_PUBLISHED = "Legislacao_Conteudos.Conteudo_Detalhe"
@@ -351,7 +352,8 @@ class DreClient:
         """Os números da 2.ª Série publicados numa data (com suplementos): identificador, número e título.
 
         O DRE responde de duas formas: uma lista já montada, nos dias recentes, ou a resposta em bruto do
-        motor de pesquisa, em texto, nos outros."""
+        motor de pesquisa, em texto, nos outros. O motor só devolve os primeiros dez números; os restantes
+        procuram-se pelos identificadores seguintes."""
         data = self.session.call(
             "series2_by_date",
             {
@@ -381,9 +383,26 @@ class DreClient:
                 ]
             except (ValueError, KeyError, TypeError) as exc:
                 raise DreApiError(f"series2_by_date({iso_date}): resposta do motor de pesquisa por ler ({exc!r})") from exc
+            if not answer.get("timed_out") and 0 < len(issues) < total:
+                issues += self._next_issues(iso_date, issues[-1], total - len(issues))
             if answer.get("timed_out") or total != len(issues):
                 raise DreApiError(f"series2_by_date({iso_date}): {len(issues)} número(s) na resposta e {total} no total")
         return issues
+
+    def _next_issues(self, iso_date: str, last: dict[str, Any], missing: int) -> list[dict[str, Any]]:
+        """Os suplementos a seguir ao último número da resposta, cada um confirmado pela sua ficha (data e série).
+
+        Para no primeiro que não seja da 2.ª Série desse dia: quem chama confere o total."""
+        found = []
+        for issue_id in range(int(last["id"]) + 1, int(last["id"]) + 1 + missing):
+            try:
+                detail = self.published_detail(f"/dr/detalhe/diario-republica/{last['numero']}-{iso_date[:4]}-{issue_id}")
+            except DreEmptyRecord:
+                break
+            if (str(detail.get("Id")), detail.get("DataPublicacao"), detail.get("Serie")) != (str(issue_id), iso_date, "II"):
+                break
+            found.append({"id": str(issue_id), "numero": detail.get("Numero"), "titulo": detail.get("Titulo")})
+        return found
 
     def issue_acts(self, issue_id: str) -> list[dict[str, Any]]:
         """O sumário de um número do Diário: tipo, número, emissor, sumário e caminho de cada ato."""
