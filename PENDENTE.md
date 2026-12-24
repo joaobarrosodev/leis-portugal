@@ -240,6 +240,14 @@ Falhas da camada 1 que ficam como estão. Voltam a abrir-se se houver regra segu
 - **Bases soltas:** 242 registos com bases fora de títulos (a Lei n.º 95/2019, Lei de Bases da Saúde, entre eles). Levantamento de 19/12 em `reports/codigo-comercial-e-bases-soltas.md` (lista em `reports/bases-soltas/registos.jsonl`): a mistura da redação citada com a republicação no anexo é de 28 registos (3.156 bases); em 24 deles a republicação está num `## Anexo` com uma só numeração, e 139 registos não têm mistura nenhuma. Os grupos vêm de expressões regulares, com 18 registos lidos à mão; nada foi medido na pesquisa. Uma regra que saia daqui passa pelo ensaio de leitura e pela medição antes de entrar no índice. Nos decretos de concessões de 2010–2015 a maior parte das bases fica para lá dos 30.000 caracteres do último artigo e não entra no índice (`reports/leitura-texto-corrido-amostra.md`).
 - **Estatuto Judiciário (DL 44278, de 1962):** não se consolida. Os dois alteradores principais (DL 202/73 e DL 414/73) misturam os artigos deles com os do Estatuto, com a numeração a recomeçar a meio; o leitor de texto corrido recusa-os, como deve. Não compensa, por agora (`consolidacao/auditoria/camada1-estado.jsonl`).
 
+## Fontes que ainda não temos: levantamento de 23/12
+
+O mapa está em [`reports/fontes-em-falta.md`](reports/fontes-em-falta.md): o que cada fonte publica, o que dizem o `robots.txt` e as condições, quanto já vem do DR e a ordem recomendada. Nada foi recolhido e nenhum pedido foi enviado.
+
+- **Podem recolher-se, com o sim do João e um piloto com limpeza:** CAAD (11.375 decisões), pareceres da PGR (cerca de 5.850), Autoridade Tributária, CADA, Provedor de Justiça, CITE, ERSE, ERSAR, ERS, AMT, ERC, EDPB e outras da segunda linha.
+- **É preciso pedir:** AdC, ANAC, IMT e DGS. Rascunhos em [`reports/pedidos-fontes-em-falta.md`](reports/pedidos-fontes-em-falta.md), por enviar.
+- **Por ver:** Boletim do Trabalho e Emprego, condições do TEDH, CMVM, ASF e os sites que não responderam a partir da nuvem. A lista do que falta para fechar o mapa está no fim do relatório.
+
 ## À espera de terceiros
 
 - **TC e CNPD:** a resposta ao pedido de confirmação da reutilização, notificados a 12/11/2026; lembrete a 18/12/2026. Só a CNPD pode repor as 308 decisões cuja ligação devolve «não foi encontrado».
