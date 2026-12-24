@@ -502,3 +502,40 @@ def test_terceira_amostra_as_cegas_da_dgsi():
     for text in ficar:
         clean, _ = anonymize(text)
         assert text.split(".")[-1].strip() in clean if text.startswith("AA, residente") else clean == text, (text, clean)
+
+
+def test_quarta_amostra_as_cegas_da_dgsi():
+    # Padrões da amostra c (24/12/2026, n=196), com nomes, terras e números inventados.
+    from leis_portugal.services.anonimizacao import load_surnames
+
+    load_surnames(Path(__file__).resolve().parents[1] / "config" / "apelidos.txt")
+    cortar = [
+        ("cheques da arguida AA com os n°s. 1234567, 2345678 e 3456789", "3456789"),
+        ("o cheque n. 7654321 de fls. 4", "7654321"),
+        ("com os NIFS 123456789 e ...", "123456789"),
+        ("descrito na Conservatória do Registo Predial de Braga sob o art.º 1234/19990101, e", "1234"),
+        ("actualmente artigo 4567º urbano", "4567"),
+        ("artigo matricial rústico (8899)", "8899"),
+        ("inscrito na matriz predial sob os arts. 123 e 124", "124"),
+        ("com residência habitual na Rua ..., …, Amarante.", "Amarante"),
+        ("residente na ..., município do Marco.", "Marco"),
+        ("optado por viver na zona da Trofa", "Trofa"),
+        ("deste casamento nasceram três filhos: D, em 12/03/90, B, em 14/05/92, e C, em 01/02/95.", "12/03/90"),
+        ("consta do contrato a sua data de nascimento:3/4/1980]", "1980"),
+    ]
+    for text, value in cortar:
+        clean, _ = anonymize(text)
+        assert value not in clean, (value, clean)
+    ficar = [
+        "acórdão do Juízo Central Criminal de Braga",
+        "em meados de Outubro de 2004",
+        "exigidas nos PEF nºs 3476200801234567",
+        "no total de 1.500,00€ em numerário",
+        "exame pericial n.º 123456789-BTX",
+        "do actual artigo 123.º, n.º 1 e 2",
+        "medida no Centro Educativo Santo António",
+    ]
+    for text in ficar:
+        assert anonymize(text)[0] == text, text
+    repetido = anonymize("AA, residente em Valbom, foi julgado no Juízo Central Criminal de Valbom. Em Outubro, AA saiu de Valbom.")[0]
+    assert "Juízo Central Criminal de Valbom" in repetido and "saiu de Valbom" not in repetido and "Outubro" in repetido

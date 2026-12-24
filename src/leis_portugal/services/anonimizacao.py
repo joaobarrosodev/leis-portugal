@@ -52,7 +52,7 @@ _NUM = r"(?:(?:n\.?\s?[º°o]s?\.?|n\.s\.|n\.|nr\.?|n[úu]mero)\s*)"  # «n.º»
 _NOT_STOP = r"(?:[^.;\n]|(?<=\b\w)\.|(?<=\b\w\w)\.|(?<=\bfls)\.)"
 # Depois do número, uma referência a uma lei não é um bem de ninguém («artigo 50.º e ss. do CP»).
 _NOT_LAW = (
-    r"(?!\s*\.?\s?[º°]?\s*,?\s*(?:n\.?\s?[º°]\s*\d+\s*,?\s*)?(?:e\s+s(?:s|eg)|d[oa]s?\s+(?:C\.?\s?[CP]|C[ÓO]D|Código|Lei|L\.|D\.?\s?L|Decreto|"
+    r"(?!\s*\.?\s?[º°]\s*,\s*(?:n\.?\s?[º°]|al[íi]nea|als?\.)|\s*\.?\s?[º°]?\s*,?\s*(?:n\.?\s?[º°]\s*\d+\s*,?\s*)?(?:e\s+s(?:s|eg)|d[oa]s?\s+(?:C\.?\s?[CP]|C[ÓO]D|Código|Lei|L\.|D\.?\s?L|Decreto|"
     r"Regime|Estatuto|Regulamento|C\.?\s?P\.?\s?[CP]|CPP|CPC|CRP|RGIT|CIMI|CIRS|CIRC|CIVA|CT|CIRE|EBF|LGT|RAU|NRAU|diploma)))"
 )
 
@@ -71,7 +71,7 @@ _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
     (
         "nif",
         re.compile(
-            r"(?i:\b(?:NIF|NIPC|N\.?I\.?F\.?|contribuinte(?:\s+fiscal)?|identifica[çc][ãa]o\s+fiscal)\b\D{0,25})"
+            r"(?i:\b(?:NIFS?|NIPC|N\.?I\.?F\.?|contribuinte(?:\s+fiscal)?|identifica[çc][ãa]o\s+fiscal)\b\D{0,25})"
             r"(\d{3}\s?\d{3}\s?\d{3})\b"
         ),
     ),
@@ -81,7 +81,7 @@ _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
         re.compile(r"(?i:\b(?:B\.?I\.?|bilhete\s+de\s+identidade|passaporte|cart[ãa]o\s+de\s+cidad[ãa]o)\b\D{0,25})([A-Z]?\d{6,9})\b"),
     ),
     # Uma vírgula ao lado só protege um número com casas decimais («…,15»); numa lista «207008815,207018115» são dois.
-    ("telefone", re.compile(r"(?<![\w/.-])(?<!\b\d,)(?:\+351\s?)?(?:2\d|9[1236])\d\s?\d{3}\s?\d{3}(?![\w]|[/.-]\d|,\d{1,2}(?!\d))")),
+    ("telefone", re.compile(r"(?<![\w/.-])(?<!\b\d,)(?:\+351\s?)?(?:2\d|9[1236])\d\s?\d{3}\s?\d{3}(?![\w]|[/.-][\dA-Z]|,\d{1,2}(?!\d))")),
     (
         "matricula",
         re.compile(
@@ -111,26 +111,34 @@ _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
             r"(?=,?[^.;\n]{0,60}?\b(?:nasce(?:u|ram)|tiveram\s+(?:o|a)\s+(?:seu|sua)\s+\w+\s+(?:filh|net)|deu\s+[àa]\s+luz))"
         ),
     ),
+    (
+        # «deste casamento nasceram três filhos: D, em 12/03/90, B, em 14/05/92, e C, em …»: cada data a seguir.
+        "nascimento_lista",
+        re.compile(
+            r"(?i:\bnasce(?:u|ram)\b(?:[^;\n.]|\.(?=\d)|\.\.\.){0,160}?[,:]\s*(?:e\s+)?(?:a\s+|o\s+)?(?-i:[A-Z]{1,3}|[A-Z]\.{2,3}),?\s+(?:em|a|no\s+dia)\s+)"
+            + rf"({_DATE})"
+        ),
+    ),
     ("maioridade", re.compile(rf"(?i:\bmaioridade\b[^.;\n]{{0,30}}?)({_DATE})")),
     ("maioridade_antes", re.compile(rf"({_DATE})(?=\s+(?i:em\s+raz[ãa]o\s+d[ao]|por\s+(?:ter\s+)?ating\w*\s+a)\s+maioridade)")),
     ("ip", re.compile(r"(?i:\b(?:endere[çc]o\s+(?:de\s+)?)?IP\b\D{0,15})((?:\d{1,3}\.){3}\d{1,3})\b")),
     (
         "artigo_matricial",
         re.compile(
-            r"(?i:\b(?:artigos?\s+(?:matriciais?\s+)?(?:urban[oa]s?|r[úu]stic[oa]s?|matriciais?)|(?:inscrit[oa]s?\s+na\s+|respe(?:c)?tiva\s+)?matriz"
+            r"(?i:\b(?:artigos?\s+(?:matricia(?:l|is)\s+)?(?:urban[oa]s?|r[úu]stic[oa]s?|matricia(?:l|is))(?:\s+(?:urban|r[úu]stic)[oa]s?)?|(?:inscrit[oa]s?\s+na\s+|respe(?:c)?tiva\s+)?matriz"
             r"(?:[^.;\d\n]|(?<=\b\w)\.|(?<=\b\w\w)\.){0,80}?"
-            r"(?:sob\s+(?:os?\s+)?(?:artigos?|art\.?(?:[º°o]s?)?)?|artigos?|art\.?(?:[º°o]s?)?)|inscrit[oa]s?\s+(?:no|sob\s+o)\s+art(?:igo|\.)?[º°]?|(?:anterior|a(?:c)?tual)\s+artigo(?:\s+matricial)?|"
+            r"(?:sob\s+(?:os?\s+)?(?:artigos?|arts?\.?(?:[º°o]s?)?)?|artigos?|arts?\.?(?:[º°o]s?)?)|inscrit[oa]s?\s+(?:no|sob\s+o)\s+art(?:igo|\.)?[º°]?|(?:anterior|a(?:c)?tual(?:mente)?)\s+artigo(?:\s+matricial)?|"
             r"sob\s+os?\s+art(?:igos?|\.?(?:[º°o]s?)?)\s*(?=\d+(?![\d/]|\s*\.?\s?[º°])(?:\s?-\s?[A-Z]\b)?\s+(?:urbano|r[úu]stico|e\s+\d|,|d[aoe]\s+(?:freguesia|matriz|sec)))|"
             r"Reparti[çc][ãa]o\s+de\s+Finan[çc]as[^.;\d\n]{0,40}?sob\s+(?:os?\s+)?art(?:igos?|\.?[º°]?))"
-            r"\s*(?:n\.?\s?[º°o]s?\.?\s*)?\.{0,4})(\d[\d/.-]*(?:\s?-\s?[A-Z]\b)?(?:\s+(?:NIP|ARV|urbano|r[úu]stico))?(?:\s*(?:,|e)\s*\d[\d/.-]*(?:\s?-\s?[A-Z]\b)?(?:\s+(?:NIP|ARV|urbano|r[úu]stico))?)*"
-            r"(?:\s*,?\s*da\s+sec[çc][ãa]o\s+[A-Z0-9]{1,3}\b)?)" + _NOT_LAW
+            r"\s*(?:n\.?\s?[º°o]s?\.?\s*|n[úu]mero\s+)?\.{0,4}\(?)(\d[\d/.-]*(?:\s?-\s?[A-Z]\b)?(?:\s+(?:NIP|ARV|urbano|r[úu]stico))?(?:\s*(?:,|e)\s*\d[\d/.-]*(?:\s?-\s?[A-Z]\b)?(?:\s+(?:NIP|ARV|urbano|r[úu]stico))?)*"
+            r"(?:\s*,?\s*da\s+sec[çc][ãa]o\s+[A-Z0-9]{1,3}\b)?)(?!\d)" + _NOT_LAW
         ),
     ),
     (
         "descricao_predial",
         re.compile(
             r"(?i:\b(?:descrit[oa]s?\s+(?:na|no)\s+(?:\(?[\di]\.?\s?[ªa]\)?\s+)?(?:Conservat[óo]ria|CRP|CPR|C\.?\s?R\.?\s?Predial|Registo\s+Predial)"
-            rf"{_NOT_STOP}{{0,80}}?(?:sob\s+(?:o\s+)?(?:a\s+)?(?:ficha\s*)?{_NUM}?|(?:ficha\s*){_NUM}?|{_NUM})"
+            rf"{_NOT_STOP}{{0,80}}?(?:sob\s+(?:o\s+)?(?:a\s+)?(?:ficha\s*|art\.?[º°]\s*)?{_NUM}?|(?:ficha\s*){_NUM}?|{_NUM})"
             r"|descrit[oa]s?\s+sob\s+(?:o\s+)?(?:a\s+)?(?:ficha\s*)?" + _NUM + r"?|descrit[oa]s?\s+com\s+(?:o\s+)?" + _NUM + r"?"
             r"|descri[çc][ãa]o\s+predial\s*" + _NUM + r"?|\bficha\s+" + _NUM + r"))"
             r"(\d+(?:/\d+)?(?:\s?[/–-]\s?(?:[A-Z]\b|(?-i:[A-ZÁÉÍÓÚ][a-zà-ÿ]+)))?(?:\s*,\s*(?:a\s+)?fls\.?\s*\d+(?:\s*v\.?)?)?(?:\s*,?\s*(?:do\s+)?Livro\s+[A-Z]?-?\s?\d+)?)(?!\d|,\d)"
@@ -145,7 +153,7 @@ _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
         re.compile(
             r"(?i:\b(?:contas?(?:\s+(?:banc[áa]rias?|de\s+dep[óo]sitos?|[àa]\s+ordem|a\s+prazo|poupan[çc]a|corrente|com\s+o))*(?:\s+titulad[ao]s?\s+(?:pel[oa]s?|por)[^.;\n\d]{1,40}?,?)?|NIB)\s+(?:n\.?\s?[º°o]s?\.?\s*|n\.\s*|nr\.?\s*)?"
             r"(?:D/O\s+)?)"
-            r"(\d[\d\s/.-]{1,23}\d(?:,?\s+a(?:c)?tualmente\s+\d[\d\s/.-]{4,23}\d)?(?:\s+e\s+\d[\d/.-]{1,23}\d)*)\b"
+            r"(\d[\d\s/.-]{1,23}\d(?:,?\s+a(?:c)?tualmente\s+\d[\d\s/.-]{4,23}\d)?(?:\s+e\s+\d[\d/.-]{1,23}\d)*)\b(?!,\d|\s*€|\s*euros)"
         ),
     ),
     # Números que identificam bens de uma pessoa (verificação às cegas de 24/12/2026): apólice, cheque, quadro e
@@ -185,7 +193,13 @@ _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
             r"((?:«[^»\n]{1,40}»|\"[^\"\n]{1,40}\"|“[^”\n]{1,40}”)(?:\s*(?:,|e|ou)\s*(?:«[^»\n]{1,40}»|\"[^\"\n]{1,40}\"|“[^”\n]{1,40}”))*)"
         ),
     ),
-    ("cheque", re.compile(r"(?i:\bcheques?\s+(?:n\.?\s?[º°o]s?\.?\s*)?)(\d{5,})")),
+    (
+        "cheque",
+        re.compile(
+            r"(?i:\bcheques?(?:[^.;\n\d]{0,60}?\s+com\s+os?)?\s+" + _NUM + r"?)"
+            r"(\d{5,}(?:\s*(?:,|e)\s*\d{5,})*)"
+        ),
+    ),
     (
         "numero_de_serie",
         re.compile(
@@ -221,7 +235,7 @@ _IDENTIFIERS: list[tuple[str, re.Pattern[str]]] = [
 # de morada em minúscula (rua, n.º, hab., r/c, concelho de…), até à primeira palavra comum («instaurou»).
 _ADDRESS_WORD = (
     r"(?i:rua|av\.?|avenida|travessa|largo|lugar|bairro|n\.?[ \t]?[º°o]s?\.?|hab\.?|habita[çc][ãa]o|r/c|rc|"
-    r"esq\.?|dto\.?|dt\.?|direito|esquerdo|frente|andar|lote|bloco|cave|concelho|freguesia|cidade|estado|junto|casa|"
+    r"esq\.?|dto\.?|dt\.?|direito|esquerdo|frente|andar|lote|bloco|cave|concelho|freguesia|cidade|estado|junto|casa|zona|munic[íi]pio|"
     r"d[aoe]s?|em|no|na|nos|nas|e)(?![\wÀ-ÿ])"
 )
 _PLACE_TOKEN = (
@@ -238,12 +252,12 @@ _IDENTIFIERS.insert(
         re.compile(
             r"(?i:\b(?:(?:inicialmente\s+)?residentes?|domiciliad[oa]s?|morador(?:a|as)?|moradores(?!\s+d[aoe]s?\s)|com\s+domic[íi]lio|com\s+resid[êe]ncia|"
             r"[áa]rea\s+de\s+resid[êe]ncia(?:\s+d[aoe]s?\s+\S+)?|resid[êe]ncia\s+d[aoe]s?\s+\S+|"
-            r"reside|residia|residem|residiam|residiram|residir|residirem|residindo|vive|vivia|vivem|viviam|a\s+viver|morava|moravam|morando|"
+            r"reside|residia|residem|residiam|residiram|residir|residirem|residindo|vive|vivia|vivem|viviam|viver|morava|moravam|morando|"
             r"(?:passando|passou|passaram|passa|passam)\s+a\s+residir|fix(?:a|am|ando|aram|ou|ar)(?:\s+(?:a\s+sua|ambos))?\s+(?:a\s+)?resid[êe]ncia|"
             r"identidade\s+e\s+resid[êe]ncia|resid[êe]ncia,?\s+sita|sit[oa]s?(?:\s+também)?|situad[oa]s?|naturais|natural|"
             r"(?<!ter )(?<!teve )(?<!tem )(?<!tido )(?<!tenha )(?<!tiveram )(?<!tivesse )(?<!terá )(?<!dar )(?<!deu )(?<!dado )(?<!há )lugar)"
             r"(?:[^\n.;]{0,60}?,)?"
-            r"\s+(?:habitualmente\s+|actualmente\s+|atualmente\s+|também\s+|sozinh[oa]s?\s+|s[óo]\s+)?\(?"
+            r"\s+(?:habitualmente\s+|habitual\s+|actualmente\s+|atualmente\s+|também\s+|sozinh[oa]s?\s+|s[óo]\s+)?\(?"
             r"(?:no|na|nos|nas|em|ao|à|de|da|do|das|dos)\s+)"
             rf"({_PLACE_TAIL})"
         ),
@@ -275,12 +289,15 @@ _NOT_RESIDENCE_BEFORE = re.compile(
     r"(?i:\b(?:comarca|distrito\s+judicial|distrito|ju[íi]zo|ju[íi]zos|tribunal|rela[çc][ãa]o|inst[âa]ncia|conservat[óo]ria|sec[çc][ãa]o|"
     r"cart[óo]rio(?:\s+notarial)?|c[âa]mara\s+municipal|munic[íi]pio|junta\s+de\s+freguesia|(?:servi[çc]o|reparti[çc][ãa]o)\s+de\s+finan[çc]as|"
     r"hospital|centro\s+hospitalar|universidade|faculdade|esquadra|posto|destacamento|comando|diocese|par[óo]quia|santa\s+casa|"
-    r"pol[íi]cia|ministério\s+p[úu]blico|procuradoria|DIAP|estabelecimento\s+prisional|EP|aeroporto|porto\s+de|estação|cidade))\s+(?:d[aoe]s?\s+)?$"
+    r"pol[íi]cia|ministério\s+p[úu]blico|procuradoria|DIAP|estabelecimento\s+prisional|EP|aeroporto|porto\s+de|estação|cidade|"
+    r"centro\s+educativo|centro\s+comercial|c[óo]digo|monte|quinta|herdade|capela|igreja|junta|CRP|C\.R\.P\.)"
+    r"(?:\s+(?-i:[A-ZÁÉÍÓÚ][\wÀ-ÿ.º]*)){0,4})\s+(?:d[aoe]s?\s+)?$"
 )
 _INSTITUTION_START = re.compile(
     r"(?:Tribunal|Cart[óo]rio|Conservat[óo]ria|C[âa]mara|Munic[íi]pio|Junta|Servi[çc]o|Reparti[çc][ãa]o|Hospital|Centro\s+Hospitalar|"
     r"Universidade|Faculdade|Esquadra|Posto|Minist[ée]rio|Procuradoria|DIAP|Estabelecimento|Escola|Agrupamento|Instituto|Banco|Caixa|CTT)\b"
 )
+_MONTH_WORDS = set(re.findall(r"[a-zç]+", _MONTHS.replace("(?:", "").replace(")", "").replace("[çc]", "ç"))) | {"marco"}
 _DATE_START = re.compile(rf"(?:{_DATE}|\d{{4}}\b|\d{{1,2}}\s+de\s+(?i:{_MONTHS}))")
 
 # Só o número é retirado, não a palavra que o anuncia (NIF, rua…): o grupo 1, quando existe.
@@ -312,6 +329,7 @@ _KEEP_PREFIX = {
     "alcunha",
     "nascimento_antes",
     "maioridade",
+    "nascimento_lista",
     "maioridade_antes",
 }
 
@@ -324,10 +342,16 @@ def remove_identifiers(text: str) -> tuple[str, list[tuple[str, str]]]:
         def replace(match: re.Match[str], kind=kind) -> str:
             whole = match.group(0)
             tail = ""
+            if kind == "cartao" and re.search(
+                r"(?i:PEF|execu[çc][ãa]o\s+fiscal|processos?)[^.;]{0,25}$", match.string[max(0, match.start() - 40) : match.start()]
+            ):
+                return whole  # números de processos de execução fiscal
             if kind == "residencia":
                 place = match.group(1)
                 pieces = [piece.strip(" .;") for piece in re.split(r"[ \t]*[,–(/]|[ \t]+-[ \t]", place)]
                 pieces = [piece for piece in pieces if piece.strip(".…")] or [""]
+                if pieces[0].split(" ")[0].lower().rstrip(".") in _MONTH_WORDS:
+                    return whole  # «em meados de Outubro»
                 if (
                     pieces[0] in _COUNTRIES
                     or re.match(r"(?:Estado|Província|Cantão|Região)\s+d[aoe]s?\s+\S+$", pieces[0])
@@ -348,13 +372,19 @@ def remove_identifiers(text: str) -> tuple[str, list[tuple[str, str]]]:
             if kind in _KEEP_PREFIX and match.lastindex:
                 start, end = match.span(1)
                 end -= len(tail)
-                found.append((kind, match.string[start:end]))
+                # «sito/situado/lugar» é o sítio de uma coisa (um prédio, uma loja): corta-se, mas não se repete.
+                weak = kind == "residencia" and re.match(r"(?i:sit|situad|lugar)", whole)
+                found.append(("local" if weak else kind, match.string[start:end]))
                 whole_start = match.start()
                 return whole[: start - whole_start] + "..." + whole[end - whole_start :]
             found.append((kind, match.group(0)))
             return "..."
 
-        text = pattern.sub(replace, text)
+        for _ in range(8 if kind == "nascimento_lista" else 1):
+            new_text = pattern.sub(replace, text)
+            if new_text == text:
+                break
+            text = new_text
     return text, found
 
 
@@ -803,7 +833,9 @@ _NUMBER_KINDS = {
 }
 _NOT_A_PLACE = set(
     """Rua Avenida Av Travessa Largo Praça Praceta Estrada Lugar Bairro Urbanização Quinta Norte Sul Este Oeste Esq Dto
-    Concelho Freguesia Cidade Estado Vila Casa Bloco Lote Andar Cave Direito Esquerdo Frente Edifício Apartamento""".split()
+    Concelho Freguesia Cidade Estado Vila Casa Bloco Lote Andar Cave Direito Esquerdo Frente Edifício Apartamento Monte
+    Quinta Herdade Casal Sítio Tapada Courela Código Civil Penal Autor Autora Réu Ré Nada Juízo Juízos Tribunal Centro
+    Comarca Conservatória Junta Câmara""".split()
 )
 
 
@@ -813,7 +845,13 @@ def _repeat_cuts(text: str, replacements: list[Replacement]) -> str:
     for item in list(replacements):
         if item.kind in _PLACE_KINDS:
             for place in re.findall(rf"{_CAP}(?:[ \t]+(?:d[aoe]s?[ \t]+)?{_CAP})*", item.original):
-                if len(place) >= 4 and place not in _COUNTRIES and place.split()[0] not in _NOT_A_PLACE and place not in _NOT_NAME:
+                if (
+                    len(place) >= 4
+                    and place not in _COUNTRIES
+                    and place.split()[0] not in _NOT_A_PLACE
+                    and place.split()[0].lower() not in _MONTH_WORDS
+                    and place not in _NOT_NAME
+                ):
                     targets[place] = ("...", item.kind)
         elif item.kind in _NUMBER_KINDS:
             for number in re.findall(r"\d[\d/.\s-]*\d", item.original):
@@ -821,7 +859,8 @@ def _repeat_cuts(text: str, replacements: list[Replacement]) -> str:
                     targets[number.strip()] = ("...", item.kind)
         elif item.kind == "alcunha":
             for nickname in re.findall(r"[«\"“]([^»\"”\n]{3,40})[»\"”]", item.original):
-                targets[nickname] = ("...", item.kind)
+                if nickname.split()[0] not in _NOT_A_PLACE:  # «Monte …», «Quinta …» são nomes de prédios
+                    targets[nickname] = ("...", item.kind)
         elif item.kind == "apelido_pseudonimo":
             targets[item.original] = (item.replacement, item.kind)
     for value, (replacement, kind) in sorted(targets.items(), key=lambda pair: len(pair[0]), reverse=True):
