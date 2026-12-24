@@ -133,7 +133,7 @@ Ressalvas: a procura parte de uma lista de nomes próprios, por isso não vê um
 ## O que falta decidir
 
 1. **Publicar os prontos:** decidido a 23/12, todos, com aviso de OCR nos digitalizados. Aplicados no mesmo dia (abaixo).
-2. **Os 5.013 por rever:** 2.329 estão limpos por regra (no fim), por publicar. Os outros ficam só com os metadados.
+2. **Os 5.013 por rever:** 2.329 estão limpos (no fim). Desses, 575 estão publicados desde 23/12 e 1.746 ficam guardados, por decisão do João. Os outros ficam só com os metadados.
 3. **Os 273 textos do DRE** foram aplicados a 23/12 (acima). Onde houver os dois, vale o do DRE. Os outros 91 continuam por rever.
 4. **As condições do site:** leu-se o `robots.txt`; os termos não, porque a página está atrás da verificação. O artigo 16.º do Decreto Legislativo Regional n.º 25/2003/A diz que a edição é «um serviço público, de acesso universal e gratuito», e os textos legais não são protegidos pelo direito de autor (artigo 8.º, n.º 1, do CDADC). O João decidiu a 22/12 não pedir uma cópia ao Jornal Oficial.
 
@@ -156,7 +156,19 @@ Antes, em todos: «O DRE não tem o texto deste diploma nem o PDF; este registo 
 
 ## Limpar os atos por rever (23/12)
 
-`scripts/joacores_limpar.py` troca os nomes de particulares por iniciais e os números e moradas por reticências, até uma leitura nova não encontrar ninguém. Ficam os titulares de cargos públicos que assinam ou que já se conhecem dos atos prontos. **Nada disto está publicado.**
+`scripts/joacores_limpar.py` troca os nomes de particulares por iniciais e os números e moradas por reticências, até uma leitura nova não encontrar ninguém. Ficam os titulares de cargos públicos que assinam ou que já se conhecem dos atos prontos. Os textos passaram depois por mais cortes e leituras.
+
+**O que se publicou (23/12).** Em cada uma das duas últimas amostras (200 atos cada, sem repetição) ainda havia 1 ato com dados que apontavam para uma pessoa. Os dois eram dos 1.746 atos que falam de particulares; dos 94 que calharam nos outros 583, nenhum tinha. O João decidiu publicar só os 583. Leram-se por inteiro:
+
+| | Atos |
+|---|--:|
+| Publicados (commit d7a5983020b) | 575 |
+| Já tinham o texto do DRE, que vale | 3 |
+| De lado, na dúvida | 5 |
+| Guardados, por falarem de particulares | 1.746 |
+| **Total** | **2.329** |
+
+Foi uma só leitura, feita pelo Claude, e as frases repetidas entre atos leram-se uma vez. Os números abaixo são os da limpeza antes destes passos.
 
 | | Atos |
 |---|--:|

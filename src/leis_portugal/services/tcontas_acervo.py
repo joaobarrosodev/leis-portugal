@@ -25,6 +25,7 @@ from leis_portugal.services.common import Progress, silent
 from leis_portugal.services.decisions import DECISION_POLICY
 from leis_portugal.sources.tcontas import COLLECTIONS
 
+
 SOURCE_NAME = "Tribunal de Contas"
 BASE_URL = "https://www.tcontas.pt"
 RETRIEVAL_METHOD = "API REST do SharePoint do site (lista «Documents» de cada coleção) e o PDF de cada decisão; não é uma API documentada"
