@@ -7,7 +7,7 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 ## 2026-12-24
 
 ### 2.ª Série do DR: dias que o índice recusava
-- `collect dre-serie2 indice` lê os dias com mais de dez números do Diário. O DRE só devolve os primeiros dez; os outros procuram-se pelos identificadores seguintes, confirmados pela ficha de cada um, e o dia continua a ser recusado se o total não bater certo.
+- `collect dre-serie2 indice` lê os dias com mais de dez números do Diário. A lista do dia só traz os primeiros dez; quando há mais, pedem-se todos à pesquisa avançada do DRE, e o dia continua a ser recusado se o total não bater certo.
 - Um caminho do DRE com «???» no lugar do número do ato deixa de fazer recusar o dia.
 
 ## 2026-12-23

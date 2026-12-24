@@ -76,34 +76,29 @@ def test_resposta_incompleta_nao_passa_por_dia_vazio(data):
         DreClient(FakeSession(data)).series2_issues("2015-03-10")
 
 
-class SupplementSession:
-    """Um dia com mais números do que os que o motor de pesquisa devolve: os outros só têm ficha."""
+class LongDaySession:
+    """Um dia com mais números do que os dez que a lista do dia traz."""
 
-    def __init__(self, total, details):
-        self.total, self.details = total, details
+    def __init__(self, searched):
+        self.searched = searched
 
     def call(self, action, variables):
         if action == "series2_by_date":
-            return {"DiarioByDiaList": {"List": []}, "Resultado": _search([1, 2], total=self.total)}
-        return {"DetalheConteudo": self.details.get(variables["Key"], {})}
+            return {"DiarioByDiaList": {"List": []}, "Resultado": _search([1, 2], total=4)}
+        assert action == "search" and variables["FiltrosDePesquisa"]["dataPublicacaoDe"] == "1996-12-31"
+        return {"Resultado": self.searched}
 
 
-def _supplement(issue_id, day="1996-12-31", series="II"):
-    return {"Id": str(issue_id), "Numero": "48", "Titulo": f"DR {issue_id}", "DataPublicacao": day, "Serie": series}
-
-
-def test_dia_com_mais_numeros_do_que_a_pesquisa_devolve():
-    details = {f"48-1996-{i}": _supplement(i) for i in (3, 4)}
-    issues = DreClient(SupplementSession(4, details)).series2_issues("1996-12-31")
+def test_dia_com_mais_numeros_do_que_a_lista_traz():
+    issues = DreClient(LongDaySession(_search([1, 2, 3, 4]).replace("conteudoTitle", "title"))).series2_issues("1996-12-31")
     assert [issue["id"] for issue in issues] == ["1", "2", "3", "4"]
     assert issues[-1] == {"id": "4", "numero": "48", "titulo": "DR 4"}
 
 
-@pytest.mark.parametrize("other", [{}, _supplement(4, day="1997-01-02"), _supplement(4, series="I")])
-def test_suplementos_que_nao_perfazem_o_total_rejeitam_o_dia(other):
-    details = {"48-1996-3": _supplement(3), "48-1996-4": other}
-    with pytest.raises(DreApiError, match="3 número"):
-        DreClient(SupplementSession(4, details)).series2_issues("1996-12-31")
+@pytest.mark.parametrize("searched", [_search([1, 2, 3], total=4), "<html>"])
+def test_pesquisa_incompleta_rejeita_o_dia(searched):
+    with pytest.raises(DreApiError):
+        DreClient(LongDaySession(searched)).series2_issues("1996-12-31")
 
 
 def test_ato_sem_numero_no_caminho():
