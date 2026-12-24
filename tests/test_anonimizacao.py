@@ -384,3 +384,74 @@ def test_numeros_que_identificam_bens_de_particulares():
         assert value not in clean, (value, clean)
     lei = "nos termos do artigo 1305.º do Código Civil e do art. 21.º, n.º 1, da Lei n.º 23/2007"
     assert remove_identifiers(lei)[0] == lei
+
+
+def test_segunda_amostra_as_cegas_da_dgsi():
+    # Padrões da 2.ª verificação às cegas (24/12/2026, n=198), com nomes, terras e números inventados.
+    cortar = [
+        ("prédio descrito na 1.ª Conservatória do Registo Predial de Vila N. de Gaia sob o n.º 01234 e", "01234"),
+        ("descrito sob o nº. 5678, a fls. 12, do Livro B-34, e", "5678"),
+        ("Na ficha n.º 4321, da Conservatória", "4321"),
+        ("descrito no Registo Predial sob o nº 765/19990101", "765/19990101"),
+        ("inscrito na matriz predial rústica da freguesia de S. Tiago sob o art. 345 da Secção M", "345"),
+        ("inscrito na respectiva matriz sob os artigos 12, 13 e 14.", "13"),
+        ("correspondente ao anterior artigo 987 da secção D", "987"),
+        ("descrita na Repartição de Finanças, sob o artigo 4455", "4455"),
+        ("às contas 123456789 e 987654321", "987654321"),
+        ("o empréstimo n.º 0012345678", "0012345678"),
+        ("contrato de crédito à habitação com o n.º 7766554433", "7766554433"),
+        ("certificado de aforro - série B, nº 112233445", "112233445"),
+        ("com o PIN 4321", "4321"),
+        ("o aderente 5544332", "5544332"),
+        ("processo clínico n.º 998877", "998877"),
+        ("o telemóvel com o 1MEI 356789012345678", "356789012345678"),
+        ("apólice n. 20123456", "20123456"),
+        ("residentes na ...º, Esq., Norte, ….., Valbom.", "Valbom"),
+        ("residente no ... e freguesia de ………., Gondomar.", "Gondomar"),
+        ("moradora no ..., junto da …… – Lordelo.", "Lordelo"),
+        ("passou a residir na cidade de Fafe.", "Fafe"),
+        ("fixou residência em Amarante.", "Amarante"),
+        ("prestou termo de identidade e residência (em Paredes).", "Paredes"),
+        ("nascera em 3 de Maio de 1990.", "1990"),
+        ("nasceram, respetivamente, a 12.03.2005 e 13.04.2007.", "2007"),
+        ("A 3 de Maio de 2001, nasceu FF.", "2001"),
+        ("Em 12.03.2005, os requerentes tiveram a sua primeira filha.", "2005"),
+        ("atingiu a maioridade no dia 12/03/2010.", "2010"),
+        ("AA Quintela foi submetido a exame.", "Quintela"),
+        ("o referido menor FF Quintela disse", "Quintela"),
+    ]
+    for text, value in cortar:
+        clean, _ = anonymize(text)
+        assert value not in clean, (value, clean)
+    ficar = [
+        "com a diligência a ter lugar em 12.03.2010.",
+        "a audiência teve lugar em 12/03/2010.",
+        "situado em frente à porta",
+        "residentes em ..., Estado de Connecticut / EUA.",
+        "proferido no processo n. 123/09.3TBPRT",
+        "artigo 50.º e ss. do CP",
+        "conforme o artigo 1234.º do Código Civil",
+        "CJ-91-IV-231",
+        "dgsi.pt/jtre.nsf/x/dbf553618c1eb912345678b1002ee558?OpenDocument",
+        "com o valor patrimonial de 12.345,95 €",
+        "na Estrada Nacional nº 106",
+        "código de 4 dígitos",
+    ]
+    for text in ficar:
+        assert remove_identifiers(text)[0] == text, text
+
+
+def test_amostra_conta_os_processos_da_recolha_inteira(tmp_path):
+    # As opções para limpar uma amostra com a contagem da recolha inteira correm sem erro e não cortam o juiz.
+    inteira, amostra, saida = tmp_path / "inteira", tmp_path / "amostra", tmp_path / "saida"
+    for pasta in (inteira, amostra, inteira / ".entidades"):
+        pasta.mkdir()
+    texto = "Relatório do juiz Albano Quaresma."
+    registos = [{"id": f"r{n}", "processo": f"p{n}", "texto": texto} for n in range(5)]
+    (inteira / "jstj.jsonl").write_text("".join(json.dumps(r) + "\n" for r in registos), encoding="utf-8")
+    entidades = [{"id": r["id"], "entidades": {"texto": [[18, 33, "Albano Quaresma"]]}} for r in registos]
+    (inteira / ".entidades" / "jstj.jsonl").write_text("".join(json.dumps(e) + "\n" for e in entidades), encoding="utf-8")
+    (amostra / "jstj.jsonl").write_text(json.dumps(registos[0]) + "\n", encoding="utf-8")
+    argumentos = ["anonimizar", "--entrada", str(amostra), "--saida", str(saida), "--sem-ner", "--minimo-processos", "3"]
+    assert main([*argumentos, "--contar-em", str(inteira), "--entidades-de", str(inteira / ".entidades")]) == 0
+    assert "Albano Quaresma" in (saida / "jstj.jsonl").read_text(encoding="utf-8")
