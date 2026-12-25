@@ -166,6 +166,18 @@ relationships:
   label: null
   source: null
 - type: transposed_by
+  target: pt:dre:1207375911:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:1207375912:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:1207375913:por
+  label: null
+  source: null
+- type: transposed_by
   target: pt:dre:261156:por
   label: null
   source: null

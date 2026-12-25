@@ -1,9 +1,9 @@
 {"desde": "2026-12-24", "celex": "32026D2585", "motivo": "sem_texto_na_fonte", "error": "NoSourceText: Sem expressão na língua por para CELEX 32026D2585."}
 {"desde": "2026-12-24", "celex": "32026D2587", "motivo": "sem_texto_na_fonte", "error": "NoSourceText: Sem expressão na língua por para CELEX 32026D2587."}
 {"desde": "2026-12-23", "celex": "32026D2674", "motivo": "metadados_em_falta", "error": "MetadataError: O SPARQL do CELLAR não devolveu metadados para CELEX 32026D2674."}
-{"desde": "2026-12-24", "celex": "32026R2058", "motivo": "metadados_em_falta", "error": "MetadataError: O SPARQL do CELLAR não devolveu metadados para CELEX 32026R2058."}
+{"desde": "2026-12-24", "celex": "32026R2058", "motivo": "sem_texto_na_fonte", "error": "NoSourceText: Sem expressão na língua por para CELEX 32026R2058."}
 {"desde": "2026-12-24", "celex": "32026R2330", "motivo": "sem_texto_na_fonte", "error": "NoSourceText: Sem expressão na língua por para CELEX 32026R2330."}
-{"desde": "2026-12-24", "celex": "32026R2643", "motivo": "metadados_em_falta", "error": "MetadataError: O SPARQL do CELLAR não devolveu metadados para CELEX 32026R2643."}
+{"desde": "2026-12-24", "celex": "32026R2643", "motivo": "sem_texto_na_fonte", "error": "NoSourceText: Sem expressão na língua por para CELEX 32026R2643."}
 {"desde": "2026-12-24", "celex": "32026R2725", "motivo": "sem_texto_na_fonte", "error": "NoSourceText: Sem expressão na língua por para CELEX 32026R2725."}
 {"desde": "2026-12-24", "celex": "32026R2817", "motivo": "sem_texto_na_fonte", "error": "NoSourceText: Sem expressão na língua por para CELEX 32026R2817."}
 {"desde": "2026-12-24", "celex": "32026R2870", "motivo": "sem_texto_na_fonte", "error": "NoSourceText: Sem expressão na língua por para CELEX 32026R2870."}
