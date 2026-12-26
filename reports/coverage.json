@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "methodology": "Contagem direta dos ficheiros Markdown em data/ com front matter válido; sem estimativas de completude. Ano = data de publicação.",
   "totals": {
-    "documents": 538226,
+    "documents": 538230,
     "sources_registered": 8,
     "sources_operational": 7,
-    "validated_documents": 538226
+    "validated_documents": 538230
   },
   "by_jurisdiction": {
-    "european_union": 127396,
+    "european_union": 127400,
     "portugal": 378848,
     "regional": 31982
   },
@@ -39,7 +39,7 @@
     "contrato-extrato": 25,
     "convenio": 2,
     "decisao": 3,
-    "decision": 31038,
+    "decision": 31040,
     "declaracao": 25769,
     "declaracao-extrato": 21,
     "declaracao-retificacao": 17563,
@@ -113,7 +113,7 @@
     "regulamento-cmvm": 198,
     "regulamento-extracto": 3,
     "regulamento-extrato": 10,
-    "regulation": 92116,
+    "regulation": 92118,
     "relatorio": 1,
     "resolucao": 15278,
     "resolucao-assembleia-legislativa-regional": 1876,
@@ -128,7 +128,7 @@
   },
   "by_source": {
     "dre": 410830,
-    "eurlex-cellar": 127396
+    "eurlex-cellar": 127400
   },
   "by_year": {
     "1833": 2,
@@ -288,41 +288,41 @@
     "2023": 11344,
     "2024": 11486,
     "2025": 11548,
-    "2026": 10309
+    "2026": 10313
   },
   "by_territory": {
     "acores": 28405,
     "madeira": 3577,
-    "nacional": 506244
+    "nacional": 506248
   },
   "by_version_kind": {
     "consolidated": 15868,
-    "original": 521114,
+    "original": 521118,
     "translation": 1244
   },
   "by_legal_status": {
-    "in_force": 203682,
+    "in_force": 203683,
     "not_in_force": 101483,
     "partially_in_force": 792,
     "repealed": 19167,
-    "unknown": 213102
+    "unknown": 213105
   },
   "by_origin": {
     "importacao_inicial": 1,
-    "recolha_direta": 538225
+    "recolha_direta": 538229
   },
   "by_text_quality": {
     "metadados": 14432,
     "pdf": 7219,
-    "texto": 516575
+    "texto": 516579
   },
   "with_version_history": 11363,
   "relationships_by_type": {
     "amended_by": 177681,
-    "amends": 45026,
-    "based_on": 148288,
+    "amends": 45028,
+    "based_on": 148296,
     "cited_by": 29350,
-    "cites": 1085433,
+    "cites": 1085445,
     "corrected_by": 29896,
     "corrects": 832,
     "implicitly_repeals": 8895,
@@ -335,7 +335,7 @@
     "transposes": 2979
   },
   "by_validation_status": {
-    "validated": 538226
+    "validated": 538230
   },
   "documents_listed": false,
   "documents": []
