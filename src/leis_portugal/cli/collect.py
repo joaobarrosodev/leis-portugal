@@ -1,4 +1,4 @@
-"""collect dre | eurlex | eurlex-lista | eurlex-lote | eurlex-lote-gravar | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi | tcontas | joram | joacores | camaras | dre-serie2 | dre-serie2-diaria | tjue"""
+"""collect dre | eurlex | eurlex-lista | eurlex-lote | eurlex-lote-gravar | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi | tcontas | joram | joacores | camaras | dre-serie2 | dre-serie2-diaria | tjue | pgr"""
 
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ from leis_portugal.services.eu_versions import collect_eu_versions
 from leis_portugal.services.eurlex import EurLexIngestion
 from leis_portugal.services.referenced import missing_references, referenced_refs
 from leis_portugal.services.versions import collect_versions, entries_for_urls, merge_failures
-from leis_portugal.sources import camaras, cnpd, dgsi, joacores, joram, parlamento, tc, tcontas, tjue
+from leis_portugal.sources import camaras, cnpd, dgsi, joacores, joram, parlamento, pgr, tc, tcontas, tjue
 from leis_portugal.sources.dre import serie2 as dre_serie2
 from leis_portugal.sources.dre.client import DreApiError, DreClient, DreEmptyRecord, dre_id_from_ref, split_sitemap_ref
 from leis_portugal.sources.dre.consolidated import parse_sitemap
@@ -338,6 +338,22 @@ def register(commands) -> None:
     )
     tcontas_parser.add_argument("--contar", action="store_true", help="Só mostrar quantos documentos tem cada coleção.")
     tcontas_parser.set_defaults(handler=collect_tcontas)
+
+    pgr_parser = sources.add_parser(
+        "pgr",
+        help="Recolher os pareceres do Conselho Consultivo da PGR para uma pasta local fora do git; não escreve no data/.",
+    )
+    pgr_parser.add_argument("--limit", type=int, default=None, help="Recolher no máximo N pareceres nesta corrida.")
+    pgr_parser.add_argument(
+        "--saida", type=Path, default=None,
+        help="Pasta do ficheiro JSONL (por omissão: recolhas/pgr na raiz do repositório, que o git ignora).",
+    )
+    pgr_parser.add_argument(
+        "--intervalo", type=float, default=pgr.MIN_INTERVAL,
+        help=f"Segundos entre pedidos (por omissão {pgr.MIN_INTERVAL:g}; não se recomenda menos).",
+    )
+    pgr_parser.add_argument("--contar", action="store_true", help="Só mostrar quantos pareceres tem a lista (dois pedidos).")
+    pgr_parser.set_defaults(handler=collect_pgr)
 
     tjue_parser = sources.add_parser(
         "tjue",
@@ -1036,6 +1052,28 @@ def collect_tcontas(args) -> int:
     print(
         f"Tribunal de Contas: {summary.listed} na listagem; já gravados: {summary.skipped}; gravados: {summary.saved} "
         f"(com texto: {summary.with_text}; com alertas de dados pessoais: {summary.with_alerts}); "
+        f"falhas: {summary.failed} (em {folder})"
+    )
+    return 1 if summary.failed and not summary.saved else 0
+
+
+def collect_pgr(args) -> int:
+    from leis_portugal.infrastructure.http import HttpClient
+    from leis_portugal.sources.recolha_local import JsonlStore
+
+    client = pgr.PgrClient(HttpClient(min_interval=max(args.intervalo, 1.0)))
+    if args.contar:
+        print(f"pareceres da PGR\t{client.total()}")
+        return 0
+    folder = args.saida or Path(args.root) / "recolhas" / "pgr"
+    try:
+        summary = pgr.collect(client, JsonlStore(folder, key="node_id"), limit=args.limit, progress=progress)
+    except pgr.BlockedError as exc:
+        progress(f"Recolha parada: {exc}. Não se insiste; o que já está gravado fica em {folder}.")
+        return 1
+    print(
+        f"Pareceres da PGR: {summary.listed} na listagem; já gravados: {summary.skipped}; gravados: {summary.saved} "
+        f"(com texto integral: {summary.with_text}; com alertas de dados pessoais: {summary.with_alerts}); "
         f"falhas: {summary.failed} (em {folder})"
     )
     return 1 if summary.failed and not summary.saved else 0
