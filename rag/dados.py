@@ -55,7 +55,7 @@ LIMITE_DELTA = 0.3  # acima desta fração da versão completa, publica-se uma c
 PUBLICACAO = Path("dist") / "dados"
 CARTAO = Path(__file__).resolve().parent / "dados_cartao.md"
 # Os únicos nomes que se aceitam como extras (o nome vem do manifesto e é o do ficheiro na pasta).
-EXTRAS = ("vigencia-revista.jsonl", "revogados-por-prova.jsonl")
+EXTRAS = ("vigencia-revista.jsonl", "revogados-por-prova.jsonl", "alteracoes-por-prova.jsonl")
 EXTRAS_NO_REPOSITORIO = Path(__file__).resolve().parents[1] / "consolidacao" / "auditoria"
 
 
@@ -381,10 +381,11 @@ def _descarregar_extras(pasta: Path, extras: list[dict], progresso: Progresso) -
         _descarregar_ficheiro(extra, parte, progresso)
         os.replace(parte, destino)
     if extras:
-        try:  # a pesquisa guarda os revogados por prova em memória; a vigência relê pelo texto
-            from rag.fontes import revogados_por_prova
+        try:  # a pesquisa guarda estas duas listas em memória; a vigência relê pelo texto
+            from rag.fontes import alteracoes_so_citadas, revogados_por_prova
 
             revogados_por_prova.cache_clear()
+            alteracoes_so_citadas.cache_clear()
         except ImportError:
             pass
 

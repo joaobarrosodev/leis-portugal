@@ -35,7 +35,15 @@ from rag import coloquial as coloquial_mod
 from rag import referencias as refs_mod
 from rag import texto as termos_mod
 from rag import vigencia as vigencia_mod
-from rag.fontes import PASTA_INDICE, nota_revoga, revogacao_por_produzir_efeitos, revogacoes_em_parte, revogado, revogado_por_prova
+from rag.fontes import (
+    PASTA_INDICE,
+    nota_revoga,
+    revogacao_por_produzir_efeitos,
+    revogacoes_em_parte,
+    revogado,
+    revogado_por_prova,
+    so_citado,
+)
 
 
 PESOS_BM25 = (2.0, 1.0)  # cabeçalho (diploma, sumário, anexo, epígrafe), texto
@@ -748,7 +756,10 @@ class Pesquisa:
             r.avisos.append(f"Artigo em vigor, revogado só em parte ({'; '.join(_sem_ligacoes(n) for n in parciais)}).")
         if r.ate is not None:
             r.avisos.append(f"Redação em vigor de {r.desde} a {r.ate}, não a atual.")
-        alteracoes = [(titulo, quando) for tipo, _, titulo, quando in relacoes if tipo == "amended_by" and (quando or "") <= data]
+        alteracoes = [
+            (titulo, quando) for tipo, alvo, titulo, quando in relacoes
+            if tipo == "amended_by" and (quando or "") <= data and not so_citado(r.documento, alvo)
+        ]
         if doc.get("versao") != "consolidated" and not doc.get("com_historico") and alteracoes and not r.redirecionado_de and not r.revogado_por:
             titulos = list(dict.fromkeys(t for t, _ in alteracoes))
             mais = f" e mais {len(titulos) - 3}" if len(titulos) > 3 else ""
