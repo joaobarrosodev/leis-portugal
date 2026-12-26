@@ -80,9 +80,10 @@ def test_dados_pessoais_de_quem_tem_cargo():
     assert [kind for kind, _ in _kinds("O Presidente do Governo, António Silva Pereira, titular do bilhete de identidade")] == [
         "identificacao"
     ]
-    assert [kind for kind, _ in _kinds("Atribui ao Secretário Regional, Dr. António Silva Pereira, a habitação sita na Rua Nova.")] == [
+    # A regra comum («sita na…») e a do Jornal Oficial apanham a mesma casa: conta o tipo, não as vezes.
+    assert {kind for kind, _ in _kinds("Atribui ao Secretário Regional, Dr. António Silva Pereira, a habitação sita na Rua Nova.")} == {
         "residencia"
-    ]
+    }
 
 
 def test_casa_atribuida_a_alguem():
