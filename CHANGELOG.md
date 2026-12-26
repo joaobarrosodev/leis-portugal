@@ -4,6 +4,12 @@ Alterações ao formato dos dados, aos comandos e aos ficheiros gerados que poss
 
 O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_document.schema.json) (`schema_version: '1.0'`). Uma alteração incompatível ao esquema muda a versão e fica assinalada aqui como **incompatível**.
 
+## 2026-12-24
+
+### 2.ª Série do DR: dias que o índice recusava
+- `collect dre-serie2 indice` lê os dias com mais de dez números do Diário. A lista do dia só traz os primeiros dez; quando há mais, pedem-se todos à pesquisa avançada do DRE, e o dia continua a ser recusado se o total não bater certo.
+- Um caminho do DRE com «???» no lugar do número do ato deixa de fazer recusar o dia.
+
 ## 2026-12-23
 
 ### Diário da República de 1910 a 1959: texto por OCR automático

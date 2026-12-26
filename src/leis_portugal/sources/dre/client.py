@@ -35,10 +35,12 @@ _CSRF_PATTERNS = (
     r'"X-CSRFToken","([^"]+)"',
     r'csrfTokenValue\s*=\s*"([^"]+)"',
 )
-_SITEMAP_REF = re.compile(r"/dr/(?:detalhe|legislacao-consolidada|analise-juridica/[^/]+)/([^/]+)/([^/?#]+)")
+# Há caminhos com «???» no lugar do número do ato (`/dr/detalhe/parecer/???-2003-3070073`).
+_SITEMAP_REF = re.compile(r"/dr/(?:detalhe|legislacao-consolidada|analise-juridica/[^/]+)/([^/]+)/((?:\?+-)?[^/?#]+)")
 
 _VIEW_HOME = "Home.home"
 _VIEW_PUBLISHED = "Legislacao_Conteudos.Conteudo_Detalhe"
+_VIEW_SEARCH = "Pesquisas.PesquisaResultado"
 _VIEW_AJ = "AnaliseJuridica.AnaliseJuridica"
 _VIEW_CONSOLIDATED = "LegislacaoConsolidada.LegCons_Detalhe"
 
@@ -51,6 +53,7 @@ ACTIONS: dict[str, tuple[str, tuple[str, ...], str]] = {
         ("DataActionGetDadosAndApplicationSettings",),
         _VIEW_PUBLISHED,
     ),
+    "search": ("dr.Pesquisas.PesquisaResultado.mvc.js", ("DataActionGetPesquisas",), _VIEW_SEARCH),
     "published_detail": (
         "dr.Legislacao_Conteudos.Conteudo_Detalhe.mvc.js",
         ("DataActionGetAllConteudoDetalhe", "DataActionGetConteudoData"),
@@ -351,7 +354,8 @@ class DreClient:
         """Os números da 2.ª Série publicados numa data (com suplementos): identificador, número e título.
 
         O DRE responde de duas formas: uma lista já montada, nos dias recentes, ou a resposta em bruto do
-        motor de pesquisa, em texto, nos outros."""
+        motor de pesquisa, em texto, nos outros. Aí só vêm os primeiros dez números: se houver mais, pedem-se
+        todos à pesquisa avançada."""
         data = self.session.call(
             "series2_by_date",
             {
@@ -370,12 +374,14 @@ class DreClient:
         if not issues and data.get("Resultado"):
             try:
                 answer = json.loads(data["Resultado"])
+                if answer["hits"]["total"]["value"] > len(answer["hits"]["hits"]):
+                    answer = self._search_issues(iso_date)
                 hits, total = answer["hits"]["hits"], answer["hits"]["total"]["value"]
                 issues = [
                     {
                         "id": str(hit["_source"]["dbId"]),
                         "numero": hit["_source"].get("numero"),
-                        "titulo": hit["_source"].get("conteudoTitle"),
+                        "titulo": hit["_source"].get("conteudoTitle") or hit["_source"].get("title"),
                     }
                     for hit in hits
                 ]
@@ -384,6 +390,29 @@ class DreClient:
             if answer.get("timed_out") or total != len(issues):
                 raise DreApiError(f"series2_by_date({iso_date}): {len(issues)} número(s) na resposta e {total} no total")
         return issues
+
+    def _search_issues(self, iso_date: str) -> dict[str, Any]:
+        """A resposta da pesquisa avançada para os números da 2.ª Série de uma data."""
+        data = self.session.call(
+            "search",
+            {
+                "FiltrosDePesquisa": {
+                    **_EMPTY_SEARCH,
+                    "tipoConteudo": {"List": ["DiarioRepublica"], "EmptyListItem": ""},
+                    "serie": {"List": ["II"], "EmptyListItem": ""},
+                    "dataPublicacaoDe": iso_date,
+                    "dataPublicacaoAte": iso_date,
+                },
+                "PesquisaAvancadaBools": '{"DiarioRepublica":true}',
+                "DataDe": iso_date,
+                "DataAte": iso_date,
+                "Ordenacoes": {"List": [{"Field": "dbId", "Order": "asc"}]},
+                "StartIndex": 0,
+                "MaxRecordsPerPage": 100,
+                "IsPageTracked": True,
+            },
+        )
+        return json.loads(data["Resultado"])
 
     def issue_acts(self, issue_id: str) -> list[dict[str, Any]]:
         """O sumário de um número do Diário: tipo, número, emissor, sumário e caminho de cada ato."""

@@ -1,6 +1,29 @@
 # 2.ª Série do Diário da República: o que falta recolher
 
-Estado a 23/12/2026. O índice de 2015 a 2026 está lido nos dias úteis (contagem, até 22/12/2026). Os outros anos vêm de uma amostra e mudam quando o índice acabar.
+Estado a 24/12/2026. O índice está lido de 1977 a 22/12/2026, dias úteis e fins de semana, sem dias por ler. Faltam no acervo **cerca de 1,30 milhões de atos** dos tipos do vocabulário:
+
+| Dias | No Diário | No acervo | Em falta |
+|---|--:|--:|--:|
+| Úteis, 1977-1979 | 136 | 70 | 66 |
+| Úteis, 1980-1989 | 9.003 | 1.107 | 7.896 |
+| Úteis, 1990-1999 | 28.214 | 4.714 | 23.500 |
+| Úteis, 2000-2009 | 645.074 | 57.459 | 587.615 |
+| Úteis, 2010-2014 | 217.631 | 21.766 | 195.865 |
+| Fins de semana, 1977-2026 | 22.676 | 2.784 | 19.892 |
+| Úteis, 2015-2021 | | | 243.183 |
+| Úteis, 2022-2026 | | | 217.565 |
+
+As duas últimas linhas vêm das contagens abaixo, já sem as 3.882 portarias que entraram. A contagem é um mínimo antes de 2000, porque o DRE não lista os atos de muitos números (ver a seguir).
+
+## Contagem de 1977 a 2014 e dos fins de semana
+
+Leram-se 9.913 dias úteis e 5.216 de fim de semana.
+
+- **O que falta são sobretudo avisos e despachos.** Nos dias úteis de 2000 a 2014 faltam 354.659 avisos e 411.837 despachos, com extratos. Faltam também 10.065 deliberações, 4.420 declarações de retificação (todas de 2010 a 2014) e 2.405 portarias.
+- **Estão completos face ao índice:** editais, regulamentos, resoluções, declarações e despachos normativos.
+- **Antes de 2000 o DRE lista pouco:** nos dias úteis, 1.408 dos 3.884 números dos anos 80 (36 %) e 2.494 dos 6.128 dos anos 90 (41 %) vêm sem nenhum ato, e os outros trazem poucos. Nos números vistos, o PDF existe. O que lá está não se consegue contar por aqui.
+- **463.190 atos em falta não têm sumário**, todos anteriores a 2010. Pelo índice não se sabe quais trazem regras gerais.
+- **Dos que têm sumário**, a triagem põe 11.750 em «regras», 3.471 em «consulta pública» e 278.096 em «pessoas». A triagem só foi medida em atos de 2020 em diante.
 
 ## Contagem de 2015 a 2021
 
@@ -56,7 +79,7 @@ A conta que tínhamos (693 mil atos em falta) usa os sitemaps públicos do DRE. 
 
 Contam-se avisos e despachos, inteiros e em extrato. Desde 2022 os sitemaps estão completos nesta amostra.
 
-**Estimativa do que falta:** cerca de 1,24 milhões de avisos e despachos desde 1977 (intervalo de 95 %, por reamostragem dos dias: 1,08 a 1,40 milhões). De 2020-2021 só há 2 dias na amostra, e os sábados e domingos ficaram de fora. O índice completo substitui esta estimativa por uma contagem.
+**Estimativa do que falta:** cerca de 1,24 milhões de avisos e despachos desde 1977 (intervalo de 95 %, por reamostragem dos dias: 1,08 a 1,40 milhões). De 2020-2021 só há 2 dias na amostra, e os sábados e domingos ficaram de fora. Feita a contagem, faltam cerca de 1,26 milhões de avisos e despachos, dentro do intervalo.
 
 ## Também faltam tipos principais
 
@@ -115,6 +138,6 @@ Entraram no `data/` 3.882 portarias: 3.155 inteiras, 720 revistas e 7 com nomes 
 4. atos sem sumário, depois de haver um critério;
 5. atos sobre pessoas: só com decisão de quem mantém o projeto.
 
-A 2 segundos por pedido são cerca de 43 mil atos por dia. A estimativa para as regras gerais e consultas públicas com sumário é de cerca de 40 mil atos, ou seja, cerca de um dia. Os 1,24 milhões seriam cerca de um mês.
+A 2 segundos por pedido são cerca de 43 mil atos por dia. As regras gerais e as consultas públicas com sumário são cerca de 44 mil atos, ou seja, cerca de um dia. Os 1,30 milhões seriam cerca de um mês.
 
 Os sumários e os textos trazem nomes de particulares. Ficam em `recolhas/dr-serie2/`, fora do git, até a limpeza de nomes, contactos e identificadores estar feita e medida.
