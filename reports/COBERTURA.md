@@ -1,14 +1,14 @@
 # Cobertura do acervo
 
-Relatório gerado em 2026-12-26 a partir dos registos presentes em `data/`.
+Relatório gerado em 2026-12-27 a partir dos registos presentes em `data/`.
 
 **Este relatório não representa cobertura integral da legislação portuguesa ou europeia.**
 A metodologia conta apenas ficheiros existentes e válidos no repositório; não usa estimativas.
 
 ## Totais verificados
 
-- Documentos recolhidos: 538230
-- Documentos validados: 538230
+- Documentos recolhidos: 538232
+- Documentos validados: 538232
 - Fontes registadas: 8
 - Fontes operacionais: 7
 
@@ -16,7 +16,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 
 | Fonte | Estado operacional | Reutilização | Documentos no repositório | Âmbito verificado |
 |---|---|---|---|---|
-| eurlex-cellar | operational | permitted_with_conditions | 127400 | Descoberta por data de publicação no JO (incluindo a publicação ato a ato desde 2023), recolha por CELEX e dos regulamentos, diretivas e decisões referidos por documentos do acervo; texto do JO ou consolidado, histórico de versões consolidadas, EuroVoc, autores e relações nos dois sentidos. Acórdãos, despachos e conclusões dos tribunais da UE (`collect tjue`), só em local, fora do data/. |
+| eurlex-cellar | operational | permitted_with_conditions | 127402 | Descoberta por data de publicação no JO (incluindo a publicação ato a ato desde 2023), recolha por CELEX e dos regulamentos, diretivas e decisões referidos por documentos do acervo; texto do JO ou consolidado, histórico de versões consolidadas, EuroVoc, autores e relações nos dois sentidos. Acórdãos, despachos e conclusões dos tribunais da UE (`collect tjue`), só em local, fora do data/. |
 | dre | operational | permitted | 410830 | 1.ª Série por data de publicação (lista do dia, detalhe, texto formatado, alterações/retificações da análise jurídica e descritores); documentos em falta e documentos referidos encontrados pelos sitemaps públicos (todas as séries); catálogo do Jornal Oficial dos Açores; legislação consolidada com histórico de versões (sitemap, cronologia e texto em cada data). |
 | parlamento | operational | permitted_with_conditions | 0 | Piloto de 1/12/2026: iniciativas legislativas (propostas e projetos de lei) de uma legislatura, a partir dos ficheiros JSON de Iniciativas e de Diplomas Aprovados, com a tramitação, as votações, as publicações no DAR, o texto de cada iniciativa (.docx, .doc ou .pdf) e a ligação à lei publicada no DR. O Diário da Assembleia da República (debates) não é recolhido. Ver reports/parlamento-e-anacom.md. |
 | anacom | investigated_not_operational | restricted | 0 | Estudo de 1/12/2026 sem recolha: o robots.txt do www.anacom.pt fecha o site a todos os agentes que não sejam seis motores de busca, e os avisos legais exigem notificação à ANACOM e excluem utilizações derivadas. Ver reports/parlamento-e-anacom.md. |
@@ -29,7 +29,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 
 | Jurisdição | Documentos |
 |---|---:|
-| european_union | 127400 |
+| european_union | 127402 |
 | portugal | 378848 |
 | regional | 31982 |
 
@@ -39,18 +39,18 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 |---|---:|
 | acores | 28405 |
 | madeira | 3577 |
-| nacional | 506248 |
+| nacional | 506250 |
 
 ## Por tipo de diploma
 
 | Tipo | Documentos |
 |---|---:|
 | portaria | 118891 |
-| regulation | 92118 |
+| regulation | 92119 |
 | decreto | 47479 |
 | edital | 39385 |
 | decreto-lei | 31748 |
-| decision | 31040 |
+| decision | 31041 |
 | declaracao | 25769 |
 | deliberacao | 23632 |
 | regulamento | 19027 |
@@ -163,7 +163,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | Versão | Documentos |
 |---|---:|
 | consolidated | 15868 |
-| original | 521118 |
+| original | 521120 |
 | translation | 1244 |
 
 ## Origem do texto
@@ -171,7 +171,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | Origem | Documentos |
 |---|---:|
 | importacao_inicial | 1 |
-| recolha_direta | 538229 |
+| recolha_direta | 538231 |
 
 ## Qualidade do texto (texto pesquisável, só PDF oficial ou só metadados)
 
@@ -179,7 +179,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 |---|---:|
 | metadados | 14432 |
 | pdf | 7219 |
-| texto | 516579 |
+| texto | 516581 |
 
 ## Por estado de vigência
 
@@ -189,17 +189,17 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | not_in_force | 101483 |
 | partially_in_force | 792 |
 | repealed | 19167 |
-| unknown | 213105 |
+| unknown | 213107 |
 
 ## Relações registadas
 
 | Relação | Relações |
 |---|---:|
 | amended_by | 177681 |
-| amends | 45028 |
-| based_on | 148296 |
+| amends | 45029 |
+| based_on | 148303 |
 | cited_by | 29350 |
-| cites | 1085445 |
+| cites | 1085454 |
 | corrected_by | 29896 |
 | corrects | 832 |
 | implicitly_repeals | 8895 |
@@ -372,7 +372,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | 2023 | 11344 |
 | 2024 | 11486 |
 | 2025 | 11548 |
-| 2026 | 10313 |
+| 2026 | 10315 |
 
 ## Falhas de recolha registadas
 
@@ -385,7 +385,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | [dre_serie2_diaria_failures.jsonl](dre_serie2_diaria_failures.jsonl) | Atos (ou dias) da 2.ª Série que a recolha diária ainda não conseguiu trazer | 0 | — |
 | [dre_missing_failures.jsonl](dre_missing_failures.jsonl) | Documentos listados nos sitemaps do DRE que não foi possível recolher | 23656 | erro de acesso à fonte: 27; a fonte não tem o texto: 23629 |
 | [dre_referenced_failures.jsonl](dre_referenced_failures.jsonl) | Diplomas do DRE referidos no acervo que não foi possível recolher | 102 | erro de acesso à fonte: 3; a fonte não tem o texto: 99 |
-| [eurlex_dates_failures.jsonl](eurlex_dates_failures.jsonl) | Atos da UE da recolha por datas que a fonte lista e ainda não foi possível recolher | 5 | metadados em falta na fonte: 1; a fonte não tem o texto: 4 |
+| [eurlex_dates_failures.jsonl](eurlex_dates_failures.jsonl) | Atos da UE da recolha por datas que a fonte lista e ainda não foi possível recolher | 3 | a fonte não tem o texto: 3 |
 | [eurlex_referenced_failures.jsonl](eurlex_referenced_failures.jsonl) | Atos da UE referidos no acervo que não foi possível recolher (p. ex. sem versão portuguesa) | 1586 | metadados em falta na fonte: 3; a fonte não tem o texto: 1583 |
 | [eurlex_consolidated_failures.jsonl](eurlex_consolidated_failures.jsonl) | Atos da UE com consolidações mas sem versão consolidada em português | 457 | a fonte não tem o texto: 457 |
 
