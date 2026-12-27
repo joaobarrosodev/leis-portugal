@@ -304,7 +304,8 @@
     "58244519",
     "124264165",
     "58224482"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -314,7 +315,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 40/2004\n\nde 18 de Agosto\n\nEstatuto do Bolseiro de Investigação\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:\n\n> Nota: [Decreto-Lei n.º 233/2012 - Diário da República n.º 209/2012, Série I de 2012-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2012-192592) Determinado o diferimento da produção de efeitos das alterações efetuadas pelo Decreto-Lei nº. 202/2012, de 27 de agosto."
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:\n\n> Nota: [Decreto-Lei n.º 233/2012 - Diário da República n.º 209/2012, Série I de 2012-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2012-192592) Determinado o diferimento da produção de efeitos das alterações efetuadas pelo Decreto-Lei nº. 202/2012, de 27 de agosto."
   },
   "58221191": {
    "fragment_id": "58216181",

@@ -86,18 +86,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/294/1990/p/cons/20111229/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1990-66305598
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1990-66305598
-  retrieved_at: '2026-10-22T11:57:38Z'
+  retrieved_at: '2026-12-27T11:11:59Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: d862d66de8e0a82b6e8aa4bce1d7abde9ee274db6d22f1ae83a65ec3e79f7b54
+  source_sha256: 05d49aaf2056493fb7e64c526148308414c4e5cdbbc3aa6c6f509865b02d9c4d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:38Z'
+  generated_at: '2026-12-27T11:11:59Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-294-90.versoes.json.
 reuse:
   status: permitted
@@ -140,16 +140,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:38Z'
+  checked_at: '2026-12-27T11:11:59Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 294/90
-
-Decreto-Lei n.º 294/90
-
-de 21 de Setembro
 
 A Lei n.º 25/89, de 2 de Agosto, incumbiu o Estado de assegurar a todos os cidadãos, independentemente das condições económicas e sociais em que se encontrem, o acesso à terapêutica do sangue, seus componentes e derivados, bem como garantir os meios necessários à sua correcta obtenção, preparação, conservação, fraccionamento, distribuição e utilização.
 

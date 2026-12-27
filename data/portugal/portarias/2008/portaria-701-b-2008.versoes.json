@@ -59,7 +59,8 @@
     "108115405",
     "108115406",
     "108115407"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -68,8 +69,10 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2018-01-01",
-   "changed_by": [],
-   "markdown": "Portaria n.º 701-B/2008\n\nde 29 de Julho\n\nO Decreto-Lei n.º 18/2008, de 29 de Janeiro, que aprovou o Código dos Contratos Públicos, previu a criação de uma comissão de acompanhamento da sua aplicação no sentido de contribuir para uma posterior revisão do mesmo se tal se revelar necessário e nos termos que, da observação crítica da prática da contratação pública, resultem como os mais adequados.\n\nCabe, assim, nomear as entidades cujos representantes integrarão a comissão de acompanhamento.\n\nAssim:\n\nAo abrigo do disposto no n.º 2 do artigo 17.º do Decreto-Lei n.º 18/2008, de 29 de Janeiro, manda o Governo, pelos Ministros de Estado e das Finanças e das Obras Públicas, Transportes e Comunicações, o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01"
+   ],
+   "markdown": "de 29 de Julho\n\nO Decreto-Lei n.º 18/2008, de 29 de Janeiro, que aprovou o Código dos Contratos Públicos, previu a criação de uma comissão de acompanhamento da sua aplicação no sentido de contribuir para uma posterior revisão do mesmo se tal se revelar necessário e nos termos que, da observação crítica da prática da contratação pública, resultem como os mais adequados.\n\nCabe, assim, nomear as entidades cujos representantes integrarão a comissão de acompanhamento.\n\nAssim:\n\nAo abrigo do disposto no n.º 2 do artigo 17.º do Decreto-Lei n.º 18/2008, de 29 de Janeiro, manda o Governo, pelos Ministros de Estado e das Finanças e das Obras Públicas, Transportes e Comunicações, o seguinte:\n\n> Revogado pelo/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01"
   },
   "56873902": {
    "fragment_id": "56873990",
@@ -101,7 +104,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Portaria n.º 701-B/2008\n\nde 29 de Julho\n\nO Decreto-Lei n.º 18/2008, de 29 de Janeiro, que aprovou o Código dos Contratos Públicos, previu a criação de uma comissão de acompanhamento da sua aplicação no sentido de contribuir para uma posterior revisão do mesmo se tal se revelar necessário e nos termos que, da observação crítica da prática da contratação pública, resultem como os mais adequados.\n\nCabe, assim, nomear as entidades cujos representantes integrarão a comissão de acompanhamento.\n\nAssim:\n\nAo abrigo do disposto no n.º 2 do artigo 17.º do Decreto-Lei n.º 18/2008, de 29 de Janeiro, manda o Governo, pelos Ministros de Estado e das Finanças e das Obras Públicas, Transportes e Comunicações, o seguinte:"
+   "markdown": "de 29 de Julho\n\nO Decreto-Lei n.º 18/2008, de 29 de Janeiro, que aprovou o Código dos Contratos Públicos, previu a criação de uma comissão de acompanhamento da sua aplicação no sentido de contribuir para uma posterior revisão do mesmo se tal se revelar necessário e nos termos que, da observação crítica da prática da contratação pública, resultem como os mais adequados.\n\nCabe, assim, nomear as entidades cujos representantes integrarão a comissão de acompanhamento.\n\nAssim:\n\nAo abrigo do disposto no n.º 2 do artigo 17.º do Decreto-Lei n.º 18/2008, de 29 de Janeiro, manda o Governo, pelos Ministros de Estado e das Finanças e das Obras Públicas, Transportes e Comunicações, o seguinte:"
   },
   "56873909": {
    "fragment_id": "56873990",

@@ -178,18 +178,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/280/2013/p/cons/20251009/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-34581075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-34581075
-  retrieved_at: '2026-10-22T11:54:31Z'
+  retrieved_at: '2026-12-27T11:07:21Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 5dab8cebf8c2b6df0f8333fd71dbc6550663e9ee1d826137b7ce57f217d4e3b1
+  source_sha256: bf58a12e7545032317f58ee9116b957e09a109a1d4d8dfda3aca853645657682
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:54:31Z'
+  generated_at: '2026-12-27T11:07:21Z'
   notes: 7 versão(ões); histórico completo em portaria-280-2013.versoes.json.
 reuse:
   status: permitted
@@ -302,14 +302,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:54:31Z'
+  checked_at: '2026-12-27T11:07:21Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 280/2013
-
-Portaria n.º 280/2013
 
 de 26 de agosto
 

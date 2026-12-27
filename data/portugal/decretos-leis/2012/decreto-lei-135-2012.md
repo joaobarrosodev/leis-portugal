@@ -81,18 +81,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/135/2012/p/cons/20190329/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-67212710
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-67212710
-  retrieved_at: '2026-10-22T11:59:26Z'
+  retrieved_at: '2026-12-27T11:15:08Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 35a86582a5d3f5dfd4081235155f2dcab33dd4b3c36a1c7b46c55cf60f5ef5f9
+  source_sha256: 3ac83f506a43c95d5569e226d1e869c53ac14e7925a28ab02e0118e4098a894d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:26Z'
+  generated_at: '2026-12-27T11:15:08Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-135-2012.versoes.json.
 reuse:
   status: permitted
@@ -149,14 +149,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:26Z'
+  checked_at: '2026-12-27T11:15:08Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 135/2012
-
-Decreto-Lei n.º 135/2012
 
 de 29 de junho
 
@@ -185,6 +183,8 @@ Em síntese, a criação do ICNF, I. P., possibilita uma convergência de gestã
 Assim:
 
 Ao abrigo do disposto no n.º 1 do artigo 9.º da Lei n.º 3/2004, de 15 de Janeiro, e nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 43/2019 - Diário da República n.º 63/2019, Série I de 2019-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2019-121712773), em vigor a partir de 2019-03-30
 
 ###### Artigo 1.º — Natureza
 

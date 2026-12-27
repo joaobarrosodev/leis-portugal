@@ -92,18 +92,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/154-a/2015/p/cons/20220629/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-67646460
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-67646460
-  retrieved_at: '2026-10-22T12:00:33Z'
+  retrieved_at: '2026-12-27T11:17:20Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: e50a3dd1619a8c5d3f2426f12a7896bc6cb62f8580608b76914407d46b4cc198
+  source_sha256: 2a417904ebe17d75ff2f5f866ac8ff9b67424d6730f25ad37116997f43ef35b6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:33Z'
+  generated_at: '2026-12-27T11:17:20Z'
   notes: 5 versão(ões); histórico completo em portaria-154-a-2015.versoes.json.
 reuse:
   status: permitted
@@ -179,16 +179,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:33Z'
+  checked_at: '2026-12-27T11:17:20Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 154-A/2015
-
-Portaria n.º 154-A/2015
-
-de 27 de maio
 
 O Decreto-Lei n.º 137/2014, de 12 de setembro, que estabelece o modelo de governação dos fundos europeus estruturais e de investimento (FEEI), entre os quais se inclui o Fundo Europeu Agrícola e de Desenvolvimento Rural (FEADER), determinou a estruturação operacional deste fundo em três programas de desenvolvimento rural (PDR), um para o continente, designado PDR 2020, outro para a região autónoma dos Açores, designado PRORURAL+, e outro para a região autónoma da Madeira, designado PRODERAM 2020.
 

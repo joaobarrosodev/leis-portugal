@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/141/2015/p/cons/20180515/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-69921280
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-69921280
-  retrieved_at: '2026-10-22T12:01:06Z'
+  retrieved_at: '2026-12-27T11:18:32Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 6e54c90de60191b2d31ea9e416da9eae4387d62ce061ff7e09ad1298560c2fa8
+  source_sha256: e55b3a2cb7df67c6c714e8e21548240a2e1afeab15fa98945e0c89b072431efb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:01:06Z'
+  generated_at: '2026-12-27T11:18:32Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-141-2015.versoes.json.
 reuse:
   status: permitted
@@ -152,16 +152,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:01:06Z'
+  checked_at: '2026-12-27T11:18:32Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 141/2015
-
-Decreto-Lei n.º 141/2015
-
-de 31 de julho
 
 O presente decreto-lei procede à integração da missão, das atribuições, do património e dos recursos humanos do Instituto de Investigação Científica e Tropical, I.P. (IICT, I.P.), na Universidade de Lisboa (UL), instituição de ensino superior pública, com exceção do Arquivo Histórico Ultramarino, que transita para a Direção-Geral do Livro, Arquivos e Bibliotecas (DGLAB).
 

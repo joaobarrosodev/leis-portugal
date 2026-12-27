@@ -105,18 +105,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/128/2009/p/cons/20250317/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-61616703
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-61616703
-  retrieved_at: '2026-10-22T11:56:58Z'
+  retrieved_at: '2026-12-27T11:10:51Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: e384ea641bd8cf2783533a1a55881beca9ecb786d2d1c0d86d46486a111d8bec
+  source_sha256: 8781f3e2aa805602409b2746d9b6116a8655dd6345eec145f6f800fb3e3348f7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:58Z'
+  generated_at: '2026-12-27T11:10:51Z'
   notes: 5 versão(ões); histórico completo em portaria-128-2009.versoes.json.
 reuse:
   status: permitted
@@ -199,14 +199,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:58Z'
+  checked_at: '2026-12-27T11:10:51Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 128/2009
-
-Portaria n.º 128/2009
 
 de 30 de Janeiro
 
@@ -219,6 +217,8 @@ Com a revisão do regime dos apoios às actividades ocupacionais, o Governo cump
 Assim:
 
 Ao abrigo do disposto no artigo 15.º do Decreto-Lei n.º 220/2006, de 3 de Novembro, na alínea c) do n.º 6 do artigo 18.º da Lei n.º 13/2003, de 21 de Maio, na redacção dada pela Lei n.º 45/2005, de 29 de Agosto, e no Decreto-Lei n.º 132/99, de 21 de Abril, manda o Governo, pelo Secretário de Estado do Emprego e da Formação Profissional, o seguinte:
+
+> Revogado pelo/a Artigo 19.º do/a [Portaria n.º 118/2025/1 - Diário da República n.º 53/2025, Série I de 2025-03-17](https://diariodarepublica.pt/dr/detalhe/portaria/118-2025-911089451), em vigor a partir de 2025-04-29
 
 ### Capítulo I — Disposições gerais
 

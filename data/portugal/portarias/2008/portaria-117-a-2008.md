@@ -89,18 +89,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/117-a/2008/p/cons/20200227/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-58918205
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-58918205
-  retrieved_at: '2026-10-22T11:56:33Z'
+  retrieved_at: '2026-12-27T11:10:01Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 57e05e23f5e3ea66ebbdbab2aecf8878fb83bbad75bf995bf0fba25bbd7ee9fb
+  source_sha256: 5669c870fbb25c36e28a917e924b0529ef37b2331f9d50e4adb80ad055fbac4f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:33Z'
+  generated_at: '2026-12-27T11:10:01Z'
   notes: 4 versão(ões); histórico completo em portaria-117-a-2008.versoes.json.
 reuse:
   status: permitted
@@ -164,14 +164,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:33Z'
+  checked_at: '2026-12-27T11:10:01Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 117-A/2008
-
-Portaria n.º 117-A/2008
 
 de 8 de Fevereiro
 
@@ -184,6 +182,8 @@ Assim:
 Manda o Governo, pelos Ministros de Estado e das Finanças e da Agricultura, do Desenvolvimento Rural e das Pescas, em cumprimento do disposto no n.º 2 do artigo 71.º e no artigo 106.º do Código dos Impostos Especiais de Consumo (CIEC), aprovado pelo Decreto-Lei n.º 566/99, de 22 de Dezembro, o seguinte:
 
 > Nota: [Artigo 4.º, Portaria n.º 206/2014 - Diário da República n.º 194/2014, Série I de 2014-10-08](https://diariodarepublica.pt/dr/detalhe/portaria/206-2014-58169531) As referências constantes da presente Portaria: a) À «Brigada Fiscal da Guarda Nacional Republicana», consideram-se efetuadas à «Unidade de Ação Fiscal da Guarda Nacional Republicana»; b) Ao «cartão de microcircuito», consideram-se efetuadas ao «cartão eletrónico»; c) Ao «Código dos Impostos Especiais de Consumo, aprovado pelo Decreto-Lei n.º 566/99, de 22 de dezembro», consideram-se efetuadas para as disposições correspondentes do «Código dos Impostos Especiais de Consumo, aprovado pelo Decreto-Lei n.º 73/2010, de 21 de junho»; d) À «Direção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo (DGAIEC)», consideram-se efetuadas à «Autoridade Tributária e Aduaneira (AT)»; e) À «Direção-Geral de Pescas e Aquicultura (DGPA)», consideram-se efetuadas à «Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos (DGRM)».
+
+> Revogado pelo/a Artigo 54.º do/a [Portaria n.º 50/2020 - Diário da República n.º 41/2020, Série I de 2020-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712), em vigor a partir de 2020-03-04
 
 ## Título I — Disposições gerais
 

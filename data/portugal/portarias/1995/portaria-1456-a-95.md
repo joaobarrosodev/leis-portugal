@@ -72,18 +72,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/1456-a/1995/p/cons/20150615/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1995-67485184
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/1995-67485184
-  retrieved_at: '2026-10-22T12:00:12Z'
+  retrieved_at: '2026-12-27T11:16:47Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 1165d1300ed758b20c620c38572fdbf0e954e71f75c429cab7eee69218c647c7
+  source_sha256: 110aee429a64758b9e727e87b379619e538f366e1683874c7ea5ac095615b61e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:12Z'
+  generated_at: '2026-12-27T11:16:47Z'
   notes: 2 versão(ões); histórico completo em portaria-1456-a-95.versoes.json.
 reuse:
   status: permitted
@@ -129,16 +129,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:12Z'
+  checked_at: '2026-12-27T11:16:47Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 1456-A/95
-
-Portaria n.º 1456-A/95
-
-de 11 de Dezembro
 
 O Decreto-Lei n.º 141/95, de 14 de Junho, relativo às prescrições mínimas para a sinalização de segurança e de saúde no trabalho, prevê que as normas técnicas de execução desse diploma serão estabelecidas em portaria do Ministro do Emprego e da Segurança Social.
 

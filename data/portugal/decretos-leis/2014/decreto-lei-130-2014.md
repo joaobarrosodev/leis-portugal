@@ -43,10 +43,10 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2018-09-01'
+  consolidation_date: '2026-12-27'
 version_history:
   file: decreto-lei-130-2014.versoes.json
-  count: 3
+  count: 4
   source_lastmod: '2024-06-25'
   versions:
   - date: '2014-08-29'
@@ -70,6 +70,11 @@ version_history:
     - Altera Artigo 11.º
     - Altera Artigo 12.º
     - Altera Anexo
+  - date: '2026-12-27'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/130/2014/p/cons/20260220/pt/html
@@ -84,19 +89,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/130/2014/p/cons/20260220/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-66459965
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-66459965
-  retrieved_at: '2026-10-22T11:57:55Z'
+  retrieved_at: '2026-12-27T11:12:28Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: a14a6326878d9dd6db5a1cb6fa766b007b710219e4c04ebf38b315a21d7dd44f
+  source_sha256: 2d4b9576a4dd52c8b1af53d176a35f5c47fc57c291d65c983089c134e2809644
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:55Z'
-  notes: 3 versão(ões); histórico completo em decreto-lei-130-2014.versoes.json.
+  generated_at: '2026-12-27T11:12:28Z'
+  notes: 4 versão(ões); histórico completo em decreto-lei-130-2014.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -161,7 +166,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:55Z'
+  checked_at: '2026-12-27T11:12:28Z'
   warnings: []
   errors: []
 ---
@@ -186,9 +191,13 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
+
 ###### Artigo 1.º — Natureza
 
 A Direção-Geral de Energia e Geologia, abreviadamente designada por DGEG, é um serviço central da administração direta do Estado dotado de autonomia administrativa.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
 
 ###### Artigo 2.º — Missão e atribuições
 
@@ -274,6 +283,8 @@ ll) Proceder ao licenciamento das instalações de abastecimento de combustívei
 
 3 - Na prossecução das suas atribuições, a DGEG pode ser autorizada pelo membro do Governo responsável pelas áreas da energia e dos recursos geológicos a participar em associações ou outras entidades nacionais e internacionais, conceder apoios financeiros ou celebrar protocolos de cooperação com empresas públicas e entidades nacionais sem fins lucrativos que desenvolvam atividades de interesse público e comum de caráter técnico ou científico e prestem apoio ou promovam a inovação tecnológica no âmbito da utilização de energias renováveis, da eficiência energética, da competitividade ou do aproveitamento sustentável dos recursos energéticos e geológicos, ou assegurem a representação setorial em organizações internacionais de que tenham sido incumbidas.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 69/2018 - Diário da República n.º 164/2018, Série I de 2018-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2018-116165764), em vigor a partir de 2018-09-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 33/2016 - Diário da República n.º 122/2016, Série I de 2016-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2016-74811910), em vigor a partir de 2016-07-03, produz efeitos a partir de 2015-11-26
@@ -281,6 +292,8 @@ ll) Proceder ao licenciamento das instalações de abastecimento de combustívei
 ###### Artigo 3.º — Órgãos
 
 A DGEG é dirigida por um diretor-geral, coadjuvado por dois subdiretores-gerais, cargos de direção superior de 1.º e 2.º grau, respetivamente.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 69/2018 - Diário da República n.º 164/2018, Série I de 2018-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2018-116165764), em vigor a partir de 2018-09-01
 
@@ -293,6 +306,8 @@ a) Presidir à Comissão Executiva do PNAEE;
 b) Assegurar a gestão executiva do Fundo de Apoio à Inovação.
 
 2 - Os subdiretores-gerais exercem as competências que lhes sejam delegadas ou subdelegadas pelo diretor-geral, competindo-lhes substituí-lo nas suas faltas e impedimentos.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 69/2018 - Diário da República n.º 164/2018, Série I de 2018-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2018-116165764), em vigor a partir de 2018-09-01
 
@@ -320,9 +335,13 @@ e) Exercer as competências atribuídas por lei ao conselho científico, nomeada
 
 6 - A participação no conselho científico não é remunerada.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
+
 ###### Artigo 6.º — Tipo de organização interna
 
 A organização interna da DGEG obedece ao modelo de estrutura hierarquizada.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
 
 ###### Artigo 7.º — Receitas
 
@@ -346,15 +365,21 @@ g) Quaisquer outras receitas que por lei, contrato ou outro título lhe sejam at
 
 3 - As quantias cobradas pela DGEG são fixadas e periodicamente atualizadas por despacho dos membros do Governo responsáveis pelas áreas das finanças e da energia e dos recursos geológicos, tendo em atenção os meios humanos e materiais mobilizados em cada caso, podendo ainda ser tidos em conta os custos indiretos de funcionamento.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 69/2018 - Diário da República n.º 164/2018, Série I de 2018-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2018-116165764), em vigor a partir de 2018-09-01
 
 ###### Artigo 8.º — Despesas
 
 Constituem despesas da DGEG as que resultem de encargos decorrentes da prossecução das atribuições que lhe estão cometidas.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
+
 ###### Artigo 9.º — Mapa de cargos de direção
 
 Os lugares de direção superior de 1.º e 2.º graus e de direção intermédia de 1.º grau constam do mapa anexo ao presente decreto-lei, que dele faz parte integrante.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
 
 ###### Artigo 10.º — Trabalhadores com funções de fiscalização
 
@@ -372,6 +397,8 @@ d) Levantar autos de notícia por infração ao cumprimento de normas e regulame
 
 e) Solicitar o apoio das autoridades administrativas e policiais para cumprimento das respetivas funções.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 69/2018 - Diário da República n.º 164/2018, Série I de 2018-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2018-116165764), em vigor a partir de 2018-09-01
 
 ###### Artigo 11.º — Sucessão
@@ -386,6 +413,8 @@ e) Solicitar o apoio das autoridades administrativas e policiais para cumpriment
 
 5 - As referências legais feitas à ENMC, E. P. E., consideram-se feitas à DGEG, no âmbito das atribuições integradas nesta.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 69/2018 - Diário da República n.º 164/2018, Série I de 2018-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2018-116165764), em vigor a partir de 2018-09-01
 
 ###### Artigo 12.º — Critérios de seleção do pessoal
@@ -397,6 +426,8 @@ a) Desempenho de funções nos domínios da energia e da geologia nas DRE e na D
 b) Desempenho de funções no domínio da bioenergia com exceção dos biocombustíveis, da eficiência energética e das redes de energia no LNEG, I.P.
 
 c) Desempenho de funções nos domínios dos hidrocarbonetos e de licenciamento na área dos biocombustíveis.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 69/2018 - Diário da República n.º 164/2018, Série I de 2018-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2018-116165764), em vigor a partir de 2018-09-01
 
@@ -467,6 +498,8 @@ b) [...];
 c) [...].
 
 3 - [...].»
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
 
 ###### Artigo 14.º — Alteração dos Estatutos da Entidade Nacional para o Mercado de Combustíveis, E.P.E., aprovados pelo Decreto-Lei n.º 339-D/2001, de 28 de dezembro
 
@@ -564,6 +597,8 @@ c) [...];
 
 d) [...].»
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
+
 ###### Artigo 15.º — Aditamento ao Decreto-Lei n.º 165/2013, de 16 de dezembro
 
 São aditados ao Decreto-Lei n.º 165/2013, de 16 de dezembro, os artigos 27.º-A e 27.º-B, com a seguinte redação:
@@ -586,6 +621,8 @@ a) Desempenho de funções nos domínios do petróleo bruto e produtos de petró
 
 b) Desempenho de funções no domínio dos biocombustíveis e da coordenação do processo de verificação do cumprimento dos critérios de sustentabilidade dos biocombustíveis, nos termos previstos na alínea d) do n.º 3 do artigo 3.º, no LNEG, I.P.»
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
+
 ###### Artigo 16.º — Norma revogatória
 
 São revogados:
@@ -594,9 +631,13 @@ a) O Decreto-Lei n.º 151/2012, de 12 de abril;
 
 b) O Decreto Regulamentar n.º 58/2007, de 27 de abril, alterado pelo Decreto Regulamentar n.º 5/2009, de 3 de março.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
+
 ###### Artigo 17.º — Entrada em vigor
 
 O presente decreto-lei entra em vigor no dia seguinte ao da sua publicação.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
 
 Visto e aprovado em Conselho de Ministros de 3 de julho de 2014. - Pedro Passos Coelho - Maria Luís Casanova Morgado Dias de Albuquerque - Rui Manuel Parente Chancerelle de Machete - José Pedro Correia de Aguiar-Branco - Miguel Bento Martins Costa Macedo e Silva - António de Magalhães Pires de Lima - Jorge Manuel Lopes Moreira da Silva.
 
@@ -610,10 +651,14 @@ Referendado em 26 de agosto de 2014.
 
 O Primeiro-Ministro, Pedro Passos Coelho.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
+
 ## Anexo — Mapa de pessoal dirigente
 
 (a que se refere o artigo 9.º)
 
 (ver documento original)
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916)
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 69/2018 - Diário da República n.º 164/2018, Série I de 2018-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2018-116165764), em vigor a partir de 2018-09-01

@@ -207,7 +207,8 @@
     "838305305",
     "838305306",
     "838305307"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -216,8 +217,10 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2024-02-03",
-   "changed_by": [],
-   "markdown": "Lei n.º 50/2007\n\nde 31 de Agosto\n\nEstabelece um novo regime de responsabilidade penal por comportamentos susceptíveis de afectar a verdade, a lealdade e a correcção da competição e do seu resultado na actividade desportiva.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/14-2024-837135334), em vigor a partir de 2024-02-03"
+   ],
+   "markdown": "de 31 de Agosto\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\n> Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2024 - Diário da República n.º 14/2024, Série I de 2024-01-19](https://diariodarepublica.pt/dr/detalhe/lei/14-2024-837135334), em vigor a partir de 2024-02-03"
   },
   "67019371": {
    "fragment_id": "67051323",
@@ -377,7 +380,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 50/2007\n\nde 31 de Agosto\n\nEstabelece um novo regime de responsabilidade penal por comportamentos susceptíveis de afectar a verdade, a lealdade e a correcção da competição e do seu resultado na actividade desportiva.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": "de 31 de Agosto\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
   },
   "67056493": {
    "fragment_id": "67051337",

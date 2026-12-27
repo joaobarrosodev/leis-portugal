@@ -38,10 +38,21 @@ legal_status: in_force
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-24'
+version_history:
+  file: decreto-regulamentar-regional-7-2025-m.versoes.json
+  count: 1
+  source_lastmod: '2026-12-23'
+  versions:
+  - date: '2026-12-24'
+    amending: pt:dre:1207368195:por
+    amending_title: Decreto Regulamentar Regional n.º 20/2026/M
+    changes:
+    - Altera Artigo 3.º
+    - Altera Artigo 4.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/decregulreg/7/2025/06/13/m/dre/pt/html
@@ -54,20 +65,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2025-921363346
   metadata_url: https://data.dre.pt/eli/decregulreg/7/2025/06/13/m/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2025-921363346
-  consolidated_url: null
-  retrieved_at: '2026-10-23T15:48:59Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2025-921573085
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2025-921573085
+  retrieved_at: '2026-12-27T10:54:36Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-23T00:00:00Z'
 integrity:
-  source_sha256: 7751a7286c7d4404414d8d5b89cfeb78c10754d3b872936b57353a815cda3004
+  source_sha256: 24018c429c1ee12b551413977d52d4c8beec82ec175af2427e9b61040c8c0f92
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T15:48:59Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-27T10:54:36Z'
+  notes: 1 versão(ões); histórico completo em decreto-regulamentar-regional-7-2025-m.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -84,6 +96,11 @@ subjects:
 - Secretaria Regional da Economia
 - Secretário Regional
 relationships:
+- type: amended_by
+  target: pt:dre:1207368195:por
+  label: Altera Artigo 3.º; Altera Artigo 4.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195
+  date: '2026-12-23'
 - type: cites
   target: pt:dre:115886134:por
   label: null
@@ -110,14 +127,14 @@ relationships:
   source: http://data.dre.pt/eli/decregulreg/5/2025/05/05/m/dre
 article_structure:
   article_count: 21
-  section_count: 8
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 11
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T15:48:59Z'
+  checked_at: '2026-12-27T10:54:36Z'
   warnings: []
   errors: []
 ---
@@ -126,23 +143,23 @@ validation:
 
 Aprova a orgânica da Secretaria Regional de Economia
 
-Através do [Decreto Regulamentar Regional n.º 5/2025/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2025-916745909), de 5 de maio, foi aprovada a organização e funcionamento do XVI Governo Regional, pelo qual, na alínea d) do artigo 1.º, se prevê, na sua estrutura, a Secretaria Regional de Economia, abreviadamente designada SREC.
+Através do Decreto Regulamentar Regional n.º 5/2025/M, de 5 de maio, foi aprovada a organização e funcionamento do XVI Governo Regional, pelo qual, na alínea d) do artigo 1.º, se prevê, na sua estrutura, a Secretaria Regional de Economia, abreviadamente designada SREC.
 
 A este departamento do Governo Regional estão cometidas atribuições sobre os setores da economia e empresas, comércio, serviços, indústria, qualidade, metrologia, empreendedorismo, competitividade, inovação e sustentabilidade empresarial, captação do investimento externo e da internacionalização empresarial, apoio às empresas, inspeção das atividades económicas, transportes marítimos, acessibilidades marítimas e mobilidade marítima.
 
 Atentas as atribuições cometidas à SREC, impõe-se, assim, aprovar a sua orgânica, dotando este departamento governamental da estrutura capaz da prossecução das mesmas, no cumprimento dos objetivos de interesse público inerentes à sua missão.
 
-O presente diploma cumpre com os princípios e normas do [Decreto Legislativo Regional n.º 17/2007/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2007-629387), de 12 de novembro, na sua atual redação, relativamente aos serviços integrados na administração direta e indireta da Região Autónoma da Madeira e distribuição dos mesmos de acordo com a sua tipologia, segundo a missão prosseguida. São ainda estabelecidos, conforme o previsto no n.º 3 do artigo 5.º do [Decreto Regulamentar Regional n.º 5/2025/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2025-916745909), de 5 de maio, os organismos do setor público empresarial sob a tutela da SREC.
+O presente diploma cumpre com os princípios e normas do Decreto Legislativo Regional n.º 17/2007/M, de 12 de novembro, na sua atual redação, relativamente aos serviços integrados na administração direta e indireta da Região Autónoma da Madeira e distribuição dos mesmos de acordo com a sua tipologia, segundo a missão prosseguida. São ainda estabelecidos, conforme o previsto no n.º 3 do artigo 5.º do Decreto Regulamentar Regional n.º 5/2025/M, de 5 de maio, os organismos do setor público empresarial sob a tutela da SREC.
 
-A SREC adota o sistema centralizado de gestão de recursos humanos previsto no artigo 6.º e seguintes do [Decreto Legislativo Regional n.º 11/2018/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2018-115886134), de 3 de agosto, na sua atual redação, relativamente a todos os trabalhadores com relação jurídica de emprego público por tempo indeterminado, de todas as carreiras e categorias, dos serviços da sua administração direta, excluindo aqueles que se encontrem em carreiras especiais e não revistas, com funções cuja especialização é exigida apenas no âmbito das atribuições do respetivo serviço.
+A SREC adota o sistema centralizado de gestão de recursos humanos previsto no artigo 6.º e seguintes do Decreto Legislativo Regional n.º 11/2018/M, de 3 de agosto, na sua atual redação, relativamente a todos os trabalhadores com relação jurídica de emprego público por tempo indeterminado, de todas as carreiras e categorias, dos serviços da sua administração direta, excluindo aqueles que se encontrem em carreiras especiais e não revistas, com funções cuja especialização é exigida apenas no âmbito das atribuições do respetivo serviço.
 
-Assim, o Governo Regional da Madeira, nos termos da alínea d) do n.º 1 do artigo 227.º e do n.º 6 do artigo 231.º da Constituição da República Portuguesa, das alíneas c) e d) do artigo 69.º e do n.º 1 do artigo 70.º do Estatuto Político-Administrativo da Região Autónoma da Madeira, aprovado pela [Lei n.º 13/91](https://diariodarepublica.pt/dr/detalhe/lei/13-1991-629666), de 5 de junho, revisto pelas Leis n.os[130/99](https://diariodarepublica.pt/dr/detalhe/lei/130-1999-434224), de 21 de agosto, e [12/2000](https://diariodarepublica.pt/dr/detalhe/lei/12-2000-303585), de 21 de junho, do [Decreto Legislativo Regional n.º 17/2007/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2007-629387), de 12 de novembro, na sua atual redação, e dos n.os1 e 2 do artigo 12.º do [Decreto Regulamentar Regional n.º 5/2025/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2025-916745909), de 5 de maio, decreta o seguinte:
+Assim, o Governo Regional da Madeira, nos termos da alínea d) do n.º 1 do artigo 227.º e do n.º 6 do artigo 231.º da Constituição da República Portuguesa, das alíneas c) e d) do artigo 69.º e do n.º 1 do artigo 70.º do Estatuto Político-Administrativo da Região Autónoma da Madeira, aprovado pela Lei n.º 13/91, de 5 de junho, revisto pelas Leis n.<sup>os </sup>130/99, de 21 de agosto, e 12/2000, de 21 de junho, do Decreto Legislativo Regional n.º 17/2007/M, de 12 de novembro, na sua atual redação, e dos n.<sup>os </sup>1 e 2 do artigo 12.º do Decreto Regulamentar Regional n.º 5/2025/M, de 5 de maio, decreta o seguinte:
 
-### CAPÍTULO I — NATUREZA, MISSÃO, ATRIBUIÇÕES E COMPETÊNCIAS
+### Capítulo I — Natureza, missão, atribuições e competências
 
 ###### Artigo 1.º — Natureza
 
-A Secretaria Regional de Economia, adiante abreviadamente designada por SREC, é o departamento do Governo Regional da Madeira a que se referem a alínea d) do artigo 1.º e o artigo 5.º do [Decreto Regulamentar Regional n.º 5/2025/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2025-916745909), de 5 de maio, cuja missão, atribuições e organização interna constam dos artigos seguintes.
+A Secretaria Regional de Economia, adiante abreviadamente designada por SREC, é o departamento do Governo Regional da Madeira a que se referem a alínea d) do artigo 1.º e o artigo 5.º do Decreto Regulamentar Regional n.º 5/2025/M, de 5 de maio, cuja missão, atribuições e organização interna constam dos artigos seguintes.
 
 ###### Artigo 2.º — Missão
 
@@ -152,7 +169,7 @@ A SREC tem por missão definir, coordenar, executar e avaliar a política region
 
 Na prossecução da sua missão, são atribuições da SREC:
 
-a) Promover a execução das políticas definidas para as áreas da economia, empresas, comércio, serviços, indústria, qualidade, metrologia, fomento do empreendedorismo, da competitividade, da inovação e da sustentabilidade empresarial, captação do investimento externo e da internacionalização empresarial, apoio às empresas, inspeção das atividades económicas, transportes marítimos, acessibilidades marítimas e mobilidade marítima;
+a) Assegurar as ações necessárias à definição, coordenação, execução e acompanhamento das políticas definidas para as áreas da economia, empresas, comércio, serviços, indústria, qualidade, metrologia, fomento do empreendedorismo, da competitividade, da inovação e da sustentabilidade empresarial, captação do investimento externo e da internacionalização empresarial, apoio às empresas, inspeção das atividades económicas, transportes marítimos, acessibilidades marítimas e mobilidade marítima, incluindo a gestão e operacionalização do subsídio social de mobilidade do transporte marítimo e aéreo com o Porto Santo, como medida de apoio à economia, para fazer face aos constrangimentos decorrentes da dupla insularidade e sazonalidade daquela ilha;
 
 b) Coordenar a definição das linhas estratégicas e a formulação dos sistemas e instrumentos regionais de dinamização e valorização do tecido empresarial, bem como promover a execução transversal das políticas definidas para as áreas da inovação, empreendedorismo e apoio às empresas;
 
@@ -168,6 +185,8 @@ g) Promover a coordenação do setor dos transportes marítimos e a sua compleme
 
 h) Promover a regulação e fiscalização dos setores tutelados.
 
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 20/2026/M - Diário da República n.º 247/2026, Série I de 2026-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195), em vigor a partir de 2026-12-24, com efeitos a partir de 2027-01-01.
+
 ###### Artigo 4.º — Competências do Secretário Regional
 
 1 - A SREC é dirigida superiormente pelo Secretário Regional da Economia, designado abreviadamente no presente diploma por Secretário Regional, ao qual são genericamente cometidas todas as competências para a realização das atribuições referidas no artigo anterior.
@@ -176,7 +195,7 @@ h) Promover a regulação e fiscalização dos setores tutelados.
 
 a) Representar a SREC;
 
-b) Definir, coordenar, avaliar e orientar a política da Região Autónoma da Madeira nos setores da economia, empresas, comércio, serviços, indústria, qualidade, metrologia, fomento do empreendedorismo, da competitividade e da inovação empresarial, apoio à transição digital das empresas, captação do investimento externo e da internacionalização empresarial, apoio às empresas, inspeção das atividades económicas, transportes marítimos, acessibilidades marítimas e mobilidade marítima;
+b) Definir, coordenar, avaliar e orientar a política da Região Autónoma da Madeira nos setores da economia, empresas, comércio, serviços, indústria, qualidade, metrologia, fomento do empreendedorismo, da competitividade e da inovação empresarial, apoio à transição digital das empresas, captação do investimento externo e da internacionalização empresarial, apoio às empresas, inspeção das atividades económicas, transportes marítimos, acessibilidades marítimas, mobilidade marítima, incluindo na gestão e operacionalização do subsídio social de mobilidade do transporte marítimo e aéreo com o Porto Santo;
 
 c) Superintender e coordenar a ação dos vários órgãos e serviços da SREC;
 
@@ -198,7 +217,9 @@ k) Exercer as demais competências que lhe sejam cometidas por lei ou delegadas 
 
 3 - O Secretário Regional pode delegar as suas competências, com faculdade de subdelegação, no pessoal do seu Gabinete ou nos responsáveis dos diversos serviços e organismos.
 
-### CAPÍTULO II — ESTRUTURA ORGÂNICA
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 20/2026/M - Diário da República n.º 247/2026, Série I de 2026-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195), em vigor a partir de 2026-12-24, com efeitos a partir de 2027-01-01.
+
+### Capítulo II — Estrutura orgânica
 
 ###### Artigo 5.º — Estrutura geral
 
@@ -236,21 +257,21 @@ a) Madeira Parques Empresariais, Sociedade Gestora, S. A.;
 
 b) APRAM - Administração dos Portos da Região Autónoma da Madeira, S. A.;
 
-c) Startup Madeira - More Than Ideas, L.da
+c) Startup Madeira - More Than Ideas, L.<sup>da</sup>
 
 ###### Artigo 9.º — Outras entidades
 
 Na competência da SREC integra-se a orientação da participação pública na Invest Madeira - Agência para a Internacionalização e Investimento.
 
-### CAPÍTULO III — DOS SERVIÇOS DA ADMINISTRAÇÃO DIRETA
+### Capítulo III — Dos serviços da administração direta
 
-#### SECÇÃO I — MISSÃO, ORGANIZAÇÃO E COMPETÊNCIAS DO GABINETE DO SECRETÁRIO REGIONAL
+#### Secção I — Missão, organização e competências do Gabinete do Secretário Regional
 
 ###### Artigo 10.º — Gabinete do Secretário Regional
 
 1 - O Gabinete do Secretário Regional da Economia, abreviadamente designado por Gabinete, tem por missão assegurar o apoio direto ao Secretário Regional e coadjuvá-lo no exercício das suas funções, bem como assegurar o planeamento e o apoio técnico, estratégico, jurídico, financeiro e administrativo necessário ao exercício das suas competências.
 
-2 - O Gabinete é composto pelos membros do Gabinete nos termos do disposto no artigo 11.º do [Decreto Regulamentar Regional n.º 5/2025/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2025-916745909), de 5 de maio, a designar por despacho do Secretário Regional, compreendendo, ainda, as unidades orgânicas que funcionam sob a sua direta dependência.
+2 - O Gabinete é composto pelos membros do Gabinete nos termos do disposto no artigo 11.º do Decreto Regulamentar Regional n.º 5/2025/M, de 5 de maio, a designar por despacho do Secretário Regional, compreendendo, ainda, as unidades orgânicas que funcionam sob a sua direta dependência.
 
 3 - São competências do Gabinete:
 
@@ -264,7 +285,7 @@ d) Preparar e coordenar os assuntos a submeter a despacho do Secretário Regiona
 
 e) Estudar, programar e coordenar a aplicação de medidas tendentes a promover, de forma permanente e sistemática, a inovação, a modernização e a política de qualidade no âmbito do Gabinete e assegurar a articulação com os serviços da SREC com competências nestas áreas;
 
-f) Assegurar o desenvolvimento das atribuições conferidas às unidades de gestão, a que se refere o n.º 3 do artigo 12.º do [Decreto Regulamentar Regional n.º 5/2025/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2025-916745909), de 5 de maio;
+f) Assegurar o desenvolvimento das atribuições conferidas às unidades de gestão, a que se refere o n.º 3 do artigo 12.º do Decreto Regulamentar Regional n.º 5/2025/M, de 5 de maio;
 
 g) Exercer as demais funções que lhe forem cometidas e ou delegadas pelo Secretário Regional.
 
@@ -274,9 +295,9 @@ g) Exercer as demais funções que lhe forem cometidas e ou delegadas pelo Secre
 
 ###### Artigo 11.º — Organização interna
 
-A organização interna do Gabinete obedece ao modelo de estrutura hierarquizada, compreendendo unidades orgânicas e serviços ou áreas de coordenação, a aprovar nos termos do [Decreto Legislativo Regional n.º 17/2007/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2007-629387), de 12 de novembro, na sua atual redação.
+A organização interna do Gabinete obedece ao modelo de estrutura hierarquizada, compreendendo unidades orgânicas e serviços ou áreas de coordenação, a aprovar nos termos do Decreto Legislativo Regional n.º 17/2007/M, de 12 de novembro, na sua atual redação.
 
-#### SECÇÃO II — MISSÃO DOS SERVIÇOS EXECUTIVOS E DE CONTROLO, AUDITORIA E FISCALIZAÇÃO
+#### Secção II — Missão dos serviços executivos e de controlo, auditoria e fiscalização
 
 ###### Artigo 12.º — Direção Regional do Comércio, Indústria e Qualidade
 
@@ -296,11 +317,11 @@ A organização interna do Gabinete obedece ao modelo de estrutura hierarquizada
 
 2 - A ARAE é dirigida por um inspetor regional, cargo de direção superior de 1.º grau.
 
-### CAPÍTULO IV — PESSOAL
+### Capítulo IV — Pessoal
 
 ###### Artigo 15.º — Sistema centralizado de gestão
 
-1 - A gestão dos recursos humanos dos serviços da administração direta da SREC rege-se pelo sistema centralizado de gestão de recursos humanos estabelecido nos artigos 6.º a 9.º do [Decreto Legislativo Regional n.º 11/2018/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2018-115886134), de 3 de agosto, na sua atual redação, relativamente a todos os trabalhadores com vínculo de emprego público, de todas as carreiras e categorias, excluindo aqueles que se encontrem em carreiras especiais e não revistas, com funções cuja especialização é exigida apenas no âmbito das atribuições do respetivo serviço.
+1 - A gestão dos recursos humanos dos serviços da administração direta da SREC rege-se pelo sistema centralizado de gestão de recursos humanos estabelecido nos artigos 6.º a 9.º do Decreto Legislativo Regional n.º 11/2018/M, de 3 de agosto, na sua atual redação, relativamente a todos os trabalhadores com vínculo de emprego público, de todas as carreiras e categorias, excluindo aqueles que se encontrem em carreiras especiais e não revistas, com funções cuja especialização é exigida apenas no âmbito das atribuições do respetivo serviço.
 
 2 - O sistema centralizado de gestão de recursos humanos referido no número anterior consiste na concentração na SREC dos trabalhadores com relação jurídica de emprego público por tempo indeterminado, de acordo com o definido no número anterior, através de lista nominativa e sua posterior afetação aos órgãos e serviços da sua administração direta, de acordo com as necessidades verificadas, por despacho do Secretário Regional.
 
@@ -310,13 +331,13 @@ A organização interna do Gabinete obedece ao modelo de estrutura hierarquizada
 
 5 - O recrutamento de trabalhadores para postos de trabalho que se encontrem abrangidos pelo regime centralizado é feito para a SREC, sem prejuízo de ser determinado no aviso de abertura do procedimento concursal ou no pedido de utilização de reservas de recrutamento o órgão ou serviço ao qual o trabalhador ficará afeto através de referência ao respetivo mapa de pessoal onde o posto de trabalho se encontra previsto.
 
-6 - Em tudo aquilo em que o presente diploma seja omisso, relativamente ao sistema centralizado de gestão de recursos humanos adotado pela SREC, aplica-se o disposto nos artigos 6.º a 9.º do [Decreto Legislativo Regional n.º 11/2018/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2018-115886134), de 3 de agosto, na sua atual redação.
+6 - Em tudo aquilo em que o presente diploma seja omisso, relativamente ao sistema centralizado de gestão de recursos humanos adotado pela SREC, aplica-se o disposto nos artigos 6.º a 9.º do Decreto Legislativo Regional n.º 11/2018/M, de 3 de agosto, na sua atual redação.
 
 ###### Artigo 16.º — Lista nominativa e afetação de pessoal
 
 A lista nominativa do pessoal abrangido pelo sistema centralizado de gestão de recursos humanos da SREC será objeto de publicação na 2.ª série do Jornal Oficial da Região Autónoma da Madeira e na página eletrónica da SREC, sendo revista a afetação do pessoal abrangido pelo mencionado sistema aos serviços da administração direta.
 
-### CAPÍTULO V — CARGOS DE DIREÇÃO E ORGÂNICAS DE SERVIÇOS
+### Capítulo V — Cargos de direção e orgânicas de serviços
 
 ###### Artigo 17.º — Dotação de cargos de direção
 
@@ -326,7 +347,7 @@ A lista nominativa do pessoal abrangido pelo sistema centralizado de gestão de 
 
 ###### Artigo 18.º — Criação de serviço
 
-1 - Pelo presente diploma é criada a Direção Regional de Competitividade, Inovação e Sustentabilidade, cuja organização interna obedece ao modelo de estrutura hierarquizada, compreendendo unidades orgânicas e serviços ou áreas de coordenação, a aprovar nos termos do [Decreto Legislativo Regional n.º 17/2007/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2007-629387), de 12 de novembro, na sua atual redação.
+1 - Pelo presente diploma é criada a Direção Regional de Competitividade, Inovação e Sustentabilidade, cuja organização interna obedece ao modelo de estrutura hierarquizada, compreendendo unidades orgânicas e serviços ou áreas de coordenação, a aprovar nos termos do Decreto Legislativo Regional n.º 17/2007/M, de 12 de novembro, na sua atual redação.
 
 2 - A nomeação do titular do cargo de direção superior de 1.º grau do serviço referido no presente artigo, previsto no anexo i, tem lugar após a entrada em vigor do presente diploma.
 
@@ -336,7 +357,7 @@ A lista nominativa do pessoal abrangido pelo sistema centralizado de gestão de 
 
 2 - Todas as referências, nomeadamente legais ou regulamentares, feitas à Direção Regional de Economia consideram-se reportadas à Direção Regional do Comércio, Indústria e Qualidade.
 
-### CAPÍTULO VI — DISPOSIÇÕES FINAIS
+### Capítulo VI — Disposições finais
 
 ###### Artigo 20.º — Manutenção de comissão de serviço
 
@@ -356,26 +377,26 @@ Publique-se.
 
 O Representante da República para a Região Autónoma da Madeira, Ireneu Cabral Barreto.
 
-## ANEXO I — (a que se refere o n.º 1 do artigo 17.º)
+## Anexo I — Dotação de cargos de direção superior da administração direta
 
-Dotação de cargos de direção superior da administração direta
+(a que se refere o n.º 1 do artigo 17.º)
 
 | Qualificação | Grau | Dotação |
 | --- | --- | --- |
 | Direção superior | 1.º | 3 |
 
-## ANEXO II — (a que se refere o n.º 1 do artigo 17.º)
+## Anexo II — Dotação de cargos de direção superior da administração indireta
 
-Dotação de cargos de direção superior da administração indireta
+(a que se refere o n.º 1 do artigo 17.º)
 
 | Qualificação | Grau | Dotação |
 | --- | --- | --- |
 | Direção superior | 1.º | 1 |
 |  | 2.º | 2 |
 
-## ANEXO III — (a que se refere o n.º 2 do artigo 17.º)
+## Anexo III — Dotação de cargos de direção intermédia de 1.º grau do Gabinete do Secretário Regional
 
-Dotação de cargos de direção intermédia de 1.º grau do Gabinete do Secretário Regional
+(a que se refere o n.º 2 do artigo 17.º)
 
 | Qualificação | Grau | Dotação |
 | --- | --- | --- |

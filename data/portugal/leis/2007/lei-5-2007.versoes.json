@@ -81,6 +81,85 @@
     "58896771",
     "58896772"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "58896704",
+    "58896705",
+    "58896706",
+    "58896707",
+    "58896708",
+    "58896709",
+    "58896710",
+    "58896711",
+    "58896712",
+    "58896713",
+    "58896714",
+    "58896715",
+    "58896716",
+    "58896717",
+    "58896718",
+    "58896719",
+    "58896720",
+    "58896721",
+    "58896722",
+    "58896723",
+    "58896724",
+    "58896725",
+    "58896726",
+    "58896727",
+    "58896774",
+    "58896729",
+    "58896730",
+    "58896731",
+    "58896732",
+    "58896733",
+    "58896734",
+    "58896735",
+    "58896736",
+    "58896737",
+    "58896738",
+    "58896739",
+    "58896740",
+    "58896741",
+    "58896742",
+    "58896743",
+    "58896744",
+    "58896745",
+    "58896746",
+    "58896747",
+    "58896748",
+    "58896749",
+    "58896750",
+    "58896751",
+    "58896752",
+    "58896753",
+    "58896754",
+    "58896755",
+    "58896756",
+    "58896757",
+    "58896758",
+    "58896759",
+    "58896760",
+    "58896761",
+    "58896762",
+    "58896763",
+    "58896764",
+    "58896765",
+    "58896766",
+    "58896767",
+    "58896768",
+    "58896769",
+    "58896770",
+    "58896771",
+    "58896772",
+    "58896773"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
   }
  ],
  "fragments": {
@@ -90,7 +169,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 5/2007\n\nde 16 de Janeiro\n\nLei de Bases da Actividade Física e do Desporto\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
   },
   "58896705": {
    "fragment_id": "58896798",
@@ -635,6 +714,24 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "###### Artigo 52.º — Norma revogatória\n\nÉ revogada a Lei n.º 30/2004, de 21 de Julho."
+  },
+  "58896774": {
+   "fragment_id": "58896821",
+   "type": 11,
+   "heading": "Artigo 18.º — Justiça desportiva",
+   "in_force_from": null,
+   "changed_by": [
+    "Revogado pelo/a Artigo 4.º do/a [Lei n.º 74/2013 - Diário da República n.º 172/2013, Série I de 2013-09-06](https://diariodarepublica.pt/dr/detalhe/lei/74-2013-499251)"
+   ],
+   "markdown": "###### Artigo 18.º — Justiça desportiva\n\n1 - Os litígios emergentes dos actos e omissões dos órgãos das federações desportivas e das ligas profissionais, no âmbito do exercício dos poderes públicos, estão sujeitos às normas do contencioso administrativo, ficando sempre salvaguardados os efeitos desportivos entretanto validamente produzidos ao abrigo da última decisão da instância competente na ordem desportiva.\n\n2 - Não são susceptíveis de recurso fora das instâncias competentes na ordem desportiva as decisões e deliberações sobre questões estritamente desportivas.\n\n3 - São questões estritamente desportivas as que tenham por fundamento normas de natureza técnica ou de carácter disciplinar, enquanto questões emergentes da aplicação das leis do jogo, dos regulamentos e das regras de organização das respectivas competições.\n\n4 - Para efeitos do disposto no número anterior, as decisões e deliberações disciplinares relativas a infracções à ética desportiva, no âmbito da violência, da dopagem, da corrupção, do racismo e da xenofobia não são matérias estritamente desportivas.\n\n5 - Os litígios relativos a questões estritamente desportivas podem ser resolvidos por recurso à arbitragem ou mediação, dependendo de prévia existência de compromisso arbitral escrito ou sujeição a disposição estatutária ou regulamentar das associações desportivas.\n\n> Nota: [Artigo 5.º, Lei n.º 74/2013 - Diário da República n.º 172/2013, Série I de 2013-09-06](https://diariodarepublica.pt/dr/detalhe/lei/74-2013-499251) A revogação ao presente artigo, pela Lei 74/2013, entra em vigor no prazo de 90 dias após a instalação do TAD.\n\n> Revogado pelo/a Artigo 4.º do/a [Lei n.º 74/2013 - Diário da República n.º 172/2013, Série I de 2013-09-06](https://diariodarepublica.pt/dr/detalhe/lei/74-2013-499251)"
+  },
+  "58896773": {
+   "fragment_id": "58896866",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Aprovada em 7 de Dezembro de 2006.\n\nO Presidente da Assembleia da República, Jaime Gama.\n\nPromulgada em 6 de Janeiro de 2007.\n\nPublique-se.\n\nO Presidente da República, ANÍBAL CAVACO SILVA.\n\nReferendada em 9 de Janeiro de 2007.\n\nO Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa."
   }
  }
 }

@@ -94,18 +94,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/70/2006/p/cons/20150202/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-66485635
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-66485635
-  retrieved_at: '2026-10-22T11:58:03Z'
+  retrieved_at: '2026-12-27T11:12:38Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: bd05d2641d604f173b7a989820accfe92fd397d6d7e08ee10db65fb575d1676e
+  source_sha256: d5a231e8fa070cf7500e6439887075976b3ff7fc7cc7ec1659e1847622377473
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:58:03Z'
+  generated_at: '2026-12-27T11:12:38Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-70-2006.versoes.json.
 reuse:
   status: permitted
@@ -168,16 +168,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:58:03Z'
+  checked_at: '2026-12-27T11:12:38Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 70/2006
-
-Decreto-Lei n.º 70/2006
-
-de 23 de Março
 
 A Região Demarcada do Douro constitui, no panorama vitivinícola nacional e mundial, um património único, pela sua história, pela diversidade e qualidade reconhecida dos seus vinhos, por uma paisagem excepcional, resultante de uma actividade humana secular na criação e valorização da viticultura de encosta.
 

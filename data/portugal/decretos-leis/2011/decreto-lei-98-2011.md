@@ -93,18 +93,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/98/2011/p/cons/20230602/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-58957707
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-58957707
-  retrieved_at: '2026-10-22T11:56:41Z'
+  retrieved_at: '2026-12-27T11:10:08Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: ca2eabb5cd3b4f8e62afa80d2634cee7b5be3c7df85b0f8b3dec7e818ac6d8c3
+  source_sha256: a3348e30a856423c8764a7d72a82034f58fdf25b057e02f82e55bc305cfb47bc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:41Z'
+  generated_at: '2026-12-27T11:10:08Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-98-2011.versoes.json.
 reuse:
   status: permitted
@@ -186,14 +186,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:41Z'
+  checked_at: '2026-12-27T11:10:08Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 98/2011
-
-Decreto-Lei n.º 98/2011
 
 de 21 de Setembro
 

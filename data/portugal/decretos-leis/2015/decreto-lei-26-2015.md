@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/26/2015/p/cons/20150602/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-67175456
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-67175456
-  retrieved_at: '2026-10-22T11:59:13Z'
+  retrieved_at: '2026-12-27T11:14:39Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: d1797d4be13e7f889b53a0e75953b756a89fff4976f1b79e4ca12d483f7a9406
+  source_sha256: 6264aa4980b1271d84ba39ad1cb5bf517038a9150c4fb40951b41463463f5cde
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:13Z'
+  generated_at: '2026-12-27T11:14:39Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-26-2015.versoes.json.
 reuse:
   status: permitted
@@ -155,16 +155,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:13Z'
+  checked_at: '2026-12-27T11:14:39Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 26/2015
-
-Decreto-Lei n.º 26/2015
-
-de 6 de fevereiro
 
 Um dos principais objetivos de política económica do XIX Governo Constitucional e do Programa de Assistência Económica e Financeira a Portugal, recentemente concluído, consiste em promover um contexto adequado à aceleração do crescimento económico, bem como à consolidação, reestruturação e criação de empresas, potenciando a renovação do tecido empresarial nacional.
 

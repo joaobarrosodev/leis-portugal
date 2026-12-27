@@ -383,6 +383,31 @@
     "124413391",
     "124413392"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "67044132",
+    "67044133",
+    "183912720",
+    "67044135",
+    "74965857",
+    "67057375",
+    "183912721",
+    "67044139",
+    "183912723",
+    "183912722",
+    "124413387",
+    "124413388",
+    "124413389",
+    "124413390",
+    "124413391",
+    "124413392"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
   }
  ],
  "fragments": {
@@ -392,7 +417,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Decreto-Lei n.º 113/2011\n\nde 29 de Novembro\n\nA Lei de Bases da Saúde, aprovada pela Lei n.º 48/90, de 24 de Agosto, alterada pela Lei n.º 27/2002, de 8 de Novembro, prevê na base xxxiv medidas reguladoras do uso de serviços de saúde, designadamente as taxas moderadoras, as quais constituem uma das fontes de receita própria das instituições e serviços do Serviço Nacional de Saúde.\n\nNos termos do Memorando de Entendimento firmado pelo Governo Português com o Fundo Monetário Internacional (FMI), a Comissão Europeia (CE) e o Banco Central Europeu (BCE), o Governo comprometeu-se a tomar medidas para reformar o sistema de saúde com vista a garantir a sustentabilidade do Serviço Nacional de Saúde (SNS), quer no que respeita ao seu regime geral de acesso ou regime especial de benefícios, quer no que respeita aos seus recursos financeiros. Entre essas medidas encontra-se a revisão do regime das taxas moderadoras do SNS. Em conformidade, o presente diploma vem regular as condições especiais de acesso às prestações do SNS, determinando as taxas moderadoras aplicáveis no novo enquadramento supra referido, mantendo o princípio da limitação do valor a um terço dos preços do SNS, instituindo a revisão anual dos valores a par da actualização anual automática do valor das taxas à taxa de inflação e diferenciando positivamente o acesso aos cuidados primários, os quais se pretende incentivar.\n\nProcede-se, ainda, à revisão das categorias de isenção de pagamento das taxas moderadoras, com respeito pelo disposto na base xxxiv da Lei de Bases da Saúde e no n.º 2 do artigo 23.º do Estatuto do SNS, com base em critérios de racionalidade e de discriminação positiva dos mais carenciados e desfavorecidos, ao nível do risco de saúde ponderado e ao nível da insuficiência económica comprovada.\n\nPara além destas alterações, torna-se necessário garantir a efectividade da cobrança das taxas moderadoras, preconizando a adopção de procedimentos céleres e expeditos que assegurem a operacionalização dos meios de pagamento correspondentes.\n\nNeste sentido, a Entidade Reguladora da Saúde já recomendou aos prestadores privados de saúde a opção prioritária pelo pagamento imediato das taxas moderadoras aquando da prestação dos cuidados, ou aquando da alta dos utentes, em detrimento do pagamento diferido. Deste modo e sem prejuízo das dificuldades que se detectam e são inerentes à própria complexidade dos serviços de saúde, podem e devem ser seguidos pelos estabelecimentos do SNS os mesmos princípios orientadores, nomeadamente através da promoção de sistemas automáticos de pagamento.\n\nFinalmente, consagra-se a dispensa de cobrança de taxas moderadoras no âmbito de prestações de cuidados de saúde que são inerentes ao tratamento de determinadas situações clínicas ou decorrem da implementação de programas e medidas de prevenção e promoção de cuidados de saúde.\n\nEm concreto, a revisão do sistema de taxas moderadoras deverá ser perspectivada como uma medida catalisadora da racionalização de recursos e do controlo da despesa, ao invés de uma medida de incremento de receita, atendendo não apenas à sua diminuta contribuição nos proveitos do Serviço Nacional de Saúde mas, acima de tudo, pelo carácter estruturante que as mesmas assumem na gestão, via moderação, dos recursos disponíveis, que são, por definição, escassos.\n\nAssim:\n\nNo desenvolvimento do regime jurídico estabelecido pela Lei n.º 48/90, de 24 de Agosto, alterada pela Lei n.º 27/2002, de 8 de Novembro, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:\n\n> Nota: [Artigo 3.º, Lei n.º 84/2019 - Diário da República n.º 168/2019, Série I de 2019-09-03](https://diariodarepublica.pt/dr/detalhe/lei/84-2019-124392056) A presente lei entra em vigor com o Orçamento do Estado subsequente ao da sua publicação.\n\n> Nota: [Artigo 151.º, Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404) No ano de 2014 não há lugar à aplicação da atualização prevista no n.º 1 do artigo 3.º do Decreto-Lei n.º 113/2011, de 29 de novembro."
+   "markdown": "de 29 de Novembro\n\nA Lei de Bases da Saúde, aprovada pela Lei n.º 48/90, de 24 de Agosto, alterada pela Lei n.º 27/2002, de 8 de Novembro, prevê na base xxxiv medidas reguladoras do uso de serviços de saúde, designadamente as taxas moderadoras, as quais constituem uma das fontes de receita própria das instituições e serviços do Serviço Nacional de Saúde.\n\nNos termos do Memorando de Entendimento firmado pelo Governo Português com o Fundo Monetário Internacional (FMI), a Comissão Europeia (CE) e o Banco Central Europeu (BCE), o Governo comprometeu-se a tomar medidas para reformar o sistema de saúde com vista a garantir a sustentabilidade do Serviço Nacional de Saúde (SNS), quer no que respeita ao seu regime geral de acesso ou regime especial de benefícios, quer no que respeita aos seus recursos financeiros. Entre essas medidas encontra-se a revisão do regime das taxas moderadoras do SNS. Em conformidade, o presente diploma vem regular as condições especiais de acesso às prestações do SNS, determinando as taxas moderadoras aplicáveis no novo enquadramento supra referido, mantendo o princípio da limitação do valor a um terço dos preços do SNS, instituindo a revisão anual dos valores a par da actualização anual automática do valor das taxas à taxa de inflação e diferenciando positivamente o acesso aos cuidados primários, os quais se pretende incentivar.\n\nProcede-se, ainda, à revisão das categorias de isenção de pagamento das taxas moderadoras, com respeito pelo disposto na base xxxiv da Lei de Bases da Saúde e no n.º 2 do artigo 23.º do Estatuto do SNS, com base em critérios de racionalidade e de discriminação positiva dos mais carenciados e desfavorecidos, ao nível do risco de saúde ponderado e ao nível da insuficiência económica comprovada.\n\nPara além destas alterações, torna-se necessário garantir a efectividade da cobrança das taxas moderadoras, preconizando a adopção de procedimentos céleres e expeditos que assegurem a operacionalização dos meios de pagamento correspondentes.\n\nNeste sentido, a Entidade Reguladora da Saúde já recomendou aos prestadores privados de saúde a opção prioritária pelo pagamento imediato das taxas moderadoras aquando da prestação dos cuidados, ou aquando da alta dos utentes, em detrimento do pagamento diferido. Deste modo e sem prejuízo das dificuldades que se detectam e são inerentes à própria complexidade dos serviços de saúde, podem e devem ser seguidos pelos estabelecimentos do SNS os mesmos princípios orientadores, nomeadamente através da promoção de sistemas automáticos de pagamento.\n\nFinalmente, consagra-se a dispensa de cobrança de taxas moderadoras no âmbito de prestações de cuidados de saúde que são inerentes ao tratamento de determinadas situações clínicas ou decorrem da implementação de programas e medidas de prevenção e promoção de cuidados de saúde.\n\nEm concreto, a revisão do sistema de taxas moderadoras deverá ser perspectivada como uma medida catalisadora da racionalização de recursos e do controlo da despesa, ao invés de uma medida de incremento de receita, atendendo não apenas à sua diminuta contribuição nos proveitos do Serviço Nacional de Saúde mas, acima de tudo, pelo carácter estruturante que as mesmas assumem na gestão, via moderação, dos recursos disponíveis, que são, por definição, escassos.\n\nAssim:\n\nNo desenvolvimento do regime jurídico estabelecido pela Lei n.º 48/90, de 24 de Agosto, alterada pela Lei n.º 27/2002, de 8 de Novembro, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:\n\n> Nota: [Artigo 3.º, Lei n.º 84/2019 - Diário da República n.º 168/2019, Série I de 2019-09-03](https://diariodarepublica.pt/dr/detalhe/lei/84-2019-124392056) A presente lei entra em vigor com o Orçamento do Estado subsequente ao da sua publicação.\n\n> Nota: [Artigo 151.º, Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404) No ano de 2014 não há lugar à aplicação da atualização prevista no n.º 1 do artigo 3.º do Decreto-Lei n.º 113/2011, de 29 de novembro."
   },
   "67044133": {
    "fragment_id": "67047309",
@@ -793,6 +818,53 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "Visto e aprovado em Conselho de Ministros de 29 de Setembro de 2011. - Pedro Passos Coelho - Vítor Louçã Rabaça Gaspar - Álvaro Santos Pereira - Paulo José de Ribeiro Moita de Macedo - Luís Pedro Russo da Mota Soares.\n\nPromulgado em 22 de Novembro de 2011.\n\nPublique-se.\n\nO Presidente da República, Aníbal Cavaco Silva.\n\nReferendado em 24 de Novembro de 2011.\n\nO Primeiro-Ministro, Pedro Passos Coelho."
+  },
+  "183912720": {
+   "fragment_id": "67047310",
+   "type": 11,
+   "heading": "Artigo 2.º — Taxas moderadoras",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2022 - Diário da República n.º 103/2022, Série I de 2022-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2022-184054398), produz efeitos a partir de 2022-06-01",
+    "Alterado pelo/a Artigo 205.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532)"
+   ],
+   "markdown": "###### Artigo 2.º — Taxas moderadoras\n\nAs prestações de saúde, cujos encargos sejam suportados pelo orçamento do SNS, implicam o pagamento de taxas moderadoras apenas nos serviços de urgência hospitalar.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2022 - Diário da República n.º 103/2022, Série I de 2022-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2022-184054398), produz efeitos a partir de 2022-06-01\n\n> Alterado pelo/a Artigo 205.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532)"
+  },
+  "183912721": {
+   "fragment_id": "67047314",
+   "type": 11,
+   "heading": "Artigo 6.º — Insuficiência económica",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2022 - Diário da República n.º 103/2022, Série I de 2022-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2022-184054398), produz efeitos a partir de 2022-06-01",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 128/2012 - Diário da República n.º 119/2012, Série I de 2012-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2012-178848), em vigor a partir de 2012-06-22"
+   ],
+   "markdown": "###### Artigo 6.º — Insuficiência económica\n\n1 - Para efeitos do presente diploma, consideram-se em situação de insuficiência económica os utentes que integrem agregado familiar cujo rendimento médio mensal seja igual ou inferior a 1,5 vezes o valor do IAS.\n\n2 - Para efeitos do reconhecimento dos benefícios referidos nos artigos 4.º e 5.º, a condição de insuficiência económica é comprovada anualmente, sendo considerados os rendimentos do agregado familiar conhecidos no ano civil imediatamente anterior, exceto no caso previsto na alínea j) do n.º 1 do artigo 4.º, em que os utentes podem pedir reconhecimento da isenção sempre que acedam às prestações de saúde, exibindo documentação comprovativa a determinar pela Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.)\n\n3 - Para efeitos dos números anteriores, a determinação dos rendimentos, a composição do agregado familiar e a capitação dos rendimentos do agregado familiar, bem como os meios de comprovação do direito aos benefícios previstos nos artigos 4.º e 5.º, relativamente à verificação da condição de insuficiência económica, são estabelecidos em portaria dos membros do Governo responsáveis pelas áreas das finanças, da saúde e da segurança social.\n\n4 - A concessão indevida de benefícios ao abrigo do presente diploma, por facto imputável ao utente, determina a perda da possibilidade de concessão do benefício durante um período de 24 meses após o conhecimento do facto por parte das entidades competentes do Ministério da Saúde.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2022 - Diário da República n.º 103/2022, Série I de 2022-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2022-184054398), produz efeitos a partir de 2022-06-01\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 128/2012 - Diário da República n.º 119/2012, Série I de 2012-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2012-178848), em vigor a partir de 2012-06-22"
+  },
+  "183912723": {
+   "fragment_id": "124392190",
+   "type": 11,
+   "heading": "Artigo 7.º-A — Dispensa de cobrança de taxas moderadoras nos cuidados de saúde primários e sempre que a origem da referenciação for o Serviço Nacional de Saúde",
+   "in_force_from": null,
+   "changed_by": [
+    "Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 37/2022 - Diário da República n.º 103/2022, Série I de 2022-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2022-184054398), produz efeitos a partir de 2022-06-01",
+    "Aditado pelo/a Artigo 2.º do/a [Lei n.º 84/2019 - Diário da República n.º 168/2019, Série I de 2019-09-03](https://diariodarepublica.pt/dr/detalhe/lei/84-2019-124392056)"
+   ],
+   "markdown": "###### Artigo 7.º-A — Dispensa de cobrança de taxas moderadoras nos cuidados de saúde primários e sempre que a origem da referenciação for o Serviço Nacional de Saúde\n\nCom o objetivo de promover a correta orientação dos utentes, deve ser dispensada a cobrança de taxas moderadoras nos cuidados de saúde primários e, se a origem da referenciação for o SNS, nas demais prestações de saúde, nos termos que vierem a ser definidos nos diplomas de execução orçamental.\n\n> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 37/2022 - Diário da República n.º 103/2022, Série I de 2022-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2022-184054398), produz efeitos a partir de 2022-06-01\n\n> Aditado pelo/a Artigo 2.º do/a [Lei n.º 84/2019 - Diário da República n.º 168/2019, Série I de 2019-09-03](https://diariodarepublica.pt/dr/detalhe/lei/84-2019-124392056)"
+  },
+  "183912722": {
+   "fragment_id": "67047316",
+   "type": 11,
+   "heading": "Artigo 8.º — Dispensa de cobrança de taxas moderadoras",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2022 - Diário da República n.º 103/2022, Série I de 2022-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2022-184054398), produz efeitos a partir de 2022-06-01",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 96/2020 - Diário da República n.º 215/2020, Série I de 2020-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2020-147533138), em vigor a partir de 2020-11-05, produz efeitos a partir de 2021-01-01",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 131/2017 - Diário da República n.º 195/2017, Série I de 2017-10-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2017-108280429), em vigor a partir de 2017-11-01",
+    "Alterado pelo/a Artigo 205.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 117/2014 - Diário da República n.º 149/2014, Série I de 2014-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2014-55076560), em vigor a partir de 2014-08-06"
+   ],
+   "markdown": "###### Artigo 8.º — Dispensa de cobrança de taxas moderadoras\n\nSem prejuízo do disposto no artigo 2.º, a cobrança de taxas moderadoras é dispensada no atendimento em serviço de urgência nas situações em que há referenciação prévia pelo SNS ou nas situações das quais resulta a admissão a internamento através da urgência.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2022 - Diário da República n.º 103/2022, Série I de 2022-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2022-184054398), produz efeitos a partir de 2022-06-01\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 96/2020 - Diário da República n.º 215/2020, Série I de 2020-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2020-147533138), em vigor a partir de 2020-11-05, produz efeitos a partir de 2021-01-01\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 131/2017 - Diário da República n.º 195/2017, Série I de 2017-10-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2017-108280429), em vigor a partir de 2017-11-01\n\n> Alterado pelo/a Artigo 205.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 117/2014 - Diário da República n.º 149/2014, Série I de 2014-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2014-55076560), em vigor a partir de 2014-08-06"
   }
  }
 }

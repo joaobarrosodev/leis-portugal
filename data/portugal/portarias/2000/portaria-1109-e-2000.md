@@ -42,17 +42,22 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2001-09-20'
+  consolidation_date: '2002-04-16'
 version_history:
   file: portaria-1109-e-2000.versoes.json
-  count: 1
-  source_lastmod: '2026-12-11'
+  count: 2
+  source_lastmod: '2026-12-21'
   versions:
   - date: '2001-09-20'
     amending: pt:dre:650304:por
     amending_title: Portaria n.º 1103-B/2001
     changes:
     - Altera Artigo 8.º
+  - date: '2002-04-16'
+    amending: pt:dre:303384:por
+    amending_title: Portaria n.º 387/2002
+    changes:
+    - Altera Artigo 4.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/1109-e/2000/11/27/p/dre/pt/html
@@ -67,19 +72,19 @@ source:
   metadata_url: https://data.dre.pt/eli/port/1109-e/2000/11/27/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-1005970515
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-1005970515
-  retrieved_at: '2026-12-20T10:09:12Z'
+  retrieved_at: '2026-12-27T10:52:14Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2026-12-11T00:00:00Z'
+  source_modified_at: '2026-12-21T00:00:00Z'
 integrity:
-  source_sha256: c99007c24c9bb3923f150ce6114c714bc734e6968ea4551b3bb1a8f84d1e6edd
+  source_sha256: f8b7b03d85c42f422dbdd7e5136c85a893f23b9e4e39ab1cbaffa18a69c5897b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-20T10:09:12Z'
-  notes: 1 versão(ões); histórico completo em portaria-1109-e-2000.versoes.json.
+  generated_at: '2026-12-27T10:52:14Z'
+  notes: 2 versão(ões); histórico completo em portaria-1109-e-2000.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -147,7 +152,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-20T10:09:12Z'
+  checked_at: '2026-12-27T10:52:14Z'
   warnings: []
   errors: []
 ---
@@ -248,11 +253,13 @@ d) Cumpra as normas comunitárias relativas ao ambiente, higiene e bem-estar ani
 
 e) Não tenha beneficiado de ajudas no âmbito da medida n.º 1 do Programa AGRO.
 
-2 - Para candidaturas apresentadas até 31 de Dezembro de 2002, as condições referidas nas alíneas c) e d) do número anterior podem ser satisfeitas no prazo máximo de três anos a contar da data da celebração do contrato de atribuição de ajudas.
+2 - As explorações agrícolas que não satisfaçam as condições referidas nas alíneas c) e d) do número anterior podem apresentar uma candidatura até 31 de Dezembro de 2002 desde que a mesma envolva investimentos que visem permitir a satisfação daquelas condições num prazo máximo de três anos a contar a partir da data da decisão de atribuição de ajudas.
 
 3 - As condições previstas nas alíneas c), d) e e) do n.º 1 não se aplicam às candidaturas que recorram exclusivamente às ajudas previstas no capítulo III.
 
 4 - Ficam excluídas as explorações exclusivamente florestais.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 387/2002 - Diário da República n.º 85/2002, Série I-B de 2002-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/387-2002-303384), em vigor a partir de 2002-04-16.
 
 ###### Artigo 5.º — Beneficiários
 

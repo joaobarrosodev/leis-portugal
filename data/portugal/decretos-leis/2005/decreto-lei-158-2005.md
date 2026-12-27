@@ -94,18 +94,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/158/2005/p/cons/20241030/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-69812132
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-69812132
-  retrieved_at: '2026-10-22T12:00:50Z'
+  retrieved_at: '2026-12-27T11:17:53Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: d54b2284b5b70b26b257859c2d61175f9f82df49d2b0cd71fb35c4ffee7e1911
+  source_sha256: 8857444ac53cdd86eb6e91216616ec6405470f44e37671595ffe4f73382633a1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:50Z'
+  generated_at: '2026-12-27T11:17:53Z'
   notes: 6 versão(ões); histórico completo em decreto-lei-158-2005.versoes.json.
 reuse:
   status: permitted
@@ -173,16 +173,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:50Z'
+  checked_at: '2026-12-27T11:17:53Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 158/2005
-
-Decreto-Lei n.º 158/2005
-
-de 20 de Setembro
 
 A assistência na doença ao pessoal da Guarda Nacional Republicana e ao da Polícia de Segurança Pública é assegurada num quadro específico, dentro do subsistema público de saúde, do qual o Decreto-Lei n.º 357/77, de 31 de Agosto, e a Portaria n.º 555/78, de 15 de Setembro, são os principais diplomas orientadores.
 

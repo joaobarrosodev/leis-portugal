@@ -108,7 +108,8 @@
     "126131991",
     "126131992",
     "126131993"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -117,8 +118,10 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2019-11-14",
-   "changed_by": [],
-   "markdown": "Portaria n.º 79/2012\n\nde 27 de março\n\nO Decreto-Lei n.º 4/2012, de 16 de janeiro, definiu a missão, atribuições e tipo de organização interna da Secretaria-Geral da Presidência do Conselho de Ministros. Importa agora, no desenvolvimento daquele diploma, determinar a estrutura nuclear dos serviços e estabelecer o número máximo de unidades orgânicas flexíveis e a dotação máxima de chefes de equipa multidisciplinar.\n\nAssim:\n\nAo abrigo dos n.os 4 e 5 do artigo 21.º e do n.º 3 do artigo 22.º da Lei n.º 4/2004, de 15 de janeiro, na redação do Decreto-Lei n.º 116/2011, de 5 de dezembro, e do despacho n.º 9162/2011, de 15 de Julho, publicado no Diário da República, 2.ª série, n.º 138, de 20 de Julho, manda o Governo, pelo Ministro de Estado e das Finanças e pelo Secretário de Estado da Presidência do Conselho de Ministros, o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 10.º do/a [Portaria n.º 395/2019 - Diário da República n.º 218/2019, Série I de 2019-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/395-2019-126094284), em vigor a partir de 2019-11-14"
+   ],
+   "markdown": "de 27 de março\n\nO Decreto-Lei n.º 4/2012, de 16 de janeiro, definiu a missão, atribuições e tipo de organização interna da Secretaria-Geral da Presidência do Conselho de Ministros. Importa agora, no desenvolvimento daquele diploma, determinar a estrutura nuclear dos serviços e estabelecer o número máximo de unidades orgânicas flexíveis e a dotação máxima de chefes de equipa multidisciplinar.\n\nAssim:\n\nAo abrigo dos n.os 4 e 5 do artigo 21.º e do n.º 3 do artigo 22.º da Lei n.º 4/2004, de 15 de janeiro, na redação do Decreto-Lei n.º 116/2011, de 5 de dezembro, e do despacho n.º 9162/2011, de 15 de Julho, publicado no Diário da República, 2.ª série, n.º 138, de 20 de Julho, manda o Governo, pelo Ministro de Estado e das Finanças e pelo Secretário de Estado da Presidência do Conselho de Ministros, o seguinte:\n\n> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 395/2019 - Diário da República n.º 218/2019, Série I de 2019-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/395-2019-126094284), em vigor a partir de 2019-11-14"
   },
   "67358133": {
    "fragment_id": "67357009",
@@ -198,7 +201,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Portaria n.º 79/2012\n\nde 27 de março\n\nO Decreto-Lei n.º 4/2012, de 16 de janeiro, definiu a missão, atribuições e tipo de organização interna da Secretaria-Geral da Presidência do Conselho de Ministros. Importa agora, no desenvolvimento daquele diploma, determinar a estrutura nuclear dos serviços e estabelecer o número máximo de unidades orgânicas flexíveis e a dotação máxima de chefes de equipa multidisciplinar.\n\nAssim:\n\nAo abrigo dos n.os 4 e 5 do artigo 21.º e do n.º 3 do artigo 22.º da Lei n.º 4/2004, de 15 de janeiro, na redação do Decreto-Lei n.º 116/2011, de 5 de dezembro, e do despacho n.º 9162/2011, de 15 de Julho, publicado no Diário da República, 2.ª série, n.º 138, de 20 de Julho, manda o Governo, pelo Ministro de Estado e das Finanças e pelo Secretário de Estado da Presidência do Conselho de Ministros, o seguinte:"
+   "markdown": "de 27 de março\n\nO Decreto-Lei n.º 4/2012, de 16 de janeiro, definiu a missão, atribuições e tipo de organização interna da Secretaria-Geral da Presidência do Conselho de Ministros. Importa agora, no desenvolvimento daquele diploma, determinar a estrutura nuclear dos serviços e estabelecer o número máximo de unidades orgânicas flexíveis e a dotação máxima de chefes de equipa multidisciplinar.\n\nAssim:\n\nAo abrigo dos n.os 4 e 5 do artigo 21.º e do n.º 3 do artigo 22.º da Lei n.º 4/2004, de 15 de janeiro, na redação do Decreto-Lei n.º 116/2011, de 5 de dezembro, e do despacho n.º 9162/2011, de 15 de Julho, publicado no Diário da República, 2.ª série, n.º 138, de 20 de Julho, manda o Governo, pelo Ministro de Estado e das Finanças e pelo Secretário de Estado da Presidência do Conselho de Ministros, o seguinte:"
   },
   "67358171": {
    "fragment_id": "67357011",

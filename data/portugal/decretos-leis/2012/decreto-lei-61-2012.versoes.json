@@ -3,7 +3,7 @@
  "id": "pt:dre:553454:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-66762405",
  "dre_path": "/dr/detalhe/decreto-lei/61-2012-553454",
- "source_lastmod": "2024-06-25",
+ "source_lastmod": "2026-12-22",
  "versions": [
   {
    "date": "2012-03-14",
@@ -201,7 +201,7 @@
    "fragments": [
     "66762349",
     "147523916",
-    "66762351",
+    "1206595675",
     "147523903",
     "147523904",
     "66762733",
@@ -254,7 +254,7 @@
     "66762716",
     "66762717",
     "147523919",
-    "147523920",
+    "1206596275",
     "147523921",
     "147523922",
     "150667702",
@@ -287,7 +287,7 @@
    "fragments": [
     "66762349",
     "147523916",
-    "66762351",
+    "1206595675",
     "147523903",
     "147523904",
     "66762733",
@@ -340,11 +340,97 @@
     "66762716",
     "66762717",
     "147523919",
-    "147523920",
+    "1206596275",
     "147523921",
     "147523922",
     "150667702",
     "150667701",
+    "147523924",
+    "147523925",
+    "147523926",
+    "147523927",
+    "147523928",
+    "147523929",
+    "147523930",
+    "147523931",
+    "147523915"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:1203684884:por",
+     "title": "Decreto-Lei n.º 223/2026",
+     "published": "2026-12-10",
+     "dre_path": "/dr/detalhe/decreto-lei/223-2026-1203684884"
+    }
+   ],
+   "changes": [
+    "Altera Anexo V"
+   ],
+   "fragments": [
+    "66762349",
+    "147523916",
+    "1206595675",
+    "147523903",
+    "147523904",
+    "66762733",
+    "147523917",
+    "66762356",
+    "66762357",
+    "66762358",
+    "66762359",
+    "66762360",
+    "66762361",
+    "66762362",
+    "66762363",
+    "66762364",
+    "66762365",
+    "66762366",
+    "66762367",
+    "66762368",
+    "147523905",
+    "147523908",
+    "147523909",
+    "147523910",
+    "147523911",
+    "147523912",
+    "147523913",
+    "66764075",
+    "66764076",
+    "147523907",
+    "66764078",
+    "66764079",
+    "66764080",
+    "66762766",
+    "66771983",
+    "66764083",
+    "66764084",
+    "66764085",
+    "66771984",
+    "66771985",
+    "66764088",
+    "147523918",
+    "66764090",
+    "66771987",
+    "66762708",
+    "66762709",
+    "66771996",
+    "66762711",
+    "66762712",
+    "66762713",
+    "66762714",
+    "66771998",
+    "66762716",
+    "66762717",
+    "147523919",
+    "1206596275",
+    "147523921",
+    "147523922",
+    "150667702",
+    "1206596875",
     "147523924",
     "147523925",
     "147523926",
@@ -778,10 +864,10 @@
   "66764101": {
    "fragment_id": "66762458",
    "type": 14,
-   "heading": "Anexo I",
+   "heading": "Anexo I — Navios que arvoram a bandeira de Estados que não são parte nas convenções e navios de arqueação bruta inferior à prevista nas convenções",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "## Anexo I\n\nNavios que arvoram a bandeira de Estados que não são parte nas convenções e navios de arqueação bruta inferior à prevista nas convenções\n\n(a que se refere o n.º 3 do artigo 2.º)\n\n1 - Navios que arvoram a bandeira de Estados que não são parte nas convenções\n\nAos navios autorizados a arvorar a bandeira de um Estado que não é parte de um instrumento relevante, e que, como tal, não possuem certificados que façam prova, à primeira vista, das condições de segurança a bordo, ou que sejam tripulados por marítimos que não possuem certificados emitidos de acordo com a convenção STCW válidos, deve ser efectuada uma inspecção mais detalhada, ou uma inspecção expandida, conforme o caso. Ao efectuar tais inspecções, o inspector do PSC deve seguir os mesmos procedimentos que para os navios aos quais os instrumentos relevantes se aplicam.\n\nSe o navio, ou tripulação, possuir algum tipo de certificação alternativa, o inspector do PSC, ao conduzir esta inspecção, pode ter em consideração a forma e o teor desta documentação. As condições desse navio, e do seu equipamento, assim como a certificação da tripulação e as normas de lotação mínima da administração da bandeira, devem ser compatíveis com os objectivos das disposições dos instrumentos relevantes. Caso contrário, o navio é sujeito às restrições consideradas necessárias para obter o mesmo nível de segurança e de protecção do ambiente marinho.\n\n2 - Navios de arqueação bruta inferior à prevista nas convenções\n\n2.1 - Na medida em que um instrumento relevante não se aplica aos navios de arqueação bruta inferior à prevista nas convenções, é tarefa do inspector do PSC avaliar se o navio possui um nível aceitável relativamente à segurança, condições de vida a bordo e protecção do meio ambiente. Durante a avaliação, o inspector do PSC deve ter em consideração factores como a duração e a natureza da viagem, as dimensões e o tipo de navio, o equipamento existente a bordo e o tipo de carga.\n\n2.2 - No exercício das suas funções, o inspector do PSC tem como orientação principal todos os certificados, e outros documentos, emitidos pela administração do Estado de bandeira ou em seu nome. Tendo em consideração tais certificados e documentos, assim como a sua opinião geral do navio, o inspector do PSC utiliza a sua capacidade profissional para decidir se e em que aspectos o navio é inspeccionado. Ao ser efectuada essa inspecção, o inspector do PSC deve, na medida do possível, ter em devida consideração os itens constantes do ponto 3 deste anexo. A lista não é exaustiva, mas contém exemplos de pontos relevantes.\n\n3 - Itens de importância geral\n\n3.1 - Itens relacionados com as condições de atribuição das linhas de carga:\n\n1) Estanquidade à intempérie (ou à água, conforme o caso) dos pavimentos expostos ao tempo;\n\n2) Escotilhas e dispositivos de fecho;\n\n3) Dispositivos de fecho estanques à intempérie localizados nas aberturas das superstruturas;\n\n4) Dispositivos de descarga;\n\n5) Embornais laterais;\n\n6) Ventiladores e respiradouros;\n\n7) Informação sobre estabilidade.\n\n3.2 - Outros itens relacionados com a segurança da vida humana no mar:\n\n1) Meios salva-vidas;\n\n2) Meios de combate a incêndio;\n\n3) Condição estrutural geral (casco, convés, tampas de escotilha, etc.);\n\n4) Máquinas principais e instalações eléctricas;\n\n5) Equipamento de navegação, incluindo instalações de rádio.\n\n3.3 - Itens relacionados com a prevenção da poluição por navios:\n\n1) Meios de controlo de descarga de hidrocarbonetos ou de misturas oleosas, por exemplo, separador de águas oleosas ou equipamento de filtragem, ou meios equivalentes (tanques de retenção, misturas oleosas, resíduos oleosos);\n\n2) Meios para a eliminação/descarga de hidrocarbonetos, de misturas oleosas ou de resíduos oleosos;\n\n3) Presença de hidrocarbonetos nas cavernas da casa da máquina;\n\n4) Meios para a recolha, armazenamento e eliminação/descarga do lixo.\n\n3.4 - No caso de existirem deficiências consideradas perigosas para a segurança, condições de vida a bordo e meio ambiente, o inspector do PSC deve tomar as acções consideradas necessárias, incluindo a detenção, se necessário, tendo em consideração os factores mencionados no n.º 2.1 deste anexo, para que essas deficiências sejam corrigidas ou para que o navio não represente um perigo para a segurança, condições de vida a bordo e meio ambiente, caso seja autorizado a prosseguir para outro porto."
+   "markdown": "## Anexo I — Navios que arvoram a bandeira de Estados que não são parte nas convenções e navios de arqueação bruta inferior à prevista nas convenções\n\n(a que se refere o n.º 3 do artigo 2.º)\n\n1 - Navios que arvoram a bandeira de Estados que não são parte nas convenções\n\nAos navios autorizados a arvorar a bandeira de um Estado que não é parte de um instrumento relevante, e que, como tal, não possuem certificados que façam prova, à primeira vista, das condições de segurança a bordo, ou que sejam tripulados por marítimos que não possuem certificados emitidos de acordo com a convenção STCW válidos, deve ser efectuada uma inspecção mais detalhada, ou uma inspecção expandida, conforme o caso. Ao efectuar tais inspecções, o inspector do PSC deve seguir os mesmos procedimentos que para os navios aos quais os instrumentos relevantes se aplicam.\n\nSe o navio, ou tripulação, possuir algum tipo de certificação alternativa, o inspector do PSC, ao conduzir esta inspecção, pode ter em consideração a forma e o teor desta documentação. As condições desse navio, e do seu equipamento, assim como a certificação da tripulação e as normas de lotação mínima da administração da bandeira, devem ser compatíveis com os objectivos das disposições dos instrumentos relevantes. Caso contrário, o navio é sujeito às restrições consideradas necessárias para obter o mesmo nível de segurança e de protecção do ambiente marinho.\n\n2 - Navios de arqueação bruta inferior à prevista nas convenções\n\n2.1 - Na medida em que um instrumento relevante não se aplica aos navios de arqueação bruta inferior à prevista nas convenções, é tarefa do inspector do PSC avaliar se o navio possui um nível aceitável relativamente à segurança, condições de vida a bordo e protecção do meio ambiente. Durante a avaliação, o inspector do PSC deve ter em consideração factores como a duração e a natureza da viagem, as dimensões e o tipo de navio, o equipamento existente a bordo e o tipo de carga.\n\n2.2 - No exercício das suas funções, o inspector do PSC tem como orientação principal todos os certificados, e outros documentos, emitidos pela administração do Estado de bandeira ou em seu nome. Tendo em consideração tais certificados e documentos, assim como a sua opinião geral do navio, o inspector do PSC utiliza a sua capacidade profissional para decidir se e em que aspectos o navio é inspeccionado. Ao ser efectuada essa inspecção, o inspector do PSC deve, na medida do possível, ter em devida consideração os itens constantes do ponto 3 deste anexo. A lista não é exaustiva, mas contém exemplos de pontos relevantes.\n\n3 - Itens de importância geral\n\n3.1 - Itens relacionados com as condições de atribuição das linhas de carga:\n\n1) Estanquidade à intempérie (ou à água, conforme o caso) dos pavimentos expostos ao tempo;\n\n2) Escotilhas e dispositivos de fecho;\n\n3) Dispositivos de fecho estanques à intempérie localizados nas aberturas das superstruturas;\n\n4) Dispositivos de descarga;\n\n5) Embornais laterais;\n\n6) Ventiladores e respiradouros;\n\n7) Informação sobre estabilidade.\n\n3.2 - Outros itens relacionados com a segurança da vida humana no mar:\n\n1) Meios salva-vidas;\n\n2) Meios de combate a incêndio;\n\n3) Condição estrutural geral (casco, convés, tampas de escotilha, etc.);\n\n4) Máquinas principais e instalações eléctricas;\n\n5) Equipamento de navegação, incluindo instalações de rádio.\n\n3.3 - Itens relacionados com a prevenção da poluição por navios:\n\n1) Meios de controlo de descarga de hidrocarbonetos ou de misturas oleosas, por exemplo, separador de águas oleosas ou equipamento de filtragem, ou meios equivalentes (tanques de retenção, misturas oleosas, resíduos oleosos);\n\n2) Meios para a eliminação/descarga de hidrocarbonetos, de misturas oleosas ou de resíduos oleosos;\n\n3) Presença de hidrocarbonetos nas cavernas da casa da máquina;\n\n4) Meios para a recolha, armazenamento e eliminação/descarga do lixo.\n\n3.4 - No caso de existirem deficiências consideradas perigosas para a segurança, condições de vida a bordo e meio ambiente, o inspector do PSC deve tomar as acções consideradas necessárias, incluindo a detenção, se necessário, tendo em consideração os factores mencionados no n.º 2.1 deste anexo, para que essas deficiências sejam corrigidas ou para que o navio não represente um perigo para a segurança, condições de vida a bordo e meio ambiente, caso seja autorizado a prosseguir para outro porto."
   },
   "66764102": {
    "fragment_id": "66762459",
@@ -1169,6 +1255,16 @@
    "changed_by": [],
    "markdown": "## Título I — Disposições gerais"
   },
+  "1206595675": {
+   "fragment_id": "66762408",
+   "type": 11,
+   "heading": "Artigo 1.º — Objecto",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950)."
+   ],
+   "markdown": "###### Artigo 1.º — Objecto\n\n1 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º [2009/16/CE](https://diariodarepublica.pt/eurlex.asp?ano=2009&id=309L0016), do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa à inspecção de navios pelo Estado do porto e destinada a contribuir para a redução drástica da presença, nas águas sob jurisdição nacional, de navios que não obedeçam às normas aplicáveis no domínio da segurança marítima, da protecção do transporte marítimo, da protecção do meio marinho e das condições de vida e de trabalho a bordo.\n\n2 - O presente decreto-lei estabelece ainda os critérios comuns para a inspecção pelo Estado do porto de navios estrangeiros que escalem portos e fundeadouros nacionais, bem como os procedimentos de inspecção, detenção e informação a observar pelas autoridades nacionais competentes neste âmbito.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950)."
+  },
   "147523903": {
    "fragment_id": "66762409",
    "type": 11,
@@ -1291,13 +1387,15 @@
    "changed_by": [],
    "markdown": "Visto e aprovado em Conselho de Ministros de 15 de Dezembro de 2011. - Pedro Passos Coelho - Vítor Louçã Rabaça Gaspar - Paulo de Sacadura Cabral Portas - Paulo Frederico Agostinho Braga Lino - Álvaro Santos Pereira - Maria de Assunção Oliveira Cristas Machado da Graça.\n\nPromulgado em 13 de Fevereiro de 2012.\n\nPublique-se.\n\nO Presidente da República, Aníbal Cavaco Silva.\n\nReferendado em 16 de Fevereiro de 2012.\n\nO Primeiro-Ministro, Pedro Passos Coelho."
   },
-  "147523920": {
+  "1206596275": {
    "fragment_id": "66762458",
    "type": 14,
-   "heading": "Anexo I",
+   "heading": "Anexo I — Navios que arvoram a bandeira de Estados que não são parte nas convenções e navios de arqueação bruta inferior à prevista nas convenções",
    "in_force_from": null,
-   "changed_by": [],
-   "markdown": "## Anexo I\n\nNavios que arvoram a bandeira de Estados que não são parte nas convenções e navios de arqueação bruta inferior à prevista nas convenções\n\n(a que se refere o n.º 3 do artigo 2.º)\n\n1 - Navios que arvoram a bandeira de Estados que não são parte nas convenções\n\nAos navios autorizados a arvorar a bandeira de um Estado que não é parte de um instrumento relevante, e que, como tal, não possuem certificados que façam prova, à primeira vista, das condições de segurança a bordo, ou que sejam tripulados por marítimos que não possuem certificados emitidos de acordo com a convenção STCW válidos, deve ser efectuada uma inspecção mais detalhada, ou uma inspecção expandida, conforme o caso. Ao efectuar tais inspecções, o inspector do PSC deve seguir os mesmos procedimentos que para os navios aos quais os instrumentos relevantes se aplicam.\n\nSe o navio, ou tripulação, possuir algum tipo de certificação alternativa, o inspector do PSC, ao conduzir esta inspecção, pode ter em consideração a forma e o teor desta documentação. As condições desse navio, e do seu equipamento, assim como a certificação da tripulação e as normas de lotação mínima da administração da bandeira, devem ser compatíveis com os objectivos das disposições dos instrumentos relevantes. Caso contrário, o navio é sujeito às restrições consideradas necessárias para obter o mesmo nível de segurança e de protecção do ambiente marinho.\n\n2 - Navios de arqueação bruta inferior à prevista nas convenções\n\n2.1 - Na medida em que um instrumento relevante não se aplica aos navios de arqueação bruta inferior à prevista nas convenções, é tarefa do inspector do PSC avaliar se o navio possui um nível aceitável relativamente à segurança, condições de vida a bordo e protecção do meio ambiente. Durante a avaliação, o inspector do PSC deve ter em consideração factores como a duração e a natureza da viagem, as dimensões e o tipo de navio, o equipamento existente a bordo e o tipo de carga.\n\n2.2 - No exercício das suas funções, o inspector do PSC tem como orientação principal todos os certificados, e outros documentos, emitidos pela administração do Estado de bandeira ou em seu nome. Tendo em consideração tais certificados e documentos, assim como a sua opinião geral do navio, o inspector do PSC utiliza a sua capacidade profissional para decidir se e em que aspectos o navio é inspeccionado. Ao ser efectuada essa inspecção, o inspector do PSC deve, na medida do possível, ter em devida consideração os itens constantes do ponto 3 deste anexo. A lista não é exaustiva, mas contém exemplos de pontos relevantes.\n\n3 - Itens de importância geral\n\n3.1 - Itens relacionados com as condições de atribuição das linhas de carga:\n\n1) Estanquidade à intempérie (ou à água, conforme o caso) dos pavimentos expostos ao tempo;\n\n2) Escotilhas e dispositivos de fecho;\n\n3) Dispositivos de fecho estanques à intempérie localizados nas aberturas das superstruturas;\n\n4) Dispositivos de descarga;\n\n5) Embornais laterais;\n\n6) Ventiladores e respiradouros;\n\n7) Informação sobre estabilidade.\n\n3.2 - Outros itens relacionados com a segurança da vida humana no mar:\n\n1) Meios salva-vidas;\n\n2) Meios de combate a incêndio;\n\n3) Condição estrutural geral (casco, convés, tampas de escotilha, etc.);\n\n4) Máquinas principais e instalações eléctricas;\n\n5) Equipamento de navegação, incluindo instalações de rádio.\n\n3.3 - Itens relacionados com a prevenção da poluição por navios:\n\n1) Meios de controlo de descarga de hidrocarbonetos ou de misturas oleosas, por exemplo, separador de águas oleosas ou equipamento de filtragem, ou meios equivalentes (tanques de retenção, misturas oleosas, resíduos oleosos);\n\n2) Meios para a eliminação/descarga de hidrocarbonetos, de misturas oleosas ou de resíduos oleosos;\n\n3) Presença de hidrocarbonetos nas cavernas da casa da máquina;\n\n4) Meios para a recolha, armazenamento e eliminação/descarga do lixo.\n\n3.4 - No caso de existirem deficiências consideradas perigosas para a segurança, condições de vida a bordo e meio ambiente, o inspector do PSC deve tomar as acções consideradas necessárias, incluindo a detenção, se necessário, tendo em consideração os factores mencionados no n.º 2.1 deste anexo, para que essas deficiências sejam corrigidas ou para que o navio não represente um perigo para a segurança, condições de vida a bordo e meio ambiente, caso seja autorizado a prosseguir para outro porto."
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950)."
+   ],
+   "markdown": "## Anexo I — Navios que arvoram a bandeira de Estados que não são parte nas convenções e navios de arqueação bruta inferior à prevista nas convenções\n\n(a que se refere o n.º 3 do artigo 2.º)\n\n1 - Navios que arvoram a bandeira de Estados que não são parte nas convenções\n\nAos navios autorizados a arvorar a bandeira de um Estado que não é parte de um instrumento relevante, e que, como tal, não possuem certificados que façam prova, à primeira vista, das condições de segurança a bordo, ou que sejam tripulados por marítimos que não possuem certificados emitidos de acordo com a convenção STCW válidos, deve ser efectuada uma inspecção mais detalhada, ou uma inspecção expandida, conforme o caso. Ao efectuar tais inspecções, o inspector do PSC deve seguir os mesmos procedimentos que para os navios aos quais os instrumentos relevantes se aplicam.\n\nSe o navio, ou tripulação, possuir algum tipo de certificação alternativa, o inspector do PSC, ao conduzir esta inspecção, pode ter em consideração a forma e o teor desta documentação. As condições desse navio, e do seu equipamento, assim como a certificação da tripulação e as normas de lotação mínima da administração da bandeira, devem ser compatíveis com os objectivos das disposições dos instrumentos relevantes. Caso contrário, o navio é sujeito às restrições consideradas necessárias para obter o mesmo nível de segurança e de protecção do ambiente marinho.\n\n2 - Navios de arqueação bruta inferior à prevista nas convenções\n\n2.1 - Na medida em que um instrumento relevante não se aplica aos navios de arqueação bruta inferior à prevista nas convenções, é tarefa do inspector do PSC avaliar se o navio possui um nível aceitável relativamente à segurança, condições de vida a bordo e protecção do meio ambiente. Durante a avaliação, o inspector do PSC deve ter em consideração factores como a duração e a natureza da viagem, as dimensões e o tipo de navio, o equipamento existente a bordo e o tipo de carga.\n\n2.2 - No exercício das suas funções, o inspector do PSC tem como orientação principal todos os certificados, e outros documentos, emitidos pela administração do Estado de bandeira ou em seu nome. Tendo em consideração tais certificados e documentos, assim como a sua opinião geral do navio, o inspector do PSC utiliza a sua capacidade profissional para decidir se e em que aspectos o navio é inspeccionado. Ao ser efectuada essa inspecção, o inspector do PSC deve, na medida do possível, ter em devida consideração os itens constantes do ponto 3 deste anexo. A lista não é exaustiva, mas contém exemplos de pontos relevantes.\n\n3 - Itens de importância geral\n\n3.1 - Itens relacionados com as condições de atribuição das linhas de carga:\n\n1) Estanquidade à intempérie (ou à água, conforme o caso) dos pavimentos expostos ao tempo;\n\n2) Escotilhas e dispositivos de fecho;\n\n3) Dispositivos de fecho estanques à intempérie localizados nas aberturas das superstruturas;\n\n4) Dispositivos de descarga;\n\n5) Embornais laterais;\n\n6) Ventiladores e respiradouros;\n\n7) Informação sobre estabilidade.\n\n3.2 - Outros itens relacionados com a segurança da vida humana no mar:\n\n1) Meios salva-vidas;\n\n2) Meios de combate a incêndio;\n\n3) Condição estrutural geral (casco, convés, tampas de escotilha, etc.);\n\n4) Máquinas principais e instalações eléctricas;\n\n5) Equipamento de navegação, incluindo instalações de rádio.\n\n3.3 - Itens relacionados com a prevenção da poluição por navios:\n\n1) Meios de controlo de descarga de hidrocarbonetos ou de misturas oleosas, por exemplo, separador de águas oleosas ou equipamento de filtragem, ou meios equivalentes (tanques de retenção, misturas oleosas, resíduos oleosos);\n\n2) Meios para a eliminação/descarga de hidrocarbonetos, de misturas oleosas ou de resíduos oleosos;\n\n3) Presença de hidrocarbonetos nas cavernas da casa da máquina;\n\n4) Meios para a recolha, armazenamento e eliminação/descarga do lixo.\n\n3.4 - No caso de existirem deficiências consideradas perigosas para a segurança, condições de vida a bordo e meio ambiente, o inspector do PSC deve tomar as acções consideradas necessárias, incluindo a detenção, se necessário, tendo em consideração os factores mencionados no n.º 2.1 deste anexo, para que essas deficiências sejam corrigidas ou para que o navio não represente um perigo para a segurança, condições de vida a bordo e meio ambiente, caso seja autorizado a prosseguir para outro porto.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950)."
   },
   "147523921": {
    "fragment_id": "66762459",
@@ -1417,6 +1515,19 @@
     "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2015-66443116), em vigor a partir de 2015-02-07"
    ],
    "markdown": "## Anexo V — Lista de certificados e documentos\n\nLista de certificados e documentos\n\n(a que se refere o artigo 15.º)\n\n1 - Certificado internacional de arqueação (1969).\n\n2:\n\n- Certificado de segurança para navio de passageiros;\n\n- Certificado de segurança de construção para navio de carga;\n\n- Certificado de segurança do equipamento para navio de carga;\n\n- Certificado de segurança radioelétrica para navio de carga;\n\n- Certificado de isenção, incluindo, quando necessário, a lista das cargas;\n\n- Certificado de segurança para navio de carga.\n\n3 - Certificado internacional de proteção do navio (ISSC).\n\n4 - Registo sinóptico contínuo.\n\n5:\n\n- Certificado internacional de aptidão para o transporte de gases liquefeitos a granel;\n\n- Certificado de aptidão para o transporte de gases liquefeitos a granel.\n\n6:\n\n- Certificado internacional de aptidão para o transporte de produtos químicos perigosos a granel;\n\n- Certificado de aptidão para o transporte de produtos químicos perigosos a granel.\n\n7 - Certificado internacional de prevenção da poluição por hidrocarbonetos.\n\n8 - Certificado internacional de prevenção da poluição para o transporte de substâncias nocivas líquidas a granel.\n\n9:\n\n- Certificado internacional das linhas de carga (1966);\n\n- Certificado internacional de isenção de linhas de carga.\n\n10 - Livro de registo de hidrocarbonetos, partes I e II.\n\n11 - Livro de registo da carga.\n\n12 - Certificado de lotação mínima segurança.\n\n13 - Certificados ou quaisquer outros documentos exigidos nos termos das disposições da STCW 78/95.\n\n14 - Atestados médicos (ver MLC 2006).\n\n15 - Quadro da organização do trabalho a bordo (ver MLC 2006 e STCW 78/95).\n\n16 - Registos das horas de trabalho e de descanso dos marítimos (ver MLC 2006).\n\n17 - Informações sobre a estabilidade.\n\n18 - Cópia do documento de conformidade e do certificado de gestão da segurança emitidos nos termos do código internacional de gestão para a segurança da exploração dos navios e para a prevenção da poluição (capítulo IX da SOLAS 74).\n\n19 - Certificados relativos à robustez do casco e às instalações de máquinas emitidos pela organização reconhecida em questão (apenas se o navio mantiver a sua classificação por uma organização reconhecida).\n\n20 - Documento comprovativo de que o navio satisfaz os requisitos aplicáveis ao transporte de mercadorias perigosas.\n\n21 - Certificado de segurança para embarcação de alta velocidade e autorização para operação de embarcação de alta velocidade.\n\n22 - Lista ou manifesto, ou plano de estiva detalhado, de mercadorias perigosas.\n\n23 - Diário de bordo onde são registados os testes e treinos, incluindo treinos de proteção, as inspeções e operações de manutenção dos meios e dispositivos de salvação, bem como meios e dispositivos de combate a incêndios.\n\n24 - Certificado de segurança de navio para fim específico.\n\n25 - Certificado de segurança para unidade móvel de perfuração offshore.\n\n26 - Para navios petroleiros, os registos do equipamento monitor de descarga de hidrocarbonetos relativos à última viagem em lastro.\n\n27 - Rol de chamada, plano de combate a incêndios e, para navios de passageiros, plano para limitação de avarias.\n\n28 - Plano de emergência em caso de poluição por hidrocarbonetos.\n\n29 - Registos dos relatórios de vistoria (para graneleiros e petroleiros) (Survey report files).\n\n30 - Relatórios das inspeções anteriores efetuadas pelo Estado do porto.\n\n31 - Para navios ro-ro de passageiros, informação sobre a razão A/A(índice max).\n\n32 - Documento de autorização de transporte de grão.\n\n33 - Manual de peação da carga.\n\n34 - Plano de gestão e livro de registo do lixo.\n\n35 - Sistema de apoio à tomada de decisões pelos comandantes de navios de passageiros.\n\n36 - Plano de cooperação SAR para navios de passageiros que operam em ligações fixas.\n\n37 - Lista de limitações operacionais para navios de passageiros.\n\n38 - Caderno de navio graneleiro.\n\n39 - Plano de carga e descarga para navios graneleiros.\n\n40 - Certificado de seguro ou qualquer outra garantia financeira relativa à responsabilidade civil pelos prejuízos devidos à poluição por hidrocarbonetos (Convenção Internacional sobre a Responsabilidade Civil pelos Prejuízos devidos à Poluição por Hidrocarbonetos, 1992).\n\n41 - Certificado exigido nos termos da Diretiva n.º 2009/20/CE, do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa ao seguro dos proprietários de navios em matéria de créditos marítimos.\n\n42 - Certificado exigido ao abrigo do Regulamento (CE) n.º 392/2009, do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativo à responsabilidade das transportadoras de passageiros por mar em caso de acidente.\n\n43 - Certificado internacional de prevenção da poluição atmosférica.\n\n44 - Certificado internacional de prevenção da poluição por esgotos sanitários.\n\n45 - Certificado de trabalho marítimo.\n\n46 - Declaração de conformidade do trabalho marítimo, Partes I e II.\n\n47 - Certificado internacional de sistema antivegetativo.\n\n48 - Certificado de seguro ou qualquer outra garantia financeira de responsabilidade civil para o risco de poluição causada por combustível de bancas (Convenção Internacional sobre a Responsabilidade Civil por Danos resultantes da Poluição causada por Combustível de Bancas, 2001).\n\n49 - Certificado de inventário de matérias perigosas ou declaração de conformidade, consoante aplicável, nos termos do Regulamento (UE) n.º 1257/2013, do Parlamento Europeu e do Conselho, de 20 de novembro de 2013.\n\n50 - Documento de conformidade emitido ao abrigo do Regulamento (UE) n.º 2015/757, do Parlamento Europeu e do Conselho, de 29 de abril de 2015, relativo à monitorização, comunicação e verificação das emissões de dióxido de carbono provenientes do transporte marítimo, e que altera a Diretiva 2009/16/CE.\n\n51 - Documento de conformidade das condições de vida e de trabalho a bordo de navio ou embarcação de pesca (Convenção n.º 188).\n\n52 - Certificado ou documento equivalente da garantia financeira para o repatriamento (MLC, 2006, emendada).\n\n53 - Certificado ou documento equivalente da garantia financeira relativa à responsabilidade dos armadores (MLC, 2006, emendada).\n\n> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08\n\n> Alterado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950), em vigor a partir de 2020-12-03\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2015-66443116), em vigor a partir de 2015-02-07"
+  },
+  "1206596875": {
+   "fragment_id": "66762461",
+   "type": 14,
+   "heading": "Anexo V — Lista de certificados e documentos",
+   "in_force_from": "2026-12-11",
+   "changed_by": [
+    "Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 223/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/223-2026-1203684884), em vigor a partir de 2026-12-11.",
+    "Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08",
+    "Alterado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950), em vigor a partir de 2020-12-03",
+    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2015-66443116), em vigor a partir de 2015-02-07"
+   ],
+   "markdown": "## Anexo V — Lista de certificados e documentos\n\nLista de certificados e documentos\n\n(a que se refere o artigo 15.º)\n\n1 - Certificado internacional de arqueação (1969).\n\n2:\n\n- Certificado de segurança para navio de passageiros;\n\n- Certificado de segurança de construção para navio de carga;\n\n- Certificado de segurança do equipamento para navio de carga;\n\n- Certificado de segurança radioelétrica para navio de carga;\n\n- Certificado de isenção, incluindo, quando necessário, a lista das cargas;\n\n- Certificado de segurança para navio de carga.\n\n3 - Certificado internacional de proteção do navio (ISSC).\n\n4 - Registo sinóptico contínuo.\n\n5:\n\n- Certificado internacional de aptidão para o transporte de gases liquefeitos a granel;\n\n- Certificado de aptidão para o transporte de gases liquefeitos a granel.\n\n6:\n\n- Certificado internacional de aptidão para o transporte de produtos químicos perigosos a granel;\n\n- Certificado de aptidão para o transporte de produtos químicos perigosos a granel.\n\n7 - Certificado internacional de prevenção da poluição por hidrocarbonetos.\n\n8 - Certificado internacional de prevenção da poluição para o transporte de substâncias nocivas líquidas a granel.\n\n9:\n\n- Certificado internacional das linhas de carga (1966);\n\n- Certificado internacional de isenção de linhas de carga.\n\n10 - Livro de registo de hidrocarbonetos, partes I e II.\n\n11 - Livro de registo da carga.\n\n12 - Certificado de lotação mínima segurança.\n\n13 - Certificados ou quaisquer outros documentos exigidos nos termos das disposições da STCW 78/95.\n\n14 - Atestados médicos (ver MLC 2006).\n\n15 - Quadro da organização do trabalho a bordo (ver MLC 2006 e STCW 78/95).\n\n16 - Registos das horas de trabalho e de descanso dos marítimos (ver MLC 2006).\n\n17 - Informações sobre a estabilidade.\n\n18 - Cópia do documento de conformidade e do certificado de gestão da segurança emitidos nos termos do código internacional de gestão para a segurança da exploração dos navios e para a prevenção da poluição (capítulo IX da SOLAS 74).\n\n19 - Certificados relativos à robustez do casco e às instalações de máquinas emitidos pela organização reconhecida em questão (apenas se o navio mantiver a sua classificação por uma organização reconhecida).\n\n20 - Documento comprovativo de que o navio satisfaz os requisitos aplicáveis ao transporte de mercadorias perigosas.\n\n21 - Certificado de segurança para embarcação de alta velocidade e autorização para operação de embarcação de alta velocidade.\n\n22 - Lista ou manifesto, ou plano de estiva detalhado, de mercadorias perigosas.\n\n23 - Diário de bordo onde são registados os testes e treinos, incluindo treinos de proteção, as inspeções e operações de manutenção dos meios e dispositivos de salvação, bem como meios e dispositivos de combate a incêndios.\n\n24 - Certificado de segurança de navio para fim específico.\n\n25 - Certificado de segurança para unidade móvel de perfuração offshore.\n\n26 - Para navios petroleiros, os registos do equipamento monitor de descarga de hidrocarbonetos relativos à última viagem em lastro.\n\n27 - Rol de chamada, plano de combate a incêndios e, para navios de passageiros, plano para limitação de avarias.\n\n28 - Plano de emergência em caso de poluição por hidrocarbonetos.\n\n29 - Registos dos relatórios de vistoria (para graneleiros e petroleiros) (Survey report files).\n\n30 - Relatórios das inspeções anteriores efetuadas pelo Estado do porto.\n\n31 - Para navios ro-ro de passageiros, informação sobre a razão A/A(índice max).\n\n32 - Documento de autorização de transporte de grão.\n\n33 - Manual de peação da carga.\n\n34 - Plano de gestão e livro de registo do lixo.\n\n35 - Sistema de apoio à tomada de decisões pelos comandantes de navios de passageiros.\n\n36 - Plano de cooperação SAR para navios de passageiros que operam em ligações fixas.\n\n37 - Lista de limitações operacionais para navios de passageiros.\n\n38 - Caderno de navio graneleiro.\n\n39 - Plano de carga e descarga para navios graneleiros.\n\n40 - Certificado de seguro ou qualquer outra garantia financeira relativa à responsabilidade civil pelos prejuízos devidos à poluição por hidrocarbonetos (Convenção Internacional sobre a Responsabilidade Civil pelos Prejuízos devidos à Poluição por Hidrocarbonetos, 1992).\n\n41 - Certificado exigido nos termos da Diretiva n.º 2009/20/CE, do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa ao seguro dos proprietários de navios em matéria de créditos marítimos.\n\n42 - Certificado exigido ao abrigo do Regulamento (CE) n.º 392/2009, do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativo à responsabilidade das transportadoras de passageiros por mar em caso de acidente.\n\n43 - Certificado internacional de prevenção da poluição atmosférica.\n\n44 - Certificado internacional de prevenção da poluição por esgotos sanitários.\n\n45 - Certificado de trabalho marítimo.\n\n46 - Declaração de conformidade do trabalho marítimo, Partes I e II.\n\n47 - Certificado internacional de sistema antivegetativo.\n\n48 - Certificado de seguro ou qualquer outra garantia financeira de responsabilidade civil para o risco de poluição causada por combustível de bancas (Convenção Internacional sobre a Responsabilidade Civil por Danos resultantes da Poluição causada por Combustível de Bancas, 2001).\n\n49 - Certificado de inventário de matérias perigosas ou declaração de conformidade, consoante aplicável, nos termos do Regulamento (UE) n.º 1257/2013, do Parlamento Europeu e do Conselho, de 20 de novembro de 2013.\n\n50 - Documento de conformidade emitido ao abrigo do Regulamento (UE) n.º 2015/757, do Parlamento Europeu e do Conselho, de 29 de abril de 2015, relativo à monitorização, comunicação e verificação das emissões de dióxido de carbono provenientes do transporte marítimo, e que altera a Diretiva 2009/16/CE.\n\n51 - Documento de conformidade das condições de vida e de trabalho a bordo de navio ou embarcação de pesca (Convenção n.º 188).\n\n52 - Certificado ou documento equivalente da garantia financeira para o repatriamento (MLC, 2006, emendada).\n\n53 - Certificado ou documento equivalente da garantia financeira relativa à responsabilidade dos armadores (MLC, 2006, emendada).\n\n54 - Documento de conformidade FuelEU emitido ao abrigo do [Regulamento (UE) 2023/1805](https://data.europa.eu/eli/reg/2023/1805/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de setembro de 2023, relativo à utilização de combustíveis renováveis e hipocarbónicos no transporte marítimo.\n\n> Nota: [Artigo 17.º, Decreto-Lei n.º 223/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/223-2026-1203684884) Até 31 de dezembro de 2029, o disposto no n.º 54 do presente anexo não se aplica às rotas, aos portos e aos navios que cumpram as condições previstas nos n.ºs 3, 4 e 6 do artigo 2.º do Regulamento (UE) 2023/1805 do Parlamento Europeu e do Conselho, de 13 de setembro (Regulamento FuelEU).\n\n> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 223/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/223-2026-1203684884), em vigor a partir de 2026-12-11.\n\n> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08\n\n> Alterado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950), em vigor a partir de 2020-12-03\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2015-66443116), em vigor a partir de 2015-02-07"
   }
  }
 }

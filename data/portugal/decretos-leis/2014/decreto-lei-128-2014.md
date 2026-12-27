@@ -41,10 +41,10 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2024-11-01'
+  consolidation_date: '2026-12-27'
 version_history:
   file: decreto-lei-128-2014.versoes.json
-  count: 7
+  count: 8
   source_lastmod: '2024-06-25'
   versions:
   - date: '2014-08-29'
@@ -134,6 +134,11 @@ version_history:
     - Altera Artigo 21.º
     - Revoga Artigo 6.º-A
     - Revoga Artigo 30.º
+  - date: '2026-12-27'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/128/2014/p/cons/20241210/pt/html
@@ -148,19 +153,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/128/2014/p/cons/20241210/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-56917875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-56917875
-  retrieved_at: '2026-10-22T11:55:20Z'
+  retrieved_at: '2026-12-27T11:08:48Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 24533d0785bc4efdf71ec07a113bf57df4368adb50d0a9310cf2fb8d300e9d53
+  source_sha256: 2c403b23fbf42d5146f57893b2bad3e4189df50de824c97686fa661af956df3f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:55:20Z'
-  notes: 7 versão(ões); histórico completo em decreto-lei-128-2014.versoes.json.
+  generated_at: '2026-12-27T11:08:48Z'
+  notes: 8 versão(ões); histórico completo em decreto-lei-128-2014.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -234,16 +239,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:55:20Z'
+  checked_at: '2026-12-27T11:08:48Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 128/2014
-
-Decreto-Lei n.º 128/2014
-
-de 29 de agosto
 
 A figura do alojamento local foi criada pelo Decreto-Lei n.º 39/2008, de 7 de março, alterado pelos Decretos-Leis n.os 228/2009, de 14 de setembro, e 15/2014, de 23 de janeiro, para permitir a prestação de serviços de alojamento temporário em estabelecimentos que não reunissem os requisitos legalmente exigidos para os empreendimentos turísticos.
 
@@ -339,15 +340,17 @@ b) Estando mobilado e equipado, neste sejam oferecidos ao público em geral, al�
 
 5 - Os municípios podem aprovar um regulamento administrativo tendo por objeto a atividade do alojamento local no respetivo território.
 
-Nos municípios com mais de 1000 estabelecimentos de alojamento local registados, a assembleia municipal deve deliberar expressamente, no prazo máximo de 12 meses contados da data em que o município atinja os 1000 registos, se exerce o poder regulamentar previsto no número anterior.
+6 - Nos municípios com mais de 1000 estabelecimentos de alojamento local registados, a assembleia municipal deve deliberar expressamente, no prazo máximo de 12 meses contados da data em que o município atinja os 1000 registos, se exerce o poder regulamentar previsto no número anterior.
 
-6 - O regulamento previsto no n.º 5 pode prever a designação de um ‘provedor do alojamento local’ que apoie o município na gestão de diferendos entre os residentes, os titulares de exploração de estabelecimentos de alojamento local e os condóminos ou terceiros contrainteressados, competindo-lhe, designadamente:
+7 - O regulamento previsto no n.º 5 pode prever a designação de um «provedor do alojamento local» que apoie o município na gestão de diferendos entre os residentes, os titulares de exploração de estabelecimentos de alojamento local e os condóminos ou terceiros contrainteressados, competindo-lhe, designadamente:
 
 a) Apreciar as queixas que lhe sejam apresentadas;
 
 b) Emitir recomendações; e
 
 c) Aprovar e fazer implementar guias de boas práticas sobre o funcionamento da atividade.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39/2024/1 - Diário da República n.º 239/2024, Série I de 2024-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-2024-899582835), produz efeitos a partir de 2024-11-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76/2024 - Diário da República n.º 206/2024, Série I de 2024-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2024-892301177), em vigor a partir de 2024-11-01
 

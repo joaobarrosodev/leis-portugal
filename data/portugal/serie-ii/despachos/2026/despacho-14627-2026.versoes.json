@@ -1,0 +1,43 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1201465125:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/despacho/2026-1206700975",
+ "dre_path": "/dr/detalhe/despacho/14627-2026-1201465125",
+ "source_lastmod": "2026-12-22",
+ "versions": [
+  {
+   "date": "2026-12-27",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1206702175",
+    "1206701375"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1206702175": {
+   "fragment_id": "1206701075",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 1068/2026/2 - Diário da República n.º 242/2026, Série II de 2026-12-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1068-2026-1205178899), com efeitos a partir de 2026-11-30."
+   ],
+   "markdown": "Nos termos da alínea b) do n.º 1 do artigo 4.º da Lei n.º 35/2014, de 20 de junho, que aprova a Lei Geral do Trabalho em Funções Públicas (LTFP), na sua redação atual, torna-se público que por meu despacho, na sequência de vários procedimentos concursais, foi celebrado entre o Instituto Superior de Agronomia, e os trabalhadores a seguir elencados, contrato de trabalho em funções públicas por tempo indeterminado, nos termos referidos:\n\n| Aviso Diário da República | BEP | Nome | Carreira/categoria | Posição/ Nível remuneratório TRU | Data de Início |\n| --- | --- | --- | --- | --- | --- |\n| N.º 28203/2025 | OE202511/0330 | [nome] | Assistente Operacional | 1.ª/5 | 01/04/2026 |\n| N.º 28032/2025 | OE202511/0294 | [nome] | Técnico Superior | 1.ª/16 | 15/04/2026 |\n| N.º 28032/2025 | OE202511/0294 | [nome] | Técnico Superior | 1.ª/16 | 01/05/2026 |\n| N.º 31690/2025 | OE202601/0013 | [nome] | Técnico Superior | 1.ª/16 | 01/07/2026 |\n| N.º 31690/2025 | OE202601/0013 | [nome] | Técnico Superior | 1.ª/16 | 01/09/2026 |\n| N.º 31690/2025 | OE202601/0013 | [nome] | Técnico Superior | 1.ª/16 | 01/09/2026 |\n| N.º 31690/2025 | OE202601/0013 | [nome] | Técnico Superior | 3.ª/26 | 01/09/2026 |\n| N.º 31690/2025 | OE202601/0013 | [nome] | Técnico Superior | 1.ª/16 | 01/09/2026 |\n| N.º 17088/2026 | OE202607/0368 | [nome] | Assistente Operacional | 1.ª/5 | 19/10/2026 |\n| N.º 15699/2026 | OE202606/1441 | [nome] | Técnico Superior | 3.ª/26 | 25/11/2026 |\n| N.º 15699/2026 | OE202606/1441 | [nome] | Técnico Superior | 1.ª/16 | 01/12/2026 |\n| N.º 17088/2026 | OE202607/0368 | [nome] | Assistente Operacional | 1.ª/5 | 01/12/2026 |\n\nMais se torna público que os trabalhadores estão sujeitos a um período experimental nos termos constantes das disposições combinadas dos artigos 49.º a 51.º da LTFP e da cláusula 6.ª do Acordo Coletivo de Trabalho n.º 1/2009, publicado na 2.ª série do Diário da República n.º 188, de 28 de setembro.\n\n> Retificado pelo/a [Declaração de Retificação n.º 1068/2026/2 - Diário da República n.º 242/2026, Série II de 2026-12-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1068-2026-1205178899), com efeitos a partir de 2026-11-30."
+  },
+  "1206701375": {
+   "fragment_id": "1206701275",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "25/11/2026. - O Presidente do Instituto Superior de Agronomia, Prof. Doutor António Guerreiro de Brito."
+  }
+ },
+ "unavailable_dates": [
+  "2026-11-30"
+ ]
+}

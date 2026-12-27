@@ -41,28 +41,19 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas por regra e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2015-01-31'
+  consolidation_date: '2011-06-21'
 version_history:
   file: decreto-lei-66-2010.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-12-21'
   versions:
-  - date: '2010-06-11'
-    amending: null
-    amending_title: null
-    changes: []
-  - date: '2015-01-31'
+  - date: '2011-06-21'
     amending: pt:dre:670022:por
-    amending_title: Decreto-Lei n.º 77/2011; Decreto-Lei n.º 74/2012; Decreto-Lei n.º 15/2013; Decreto-Lei n.º 15/2015
+    amending_title: Decreto-Lei n.º 77/2011
     changes:
     - Altera Artigo 5.º
-    - Altera Artigo 5.º
-    - Altera Artigo 5.º
-    - Altera Artigo 5.º
-    - Revoga Artigo 5.º
-    - Revoga Artigo 5.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/66/2010/06/11/p/dre/pt/html
@@ -75,21 +66,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2010-335465
   metadata_url: https://data.dre.pt/eli/dec-lei/66/2010/06/11/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2010-335465
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:13:42Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-34478375
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2010-34478375
+  retrieved_at: '2026-12-27T10:51:48Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-21T00:00:00Z'
 integrity:
-  source_sha256: edc489d252b714a638c24633b05bfb7f6c21ff46d70153659c996e316db546e2
+  source_sha256: 58425b00ff8672ed2e98736cadc25d2097f690a591016ae9040806b22c6bbcf4
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:13:42Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Decreto-Lei n.º 77/2011; Decreto-Lei
-    n.º 74/2012; Decreto-Lei n.º 15/2013; Decreto-Lei n.º 15/2015. Método e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/2010/decreto-lei-66-2010.alteracoes.json'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-27T10:51:48Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-66-2010.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -170,20 +161,18 @@ relationships:
 article_structure:
   article_count: 7
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:13:42Z'
+  checked_at: '2026-12-27T10:51:48Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 66/2010
-
-de 11 de Junho
 
 O Programa do XVIII Governo Constitucional dispõe que um dos objectivos fundamentais para modernizar Portugal passa por promover a concorrência dos mercados da energia e a transparência dos preços, designadamente do gás natural.
 
@@ -193,7 +182,7 @@ A reorganização do Sistema Nacional de Gás Natural (SNGN), operada em 2006, p
 
 Da reorganização do sector do gás natural resultou ainda a obrigação da Entidade Reguladora dos Serviços Energéticos (ERSE) aprovar um regulamento tarifário e fixar os preços e as tarifas segundo os princípios tarifários estabelecidos no Decreto-Lei n.º 30/2006, de 15 de Fevereiro, não só as tarifas de acesso às redes e infra-estruturas, mas também as tarifas de venda a todos os clientes finais do gás fornecido pelos comercializadores de último recurso.
 
-Contudo, no quadro da Directiva n.º [2003/55/CE](http://data.europa.eu/eli/dir/2003/55/oj?locale=pt), do Parlamento e do Conselho, de 26 de Junho, relativa às regras comuns para o mercado de gás natural, e no espírito que subjaz ao Decreto-Lei n.º 30/2006, de 15 de Fevereiro, tanto a figura do comercializador de último recurso como a fixação de tarifas reguladas de venda de gás assumem um carácter restrito e provisório, tendo sido consagradas sobretudo a favor dos consumidores domésticos e de pequenas empresas, e, ainda assim, apenas no período em que o mercado não assegurasse em termos competitivos e socialmente razoáveis o fornecimento de gás natural.
+Contudo, no quadro da Directiva n.º 2003/55/CE, do Parlamento e do Conselho, de 26 de Junho, relativa às regras comuns para o mercado de gás natural, e no espírito que subjaz ao Decreto-Lei n.º 30/2006, de 15 de Fevereiro, tanto a figura do comercializador de último recurso como a fixação de tarifas reguladas de venda de gás assumem um carácter restrito e provisório, tendo sido consagradas sobretudo a favor dos consumidores domésticos e de pequenas empresas, e, ainda assim, apenas no período em que o mercado não assegurasse em termos competitivos e socialmente razoáveis o fornecimento de gás natural.
 
 Desde a reorganização ocorrida em 2006 o sector tem sofrido uma grande evolução, influenciada pelo calendário previsto para a abertura do mercado, bem como pelas condições favoráveis que entretanto ocorreram.
 
@@ -203,7 +192,7 @@ A abertura de mercado, reforçada pela criação do Mercado Ibérico do Gás Nat
 
 Por tudo isto, e em resultado da existência de grandes quantidades de gás natural transaccionadas, actualmente o mercado de gás natural para fornecimentos superiores a 10 000 m3 apresenta grande liquidez, que se traduz na disponibilidade de ofertas de fornecimento em termos competitivos e mais favoráveis para os consumidores.
 
-O desenvolvimento entretanto verificado no mercado do gás natural, a que acresce a necessidade de conformação do conceito de comercializador de último recurso com as exigências da Directiva n.º [2003/55/CE](http://data.europa.eu/eli/dir/2003/55/oj?locale=pt), justificam a extinção das tarifas reguladas de venda a clientes finais de gás natural com consumos anuais superiores a 10 000 m3.
+O desenvolvimento entretanto verificado no mercado do gás natural, a que acresce a necessidade de conformação do conceito de comercializador de último recurso com as exigências da Directiva n.º 2003/55/CE, justificam a extinção das tarifas reguladas de venda a clientes finais de gás natural com consumos anuais superiores a 10 000 m3.
 
 Deste modo, a extinção destas tarifas reguladas afigura-se simultaneamente favorável para os consumidores e para o desenvolvimento do mercado, tornando-o mais aberto e competitivo.
 
@@ -301,29 +290,17 @@ Artigo 67.º
 
 ###### Artigo 5.º — Disposição transitória
 
-1 - Os comercializadores de último recurso devem, até data a definir mediante portaria do membro do Governo responsável pela área da energia, ouvida a ERSE, continuar a fornecer gás natural aos clientes finais de gás natural com consumos anuais superiores a 10000 m3 que não tenham contratado no mercado livre o seu fornecimento.
+1 - Os comercializadores de último recurso devem, até 30 de Junho de 2012, continuar a fornecer gás natural aos clientes finais de gás natural com consumos anuais superiores a 10 000 m3 que não tenham contratado no mercado livre o seu fornecimento.
 
-2 - Na situação referida no número anterior é aplicada uma tarifa transitória de venda, fixada pela ERSE, a qual é determinada pela soma das tarifas de energia, de acesso às redes e de comercialização, sobre as quais se aplica um fator de agravamento, que se destina a induzir a adesão gradual às formas de contratação oferecidas em mercado.
+2 - Na situação referida no número anterior é aplicada uma tarifa de venda transitória, fixada pela ERSE.
 
-3 - (Revogado.)
+3 - A tarifa referida no número anterior é determinada pela soma dos valores das tarifas de acesso às redes e de comercialização em vigor e de um preço de energia que reflicta o custo médio, previsto para o trimestre em causa, das quantidades de gás natural no âmbito dos contratos de take or pay celebrados antes da entrada em vigor da Directiva n.º [2003/55/CE](https://backoffice.diariodarepublica.pt/eurlex.asp?ano=2003&id=303L0055), do Parlamento Europeu e do Conselho, de 26 de Junho.
 
-4 - O membro do Governo responsável pela área da energia, ouvida a ERSE, estabelece, através de portaria, o mecanismo de determinação do fator de agravamento referido no n.º 2.
+4 - A tarifa de venda transitória referida nos números anteriores é agravada trimestralmente em percentagem a determinar pela ERSE.
 
-5 - (Revogado.)
+5 - A evolução trimestral estabelecida nos números anteriores deve ser determinada no âmbito do processo de fixação de tarifas reguladas pela ERSE.
 
-6 - O mecanismo referido no n.º 4 deve obedecer a princípios de transparência das regras aplicáveis, clareza da sua aplicação, direito no acesso à informação, igualdade de tratamento e de oportunidades, racionalidade e eficiência e ter em consideração a transição verificada no número de clientes do mercado regulado para o mercado livre.
-
-> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 77/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2011-670022), publicado em 2011-06-20.
-
-> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 74/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2012-553917), publicado em 2012-03-26.
-
-> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2013](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2013-257005), publicado em 2013-01-28.
-
-> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 15/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2015-66379753), publicado em 2015-01-30.
-
-> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 15/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2015-66379753), publicado em 2015-01-30.
-
-> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 15/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2015-66379753), publicado em 2015-01-30.
+> Alterado pelo/a [Decreto-Lei n.º 77/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2011-670022), em vigor a partir de 2011-06-21.
 
 ###### Artigo 6.º — Procedimento para a mudança de comercializador durante o período transitório
 

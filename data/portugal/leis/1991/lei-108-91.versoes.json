@@ -219,7 +219,8 @@
     "58928669",
     "58928670",
     "58928671"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -229,7 +230,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 108/91\n\nde 17 de Agosto\n\nConselho Económico e Social\n\nA Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), 168.º, n.º 1, alínea m), e 169.º, n.º 3, da Constituição, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), 168.º, n.º 1, alínea m), e 169.º, n.º 3, da Constituição, o seguinte:"
   },
   "58928653": {
    "fragment_id": "58928559",

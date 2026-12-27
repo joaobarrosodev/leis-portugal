@@ -42,10 +42,10 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2020-11-05'
+  consolidation_date: '2026-12-27'
 version_history:
   file: decreto-lei-113-2011.versoes.json
-  count: 12
+  count: 13
   source_lastmod: '2024-06-25'
   versions:
   - date: '2011-11-29'
@@ -112,6 +112,11 @@ version_history:
     amending_title: Decreto-Lei n.º 96/2020
     changes:
     - Altera Artigo 8.º
+  - date: '2026-12-27'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/113/2011/p/cons/20220527/pt/html
@@ -126,19 +131,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/113/2011/p/cons/20220527/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-67047307
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-67047307
-  retrieved_at: '2026-10-22T11:58:53Z'
+  retrieved_at: '2026-12-27T11:13:57Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 173b52fc966cdff51742f0824e592afe05f603814ce1e383e8ecf781696576a6
+  source_sha256: 4d546ffc76790a26d3743dcdc478a7314fec6ed470d588f2b97a6fac32620841
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:58:53Z'
-  notes: 12 versão(ões); histórico completo em decreto-lei-113-2011.versoes.json.
+  generated_at: '2026-12-27T11:13:57Z'
+  notes: 13 versão(ões); histórico completo em decreto-lei-113-2011.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -265,14 +270,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:58:53Z'
+  checked_at: '2026-12-27T11:13:57Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 113/2011
-
-Decreto-Lei n.º 113/2011
 
 de 29 de Novembro
 
@@ -304,15 +307,9 @@ O presente diploma regula o acesso às prestações do Serviço Nacional de Saú
 
 ###### Artigo 2.º — Taxas moderadoras
 
-As prestações de saúde, cujos encargos sejam suportados pelo orçamento do SNS, implicam o pagamento de taxas moderadoras nos seguintes casos:
+As prestações de saúde, cujos encargos sejam suportados pelo orçamento do SNS, implicam o pagamento de taxas moderadoras apenas nos serviços de urgência hospitalar.
 
-a) Nas consultas nos prestadores de cuidados de saúde primários, no domicílio, nos hospitais e em outros estabelecimentos de saúde públicos ou privados, designadamente em entidades convencionadas;
-
-b) Na realização de exames complementares de diagnóstico e terapêutica em serviços de saúde públicos ou privados, designadamente em entidades convencionadas, com exceção dos efetuados em regime de internamento, no hospital de dia e no serviço de urgência para o qual haja referenciação pela rede de prestação de cuidados de saúde primários, pelo Centro de Atendimento do Serviço Nacional de Saúde ou pelo INEM;
-
-c) Nos serviços de urgência hospitalar;
-
-d) (Revogada).
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2022 - Diário da República n.º 103/2022, Série I de 2022-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2022-184054398), produz efeitos a partir de 2022-06-01
 
 > Alterado pelo/a Artigo 205.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532)
 
@@ -386,11 +383,13 @@ n) Os requerentes de asilo e refugiados e respetivos cônjuges ou equiparados e 
 
 1 - Para efeitos do presente diploma, consideram-se em situação de insuficiência económica os utentes que integrem agregado familiar cujo rendimento médio mensal seja igual ou inferior a 1,5 vezes o valor do IAS.
 
-2 - Para efeitos do reconhecimento dos benefícios referidos nos artigos 4.º e 5.º, a condição de insuficiência económica é comprovada anualmente, sendo considerados os rendimentos do agregado familiar conhecidos no ano civil imediatamente anterior, exceto no caso previsto na alínea j) do artigo 4.º, em que os utentes podem pedir reconhecimento da isenção sempre que acedam às prestações de saúde, exibindo documentação comprovativa a determinar pela Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.).
+2 - Para efeitos do reconhecimento dos benefícios referidos nos artigos 4.º e 5.º, a condição de insuficiência económica é comprovada anualmente, sendo considerados os rendimentos do agregado familiar conhecidos no ano civil imediatamente anterior, exceto no caso previsto na alínea j) do n.º 1 do artigo 4.º, em que os utentes podem pedir reconhecimento da isenção sempre que acedam às prestações de saúde, exibindo documentação comprovativa a determinar pela Administração Central do Sistema de Saúde, I. P. (ACSS, I. P.)
 
 3 - Para efeitos dos números anteriores, a determinação dos rendimentos, a composição do agregado familiar e a capitação dos rendimentos do agregado familiar, bem como os meios de comprovação do direito aos benefícios previstos nos artigos 4.º e 5.º, relativamente à verificação da condição de insuficiência económica, são estabelecidos em portaria dos membros do Governo responsáveis pelas áreas das finanças, da saúde e da segurança social.
 
 4 - A concessão indevida de benefícios ao abrigo do presente diploma, por facto imputável ao utente, determina a perda da possibilidade de concessão do benefício durante um período de 24 meses após o conhecimento do facto por parte das entidades competentes do Ministério da Saúde.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2022 - Diário da República n.º 103/2022, Série I de 2022-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2022-184054398), produz efeitos a partir de 2022-06-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 128/2012 - Diário da República n.º 119/2012, Série I de 2012-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2012-178848), em vigor a partir de 2012-06-22
 
@@ -410,45 +409,15 @@ n) Os requerentes de asilo e refugiados e respetivos cônjuges ou equiparados e 
 
 Com o objetivo de promover a correta orientação dos utentes, deve ser dispensada a cobrança de taxas moderadoras nos cuidados de saúde primários e, se a origem da referenciação for o SNS, nas demais prestações de saúde, nos termos que vierem a ser definidos nos diplomas de execução orçamental.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 37/2022 - Diário da República n.º 103/2022, Série I de 2022-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2022-184054398), produz efeitos a partir de 2022-06-01
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 84/2019 - Diário da República n.º 168/2019, Série I de 2019-09-03](https://diariodarepublica.pt/dr/detalhe/lei/84-2019-124392056)
 
 ###### Artigo 8.º — Dispensa de cobrança de taxas moderadoras
 
-É dispensada a cobrança de taxas moderadoras no âmbito das seguintes prestações de cuidados de saúde:
+Sem prejuízo do disposto no artigo 2.º, a cobrança de taxas moderadoras é dispensada no atendimento em serviço de urgência nas situações em que há referenciação prévia pelo SNS ou nas situações das quais resulta a admissão a internamento através da urgência.
 
-a) Consultas de planeamento familiar e atos complementares prescritos no decurso destas;
-
-b) Consultas, bem como atos complementares prescritos no decurso destas no âmbito de doenças neurológicas degenerativas e desmielinizantes, distrofias musculares, tratamento da dor crónica, saúde mental, deficiências congénitas de fatores de coagulação, infeção pelo vírus da imunodeficiência humana/SIDA, diabetes, tratamento e seguimento da doença oncológica;
-
-c) Primeira consulta de especialidade hospitalar, com referenciação pela rede de prestação de cuidados de saúde primários;
-
-d) Cuidados de saúde respiratórios no domicílio;
-
-e) Cuidados de saúde na área da diálise;
-
-f) Consultas e atos complementares necessários para as dádivas de células, sangue, tecidos e órgãos;
-
-g) Consultas e atos complementares de diagnóstico e terapêutica realizados no decurso de rastreios de base populacional, rastreios de infeções VIH/SIDA, hepatites, tuberculose pulmonar e doenças sexualmente transmissíveis, de programas de diagnóstico precoce e de diagnóstico neonatal, e no âmbito da profilaxia pré-exposição para o VIH, promovidos no âmbito dos programas de prevenção da Direção-Geral da Saúde;
-
-h) Consultas no domicílio realizadas por iniciativa dos serviços e estabelecimentos do SNS;
-
-i) Atendimentos urgentes e atos complementares decorrentes de atendimentos a vítimas de violência doméstica;
-
-j) Programas de tratamento de alcoólicos crónicos e toxicodependentes;
-
-k) Programas de tomas de observação direta;
-
-l) Vacinação prevista no programa nacional de vacinação e pessoas abrangidas pelo programa de vacinação contra a gripe sazonal;
-
-m) Atendimento em serviço de urgência, no seguimento de:
-
-i) Referenciação pela rede de prestação de cuidados de saúde primários, pelo Centro de Atendimento do Serviço Nacional de Saúde e pelo INEM para um serviço de urgência, incluindo os atos complementares prescritos;
-
-ii) Admissão a internamento através da urgência.
-
-n) Consultas e todos os exames complementares de diagnóstico e terapêutica prescritos no âmbito da rede de prestação de cuidados de saúde primários.
-
-o) Consultas, bem como atos complementares prescritos no decurso destas no âmbito da prestação de cuidados pelas equipas específicas de cuidados paliativos.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2022 - Diário da República n.º 103/2022, Série I de 2022-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2022-184054398), produz efeitos a partir de 2022-06-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 96/2020 - Diário da República n.º 215/2020, Série I de 2020-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2020-147533138), em vigor a partir de 2020-11-05, produz efeitos a partir de 2021-01-01
 

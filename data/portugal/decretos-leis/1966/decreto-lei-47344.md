@@ -35,8 +35,8 @@ version:
   consolidation_date: '2026-07-01'
 version_history:
   file: decreto-lei-47344.versoes.json
-  count: 55
-  source_lastmod: '2024-06-25'
+  count: 56
+  source_lastmod: '2026-12-21'
   versions:
   - date: '1966-11-25'
     amending: null
@@ -669,6 +669,31 @@ version_history:
     amending_title: Lei n.º 29/2026
     changes:
     - Altera Artigo 1425.º
+  - date: '2027-01-01'
+    amending: pt:dre:1206154011:por
+    amending_title: Decreto-Lei n.º 233/2026
+    changes:
+    - Adita Artigo 2228.º-A
+    - Adita Artigo 2328.º-A
+    - Adita Artigo 2328.º-B
+    - Adita Artigo 2328.º-C
+    - Altera Artigo 1700.º
+    - Altera Artigo 2059.º
+    - Altera Artigo 2080.º
+    - Altera Artigo 2084.º
+    - Altera Artigo 2086.º
+    - Altera Artigo 2089.º
+    - Altera Artigo 2090.º
+    - Altera Artigo 2091.º
+    - Altera Artigo 2101.º
+    - Altera Artigo 2102.º
+    - Altera Artigo 2163.º
+    - Altera Artigo 2182.º
+    - Altera Artigo 2310.º
+    - Altera Artigo 2320.º
+    - Altera Artigo 2323.º
+    - Altera Artigo 2326.º
+    - Altera Artigo 2333.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/47344/1966/p/cons/20260623/pt/html
@@ -683,10 +708,10 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/47344/1966/p/cons/20260623/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075
-  retrieved_at: '2026-12-20T10:16:38Z'
+  retrieved_at: '2026-12-27T10:53:21Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-12-21T00:00:00Z'
 integrity:
   source_sha256: 4d5f28a0683af083654e8e663db99851950be2429421c726e10502a9b45832f6
   source_sha256_scope: official_source_content_bytes
@@ -694,8 +719,8 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-20T10:16:38Z'
-  notes: 55 versão(ões); histórico completo em decreto-lei-47344.versoes.json.
+  generated_at: '2026-12-27T10:53:21Z'
+  notes: 56 versão(ões); histórico completo em decreto-lei-47344.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -1174,6 +1199,14 @@ relationships:
   label: Altera Artigo 1425.º
   source: https://diariodarepublica.pt/dr/detalhe/lei/29-2026-1135578391
   date: '2026-06-23'
+- type: amended_by
+  target: pt:dre:1206154011:por
+  label: Adita Artigo 2228.º-A; Adita Artigo 2328.º-A; Adita Artigo 2328.º-B; Adita Artigo 2328.º-C; Altera Artigo 1700.º;
+    Altera Artigo 2059.º; Altera Artigo 2080.º; Altera Artigo 2084.º; Altera Artigo 2086.º; Altera Artigo 2089.º; Altera Artigo
+    2090.º; Altera Artigo 2091.º; Altera Artigo 2101.º; Altera Artigo 2102.º; Altera Artigo 2163.º; Altera Artigo 2182.º;
+    Altera Artigo 2310.º; Altera Artigo 2320.º; Altera Artigo 2323.º; Altera Artigo 2326.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2026-1206154011
+  date: '2026-12-18'
 article_structure:
   article_count: 2405
   section_count: 487
@@ -1183,7 +1216,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-20T10:16:38Z'
+  checked_at: '2026-12-27T10:53:21Z'
   warnings: []
   errors: []
 ---

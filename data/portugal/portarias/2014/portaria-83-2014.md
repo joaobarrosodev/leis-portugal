@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/83/2014/p/cons/20230823/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-58904626
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-58904626
-  retrieved_at: '2026-10-22T11:56:17Z'
+  retrieved_at: '2026-12-27T11:09:49Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: cef3aecea799f65be895334c4a90637078d6c4cc0010c69df3a335054b112f49
+  source_sha256: 4759c3011df06a620a3c80571e7a354198f4459616fa5df25e01a24221895919
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:17Z'
+  generated_at: '2026-12-27T11:09:49Z'
   notes: 2 versão(ões); histórico completo em portaria-83-2014.versoes.json.
 reuse:
   status: permitted
@@ -139,14 +139,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:17Z'
+  checked_at: '2026-12-27T11:09:49Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 83/2014
-
-Portaria n.º 83/2014
 
 de 11 de abril
 
@@ -157,6 +155,10 @@ Por sua vez, a alínea a) do artigo 49.º do citado diploma legal, estabelece qu
 Todavia, constituindo esta componente da taxa de segurança uma receita própria do INAC, I. P. e, tendo presente que as forças e serviços de segurança que suportam encargos com a segurança da aviação civil nos termos acima referidos, têm direito a uma comparticipação nesta receita, importa proceder à definição das condições de atribuição daquela comparticipação, por forma a dar execução ao previsto no artigo 51.º do Decreto-Lei n.º 254/2012, de 28 de novembro.
 
 Assim, ao abrigo do disposto nos n.os 1 e 2 do artigo 51.º do Decreto-Lei n.º 254/2012, de 28 de novembro, alterado pelo Decreto-Lei n.º 108/2013, de 31 de julho, manda o Governo, pelo Ministro da Administração Interna e pelo Secretário de Estado das Infraestruturas, Transportes e Comunicações, no uso das competências delegadas através do ponto 3.1. do Despacho n.º 12100/2013, de 12 de setembro, publicado na 2.ª Série do Diário da República, n.º 183, de 23 de setembro de 2013, o seguinte:
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 268-A/2023 - Diário da República n.º 163/2023, 1º Suplemento, Série I de 2023-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/268-a-2023-220280198), em vigor a partir de 2023-08-24
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 236/2014 - Diário da República n.º 222/2014, Série I de 2014-11-17](https://diariodarepublica.pt/dr/detalhe/portaria/236-2014-58900562), em vigor a partir de 2014-11-01, produz efeitos a partir de 2014-11-01
 
 ###### Artigo 1.º — Distribuição da comparticipação da taxa de segurança pelas forças e serviços de segurança - Rede ANA
 

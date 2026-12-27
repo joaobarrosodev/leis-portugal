@@ -72,18 +72,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/151/2015/p/cons/20180212/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-67647933
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-67647933
-  retrieved_at: '2026-10-22T12:00:32Z'
+  retrieved_at: '2026-12-27T11:17:15Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 4cc3c47ab7de9cb3e27436813c67a2cf0dc30a8577b75e49b714bde9d4860050
+  source_sha256: d9be09681979c778b2d570ac5a862cefac7cc005bdce3e7c81cbdf6470b4f753
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:32Z'
+  generated_at: '2026-12-27T11:17:15Z'
   notes: 2 versão(ões); histórico completo em portaria-151-2015.versoes.json.
 reuse:
   status: permitted
@@ -147,16 +147,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:32Z'
+  checked_at: '2026-12-27T11:17:15Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 151/2015
-
-Portaria n.º 151/2015
-
-de 26 de maio
 
 A Portaria n.º 56/2015, de 27 de fevereiro, estabelece o regime de aplicação da ação n.º 7.3, «Pagamentos Rede Natura» da medida n.º 7 «Agricultura e recursos naturais», do Programa de Desenvolvimento Rural do Continente, abreviadamente designado por PDR 2020.
 

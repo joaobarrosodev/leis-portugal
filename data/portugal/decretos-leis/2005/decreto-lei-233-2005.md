@@ -186,18 +186,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/233/2005/p/cons/20170210/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-66348268
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2005-66348268
-  retrieved_at: '2026-10-22T11:57:48Z'
+  retrieved_at: '2026-12-27T11:12:17Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 78d8b78081dbb0b19b711f084c3366a2aca1fd91387967863af026c37c05660b
+  source_sha256: 2f3a60ab4291d047ad268dc939e8403870c7a81887cc575a0c47651519381070
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:48Z'
+  generated_at: '2026-12-27T11:12:17Z'
   notes: 11 versão(ões); histórico completo em decreto-lei-233-2005.versoes.json.
 reuse:
   status: permitted
@@ -326,16 +326,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:48Z'
+  checked_at: '2026-12-27T11:12:17Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 233/2005
-
-Decreto-Lei n.º 233/2005
-
-de 29 de Dezembro
 
 De acordo com o Programa do XVII Governo Constitucional, o Decreto-Lei n.º 93/2005, de 7 de Junho, determinou a transformação em entidades públicas empresariais de 31 unidades de saúde às quais havia sido atribuído o estatuto de sociedade anónima de capitais exclusivamente públicos.
 

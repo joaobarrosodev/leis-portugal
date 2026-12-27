@@ -1,0 +1,49 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:2580964:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/aviso/2012-1206992175",
+ "dre_path": "/dr/detalhe/aviso/13309-2012-2580964",
+ "source_lastmod": "2026-12-22",
+ "versions": [
+  {
+   "date": "2012-10-08",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1206994075"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1206994075",
+    "1206992575"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1206994075": {
+   "fragment_id": "1206992275",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 1402/2012 - Diário da República n.º 212/2012, Série II de 2012-11-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1402-2012-2594547), com efeitos a partir de 2012-10-08."
+   ],
+   "markdown": "Por despacho de 21 de agosto de 2012 do subdiretor-geral, João R. E. Durão (substituto legal do diretor-geral) da Autoridade Tributária e Aduaneira,» e onde se lê «nos termos do disposto do n.º 2 do artigo 60.º» deve ler-se «nos termos do disposto no artigo 58.º, e após anuência do Centro Hospitalar de Lisboa, Central, E. P. E., foi autorizada a mobilidade por cedência de interesse público, na categoria de assistente técnico, de [nome], no mapa de pessoal da Autoridade Tributária e Aduaneira, nos termos do disposto do n.º 2 do artigo 60.º da Lei n.º 12-A/2008 de 27 de fevereiro, com efeitos a 1 de outubro de 2012.\n\n> Retificado pelo/a [Declaração de Retificação n.º 1402/2012 - Diário da República n.º 212/2012, Série II de 2012-11-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1402-2012-2594547), com efeitos a partir de 2012-10-08."
+  },
+  "1206992575": {
+   "fragment_id": "1206992475",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "28 de setembro de 2012. - O Chefe de Divisão, em regime de substituição, Manuel Pinheiro.\n\n206423092"
+  }
+ }
+}

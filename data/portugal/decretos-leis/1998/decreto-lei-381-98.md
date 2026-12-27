@@ -97,18 +97,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/381/1998/p/cons/20091008/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-56359900
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-56359900
-  retrieved_at: '2026-10-22T11:54:57Z'
+  retrieved_at: '2026-12-27T11:07:59Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 381db6e37be10450b61787487a15cf39c3762d21f82dfb2c8e14f850ed2ed00e
+  source_sha256: ec6a0a1b1a67713dc4eceb0821eddfc96c4d3593346a411dc3d85767a1ce24fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:54:57Z'
+  generated_at: '2026-12-27T11:07:59Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-381-98.versoes.json.
 reuse:
   status: permitted
@@ -166,16 +166,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:54:57Z'
+  checked_at: '2026-12-27T11:07:59Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 381/98
-
-Decreto-Lei n.º 381/98
-
-de 27 de Novembro
 
 O presente diploma regulamenta e desenvolve o regime jurídico da identificação criminal e de contumazes, aprovado pela Lei n.º 57/98, de 18 de Agosto, que estabelece uma profunda renovação deste instituto, no sentido da sua modernização e de uma maior adequação às necessidades dos utilizadores e aos imperativos constitucionais a que se subordina.
 

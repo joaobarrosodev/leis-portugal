@@ -79,7 +79,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/564/1999/p/cons/20170831/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34569575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-34569575
-  retrieved_at: '2026-10-22T11:53:20Z'
+  retrieved_at: '2026-12-27T11:06:09Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -90,7 +90,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:53:20Z'
+  generated_at: '2026-12-27T11:06:09Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-564-99.versoes.json.
 reuse:
   status: permitted
@@ -173,7 +173,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:53:20Z'
+  checked_at: '2026-12-27T11:06:09Z'
   warnings: []
   errors: []
 ---
@@ -202,7 +202,11 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º e do n.º 5 do artigo 112.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
 
-> Nota: [Artigo 22.º, Decreto-Lei n.º 111/2017 - Diário da República n.º 168/2017, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190) Revoga o presente diploma, nos termos do n.º 2 do artigo 22.º
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 229/2005 - Diário da República n.º 249/2005, Série I-A de 2005-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2005-469069), em vigor a partir de 2006-01-01
+
+> Alterado pelo/a [Acórdão n.º 405/2003 - Diário da República n.º 239/2003, Série I-A de 2003-10-15](https://diariodarepublica.pt/dr/detalhe/acordao/405-2003-477302), em vigor a partir de 2003-10-15
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 154/2000 - Diário da República n.º 167/2000, Série I-A de 2000-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2000-320972), em vigor a partir de 1999-12-22
 
 ### Capítulo I — Objecto, âmbito, natureza e estrutura da carreira
 

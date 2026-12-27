@@ -76,7 +76,7 @@ source:
   metadata_url: https://data.dre.pt/eli/port/319/2012/p/cons/20260526/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-67626870
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-67626870
-  retrieved_at: '2026-10-22T12:00:27Z'
+  retrieved_at: '2026-12-27T11:17:09Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -87,7 +87,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:27Z'
+  generated_at: '2026-12-27T11:17:09Z'
   notes: 3 versão(ões); histórico completo em portaria-319-2012.versoes.json.
 reuse:
   status: permitted
@@ -137,7 +137,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:27Z'
+  checked_at: '2026-12-27T11:17:09Z'
   warnings: []
   errors: []
 ---
@@ -153,6 +153,8 @@ O Decreto-Lei n.º 143/2012, de 11 de julho, definiu a missão e as atribuiçõe
 Assim:
 
 Ao abrigo do artigo 12.º da Lei n.º 3/2004, de 15 de janeiro, manda o Governo, pelos Ministros de Estado e das Finanças e da Economia e do Emprego, o seguinte:
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 230/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), em vigor a partir de 2026-05-27.
 
 ###### Artigo 1.º — Objeto
 

@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/333/2012/p/cons/20141128/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-60553376
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-60553376
-  retrieved_at: '2026-10-22T11:56:42Z'
+  retrieved_at: '2026-12-27T11:10:12Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 49c5aff0b40a622cc611fb71bf6880ac9ff5022c9fbd33126e47a0d5460e9e32
+  source_sha256: f09e5686e11af3774c86aae2c746f381c19566f2b391d3a6fb0164b37875371a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:42Z'
+  generated_at: '2026-12-27T11:10:12Z'
   notes: 2 versão(ões); histórico completo em portaria-333-2012.versoes.json.
 reuse:
   status: permitted
@@ -111,14 +111,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:42Z'
+  checked_at: '2026-12-27T11:10:12Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 333/2012
-
-Portaria n.º 333/2012
 
 de 22 de outubro
 
@@ -143,6 +141,8 @@ Importa, assim, estabelecer as condições gerais e os critérios para a atribui
 Assim:
 
 Ao abrigo do disposto na alínea d) do artigo 199.º da Constituição, manda o Governo, pelos Ministros da Educação e Ciência e da Solidariedade e da Segurança Social, o seguinte:
+
+> Alterado pelo/a Artigo 1.º do/a [Despacho n.º 11129/2013 - Diário da República n.º 165/2013, Série II de 2013-08-28](https://diariodarepublica.pt/dr/detalhe/despacho/11129-2013-2797429), produz efeitos a partir de 2013-08-09
 
 ###### Artigo 1.º — Programa Escola Voluntária
 

@@ -42,11 +42,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2025-10-02'
+  consolidation_date: '2026-12-24'
 version_history:
   file: decreto-regulamentar-regional-5-2025-m.versoes.json
-  count: 2
-  source_lastmod: '2025-10-01'
+  count: 3
+  source_lastmod: '2026-12-23'
   versions:
   - date: '2025-05-05'
     amending: null
@@ -60,6 +60,13 @@ version_history:
     - Altera Artigo 3.º
     - Altera Artigo 4.º
     - Altera Artigo 12.º
+  - date: '2026-12-24'
+    amending: pt:dre:1207368195:por
+    amending_title: Decreto Regulamentar Regional n.º 20/2026/M
+    changes:
+    - Altera Artigo 5.º
+    - Altera Artigo 7.º
+    - Altera Artigo 9.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/decregulreg/5/2025/m/cons/20251001/pt/html
@@ -74,19 +81,19 @@ source:
   metadata_url: https://data.dre.pt/eli/decregulreg/5/2025/m/cons/20251001/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2025-916753152
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2025-916753152
-  retrieved_at: '2026-10-22T13:34:29Z'
+  retrieved_at: '2026-12-27T10:54:34Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2025-10-01T00:00:00Z'
+  source_modified_at: '2026-12-23T00:00:00Z'
 integrity:
-  source_sha256: 52b5953b4d9f9b11697e9a8a62c66c71d2e8b4814e6023f6df0651a678197188
+  source_sha256: 68763ed3942de90f3283ad4092c63bc68f451fffbb87de7ab167cc69bb31d6b9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:34:29Z'
-  notes: 2 versão(ões); histórico completo em decreto-regulamentar-regional-5-2025-m.versoes.json.
+  generated_at: '2026-12-27T10:54:34Z'
+  notes: 3 versão(ões); histórico completo em decreto-regulamentar-regional-5-2025-m.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -113,6 +120,11 @@ relationships:
   label: Altera Artigo 1.º; Altera Artigo 3.º; Altera Artigo 4.º; Altera Artigo 12.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/15-2025-937443531
   date: '2025-10-01'
+- type: amended_by
+  target: pt:dre:1207368195:por
+  label: Altera Artigo 5.º; Altera Artigo 7.º; Altera Artigo 9.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195
+  date: '2026-12-23'
 - type: cites
   target: pt:dre:105657288:por
   label: null
@@ -158,14 +170,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:34:29Z'
+  checked_at: '2026-12-27T10:54:34Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Regulamentar Regional n.º 5/2025/M
-
-Decreto Regulamentar Regional n.º 5/2025/M
 
 Aprova a organização e funcionamento do XVI Governo Regional da Madeira
 
@@ -313,7 +323,9 @@ g) Qualidade e metrologia;
 
 h) Transportes marítimos e acessibilidades marítimas;
 
-i) Mobilidade marítima.
+i) Mobilidade marítima;
+
+j) Subsídio social de mobilidade do transporte marítimo e aéreo do Porto Santo.
 
 2 - No âmbito das atribuições referidas no número anterior, funciona sob a tutela e superintendência da Secretaria Regional de Economia o Instituto de Desenvolvimento Empresarial, IP-RAM, serviço da administração indireta da Região Autónoma da Madeira.
 
@@ -323,9 +335,11 @@ a) APRAM - Administração dos Portos da Região Autónoma da Madeira, S. A.;
 
 b) Madeira Parques Empresariais, Sociedade Gestora, S. A.;
 
-c) Startup Madeira - More Than Ideas, L.<sup>da</sup>
+c) Startup Madeira - More Than Ideas, L.da
 
 4 - A orientação da participação pública na Invest Madeira, Agência para a Internacionalização e Investimento, é da competência da Secretaria Regional de Economia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 20/2026/M - Diário da República n.º 247/2026, Série I de 2026-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195), em vigor a partir de 2026-12-24, com efeitos a partir de 2027-01-01.
 
 ###### Artigo 6.º — Secretaria Regional de Saúde e Proteção Civil
 
@@ -395,7 +409,7 @@ t) Planeamento regional e coordenação de políticas públicas;
 
 u) Coordenação geral dos fundos comunitários;
 
-v) Programa Estudante Insular e subsídio social de mobilidade do transporte marítimo e aéreo com o Porto Santo.
+v) [Revogado].
 
 2 - No âmbito das atribuições referidas no número anterior, funcionam sob a tutela e superintendência da Secretaria Regional das Finanças os seguintes serviços da administração indireta da Região Autónoma da Madeira:
 
@@ -417,13 +431,15 @@ c) Polo Científico e Tecnológico da Madeira, Madeira Tecnopolo, S. A.
 
 6 - No âmbito da sua missão de sustentabilidade das finanças públicas, compete à Secretaria Regional das Finanças a coordenação intersetorial no desenvolvimento das políticas públicas, nomeadamente nas áreas com maior impacto orçamental.
 
-7 - Podem ainda ser cometidas à Secretaria Regional das Finanças atribuições de coordenação e supervisão de atividades comuns ou de funcionamento em rede, intra ou interdepartamental, nos termos e para os efeitos do disposto nos artigos 8.º e 9.º do Decreto Legislativo Regional n.º 17/2007/M, de 12 de novembro, alterado pelos Decretos Legislativos Regionais n.<sup>os</sup> 24/2012/M, de 30 de agosto, 2/2013/M, de 2 de janeiro, 42-A/2016/M, de 30 de dezembro, e 6/2024/M, de 29 de julho.
+7 - Podem ainda ser cometidas à Secretaria Regional das Finanças atribuições de coordenação e supervisão de atividades comuns ou de funcionamento em rede, intra ou interdepartamental, nos termos e para os efeitos do disposto nos artigos 8.º e 9.º do Decreto Legislativo Regional n.º 17/2007/M, de 12 de novembro, alterado pelos Decretos Legislativos Regionais n.os 24/2012/M, de 30 de agosto, 2/2013/M, de 2 de janeiro, 42-A/2016/M, de 30 de dezembro, e 6/2024/M, de 29 de julho.
 
 8 - Na dependência da Secretaria Regional das Finanças funcionam ainda as seguintes estruturas de missão:
 
 a) Unidade de Reforma das Finanças Públicas e de Acompanhamento do Planeamento e Políticas Públicas;
 
 b) Gabinete de Representação em Bruxelas da Região Autónoma da Madeira (GRB-RAM).
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto Regulamentar Regional n.º 20/2026/M - Diário da República n.º 247/2026, Série I de 2026-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195), em vigor a partir de 2026-12-24, com efeitos a partir de 2027-01-01.
 
 ###### Artigo 8.º — Secretaria Regional de Agricultura e Pescas
 
@@ -491,7 +507,9 @@ k) Voluntariado;
 
 l) Juventude;
 
-m) Mecanismos de apoio e de resolução de conflitos de consumo.
+m) Mecanismos de apoio e de resolução de conflitos de consumo;
+
+n) Programa Estudante Insular.
 
 2 - No âmbito das atribuições referidas no número anterior, funcionam sob a tutela e superintendência da Secretaria Regional de Inclusão, Trabalho e Juventude os seguintes serviços da administração indireta da Região Autónoma da Madeira:
 
@@ -502,6 +520,8 @@ b) Instituto de Segurança Social da Madeira, IP-RAM.
 3 - A manutenção, gestão dos recursos humanos e encargos respeitantes ao funcionamento do Parque Desportivo dos Trabalhadores Dr. Sidónio Fernandes compete à Secretaria Regional de Inclusão, Trabalho e Juventude.
 
 4 - A Secretaria Regional de Inclusão, Trabalho e Juventude assegura ainda os meios indispensáveis ao funcionamento do Centro de Arbitragem de Conflitos de Consumo da Região Autónoma da Madeira.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 20/2026/M - Diário da República n.º 247/2026, Série I de 2026-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195), em vigor a partir de 2026-12-24, com efeitos a partir de 2027-01-01.
 
 ###### Artigo 10.º — Secretaria Regional de Equipamentos e Infraestruturas
 

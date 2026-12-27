@@ -72,18 +72,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/11/2009/p/cons/20130405/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-67051354
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-67051354
-  retrieved_at: '2026-10-22T11:58:48Z'
+  retrieved_at: '2026-12-27T11:13:43Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 31ce3508878738d7e24fd59ea653436fae9adf6c9ff3c99138f2adf4e8552341
+  source_sha256: 0024a4a0fb70007a50baa8c1364ea8507076a4f4c92d528b63457173431e1ce4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:58:48Z'
+  generated_at: '2026-12-27T11:13:43Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-11-2009.versoes.json.
 reuse:
   status: permitted
@@ -135,14 +135,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:58:48Z'
+  checked_at: '2026-12-27T11:13:43Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 11/2009
-
-Decreto-Lei n.º 11/2009
 
 de 12 de Janeiro
 

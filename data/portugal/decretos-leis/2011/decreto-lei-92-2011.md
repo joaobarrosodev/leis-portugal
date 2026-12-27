@@ -75,18 +75,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/92/2011/p/cons/20150310/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-66480865
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-66480865
-  retrieved_at: '2026-10-22T11:58:03Z'
+  retrieved_at: '2026-12-27T11:12:35Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: a2ea8e27b3c13981fbf93a7de4e2684531c3055ccf8f50754f0326fc2e674411
+  source_sha256: 7e8844a75b706ec94c9177c6760ee18ffc09600ff280275a618b75a2da8227a8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:58:03Z'
+  generated_at: '2026-12-27T11:12:35Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-92-2011.versoes.json.
 reuse:
   status: permitted
@@ -161,14 +161,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:58:03Z'
+  checked_at: '2026-12-27T11:12:35Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 92/2011
-
-Decreto-Lei n.º 92/2011
 
 de 27 de Julho
 
@@ -191,6 +189,8 @@ Estabelece-se ainda o princípio geral de que as actividades profissionais assoc
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 37/2015 - Diário da República n.º 48/2015, Série I de 2015-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2015-66702119), em vigor a partir de 2015-04-01
 
 ### Capítulo I — Sistema de Regulação de Acesso a Profissões
 

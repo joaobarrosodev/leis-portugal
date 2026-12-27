@@ -80,18 +80,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/288/2013/p/cons/20190830/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-69911207
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-69911207
-  retrieved_at: '2026-10-22T12:01:02Z'
+  retrieved_at: '2026-12-27T11:18:27Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: dccb5df50f68757ea92cf6a7a29c025f14d02c1b2000051949ac527864b20623
+  source_sha256: fb957fdb17cc9dff483d1fa85fbf03b68e3c6a5f5496a582a28d3a40cc749c7d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:01:02Z'
+  generated_at: '2026-12-27T11:18:27Z'
   notes: 3 versão(ões); histórico completo em portaria-288-2013.versoes.json.
 reuse:
   status: permitted
@@ -140,14 +140,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:01:02Z'
+  checked_at: '2026-12-27T11:18:27Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 288/2013
-
-Portaria n.º 288/2013
 
 de 20 de setembro
 
@@ -164,6 +162,8 @@ Foi ouvida a Entidade Reguladora dos Serviços Energéticos.
 Assim:
 
 Ao abrigo do disposto no n.º 2 do artigo 3 e no n.º 2 do artigo 4.º do Decreto-Lei n.º 74/2013, de 4 de junho, manda o Governo, pelo Secretário de Estado da Energia, o seguinte:
+
+> Revogado pelo/a Artigo 7.º do/a [Portaria n.º 282/2019 - Diário da República n.º 166/2019, Série I de 2019-08-30](https://diariodarepublica.pt/dr/detalhe/portaria/282-2019-124324706), em vigor a partir de 2019-08-31
 
 ###### Artigo 1.º — Objeto
 

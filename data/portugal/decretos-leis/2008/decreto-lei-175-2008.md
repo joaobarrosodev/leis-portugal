@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/175/2008/p/cons/20150511/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-67179496
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-67179496
-  retrieved_at: '2026-10-22T11:59:14Z'
+  retrieved_at: '2026-12-27T11:14:40Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 2e5687da8914c06df8a96cdbec73f7cda8d81d226556b7308b3af33c7f9f94a0
+  source_sha256: e5d9fa118b9de8e744d608c6cf151cf8a56dad07355ce7ea3f4614ca05d129e0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:14Z'
+  generated_at: '2026-12-27T11:14:40Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-175-2008.versoes.json.
 reuse:
   status: permitted
@@ -144,14 +144,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:14Z'
+  checked_at: '2026-12-27T11:14:40Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 175/2008
-
-Decreto-Lei n.º 175/2008
 
 de 26 de Agosto
 

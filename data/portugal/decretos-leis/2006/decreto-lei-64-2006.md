@@ -78,18 +78,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/64/2006/p/cons/20160913/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-64297652
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-64297652
-  retrieved_at: '2026-10-22T11:57:13Z'
+  retrieved_at: '2026-12-27T11:11:19Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 4506c54986d4b7ba41bf25a367786b886cb49ca6ff214149bf010fa45e4a7b21
+  source_sha256: e6c6829a700093e3c510ef43913c4c381a0840a498e86b2e7e393a4ebd1df392
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:13Z'
+  generated_at: '2026-12-27T11:11:19Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-64-2006.versoes.json.
 reuse:
   status: permitted
@@ -162,16 +162,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:13Z'
+  checked_at: '2026-12-27T11:11:19Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 64/2006
-
-Decreto-Lei n.º 64/2006
-
-de 21 de Março
 
 O Programa do XVII Governo Constitucional consagra como um dos objectivos a prosseguir para a política do ensino superior a promoção de igualdade de oportunidades no acesso a este grau de ensino, atraindo novos públicos, numa lógica de aprendizagem ao longo de toda a vida.
 

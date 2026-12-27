@@ -46,8 +46,8 @@ version:
   consolidation_date: '2023-10-29'
 version_history:
   file: decreto-lei-237-a-2006.versoes.json
-  count: 6
-  source_lastmod: '2024-06-25'
+  count: 7
+  source_lastmod: '2026-12-23'
   versions:
   - date: '2006-12-14'
     amending: null
@@ -143,6 +143,50 @@ version_history:
     - Altera Artigo 27.º
     - Altera Artigo 37.º
     - Altera Artigo 43.º
+  - date: '2027-01-01'
+    amending: pt:dre:1206154012:por
+    amending_title: Decreto-Lei n.º 234/2026
+    changes:
+    - Adita Artigo 20.º-B
+    - Adita Artigo 22.º-A
+    - Adita Artigo 25.º-A
+    - Adita Artigo 25.º-B
+    - Adita Artigo 25.º-C
+    - Adita Artigo 27.º-A
+    - Adita Artigo 27.º-B
+    - Adita Artigo 40.º-B
+    - Adita Artigo 41.º-A
+    - Adita Artigo 41.º-B
+    - Adita Artigo 42.º-A
+    - Adita Artigo 42.º-B
+    - Adita Artigo 42.º-C
+    - Adita Artigo 50.º-A
+    - Altera Artigo 1.º
+    - Altera Artigo 6.º
+    - Altera Artigo 9.º
+    - Altera Artigo 10.º
+    - Altera Artigo 10-A.º
+    - Altera Artigo 12.º
+    - Altera Artigo 13.º
+    - Altera Artigo 14.º
+    - Altera Artigo 16.º
+    - Altera Artigo 17.º
+    - Altera Subsecção III
+    - Altera Artigo 18.º
+    - Altera Artigo 19.º
+    - Altera Artigo 20.º
+    - Altera Artigo 20.º-A
+    - Altera Artigo 21.º
+    - Altera Artigo 24.º
+    - Altera Artigo 25.º
+    - Altera Artigo 26.º
+    - Altera Artigo 27.º
+    - Altera Artigo 28.º
+    - Altera Artigo 29.º
+    - Altera Artigo 30.º-A
+    - Altera Artigo 30.º-B
+    - Altera Artigo 31.º
+    - Altera Artigo 32.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/237-a/2006/p/cons/20250723/pt/html
@@ -157,10 +201,10 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/237-a/2006/p/cons/20250723/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34442175
-  retrieved_at: '2026-12-20T10:22:10Z'
+  retrieved_at: '2026-12-27T10:54:31Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-12-23T00:00:00Z'
 integrity:
   source_sha256: cd16d19cbbc68158ef75bea6262ba03798f3faf3f3adb7118a54aa25d7e43fda
   source_sha256_scope: official_source_content_bytes
@@ -168,8 +212,8 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-20T10:22:10Z'
-  notes: 6 versão(ões); histórico completo em decreto-lei-237-a-2006.versoes.json.
+  generated_at: '2026-12-27T10:54:31Z'
+  notes: 7 versão(ões); histórico completo em decreto-lei-237-a-2006.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -220,6 +264,14 @@ relationships:
     37.º; Altera Artigo 43.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448
   date: '2023-06-02'
+- type: amended_by
+  target: pt:dre:1206154012:por
+  label: Adita Artigo 20.º-B; Adita Artigo 22.º-A; Adita Artigo 25.º-A; Adita Artigo 25.º-B; Adita Artigo 25.º-C; Adita Artigo
+    27.º-A; Adita Artigo 27.º-B; Adita Artigo 40.º-B; Adita Artigo 41.º-A; Adita Artigo 41.º-B; Adita Artigo 42.º-A; Adita
+    Artigo 42.º-B; Adita Artigo 42.º-C; Adita Artigo 50.º-A; Altera Artigo 1.º; Altera Artigo 6.º; Altera Artigo 9.º; Altera
+    Artigo 10.º; Altera Artigo 10-A.º; Altera Artigo 12.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2026-1206154012
+  date: '2026-12-18'
 - type: cites
   target: celex:32016R0679
   label: null
@@ -269,7 +321,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-20T10:22:10Z'
+  checked_at: '2026-12-27T10:54:31Z'
   warnings: []
   errors: []
 ---
@@ -1705,8 +1757,6 @@ c) Resida legalmente em território português nos três anos imediatamente ante
 d) Resida legalmente em território português nos cinco anos imediatamente anteriores ao pedido.
 
 6 - A residência legal no território português e o conhecimento da língua portuguesa são comprovados nos termos do artigo 25.º
-
-> Nota: [Acórdão do Tribunal Constitucional n.º 522/2025 - Diário da República n.º 140/2025, Série I de 2025-07-23](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/522-2025-925934039) Declara a ilegalidade, com força obrigatória geral, da norma constante do n.º 1, do presente artigo, na parte em que dispõe sobre o momento inicial da contagem do prazo da propositura da ação judicial para efeito de oposição à aquisição da nacionalidade por efeito da vontade, por violação do disposto no artigo 10.º da Lei n.º 37/81, de 3 de outubro (Lei da Nacionalidade), na redação dada pela Lei Orgânica n.º 2/2006, de 17 abril, com efeitos a partir de 15 de dezembro de 2006.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2022 - Diário da República n.º 55/2022, Série I de 2022-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2022-180657814), em vigor a partir de 2022-04-15
 

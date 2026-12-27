@@ -41,23 +41,18 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2009-10-15'
+  consolidation_date: '2009-09-25'
 version_history:
   file: decreto-lei-259-2009.versoes.json
-  count: 2
+  count: 1
   source_lastmod: '2024-06-25'
   versions:
   - date: '2009-09-25'
     amending: null
     amending_title: null
     changes: []
-  - date: '2009-10-15'
-    amending: pt:dre:483075:por
-    amending_title: Declaração de Rectificação n.º 76/2009
-    changes:
-    - Altera Artigo 28.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/259/2009/p/cons/20091015/pt/html
@@ -72,7 +67,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/259/2009/p/cons/20091015/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-56720782
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-56720782
-  retrieved_at: '2026-10-22T11:55:01Z'
+  retrieved_at: '2026-12-27T11:08:08Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -83,9 +78,8 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:55:01Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal sobre a versão consolidada pelo DRE de 2009-09-25 com as alterações
-    publicadas em: Declaração de Rectificação n.º 76/2009. Método e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/2009/decreto-lei-259-2009.alteracoes.json'
+  generated_at: '2026-12-27T11:08:08Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-259-2009.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -118,7 +112,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:55:01Z'
+  checked_at: '2026-12-27T11:08:08Z'
   warnings: []
   errors: []
 ---
@@ -465,9 +459,7 @@ b) Custos suplementares com pessoal administrativo, devidamente comprovados.
 
 ###### Artigo 28.º — Encargos do processo de arbitragem de serviços mínimos
 
-Aos encargos do processo de arbitragem de serviços mínimos é aplicável o disposto no artigo 23.º
-
-> Alterado pelo/a [Declaração de Rectificação n.º 76/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/76-2009-483075), publicado em 2009-10-15.
+Aos encargos do processo de arbitragem de serviços mínimos é aplicável o disposto nos n.os 1 e 4 do artigo 23.º
 
 ### Capítulo V — Disposições finais e transitórias
 

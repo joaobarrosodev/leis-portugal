@@ -186,7 +186,8 @@
     "184547583",
     "184547584",
     "184547585"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -195,8 +196,10 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2022-04-02",
-   "changed_by": [],
-   "markdown": "Portaria n.º 11/2013\n\nde 11 de janeiro\n\nA Lei n.º 38/2012, de 28 de agosto, que aprovou a lei antidopagem no desporto, adotando na ordem jurídica interna as regras estabelecidas no Código Mundial Antidopagem, remeteu as normas de execução regulamentar para portaria do membro do Governo responsável pela área do desporto.\n\nAssim:\n\nManda o Governo, pelo Ministro Adjunto e dos Assuntos Parlamentares, ao abrigo do disposto no artigo 81.º da Lei n.º 38/2012, de 28 de agosto, o seguinte:\n\n> Nota: [Artigo 3.º, Portaria n.º 232/2014 - Diário da República n.º 220/2014, Série I de 2014-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/232-2014-58851817) Todas as referências feitas no presente, incluindo no respetivo Anexo I, a médico responsável pelo controlo de dopagem (MRCD) consideram-se feitas a responsável pelo controlo de dopagem (RCD)."
+   "changed_by": [
+    "Revogado pelo/a Artigo 36.º do/a [Portaria n.º 436/2022 - Diário da República n.º 65/2022, Série II de 2022-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/436-2022-181527360), em vigor a partir de 2022-04-02"
+   ],
+   "markdown": "de 11 de janeiro\n\nA Lei n.º 38/2012, de 28 de agosto, que aprovou a lei antidopagem no desporto, adotando na ordem jurídica interna as regras estabelecidas no Código Mundial Antidopagem, remeteu as normas de execução regulamentar para portaria do membro do Governo responsável pela área do desporto.\n\nAssim:\n\nManda o Governo, pelo Ministro Adjunto e dos Assuntos Parlamentares, ao abrigo do disposto no artigo 81.º da Lei n.º 38/2012, de 28 de agosto, o seguinte:\n\n> Nota: [Artigo 3.º, Portaria n.º 232/2014 - Diário da República n.º 220/2014, Série I de 2014-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/232-2014-58851817) Todas as referências feitas no presente, incluindo no respetivo Anexo I, a médico responsável pelo controlo de dopagem (MRCD) consideram-se feitas a responsável pelo controlo de dopagem (RCD).\n\n> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 436/2022 - Diário da República n.º 65/2022, Série II de 2022-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/436-2022-181527360), em vigor a partir de 2022-04-02"
   },
   "58873059": {
    "fragment_id": "58872959",
@@ -564,7 +567,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Portaria n.º 11/2013\n\nde 11 de janeiro\n\nA Lei n.º 38/2012, de 28 de agosto, que aprovou a lei antidopagem no desporto, adotando na ordem jurídica interna as regras estabelecidas no Código Mundial Antidopagem, remeteu as normas de execução regulamentar para portaria do membro do Governo responsável pela área do desporto.\n\nAssim:\n\nManda o Governo, pelo Ministro Adjunto e dos Assuntos Parlamentares, ao abrigo do disposto no artigo 81.º da Lei n.º 38/2012, de 28 de agosto, o seguinte:\n\n> Nota: [Artigo 3.º, Portaria n.º 232/2014 - Diário da República n.º 220/2014, Série I de 2014-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/232-2014-58851817) Todas as referências feitas no presente, incluindo no respetivo Anexo I, a médico responsável pelo controlo de dopagem (MRCD) consideram-se feitas a responsável pelo controlo de dopagem (RCD)."
+   "markdown": "de 11 de janeiro\n\nA Lei n.º 38/2012, de 28 de agosto, que aprovou a lei antidopagem no desporto, adotando na ordem jurídica interna as regras estabelecidas no Código Mundial Antidopagem, remeteu as normas de execução regulamentar para portaria do membro do Governo responsável pela área do desporto.\n\nAssim:\n\nManda o Governo, pelo Ministro Adjunto e dos Assuntos Parlamentares, ao abrigo do disposto no artigo 81.º da Lei n.º 38/2012, de 28 de agosto, o seguinte:\n\n> Nota: [Artigo 3.º, Portaria n.º 232/2014 - Diário da República n.º 220/2014, Série I de 2014-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/232-2014-58851817) Todas as referências feitas no presente, incluindo no respetivo Anexo I, a médico responsável pelo controlo de dopagem (MRCD) consideram-se feitas a responsável pelo controlo de dopagem (RCD)."
   },
   "58888717": {
    "fragment_id": "58872972",

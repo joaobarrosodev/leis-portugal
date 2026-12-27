@@ -81,18 +81,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/976/2009/p/cons/20190131/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-67356993
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-67356993
-  retrieved_at: '2026-10-22T11:59:56Z'
+  retrieved_at: '2026-12-27T11:16:07Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: c1f44a0740c25e568282b0b14676daed3a432d98f25590cf1908188a612678c1
+  source_sha256: 39a97285856a629a6039b4d3543ac72afd53e6d54418f4a466381738af5574e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:56Z'
+  generated_at: '2026-12-27T11:16:07Z'
   notes: 4 versão(ões); histórico completo em portaria-976-2009.versoes.json.
 reuse:
   status: permitted
@@ -164,14 +164,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:56Z'
+  checked_at: '2026-12-27T11:16:07Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 976/2009
-
-Portaria n.º 976/2009
 
 de 1 de Setembro
 

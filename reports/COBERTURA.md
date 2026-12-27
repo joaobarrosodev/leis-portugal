@@ -7,8 +7,8 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 
 ## Totais verificados
 
-- Documentos recolhidos: 538232
-- Documentos validados: 538232
+- Documentos recolhidos: 538242
+- Documentos validados: 538242
 - Fontes registadas: 8
 - Fontes operacionais: 7
 
@@ -17,7 +17,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | Fonte | Estado operacional | Reutilização | Documentos no repositório | Âmbito verificado |
 |---|---|---|---|---|
 | eurlex-cellar | operational | permitted_with_conditions | 127402 | Descoberta por data de publicação no JO (incluindo a publicação ato a ato desde 2023), recolha por CELEX e dos regulamentos, diretivas e decisões referidos por documentos do acervo; texto do JO ou consolidado, histórico de versões consolidadas, EuroVoc, autores e relações nos dois sentidos. Acórdãos, despachos e conclusões dos tribunais da UE (`collect tjue`), só em local, fora do data/. |
-| dre | operational | permitted | 410830 | 1.ª Série por data de publicação (lista do dia, detalhe, texto formatado, alterações/retificações da análise jurídica e descritores); documentos em falta e documentos referidos encontrados pelos sitemaps públicos (todas as séries); catálogo do Jornal Oficial dos Açores; legislação consolidada com histórico de versões (sitemap, cronologia e texto em cada data). |
+| dre | operational | permitted | 410840 | 1.ª Série por data de publicação (lista do dia, detalhe, texto formatado, alterações/retificações da análise jurídica e descritores); documentos em falta e documentos referidos encontrados pelos sitemaps públicos (todas as séries); catálogo do Jornal Oficial dos Açores; legislação consolidada com histórico de versões (sitemap, cronologia e texto em cada data). |
 | parlamento | operational | permitted_with_conditions | 0 | Piloto de 1/12/2026: iniciativas legislativas (propostas e projetos de lei) de uma legislatura, a partir dos ficheiros JSON de Iniciativas e de Diplomas Aprovados, com a tramitação, as votações, as publicações no DAR, o texto de cada iniciativa (.docx, .doc ou .pdf) e a ligação à lei publicada no DR. O Diário da Assembleia da República (debates) não é recolhido. Ver reports/parlamento-e-anacom.md. |
 | anacom | investigated_not_operational | restricted | 0 | Estudo de 1/12/2026 sem recolha: o robots.txt do www.anacom.pt fecha o site a todos os agentes que não sejam seis motores de busca, e os avisos legais exigem notificação à ANACOM e excluem utilizações derivadas. Ver reports/parlamento-e-anacom.md. |
 | cnpd | operational | permitted_with_conditions | 0 | Histórico de decisões de 1994 a 2026 por ano e tipo (pareceres, deliberações, diretrizes, regulamentos, registos e autorizações; 122.223 anunciados a 12/11/2026, dos quais 114.331 autorizações), com o PDF de cada decisão e o texto extraído quando o PDF tem camada de texto. |
@@ -30,7 +30,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | Jurisdição | Documentos |
 |---|---:|
 | european_union | 127402 |
-| portugal | 378848 |
+| portugal | 378858 |
 | regional | 31982 |
 
 ## Por região
@@ -39,7 +39,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 |---|---:|
 | acores | 28405 |
 | madeira | 3577 |
-| nacional | 506250 |
+| nacional | 506260 |
 
 ## Por tipo de diploma
 
@@ -57,13 +57,13 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | declaracao-retificacao | 17563 |
 | resolucao | 15278 |
 | despacho-normativo | 13632 |
-| aviso | 13444 |
+| aviso | 13449 |
 | resolucao-conselho-ministros | 6957 |
 | lei | 6724 |
 | decreto-presidente-republica | 6086 |
 | resolucao-assembleia-republica | 4932 |
 | directive | 4242 |
-| despacho | 3485 |
+| despacho | 3489 |
 | decreto-regulamentar-regional | 2606 |
 | decreto-legislativo-regional | 2440 |
 | acordo-coletivo-trabalho | 2155 |
@@ -71,7 +71,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | resolucao-assembleia-legislativa-regional | 1876 |
 | aviso-extrato | 828 |
 | rectificacao | 636 |
-| despacho-extrato | 591 |
+| despacho-extrato | 592 |
 | acordao | 458 |
 | decreto-governo | 293 |
 | decreto-regional | 280 |
@@ -162,8 +162,8 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 
 | Versão | Documentos |
 |---|---:|
-| consolidated | 15868 |
-| original | 521120 |
+| consolidated | 15889 |
+| original | 521109 |
 | translation | 1244 |
 
 ## Origem do texto
@@ -171,7 +171,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | Origem | Documentos |
 |---|---:|
 | importacao_inicial | 1 |
-| recolha_direta | 538231 |
+| recolha_direta | 538241 |
 
 ## Qualidade do texto (texto pesquisável, só PDF oficial ou só metadados)
 
@@ -179,14 +179,14 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 |---|---:|
 | metadados | 14432 |
 | pdf | 7219 |
-| texto | 516581 |
+| texto | 516591 |
 
 ## Por estado de vigência
 
 | Estado | Documentos |
 |---|---:|
-| in_force | 203683 |
-| not_in_force | 101483 |
+| in_force | 203690 |
+| not_in_force | 101486 |
 | partially_in_force | 792 |
 | repealed | 19167 |
 | unknown | 213107 |
@@ -195,12 +195,12 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 
 | Relação | Relações |
 |---|---:|
-| amended_by | 177681 |
+| amended_by | 177703 |
 | amends | 45029 |
 | based_on | 148303 |
-| cited_by | 29350 |
-| cites | 1085454 |
-| corrected_by | 29896 |
+| cited_by | 29359 |
+| cites | 1085554 |
+| corrected_by | 29899 |
 | corrects | 832 |
 | implicitly_repeals | 8895 |
 | interpreted_by | 9805 |
@@ -208,8 +208,8 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | repeals | 12979 |
 | republished_by | 36 |
 | republishes | 13 |
-| transposed_by | 2971 |
-| transposes | 2979 |
+| transposed_by | 2973 |
+| transposes | 2981 |
 
 ## Por ano de publicação
 
@@ -358,7 +358,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | 2009 | 13248 |
 | 2010 | 11845 |
 | 2011 | 9663 |
-| 2012 | 7824 |
+| 2012 | 7830 |
 | 2013 | 7417 |
 | 2014 | 6577 |
 | 2015 | 7694 |
@@ -372,7 +372,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | 2023 | 11344 |
 | 2024 | 11486 |
 | 2025 | 11548 |
-| 2026 | 10315 |
+| 2026 | 10319 |
 
 ## Falhas de recolha registadas
 

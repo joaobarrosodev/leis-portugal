@@ -3,7 +3,7 @@
  "id": "pt:dre:480704:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2004-34510375",
  "dre_path": "/dr/detalhe/decreto-lei/202-2004-480704",
- "source_lastmod": "2024-06-25",
+ "source_lastmod": "2026-12-23",
  "versions": [
   {
    "date": "2004-08-18",
@@ -2187,6 +2187,266 @@
     "115083379",
     "44419375",
     "45196375",
+    "44406275"
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:1206654078:por",
+     "title": "Decreto-Lei n.º 235/2026",
+     "published": "2026-12-21",
+     "dre_path": "/dr/detalhe/decreto-lei/235-2026-1206654078"
+    }
+   ],
+   "changes": [
+    "Adita Artigo 60.º-A",
+    "Altera Artigo 2.º",
+    "Altera Artigo 9.º",
+    "Altera Artigo 19.º",
+    "Altera Artigo 27.º",
+    "Altera Artigo 34.º",
+    "Altera Artigo 35.º",
+    "Altera Artigo 42.º",
+    "Altera Artigo 45.º",
+    "Altera Artigo 52.º",
+    "Altera Artigo 53.º",
+    "Altera Artigo 55.º",
+    "Altera Artigo 57.º",
+    "Altera Artigo 67.º",
+    "Altera Artigo 69.º",
+    "Altera Artigo 71.º",
+    "Altera Artigo 75.º",
+    "Altera Artigo 79.º",
+    "Altera Artigo 89.º",
+    "Altera Artigo 90.º",
+    "Altera Artigo 97.º",
+    "Altera Artigo 98.º",
+    "Altera Artigo 99.º",
+    "Altera Artigo 100.º",
+    "Altera Artigo 103.º",
+    "Altera Artigo 120.º",
+    "Altera Artigo 137.º",
+    "Altera Anexo I",
+    "Revoga Artigo 31.º",
+    "Revoga Artigo 81.º"
+   ],
+   "fragments": [
+    "53270675",
+    "44385475",
+    "44385575",
+    "1207024875",
+    "44385775",
+    "44385875",
+    "44385975",
+    "44973175",
+    "44386175",
+    "44386275",
+    "44386375",
+    "44386475",
+    "44973375",
+    "1207025075",
+    "44386775",
+    "44386875",
+    "44386975",
+    "44387075",
+    "44387175",
+    "44387275",
+    "44387375",
+    "115083381",
+    "44387575",
+    "44387675",
+    "50889075",
+    "1207025275",
+    "44387975",
+    "44388075",
+    "50889375",
+    "44388275",
+    "115083383",
+    "50889875",
+    "44388575",
+    "44388675",
+    "50889975",
+    "1207025475",
+    "115083385",
+    "50890375",
+    "44389175",
+    "44389275",
+    "50890575",
+    "1207030775",
+    "45199675",
+    "44988475",
+    "1207025675",
+    "44389875",
+    "1207025875",
+    "44390075",
+    "44390175",
+    "44390275",
+    "44390375",
+    "50890775",
+    "50891375",
+    "1207026075",
+    "44390775",
+    "44390875",
+    "1207026275",
+    "50892375",
+    "44988875",
+    "44391275",
+    "115083387",
+    "44989175",
+    "50892775",
+    "44989275",
+    "44391775",
+    "1207026475",
+    "1207026675",
+    "50893475",
+    "1207026875",
+    "44392275",
+    "44392375",
+    "1207027075",
+    "44392575",
+    "44989675",
+    "115083389",
+    "1207030175",
+    "1207030375",
+    "1207030475",
+    "44393075",
+    "44393175",
+    "70078178",
+    "44393375",
+    "115083390",
+    "44393575",
+    "70078180",
+    "1207027275",
+    "44989875",
+    "1207027475",
+    "70078192",
+    "1207027675",
+    "70078195",
+    "44394375",
+    "44394475",
+    "45013075",
+    "1207027875",
+    "70078197",
+    "44394875",
+    "115083391",
+    "44395075",
+    "1207028075",
+    "44395275",
+    "1207030975",
+    "44395475",
+    "45024275",
+    "115083393",
+    "45024575",
+    "44395875",
+    "44395975",
+    "44396075",
+    "890685792",
+    "1207028275",
+    "1207028475",
+    "45024875",
+    "44396575",
+    "44396675",
+    "50893675",
+    "45055675",
+    "45055775",
+    "45055975",
+    "1207028675",
+    "1207028875",
+    "1207029075",
+    "1207029275",
+    "44397575",
+    "44397675",
+    "1207029475",
+    "44397875",
+    "45062975",
+    "44398075",
+    "44398175",
+    "115083395",
+    "44398375",
+    "115083396",
+    "44398575",
+    "45063175",
+    "44398775",
+    "44398875",
+    "44398975",
+    "44399075",
+    "44399175",
+    "44399275",
+    "44399375",
+    "45199775",
+    "45078175",
+    "50893875",
+    "45078275",
+    "1207029675",
+    "45078675",
+    "44400075",
+    "44400175",
+    "44400275",
+    "44400375",
+    "44400475",
+    "44400575",
+    "44400675",
+    "44400775",
+    "44400875",
+    "44400975",
+    "115083397",
+    "44401175",
+    "44401275",
+    "44401375",
+    "44401475",
+    "44401575",
+    "44401675",
+    "44401775",
+    "45078775",
+    "44401975",
+    "44402075",
+    "1207029875",
+    "44402275",
+    "44402375",
+    "44402475",
+    "44402575",
+    "44402675",
+    "44402775",
+    "44402875",
+    "50787975",
+    "50788175",
+    "50788275",
+    "44403275",
+    "115083399",
+    "44403475",
+    "44403575",
+    "44403675",
+    "45097375",
+    "44403875",
+    "44403975",
+    "50746775",
+    "50746875",
+    "50747075",
+    "44404375",
+    "50894275",
+    "44404575",
+    "44404675",
+    "115083400",
+    "44404875",
+    "44404975",
+    "70078252",
+    "50896275",
+    "44405275",
+    "45097575",
+    "44405475",
+    "115083401",
+    "50896375",
+    "115083402",
+    "115083375",
+    "115083376",
+    "115083377",
+    "115083378",
+    "115083379",
+    "44419375",
+    "1207030575",
     "44406275"
    ],
    "acts_without_text_change": []
@@ -5403,6 +5663,361 @@
     "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2024 - Diário da República n.º 198/2024, Série I de 2024-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2024-890674832), em vigor a partir de 2024-10-16"
    ],
    "markdown": "###### Artigo 88.º — Jornada de caça\n\n1 - O exercício da caça só é permitido no período que decorre entre o nascer e o pôr do Sol, excepto:\n\na) Na caça aos patos pelo processo de espera até 100 m dos planos de água, em que é permitido desde uma hora antes do nascer do Sol até uma hora depois do pôr do sol;\n\nb) Na caça a espécies de caça maior pelos processos de aproximação e, em período de lua cheia, de espera, sem prejuízo da alínea seguinte;\n\nc) Na caça ao javali pelos processos de aproximação e de espera.\n\n2 - A jornada de caça aos pombos, tordos e estorninho-malhado, bem como a detenção de exemplares destas espécies no exercício da caça, só é permitida entre o nascer do Sol e as 16 horas, exceptuando-se em locais de passagem:\n\na) Em terreno que não esteja sujeito a qualquer tipo de ordenamento cinegético, em locais devidamente identificados em edital da DGRF;\n\nb) Em zonas de caça identificadas em edital da DGRF, nos locais que tenham sido autorizados.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2024 - Diário da República n.º 198/2024, Série I de 2024-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2024-890674832), em vigor a partir de 2024-10-16"
+  },
+  "1207024875": {
+   "fragment_id": "36585875",
+   "type": 11,
+   "heading": "Artigo 2.º — Definições",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 2.º — Definições\n\nPara efeitos do presente diploma, considera-se:\n\na) 'Aglomerado populacional ou povoado' o conjunto de edifícios contíguos ou próximos, distanciados entre si no máximo 50 m e com 10 ou mais fogos, constituindo o seu perímetro a linha poligonal fechada que, englobando todos os edifícios, delimite a menor área possível;\n\nb) «Aparcamentos de gado», exploração pecuária que pratica processos de pastoreio ordenado em áreas compartimentadas;\n\nc) «Áreas classificadas», áreas que são consideradas de particular interesse para a conservação da Natureza, nomeadamente áreas protegidas, sítios da Lista Nacional de Sítios, sítios de interesse comunitário, zonas especiais de conservação e zonas de protecção especial criadas nos termos das normas jurídicas aplicáveis onde o exercício da caça pode ser sujeito a restrições ou condicionantes;\n\nd) «Áreas de protecção», áreas onde o exercício da caça pode causar perigo para a vida, saúde ou tranquilidade das pessoas ou constitui risco de danos para os bens;\n\ne) «Áreas de refúgio de caça», áreas destinadas a assegurar a conservação ou fomento de espécies cinegéticas, justificando-se a ausência total ou parcial do exercício da caça ou locais cujos interesses específicos da conservação da natureza justificam interditar a caça;\n\nf) «Armas de caça», armas de fogo, legalmente classificadas como de caça, o arco, a besta e a lança;\n\ng) «Aves aquáticas», o conjunto de espécies associadas a zonas húmidas, identificadas no anexo i do presente diploma, do qual faz parte integrante;\n\nh) «Batedor», auxiliar de caçador com a função de procurar, perseguir e levantar caça maior sem ajuda de cães ou caça menor com ou sem ajuda de cães;\n\ni) «Caça», a forma de exploração racional dos recursos cinegéticos;\n\nj) «Caçador», indivíduo que, com excepção dos auxiliares, pratica o acto venatório, sendo titular de carta de caçador ou dela está dispensado nos termos previstos na lei;\n\nl) 'Campos de treino de caça' as áreas destinadas à prática, durante todo o ano, de atividades de caráter venatório, nomeadamente o exercício de tiro, o treino de cães de caça, a realização de provas de cães de parar e de provas de Santo Huberto, sobre espécies cinegéticas produzidas em cativeiro;\n\nm) ‘Cercado de caça maior’, área integralmente murada ou vedada com rede de altura igual ou superior a um metro e cinquenta centímetros, que abrange a parte ou a totalidade de uma zona de caça, em que não sejam possíveis a saída e a entrada naturais de exemplares de espécies de caça maior, onde, de uma forma contínua ao longo de todo o ano, é fornecida alimentação artificial de forma a garantir a sobrevivência das populações de caça maior aí existentes para efeitos da respetiva caça;\n\nn) 'Direito à não caça' a faculdade de os proprietários ou usufrutuários e arrendatários, neste caso quando o contrato de arrendamento rural inclua a gestão cinegética, requererem, por períodos renováveis, a proibição da caça nos seus terrenos;\n\no) «Enclave», terrenos situados no interior de zona de caça não incluídos na mesma, ou que confinam com ela em, pelo menos, quatro sétimos do seu perímetro;\n\np) «Época venatória», período que decorre entre 1 de Junho de cada ano e 31 de Maio do ano seguinte;\n\nq) «Exercício da caça ou acto venatório», todos os actos que visam capturar, vivo ou morto, qualquer exemplar de espécies cinegéticas que se encontre em estado de liberdade natural, nomeadamente a procura, a espera e a perseguição;\n\nr) «Jornada de caça», exercício do acto venatório de um caçador por um dia de caça, considerado, em princípio, entre o nascer e o pôr do Sol;\n\ns) «Lança», arma de caça constituída por uma lâmina curta adaptada a uma haste suficientemente longa que possibilite ser empunhada com as mãos afastadas uma da outra ou o conjunto formado por punhal e haste amovível de adaptação, destinada a prolongar o seu punho para ser utilizado como lança;\n\nt) 'Largadas' a libertação, em campos de treino de caça, de espécies cinegéticas criadas em cativeiro e de variedades domésticas de Columba livia, para abate no próprio dia;\n\nu) 'Matilha de caça maior' o conjunto de cães utilizados em montarias, com o número mínimo de 20 animais e máximo de 25, conduzido por um matilheiro;\n\nv) 'Matilheiro' o auxiliar do caçador que tem a função de procurar, perseguir, levantar e rematar caça maior em montarias, conduzindo uma matilha de caça maior;\n\nx) «Negaceiro», auxiliar do caçador que tem a função de atrair espécies cinegéticas com a utilização de negaças;\n\nz) «Ordenamento cinegético», o conjunto de medidas e acções nos domínios da conservação, fomento e exploração racional dos recursos cinegéticos, com vista a obter a produção óptima e sustentada, compatível com as potencialidades do meio, em harmonia com os limites impostos pelos condicionalismos ecológicos, económicos, sociais e culturais e no respeito pelas convenções internacionais e as directivas comunitárias transpostas para a legislação portuguesa;\n\naa) «Organizações do sector da caça (OSC)», as organizações de âmbito nacional representativas de organizações de caçadores, de entidades que se dedicam à exploração económica dos recursos cinegéticos, ou de caçadores de modalidades específicas, a quem seja reconhecida representatividade;\n\nbb) «Período de lua cheia», o período que decorre entre as oito noites que antecedem a noite de lua cheia e a noite seguinte à noite de lua cheia;\n\ncc) 'Plano específico de gestão' o instrumento que define as normas de ordenamento e exploração das áreas em que se verifiquem importantes concentrações ou passagens de aves migradoras, cuja elaboração compete à Direcção-Geral dos Recursos Florestais (DGRF), com a colaboração do Instituto da Conservação da Natureza (ICN) e das OSC;\n\ndd) 'Plano global de gestão' o instrumento que define as normas de ordenamento e exploração de determinada área geográfica, cuja elaboração compete à DGRF, com a colaboração do ICN, quando abranja áreas classificadas, e das OSC;\n\nee) «Recursos cinegéticos», as aves e os mamíferos terrestres que se encontrem em estado de liberdade natural, quer os mesmos sejam sedentários no território nacional quer migrem através deste, ainda que provenientes de processos de reprodução em meios artificiais ou de cativeiro e que figurem na lista de espécies que seja publicada com vista à regulamentação da presente lei, considerando o seu valor cinegético, e em conformidade com as convenções internacionais e as directivas comunitárias transpostas para a legislação portuguesa;\n\nff) «Reforço cinegético», actividade de carácter venatório que consiste na libertação de exemplares de espécies cinegéticas criadas em cativeiro para captura no próprio dia ou nos três dias seguintes, a realizar apenas dentro dos períodos venatórios dessas espécies;\n\ngg) 'Repovoamento' a libertação num determinado território de exemplares de espécies cinegéticas com o objectivo de atingir níveis populacionais compatíveis com as potencialidades do meio e a sua exploração sustentável;\n\nhh) «Secretário ou mochileiro», auxiliar do caçador que tem a função de transportar equipamentos, mantimentos, munições ou caça abatida e aves de presa;\n\nii) «Terrenos cinegéticos», aqueles onde é permitido o exercício da caça, incluindo as áreas de jurisdição marítima e as águas interiores;\n\njj) «Terrenos murados», os terrenos circundados em todo o seu perímetro por muro ou parede com altura mínima de 1,5 m;\n\nll) «Terrenos não cinegéticos», aqueles onde não é permitido o exercício da caça;\n\nmm) «Unidade biológica», área onde se encontram reunidos os factores físicos e bióticos indispensáveis para o estabelecimento de uma determinada população em todas as fases do seu ciclo de vida.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207025075": {
+   "fragment_id": "38119175",
+   "type": 11,
+   "heading": "Artigo 9.º — Zonas de caça",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 9.º — Zonas de caça\n\n1 - As zonas de caça, a constituir em áreas contínuas, nunca inferiores a 200 ha, de acordo com as normas referidas no artigo anterior, podem prosseguir objetivos da seguinte natureza:\n\na) De interesse nacional, a constituir em áreas que, dadas as suas características físicas e biológicas, permitam a formação de núcleos de potencialidades cinegéticas a preservar ou em áreas que, por motivos de segurança, justifiquem ser o Estado o único responsável pela sua administração, adiante designadas por zonas de caça nacionais (ZCN);\n\nb) De interesse municipal, a constituir para proporcionar o exercício organizado da caça a um número maximizado de caçadores em condições particularmente acessíveis, adiante designadas por zonas de caça municipais (ZCM);\n\nc) De interesse turístico, a constituir por forma a privilegiar o aproveitamento económico dos recursos cinegéticos, garantindo a prestação de serviços adequados, adiante designadas por zonas de caça turísticas (ZCT);\n\nd) De interesse associativo, a constituir por forma a privilegiar o incremento e manutenção do associativismo dos caçadores, conferindo-lhes assim a possibilidade de exercerem a gestão cinegética, adiante designadas por zonas de caça associativas (ZCA).\n\n2 - Salvo determinação legal ou regulamentar em contrário, as águas e os terrenos do domínio público fluvial e lacustre existentes no interior das zonas de caça consideram-se abrangidos pelas mesmas e regem-se pelas normas de natureza cinegética aplicáveis à respectiva zona de caça.\n\n3 - Salvo determinação legal ou regulamentar em contrário, quando os prédios que integrem uma zona de caça confinem com um curso de água, consideram-se abrangidos por aquela os respectivos terrenos e águas até ao meio do curso.\n\n4 - Os diplomas que criam zonas de caça podem determinar que as áreas e terrenos do domínio público fluvial e lacustre confinantes sejam abrangidos, na totalidade ou em parte, pela respectiva zona de caça.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207025275": {
+   "fragment_id": "39664175",
+   "type": 11,
+   "heading": "Artigo 19.º — Obrigações das entidades gestoras",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), em vigor a partir de 2015-08-26",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 19.º — Obrigações das entidades gestoras\n\nConstituem obrigações das entidades gestoras, designadamente:\n\na) Efetuar e manter a sinalização das zonas de caça;\n\nb) Cumprir as normas reguladoras do exercício da caça que lhes são diretamente aplicáveis;\n\nc) Cumprir os PG, assim como os planos anuais de exploração;\n\nd) Não permitir o exercício da caça até à aprovação do plano anual de exploração (PAE);\n\ne) Garantir igualdade de oportunidades a todos os caçadores interessados em exercer o ato venatório, prevendo designadamente jornadas de caça com armas de fogo, com arco ou besta e com recurso a aves de presa, no respeito pelo definido no n.º 1 do artigo 15.º;\n\nf) Apresentar, até 15 de Julho de cada ano, à DGRF um PAE para aprovação no prazo de 15 dias, findo o qual se considera aprovado, propondo nomeadamente:\n\ni) Espécies e processos de caça autorizados;\n\nii) Número de exemplares de cada espécie a abater, devendo, no caso da caça maior, com excepção do javali, ser indicados o sexo e a idade;\n\niii) Número previsto de jornadas de caça e limite de peças a abater por jornada de caça;\n\niv) Condições especiais de candidatura e de acesso dos caçadores às jornadas de caça;\n\ng) Após a aprovação do PAE, promover a divulgação das condições de candidatura e de acesso dos caçadores às jornadas de caça, com a antecedência mínima de 10 dias relativamente à data limite de receção de candidaturas, nos locais de uso e costume das freguesias e dos municípios onde se situam as zonas de caça;\n\nh) Manter actualizada uma contabilidade simplificada, na qual sejam registadas as receitas e despesas efectuadas, e onde se possa apurar o resultado final;\n\ni) Apresentar anualmente, até 15 de Junho, à DGRF os resultados da exploração cinegética e da execução financeira respeitantes à época venatória anterior, em termos a regulamentar por meio portaria do Ministro da Agricultura, Desenvolvimento Rural e Pescas;\n\nj) A DGRF deve tratar estatisticamente os resultados da exploração cinegética recebidos das zonas de caça e remeter ao Instituto Nacional de Estatística o quadro de resultados obtidos, nomeadamente o número total de peças abatidas de cada espécie cinegética constante do anexo I do presente diploma, que dele faz parte integrante;\n\nk) Indicar e manter atualizados os respetivos contactos telefónicos e eletrónicos junto do ICNF, I. P.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), em vigor a partir de 2015-08-26\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207025475": {
+   "fragment_id": "39664975",
+   "type": 11,
+   "heading": "Artigo 27.º — Transferência",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 27.º — Transferência\n\n1 - As associações e federações de caçadores, associações de agricultores, de produtores florestais e de defesa do ambiente, autarquias locais isoladamente ou em acordo de parceria que estabeleça o parceiro líder e as obrigações assumidas por cada um dos parceiros, podem requerer a transferência da gestão de terrenos cinegéticos não ordenados, mediante apresentação de candidaturas no Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.)\n\n2 - A candidatura à transferência da gestão de terrenos cinegéticos não ordenados é apresentada na DGRF e é instruída com:\n\na) Requerimento dirigido ao Ministro da Agricultura, do Desenvolvimento Rural e das Pescas do qual constem a identificação da entidade ou entidades que se propõem gerir a ZCM, a designação, a localização e a área do terreno cinegético não ordenado para a qual se pretende a transferência;\n\nb) Planta dos terrenos, com localização daqueles que estão integrados em áreas classificadas e delimitação da área referida no n.º 4 do artigo 26.º, nos termos a definir em portaria do Ministro da Agricultura, Desenvolvimento Rural e Pescas;\n\nc) Plano de gestão, contendo, nomeadamente:\n\ni) Apresentação genérica das acções de ordenamento cinegético a desenvolver;\n\nii) Recursos humanos e materiais a disponibilizar pela entidade candidata;\n\niii) Listagem das espécies cinegéticas objecto de exploração e estimativa qualitativa das respectivas populações, assim como as medidas a implementar para o seu fomento e conservação;\n\niv) Processos de estimação de efectivos das espécies cinegéticas sedentárias;\n\nv) PAE para a primeira época venatória em que seja previsível ter início a actividade cinegética;\n\nvi) Proposta dos critérios de proporcionalidade a utilizar para o acesso dos caçadores e sua fundamentação;\n\nvii) Proposta das taxas a cobrar pelo exercício da caça;\n\nviii) Identificação do técnico responsável.\n\n3 - Em complemento aos elementos referidos no número anterior, deve o ICNF, I. P., comprovar oficiosamente, com recurso à interoperabilidade através da Plataforma de Interoperabilidade da Administração Pública (iAP), que a entidade requerente tem a situação tributária e contributiva regularizada perante, respetivamente, a administração fiscal e a segurança social, com conhecimento à referida entidade.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207030775": {
+   "fragment_id": "39665375",
+   "type": 11,
+   "heading": "Artigo 31.º — Limites territoriais das zonas de caça turística",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22."
+   ],
+   "markdown": "###### Artigo 31.º — Limites territoriais das zonas de caça turística\n\n1 - A área mínima para as ZCT é de 400 ha.\n\n2 - Em casos devidamente fundamentados de caça a uma única espécie ou grupo de espécies, a área mínima pode ser inferior à prevista no n.º 1 do presente artigo.\n\n> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22."
+  },
+  "1207025675": {
+   "fragment_id": "39665675",
+   "type": 11,
+   "heading": "Artigo 34.º — Exercício da caça nas zonas de caça associativas",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 34.º — Exercício da caça nas zonas de caça associativas\n\n1 - Nas ZCA não pode ser exigido a caçadores convidados o pagamento de quaisquer quantias pelo exercício da caça ou de actividades de carácter venatório.\n\n2 - A área correspondente a cada associado não pode ser superior a 100 ha.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207025875": {
+   "fragment_id": "39665775",
+   "type": 11,
+   "heading": "Artigo 35.º — Requerimento inicial",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 35.º — Requerimento inicial\n\n1 - A concessão de zonas de caça é requerida ao Ministro da Agricultura, Desenvolvimento Rural e Pescas, mediante pedido apresentado nos serviços da DGRF, do qual deve constar:\n\na) A identificação do requerente;\n\nb) O tipo de zona de caça pretendido, prazo de concessão e eventuais períodos de renovação automática;\n\nc) Área total e localização de prédios a integrar.\n\n2 - O requerimento é instruído com os seguintes documentos:\n\na) Delimitação perimetral da área requerida, em suporte digital, com localização daquela que esteja integrada em áreas classificadas, nos termos a definir em portaria do Ministro da Agricultura, Desenvolvimento Rural e Pescas;\n\nb) Listagem com a identificação dos prédios a integrar e respectivos titulares;\n\nc) Acordos escritos com os titulares de direitos sobre os prédios, nos termos do disposto no artigo seguinte;\n\nd) Plano de ordenamento e exploração cinegética (POEC), do qual devem constar:\n\ni) A cartografia da ocupação do solo e dos recursos hídricos disponíveis para a fauna;\n\nii) Listagem das espécies cinegéticas objecto de exploração e estimativa qualitativa das respectivas populações, assim como as medidas a implementar para o seu fomento e conservação;\n\niii) Processos de estimação dos efectivos das espécies cinegéticas sedentárias;\n\niv) Identificação do técnico responsável;\n\nv) Indicação das medidas específicas de gestão nas áreas com cercado de caça maior, caso existam;\n\n3 - Em complemento aos elementos referidos no número anterior, deve o ICNF, I. P., comprovar oficiosamente, com recurso à interoperabilidade através da Plataforma de Interoperabilidade da Administração Pública (iAP), que a entidade requerente tem a situação tributária e contributiva regularizada perante, respetivamente, a administração fiscal e a segurança social, com conhecimento à referida entidade.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207026075": {
+   "fragment_id": "39666475",
+   "type": 11,
+   "heading": "Artigo 42.º — Obrigações dos titulares de zonas de caça",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12"
+   ],
+   "markdown": "###### Artigo 42.º — Obrigações dos titulares de zonas de caça\n\n1 - Constituem obrigações dos titulares de zonas de caça:\n\na) Efetuar e manter a sinalização das zonas de caça;\n\nb) Cumprir as normas reguladoras do exercício da caça que lhes são diretamente aplicáveis;\n\nc) Efectuar o pagamento da taxa anual;\n\nd) Cumprir o POEC;\n\ne) Comunicar à DGRF os resultados anuais de exploração da época venatória anterior, bem como o número, a nacionalidade e a qualidade dos utentes no caso das zonas de caça turísticas, até 15 de Junho de cada ano;\n\nf) Não permitir o exercício da caça até à entrega dos resultados anuais de exploração;\n\ng) Não permitir que, nos dois últimos anos de concessão, seja caçado um número de exemplares de espécies cinegéticas sedentárias superior à média dos dois anos precedentes, salvo nos casos autorizados pela DGRF;\n\nh) Indicar e manter atualizados os respetivos contactos telefónicos e eletrónicos junto do ICNF, I. P.\n\n2 - Sempre que ocorram alterações, os concessionários de ZCA devem enviar à DGRF, até 15 de Junho, a actualização dos caçadores associados em cada zona de caça, reportadas a 31 de Maio desse ano.\n\n3 - Os concessionários de zonas de caça devem comunicar à DGRF as alterações da sede social, no prazo de 90 dias contado da mesma.\n\n4 - Os concessionários devem apresentar um novo plano de ordenamento e exploração cinegética (POEC) sempre que no decurso de um período de concessão ocorram alterações significativas no meio, com reflexos sobre as espécies a explorar e também quando ocorra renovação automática da concessão, devendo, neste último caso, ser apresentado nos seis meses seguintes ao do termo do período cessante.\n\n5 - Os concessionários devem prestar informações e colaborar com a DGRF e com o ICN no que respeita às áreas classificadas, em tudo o que estas fundamentadamente solicitarem.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12"
+  },
+  "1207026275": {
+   "fragment_id": "39666775",
+   "type": 11,
+   "heading": "Artigo 45.º — Mudança de concessionário",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 2/2011 - Diário da República n.º 4/2011, Série I de 2011-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605), em vigor a partir de 2011-01-10",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 45.º — Mudança de concessionário\n\n1 - A mudança de concessionário de zona de caça é requerida junto da DGRF em simultâneo pelo interessado em aceder à concessão e pelo concessionário.\n\n2 - Para efeitos do número anterior, o interessado em aceder à concessão deve apresentar os acordos por ele celebrados de acordo com o disposto no artigo 36.º do presente diploma.\n\n3 - Em caso de morte de concessionário de ZCT, os herdeiros devem comunicar o óbito ao ICNF, I. P., no prazo de um ano, e manifestar a sua posição quanto à concessão.\n\n4 - Na mudança de concessionário mantêm-se os direitos e obrigações do anterior concessionário bem como o prazo da concessão.\n\n5 - A mudança de concessionário é efectuada por despacho do membro do Governo responsável pelas áreas da agricultura e do desenvolvimento rural.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 2/2011 - Diário da República n.º 4/2011, Série I de 2011-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605), em vigor a partir de 2011-01-10\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207026475": {
+   "fragment_id": "36586575",
+   "type": 11,
+   "heading": "Artigo 52.º — Terrenos não cinegéticos",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22."
+   ],
+   "markdown": "###### Artigo 52.º — Terrenos não cinegéticos\n\n1 - São terrenos não cinegéticos:\n\na) As áreas de protecção;\n\nb) As áreas de refúgio de caça;\n\nc) Os campos de treino de caça, exceto quando integrados em zonas de caça;\n\nd) Os enclaves ou terrenos que confinem com outras figuras de ordenamento cinegético e cuja área individualmente considerada não exceda 10% da área total da zona até um máximo de 50 ha;\n\ne) As zonas interditas à caça integradas em áreas classificadas e outras que venham a ser consideradas como tal em despacho do Ministro da Agricultura, Desenvolvimento Rural e Pescas a requerimento da entidade gestora.\n\n2 - A sinalização dos terrenos referidos no número anterior é da responsabilidade da entidade gestora nos casos seguintes:\n\na) Enclaves, terrenos que confinem com outras figuras de ordenamento cinegético e campos de treino de caça;\n\nb) Todos os terrenos que a requerimento da entidade gestora venham a ser alvo de despacho do Ministro da Agricultura, Desenvolvimento Rural e Pescas.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22."
+  },
+  "1207026675": {
+   "fragment_id": "36586675",
+   "type": 11,
+   "heading": "Artigo 53.º — Áreas de protecção",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 2/2011 - Diário da República n.º 4/2011, Série I de 2011-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605), em vigor a partir de 2011-01-10",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 53.º — Áreas de protecção\n\n1 - Constituem áreas de protecção os locais seguintes:\n\na) Estabelecimentos prisionais e centros educativos, bem como quaisquer terrenos que os circundem, numa faixa de proteção de 500 m, inclusive no caso de caça pelo processo de cetraria;\n\nb) Povoados, praias de banho, terrenos adjacentes a estabelecimentos de ensino, hospitalares, científicos, lares de idosos, instalações militares ou de forças de segurança, estabelecimentos de proteção à infância, estações radioelétricas, faróis, portos marítimos e fluviais, aeroportos, instalações turísticas, parques de campismo e desportivos, instalações industriais e de criação animal intensivas, bem como quaisquer terrenos que os circundem, numa faixa de proteção de 250 m, ou de 50 m no caso da caça pelo processo de cetraria;\n\nc) As estradas nacionais (EN), os itinerários principais (IP), os itinerários complementares (IC), as auto-estradas, as estradas regionais das Regiões Autónomas (ER) e as linhas de caminho de ferro numa faixa de protecção de 100 m;\n\nd) Os aeródromos, os cemitérios, as estradas regionais (ER) e as estradas municipais (EM) numa faixa de proteção de 100 m;\n\ne) Os terrenos ocupados com culturas florícolas e hortícolas, desde a sementeira ou plantação até ao termo das colheitas, e os terrenos ocupados com viveiros ou estufas;\n\nf) Os terrenos com culturas frutícolas, com excepção dos olivais, desde o abrolhar até ao termo das colheitas;\n\ng) Os aparcamentos de gado nas condições definidas em portaria do Ministro da Agricultura, Desenvolvimento Rural e Pescas;\n\nh) Os apiários fixos e pombais, os parques fotovoltaicos, bem como quaisquer terrenos que os circundem, numa faixa de proteção de 100 m;\n\ni) Os terrenos situados em zonas militares ou de forças de segurança, terrenos de estabelecimentos de ensino, hospitalares, prisionais ou tutelares de menores, de lares de idosos e os terrenos onde decorram acções de investigação ou experimentação que possam ser prejudicadas pelo livre exercício da caça, situados para além do âmbito previsto na alínea a);\n\nj) Os olivais e os pomares e vinhas com instalação de rega gota a gota e por microaspersão;\n\nl) Os terrenos ocupados com culturas arvenses e os ocupados com sementeiras ou plantações de espécies florestais com altura média inferior a 80 cm;\n\nm) Os terrenos situados entre o nível de água das albufeiras e o nível de pleno armazenamento (NPA), com excepção das situações previstas nos n.os 2, 3 e 4 do artigo 9.º, sempre que as albufeiras não possuam planos de ordenamento (POA).\n\n2 - A proibição do ato venatório referido nas alíneas c), d), e), f), h), j) e l) do número anterior não se aplica à caça de cetraria, a não ser no caso específico dos aeródromos e dos pombais.\n\n3 - A eficácia da proibição do ato venatório relativamente a instalações turísticas, instalações industriais e instalações de criação animal intensiva mencionadas no n.º 1 cessa quando as entidades responsáveis pelas mesmas autorizem a realização de atos venatórios nas imediações destas instalações, mediante declaração de autorização que deve ser comunicada ao ICNF, I. P., e anexa ao plano de ordenamento e exploração cinegética (POEC) ou planos de gestão (PG).\n\n4 - A eficácia da proibição do ato venatório referido nas alíneas g), h), i), j) e l) do n.º 1 depende de os terrenos em causa se encontrarem sinalizados, nos termos a definir por portaria do membro do Governo responsável pela área das florestas.\n\n5 - A sinalização dos aparcamentos de gado e dos terrenos referidos na alínea i) do n.º 1 do presente artigo carece de autorização prévia da DGRF.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 2/2011 - Diário da República n.º 4/2011, Série I de 2011-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605), em vigor a partir de 2011-01-10\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207026875": {
+   "fragment_id": "36586875",
+   "type": 11,
+   "heading": "Artigo 55.º — Campos de treino de caça",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 55.º — Campos de treino de caça\n\n1 - As associações de caçadores, os clubes de canicultores, os clubes de tiro e as entidades titulares de zonas de caça podem ser autorizadas a instalar campos de treino de caça, nos termos a definir em portaria do Ministro da Agricultura, Desenvolvimento Rural e Pescas.\n\n2 - Nos campos de treino de caça pode ser autorizada a formação ou avaliação de indivíduos inscritos para exame de carta de caçador, quando inseridas em curso aprovado pela DGRF.\n\n3 - Nos campos de treino de caça são permitidas competições de caráter venatório realizadas sob controlo das competentes confederações, federações ou associações e no estrito cumprimento dos respetivos regulamentos.\n\n4 - Para fins didácticos ou científicos, a DGRF pode constituir campos de treino de caça, bem como ser autorizada a sua instalação a estabelecimentos de ensino.\n\n5 - Sem prejuízo do estabelecido no n.º 2, a prática das actividades de carácter venatório em campos de treino de caça só é permitida a caçadores titulares dos documentos legalmente exigidos para o exercício da caça, com excepção da licença de caça.\n\n6 - O treino de aves de presa pode ser realizado diariamente em qualquer local das zonas de caça, desde que autorizado pelas respetivas entidades gestoras.\n\n7 - As entidades gestoras de campos de treino de caça devem assegurar a recolha dos resíduos resultantes das actividades neles desenvolvidas, após o seu término.\n\n8 - A realização de largadas fora dos períodos venatórios só é permitida em campos de treino de caça.\n\n9 - (Revogado.)\n\n10 - Nas largadas é permitida a utilização de pombos.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207027075": {
+   "fragment_id": "36587075",
+   "type": 11,
+   "heading": "Artigo 57.º — Direito à não caça",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 57.º — Direito à não caça\n\n1 - O direito à não caça é a faculdade de os proprietários ou usufrutuários e arrendatários, neste caso quando o contrato de arrendamento inclua a gestão cinegética, requererem a proibição da caça nos seus terrenos, passando estes a constituir áreas de direito à não caça.\n\n2 - Os requerentes não podem ser titulares de carta de caçador e, no caso de pessoas colectivas, o objecto social não pode contemplar a exploração dos recursos cinegéticos nem os elementos que integram os órgãos sociais serem titulares de carta de caçador.\n\n3 - Os terrenos retirados de uma zona de caça através do direito à não caça só podem ser integrados noutra figura de ordenamento seis anos após o despacho de exclusão da zona de caça\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207030175": {
+   "fragment_id": "1207030075",
+   "type": 11,
+   "heading": "Artigo 60.º-A — Conteúdo do despacho de decisão",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22."
+   ],
+   "markdown": "###### Artigo 60.º-A — Conteúdo do despacho de decisão\n\nO conteúdo do despacho de decisão do reconhecimento do direito à não caça deve especificar, designadamente:\n\na) A identificação completa do requerente;\n\nb) A identificação dos prédios rústicos;\n\nc) A área e localização dos terrenos abrangidos;\n\nd) O prazo do direito à não caça.\n\n> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22."
+  },
+  "1207030375": {
+   "fragment_id": "36587475",
+   "type": 11,
+   "heading": "Artigo 61.º — Extinção",
+   "in_force_from": "2011-01-10",
+   "changed_by": [
+    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 2/2011 - Diário da República n.º 4/2011, Série I de 2011-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605), em vigor a partir de 2011-01-10"
+   ],
+   "markdown": "###### Artigo 61.º — Extinção\n\nO direito à não caça extingue-se:\n\na) Quando se extinguirem os direitos que fundamentam a atribuição do direito à não caça;\n\nb) Por caducidade, se decorrido o prazo do direito à não caça não for renovado;\n\nc) Quando deixarem de se verificar as condições previstas no n.º 2 do artigo 57.º;\n\nd) Quando ocorrer violação da proibição de caçar por parte dos titulares ou com o seu consentimento.\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 2/2011 - Diário da República n.º 4/2011, Série I de 2011-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605), em vigor a partir de 2011-01-10"
+  },
+  "1207030475": {
+   "fragment_id": "36587575",
+   "type": 11,
+   "heading": "Artigo 62.º — Obrigações dos titulares do direito à não caça",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "###### Artigo 62.º — Obrigações dos titulares do direito à não caça\n\n1 - Os titulares do direito à não caça têm a obrigação de colocar a sinalização respectiva e de a conservar em bom estado.\n\n2 - Extinto o direito à não caça, os que tinham a qualidade de titular devem retirar a sinalização no prazo de 30 dias.\n\n3 - Se a sinalização não for retirada, nos termos do número anterior, a DGRF procede ao seu levantamento, sendo os responsáveis obrigados ao pagamento das despesas efectuadas."
+  },
+  "1207027275": {
+   "fragment_id": "38120675",
+   "type": 11,
+   "heading": "Artigo 67.º — Exame para obtenção de carta de caçador",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), produz efeitos a partir de 2016-01-01"
+   ],
+   "markdown": "###### Artigo 67.º — Exame para obtenção de carta de caçador\n\n1 - A obtenção de carta de caçador depende da realização, com aproveitamento, de exame constituído por uma prova teórica.\n\n2 - Podem realizar exame para obtenção de carta de caçador os candidatos que reúnam as condições referidas no n.º 1 do artigo anterior.\n\n3 - O pedido de inscrição para exame de carta de caçador é instruído junto do ICNF, I. P.\n\n4 - O procedimento de exame para obtenção de carta de caçador, o desenvolvimento da estrutura, a duração e o conteúdo programático da prova a que se refere o n.º 1 são definidos por portaria do membro do Governo responsável pela área das florestas.\n\n5 - Para efeitos da realização do exame referido no n.º 1 os candidatos podem frequentar ações de formação, a ministrar por entidades cujos fins abranjam a formação na área cinegética, nomeadamente organizações do sector da caça.\n\n6 - Os conteúdos programáticos das ações de formação a que se refere o número anterior são definidos pelo Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.).\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), produz efeitos a partir de 2016-01-01"
+  },
+  "1207027475": {
+   "fragment_id": "38120875",
+   "type": 11,
+   "heading": "Artigo 69.º — Emissão de carta de caçador",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), produz efeitos a partir de 2016-01-01"
+   ],
+   "markdown": "###### Artigo 69.º — Emissão de carta de caçador\n\n1 - A carta de caçador é emitida após o pagamento da taxa devida, com a aprovação no exame a que se refere o artigo 67.º\n\n2 - No caso do pagamento da taxa ter lugar decorridos mais de três meses após a comunicação ao interessado da aprovação no exame, a emissão da carta depende da comprovação da manutenção das condições referidas na alínea c) do n.º 1 do artigo 66.º, sendo aplicável o disposto no n.º 3 do artigo 67.º, com as devidas adaptações.\n\n3 - Decorridos cinco anos sobre a data de aprovação no exame sem que a taxa devida pela carta de caçador se mostre paga, a emissão desta sujeita o interessado à prévia obtenção de aproveitamento em novo exame.\n\n4 - A carta de caçador é emitida pelo ICNF, I. P., dela devendo constar, designadamente:\n\na) O número da carta;\n\nb) A identificação do titular, com menção do nome, data de nascimento e número de identificação civil;\n\nc) As datas de emissão e de validade.\n\n5 - Os titulares da carta de caçador, quando dela devam ser privados, são obrigados a entregá-la sempre que para o efeito sejam notificados.\n\n6 - No caso de apreensão da carta de caçador por prática de infração ou da sua entrega nos termos do número anterior, é emitido recibo comprovativo da apreensão ou entrega, que substitui a carta, desde que, em qualquer das situações, o respetivo titular mantenha as condições legais para o exercício da caça.\n\n7 - Aos interessados aprovados em exame que liquidaram a taxa devida pela emissão de carta de caçador nos termos do disposto nos n.os 1 e 2, bem como aos titulares de carta de caçador em casos de extravio ou inutilização do título, o ICNF, I. P., pode emitir guia de substituição da carta.\n\n8 - São estabelecidos por portaria do membro do Governo responsável pela área das florestas:\n\na) Os procedimentos relativos à renovação de carta de caçador, à sua substituição e à alteração de dados;\n\nb) Os modelos da carta de caçador, da guia de substituição e do recibo a que se refere o n.º 6;\n\nc) Os prazos de validade e as condições de renovação da guia de substituição e do recibo a que se refere a alínea anterior.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), produz efeitos a partir de 2016-01-01"
+  },
+  "1207027675": {
+   "fragment_id": "38121075",
+   "type": 11,
+   "heading": "Artigo 71.º — Validade da carta de caçador",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), em vigor a partir de 2015-08-26"
+   ],
+   "markdown": "###### Artigo 71.º — Validade da carta de caçador\n\n1 - Salvo renovação nos termos dos números seguintes ou disposição em contrário, a carta de caçador é válida até aos 60 anos e seguidamente por períodos de cinco anos.\n\n2 - A renovação de carta de caçador deve ser requerida pelo interessado nos 12 meses que antecedem o respetivo termo de validade, sem prejuízo do disposto no número seguinte.\n\n3 - No prazo de cinco anos após a data de validade da carta de caçador pode ainda ser requerida a sua renovação excepcional, sob pena de a mesma caducar.\n\n4 - À renovação de carta de caçador é aplicável o disposto na alínea c) do n.º 1 do artigo 66.º e no n.º 3 do artigo 67.º, com as devidas adaptações.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), em vigor a partir de 2015-08-26"
+  },
+  "1207027875": {
+   "fragment_id": "38121475",
+   "type": 11,
+   "heading": "Artigo 75.º — Licença para não residentes em território português",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), produz efeitos a partir de 2015-08-26",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 75.º — Licença para não residentes em território português\n\n1 - A licença de caça para não residentes em território português só pode ser emitida a favor de pessoas que estejam habilitadas a exercer o ato venatório.\n\n2 - A licença de caça para não residentes em território português é emitida pelo ICNF, I. P., podendo ainda, mediante acordo escrito a estabelecer com este, ser emitidas por OSC nos termos a definir por portaria do membro do Governo responsável pela área das florestas.\n\n3 - A emissão de licença de caça para não residentes em território português é condicionada à apresentação, pelo interessado, dos seguintes documentos:\n\na) Cartão de cidadão, bilhete de identidade ou passaporte;\n\nb) Comprovativo de seguro de responsabilidade civil, válido para o território nacional e para o período da licença;\n\nc) Comprovativo de residência do interessado no estrangeiro;\n\nd) Documento equivalente à carta de caçador ou licença ou outro título comprovativo de habilitação para o exercício da caça.\n\n4 - Estão dispensados da apresentação dos documentos referidos nas alíneas c) e d) do número anterior os membros do corpo diplomático ou consular acreditados em Portugal.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), produz efeitos a partir de 2015-08-26\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207028075": {
+   "fragment_id": "38121875",
+   "type": 11,
+   "heading": "Artigo 79.º — Armas de fogo",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), em vigor a partir de 2015-08-26"
+   ],
+   "markdown": "###### Artigo 79.º — Armas de fogo\n\n1 - No exercício da caça apenas podem ser utilizadas as armas de fogo autorizadas, nos termos da lei aplicável.\n\n2 - As armas semiautomáticas, que correspondem às armas de fogo que se recarregam automaticamente por acção do disparo, apenas podem ser utilizadas no exercício da caça quando estejam previstas ou transformadas de forma que não possam comportar mais de três munições.\n\n3 - No exercício da caça com armas de fogo é proibido o uso ou detenção de:\n\na) Cartuchos carregados com múltiplos projécteis de diâmetro superior a 4,5 mm, vulgarmente designados por zagalotes;\n\nb) Na caça às espécies de caça menor, cartuchos carregados com um projéctil único, vulgarmente designado por bala;\n\nc) Na caça às espécies de caça maior, cartuchos carregados com múltiplos projécteis, vulgarmente designados por chumbos;\n\nd) Cartuchos carregados com múltiplos projéteis que contenham uma concentração de chumbo igual ou superior a 1 % em peso, na caça a todas as aves aquáticas.\n\n4 - No exercício da caça com armas de fogo, os caçadores devem recolher os cartuchos vazios após a sua utilização.\n\n5 - Fora do exercício da caça ou de actividades de carácter venatório apenas é permitido o transporte de armas de fogo legalmente classificadas como de caça quando descarregadas e acondicionadas em estojo ou bolsa.\n\n6 - Excetuam-se do disposto no número anterior as deslocações entre locais de espera distanciados de menos de 100 m e, no que respeita ao acondicionamento em estojo ou bolsa e cadeado, as deslocações dos caçadores dentro de uma zona de caça.\n\n7 - Exceptua-se do disposto na alínea b) do n.º 3 a caça às raposas e saca-rabos, durante as montarias e batidas de caça maior realizadas em terreno ordenado, em que é permitido o uso de bala.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), em vigor a partir de 2015-08-26"
+  },
+  "1207030975": {
+   "fragment_id": "38122075",
+   "type": 11,
+   "heading": "Artigo 81.º — Pau",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22."
+   ],
+   "markdown": "###### Artigo 81.º — Pau\n\nO uso de pau só é permitido no exercício da caça a corricão e de salto.\n\n> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22."
+  },
+  "1207028275": {
+   "fragment_id": "38122875",
+   "type": 11,
+   "heading": "Artigo 89.º — Dias de caça",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 89.º — Dias de caça\n\n1 - Nos terrenos cinegéticos ordenados, os dias de caça são:\n\na) Para as espécies de caça maior, os previstos nos respectivos planos de ordenamento cinegético ou exploração;\n\nb) Para as espécies de caça menor sedentária:\n\ni) As quintas-feiras, domingos, feriados nacionais obrigatórios e um dia à escolha previsto nos planos de ordenamento e exploração cinegética e anuais de exploração, no caso das ZCA, ZCM e ZCN;\n\nii) Os dias previstos nos planos de ordenamento e exploração cinegética, no caso das ZCT;\n\nc) Para as espécies de caça menor migratória:\n\ni) As quintas-feiras, domingos, feriados nacionais obrigatórios e o dia à escolha referido na subalínea i) da alínea b) do presente número, no caso das ZCA, ZCM e ZCN;\n\nii) Os feriados nacionais obrigatórios e os três dias da semana constantes nos respectivos nos planos de ordenamento e exploração cinegética, no caso das ZCT.\n\n2 - A escolha dos dias referidos na subalínea i) da alínea b) e na subalínea ii) da alínea c) do número anterior pode ser alterada uma única vez por época venatória, por simples comunicação à DGRF, produzindo efeitos cinco dias após a sua recepção.\n\n3 - Nos terrenos cinegéticos não ordenados, os dias de caça são as quintas-feiras, domingos e feriados nacionais obrigatórios, exceptuando-se:\n\na) A caça de batida à raposa e saca-rabos e caça ao javali prevista no n.º 2 do artigo 105.º nos meses de Janeiro e Fevereiro, que pode ser exercida aos sábados;\n\nb) A caça de cetraria, a caça à raposa a corricão e a caça com arco ou besta, que se exerce às quartas-feiras e aos sábados não coincidentes com dia de feriado nacional obrigatório.\n\n4 - É proibido caçar nos dias em que se realizem eleições ou referendos nacionais e, ainda, quando se realizem eleições ou referendos locais na área das respectivas autarquias.\n\n5 - Nas zonas de caça é permitida a caça de cetraria todos os dias legalmente permitidos, desde que não exista referência explícita em contrário no POEC ou no PG.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207028475": {
+   "fragment_id": "38122975",
+   "type": 11,
+   "heading": "Artigo 90.º — Processos de caça",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12"
+   ],
+   "markdown": "###### Artigo 90.º — Processos de caça\n\n1 - A caça pode ser exercida pelos seguintes processos:\n\na) De salto - aquele em que o caçador se desloca para procurar, perseguir ou capturar exemplares de espécies cinegéticas que ele próprio levanta, com ou sem auxílio de cães de caça;\n\nb) À espera - aquele em que o caçador, parado, emboscado ou não, com ou sem negaça ou chamariz e com ou sem cães de caça para cobro, aguarda as espécies cinegéticas a capturar;\n\nc) De batida - aquele em que o caçador aguarda, para capturar, as espécies cinegéticas que lhe são levantadas por batedores, com ou sem cães de caça, no caso de caça menor, e sem cães, no caso de caça maior;\n\nd) Com furão - aquele em que o caçador se coloca à espera para capturar coelhos-bravos com auxílio de furão;\n\ne) A corricão - aquele em que o caçador se desloca a pé ou a cavalo para capturar espécies cinegéticas apenas com o auxílio de cães de caça, conduzidos pelo próprio ou por auxiliar;\n\nf) De cetraria - aquele em que o caçador, para capturar espécies cinegéticas utiliza aves de presa para esse fim adestradas, com ou sem auxílio de cães de caça;\n\ng) De aproximação - aquele em que o caçador se desloca para capturar determinado exemplar de caça maior;\n\nh) De montaria - aquele em que o caçador aguarda, em local previamente definido, para capturar exemplares de caça maior levantados por matilhas de caça maior conduzidas por matilheiros;\n\ni) Com lança - aquele em que o caçador para capturar exemplares de caça maior utiliza lança, com ou sem auxílio de cavalo e de cães de caça.\n\n2 - Nos terrenos cinegéticos não ordenados, no processo de caça de salto, os grupos ou linhas de caçadores não podem ser constituídos por mais de cinco caçadores, devendo entre linhas mediar no mínimo 150 m.\n\n3 - Nos terrenos cinegéticos não ordenados a bater ou a montear é proibido o exercício venatório nos 15 dias anteriores à realização da batida ou montaria e numa faixa com largura de 500 m circundante daqueles terrenos, nos dias das batidas ou montarias, desde que devidamente sinalizados.\n\n4 - É proibido enxotar, bater ou praticar quaisquer actos que possam conduzir intencionalmente as espécies cinegéticas de uns terrenos para outros, com excepção das batidas e montarias devidamente autorizadas.\n\n5 - O exercício da caça pelo processo de montaria exige o uso obrigatório de, pelo menos, uma peça de vestuário de alta visibilidade por todos os intervenientes na jornada de caça, cujas características são fixadas por deliberação do conselho diretivo do ICNF, I. P.\n\n6 - No decorrer da realização de montarias, designadamente em áreas atravessadas por estradas, caminhos públicos ou serventias, podem ser colocadas placas avisadoras, das quais decorram restrições ao acesso, ainda que parciais, de pessoas e equipamentos não autorizados às manchas a montear.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12"
+  },
+  "1207028675": {
+   "fragment_id": "38123675",
+   "type": 11,
+   "heading": "Artigo 97.º — Caça aos patos, à galinha-d’água, ao galeirão e ao ganso-do-egito",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 97.º — Caça aos patos, à galinha-d’água, ao galeirão e ao ganso-do-egito\n\n1 - A caça aos patos, à galinha-d’água, ao galeirão e ao ganso-do-egito pode ser exercida de salto, de espera e de cetraria.\n\n2 - É permitida a utilização de negaça e chamariz na caça aos patos.\n\n3 - A caça a estas espécies é permitida nos seguintes meses:\n\na) Patos e galeirão, nos meses de agosto a janeiro;\n\nb) Galinha-d’água e ganso-do-egito, nos meses de agosto a fevereiro.\n\n4 - Em terrenos cinegéticos não ordenados, nos meses de agosto, setembro e janeiro, a caça aos patos, galinha-d’água e galeirão e, ainda, no mês de fevereiro, no que respeita à galinha-d’água e ao ganso-do-egito, só é permitida à espera e de cetraria.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207028875": {
+   "fragment_id": "38123775",
+   "type": 11,
+   "heading": "Artigo 98.º — Caça à tarambola-dourada",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 98.º — Caça à tarambola-dourada\n\n1 - A caça à tarambola-dourada pode ser exercida de salto, à espera e de cetraria.\n\n2 - O exercício da caça a estas espécies pode ser permitido nos meses de Outubro a Fevereiro, inclusive, nos termos definidos anualmente na portaria que estabelece o calendário venatório, sem prejuízo do disposto no número seguinte.\n\n3 - Em terrenos cinegéticos não ordenados, nos meses de Janeiro e Fevereiro, a caça a esta espécie só é permitida à espera e apenas nos locais e nas condições estabelecidos por edital da DGRF.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207029075": {
+   "fragment_id": "38123875",
+   "type": 11,
+   "heading": "Artigo 99.º — Caça às narcejas",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22."
+   ],
+   "markdown": "###### Artigo 99.º — Caça às narcejas\n\n1 -A caça à narceja-comum e à narceja-galega pode ser exercida de salto, à espera e de cetraria.\n\n2 - O exercício da caça a estas espécies pode ser permitido nos meses de Outubro a Fevereiro, inclusive, nos termos definidos anualmente na portaria que estabelece o calendário venatório, sem prejuízo do disposto no número seguinte.\n\n3 - Em terrenos cinegéticos não ordenados, nos meses de Janeiro e Fevereiro, a caça a estas espécies só é permitida nos locais e nas condições estabelecidos por edital da DGRF.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22."
+  },
+  "1207029275": {
+   "fragment_id": "38123975",
+   "type": 11,
+   "heading": "Artigo 100.º — Caça à galinhola",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 100.º — Caça à galinhola\n\n1 - A caça à galinhola pode ser exercida de salto e de cetraria.\n\n2 - O exercício da caça a esta espécie pode ser permitido nos meses de Outubro a Fevereiro, inclusive, nos termos definidos anualmente na portaria que estabelece o calendário venatório, sem prejuízo do disposto no número seguinte.\n\n3 - Em terrenos cinegéticos não ordenados, nos meses de Janeiro e Fevereiro, a caça a esta espécie só é permitida nos locais e nas condições estabelecidos por edital da DGRF.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207029475": {
+   "fragment_id": "38124275",
+   "type": 11,
+   "heading": "Artigo 103.º — Caça aos pombos e à rola-turca",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 103.º — Caça aos pombos e à rola-turca\n\n1 - A caça ao pombo-da-rocha, ao pombo-bravo, ao pombo-torcaz e à rola-turca pode ser exercida de salto, à espera e de cetraria.\n\n2 - É permitida a utilização de negaças na caça aos pombos.\n\n3 - Sem prejuízo do disposto nos números seguintes, o exercício da caça ao pombo-da-rocha pode ser permitido nos meses de agosto a dezembro e ao pombo-bravo, ao pombo-torcaz e à rola-turca de agosto a fevereiro.\n\n4 - Em terrenos cinegéticos não ordenados, a caça a estas espécies nos meses de agosto, setembro, janeiro e fevereiro só é permitida de espera e de cetraria.\n\n5 - Nos meses de Agosto e Setembro é proibido o exercício da caça a estas espécies a menos de 100 m de pontos de água acessíveis à fauna e de locais artificiais de alimentação.\n\n6 - [Revogado.]\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207029675": {
+   "fragment_id": "36589575",
+   "type": 11,
+   "heading": "Artigo 120.º — Períodos, processos e condicionantes venatórios",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 120.º — Períodos, processos e condicionantes venatórios\n\n1 - Por portaria dos Ministros da Agricultura, Desenvolvimento Rural e Pescas e das Cidades, Ordenamento do Território e Ambiente pode ser fixado um calendário venatório próprio para as áreas classificadas.\n\n2 - A caça ao coelho-bravo no mês de Julho e a caça pelo processo com furão carecem de parecer favorável do ICN, a emitir no prazo de cinco dias, findo o qual pode o procedimento prosseguir e vir a ser decidido sem o parecer.\n\n3 - A caça ao veado, gamo, corço e muflão em terrenos cinegéticos não ordenados depende de autorização conjunta dos Ministérios da Agricultura, Desenvolvimento Rural e Pescas e das Cidades, Ordenamento do Território e Ambiente.\n\n4 - Os editais previstos na alínea b) do n.º 4 do artigo 94.º, no n.º 4 do artigo 95.º, no n.º 4 do artigo 96.º, no n.º 3 do artigo 98.º, no n.º 3 do artigo 99.º, no n.º 3 do artigo 100.º, no n.º 3 do artigo 101.º, no n.º 3 do artigo 102.º, no n.º 3 do artigo 104.º e no n.º 2 do artigo 105.º carecem de parecer favorável do ICNF, I. P., no prazo de 5 dias, findo o qual o procedimento prossegue.\n\n5 - As autorizações previstas no n.º 2 do artigo 113.º carecem de parecer favorável do ICN, que tem um prazo de cinco dias para a sua emissão, findo o qual pode o procedimento prosseguir e vir a ser decidido sem o parecer.\n\n6 - A realização de montarias e batidas a espécies de caça maior carece de comunicação prévia ao ICN.\n\n7 - O exercício da caça pelo processo de montaria exige o uso obrigatório de uma peça de vestuário de alta visibilidade, podendo implicar restrições ao acesso, ainda que parciais, de pessoas e equipamentos não autorizados às manchas a montear.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207029875": {
+   "fragment_id": "38126075",
+   "type": 11,
+   "heading": "Artigo 137.º — Contra-ordenações e coimas",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12",
+    "Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), produz efeitos a partir de 2015-08-26",
+    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 2/2011 - Diário da República n.º 4/2011, Série I de 2011-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605), em vigor a partir de 2011-01-10",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "###### Artigo 137.º — Contra-ordenações e coimas\n\n1 - Constituem contra-ordenações de caça:\n\na) O exercício da caça sem licença de caça válida, em violação do disposto no artigo 63.º e na alínea b) do n.º 1 do artigo 65.º do presente diploma;\n\nb) O exercício da caça em local que não seja permitido;\n\nc) Efectuar repovoamentos, reforços cinegéticos e largadas fora das condições previstas no artigo 5.º;\n\nd) A violação dos critérios de proporcionalidade no acesso dos caçadores às ZCN e ZCM fixados nos respectivos despachos de constituição de ZCM e nos despachos de transferência de gestão de ZCN e do disposto na alínea e) do artigo 19.º;\n\ne) O não cumprimento pelas respectivas entidades gestoras de ZCN e ZCM das obrigações constantes nas alíneas f) e i) do artigo 19.º;\n\nf) O não cumprimento pelas respetivas entidades gestoras de ZCN e ZCM das obrigações constantes nas alíneas b), d), g), h) e k) do artigo 19.º;\n\ng) A exigência de quaisquer contrapartidas, por parte das ZCA, a caçadores não sócios pelo exercício da caça ou de actividades de carácter venatório;\n\nh) A infracção ao disposto na alínea a) do artigo 19.º e na alínea a) do n.º 1 do artigo 42.º;\n\ni) O não cumprimento pelos titulares de zonas de caça do disposto nas alíneas b), c), f) e h) do n.º 1 do artigo 42.º e no n.º 3 do artigo 43.º;\n\nj) O não cumprimento pelos titulares de zonas de caça do disposto na alínea e) do n.º 1 e nos n.os 2, 3 e 5 do artigo 42.º, a não apresentação de um novo POEC quando ocorra renovação automática da concessão, no prazo de seis meses após o termo do período de concessão cessante, de acordo com o previsto na parte final do n.º 4 do artigo 42.º, e o não cumprimento dos n.os 2 e 3 do artigo 43.º e do n.º 7 do artigo 117.º;\n\nl) O não cumprimento pelos titulares de zonas de caça do disposto na alínea g) do n.º 1 do artigo 42.º;\n\nm) O exercício da caça em ZCN e ZCM com violação das respectivas condições de autorização e a caça em ZCA e ZCT a espécies cinegéticas autorizadas pelo calendário venatório e que não constem no respectivo POEC;\n\nn) A prática de actividades de carácter venatório fora de campos de treino de caça;\n\no) A infração ao disposto no n.º 7 do artigo 55.º e no n.º 4 do artigo 79.º;\n\np) A infracção ao diposto no n.º 4 do artigo 64.º e no n.º 2 do artigo 76.º;\n\nq) A infracção ao disposto no n.º 1 do artigo 65.º;\n\nr) O exercício da caça no período estabelecido para a renovação excepcional da carta de caçador, definido no n.º 3 do artigo 71.º e antes que opere a respectiva caducidade;\n\ns) O transporte de armas de fogo e de aves de presa, por parte dos secretários ou mochileiros, fora das condições previstas no n.º 1 do artigo 77.º;\n\nt) A infração ao disposto no n.º 3 do artigo 77.º;\n\nu) A infração ao disposto nas alíneas a) a d) do n.º 3 do artigo 79.º e do n.º 1 do artigo 80.º;\n\nv) A infracção ao disposto no n.º 5 do artigo 79.º e no n.º 2 do artigo 80.º;\n\nx) A infração ao disposto no n.º 2 do artigo 83.º e no n.º 3 do artigo 85.º;\n\nz) A utilização de matilhas com um número de cães diferente do previsto na alínea u) do artigo 2.º ou cujos cães e condutor não possuam o registo previsto no n.º 5 do artigo 84.º, bem como a utilização no ato venatório de um número de cães superior ao previsto nos n.ºs 1 e 3 do artigo 84.º\n\naa) A infracção ao disposto no n.º 2 do artigo 87.º;\n\nbb) A infração ao disposto no n.º 4 do artigo 89.º, no n.º 5 do artigo 90.º e no n.º 6 do artigo 120.º;\n\ncc) A formação nos terrenos cinegéticos não ordenados, no processo de caça de salto, de grupos ou linhas com mais de cinco caçadores e bem assim a distância entre grupos ou linhas de menos de 150 m;\n\ndd) A infracção ao disposto no n.º 3 do artigo 90.º;\n\nee) A infracção ao disposto no n.º 4 do artigo 90.º, no n.º 4 do artigo 101.º, no n.º 5 do artigo 103.º, no n.º 2 do artigo 77.º e no n.º 1 do artigo 85.º;\n\nff) A caça fora dos locais e sem observância das condições estabelecidas no respectivo edital da DGRF, nos termos da alínea b) do n.º 4 do artigo 94.º, do n.º 4 do artigo 96.º, do n.º 4 do artigo 97.º, do n.º 3 do artigo 98.º, do n.º 3 do artigo 99.º, do n.º 3 do artigo 100.º, do n.º 3 do artigo 101.º, do n.º 3 do artigo 102.º, do n.º 4 do artigo 103.º, do n.º 3 do artigo 104.º e do n.º 2 do artigo 105.º, sem prejuízo da aplicação ao caso de outra sanção;\n\ngg) A não observância das condições previstas nas autorizações a que se refere o n.º 4 do artigo 106.º;\n\nhh) A reprodução, criação e detenção de espécies cinegéticas em cativeiro, quando não autorizadas;\n\nii) A detenção de espécies cinegéticas em centros de recuperação de animais, quando não autorizada;\n\njj) A reprodução, criação e detenção em cativeiro de perdizes que não sejam das espécies Alectoris rufa;\n\nll) O não cumprimento das obrigações definidas no respectivo alvará de reprodução, criação e detenção de espécies cinegéticas em cativeiro;\n\nmm) A infracção ao disposto nos n.os 1 e 2 do artigo 108.º;\n\nnn) A não marcação dos exemplares mortos no exercício da caça quando a mesma seja exigida nos termos do n.º 4 do artigo 108.º;\n\noo) Deter ou transportar quantitativos de exemplares mortos de espécies cinegéticas superiores aos definidos nos termos do n.º 5 do artigo 108.º e bem assim a detenção, no exercício da caça, de pombos, tordos e estorninhos malhados, depois de finda a jornada de caça a estas espécies;\n\npp) A infracção ao disposto no n.º 7 do artigo 108.º;\n\nqq) A comercialização, a detenção, o transporte e a exposição ao público para fins de comercialização de exemplares mortos de espécies cinegéticas, bem como qualquer parte ou produto obtido a partir dos mesmos fora das condições estabelecidas nos termos do n.º 1 do artigo 108.º;\n\nrr) A infracção ao disposto no artigo 110.º;\n\nss) A infracção ao disposto no artigo 111.º;\n\ntt) A infracção ao disposto no n.º 6 do artigo 113.º\n\n2 - As contra-ordenações previstas no número anterior são punidas com as seguintes coimas:\n\na) De (euro) 50 a (euro) 500, no caso das alíneas e), j), p), q), r), s), t), x), z), cc), ii), nn) e tt);\n\nb) De (euro) 100 a (euro) 1000, no caso das alíneas h), m), v), oo) e pp);\n\nc) De (euro) 100 a (euro) 3700, no caso da alínea hh);\n\nd) De (euro) 250 a (euro) 1850, no caso das alíneas g), l), dd), ee) e ff);\n\ne) De (euro) 300 a (euro) 2500, no caso das alíneas d), n), u), aa), ll), mm), qq) e rr);\n\nf) De (euro) 500 a (euro) 3700, no caso das alíneas a), b), c), f), i), o), bb), gg), jj) e ss).\n\n3 - No caso de se tratar de pessoas colectivas, o montante máximo das coimas definidas nas alíneas a), b), c), d) e e) do número anterior é de (euro) 22400.\n\n4 - A tentativa e a negligência são puníveis.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), produz efeitos a partir de 2015-08-26\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 2/2011 - Diário da República n.º 4/2011, Série I de 2011-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605), em vigor a partir de 2011-01-10\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+  },
+  "1207030575": {
+   "fragment_id": "35302875",
+   "type": 14,
+   "heading": "Anexo I — Lista de espécies cinegéticas",
+   "in_force_from": "2026-12-22",
+   "changed_by": [
+    "Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.",
+    "Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
+   ],
+   "markdown": "## Anexo I — Lista de espécies cinegéticas\n\n1 - Caça menor\n\nI - Mamíferos\n\nCoelho-bravo - Oryctolagus cuniculus.\n\nLebre - Lepus granatensis.\n\nRaposa - Vulpes vulpes.\n\nSaca-rabos - Herpestes ichneumon.\n\nII - Aves\n\na) Aves sedentárias\n\nPerdiz-vermelha - Alectoris rufa.\n\nFaisão - Phasianus colchicus.\n\nPombo-da-rocha - Columba livia.\n\nGaio - Garrulus glandarius.\n\nPega-rabuda - Pica pica.\n\nGralha-preta - Corvus corone.\n\nMelro - Turdus merula.\n\nRola-turca - Streptopelia decaocto.\n\nGanso-do-egito - Alopochen aegyptiaca (*).\n\nb) Aves migradoras ou parcialmente migradoras\n\nPato-real - Anas platyrhynchos (*).\n\nFrisada - Anas strepera (*).\n\nMarrequinha - Anas crecca (*).\n\nPato-trombeteiro - Anas clypeata (*).\n\nMarreco - Anas querquedula (*).\n\nArrabio - Anas acuta (*).\n\nPiadeira - Anas penelope (*).\n\nZarro-comum - Aythya ferina (*).\n\nNegrinha - Aythya fuligula (*).\n\nGalinha-d’água - Gallinula chloropus (*).\n\nGaleirão - Fulica atra (*).\n\nTarambola-dourada - Pluvialis apricaria (*).\n\nGalinhola - Scolopax rusticola.\n\nRola-comum - Streptopelia turtur.\n\nCodorniz - Coturnix coturnix.\n\nPombo-bravo - Columba oenas.\n\nPombo-torcaz - Columba palumbus.\n\nTordo-zornal - Turdus pilaris.\n\nTordo-comum - Turdus philomelos.\n\nTordo-ruivo - Turdus iliacus.\n\nTordeia - Turdus viscivorus.\n\nEstorninho-malhado - Sturnus vulgaris.\n\nNarceja-comum - Gallinago gallinago (*).\n\nNarceja-galega - Lymnocryptes minimus (*).\n\n2 - Caça maior\n\nJavali - Sus scrofa.\n\nGamo - Cervus dama.\n\nVeado - Cervus elaphus.\n\nCorço - Capreolus capreolus.\n\nMuflão - Ovis ammon.\n\n(*) Aves aquáticas para efeitos deste diploma.\n\n> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2026 - Diário da República n.º 245/2026, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078), em vigor a partir de 2026-12-22.\n\n> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29"
   }
  }
 }

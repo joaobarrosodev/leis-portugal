@@ -91,18 +91,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/188/2014/p/cons/20210317/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-67250675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-67250675
-  retrieved_at: '2026-10-22T11:59:26Z'
+  retrieved_at: '2026-12-27T11:15:08Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 4f9385871288d8bc28377aeee0b1892b76c98f9cd976198eb996a77b48cfd339
+  source_sha256: b38ae2111f0ce68fd22117e4b2e45e85a65b66083cdd802d22eaaf82ecd46063
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:26Z'
+  generated_at: '2026-12-27T11:15:08Z'
   notes: 3 versão(ões); histórico completo em portaria-188-2014.versoes.json.
 reuse:
   status: permitted
@@ -163,16 +163,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:26Z'
+  checked_at: '2026-12-27T11:15:08Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 188/2014
-
-Portaria n.º 188/2014
-
-de 18 de setembro
 
 A Lei n.º 4/2007, de 16 de janeiro, que aprova as bases gerais do sistema de segurança social, define como um dos objetivos fundamentais do subsistema de ação social, a prevenção e reparação de situações de carência e desigualdade socioeconómica, de dependência, de disfunção, exclusão ou vulnerabilidade sociais, bem como a integração e promoção comunitárias das pessoas e o desenvolvimento das respetivas capacidades.
 

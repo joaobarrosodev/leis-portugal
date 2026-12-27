@@ -76,7 +76,7 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/22/2010/a/cons/20251230/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2010-67289967
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2010-67289967
-  retrieved_at: '2026-10-22T11:59:36Z'
+  retrieved_at: '2026-12-27T11:15:29Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -87,7 +87,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:36Z'
+  generated_at: '2026-12-27T11:15:29Z'
   notes: 3 versão(ões); histórico completo em decreto-legislativo-regional-22-2010-a.versoes.json.
 reuse:
   status: permitted
@@ -158,7 +158,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:36Z'
+  checked_at: '2026-12-27T11:15:29Z'
   warnings: []
   errors: []
 ---

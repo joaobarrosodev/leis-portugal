@@ -84,18 +84,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/62/1999/p/cons/20150825/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-61345935
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-61345935
-  retrieved_at: '2026-10-22T11:56:50Z'
+  retrieved_at: '2026-12-27T11:10:22Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: bde179080897d69257925127ee194461023f552c496209b9d20c84a62217499d
+  source_sha256: 1bb5c2cea145ad9204bba303d47e641a1ac157fe8109933f6ed170d79307574d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:50Z'
+  generated_at: '2026-12-27T11:10:22Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-62-99.versoes.json.
 reuse:
   status: permitted
@@ -151,16 +151,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:50Z'
+  checked_at: '2026-12-27T11:10:22Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 62/99
-
-Decreto-Lei n.º 62/99
-
-de 2 de Março
 
 A Lei n.º 57/98, de 18 de Agosto, e o Decreto-Lei n.º 381/98, de 27 de Novembro, vieram operar uma profunda renovação do regime jurídico regulador da identificação criminal, além de estabelecerem o quadro normativo por que se rege o registo de contumazes.
 
@@ -173,6 +169,8 @@ Foi ouvida a Comissão Nacional de Protecção de Dados.
 Assim:
 
 Nos termos do artigo 198.º, n.º 1, alínea a), da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 171/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2015-70095697), em vigor a partir de 2015-08-30
 
 ###### Artigo 1.º — Ficheiros informáticos em matéria de identificação criminal e de contumazes
 

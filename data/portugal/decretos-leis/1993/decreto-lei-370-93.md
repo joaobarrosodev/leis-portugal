@@ -87,7 +87,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/370/1993/p/cons/20131227/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1993-34570575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1993-34570575
-  retrieved_at: '2026-10-22T11:53:29Z'
+  retrieved_at: '2026-12-27T11:06:16Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -98,7 +98,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:53:29Z'
+  generated_at: '2026-12-27T11:06:16Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-370-93.versoes.json.
 reuse:
   status: permitted
@@ -141,7 +141,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:53:29Z'
+  checked_at: '2026-12-27T11:06:16Z'
   warnings: []
   errors: []
 ---
@@ -163,6 +163,8 @@ Retomam-se assim neste diploma as figuras das práticas individuais que constava
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 166/2013 - Diário da República n.º 251/2013, Série I de 2013-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2013-483672), em vigor a partir de 2014-02-25
 
 ###### Artigo 1.º — Aplicação de preços ou de condições de venda discriminatórios
 

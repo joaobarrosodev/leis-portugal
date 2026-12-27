@@ -94,18 +94,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/101/2006/p/cons/20211215/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-69895072
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-69895072
-  retrieved_at: '2026-10-22T12:01:00Z'
+  retrieved_at: '2026-12-27T11:18:16Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: fe8f94031db27430b5726bcc1a1ec586bbfe34756641bb4346f0867d529cdd16
+  source_sha256: 4de739a6e1a486b3e7908c759183393803d99599396b83653d251efa1af86475
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:01:00Z'
+  generated_at: '2026-12-27T11:18:16Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-101-2006.versoes.json.
 reuse:
   status: permitted
@@ -171,16 +171,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:01:00Z'
+  checked_at: '2026-12-27T11:18:16Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 101/2006
-
-Decreto-Lei n.º 101/2006
-
-de 6 de Junho
 
 O efeito cumulativo da diminuição da mortalidade e da natalidade tem-se traduzido, em Portugal, no progressivo envelhecimento da população. O aumento da esperança média de vida, que se tem verificado em paralelo, espelha a melhoria do nível de saúde dos Portugueses nos últimos 40 anos.
 

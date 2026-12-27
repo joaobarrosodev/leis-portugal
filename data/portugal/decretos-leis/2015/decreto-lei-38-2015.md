@@ -78,18 +78,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/38/2015/p/cons/20230410/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-69897360
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-69897360
-  retrieved_at: '2026-10-22T12:01:00Z'
+  retrieved_at: '2026-12-27T11:18:22Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 56d06041876ebc79c131cceab50ff1d619f5c251e0bda61c4e4c4ba697ef113f
+  source_sha256: 6169eca4dbd01518ba482d4bf6ba16849bc66abc9402ab148c413cd4c5429431
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:01:00Z'
+  generated_at: '2026-12-27T11:18:22Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-38-2015.versoes.json.
 reuse:
   status: permitted
@@ -191,16 +191,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:01:00Z'
+  checked_at: '2026-12-27T11:18:22Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 38/2015
-
-Decreto-Lei n.º 38/2015
-
-de 12 de março
 
 A Lei n.º 17/2014, de 10 de abril, que estabelece as Bases da Política de Ordenamento e de Gestão do Espaço Marítimo Nacional (LBOGEM), consagra uma nova visão e uma nova prática, que se pretende simplificada, para a utilização eficiente e efetiva de todo o espaço marítimo nacional.
 

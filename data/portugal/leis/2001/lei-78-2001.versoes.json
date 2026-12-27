@@ -347,7 +347,8 @@
     "56735058",
     "56754826",
     "56735060"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -357,7 +358,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 78/2001\n\nde 13 de Julho\n\nJulgados de paz - Organização, competência e funcionamento\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
   },
   "56734977": {
    "fragment_id": "56735877",

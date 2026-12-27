@@ -363,7 +363,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/498/1972/p/cons/20230303/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1972-34576175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1972-34576175
-  retrieved_at: '2026-10-22T11:54:42Z'
+  retrieved_at: '2026-12-27T11:08:13Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -374,7 +374,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:54:42Z'
+  generated_at: '2026-12-27T11:08:13Z'
   notes: 41 versão(ões); histórico completo em decreto-lei-498-72.versoes.json.
 reuse:
   status: permitted
@@ -644,7 +644,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:54:42Z'
+  checked_at: '2026-12-27T11:08:13Z'
   warnings: []
   errors: []
 ---
@@ -1854,6 +1854,8 @@ e) Falecimento.
 3. Os factos previstos nas alíneas b), c) e d) do n.º 1 produzirão os mesmos efeitos da exoneração.
 
 4. Os conservadores do registo civil comunicarão à Caixa, nos termos do Código do Registo Civil, o falecimento dos indivíduos acerca dos quais conste que se encontravam na situação de aposentados.
+
+> Nota: [Acórdão n.º 72/2002 - Diário da República n.º 62/2002, Série I-A de 2002-03-14](https://diariodarepublica.pt/dr/detalhe/acordao/72-2002-264919) Declara, com força obrigatória geral, a inconstitucionalidade da norma do artigo 82º, nº 1, alínea d) do Decreto-Lei nº 498/72, de 9 de Dezembro (Estatuto da Aposentação).
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 191-A/79 - Diário da República n.º 144/1979, 1º Suplemento, Série I de 1979-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-a-1979-432671), em vigor a partir de 1979-07-01
 

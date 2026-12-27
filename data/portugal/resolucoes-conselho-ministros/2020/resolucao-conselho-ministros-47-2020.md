@@ -40,10 +40,19 @@ legal_status: unknown
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2020-06-23'
+version_history:
+  file: resolucao-conselho-ministros-47-2020.versoes.json
+  count: 1
+  source_lastmod: '2026-12-21'
+  versions:
+  - date: '2020-06-23'
+    amending: null
+    amending_title: null
+    changes: []
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/resolconsmin/47/2020/06/23/p/dre/pt/html
@@ -56,20 +65,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/47-2020-136365111
   metadata_url: https://data.dre.pt/eli/resolconsmin/47/2020/06/23/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/47-2020-136365111
-  consolidated_url: null
-  retrieved_at: '2026-10-27T01:13:53Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2020-948466469
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2020-948466469
+  retrieved_at: '2026-12-27T10:51:38Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-21T00:00:00Z'
 integrity:
-  source_sha256: 651689c1809776dbd2e636dc050dbf5cbebccd174b0a7edf61f33a8d7f63846e
+  source_sha256: 175ec684023d0cf0db26dce523adcb5f2c14be182ddc1b225723197405273722
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-27T01:13:53Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-27T10:51:38Z'
+  notes: 1 versão(ões); histórico completo em resolucao-conselho-ministros-47-2020.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -93,24 +103,26 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-27T01:13:53Z'
+  checked_at: '2026-12-27T10:51:38Z'
   warnings: []
   errors: []
 ---
 
 # Resolução do Conselho de Ministros n.º 47/2020
 
+Sumário: Aprova os contratos fiscais de investimento a celebrar entre o Estado Português e as sociedades Kirchhoff Automotive Portugal, S. A., HILODI - Historic Lodges & Discoveries, S. A., MAAP - MA Automotive Portugal, S. A., e DS Smith Paper Viana, S. A.
+
 O investimento produtivo em Portugal, nos mais variados setores, nomeadamente na indústria transformadora, é essencial ao relançamento da economia.
 
 A presente resolução aprova as minutas de quatro contratos fiscais de investimento, e respetivos anexos, com processos negociais já concluídos.
 
-Considera-se que estes projetos de investimento, pelo seu mérito, demonstram especial interesse para a economia nacional e reúnem as condições necessárias para a concessão dos incentivos fiscais aos grandes projetos de investimento, nos termos do artigo 16.º do [Decreto-Lei n.º 162/2014](https://diariodarepublica.pt/web/guest/pesquisa/-/search/58683382/details/normal?l=1), de 31 de outubro, na sua redação atual.
+Considera-se que estes projetos de investimento, pelo seu mérito, demonstram especial interesse para a economia nacional e reúnem as condições necessárias para a concessão dos incentivos fiscais aos grandes projetos de investimento, nos termos do artigo 16.º do Decreto-Lei n.º 162/2014, de 31 de outubro, na sua redação atual.
 
 Assim:
 
@@ -122,12 +134,12 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 3 - Aprovar a minuta do contrato fiscal de investimento e respetivos anexos, a celebrar entre o Estado Português, representado pela AICEP, E. P. E., e a sociedade MAAP - MA Automotive Portugal, S. A., com o número de pessoa coletiva 514 913 410, à qual se atribui um crédito a título de IRC.
 
-4 - Aprovar a minuta do contrato fiscal de investimento e respetivos anexos, a celebrar entre o Estado Português, representado pela AICEP, E. P. E., e a sociedade DS Smith Paper Viana, S. A., com o número de pessoa coletiva 503 097 055, à qual se atribui um crédito a título de IRC.
+4 - (Revogado.)
 
 5 - Determinar que os originais dos contratos referidos nos números anteriores fiquem arquivados na AICEP, E. P. E.
 
 6 - Determinar que a presente resolução reporta os seus efeitos à data da sua aprovação.
 
-Presidência do Conselho de Ministros, 18 de junho de 2020. - O Primeiro-Ministro, António Luís Santos da Costa.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 16/2021 - Diário da República n.º 46/2021, Série I de 2021-03-08](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/16-2021-158991609), com efeitos a partir de 2021-02-25.
 
-113334863
+Presidência do Conselho de Ministros, 18 de junho de 2020. - O Primeiro-Ministro, António Luís Santos da Costa.

@@ -42,16 +42,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2015-05-05'
+  consolidation_date: '2026-12-27'
 version_history:
   file: portaria-123-2015.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2024-06-25'
   versions:
   - date: '2015-05-05'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-27'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/123/2015/p/cons/20150702/pt/html
@@ -66,19 +71,19 @@ source:
   metadata_url: https://data.dre.pt/eli/port/123/2015/p/cons/20150702/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-67664914
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-67664914
-  retrieved_at: '2026-10-22T12:00:40Z'
+  retrieved_at: '2026-12-27T11:17:37Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: f763bedbe5d8f654dc49e47416b897198bc4d8f9ea1ab4f4c88e9c3489ddf613
+  source_sha256: d360bde6c61c67fa253b1102f345458a14dc313bcc672c79e457170292ba82e2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:40Z'
-  notes: 1 versão(ões); histórico completo em portaria-123-2015.versoes.json.
+  generated_at: '2026-12-27T11:17:37Z'
+  notes: 2 versão(ões); histórico completo em portaria-123-2015.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -132,16 +137,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:40Z'
+  checked_at: '2026-12-27T11:17:37Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 123/2015
-
-Portaria n.º 123/2015
-
-de 5 de maio
 
 O regime de identificação, gestão, monitorização e classificação da qualidade das águas balneares e de prestação de informação ao público sobre as mesmas, foi aprovado pelo Decreto-Lei n.º 135/2009, de 3 de junho, que transpôs para a ordem jurídica interna a Diretiva n.º 2006/7/CE, do Parlamento e do Conselho, de 15 de fevereiro, relativa à gestão das águas balneares.
 
@@ -187,17 +188,23 @@ Para efeitos de funcionamento das concessões balneares e dos seus serviços com
 
 A presente portaria produz efeitos a 1 de maio de 2015.
 
+A Secretária de Estado Adjunta e da Defesa Nacional, Berta Maria Correia de Almeida de Melo Cabral, em 29 de abril de 2015. - O Secretário de Estado do Ambiente, Paulo Guilherme da Silva Lemos, em 28 de abril de 2015.
+
 ## Anexo I — (a que se refere o n.º 1 do artigo 2.º)
 
 Identificação de águas balneares costeiras e de transição, duração da respetiva época balnear, qualificação das praias de banhos marítimas e identificação das praias de uso limitado para o ano de 2015,no território continental
 
 (ver documento original)
 
+> Rectificado pelo/a [Declaração de Retificação n.º 31/2015 - Diário da República n.º 127/2015, Série I de 2015-07-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/31-2015-67664888), produz efeitos a partir de 2015-05-01
+
 ## Anexo II — (a que se refere o n.º 2 do artigo 2.º)
 
 Identificação de águas balneares interiores, qualificação de praias de banhos de águas fluviais e lacustres e duração da respetiva época balnear para o ano de 2015, no território continental
 
 (ver documento original)
+
+> Rectificado pelo/a [Declaração de Retificação n.º 31/2015 - Diário da República n.º 127/2015, Série I de 2015-07-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/31-2015-67664888), produz efeitos a partir de 2015-05-01
 
 ## Anexo III — (a que se refere o n.º 3 do artigo 2.º)
 

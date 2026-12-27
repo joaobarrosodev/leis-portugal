@@ -88,18 +88,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/67/2015/p/cons/20240119/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-67118034
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-67118034
-  retrieved_at: '2026-10-22T11:59:09Z'
+  retrieved_at: '2026-12-27T11:14:27Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 2658e8546e2184ff890e4a000b23db3978059834870dfb53ebfe5b47ac238730
+  source_sha256: c1485e6c1e5928100a4db1ffa684a2c806c68caf54525887b84e5e2bc83d44ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:09Z'
+  generated_at: '2026-12-27T11:14:27Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-67-2015.versoes.json.
 reuse:
   status: permitted
@@ -199,16 +199,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:09Z'
+  checked_at: '2026-12-27T11:14:27Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 67/2015
-
-Decreto-Lei n.º 67/2015
-
-de 29 de abril
 
 O Governo pretende, de uma forma abrangente e compreensiva, proceder à definição do regime jurídico da exploração e prática de diversos tipos de jogos a dinheiro.
 

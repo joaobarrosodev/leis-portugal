@@ -73,18 +73,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/159/2012/p/cons/20150709/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-69828951
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-69828951
-  retrieved_at: '2026-10-22T12:00:55Z'
+  retrieved_at: '2026-12-27T11:18:02Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 781ff97b6e9309a79833fadd40619fad90b240c561b64784c4d1c75d8f975e72
+  source_sha256: 73e0f11ed3efe93783de23b9ab39726d373ed3f4f0538e39f2bf5530242221f3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:55Z'
+  generated_at: '2026-12-27T11:18:02Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-159-2012.versoes.json.
 reuse:
   status: permitted
@@ -160,14 +160,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:55Z'
+  checked_at: '2026-12-27T11:18:02Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 159/2012
-
-Decreto-Lei n.º 159/2012
 
 de 24 de julho
 

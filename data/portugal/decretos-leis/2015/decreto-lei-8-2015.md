@@ -72,18 +72,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/8/2015/p/cons/20160308/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-66773628
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-66773628
-  retrieved_at: '2026-10-22T11:58:14Z'
+  retrieved_at: '2026-12-27T11:12:56Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 5254ca95bfc88abc996ec19e7db092e0f06652f1ca1db38fa707c205d1eb146b
+  source_sha256: 9ad2312c94e38aadd76c3c3d58a4ddd004a4251957717977ed348fd42e2d2c14
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:58:14Z'
+  generated_at: '2026-12-27T11:12:56Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-8-2015.versoes.json.
 reuse:
   status: permitted
@@ -141,16 +141,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:58:14Z'
+  checked_at: '2026-12-27T11:12:56Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 8/2015
-
-Decreto-Lei n.º 8/2015
-
-de 14 de janeiro
 
 O Governo procedeu, através do Decreto-Lei n.º 85-A/2012, de 5 de abril, à suspensão das normas que regulam a matéria relativa à antecipação da idade de acesso à pensão de velhice no âmbito do regime de flexibilização, como medida temporária destinada a promover a sustentabilidade do regime de pensões do sistema previdencial de segurança social.
 

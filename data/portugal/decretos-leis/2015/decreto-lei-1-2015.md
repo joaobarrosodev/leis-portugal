@@ -72,18 +72,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/1/2015/p/cons/20180802/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-66756775
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-66756775
-  retrieved_at: '2026-10-22T11:58:10Z'
+  retrieved_at: '2026-12-27T11:12:50Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: f7cc16e2b747cbd96d081562dafef05256882920d146c98533e0bc46c637ebdb
+  source_sha256: 8c30b702311a9f72e172020502aae8ce2b41885da53621ebb6b63ce38ee0843b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:58:10Z'
+  generated_at: '2026-12-27T11:12:50Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-1-2015.versoes.json.
 reuse:
   status: permitted
@@ -149,16 +149,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:58:10Z'
+  checked_at: '2026-12-27T11:12:50Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 1/2015
-
-Decreto-Lei n.º 1/2015
-
-de 6 de janeiro
 
 Da entrada em vigor da Lei n.º 67/2013, de 28 de agosto, que aprova a lei-quadro das entidades administrativas independentes com funções de regulação da atividade económica dos setores privado, público e cooperativo, doravante designada por lei-quadro das entidades reguladoras, resulta que os estatutos das entidades reguladoras existentes sejam adaptados por decreto-lei ao disposto na referida lei-quadro.
 

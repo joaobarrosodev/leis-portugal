@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/172-a/2014/p/cons/20150728/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-69878914
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-69878914
-  retrieved_at: '2026-10-22T12:00:57Z'
+  retrieved_at: '2026-12-27T11:18:07Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 7e9010c30d2fc23216fae645863010dc05c139c840ad9bf469a6d793e8c23ddf
+  source_sha256: 1a123c54245a5958efcdf55fbabeddeb3139c4496f326efcfa696924f90d0ffe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:57Z'
+  generated_at: '2026-12-27T11:18:07Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-172-a-2014.versoes.json.
 reuse:
   status: permitted
@@ -133,16 +133,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:57Z'
+  checked_at: '2026-12-27T11:18:07Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 172-A/2014
-
-Decreto-Lei n.º 172-A/2014
-
-de 14 de novembro
 
 Volvidos 31 anos após a publicação do Decreto-Lei n.º 119/83, de 25 de fevereiro, o setor social e solidário, representado pelas misericórdias, instituições de solidariedade social e mutualidades, vulgo Instituições Particulares de Solidariedade Social (IPSS) tem assumido uma posição de enorme preponderância no estabelecimento e desenvolvimento de um conjunto de respostas sociais, em todo o território nacional, alicerçado no quadro axiológico da solidariedade social e desenvolvendo-se num modelo de atuação que é revelador de uma abordagem mais humanista, mais próxima, menos dispendiosa para o Estado e mais benéfica para os cidadãos.
 

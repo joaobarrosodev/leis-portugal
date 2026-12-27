@@ -91,18 +91,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/213/2012/p/cons/20200331/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-62026961
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-62026961
-  retrieved_at: '2026-10-22T11:56:57Z'
+  retrieved_at: '2026-12-27T11:10:47Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: f35f27b08c9cb335317dd6c96e0e54b929d25f6f5874265bf1a4dd6558307ac2
+  source_sha256: 67ecea90e5b2a3dd38402fef673786a7acfd24560295f04ee01b78c62554973e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:57Z'
+  generated_at: '2026-12-27T11:10:47Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-213-2012.versoes.json.
 reuse:
   status: permitted
@@ -169,14 +169,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:57Z'
+  checked_at: '2026-12-27T11:10:47Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 213/2012
-
-Decreto-Lei n.º 213/2012
 
 de 25 de setembro
 

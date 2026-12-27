@@ -44,17 +44,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2026-12-20'
+  consolidation_date: '2026-12-15'
 version_history:
   file: decreto-lei-80-a-2023.versoes.json
-  count: 1
-  source_lastmod: '2026-09-15'
+  count: 2
+  source_lastmod: '2026-12-21'
   versions:
-  - date: '2026-12-20'
+  - date: '2023-09-06'
     amending: null
     amending_title: null
     changes: []
-    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
+  - date: '2026-12-15'
+    amending: pt:dre:1204392195:por
+    amending_title: Decreto-Lei n.º 230/2026
+    changes:
+    - Altera Anexo
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/80-a/2023/09/06/p/dre/pt/html
@@ -69,19 +73,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/80-a/2023/09/06/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-941993603
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-941993603
-  retrieved_at: '2026-12-20T09:51:57Z'
+  retrieved_at: '2026-12-27T10:52:24Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2026-09-15T00:00:00Z'
+  source_modified_at: '2026-12-21T00:00:00Z'
 integrity:
-  source_sha256: e39db4f94face52d7c64851ca34868c6469d619717837565fe2fe28c25b2e2a4
+  source_sha256: 89cdb784def4530205c0f3438ab5ff599bbc1efe64826b29bdd537afada4feb4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-20T09:51:57Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-80-a-2023.versoes.json.
+  generated_at: '2026-12-27T10:52:24Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-80-a-2023.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -105,6 +109,11 @@ relationships:
     n.º 171/2026, Série I de 2026-09-03
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/decreto-lei/175-2026-1166155908
   date: '2026-09-02'
+- type: amended_by
+  target: pt:dre:1204392195:por
+  label: Altera Anexo
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2026-1204392195
+  date: '2026-12-14'
 - type: cites
   target: pt:dre:178492:por
   label: null
@@ -146,7 +155,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-20T09:51:57Z'
+  checked_at: '2026-12-27T10:52:24Z'
   warnings: []
   errors: []
 ---
@@ -219,64 +228,34 @@ Pelo Primeiro-Ministro, Mariana Guimarães Vieira da Silva, Ministra da Presidê
 
 | Grupo de recrutamento | Requisitos de formação |
 | --- | --- |
-|  |  |
-| 120 - Inglês... | 80 créditos em Inglês. |
-| 200 - Português e Estudos Sociais/História... | Licenciatura em Educação Básica ou 80 créditos em Português ou 80 créditos em História. |
-| 210 - Português e Francês ... | 120 créditos (60 créditos em Português e 60 créditos em Francês). |
-| 220 - Português e Inglês... | 120 créditos (60 créditos em Português e 60 créditos em Inglês). |
-| 230 - Matemática e Ciências da Natureza... | Licenciatura em Educação Básica ou 80 créditos em Matemática ou 80 créditos em Ciências Naturais. |
-| 240 - Educação Visual e Tecnológica... | 120 créditos (50 a 70 em Educação Visual e 50 a 70 em Educação Tecnológica). |
-| 250 - Educação Musical... | 120 créditos (25 a 70 em Prática Instrumental e Vocal e 25 a 70 em Formação Musical e 25 a 70 em Ciências Musicais). |
-| 260 - Educação Física... | 120 créditos em Educação Física e Desporto. |
-| 290 - Educação Moral e Religiosa Católica... | 120 créditos em Ciências Religiosas ou Teologia. |
-| 300 - Português... | 80 créditos em Português. |
-| 310 - Latim e Grego... | 40 créditos em Latim e Estudos Clássicos. |
-| 320 - Francês... | 60 créditos em Francês. |
-| 330 - Inglês... | 60 créditos em Inglês. |
-| 340 - Alemão... | 60 créditos em Alemão. |
-| 350 - Espanhol... | 60 créditos em Espanhol. |
-| 360 - Língua Gestual Portuguesa... | 120 créditos em Língua Gestual Portuguesa. |
-| 400 - História... | 90 créditos em História. |
-| 410 - Filosofia... | 90 créditos em Filosofia. |
-| 420 - Geografia... | 90 créditos em Geografia. |
-| 430 - Economia e Contabilidade... | 120 créditos (50 a 70 em Economia e 50 a 70 em Contabilidade). |
-| 500 - Matemática... | 90 créditos em Matemática. |
-| 510 - Física e Química... | 120 créditos (50 a 70 em Física e 50 a 70 em Química). |
-| 520 - Biologia e Geologia... | 120 créditos (50 a 70 em Biologia e 50 a 70 em Geologia). |
-| 540 - Eletrotecnia... | 120 créditos (25 a 70 em Energias e 25 a 70 em Eletrónica e 25 a 70 em Automação). |
-| 550 - Informática... | 90 créditos em Informática. |
-| 560 - Ciências Agropecuárias... | 90 créditos em Ciências Agropecuárias. |
-| 600 - Artes Visuais... | 90 créditos em Artes Visuais. |
-| 620 - Educação Física... | 120 créditos em Educação Física e Desporto. |
+| 110 - 1.º Ciclo do Ensino Básico | Licenciatura em Educação Básica. |
+| 120 - Inglês | 80 créditos em Inglês. |
+| 200 - Português e Estudos Sociais/História | Licenciatura em Educação Básica ou 80 créditos em Português ou 80 créditos em História. |
+| 210 - Português e Francês | 120 créditos (60 créditos em Português e 60 créditos em Francês). |
+| 220 - Português e Inglês | 120 créditos (60 créditos em Português e 60 créditos em Inglês). |
+| 230 - Matemática e Ciências da Natureza | Licenciatura em Educação Básica ou 80 créditos em Matemática ou 80 créditos em Ciências Naturais. |
+| 240 - Educação Visual e Tecnológica | 120 créditos (50 a 70 em Educação Visual e 50 a 70 em Educação Tecnológica). |
+| 250 - Educação Musical | 120 créditos (25 a 70 em Prática Instrumental e Vocal e 25 a 70 em Formação Musical e 25 a 70 em Ciências Musicais). |
+| 260 - Educação Física | 120 créditos em Educação Física e Desporto. |
+| 290 - Educação Moral e Religiosa Católica | 120 créditos em Ciências Religiosas ou Teologia. |
+| 300 - Português | 80 créditos em Português. |
+| 310 - Latim e Grego | 40 créditos em Latim e Estudos Clássicos. |
+| 320 - Francês | 60 créditos em Francês. |
+| 330 - Inglês | 60 créditos em Inglês. |
+| 340 - Alemão | 60 créditos em Alemão. |
+| 350 - Espanhol | 60 créditos em Espanhol. |
+| 360 - Língua Gestual Portuguesa | 120 créditos em Língua Gestual Portuguesa. |
+| 400 - História | 90 créditos em História. |
+| 410 - Filosofia | 90 créditos em Filosofia. |
+| 420 - Geografia | 90 créditos em Geografia. |
+| 430 - Economia e Contabilidade | 120 créditos (50 a 70 em Economia e 50 a 70 em Contabilidade). |
+| 500 - Matemática | 90 créditos em Matemática. |
+| 510 - Física e Química | 120 créditos (50 a 70 em Física e 50 a 70 em Química). |
+| 520 - Biologia e Geologia | 120 créditos (50 a 70 em Biologia e 50 a 70 em Geologia). |
+| 540 - Eletrotecnia | 120 créditos (25 a 70 em Energias e 25 a 70 em Eletrónica e 25 a 70 em Automação). |
+| 550 - Informática | 90 créditos em Informática. |
+| 560 - Ciências Agropecuárias | 90 créditos em Ciências Agropecuárias. |
+| 600 - Artes Visuais | 90 créditos em Artes Visuais. |
+| 620 - Educação Física | 120 créditos em Educação Física e Desporto. |
 
-| Grupo de recrutamento | Requisitos de formação |
-| --- | --- |
-|  |  |
-| 120 - Inglês... | 80 créditos em Inglês. |
-| 200 - Português e Estudos Sociais/História... | Licenciatura em Educação Básica ou 80 créditos em Português ou 80 créditos em História. |
-| 210 - Português e Francês ... | 120 créditos (60 créditos em Português e 60 créditos em Francês). |
-| 220 - Português e Inglês... | 120 créditos (60 créditos em Português e 60 créditos em Inglês). |
-| 230 - Matemática e Ciências da Natureza... | Licenciatura em Educação Básica ou 80 créditos em Matemática ou 80 créditos em Ciências Naturais. |
-| 240 - Educação Visual e Tecnológica... | 120 créditos (50 a 70 em Educação Visual e 50 a 70 em Educação Tecnológica). |
-| 250 - Educação Musical... | 120 créditos (25 a 70 em Prática Instrumental e Vocal e 25 a 70 em Formação Musical e 25 a 70 em Ciências Musicais). |
-| 260 - Educação Física... | 120 créditos em Educação Física e Desporto. |
-| 290 - Educação Moral e Religiosa Católica... | 120 créditos em Ciências Religiosas ou Teologia. |
-| 300 - Português... | 80 créditos em Português. |
-| 310 - Latim e Grego... | 40 créditos em Latim e Estudos Clássicos. |
-| 320 - Francês... | 60 créditos em Francês. |
-| 330 - Inglês... | 60 créditos em Inglês. |
-| 340 - Alemão... | 60 créditos em Alemão. |
-| 350 - Espanhol... | 60 créditos em Espanhol. |
-| 360 - Língua Gestual Portuguesa... | 120 créditos em Língua Gestual Portuguesa. |
-| 400 - História... | 90 créditos em História. |
-| 410 - Filosofia... | 90 créditos em Filosofia. |
-| 420 - Geografia... | 90 créditos em Geografia. |
-| 430 - Economia e Contabilidade... | 120 créditos (50 a 70 em Economia e 50 a 70 em Contabilidade). |
-| 500 - Matemática... | 90 créditos em Matemática. |
-| 510 - Física e Química... | 120 créditos (50 a 70 em Física e 50 a 70 em Química). |
-| 520 - Biologia e Geologia... | 120 créditos (50 a 70 em Biologia e 50 a 70 em Geologia). |
-| 540 - Eletrotecnia... | 120 créditos (25 a 70 em Energias e 25 a 70 em Eletrónica e 25 a 70 em Automação). |
-| 550 - Informática... | 90 créditos em Informática. |
-| 560 - Ciências Agropecuárias... | 90 créditos em Ciências Agropecuárias. |
-| 600 - Artes Visuais... | 90 créditos em Artes Visuais. |
-| 620 - Educação Física... | 120 créditos em Educação Física e Desporto. |
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 230/2026 - Diário da República n.º 240/2026, Série I de 2026-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2026-1204392195), em vigor a partir de 2026-12-15.

@@ -102,18 +102,18 @@ source:
   metadata_url: https://data.dre.pt/eli/declrectif/52/2009/p/cons/20210809/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/declaracao-rectificacao/2009-67356360
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/declaracao-rectificacao/2009-67356360
-  retrieved_at: '2026-10-22T11:59:52Z'
+  retrieved_at: '2026-12-27T11:16:00Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 1186461421f68da0a2d9fcbc3b3fecd1b85adcc43eddd8b99c11841696092813
+  source_sha256: 367d3d0b2678ca7fe1f586cdc8ccf8e583d188180b8685638263e2b8a51f0847
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:52Z'
+  generated_at: '2026-12-27T11:16:00Z'
   notes: 3 versão(ões); histórico completo em declaracao-retificacao-52-2009.versoes.json.
 reuse:
   status: permitted
@@ -210,14 +210,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:52Z'
+  checked_at: '2026-12-27T11:16:00Z'
   warnings: []
   errors: []
 ---
 
 # Declaração de Rectificação n.º 52/2009
-
-Declaração de Rectificação n.º 52/2009
 
 Para os devidos efeitos se declara que a Lei n.º 31-A/2009, de 7 de Julho, que aprova a Lei de Defesa Nacional, publicada no Diário da República, 1.ª série, n.º 129 (suplemento), de 7 de Julho de 2009, foi por lapso publicada como lei e não como lei orgânica, não respeitando o disposto no n.º 1 do artigo 8.º da Lei n.º 74/98, de 11 de Novembro, alterada pelas Leis n.os 2/2005, de 24 de Janeiro, 26/2006, de 30 de Junho, e 42/2007, de 24 de Agosto, sobre a publicação, a identificação e o formulário dos diplomas, pelo que se corrige o lapso, atribuindo-lhe a designação de lei orgânica, com numeração própria e procedendo-se à sua republicação integral, com a seguinte rectificação:
 

@@ -1,0 +1,49 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:1482661:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/aviso/2012-1206979675",
+ "dre_path": "/dr/detalhe/aviso/10569-2012-1482661",
+ "source_lastmod": "2026-12-23",
+ "versions": [
+  {
+   "date": "2012-08-07",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1206984175"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1206984175",
+    "1206984075"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1206984175": {
+   "fragment_id": "1206979775",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 1141/2012 - Diário da República n.º 176/2012, Série II de 2012-09-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1141-2012-1513587), com efeitos a partir de 2012-08-07."
+   ],
+   "markdown": "Por despacho de 29 de junho de 2012 da Senhora Subdiretora-Geral, Leonor Carvalho Duarte, (por delegação de competência do Senhor Diretor-Geral) da Autoridade Tributária e Aduaneira, e após anuência do Instituto de Gestão da Fundo Social Europeu, I. P., foi autorizada a mobilidade interna na categoria de técnico superior, de [nome], no mapa de pessoal da Autoridade Tributária e Aduaneira, nos termos do disposto do n.º 2 do artigo 60.º da Lei n.º 12-A/2008 de 27 de fevereiro, com efeitos a 1 de setembro de 2012.\n\n> Retificado pelo/a [Declaração de Retificação n.º 1141/2012 - Diário da República n.º 176/2012, Série II de 2012-09-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1141-2012-1513587), com efeitos a partir de 2012-08-07."
+  },
+  "1206984075": {
+   "fragment_id": "1206983975",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "31 de julho de 2012. - O Chefe de Divisão, em regime de substituição, Manuel Pinheiro.\n\n206291873"
+  }
+ }
+}

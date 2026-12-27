@@ -41,11 +41,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2026-05-07'
+  consolidation_date: '2026-12-24'
 version_history:
   file: decreto-regulamentar-regional-12-2025-m.versoes.json
-  count: 4
-  source_lastmod: '2025-11-21'
+  count: 5
+  source_lastmod: '2026-12-23'
   versions:
   - date: '2025-09-01'
     amending: null
@@ -70,6 +70,11 @@ version_history:
     amending_title: Decreto Regulamentar Regional n.º 11/2026/M
     changes:
     - Altera Artigo 12.º
+  - date: '2026-12-24'
+    amending: pt:dre:1207368195:por
+    amending_title: Decreto Regulamentar Regional n.º 20/2026/M
+    changes:
+    - Altera Artigo 1.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/decregulreg/12/2025/m/cons/20260506/pt/html
@@ -84,19 +89,19 @@ source:
   metadata_url: https://data.dre.pt/eli/decregulreg/12/2025/m/cons/20260506/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2025-933788322
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2025-933788322
-  retrieved_at: '2026-10-22T13:37:07Z'
+  retrieved_at: '2026-12-27T10:54:10Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2025-11-21T00:00:00Z'
+  source_modified_at: '2026-12-23T00:00:00Z'
 integrity:
-  source_sha256: 25ea03be6408e7af8c6807c2643c7af221b0dc6d75f474a17b8da752740c8252
+  source_sha256: 5ee81b3154aacd0993c94b06a5b4c49689adf82ac88a426da4022f8cdd964df0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:37:07Z'
-  notes: 4 versão(ões); histórico completo em decreto-regulamentar-regional-12-2025-m.versoes.json.
+  generated_at: '2026-12-27T10:54:10Z'
+  notes: 5 versão(ões); histórico completo em decreto-regulamentar-regional-12-2025-m.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -130,6 +135,11 @@ relationships:
   label: Altera Artigo 12.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2026-1110002352
   date: '2026-05-06'
+- type: amended_by
+  target: pt:dre:1207368195:por
+  label: Altera Artigo 1.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195
+  date: '2026-12-23'
 - type: cites
   target: pt:dre:105657288:por
   label: null
@@ -175,7 +185,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:37:07Z'
+  checked_at: '2026-12-27T10:54:10Z'
   warnings: []
   errors: []
 ---
@@ -206,11 +216,13 @@ Assim, nos termos do n.º 1 do artigo 12.º do Decreto Regulamentar Regional n.�
 
 ###### Artigo 1.º — Natureza e missão
 
-1 - A Secretaria Regional das Finanças, designada abreviadamente no presente diploma por SRF, é o departamento do Governo Regional da Madeira a que se refere a alínea f) do artigo 1.º do Decreto Regulamentar Regional n.º 5/2025/M, de 5 de maio, que tem por missão definir, conduzir e executar a política regional nos domínios das finanças, orçamento, tesouro, contabilidade, assuntos fiscais, estatística, coordenação geral dos fundos comunitários, Centro Internacional de Negócios da Madeira, Registo Internacional de Navios da Madeira, património, informática, comunicações, conformidade digital, proteção de dados, cibersegurança, inspeção e controlo financeiro, administração pública, incluindo a administração pública do Porto Santo, modernização administrativa, assuntos europeus, autarquias locais, planeamento regional e coordenação de políticas públicas, Programa Estudante Insular, subsídio social de mobilidade do transporte marítimo e aéreo com o Porto Santo e comunicações.
+1 - A Secretaria Regional das Finanças, designada abreviadamente no presente diploma por SRF, é o departamento do Governo Regional da Madeira a que se refere a alínea f) do artigo 1.º do Decreto Regulamentar Regional n.º 5/2025/M, de 5 de maio, que tem por missão definir, conduzir e executar a política regional nos domínios das finanças, orçamento, tesouro, contabilidade, assuntos fiscais, estatística, coordenação geral dos fundos comunitários, Centro Internacional de Negócios da Madeira, Registo Internacional de Navios da Madeira, património, informática, comunicações, conformidade digital, proteção de dados, cibersegurança, inspeção e controlo financeiro, administração pública, incluindo a administração pública do Porto Santo, modernização administrativa, assuntos europeus, autarquias locais, planeamento regional e coordenação de políticas públicas e comunicações.
 
 2 - No domínio da política de finanças públicas e respetiva sustentabilidade, a SRF tem por missão especial promover a gestão racional dos recursos públicos, com vista a garantir a economia de meios e o aumento da eficiência e eficácia dos recursos e proceder à coordenação intersetorial no desenvolvimento das políticas públicas, nomeadamente nas áreas com maior impacto orçamental.
 
 3 - A SRF tem ainda por missão assegurar o exercício da função de acionista da Região Autónoma da Madeira nas empresas públicas regionais, nos termos dos artigos 35.º e 36.º do regime jurídico do setor empresarial da Região Autónoma da Madeira, aprovado pelo Decreto Legislativo Regional n.º 15/2021/M, de 30 de junho.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar Regional n.º 20/2026/M - Diário da República n.º 247/2026, Série I de 2026-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195), em vigor a partir de 2026-12-24, com efeitos a partir de 2027-01-01.
 
 ###### Artigo 2.º — Atribuições
 

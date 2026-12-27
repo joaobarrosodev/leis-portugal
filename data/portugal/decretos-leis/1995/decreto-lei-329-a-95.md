@@ -86,18 +86,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/329-a/1995/p/cons/19980825/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-65938825
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-65938825
-  retrieved_at: '2026-10-22T11:57:26Z'
+  retrieved_at: '2026-12-27T11:11:39Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 4fe1247e80a40b89c5d958c9492b3528c5138ee483164b0907f1658b0e630427
+  source_sha256: 51922965e6b5f028132483a3c51a883ae8e00808a8205b4c9c1e2f7aed1bc71b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:26Z'
+  generated_at: '2026-12-27T11:11:39Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-329-a-95.versoes.json.
 reuse:
   status: permitted
@@ -176,14 +176,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:26Z'
+  checked_at: '2026-12-27T11:11:39Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 329-A/95
-
-Decreto-Lei n.º 329-A/95
 
 de 12 de Dezembro
 

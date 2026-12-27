@@ -90,18 +90,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/73/2013/p/cons/20190401/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-67657063
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-67657063
-  retrieved_at: '2026-10-22T12:00:39Z'
+  retrieved_at: '2026-12-27T11:17:34Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 32756a1f92d1a4b7bcfe6e43b848341cd4b0778f1bf036886468cf559af5d3fe
+  source_sha256: ae085186120e2e341de1b0168111b3d05a389d82bef18dc65cc6026bc64f1daa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:39Z'
+  generated_at: '2026-12-27T11:17:34Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-73-2013.versoes.json.
 reuse:
   status: permitted
@@ -198,14 +198,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:39Z'
+  checked_at: '2026-12-27T11:17:34Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 73/2013
-
-Decreto-Lei n.º 73/2013
 
 de 31 de maio
 
@@ -226,6 +224,8 @@ Assim:
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
 > Nota: [Decreto-Lei n.º 45/2019 - Diário da República n.º 64/2019, Série I de 2019-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2019-121748967) Até à entrada em funcionamento das estruturas operacionais referidas no artigo 38.º do Decreto-Lei n.º 45/2019, de 1 de abril mantêm-se as previstas nos artigos 18.º e 20.º do Decreto-Lei n.º 73/2013, de 31 de maio, na sua redação atual, aplicando-se-lhe o regime aí previsto, com as necessárias adaptações. Até à aprovação da portaria a que se refere o artigo 21.º da Lei n.º 4/2004, de 15 de janeiro, na sua redação atual, mantém-se a estrutura nuclear estabelecida no âmbito do Decreto-Lei n.º 73/2013, de 31 de maio, na sua redação atual.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 45/2019 - Diário da República n.º 64/2019, Série I de 2019-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2019-121748967), em vigor a partir de 2019-04-02
 
 ###### Artigo 1.º — Natureza
 

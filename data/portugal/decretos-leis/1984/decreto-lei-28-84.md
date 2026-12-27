@@ -143,7 +143,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/28/1984/p/cons/20240115/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1984-34569075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1984-34569075
-  retrieved_at: '2026-10-22T11:53:26Z'
+  retrieved_at: '2026-12-27T11:06:20Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -154,7 +154,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:53:26Z'
+  generated_at: '2026-12-27T11:06:20Z'
   notes: 11 versão(ões); histórico completo em decreto-lei-28-84.versoes.json.
 reuse:
   status: permitted
@@ -234,7 +234,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:53:26Z'
+  checked_at: '2026-12-27T11:06:20Z'
   warnings: []
   errors: []
 ---
@@ -350,6 +350,18 @@ Trata-se de uma pena prevista em algumas legislações europeias e recomendada, 
 Assim:
 
 No uso da autorização legislativa conferida pelos artigos 1.º, alínea a), 2.º e 4.º, alínea a), da Lei n.º 12/83, de 24 de Agosto, o Governo decreta, nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o seguinte:
+
+> Alterado pelo/a [Lei n.º 20/2008 - Diário da República n.º 78/2008, Série I de 2008-04-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2008-249978), em vigor a partir de 2008-04-26
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 70/2007 - Diário da República n.º 60/2007, Série I de 2007-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2007-520472), em vigor a partir de 2007-04-25
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 81/2002 - Diário da República n.º 79/2002, Série I-A de 2002-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2002-301260), em vigor a partir de 2002-04-05
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 108/2001 - Diário da República n.º 276/2001, Série I-A de 2001-11-28](https://diariodarepublica.pt/dr/detalhe/lei/108-2001-568551), em vigor a partir de 2002-01-01
+
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 143/2001 - Diário da República n.º 97/2001, Série I-A de 2001-04-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2001-165020), em vigor a partir de 2001-05-26
+
+> Alterado pelo/a [Declaração - Diário da República n.º 77/1984, Suplemento n.º 2, Série I de 1984-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1984-631459), em vigor a partir de 1984-03-31
 
 ### Capítulo I — Princípios gerais
 

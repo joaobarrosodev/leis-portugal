@@ -1,0 +1,49 @@
+{
+ "schema": "leis-portugal/versoes/1",
+ "id": "pt:dre:3541709:por",
+ "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/aviso/2012-1206984975",
+ "dre_path": "/dr/detalhe/aviso/6278-2012-3541709",
+ "source_lastmod": "2026-12-21",
+ "versions": [
+  {
+   "date": "2012-05-09",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1206985575"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "1206985575",
+    "1206985375"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+  }
+ ],
+ "fragments": {
+  "1206985575": {
+   "fragment_id": "1206985075",
+   "type": 15,
+   "heading": "Ato",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 1264/2012 - Diário da República n.º 192/2012, Série II de 2012-10-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1264-2012-1520555), com efeitos a partir de 2012-05-09."
+   ],
+   "markdown": "Por despacho de 11 de abril de 2012, da Senhora Subdiretora-Geral, Leonor Carvalho Duarte, (por delegação de competências do Senhor Diretor-Geral) da Autoridade Tributária e Aduaneira, e após anuência do Agrupamento de Escolas de Pampilhosa da Serra, foi autorizada a mobilidade interna na categoria de assistente operacional, de [nome], no mapa de pessoal da Autoridade Tributária e Aduaneira, para exercer funções no Serviço de Finanças de Arganil, nos termos do disposto do n.º 2 do artigo 60.º da Lei n.º 12-A/2008, de 27 de fevereiro, na redação dada pelo artigo 18.º da Lei n.º 3-B/2010, de 28 de abril, com efeitos a 1 de novembro de 2012.\n\n> Retificado pelo/a [Declaração de Retificação n.º 1264/2012 - Diário da República n.º 192/2012, Série II de 2012-10-03](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1264-2012-1520555), com efeitos a partir de 2012-05-09."
+  },
+  "1206985375": {
+   "fragment_id": "1206985275",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "30 de abril de 2012. - O Chefe de Divisão, em regime de substituição, Manuel Pinheiro.\n\n206037849"
+  }
+ }
+}

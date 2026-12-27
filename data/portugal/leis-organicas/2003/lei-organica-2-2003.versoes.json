@@ -202,7 +202,8 @@
     "51737475",
     "51737575",
     "45462975"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -211,8 +212,10 @@
    "type": 15,
    "heading": "Diploma — Lei dos Partidos Políticos",
    "in_force_from": "2008-05-15",
-   "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, a lei orgânica seguinte:"
+   "changed_by": [
+    "Alterado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2008 - Diário da República n.º 93/2008, Série I de 2008-05-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2008-249195), em vigor a partir de 2008-05-15"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, a lei orgânica seguinte:\n\n> Alterado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2008 - Diário da República n.º 93/2008, Série I de 2008-05-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2008-249195), em vigor a partir de 2008-05-15"
   },
   "45457775": {
    "fragment_id": "35408075",

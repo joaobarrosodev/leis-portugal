@@ -75,18 +75,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/701-b/2008/p/cons/20170831/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-56873988
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-56873988
-  retrieved_at: '2026-10-22T11:55:11Z'
+  retrieved_at: '2026-12-27T11:08:25Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 00f4466c0145e4d77d6028573f93dccd18716ba1d8c10b7210ee7ef2cbe62a10
+  source_sha256: c63ecb0d0134381e37f266d47da9d889b3281a82c10e5a20fde8a5ac6e31a646
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:55:11Z'
+  generated_at: '2026-12-27T11:08:25Z'
   notes: 3 versão(ões); histórico completo em portaria-701-b-2008.versoes.json.
 reuse:
   status: permitted
@@ -125,14 +125,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:55:11Z'
+  checked_at: '2026-12-27T11:08:25Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 701-B/2008
-
-Portaria n.º 701-B/2008
 
 de 29 de Julho
 
@@ -143,6 +141,8 @@ Cabe, assim, nomear as entidades cujos representantes integrarão a comissão de
 Assim:
 
 Ao abrigo do disposto no n.º 2 do artigo 17.º do Decreto-Lei n.º 18/2008, de 29 de Janeiro, manda o Governo, pelos Ministros de Estado e das Finanças e das Obras Públicas, Transportes e Comunicações, o seguinte:
+
+> Revogado pelo/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 
 ###### Artigo 1.º — Nomeação da comissão de acompanhamento
 

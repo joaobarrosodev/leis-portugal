@@ -82,18 +82,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/98/2012/p/cons/20160804/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-67271338
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-67271338
-  retrieved_at: '2026-10-22T11:59:31Z'
+  retrieved_at: '2026-12-27T11:15:14Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 1a6ce1f30865e393eaf9da3f98eb5308c4610c452dad4bfd3ed9489a5f655159
+  source_sha256: ec829ed27ed22425a9ec5206b46c7ebf557fdaaef811cbcf78ee428d277f46f4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:31Z'
+  generated_at: '2026-12-27T11:15:14Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-98-2012.versoes.json.
 reuse:
   status: permitted
@@ -136,14 +136,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:31Z'
+  checked_at: '2026-12-27T11:15:14Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 98/2012
-
-Decreto-Lei n.º 98/2012
 
 de 3 de maio
 
@@ -164,6 +162,8 @@ Finalmente, estabelece-se a imperatividade do regime aprovado.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 22/2016 - Diário da República n.º 149/2016, Série I de 2016-08-04](https://diariodarepublica.pt/dr/detalhe/lei/22-2016-75099097), em vigor a partir de 2017-01-01
 
 ###### Artigo 1.º — Objeto
 

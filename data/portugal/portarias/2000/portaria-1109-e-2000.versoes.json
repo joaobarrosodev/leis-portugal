@@ -3,7 +3,7 @@
  "id": "pt:dre:554466:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2000-1005970515",
  "dre_path": "/dr/detalhe/portaria/1109-e-2000-554466",
- "source_lastmod": "2026-12-11",
+ "source_lastmod": "2026-12-21",
  "versions": [
   {
    "date": "2001-09-20",
@@ -30,6 +30,56 @@
     "1006317575",
     "1006317775",
     "1006317975",
+    "1006318175",
+    "1006318375",
+    "1006318575",
+    "1006318775",
+    "1203438475",
+    "1006319175",
+    "1006319375",
+    "1006319575",
+    "1006319775",
+    "1006319975",
+    "1006320175",
+    "1006320375",
+    "1006320575",
+    "1006320775",
+    "1006320975",
+    "1006321175",
+    "1006321375",
+    "1006321575",
+    "1006321775",
+    "1006321975",
+    "1006322175",
+    "1006322375",
+    "1006322575"
+   ]
+  },
+  {
+   "date": "2002-04-16",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:303384:por",
+     "title": "Portaria n.º 387/2002",
+     "published": "2002-04-11",
+     "dre_path": "/dr/detalhe/portaria/387-2002-303384"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 4.º"
+   ],
+   "fragments": [
+    "1006316575",
+    "1204387575",
+    "1204391075",
+    "1006316775",
+    "1006316975",
+    "1006317175",
+    "1006317375",
+    "1006317575",
+    "1006317775",
+    "1204442675",
     "1006318175",
     "1006318375",
     "1006318575",
@@ -323,6 +373,16 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "###### Artigo 24.º — Candidaturas já apresentadas\n\nO disposto no presente Regulamento aplica-se às candidaturas apresentadas ao abrigo da Portaria n.º 533-H/2000, de 1 de Agosto, e ainda não contratadas, relativamente às quais o limite previsto na alínea b) do n.º 1 do artigo 4.º é de 8 UDE."
+  },
+  "1204442675": {
+   "fragment_id": "1006317875",
+   "type": 11,
+   "heading": "Artigo 4.º — Condições de acesso",
+   "in_force_from": "2002-04-16",
+   "changed_by": [
+    "Alterado pelo/a Artigo 1.º do/a [Portaria n.º 387/2002 - Diário da República n.º 85/2002, Série I-B de 2002-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/387-2002-303384), em vigor a partir de 2002-04-16."
+   ],
+   "markdown": "###### Artigo 4.º — Condições de acesso\n\n1 - Os apoios previstos neste Regulamento são concedidos às explorações que reúnam, cumulativamente, as seguintes condições:\n\na) A mão-de-obra utilizada seja, em pelo menos 50%, de tipo familiar;\n\nb) Tenha uma dimensão económica igual ou inferior a 6 UDE;\n\nc) Tenha viabilidade económica, entendendo-se como tal aquela em que o valor acrescentado bruto a custo de factores (VABcf), tendo em conta todas as actividades cujos investimentos são elegíveis no âmbito desta acção, seja superior a zero;\n\nd) Cumpra as normas comunitárias relativas ao ambiente, higiene e bem-estar animal;\n\ne) Não tenha beneficiado de ajudas no âmbito da medida n.º 1 do Programa AGRO.\n\n2 - As explorações agrícolas que não satisfaçam as condições referidas nas alíneas c) e d) do número anterior podem apresentar uma candidatura até 31 de Dezembro de 2002 desde que a mesma envolva investimentos que visem permitir a satisfação daquelas condições num prazo máximo de três anos a contar a partir da data da decisão de atribuição de ajudas.\n\n3 - As condições previstas nas alíneas c), d) e e) do n.º 1 não se aplicam às candidaturas que recorram exclusivamente às ajudas previstas no capítulo III.\n\n4 - Ficam excluídas as explorações exclusivamente florestais.\n\n> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 387/2002 - Diário da República n.º 85/2002, Série I-B de 2002-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/387-2002-303384), em vigor a partir de 2002-04-16."
   }
  },
  "unavailable_dates": [

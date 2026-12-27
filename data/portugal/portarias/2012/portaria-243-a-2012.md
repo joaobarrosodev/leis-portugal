@@ -89,7 +89,7 @@ source:
   metadata_url: https://data.dre.pt/eli/port/243-a/2012/p/cons/20180820/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-67401250
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-67401250
-  retrieved_at: '2026-10-22T12:00:12Z'
+  retrieved_at: '2026-12-27T11:16:43Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -100,7 +100,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:12Z'
+  generated_at: '2026-12-27T11:16:43Z'
   notes: 5 versão(ões); histórico completo em portaria-243-a-2012.versoes.json.
 reuse:
   status: permitted
@@ -179,7 +179,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:12Z'
+  checked_at: '2026-12-27T11:16:43Z'
   warnings: []
   errors: []
 ---
@@ -203,6 +203,8 @@ Ao abrigo do disposto nos n.os 3 do artigo 6.º e 6 do artigo 23.º, ambos do De
 Manda o Governo, pelo Ministro da Educação e Ciência, o seguinte:
 
 > Nota: [Artigo 48.º, Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275) O presente diploma é revogado pela Portaria n.º 232-A/2018, nos termos do seu artigo 48.º
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21
 
 ### Capítulo I — Objeto, organização e funcionamento
 

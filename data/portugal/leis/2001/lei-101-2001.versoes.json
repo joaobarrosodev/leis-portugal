@@ -97,7 +97,8 @@
     "67577354",
     "67577355",
     "67577356"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -107,7 +108,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 101/2001\n\nde 25 de Agosto\n\nRegime jurídico das acções encobertas para fins de prevenção e investigação criminal\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
   },
   "67577349": {
    "fragment_id": "67579539",

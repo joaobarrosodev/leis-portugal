@@ -197,7 +197,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/176/2003/p/cons/20260525/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34567175
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2003-34567175
-  retrieved_at: '2026-10-22T11:53:31Z'
+  retrieved_at: '2026-12-27T11:06:38Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -208,7 +208,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:53:31Z'
+  generated_at: '2026-12-27T11:06:38Z'
   notes: 18 versão(ões); histórico completo em decreto-lei-176-2003.versoes.json.
 reuse:
   status: permitted
@@ -370,7 +370,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:53:31Z'
+  checked_at: '2026-12-27T11:06:38Z'
   warnings: []
   errors: []
 ---
@@ -420,6 +420,10 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 Assim:
 
 No desenvolvimento do regime jurídico estabelecido pela Lei n.º 32/2002, de 20 de Dezembro, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 41/2006 - Diário da República n.º 37/2006, Série I-A de 2006-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2006-677047), em vigor a partir de 2006-03-01
+
+> Alterado pelo/a [Declaração de Rectificação n.º 11-G/2003 - Diário da República n.º 226/2003, Suplemento n.º 1, Série I-A de 2003-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-g-2003-647727), em vigor a partir de 2003-10-01
 
 ### Capítulo I — Disposições gerais
 
@@ -703,8 +707,6 @@ d) Ter aproveitamento escolar durante a frequência do ensino secundário ou de 
 
 8 - Os efeitos decorrentes da reavaliação, prevista no número anterior, produzem-se a partir do mês seguinte àquele em que ocorreram os factos determinantes da alteração do escalão.
 
-> Nota: [Artigo 3.º, Decreto-Lei n.º 56/2022 - Diário da República n.º 160/2022, Série I de 2022-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2022-192209136) determina que o disposto no presente artigo, com a redação introduzida pelo decreto-lei n.º 56/2022, de 19 de agosto: a) se aplica às prestações familiares em curso e aos requerimentos que estejam dependentes de decisão por parte da entidade gestora, à data da entrada em vigor do presente decreto-lei; b) Implica a reavaliação oficiosa dos escalões de rendimentos dos agregados familiares dos titulares das prestações familiares.
-
 > Alterado pelo/a Artigo 276.º do/a [Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192), em vigor a partir de 2023-01-01, produz efeitos a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2022 - Diário da República n.º 160/2022, Série I de 2022-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2022-192209136), em vigor a partir de 2022-08-20, produz efeitos a partir de 2022-07-01
@@ -730,8 +732,6 @@ d) Ter aproveitamento escolar durante a frequência do ensino secundário ou de 
 2 - A majoração prevista no número anterior é efetuada nos termos a fixar em portaria.
 
 3 - O disposto no número anterior não prejudica a aplicação das regras estabelecidas no artigo 19.º, relativas ao início das prestações.
-
-> Nota: [Artigo 3.º, Portaria n.º 161/2016 - Diário da República n.º 111/2016, Série I de 2016-06-09](https://diariodarepublica.pt/dr/detalhe/portaria/161-2016-74661192) Os montantes mensais da majoração do abono de família para crianças e jovens nas famílias mais numerosas têm por referência os valores desta prestação fixados no artigo anterior e são, consoante o caso, os seguintes: a) Para criança inserida em agregados familiares com dois titulares de abono nas condições previstas na alínea a) do n.º 1 do artigo 14.º-A do Decreto-Lei n.º 176/2003, de 2 de agosto: i) (euro) 30,07, em relação ao 2.º escalão de rendimentos; ii) (euro) 27,21, em relação ao 3.º escalão de rendimentos; b) Para criança inserida em agregados familiares com mais de dois titulares de abono nas condições previstas na alínea b) do n.º 1 do artigo 14.º-A do Decreto-Lei n.º 176/2003, de 2 de agosto: i) (euro) 60,14, em relação ao 2.º escalão de rendimentos; ii) (euro) 54,42, em relação ao 3.º escalão de rendimentos.
 
 > Alterado pelo/a Artigo 251.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 

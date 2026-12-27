@@ -173,7 +173,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/308/2007/p/cons/20240702/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34564575
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34564575
-  retrieved_at: '2026-10-22T11:53:10Z'
+  retrieved_at: '2026-12-27T11:06:06Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -184,7 +184,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:53:10Z'
+  generated_at: '2026-12-27T11:06:06Z'
   notes: 8 versão(ões); histórico completo em decreto-lei-308-2007.versoes.json.
 reuse:
   status: permitted
@@ -268,16 +268,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:53:10Z'
+  checked_at: '2026-12-27T11:06:06Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 308/2007
-
-Decreto-Lei n.º 308/2007
-
-de 3 de Setembro
 
 O incentivo ao arrendamento por jovens (IAJ) foi criado pelo Decreto-Lei n.º 162/92, de 5 de Agosto, com o objectivo de facilitar aos jovens o acesso à habitação no regime de arrendamento e criar condições favoráveis à mobilidade residencial, enquanto factores fundamentais para o desenvolvimento equilibrado das comunidades.
 
@@ -304,6 +300,8 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas, a Comiss�
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 61-A/2008 - Diário da República n.º 62/2008, Suplemento n.º 1, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-a-2008-260917), em vigor a partir de 2008-03-29
 
 ## Título I — Programa Porta 65
 

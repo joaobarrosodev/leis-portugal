@@ -62,18 +62,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/198-a/2014/p/cons/20150216/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-66936912
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2014-66936912
-  retrieved_at: '2026-10-22T11:58:31Z'
+  retrieved_at: '2026-12-27T11:13:23Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: e9926fafc763594dd211384c8e4e5e58dd324ababb79d2253c5f1bac07d62da8
+  source_sha256: e50a28719dd021a44cb6e2c89be63aa33804dc3094f5cc56a163dff5ac617d7e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:58:31Z'
+  generated_at: '2026-12-27T11:13:23Z'
   notes: 2 versão(ões); histórico completo em portaria-198-a-2014.versoes.json.
 reuse:
   status: permitted
@@ -105,16 +105,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:58:31Z'
+  checked_at: '2026-12-27T11:13:23Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 198-A/2014
-
-Portaria n.º 198-A/2014
-
-de 2 de outubro
 
 O Decreto-Lei n.º 81/2008, de 16 de maio, que estabelece o enquadramento nacional dos apoios a conceder ao setor da pesca no âmbito do Programa Operacional Pesca 2007-2013 (PROMAR), do Fundo Europeu das Pescas (FEP), alterado pelos Decretos-Lei n.º 128/2009, de 28 de maio, n.º 37/2010, de 20 de abril e n.º 16/2013, de 28 de janeiro, estatui, na alínea a) do n.º 2 do artigo 3.º, que, para o continente, as diversas medidas nele previstas são objeto de regulamentação através de portaria do membro do Governo responsável pelo setor das pescas.
 

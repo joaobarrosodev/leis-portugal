@@ -109,7 +109,7 @@ source:
   metadata_url: https://data.dre.pt/eli/leiorg/1/2006/p/cons/20250127/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2006-34576075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2006-34576075
-  retrieved_at: '2026-10-22T11:53:54Z'
+  retrieved_at: '2026-12-27T11:06:51Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -120,7 +120,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:53:54Z'
+  generated_at: '2026-12-27T11:06:51Z'
   notes: 3 versão(ões); histórico completo em lei-organica-1-2006.versoes.json.
 reuse:
   status: permitted
@@ -178,7 +178,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:53:54Z'
+  checked_at: '2026-12-27T11:06:51Z'
   warnings: []
   errors: []
 ---
@@ -186,6 +186,8 @@ validation:
 # Lei Orgânica n.º 1/2006
 
 A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, a seguinte lei orgânica:
+
+> Alterado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 1/2009 - Diário da República n.º 12/2009, Série I de 2009-01-19](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2009-602689), em vigor a partir de 2009-01-20
 
 ## Título I — Capacidade eleitoral
 

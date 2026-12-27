@@ -78,6 +78,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e
   date: '2007-11-16'
+- type: cited_by
+  target: pt:dre:2211884:por
+  label: null
+  source: null
 - type: cites
   target: celex:32007R0105
   label: null

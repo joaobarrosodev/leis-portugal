@@ -288,7 +288,8 @@
     "66801841",
     "66801842",
     "66801843"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -298,7 +299,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 4/2007\n\nde 16 de Janeiro\n\nAprova as bases gerais do sistema de segurança social\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
   },
   "66793915": {
    "fragment_id": "66798714",

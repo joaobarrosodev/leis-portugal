@@ -169,7 +169,7 @@ source:
   metadata_url: https://data.dre.pt/eli/decregul/1-a/2011/p/cons/20251209/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2011-56720826
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar/2011-56720826
-  retrieved_at: '2026-10-22T11:55:13Z'
+  retrieved_at: '2026-12-27T11:08:37Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -180,7 +180,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:55:13Z'
+  generated_at: '2026-12-27T11:08:37Z'
   notes: 10 versão(ões); histórico completo em decreto-regulamentar-1-a-2011.versoes.json.
 reuse:
   status: permitted
@@ -304,7 +304,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:55:13Z'
+  checked_at: '2026-12-27T11:08:37Z'
   warnings: []
   errors: []
 ---
@@ -911,15 +911,11 @@ b) Anualmente, no prazo legal para a entrega da declaração fiscal, através do
 
 A aplicação da taxa contributiva prevista no n.º 4 do artigo 168.º do Código, por força do disposto no n.º 2 do artigo anterior, produz efeitos a partir do mês em que é feita a declaração e deixa de ser aplicável a partir do mês seguinte ao da declaração de mudança da forma do exercício de atividade.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 6/2013 - Diário da República n.º 199/2013, Série I de 2013-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2013-494803), em vigor a partir de 2013-10-16
-
 ###### Artigo 54.º-C — Exclusão do regime
 
 1 - Para efeitos de aplicação do artigo 139.º do Código, sempre que os elementos que determinam a exclusão do regime dos trabalhadores independentes não sejam do conhecimento da instituição de segurança social, os trabalhadores independentes devem requerer a sua exclusão.
 
 2 - O trabalhador independente é responsável pela comunicação das situações determinantes da cessação de exclusão até ao final do mês em que as mesmas ocorrerem, sem prejuízo da sua verificação oficiosa pelos serviços da segurança social competentes, designadamente por troca de informação com as entidades que disponibilizam os rendimentos determinantes da verificação da exclusão.
-
-> Aditado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 6/2018 - Diário da República n.º 125/2018, Série I de 2018-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2018-115620692), em vigor a partir de 2018-07-03, produz efeitos a partir de 2019-01-01
 
 ###### Artigo 55.º — Opção das cooperativas pelo regime dos trabalhadores independentes
 
@@ -967,8 +963,6 @@ e) Dissolução da união de facto.
 
 O requerimento previsto no artigo 146.º do Código é efetuado nos momentos previstos para a declaração trimestral de rendimentos dos trabalhadores independentes.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 6/2018 - Diário da República n.º 125/2018, Série I de 2018-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2018-115620692), em vigor a partir de 2018-07-03, produz efeitos a partir de 2019-01-01
-
 ###### Artigo 57.º-B — Obrigação declarativa
 
 1 - As declarações previstas nos n.os 1 e 5 do artigo 151.º-A do Código são efetuadas eletronicamente no sítio da Internet da segurança social e consideram-se entregues na data em que são submetidas com sucesso no sistema de informação da segurança social.
@@ -983,21 +977,15 @@ O requerimento previsto no artigo 146.º do Código é efetuado nos momentos pre
 
 6 - As instituições de segurança social podem exigir a confirmação dos elementos constantes da declaração que lhes suscitem dúvidas, solicitando, para o efeito, provas adicionais das declarações prestadas.
 
-> Aditado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 6/2018 - Diário da República n.º 125/2018, Série I de 2018-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2018-115620692), em vigor a partir de 2018-07-03, produz efeitos a partir de 2019-01-01
-
 ###### Artigo 57.º-C — Opção pelo regime de apuramento trimestral
 
 Exercida a opção nos termos do n.º 3 do artigo 164.º do Código, o trabalhador deve efetuar a primeira declaração trimestral em janeiro, relativa aos rendimentos obtidos no último trimestre do ano civil anterior, para efeitos de determinação do rendimento relevante a considerar no primeiro trimestre.
-
-> Aditado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 6/2018 - Diário da República n.º 125/2018, Série I de 2018-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2018-115620692), em vigor a partir de 2018-07-03, produz efeitos a partir de 2019-01-01
 
 ###### Artigo 57.º-D — Contabilidade organizada
 
 1 - Nas situações de início ou reinício de atividade, a determinação do rendimento relevante nos termos do n.º 3 do artigo 162.º do Código é aplicável apenas após o conhecimento, pelos serviços competentes da segurança social, da correspondente declaração de imposto sobre o rendimento das pessoas singulares, comunicada pela entidade tributária competente.
 
 2 - Até ao momento do conhecimento previsto no número anterior, o rendimento relevante é apurado nos termos do n.º 1 do artigo 162.º do Código.
-
-> Aditado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 6/2018 - Diário da República n.º 125/2018, Série I de 2018-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2018-115620692), em vigor a partir de 2018-07-03, produz efeitos a partir de 2019-01-01
 
 ###### Artigo 58.º — Declaração anual da atividade
 
@@ -1354,8 +1342,6 @@ d) Do grau de liquidez da garantia.
 ###### Artigo 81.º-A — Juros de mora
 
 Para efeitos do disposto nos artigos 187.º e 211.º do Código, o cálculo de juros de mora tem lugar desde a data em que deveria ter sido cumprida a obrigação contributiva até à data do pagamento da dívida, e interrompe-se ou suspende-se nos mesmos termos.
-
-> Aditado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 6/2018 - Diário da República n.º 125/2018, Série I de 2018-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2018-115620692), em vigor a partir de 2018-07-03, produz efeitos a partir de 2018-07-01
 
 #### Secção II — Situação contributiva
 

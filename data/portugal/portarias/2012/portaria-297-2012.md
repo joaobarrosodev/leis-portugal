@@ -118,18 +118,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/297/2012/p/cons/20161229/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-69927769
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-69927769
-  retrieved_at: '2026-10-22T12:01:11Z'
+  retrieved_at: '2026-12-27T11:18:38Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: ebd281490807edb00dc16e3b1147f3b004c8e8fafab2f01014234f10c39b952a
+  source_sha256: 23f2f26c769eacc1d067032e502c268909a9a50c4c1ffb0f490e242155bc703b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:01:11Z'
+  generated_at: '2026-12-27T11:18:38Z'
   notes: 5 versão(ões); histórico completo em portaria-297-2012.versoes.json.
 reuse:
   status: permitted
@@ -226,14 +226,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:01:11Z'
+  checked_at: '2026-12-27T11:18:38Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 297/2012
-
-Portaria n.º 297/2012
 
 de 28 de setembro
 
@@ -264,6 +262,10 @@ Ao abrigo do disposto nas alíneas h) do artigo 2.º, d) do n.º 1 do artigo 3.�
 > Nota: [Artigo 3.º, Portaria n.º 136-A/2014 - Diário da República n.º 126/2014, 1º Suplemento, Série I de 2014-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/136-a-2014-25345133) A presente Portaria aplica-se apenas às candidaturas apresentadas após a sua entrada em vigor.
 
 > Nota: [Artigo 4.º, Portaria n.º 227/2013 - Diário da República n.º 133/2013, Série I de 2013-07-12](https://diariodarepublica.pt/dr/detalhe/portaria/227-2013-497873) A presente Portaria aplica-se apenas às candidaturas apresentadas após a sua entrada em vigor.
+
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 339/2016 - Diário da República n.º 249/2016, Série I de 2016-12-29](https://diariodarepublica.pt/dr/detalhe/portaria/339-2016-105643545), em vigor a partir de 2019-12-30
+
+> Republicado pelo/a Artigo 6.º do/a [Portaria n.º 227/2013 - Diário da República n.º 133/2013, Série I de 2013-07-12](https://diariodarepublica.pt/dr/detalhe/portaria/227-2013-497873), em vigor a partir de 2013-07-13
 
 ### Capítulo I — Disposições gerais
 

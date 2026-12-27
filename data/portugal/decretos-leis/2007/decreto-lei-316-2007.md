@@ -40,28 +40,19 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2009-08-12'
+  consolidation_date: '2026-12-27'
 version_history:
   file: decreto-lei-316-2007.versoes.json
-  count: 2
-  source_lastmod: null
+  count: 1
+  source_lastmod: '2026-12-21'
   versions:
-  - date: '2007-09-19'
+  - date: '2026-12-27'
     amending: null
     amending_title: null
     changes: []
-  - date: '2009-08-12'
-    amending: pt:dre:494006:por
-    amending_title: Decreto-Lei n.º 181/2009; Declaração de Rectificação n.º 104/2007
-    changes:
-    - Altera Artigo 2.º
-    - Altera Artigo 3.º
-    - Retifica Artigo 75-B
-    - Retifica Artigo 77
-    - Retifica Artigo 107
-    - Retifica Artigo 148
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/316/2007/09/19/p/dre/pt/html
@@ -74,23 +65,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219
   metadata_url: https://data.dre.pt/eli/dec-lei/316/2007/09/19/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219
-  consolidated_url: null
-  retrieved_at: '2026-10-23T02:59:57Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34564875
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34564875
+  retrieved_at: '2026-12-27T10:51:50Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-21T00:00:00Z'
 integrity:
-  source_sha256: 3c90c76080ca954970f1039d68d6fc923c978821b4b3d3393803593de6cb09ed
+  source_sha256: a1f15c145e7e9494a9918f21041c12abef23ffc5408af2ae397452c3a5108fd2
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T02:59:57Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal com as alterações publicadas em: Decreto-Lei n.º 181/2009. Método
-    e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/2007/decreto-lei-316-2007.alteracoes.json.
-    Retificações aplicadas com um LLM, na ronda r3, e verificadas às cegas (consolidacao/retificacoes_llm.py): Declaração
-    de Rectificação n.º 104/2007.'
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-27T10:51:50Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-316-2007.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -166,23 +155,25 @@ relationships:
     \ 06.11.2007\0\0"
   source: https://diariodarepublica.pt/dr/analise-juridica/informacoes-gerais/declaracao-rectificacao/104-2007-629446
   date: '2007-11-06'
+- type: transposes
+  target: celex:32001L0042
+  label: null
+  source: null
 article_structure:
   article_count: 180
-  section_count: 35
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 36
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:59:57Z'
+  checked_at: '2026-12-27T10:51:50Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 316/2007
-
-de 19 de Setembro
 
 O Decreto-Lei n.º 380/99, de 22 de Setembro, em desenvolvimento da Lei n.º 48/98, de 11 de Agosto, que estabelece as bases da política de ordenamento do território e de urbanismo, definiu o regime jurídico dos instrumentos de gestão territorial (RJIGT). Para além de modificações pontuais, o RJIGT foi alterado pelo Decreto-Lei n.º 310/2003, de 10 de Dezembro, essencialmente no domínio do procedimento de formação dos planos municipais de ordenamento do território.
 
@@ -238,7 +229,7 @@ As mesmas exigências de simplificação e eficiência levam ao reconhecimento e
 
 Por seu turno, a sustentabilidade do processo urbanístico justifica a alteração introduzida em matéria de reparcelamento, clarificando-se a possibilidade de outras entidades interessadas participarem na operação e beneficiarem da adjudicação das parcelas decorrentes da operação, nos termos dos adequados instrumentos contratuais.
 
-Por fim, o presente diploma procede à aplicação, no âmbito do sistema de gestão territorial, do regime jurídico da avaliação ambiental de planos e programas, em articulação com o Decreto-Lei n.º 232/2007, de 15 de Junho, diploma que transpôs para a ordem jurídica interna a Directiva n.º [2001/42/CE](http://data.europa.eu/eli/dir/2001/42/oj?locale=pt), do Parlamento Europeu e do Conselho, de 27 de Junho, por forma a incorporar nos procedimentos de elaboração, acompanhamento, participação pública e aprovação dos instrumentos de gestão territorial, a análise sistemática dos seus efeitos ambientais.
+Por fim, o presente diploma procede à aplicação, no âmbito do sistema de gestão territorial, do regime jurídico da avaliação ambiental de planos e programas, em articulação com o Decreto-Lei n.º 232/2007, de 15 de Junho, diploma que transpôs para a ordem jurídica interna a Directiva n.º 2001/42/CE, do Parlamento Europeu e do Conselho, de 27 de Junho, por forma a incorporar nos procedimentos de elaboração, acompanhamento, participação pública e aprovação dos instrumentos de gestão territorial, a análise sistemática dos seus efeitos ambientais.
 
 Foram ouvidos os órgãos de governo próprio das Regiões Autónomas e a Associação Nacional de Municípios Portugueses.
 
@@ -1012,6 +1003,16 @@ c) ...
 
 4 - ...
 
+a) ...
+
+b) Obras de construção civil, ampliação, alteração e reconstrução, com excepção das que estejam isentas de procedimento de licenciamento ou comunicação prévia;
+
+c) ...
+
+d) ...
+
+e) ...
+
 Artigo 95.º
 
 [...]
@@ -1169,16 +1170,6 @@ Artigo 107.º
 3 - O estabelecimento de medidas preventivas por motivo de revisão ou alteração de um plano determina a suspensão da eficácia deste na área abrangida por aquelas medidas e, ainda, sob proposta da câmara municipal à assembleia municipal, a suspensão dos demais planos municipais de ordenamento do território em vigor na mesma área, nos casos em que assim se justifique.
 
 4 - ...
-
-a) ...
-
-b) Obras de construção civil, ampliação, alteração e reconstrução, com excepção das que estejam isentas de procedimento de licenciamento ou comunicação prévia;
-
-c) ...
-
-d) ...
-
-e) ...
 
 5 - ...
 
@@ -1378,8 +1369,6 @@ d) A deliberação municipal que aprova o plano municipal de ordenamento do terr
 
 e) A deliberação municipal que aprova as medidas preventivas não sujeitas a ratificação, incluindo o respectivo texto e a planta de delimitação, bem como a deliberação municipal que aprova a prorrogação do prazo de vigência das medidas preventivas.
 
-f) ...
-
 Artigo 149.º
 
 [...]
@@ -1414,7 +1403,7 @@ Instrução dos pedidos de depósito
 
 5 - (Revogado.)»
 
-> Alterado pelo/a [Decreto-Lei n.º 181/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2009-494006), publicado em 2009-08-07.
+> Retificado pelo/a [Declaração de Rectificação n.º 104/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/104-2007-629446), com efeitos a partir de 2007-09-24.
 
 ###### Artigo 3.º — Aditamento ao Decreto-Lei n.º 380/99, de 22 de Setembro
 
@@ -1484,7 +1473,7 @@ Comissão de acompanhamento
 
 1 - Para efeitos do disposto nos n.os 1 e 2 do artigo anterior, a designação dos representantes dos serviços e entidades da administração directa ou indirecta do Estado e das Regiões Autónomas inclui a delegação ou subdelegação dos poderes adequados para efeitos de vinculação daqueles serviços e entidades.
 
-2 - A posição manifestada pelos representantes dos serviços e entidades da administração directa ou indirecta do Estado e das Regiões Autónomas no parecer previsto no n.º 4 do artigo anterior substitui os pareceres que aqueles serviços e entidades devessem emitir, a qualquer título, sobre o plano, nos termos legais e regulamentares.
+A posição manifestada pelos representantes dos serviços e entidades da administração directa ou indirecta do Estado e das Regiões Autónomas no parecer previsto no n.º 4 do artigo anterior substitui os pareceres que aqueles serviços e entidades devessem emitir, a qualquer título, sobre o plano, nos termos legais e regulamentares.
 
 3 - Caso o representante de um serviço ou entidade não manifeste, na reunião da comissão de acompanhamento que aprova o parecer final, a sua concordância com as soluções projectadas, ou, apesar de regularmente convocado, não compareça à reunião, considera-se que o serviço ou entidade por si representado nada tem a opor à proposta de plano director municipal, desde que não manifeste a sua discordância no prazo de cinco dias após a comunicação do resultado da reunião.
 
@@ -1620,7 +1609,7 @@ Informação e divulgação
 
 2 - A informação referida no número anterior é disponibilizada ao público pela entidade responsável pela elaboração do plano através da respectiva página da Internet, podendo igualmente ser publicitada na página da Internet da Agência Portuguesa do Ambiente.»
 
-> Alterado pelo/a [Decreto-Lei n.º 181/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2009-494006), publicado em 2009-08-07.
+> Retificado pelo/a [Declaração de Rectificação n.º 104/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/104-2007-629446), com efeitos a partir de 2007-09-24.
 
 ###### Artigo 4.º — Regime transitório
 
@@ -1656,11 +1645,11 @@ Referendado em 12 de Setembro de 2007.
 
 O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
 
-## ANEXO — Republicação do Decreto-Lei n.º 380/99, de 22 de Setembro
+## Anexo — Republicação do Decreto-Lei n.º 380/99, de 22 de Setembro
 
-### CAPÍTULO I — Disposições gerais
+### Capítulo I — Disposições gerais
 
-#### SECÇÃO I — Disposições gerais
+#### Secção I — Disposições gerais
 
 ###### Artigo 1.º — Objecto
 
@@ -1788,9 +1777,9 @@ c) O direito de apresentação de queixa ao Ministério Público.
 
 2 - No âmbito dos planos municipais de ordenamento do território e dos planos especiais de ordenamento do território é ainda reconhecido aos particulares o direito de promover a sua impugnação directa.
 
-#### SECÇÃO II — Interesses públicos com expressão territorial
+#### Secção II — Interesses públicos com expressão territorial
 
-##### SUBSECÇÃO I — Harmonização dos interesses
+##### Subsecção I — Harmonização dos interesses
 
 ###### Artigo 8.º — Princípios gerais
 
@@ -1920,7 +1909,7 @@ b) À estratégia de localização, instalação e desenvolvimento de espaços t
 
 3 - Os planos municipais de ordenamento do território estabelecerão, no quadro definido pelos instrumentos de gestão territorial cuja eficácia condicione o respectivo conteúdo, os parâmetros de ocupação e de utilização do solo, para os fins relativos à localização e distribuição das actividades económicas.
 
-##### SUBSECÇÃO II — Coordenação das intervenções
+##### Subsecção II — Coordenação das intervenções
 
 ###### Artigo 20.º — Princípio geral
 
@@ -1950,9 +1939,9 @@ b) O cumprimento dos limites materiais impostos à intervenção dos diversos ó
 
 c) A definição, em função das estruturas orgânicas e funcionais, de um modelo de interlocução que permita uma interacção coerente em matéria de gestão territorial.
 
-### CAPÍTULO II — Sistema de gestão territorial
+### Capítulo II — Sistema de gestão territorial
 
-#### SECÇÃO I — Relação entre os instrumentos de gestão territorial
+#### Secção I — Relação entre os instrumentos de gestão territorial
 
 ###### Artigo 23.º — Relação entre os instrumentos de âmbito nacional e regional
 
@@ -1986,9 +1975,9 @@ c) A definição, em função das estruturas orgânicas e funcionais, de um mode
 
 3 - Na ratificação de planos directores municipais e nas deliberações municipais que aprovam os planos não sujeitos a ratificação devem ser expressamente indicadas as normas dos instrumentos de gestão territorial preexistentes revogadas ou alteradas.
 
-#### SECÇÃO II — Âmbito nacional
+#### Secção II — Âmbito nacional
 
-##### SUBSECÇÃO I — Programa Nacional da Política de Ordenamento do Território
+##### Subsecção I — Programa Nacional da Política de Ordenamento do Território
 
 ###### Artigo 26.º — Noção
 
@@ -2092,7 +2081,7 @@ A elaboração do programa nacional da política de ordenamento do território �
 
 O programa nacional da política de ordenamento do território é aprovado por lei da Assembleia da República, cabendo ao Governo o desenvolvimento e a concretização do programa de acção.
 
-##### SUBSECÇÃO II — Planos sectoriais
+##### Subsecção II — Planos sectoriais
 
 ###### Artigo 35.º — Noção
 
@@ -2180,7 +2169,7 @@ g) A indicação se o plano está sujeito a avaliação ambiental ou as razões 
 
 Os planos sectoriais são aprovados por resolução do Conselho de Ministros, salvo norma especial que determine a sua aprovação por decreto-lei ou decreto regulamentar.
 
-##### SUBSECÇÃO III — Planos especiais de ordenamento do território
+##### Subsecção III — Planos especiais de ordenamento do território
 
 ###### Artigo 42.º — Noção
 
@@ -2282,7 +2271,7 @@ Os planos especiais de ordenamento do território são aprovados por resolução
 
 Os planos especiais de ordenamento do território vigoram enquanto se mantiver a indispensabilidade de tutela por instrumentos de âmbito nacional dos interesses públicos que visam salvaguardar.
 
-#### SECÇÃO III — Âmbito regional
+#### Secção III — Âmbito regional
 
 ###### Artigo 51.º — Noção
 
@@ -2390,9 +2379,9 @@ a) Consagrar as formas e os prazos, previamente acordados com as câmaras munici
 
 b) Identificar as disposições dos planos municipais de ordenamento do território abrangidos incompatíveis com a estrutura regional do sistema urbano, das redes, das infra-estruturas e dos equipamentos de interesse regional e com a delimitação da estrutura regional de protecção e valorização ambiental, a adaptar nos termos da alínea c) do n.º 1 do artigo 97.º
 
-#### SECÇÃO IV — Âmbito municipal
+#### Secção IV — Âmbito municipal
 
-##### SUBSECÇÃO I — Planos intermunicipais de ordenamento do território
+##### Subsecção I — Planos intermunicipais de ordenamento do território
 
 ###### Artigo 60.º — Noção
 
@@ -2472,11 +2461,13 @@ g) Plano de financiamento.
 
 Os planos intermunicipais de ordenamento do território são aprovados por deliberação das assembleias municipais interessadas, quando se trate de municípios associados para o efeito, ou por deliberação da assembleia intermunicipal, após audição de todas as assembleias municipais envolvidas.
 
-###### Artigo 68.º — (Revogado.)
+###### Artigo 68.º
 
-##### SUBSECÇÃO II — Planos municipais de ordenamento do território
+(Revogado.)
 
-##### DIVISÃO I — Disposições gerais
+##### Subsecção II — Planos municipais de ordenamento do território
+
+##### Divisão I — Disposições gerais
 
 ###### Artigo 69.º — Noção
 
@@ -2632,7 +2623,7 @@ c) Fundamento técnico das soluções defendidas pela câmara municipal.
 
 8 - A constituição, a composição e o funcionamento da comissão de acompanhamento são regulados por portaria do membro do Governo responsável pelo ordenamento do território.
 
-###### Artigo 75.º-B — Comissão de acompanhamento
+###### Artigo 75-B.º — Comissão de acompanhamento
 
 1 - Para efeitos do disposto nos n.os 1 e 2 do artigo anterior, a designação dos representantes dos serviços e entidades da administração directa ou indirecta do Estado e das Regiões Autónomas inclui a delegação ou subdelegação dos poderes adequados para efeitos de vinculação daqueles serviços e entidades.
 
@@ -2640,7 +2631,7 @@ c) Fundamento técnico das soluções defendidas pela câmara municipal.
 
 3 - Caso o representante de um serviço ou entidade não manifeste, na reunião da comissão de acompanhamento que aprova o parecer final, a sua concordância com as soluções projectadas, ou, apesar de regularmente convocado, não compareça à reunião, considera-se que o serviço ou entidade por si representado nada tem a opor à proposta de plano director municipal, desde que não manifeste a sua discordância no prazo de cinco dias após a comunicação do resultado da reunião.
 
-> Retificado pelo/a [Declaração de Rectificação n.º 104/2007](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/104-2007-629446), publicado em 2007-11-06.
+> Retificado pelo/a [Declaração de Rectificação n.º 104/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/104-2007-629446), com efeitos a partir de 2007-09-24.
 
 ###### Artigo 75.º-C — Acompanhamento dos planos de urbanização e dos planos de pormenor
 
@@ -2699,6 +2690,8 @@ d) A eventual lesão de direitos subjectivos.
 10 - (Revogado.)
 
 11 - (Revogado.)
+
+> Retificado pelo/a [Declaração de Rectificação n.º 104/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/104-2007-629446), com efeitos a partir de 2007-09-24.
 
 ###### Artigo 78.º — Parecer final da comissão de coordenação e desenvolvimento regional
 
@@ -2768,7 +2761,7 @@ Os planos municipais de ordenamento do território poderão ter um prazo de vig�
 
 3 - O município deve actualizar o conteúdo de cada plano no prazo máximo de um mês após a entrada em vigor de qualquer alteração.
 
-##### DIVISÃO II — Plano director municipal
+##### Divisão II — Plano director municipal
 
 ###### Artigo 84.º — Objecto
 
@@ -2852,7 +2845,7 @@ d) Programa de execução, contendo designadamente disposições indicativas sob
 
 3 - Os demais elementos que acompanham o plano director municipal são fixados por portaria do membro do Governo responsável pelo ordenamento do território.
 
-##### DIVISÃO III — Plano de urbanização
+##### Divisão III — Plano de urbanização
 
 ###### Artigo 87.º — Objecto
 
@@ -2910,7 +2903,7 @@ c) Programa de execução, contendo designadamente disposições indicativas sob
 
 3 - Os demais elementos que acompanham o plano de urbanização são fixados por portaria do membro do Governo responsável pelo ordenamento do território.
 
-##### DIVISÃO IV — Plano de pormenor
+##### Divisão IV — Plano de pormenor
 
 ###### Artigo 90.º — Objecto
 
@@ -2950,7 +2943,7 @@ l) A estruturação das acções de perequação compensatória.
 
 3 - O plano de pormenor relativo a área não abrangida por plano de urbanização, incluindo as intervenções em solo rural, procede à prévia explicitação do zonamento com base na disciplina consagrada no plano director municipal.
 
-###### Artigo 91.º -A — Modalidades específicas
+###### Artigo 91.º-A — Modalidades específicas
 
 1 - O plano de pormenor pode adoptar modalidades específicas com conteúdo material adaptado a finalidades particulares de intervenção previstas nos termos de referência do plano e na deliberação municipal que determinou a respectiva elaboração.
 
@@ -3056,7 +3049,7 @@ b) Das compensações em numerário devidas nos termos do n.º 4 do artigo 44.º
 
 4 - Cada prédio responde apenas pela parte do montante da garantia que lhe cabe nos termos da parte final do número anterior, sendo lícito ao seu titular requerer a substituição da hipoteca legal por outro meio de caução admissível, valendo a deliberação camarária de aceitação, como título bastante para cancelamento da inscrição da hipoteca legal.
 
-#### SECÇÃO V — Dinâmica
+#### Secção V — Dinâmica
 
 ###### Artigo 93.º — Dinâmica
 
@@ -3126,7 +3119,7 @@ b) (Revogada.)
 
 c) Da incompatibilidade com a estrutura regional do sistema urbano, das redes, das infra-estruturas e dos equipamentos de interesse regional e com a delimitação da estrutura regional de protecção e valorização ambiental definidas em plano regional de ordenamento do território posteriormente aprovado, no caso dos planos municipais de ordenamento do território;
 
-d) Da variação total máxima de 3 % da área de construção inicialmente prevista em planos de urbanização e de pormenor;
+d) Da variação total máxima de 3  % da área de construção inicialmente prevista em planos de urbanização e de pormenor;
 
 e) (Revogada.)
 
@@ -3204,7 +3197,7 @@ b) Por deliberação da assembleia municipal, sob proposta da câmara municipal,
 
 5 - A ratificação pelo Governo da deliberação da assembleia municipal prevista na alínea b) do n.º 2 incide exclusivamente sobre a suspensão do plano municipal de ordenamento do território e destina-se a assegurar o cumprimento das disposições legais e regulamentares aplicáveis.
 
-### CAPÍTULO III — Violação dos instrumentos de gestão territorial
+### Capítulo III — Violação dos instrumentos de gestão territorial
 
 ###### Artigo 101.º — Princípio geral
 
@@ -3236,7 +3229,7 @@ a) (euro) 125 000, em caso de negligência;
 
 b) (euro) 250 000, em caso de dolo.
 
-5 - Do montante da coima, 60 % revertem para o Estado e 40 % revertem para a entidade competente para o processo de contra-ordenação e aplicação da coima.
+5 - Do montante da coima, 60  % revertem para o Estado e 40  % revertem para a entidade competente para o processo de contra-ordenação e aplicação da coima.
 
 6 - A sanção prevista no n.º 1 é comunicada ao Instituto da Construção e do Imobiliário, I. P.
 
@@ -3268,9 +3261,9 @@ c) (Revogada.)
 
 O prosseguimento dos trabalhos embargados nos termos do artigo anterior constitui crime de desobediência nos termos do disposto na alínea b) do n.º 1 do artigo 348.º do Código Penal.
 
-### CAPÍTULO IV — Medidas cautelares
+### Capítulo IV — Medidas cautelares
 
-#### SECÇÃO I — Medidas preventivas
+#### Secção I — Medidas preventivas
 
 ###### Artigo 107.º — Âmbito material
 
@@ -3301,6 +3294,8 @@ e) Derrube de árvores em maciço ou destruição do solo vivo e do coberto vege
 8 - Quando as medidas preventivas envolvam a sujeição a parecer vinculativo, o órgão competente para o seu estabelecimento determinará quais as entidades a consultar.
 
 9 - Para salvaguardar situações excepcionais de reconhecido interesse nacional ou regional e garantir a elaboração dos planos especiais de ordenamento do território, o Governo pode estabelecer medidas preventivas e zonas de defesa e controlo urbano nos termos definidos na lei dos solos.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 104/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/104-2007-629446), com efeitos a partir de 2007-09-24.
 
 ###### Artigo 108.º — Natureza jurídica
 
@@ -3376,7 +3371,7 @@ a) (euro) 125 000, em caso de negligência;
 
 b) (euro) 250 000, em caso de dolo.
 
-5 - Do montante da coima, 60 % revertem para o Estado e 40 % revertem para a entidade competente para o processo de contra-ordenação e aplicação da coima.
+5 - Do montante da coima, 60  % revertem para o Estado e 40  % revertem para a entidade competente para o processo de contra-ordenação e aplicação da coima.
 
 6 - A sanção prevista no n.º 1 é comunicada ao Instituto da Construção e do Imobiliário, I. P.
 
@@ -3408,7 +3403,7 @@ a) A situação prevista no n.º 6 do artigo 112.º;
 
 b) A adopção de medidas preventivas quando provoque danos equivalentes, embora transitórios, aos previstos no artigo 143.º, designadamente quando comportem, durante a sua vigência, uma restrição ou supressão substancial de direitos de uso do solo preexistentes e juridicamente consolidados, designadamente mediante licença ou autorização.
 
-#### SECÇÃO II — Suspensão de concessão de licenças
+#### Secção II — Suspensão de concessão de licenças
 
 ###### Artigo 117.º — Suspensão de procedimentos
 
@@ -3424,11 +3419,11 @@ b) A adopção de medidas preventivas quando provoque danos equivalentes, embora
 
 6 - Caso o plano seja aprovado com alterações ao projecto a que se refere o número anterior, os interessados podem, querendo, reformular a sua pretensão, dispondo de idêntica possibilidade aqueles que não tenham feito uso da faculdade prevista no mesmo número.
 
-### CAPÍTULO V — Execução, compensação e indemnização
+### Capítulo V — Execução, compensação e indemnização
 
-#### SECÇÃO I — Programação e execução
+#### Secção I — Programação e execução
 
-##### SUBSECÇÃO I — Programação e sistemas de execução
+##### Subsecção I — Programação e sistemas de execução
 
 ###### Artigo 118.º — Princípio geral
 
@@ -3512,7 +3507,7 @@ c) Liquidar e pagar as compensações devidas a terceiros.
 
 2 - O fundo de compensação é gerido pela câmara municipal com a participação dos interessados nos termos a definir em regulamento municipal.
 
-##### SUBSECÇÃO II — Instrumentos de execução dos planos
+##### Subsecção II — Instrumentos de execução dos planos
 
 ###### Artigo 126.º — Direito de preferência
 
@@ -3522,7 +3517,7 @@ c) Liquidar e pagar as compensações devidas a terceiros.
 
 3 - No caso do número anterior, o preço a pagar no âmbito da preferência será fixado nos termos previstos para o processo de expropriação litigiosa, com as necessárias adaptações, se o transmitente não concordar, por sua vez, com o oferecido pelo preferente.
 
-4 - No caso previsto no n.º 2, o direito de preferência só pode ser exercido se o valor do terreno ou dos edifícios, de acordo com a avaliação efectuada por perito da lista oficial de escolha do preferente, for inferior em, pelo menos, 20 % ao preço convencionado.
+4 - No caso previsto no n.º 2, o direito de preferência só pode ser exercido se o valor do terreno ou dos edifícios, de acordo com a avaliação efectuada por perito da lista oficial de escolha do preferente, for inferior em, pelo menos, 20  % ao preço convencionado.
 
 5 - O preferente pode desistir da aquisição mediante notificação às partes.
 
@@ -3626,9 +3621,9 @@ c) Transmissão para a câmara municipal, de pleno direito e livre de quaisquer 
 
 3 - Os custos da urbanização são repartidos pelos proprietários e as outras entidades interessadas ou por estes e pela câmara municipal nos termos do artigo 142.º
 
-#### SECÇÃO II — Da compensação
+#### Secção II — Da compensação
 
-##### SUBSECÇÃO I — Princípio da perequação compensatória dos benefícios e encargos
+##### Subsecção I — Princípio da perequação compensatória dos benefícios e encargos
 
 ###### Artigo 135.º — Direito à perequação
 
@@ -3654,7 +3649,7 @@ d) Estímulo da oferta de terrenos para urbanização e construção, evitando-s
 
 e) Eliminação das pressões e influências dos proprietários ou grupos para orientar as soluções do plano na direcção das suas intenções.
 
-##### SUBSECÇÃO II — Mecanismos de perequação compensatória
+##### Subsecção II — Mecanismos de perequação compensatória
 
 ###### Artigo 138.º — Mecanismos de perequação
 
@@ -3730,7 +3725,7 @@ b) A superfície do lote ou da parcela.
 
 3 - São designadamente considerados custos de urbanização os relativos às infra-estruturas gerais e locais.
 
-#### SECÇÃO III — Da indemnização
+#### Secção III — Da indemnização
 
 ###### Artigo 143.º — Dever de indemnização
 
@@ -3748,7 +3743,7 @@ b) A superfície do lote ou da parcela.
 
 7 - O direito à indemnização caduca no prazo de três anos a contar da entrada em vigor do instrumento de gestão territorial ou da sua revisão.
 
-### CAPÍTULO VI — Avaliação
+### Capítulo VI — Avaliação
 
 ###### Artigo 144.º — Avaliação
 
@@ -3798,7 +3793,7 @@ e) Promover a melhoria de qualidade de vida e a defesa dos valores ambientais e 
 
 O Governo promove a criação e o desenvolvimento de um sistema nacional de informação territorial, integrando os elementos de análise relevante nos âmbitos nacional, regional e local, a funcionar em articulação com o observatório referido no artigo 144.º
 
-### CAPÍTULO VII — Eficácia
+### Capítulo VII — Eficácia
 
 ###### Artigo 148.º — Publicação no Diário da República
 
@@ -3840,6 +3835,8 @@ d) A deliberação municipal que aprova o plano municipal de ordenamento do terr
 
 e) A deliberação municipal que aprova as medidas preventivas não sujeitas a ratificação, incluindo o respectivo texto e a planta de delimitação, bem como a deliberação municipal que aprova a prorrogação do prazo de vigência das medidas preventivas.
 
+> Retificado pelo/a [Declaração de Rectificação n.º 104/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/104-2007-629446), com efeitos a partir de 2007-09-24.
+
 ###### Artigo 149.º — Outros meios de publicidade
 
 1 - O Programa Nacional da Política de Ordenamento do Território, os planos sectoriais, os planos especiais e os planos regionais de ordenamento do território divulgados nos termos previstos no artigo anterior devem ainda ser objecto de publicitação em dois jornais diários, num semanário de grande expansão nacional e na página da Internet das entidades responsáveis pela sua elaboração.
@@ -3874,7 +3871,7 @@ e) A deliberação municipal que aprova as medidas preventivas não sujeitas a r
 
 2 - A informação referida no número anterior é disponibilizada ao público pela entidade responsável pela elaboração do plano através da respectiva página da Internet, podendo igualmente ser publicitada na página da Internet da Agência Portuguesa do Ambiente.
 
-### CAPÍTULO VIII — Disposições finais e transitórias
+### Capítulo VIII — Disposições finais e transitórias
 
 ###### Artigo 152.º — Aplicação directa
 
@@ -3928,7 +3925,9 @@ d) Decreto regulamentar fixando a cartografia a utilizar nos instrumentos de ges
 
 O presente diploma aplica-se às Regiões Autónomas dos Açores e da Madeira, sem prejuízo de diploma regional que proceda às necessárias adaptações.
 
-###### Artigo 157.º — (Revogado.)
+###### Artigo 157.º
+
+(Revogado.)
 
 ###### Artigo 158.º — Medidas preventivas
 

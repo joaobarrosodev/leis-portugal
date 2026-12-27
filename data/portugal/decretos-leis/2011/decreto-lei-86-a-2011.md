@@ -108,18 +108,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/86-a/2011/p/cons/20150527/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-63958036
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-63958036
-  retrieved_at: '2026-10-22T11:57:08Z'
+  retrieved_at: '2026-12-27T11:11:07Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 30f63f559bbd51c891f6944b03a2241489d8abce103ca33ffd36d65183bc5291
+  source_sha256: bc94f870730b0229cb0e1c9244da641aa79966b7dbf5ee4ea70ba4763fc91105
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:08Z'
+  generated_at: '2026-12-27T11:11:07Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-86-a-2011.versoes.json.
 reuse:
   status: permitted
@@ -300,14 +300,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:08Z'
+  checked_at: '2026-12-27T11:11:07Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 86-A/2011
-
-Decreto-Lei n.º 86-A/2011
 
 de 12 de Julho
 

@@ -88,18 +88,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/393-b/1999/p/cons/20140716/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-64297621
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-64297621
-  retrieved_at: '2026-10-22T11:57:13Z'
+  retrieved_at: '2026-12-27T11:11:19Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: f3d50a61523949bc1eefb1cdd585132c2e5950425c22bbdbfd6ceab43908182f
+  source_sha256: d130b871003dfe2099d51d5e07c0e4a217feb23b091e033d1fc5f84c3d6390a7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:13Z'
+  generated_at: '2026-12-27T11:11:19Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-393-b-99.versoes.json.
 reuse:
   status: permitted
@@ -195,14 +195,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:13Z'
+  checked_at: '2026-12-27T11:11:19Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 393-B/99
-
-Decreto-Lei n.º 393-B/99
 
 de 2 de Outubro
 
@@ -217,6 +215,10 @@ Assim:
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
 
 > Nota: [Artigo 17.º, Decreto-Lei n.º 64/2006 - Diário da República n.º 57/2006, Série I-A de 2006-03-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773) Todas as referências feitas pelo presente diploma, ao «exame extraordinário de avaliação de capacidade para acesso ao ensino superior» passam a ser feitas às «provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do ensino superior dos maiores de 23 anos».
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 113/2014 - Diário da República n.º 135/2014, Série I de 2014-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010), em vigor a partir de 2014-07-17
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 64/2006 - Diário da República n.º 57/2006, Série I-A de 2006-03-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), em vigor a partir de 2006-03-22
 
 ### Capítulo I — Disposições gerais
 

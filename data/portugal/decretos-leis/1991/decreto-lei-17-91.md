@@ -41,16 +41,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '1991-01-10'
+  consolidation_date: '2026-12-27'
 version_history:
   file: decreto-lei-17-91.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2024-06-25'
   versions:
   - date: '1991-01-10'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-27'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/17/1991/p/cons/19910430/pt/html
@@ -65,19 +70,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/17/1991/p/cons/19910430/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-34578475
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1991-34578475
-  retrieved_at: '2026-10-22T11:54:14Z'
+  retrieved_at: '2026-12-27T11:07:04Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: a5d77b747f37545d65c653eb23fe20576a1bb5e4036ed82571ea466cfba87316
+  source_sha256: e607755084539fb7966d9a08de763fd19909c011d055faa2243b72f4ef9f8823
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:54:14Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-17-91.versoes.json.
+  generated_at: '2026-12-27T11:07:04Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-17-91.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -103,7 +108,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:54:14Z'
+  checked_at: '2026-12-27T11:07:04Z'
   warnings: []
   errors: []
 ---
@@ -204,7 +209,9 @@ Em todos os casos, os actos e termos do processo são reduzidos ao mínimo indis
 
 1 - Se a infracção for punível unicamente com pena de multa, o arguido pode, em qualquer altura do processo, mas sempre antes do início da audiência de julgamento, requerer o pagamento voluntário da multa, que lhe é liquidada pelo mínimo, acrescendo à liquidação o mínimo da taxa de justiça e demais quantias.
 
-2 - Não tendo havido pagamento voluntário no prazo determinado ou sendo a infracção punível com pena de prisão ou medida de segurança, o juiz designa dia para julgamento.
+2 - Não tendo havido pagamento voluntário ou sendo a infracção punível com pena de prisão ou medida de segurança, o juiz designa dia para julgamento.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 73/91 - Diário da República n.º 99/1991, 1º Suplemento, Série I-A de 1991-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-1991-185150), produz efeitos a partir de 1991-01-15
 
 ###### Artigo 11.º — Designação da data do julgamento
 
@@ -315,3 +322,15 @@ O presente diploma aplica-se aos processos iniciados anteriormente à sua vigên
 ###### Artigo 22.º — Normas revogadas
 
 São revogados os artigos 3.º do Decreto-Lei n.º 78/87, de 17 de Fevereiro, e 1.º do Decreto-Lei n.º 387-E/87, de 29 de Dezembro.
+
+Visto e aprovado em Conselho de Ministros de 2 de Novembro de 1990. - Aníbal António Cavaco Silva - Álvaro José Brilhante Laborinho Lúcio.
+
+Promulgado em 14 de Dezembro de 1990.
+
+Publique-se.
+
+O Presidente da República, MÁRIO SOARES.
+
+Referendado em 19 de Dezembro de 1990.
+
+O Primeiro-Ministro, Aníbal António Cavaco Silva.

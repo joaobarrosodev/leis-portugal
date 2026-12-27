@@ -41,10 +41,10 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2017-01-01'
+  consolidation_date: '2026-12-27'
 version_history:
   file: decreto-lei-133-2013.versoes.json
-  count: 3
+  count: 4
   source_lastmod: '2024-06-25'
   versions:
   - date: '2013-10-03'
@@ -61,6 +61,11 @@ version_history:
     amending_title: Lei n.º 42/2016
     changes:
     - Altera Artigo 18.º
+  - date: '2026-12-27'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/133/2013/p/cons/20250331/pt/html
@@ -75,19 +80,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/133/2013/p/cons/20250331/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-58582281
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-58582281
-  retrieved_at: '2026-10-22T11:55:43Z'
+  retrieved_at: '2026-12-27T11:09:18Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 73db608ada369361e77f546fd91e9cd2991f45c2bf40bb4e5aba1a4d76df3325
+  source_sha256: bae8ab2beb9204633fb5adf525bb3f247dd259ed9c4ce3bedcde728f7681a768
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:55:43Z'
-  notes: 3 versão(ões); histórico completo em decreto-lei-133-2013.versoes.json.
+  generated_at: '2026-12-27T11:09:18Z'
+  notes: 4 versão(ões); histórico completo em decreto-lei-133-2013.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -184,7 +189,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:55:43Z'
+  checked_at: '2026-12-27T11:09:18Z'
   warnings: []
   errors: []
 ---
@@ -267,7 +272,9 @@ b) Os princípios e regras aplicáveis ao exercício dos poderes inerentes à ti
 
 c) Os princípios e regras aplicáveis à monitorização e ao controlo a que estão submetidas as empresas públicas.
 
-3 - O presente decreto-lei cria a Unidade Técnica de Acompanhamento e Monitorização do Sector Público Empresarial, doravante designada por Unidade Técnica.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 56/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2025-913048489), produz efeitos a partir de 2025-04-01
 
 ###### Artigo 2.º — Sector público empresarial
 
@@ -637,7 +644,7 @@ d) Exercício das demais competências e poderes que assistam ao titular da fun�
 
 1 - A função acionista nas empresas públicas do sector empresarial do Estado é exercida exclusivamente pelo membro do Governo responsável pela área das finanças, com faculdade de delegação, sem prejuízo da devida articulação com o membro do Governo responsável pelo respetivo sector de atividade.
 
-2 - Os ministérios sectoriais colaboram com o membro do Governo responsável pela área das finanças no exercício da função acionista, através da DGTF, que reporta a informação recolhida à Unidade Técnica.
+2 - Os ministérios setoriais colaboram com o membro do Governo responsável pela área das finanças no exercício da função acionista, através da Entidade do Tesouro e Finanças (ETF).
 
 3 - A colaboração referida no número anterior deve ser implementada entre o Ministério das Finanças e os restantes ministérios, com vista a assegurar a máxima eficácia da atividade operacional das empresas nos diferentes sectores de atividade em que se inserem.
 
@@ -664,6 +671,8 @@ d) Definir o nível de serviço público a prestar pelas empresas e promover as 
 10 - A Unidade Técnica promove ainda a execução das operações necessárias à avaliação anual do grau de cumprimento das orientações, objetivos, obrigações e responsabilidades, bem como o grau de cumprimento dos princípios de responsabilidade social e ambiental e desenvolvimento económico sustentável a observar pelas empresas públicas do sector empresarial do Estado.
 
 11 - A coordenação com vista à aprovação dos documentos anuais de prestação de contas é assegurada pela DGTF.
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 56/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2025-913048489), produz efeitos a partir de 2025-04-01
 
 #### Secção II — Práticas de bom governo
 
@@ -893,7 +902,9 @@ d) Os elementos a que se referem as alíneas a) e b) do n.º 5 do artigo 25.º
 
 ###### Artigo 66.º — Monitorização do sector empresarial local
 
-A Unidade Técnica assegura os procedimentos necessários para cumprimento das funções que lhe são confiadas, sem prejuízo do disposto no diploma a que se refere o n.º 4 do artigo 68.º e no regime jurídico da atividade empresarial local e das participações locais aprovado pela Lei n.º 50/2012, de 31 de agosto.
+A Unidade Técnica assegura os procedimentos necessários para cumprimento das funções que lhe são confiadas, sem prejuízo do disposto no diploma que aprova a orgânica da ETF e no regime jurídico da atividade empresarial local e das participações locais aprovado pela Lei n.º 50/2012, de 31 de agosto.
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 56/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2025-913048489), produz efeitos a partir de 2025-04-01
 
 ###### Artigo 67.º — Regime aplicável às empresas locais e participações locais
 
@@ -911,6 +922,8 @@ A Unidade Técnica assegura os procedimentos necessários para cumprimento das f
 
 4 - A missão, as atribuições, a organização e o funcionamento da Unidade Técnica são definidos por diploma próprio.
 
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 56/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2025-913048489), produz efeitos a partir de 2025-04-01
+
 ###### Artigo 69.º — Incompatibilidades e impedimentos dos membros da Unidade Técnica
 
 1 - Os dirigentes da Unidade Técnica ficam sujeitos ao regime jurídico de incompatibilidades, impedimentos e de controlo público de riqueza aplicável a altos cargos públicos.
@@ -918,6 +931,8 @@ A Unidade Técnica assegura os procedimentos necessários para cumprimento das f
 2 - Os demais membros da Unidade Técnica estão impedidos de, no exercício das suas funções, prestarem, direta ou indiretamente, assessoria a entidades com as quais as empresa públicas do sector público empresarial tenham estabelecido quaisquer relações contratuais que sejam suscetíveis de colocar os consultores em conflito de interesses ou que fragilizem a sua isenção na defesa do interesse público.
 
 3 - A inobservância do disposto no número anterior constitui fundamento de cessação da comissão de serviço ou da prestação de serviço ao abrigo da qual o membro haja sido contratado.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 56/2025 - Diário da República n.º 63/2025, Série I de 2025-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2025-913048489), produz efeitos a partir de 2025-04-01
 
 ### Capítulo VII — Disposições finais e transitórias
 

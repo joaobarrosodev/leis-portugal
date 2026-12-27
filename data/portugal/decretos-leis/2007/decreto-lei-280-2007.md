@@ -133,7 +133,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/280/2007/p/cons/20230818/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34562075
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34562075
-  retrieved_at: '2026-10-22T11:53:04Z'
+  retrieved_at: '2026-12-27T11:05:55Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -144,7 +144,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:53:04Z'
+  generated_at: '2026-12-27T11:05:55Z'
   notes: 9 versão(ões); histórico completo em decreto-lei-280-2007.versoes.json.
 reuse:
   status: permitted
@@ -264,7 +264,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:53:04Z'
+  checked_at: '2026-12-27T11:05:55Z'
   warnings: []
   errors: []
 ---
@@ -298,6 +298,12 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas, a Associa
 Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 10/2007, de 6 de Março, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 265.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
+
+> Alterado pelo/a Artigo 215.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
+
+> Alterado pelo/a Artigo 187.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, Suplemento n.º 1, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 ### Capítulo I — Disposições gerais
 

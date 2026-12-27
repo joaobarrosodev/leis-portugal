@@ -190,7 +190,8 @@
     "70155549",
     "70155550",
     "70155551"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -200,7 +201,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 111/2015\n\nde 27 de agosto\n\nEstabelece o Regime Jurídico da Estruturação Fundiária, altera o Código Civil, e revoga os Decretos-Leis n.os 384/88, de 25 de outubro, e 103/90, de 22 de março\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
   },
   "70155476": {
    "fragment_id": "67559382",

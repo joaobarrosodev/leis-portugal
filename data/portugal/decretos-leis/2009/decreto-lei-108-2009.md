@@ -144,18 +144,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/108/2009/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-66384284
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-66384284
-  retrieved_at: '2026-10-22T11:57:48Z'
+  retrieved_at: '2026-12-27T11:12:13Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: a6ccef9b4b40cac17ff4b2a003455456f405a4fa9ddc8b4f255d57e7e7dc690d
+  source_sha256: 01d057bfe2e9371bf0243bd505a8057c49c50750a39d7e017f4636dd9812c459
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:48Z'
+  generated_at: '2026-12-27T11:12:13Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-108-2009.versoes.json.
 reuse:
   status: permitted
@@ -248,14 +248,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:48Z'
+  checked_at: '2026-12-27T11:12:13Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 108/2009
-
-Decreto-Lei n.º 108/2009
 
 de 15 de Maio
 

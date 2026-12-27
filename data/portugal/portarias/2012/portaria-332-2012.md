@@ -84,18 +84,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/332/2012/p/cons/20151014/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-58913038
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-58913038
-  retrieved_at: '2026-10-22T11:56:30Z'
+  retrieved_at: '2026-12-27T11:09:57Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: c248481f0936a848982d5975107636e90ebb8e9eadd83ef06e860d0abca10fc9
+  source_sha256: a7fd97598a77daf64c6fb09c3f589f4072d808531eb0351dc0361fd812a1a237
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:30Z'
+  generated_at: '2026-12-27T11:09:57Z'
   notes: 4 versão(ões); histórico completo em portaria-332-2012.versoes.json.
 reuse:
   status: permitted
@@ -189,14 +189,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:30Z'
+  checked_at: '2026-12-27T11:09:57Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 332/2012
-
-Portaria n.º 332/2012
 
 de 22 de outubro
 
@@ -218,9 +216,9 @@ Ao abrigo do disposto nos n.os 2 e 3 do artigo 61.º do Decreto-Lei n.º 29/2006
 
 > Nota: [Portaria n.º 359/2015 - Diário da República n.º 201/2015, Série I de 2015-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/359-2015-70686129) As alterações introduzidas produzem efeitos relativamente às tarifas aplicáveis a partir de 1 de janeiro de 2016.
 
-> Nota: [Artigo 3.º, Portaria n.º 251-B/2014 - Diário da República n.º 231/2014, 2º Suplemento, Série I de 2014-11-28](https://diariodarepublica.pt/dr/detalhe/portaria/251-b-2014-59423276) A alteração ao presente diploma operada pela portaria 231-B/2014. de 28 de novembro produz efeitos relativamente às tarifas aplicáveis a partir de 1 de janeiro de 2015.
-
 > Nota: [Despacho n.º 14451-B/2014 - Diário da República n.º 231/2014, 2º Suplemento, Série II de 2014-11-28](https://diariodarepublica.pt/dr/detalhe/despacho/14451-b-2014-59108599) O presente despacho produz efeitos relativamente às tarifas aplicáveis a partir de 1 de janeiro de 2015.
+
+> Nota: [Artigo 3.º, Portaria n.º 251-B/2014 - Diário da República n.º 231/2014, 2º Suplemento, Série I de 2014-11-28](https://diariodarepublica.pt/dr/detalhe/portaria/251-b-2014-59423276) A alteração ao presente diploma operada pela portaria 231-B/2014. de 28 de novembro produz efeitos relativamente às tarifas aplicáveis a partir de 1 de janeiro de 2015.
 
 ###### Artigo 1.º — Objeto
 
@@ -352,9 +350,9 @@ c) Determinação do preço do CIEG em horas de vazio:
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 359/2015 - Diário da República n.º 201/2015, Série I de 2015-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/359-2015-70686129), em vigor a partir de 2015-10-15, produz efeitos a partir de 2016-01-01
 
-> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 251-B/2014 - Diário da República n.º 231/2014, 2º Suplemento, Série I de 2014-11-28](https://diariodarepublica.pt/dr/detalhe/portaria/251-b-2014-59423276), em vigor a partir de 2014-11-29, produz efeitos a partir de 2015-01-01
-
 > Alterado pelo/a [Despacho n.º 14451-B/2014 - Diário da República n.º 231/2014, 2º Suplemento, Série II de 2014-11-28](https://diariodarepublica.pt/dr/detalhe/despacho/14451-b-2014-59108599), em vigor a partir de 2014-11-03, produz efeitos a partir de 2015-01-01
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 251-B/2014 - Diário da República n.º 231/2014, 2º Suplemento, Série I de 2014-11-28](https://diariodarepublica.pt/dr/detalhe/portaria/251-b-2014-59423276), em vigor a partir de 2014-11-29, produz efeitos a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 212-A/2014 - Diário da República n.º 198/2014, 1º Suplemento, Série I de 2014-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/212-a-2014-58333667), em vigor a partir de 2014-10-15
 

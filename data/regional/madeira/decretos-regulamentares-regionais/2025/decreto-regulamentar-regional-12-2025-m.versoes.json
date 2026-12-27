@@ -3,7 +3,7 @@
  "id": "pt:dre:933746511:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2025-933788322",
  "dre_path": "/dr/detalhe/decreto-regulamentar-regional/12-2025-933746511",
- "source_lastmod": "2025-11-21",
+ "source_lastmod": "2026-12-23",
  "versions": [
   {
    "date": "2025-09-01",
@@ -247,6 +247,69 @@
     "933907075",
     "933907275"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:1207368195:por",
+     "title": "Decreto Regulamentar Regional n.º 20/2026/M",
+     "published": "2026-12-23",
+     "dre_path": "/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 1.º"
+   ],
+   "fragments": [
+    "933892475",
+    "933898675",
+    "1207516975",
+    "933899075",
+    "933899275",
+    "933899475",
+    "933899675",
+    "1069827375",
+    "933900075",
+    "933900275",
+    "933900475",
+    "933900675",
+    "933900875",
+    "933901075",
+    "933901275",
+    "933901475",
+    "933901675",
+    "1069829575",
+    "1112909175",
+    "933902275",
+    "949724034",
+    "933902675",
+    "933902875",
+    "933903075",
+    "933903275",
+    "933903475",
+    "933903675",
+    "933903875",
+    "933904075",
+    "933904275",
+    "933904475",
+    "933904675",
+    "933904875",
+    "933905075",
+    "933905275",
+    "933905475",
+    "933905675",
+    "933905875",
+    "933906075",
+    "933906275",
+    "933906475",
+    "933906675",
+    "1069829975",
+    "933907075",
+    "933907275"
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -681,6 +744,16 @@
     "Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2026/M - Diário da República n.º 47/2026, Série I de 2026-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2026-1068974016), em vigor a partir de 2026-03-10."
    ],
    "markdown": "###### Artigo 12.º — Entidade Orçamental, do Tesouro e Finanças da Região Autónoma da Madeira\n\n1 - A EOTF tem por missão superintender na elaboração e execução do Orçamento da Região Autónoma da Madeira, na contabilidade financeira e na prestação de contas públicas, no controlo da legalidade, regularidade e economia da administração financeira regional, na administração da tesouraria do Governo Regional, na gestão da dívida pública regional e no acompanhamento setorial especializado das áreas governativas com maior expressão orçamental.\n\n2 - A EOTF é dirigida por um Diretor Regional, cargo de direção superior de 1.º grau.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 11/2026/M - Diário da República n.º 87/2026, Série I de 2026-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2026-1110002352), em vigor a partir de 2026-05-07, com efeitos a partir de 2026-03-10.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2026/M - Diário da República n.º 47/2026, Série I de 2026-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2026-1068974016), em vigor a partir de 2026-03-10."
+  },
+  "1207516975": {
+   "fragment_id": "933898775",
+   "type": 11,
+   "heading": "Artigo 1.º — Natureza e missão",
+   "in_force_from": "2026-12-24",
+   "changed_by": [
+    "Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar Regional n.º 20/2026/M - Diário da República n.º 247/2026, Série I de 2026-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195), em vigor a partir de 2026-12-24, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 1.º — Natureza e missão\n\n1 - A Secretaria Regional das Finanças, designada abreviadamente no presente diploma por SRF, é o departamento do Governo Regional da Madeira a que se refere a alínea f) do artigo 1.º do Decreto Regulamentar Regional n.º 5/2025/M, de 5 de maio, que tem por missão definir, conduzir e executar a política regional nos domínios das finanças, orçamento, tesouro, contabilidade, assuntos fiscais, estatística, coordenação geral dos fundos comunitários, Centro Internacional de Negócios da Madeira, Registo Internacional de Navios da Madeira, património, informática, comunicações, conformidade digital, proteção de dados, cibersegurança, inspeção e controlo financeiro, administração pública, incluindo a administração pública do Porto Santo, modernização administrativa, assuntos europeus, autarquias locais, planeamento regional e coordenação de políticas públicas e comunicações.\n\n2 - No domínio da política de finanças públicas e respetiva sustentabilidade, a SRF tem por missão especial promover a gestão racional dos recursos públicos, com vista a garantir a economia de meios e o aumento da eficiência e eficácia dos recursos e proceder à coordenação intersetorial no desenvolvimento das políticas públicas, nomeadamente nas áreas com maior impacto orçamental.\n\n3 - A SRF tem ainda por missão assegurar o exercício da função de acionista da Região Autónoma da Madeira nas empresas públicas regionais, nos termos dos artigos 35.º e 36.º do regime jurídico do setor empresarial da Região Autónoma da Madeira, aprovado pelo Decreto Legislativo Regional n.º 15/2021/M, de 30 de junho.\n\n> Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar Regional n.º 20/2026/M - Diário da República n.º 247/2026, Série I de 2026-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195), em vigor a partir de 2026-12-24, com efeitos a partir de 2027-01-01."
   }
  }
 }

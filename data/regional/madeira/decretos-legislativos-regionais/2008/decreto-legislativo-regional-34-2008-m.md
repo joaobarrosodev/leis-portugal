@@ -138,7 +138,7 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/34/2008/m/cons/20251230/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2008-61725773
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2008-61725773
-  retrieved_at: '2026-10-22T11:57:06Z'
+  retrieved_at: '2026-12-27T11:11:11Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -149,7 +149,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:06Z'
+  generated_at: '2026-12-27T11:11:11Z'
   notes: 12 versão(ões); histórico completo em decreto-legislativo-regional-34-2008-m.versoes.json.
 reuse:
   status: permitted
@@ -282,7 +282,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:06Z'
+  checked_at: '2026-12-27T11:11:11Z'
   warnings: []
   errors: []
 ---

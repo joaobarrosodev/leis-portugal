@@ -3,7 +3,7 @@
  "id": "pt:dre:497406:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2013-34580575",
  "dre_path": "/dr/detalhe/lei/41-2013-497406",
- "source_lastmod": "2026-12-10",
+ "source_lastmod": "2026-12-21",
  "versions": [
   {
    "date": "2013-06-26",
@@ -20455,26 +20455,19 @@
    ]
   },
   {
-   "date": "2027-06-10",
+   "date": "2027-01-01",
    "future": true,
    "acts": [
     {
-     "id": "pt:dre:1202922852:por",
-     "title": "Decreto-Lei n.º 222/2026",
-     "published": "2026-12-09",
-     "dre_path": "/dr/detalhe/decreto-lei/222-2026-1202922852"
+     "id": "pt:dre:1206154011:por",
+     "title": "Decreto-Lei n.º 233/2026",
+     "published": "2026-12-18",
+     "dre_path": "/dr/detalhe/decreto-lei/233-2026-1206154011"
     }
    ],
    "changes": [
-    "Adita Artigo 837.º-A",
-    "Altera Artigo 549.º",
-    "Altera Artigo 812.º",
-    "Altera Artigo 816.º",
-    "Altera Artigo 817.º",
-    "Altera Artigo 832.º",
-    "Altera Artigo 833.º",
-    "Altera Artigo 834.º",
-    "Altera Artigo 837.º"
+    "Adita Artigo 1112.º-A",
+    "Altera Artigo 1117.º"
    ],
    "fragments": [
     "53353175",
@@ -21785,7 +21778,7 @@
     "124707533",
     "124707534",
     "124780407",
-    "124780409",
+    "1206623475",
     "124780411",
     "124780413",
     "124780414",
@@ -21820,11 +21813,12 @@
     "124780438",
     "124780439",
     "124780440",
-    "124780441",
-    "124780442",
-    "124780443",
-    "124780444",
-    "124780445",
+    "1206627175",
+    "1206627375",
+    "1206627475",
+    "1206627575",
+    "1206627675",
+    "1206627775",
     "124707541",
     "124780446",
     "124780447",
@@ -21853,6 +21847,15 @@
     "124780470",
     "124780471",
     "124780472"
+   ],
+   "acts_without_text_change": [
+    {
+     "id": "pt:dre:1202922852:por",
+     "title": "Decreto-Lei n.º 222/2026",
+     "published": "2026-12-09",
+     "dre_path": "/dr/detalhe/decreto-lei/222-2026-1202922852",
+     "date": "2027-06-10"
+    }
    ]
   }
  ],
@@ -35132,6 +35135,86 @@
     "Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 222/2026 - Diário da República n.º 237/2026, Série I de 2026-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2026-1202922852), em vigor a partir de 2027-06-10."
    ],
    "markdown": "###### Artigo 837.º-A — Depósito do preço\n\n1 - Aceite alguma proposta após a conclusão do leilão, o proponente é notificado para, no prazo de 15 dias, ou 30 dias caso se verifique tratar-se de imóvel destinado a habitação e o proponente seja pessoa singular, depositar numa instituição de crédito, à ordem do agente de execução ou, nos casos em que as diligências de execução são realizadas por oficial de justiça, da secretaria, a totalidade ou a parte do preço em falta.\n\n2 - Findo o prazo referido no número anterior, sem que o proponente tenha depositado o preço, o agente de execução, ouvidos os interessados na venda, pode:\n\na) Determinar que a venda fique sem efeito e aceitar a proposta de valor imediatamente inferior; ou\n\nb) Determinar que a venda fique sem efeito e efetuar a venda dos bens através da modalidade mais adequada, não podendo ser admitido o proponente ou preferente remisso a adquirir novamente os mesmos bens; ou\n\nc) Liquidar a responsabilidade do proponente ou preferente remisso, devendo ser promovido perante o juiz o arresto em bens suficientes para garantir o valor em falta, acrescido das custas e despesas, sem prejuízo de procedimento criminal e sendo aquele, simultaneamente, executado no próprio processo para pagamento daquele valor e acréscimos.\n\n3 - O arresto é levantado logo que o pagamento seja efetuado, com os acréscimos calculados.\n\n> Nota: [Artigo 5.º, Decreto-Lei n.º 222/2026 - Diário da República n.º 237/2026, Série I de 2026-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2026-1202922852) As alterações introduzidas à presente Lei pelo Decreto-Lei n.º 222/2026, de 9 de dezembro, aplicam-se aos processos pendentes nos quais ainda não tenha sido proferida decisão que determine a modalidade de venda, nos termos da alínea a) do n.º 2 do artigo 812.º ou, tratando-se de processo de insolvência, o ato equivalente do administrador da insolvência.\n\n> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 222/2026 - Diário da República n.º 237/2026, Série I de 2026-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2026-1202922852), em vigor a partir de 2027-06-10."
+  },
+  "1206623475": {
+   "fragment_id": "39503875",
+   "type": 11,
+   "heading": "Artigo 1083.º — Repartição de competências",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2026-1206154011).",
+    "Alterado pelo/a Artigo 3.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01"
+   ],
+   "markdown": "###### Artigo 1083.º — Repartição de competências\n\n1 - O processo de inventário é da competência exclusiva dos tribunais judiciais:\n\na) Nos casos previstos nas alíneas b) e c) do n.º 3 do artigo 2102.º do Código Civil;\n\nb) Sempre que o inventário constitua dependência de outro processo judicial;\n\nc) Quando o inventário seja requerido pelo Ministério Público.\n\n2 - Nos demais casos, o processo pode ser requerido, à escolha do interessado que o instaura ou mediante acordo entre todos os interessados, nos tribunais judiciais ou nos cartórios notariais.\n\n3 - Se o processo for instaurado no cartório notarial sem a concordância de todos os interessados, o mesmo é remetido para o tribunal judicial se tal for requerido, até ao fim do prazo de oposição, por interessado ou interessados diretos que representem, isolada ou conjuntamente, mais de metade da herança.\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2026-1206154011).\n\n> Alterado pelo/a Artigo 3.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01"
+  },
+  "1206627175": {
+   "fragment_id": "1206627075",
+   "type": 11,
+   "heading": "Artigo 1112.º-A — Recurso ao processo especial de venda de coisa imóvel integrada em herança indivisa",
+   "in_force_from": "2027-01-01",
+   "changed_by": [
+    "Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2026-1206154011), em vigor a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 1112.º-A — Recurso ao processo especial de venda de coisa imóvel integrada em herança indivisa\n\n1 - Não havendo acordo entre todos os interessados nos termos dos artigos anteriores ou em qualquer outro momento anterior do processo, pode qualquer herdeiro ou o cônjuge meeiro sobrevivo pedir a venda judicial de bens imóveis integrados na herança, nos termos previstos em lei especial, aplicável com as devidas adaptações, desde que o requeira até à abertura das licitações.\n\n2 - Requerido, na conferência de interessados, o processo especial de venda relativamente a qualquer dos imóveis da herança, a ação deve ser proposta no prazo de 30 dias.\n\n3 - O processo especial de venda de coisa imóvel integrada em herança indivisa corre por apenso aos autos do inventário, com carácter urgente, exceto se o inventário correr termos em cartório notarial, sempre com sub-rogação do preço no lugar dos bens vendidos.\n\n4 - Requerida a venda de qualquer bem imóvel da herança, o processo de inventário suspende-se, até ao trânsito em julgado da decisão que lhe ponha termo, sustando, conforme o caso, a realização da conferência de interessados ou as licitações, salvo existindo acordo quanto à venda com divisão do preço nos próprios autos.\n\n5 - Na hipótese prevista na parte final do número anterior, a partilha prossegue quanto aos restantes bens, sem prejuízo de a homologação da partilha só ter lugar depois do trânsito em julgado da decisão da ação, de modo a incluir na partilha, a homologar, a referida divisão.\n\n> Nota: [Artigo 9.º, Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2026-1206154011) Nas heranças relativamente às quais se encontrem pendentes processos de inventário, as alterações introduzidas com o presente artigo são aplicáveis se a ação de inventário se encontrar na fase dos articulados, sem que se encontre, a 1 de janeiro de 2027, designado dia para a realização da conferência de interessados.\n\n> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2026-1206154011), em vigor a partir de 2027-01-01."
+  },
+  "1206627375": {
+   "fragment_id": "124705570",
+   "type": 11,
+   "heading": "Artigo 1113.º — Licitações",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2026-1206154011).",
+    "Aditado pelo/a Artigo 4.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01"
+   ],
+   "markdown": "###### Artigo 1113.º — Licitações\n\n1 - Na falta de acordo entre os interessados diretos na partilha nos termos precedentes e não havendo recurso ao processo especial referido no artigo anterior, ou após o trânsito em julgado da decisão que lhe ponha termo, procede-se, na própria conferência de interessados, à abertura da licitação entre eles.\n\n2 - Cada verba deve ser licitada separadamente, salvo se todos concordarem ou o juiz determinar a formação de lotes, com vista a possibilitar uma repartição tendencialmente igualitária do acervo hereditário.\n\n3 - A licitação tem a estrutura de uma arrematação, sendo apenas admitidos a licitar os interessados diretos na partilha, salvos os casos em que, nos termos da lei, também devam ser admitidos os donatários e os legatários.\n\n4 - Estão excluídos da licitação os bens que, por força de lei ou de negócio, não possam ser dela objeto, os que devam ser preferencialmente atribuídos a certos interessados e ainda os que hajam sido objeto de pedido de adjudicação.\n\n5 - Vários interessados podem, por acordo, licitar a mesma verba ou lote para lhes ser adjudicado em comum na partilha.\n\n> Nota: [Artigo 9.º, Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2026-1206154011) Nas heranças relativamente às quais se encontrem pendentes processos de inventário, as alterações introduzidas com o presente artigo são aplicáveis se a ação de inventário se encontrar na fase dos articulados, sem que se encontre, a 1 de janeiro de 2027, designado dia para a realização da conferência de interessados.\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2026-1206154011).\n\n> Aditado pelo/a Artigo 4.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01"
+  },
+  "1206627475": {
+   "fragment_id": "124705571",
+   "type": 11,
+   "heading": "Artigo 1114.º — Avaliação",
+   "in_force_from": "2020-01-01",
+   "changed_by": [
+    "Aditado pelo/a Artigo 4.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01"
+   ],
+   "markdown": "###### Artigo 1114.º — Avaliação\n\n1 - Até à abertura das licitações, qualquer interessado pode requerer a avaliação de bens, devendo indicar aqueles sobre os quais pretende que recaia a avaliação e as razões da não aceitação do valor que lhes é atribuído.\n\n2 - O deferimento do requerimento de avaliação suspende as licitações até à fixação definitiva do valor dos bens.\n\n3 - A avaliação dos bens é, em regra, realizada por um único perito, nomeado pelo tribunal, salvo se:\n\na) O juiz entender necessário, face à complexidade da diligência, a realização de perícia colegial;\n\nb) Os interessados requererem perícia colegial e indicarem, por unanimidade, os outros dois peritos que vão realizar a avaliação dos bens.\n\n4 - A avaliação dos bens deve ser realizada no prazo de 30 dias, salvo se o juiz considerar adequada a fixação de prazo diverso.\n\n> Aditado pelo/a Artigo 4.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01"
+  },
+  "1206627575": {
+   "fragment_id": "124705572",
+   "type": 11,
+   "heading": "Artigo 1115.º — Pedidos de adjudicação de bens",
+   "in_force_from": "2020-01-01",
+   "changed_by": [
+    "Aditado pelo/a Artigo 4.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01"
+   ],
+   "markdown": "###### Artigo 1115.º — Pedidos de adjudicação de bens\n\n1 - Se estiverem relacionados bens indivisíveis de que algum dos interessados seja comproprietário de, pelo menos, metade do respetivo valor e se o seu direito se fundar em título que o exclua do inventário ou, se não houver herdeiros legitimários, em doação ou legado do autor da herança, pode esse interessado requerer que a parte relacionada lhe seja adjudicada.\n\n2 - Qualquer interessado pode formular pedido de adjudicação relativamente a quaisquer bens fungíveis, títulos de crédito ou valores mobiliários e demais instrumentos financeiros, na proporção da sua quota, salvo se a divisão em espécie puder acarretar prejuízo considerável.\n\n3 - Os pedidos de adjudicação a que se referem os números anteriores são deduzidos na conferência de interessados.\n\n4 - Os restantes interessados presentes são ouvidos sobre as questões da indivisibilidade ou do eventual prejuízo causado pela divisão, podendo qualquer dos interessados requerer que se proceda à avaliação, devendo fazê-lo até à abertura das licitações.\n\n> Aditado pelo/a Artigo 4.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01"
+  },
+  "1206627675": {
+   "fragment_id": "124705573",
+   "type": 11,
+   "heading": "Artigo 1116.º — Oposição ao excesso de licitação",
+   "in_force_from": "2020-01-01",
+   "changed_by": [
+    "Aditado pelo/a Artigo 4.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01"
+   ],
+   "markdown": "###### Artigo 1116.º — Oposição ao excesso de licitação\n\n1 - Se algum dos interessados licitar numa pluralidade de verbas ou lotes cujo valor, no seu conjunto, ultrapasse o necessário para o preenchimento da sua quota, pode qualquer dos outros interessados opor-se ao excesso, requerendo que as verbas em excesso ou algumas delas lhe sejam adjudicadas pelo valor resultante da licitação, até ao limite do seu quinhão.\n\n2 - Cabe ao licitante escolher, de entre todas as verbas ou lotes em que licitou, as suficientes para o preenchimento da quota que lhe cabe no património hereditário.\n\n3 - Se o requerimento for feito por mais de um interessado e se não houver acordo entre eles sobre a adjudicação, o juiz decide, por forma a conseguir o maior equilíbrio dos lotes, podendo abrir licitações entre esses interessados ou mandar proceder a sorteio.\n\n> Aditado pelo/a Artigo 4.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01"
+  },
+  "1206627775": {
+   "fragment_id": "124705574",
+   "type": 11,
+   "heading": "Artigo 1117.º — Composição igualitária de quinhões de não licitantes",
+   "in_force_from": "2027-01-01",
+   "changed_by": [
+    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2026-1206154011), em vigor a partir de 2027-01-01.",
+    "Aditado pelo/a Artigo 4.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01"
+   ],
+   "markdown": "###### Artigo 1117.º — Composição igualitária de quinhões de não licitantes\n\n1 - Na falta de acordo sobre a composição dos quinhões dos interessados não conferentes ou não licitantes, o juiz determina a formação de lotes que assegurem, quanto possível, que a todos os interessados são atribuídos bens da mesma espécie e natureza dos doados e licitados, procedendo-se depois ao sorteio entre os co-herdeiros.\n\n2 - Se não for possível a formação de lotes nos termos do número anterior, por não haver bens da mesma espécie e natureza dos doados ou licitados, os não conferentes ou não licitantes são inteirados:\n\na) Mediante sorteio entre vários lotes, devendo o juiz, ao constituí-los, procurar assegurar o maior equilíbrio possível entre os mesmos;\n\nb) Por adjudicação em comum, pelo juiz, dos bens sobrantes aos interessados, na proporção do valor que lhes falta para preenchimento dos seus quinhões.\n\n3 - Sempre que para efeitos de facilitação da composição de quinhões ou quando existam imóveis que não foram licitados, pode o juiz oficiosamente ordenar, se o entender adequado, nomeadamente para evitar situações de compropriedade, a venda judicial dos bens imóveis, de acordo com o preceituado no artigo 1112.º-A.\n\n4 - No caso previsto no número anterior, o processo de venda, aplicável com as devidas adaptações, inicia-se com o despacho que a ordena.\n\n5 - A instauração da referida ação constitui causa de suspensão da instância de inventário, sem prejuízo da aplicação do disposto no artigo 1112.º, relativamente aos interessados diretos na partilha cujo quinhão se encontre integralmente preenchido, em virtude de acordo ou em resultado das licitações.\n\n6 - Os créditos que sejam litigiosos ou que não estejam suficientemente comprovados e os bens que não tenham valor são distribuídos proporcionalmente pelos interessados.\n\n> Nota: [Artigo 9.º, Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2026-1206154011) As alterações introduzidas pela nova redação do presente artigo aplicam-se a todos os inventários pendentes nos quais seja, a 1 de janeiro de 2027, processualmente admissível o recurso à nova faculdade conferida pelo referido artigo.\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2026-1206154011), em vigor a partir de 2027-01-01.\n\n> Aditado pelo/a Artigo 4.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01"
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Declaração de Retificação n.º 6/2018",
+   "date": "2018-01-01",
+   "published": "2018-02-26"
+  }
+ ]
 }

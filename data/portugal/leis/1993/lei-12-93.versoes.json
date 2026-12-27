@@ -189,7 +189,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 12/93\n\nde 22 de Abril\n\nColheita e transplante de órgãos e tecidos de origem humana\n\nA Assembleia da República decreta, nos termos dos artigos 164.º, alínea e), 168.º, n.º 1, alínea f), e 169.º, n.º 3, da Constituição, o seguinte:\n\n> Nota: [Artigo 4.º, Lei n.º 22/2007 - Diário da República n.º 124/2007, Série I de 2007-06-29](https://diariodarepublica.pt/dr/detalhe/lei/22-2007-635827) Até à entrada em funcionamento da EVA em cada estabelecimento hospitalar onde se realize a colheita, mantém-se em vigor o artigo 6.º da Lei n.º 12/93, de 22 de Abril, na sua redacção originária."
+   "markdown": "A Assembleia da República decreta, nos termos dos artigos 164.º, alínea e), 168.º, n.º 1, alínea f), e 169.º, n.º 3, da Constituição, o seguinte:\n\n> Nota: [Artigo 4.º, Lei n.º 22/2007 - Diário da República n.º 124/2007, Série I de 2007-06-29](https://diariodarepublica.pt/dr/detalhe/lei/22-2007-635827) Até à entrada em funcionamento da EVA em cada estabelecimento hospitalar onde se realize a colheita, mantém-se em vigor o artigo 6.º da Lei n.º 12/93, de 22 de Abril, na sua redacção originária."
   },
   "66365586": {
    "fragment_id": "66365535",
@@ -547,5 +547,17 @@
    ],
    "markdown": "###### Artigo 9.º-A — Justificação de faltas de dador\n\n1 - A ausência ao trabalho fundada em consultas e exames preparatórios, períodos de internamento e convalescença até à total recuperação física e psíquica do dador vivo de órgãos e tecidos humanos é considerada, para todos os efeitos legais, como prestação efetiva de trabalho ou de serviço, sem perda de remuneração.\n\n2 - Para efeitos do número anterior, a ausência é justificada mediante a apresentação de declaração emitida por médico da unidade de saúde responsável pela colheita, que especifica o período de horas ou dias em que o trabalhador fica impedido de trabalhar.\n\n3 - Os dadores que pertencerem ao regime de proteção social convergente mantêm o direito à totalidade da remuneração enquanto perdurar a situação de ausência, não havendo lugar ao pagamento do subsídio de refeição.\n\n4 - Os dadores inscritos no regime geral de segurança social têm direito ao pagamento de um subsídio equivalente ao subsídio de doença com um valor correspondente a 100 % da sua remuneração de referência, pelo período em que perdurar a ausência, com exclusão do pagamento do subsídio de refeição.\n\n> Aditado pelo/a Artigo 421.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01"
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Lei n.º 2/2015",
+   "date": "2013-06-17",
+   "published": "2015-01-08"
+  },
+  {
+   "act": "Lei n.º 22/2007",
+   "date": "2007-06-04",
+   "published": "2007-06-29"
+  }
+ ]
 }

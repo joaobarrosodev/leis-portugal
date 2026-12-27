@@ -3,13 +3,37 @@
  "id": "pt:dre:221331371:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-941993603",
  "dre_path": "/dr/detalhe/decreto-lei/80-a-2023-221331371",
- "source_lastmod": "2026-09-15",
+ "source_lastmod": "2026-12-21",
  "versions": [
   {
-   "date": "2026-12-20",
+   "date": "2023-09-06",
    "future": false,
    "acts": [],
    "changes": [],
+   "fragments": [
+    "942019175",
+    "942019375",
+    "942019575",
+    "942019775",
+    "942019975",
+    "942020175",
+    "942020375"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:1204392195:por",
+     "title": "Decreto-Lei n.º 230/2026",
+     "published": "2026-12-14",
+     "dre_path": "/dr/detalhe/decreto-lei/230-2026-1204392195"
+    }
+   ],
+   "changes": [
+    "Altera Anexo"
+   ],
    "fragments": [
     "942019175",
     "942019375",
@@ -17,9 +41,9 @@
     "942019775",
     "942019975",
     "942020175",
-    "942020375"
+    "1204636575"
    ],
-   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -39,15 +63,13 @@
    "changed_by": [],
    "markdown": "###### Artigo 1.º — Objeto\n\nO presente decreto-lei estabelece os requisitos mínimos de formação científica adequada às áreas disciplinares dos diferentes grupos de recrutamento para seleção de docentes titulares de cursos pós-Bolonha em procedimentos de contratação de escola."
   },
-  "1166790875": {
+  "942019575": {
    "fragment_id": "942019475",
    "type": 11,
    "heading": "Artigo 2.º — Requisitos de formação",
    "in_force_from": null,
-   "changed_by": [
-    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 175/2026 - Diário da República n.º 171/2026, Série I de 2026-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2026-1166155908)."
-   ],
-   "markdown": "###### Artigo 2.º — Requisitos de formação\n\n1 - São requisitos de formação para acesso aos procedimentos de contratação de escola os seguintes:\n\na) Licenciatura em Educação Básica, para os grupos de recrutamento identificados no anexo ao presente decreto-lei e do qual faz parte integrante;\n\nb) Qualificação de nível vi, ou equivalente, que constitua requisito de acesso ao 2.º ciclo de estudos, nos termos previstos no n.º 1 do artigo 17.º do Decreto-Lei n.º 74/2006, de 24 de março, na sua redação atual, desde que o candidato tenha obtido, quer no quadro dessa qualificação, quer em outros ciclos de estudos do ensino superior, os requisitos de formação fixados para os respetivos grupos de recrutamento constantes do anexo ao presente decreto-lei.\n\n2 - Quando nenhum dos candidatos reúna os requisitos previstos no número anterior, os agrupamentos de escolas ou escolas não agrupadas podem proceder à contratação de candidatos titulares do grau de licenciado que preencham uma das seguintes condições:\n\na) A licenciatura seja em área científica correspondente à disciplina a lecionar;\n\nb) Comprovem a obtenção de, pelo menos, 120 créditos ECTS na área científica correspondente à disciplina a lecionar.\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 175/2026 - Diário da República n.º 171/2026, Série I de 2026-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2026-1166155908)."
+   "changed_by": [],
+   "markdown": "###### Artigo 2.º — Requisitos de formação\n\n1 - São requisitos de formação para acesso aos procedimentos de contratação de escola os seguintes:\n\na) Licenciatura em Educação Básica, para os grupos de recrutamento identificados no anexo ao presente decreto-lei e do qual faz parte integrante;\n\nb) Qualificação de nível vi, ou equivalente, que constitua requisito de acesso ao 2.º ciclo de estudos, nos termos previstos no n.º 1 do artigo 17.º do Decreto-Lei n.º 74/2006, de 24 de março, na sua redação atual, desde que o candidato tenha obtido, quer no quadro dessa qualificação, quer em outros ciclos de estudos do ensino superior, os requisitos de formação fixados para os respetivos grupos de recrutamento constantes do anexo ao presente decreto-lei.\n\n2 - Quando nenhum dos candidatos reúna os requisitos previstos no número anterior, os agrupamentos de escolas ou escolas não agrupadas podem proceder à contratação de candidatos titulares de licenciatura, desde que disponham de 120 créditos obtidos na área científica correspondente à disciplina a lecionar."
   },
   "942019775": {
    "fragment_id": "942019675",
@@ -80,9 +102,26 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "## Anexo — [a que se referem as alíneas a) e b) do n.º 1 do artigo 2.º]\n\n| Grupo de recrutamento | Requisitos de formação |\n| --- | --- |\n|  |  |\n| 120 - Inglês... | 80 créditos em Inglês. |\n| 200 - Português e Estudos Sociais/História... | Licenciatura em Educação Básica ou 80 créditos em Português ou 80 créditos em História. |\n| 210 - Português e Francês ... | 120 créditos (60 créditos em Português e 60 créditos em Francês). |\n| 220 - Português e Inglês... | 120 créditos (60 créditos em Português e 60 créditos em Inglês). |\n| 230 - Matemática e Ciências da Natureza... | Licenciatura em Educação Básica ou 80 créditos em Matemática ou 80 créditos em Ciências Naturais. |\n| 240 - Educação Visual e Tecnológica... | 120 créditos (50 a 70 em Educação Visual e 50 a 70 em Educação Tecnológica). |\n| 250 - Educação Musical... | 120 créditos (25 a 70 em Prática Instrumental e Vocal e 25 a 70 em Formação Musical e 25 a 70 em Ciências Musicais). |\n| 260 - Educação Física... | 120 créditos em Educação Física e Desporto. |\n| 290 - Educação Moral e Religiosa Católica... | 120 créditos em Ciências Religiosas ou Teologia. |\n| 300 - Português... | 80 créditos em Português. |\n| 310 - Latim e Grego... | 40 créditos em Latim e Estudos Clássicos. |\n| 320 - Francês... | 60 créditos em Francês. |\n| 330 - Inglês... | 60 créditos em Inglês. |\n| 340 - Alemão... | 60 créditos em Alemão. |\n| 350 - Espanhol... | 60 créditos em Espanhol. |\n| 360 - Língua Gestual Portuguesa... | 120 créditos em Língua Gestual Portuguesa. |\n| 400 - História... | 90 créditos em História. |\n| 410 - Filosofia... | 90 créditos em Filosofia. |\n| 420 - Geografia... | 90 créditos em Geografia. |\n| 430 - Economia e Contabilidade... | 120 créditos (50 a 70 em Economia e 50 a 70 em Contabilidade). |\n| 500 - Matemática... | 90 créditos em Matemática. |\n| 510 - Física e Química... | 120 créditos (50 a 70 em Física e 50 a 70 em Química). |\n| 520 - Biologia e Geologia... | 120 créditos (50 a 70 em Biologia e 50 a 70 em Geologia). |\n| 540 - Eletrotecnia... | 120 créditos (25 a 70 em Energias e 25 a 70 em Eletrónica e 25 a 70 em Automação). |\n| 550 - Informática... | 90 créditos em Informática. |\n| 560 - Ciências Agropecuárias... | 90 créditos em Ciências Agropecuárias. |\n| 600 - Artes Visuais... | 90 créditos em Artes Visuais. |\n| 620 - Educação Física... | 120 créditos em Educação Física e Desporto. |\n\n| Grupo de recrutamento | Requisitos de formação |\n| --- | --- |\n|  |  |\n| 120 - Inglês... | 80 créditos em Inglês. |\n| 200 - Português e Estudos Sociais/História... | Licenciatura em Educação Básica ou 80 créditos em Português ou 80 créditos em História. |\n| 210 - Português e Francês ... | 120 créditos (60 créditos em Português e 60 créditos em Francês). |\n| 220 - Português e Inglês... | 120 créditos (60 créditos em Português e 60 créditos em Inglês). |\n| 230 - Matemática e Ciências da Natureza... | Licenciatura em Educação Básica ou 80 créditos em Matemática ou 80 créditos em Ciências Naturais. |\n| 240 - Educação Visual e Tecnológica... | 120 créditos (50 a 70 em Educação Visual e 50 a 70 em Educação Tecnológica). |\n| 250 - Educação Musical... | 120 créditos (25 a 70 em Prática Instrumental e Vocal e 25 a 70 em Formação Musical e 25 a 70 em Ciências Musicais). |\n| 260 - Educação Física... | 120 créditos em Educação Física e Desporto. |\n| 290 - Educação Moral e Religiosa Católica... | 120 créditos em Ciências Religiosas ou Teologia. |\n| 300 - Português... | 80 créditos em Português. |\n| 310 - Latim e Grego... | 40 créditos em Latim e Estudos Clássicos. |\n| 320 - Francês... | 60 créditos em Francês. |\n| 330 - Inglês... | 60 créditos em Inglês. |\n| 340 - Alemão... | 60 créditos em Alemão. |\n| 350 - Espanhol... | 60 créditos em Espanhol. |\n| 360 - Língua Gestual Portuguesa... | 120 créditos em Língua Gestual Portuguesa. |\n| 400 - História... | 90 créditos em História. |\n| 410 - Filosofia... | 90 créditos em Filosofia. |\n| 420 - Geografia... | 90 créditos em Geografia. |\n| 430 - Economia e Contabilidade... | 120 créditos (50 a 70 em Economia e 50 a 70 em Contabilidade). |\n| 500 - Matemática... | 90 créditos em Matemática. |\n| 510 - Física e Química... | 120 créditos (50 a 70 em Física e 50 a 70 em Química). |\n| 520 - Biologia e Geologia... | 120 créditos (50 a 70 em Biologia e 50 a 70 em Geologia). |\n| 540 - Eletrotecnia... | 120 créditos (25 a 70 em Energias e 25 a 70 em Eletrónica e 25 a 70 em Automação). |\n| 550 - Informática... | 90 créditos em Informática. |\n| 560 - Ciências Agropecuárias... | 90 créditos em Ciências Agropecuárias. |\n| 600 - Artes Visuais... | 90 créditos em Artes Visuais. |\n| 620 - Educação Física... | 120 créditos em Educação Física e Desporto. |"
+  },
+  "1166790875": {
+   "fragment_id": "942019475",
+   "type": 11,
+   "heading": "Artigo 2.º — Requisitos de formação",
+   "in_force_from": null,
+   "changed_by": [
+    "Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 175/2026 - Diário da República n.º 171/2026, Série I de 2026-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2026-1166155908)."
+   ],
+   "markdown": "###### Artigo 2.º — Requisitos de formação\n\n1 - São requisitos de formação para acesso aos procedimentos de contratação de escola os seguintes:\n\na) Licenciatura em Educação Básica, para os grupos de recrutamento identificados no anexo ao presente decreto-lei e do qual faz parte integrante;\n\nb) Qualificação de nível vi, ou equivalente, que constitua requisito de acesso ao 2.º ciclo de estudos, nos termos previstos no n.º 1 do artigo 17.º do Decreto-Lei n.º 74/2006, de 24 de março, na sua redação atual, desde que o candidato tenha obtido, quer no quadro dessa qualificação, quer em outros ciclos de estudos do ensino superior, os requisitos de formação fixados para os respetivos grupos de recrutamento constantes do anexo ao presente decreto-lei.\n\n2 - Quando nenhum dos candidatos reúna os requisitos previstos no número anterior, os agrupamentos de escolas ou escolas não agrupadas podem proceder à contratação de candidatos titulares do grau de licenciado que preencham uma das seguintes condições:\n\na) A licenciatura seja em área científica correspondente à disciplina a lecionar;\n\nb) Comprovem a obtenção de, pelo menos, 120 créditos ECTS na área científica correspondente à disciplina a lecionar.\n\n> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 175/2026 - Diário da República n.º 171/2026, Série I de 2026-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2026-1166155908)."
+  },
+  "1204636575": {
+   "fragment_id": "942020275",
+   "type": 14,
+   "heading": "Anexo — [a que se referem as alíneas a) e b) do n.º 1 do artigo 2.º]",
+   "in_force_from": "2026-12-15",
+   "changed_by": [
+    "Alterado pelo/a Anexo do/a [Decreto-Lei n.º 230/2026 - Diário da República n.º 240/2026, Série I de 2026-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2026-1204392195), em vigor a partir de 2026-12-15."
+   ],
+   "markdown": "## Anexo — [a que se referem as alíneas a) e b) do n.º 1 do artigo 2.º]\n\n| Grupo de recrutamento | Requisitos de formação |\n| --- | --- |\n| 110 - 1.º Ciclo do Ensino Básico | Licenciatura em Educação Básica. |\n| 120 - Inglês | 80 créditos em Inglês. |\n| 200 - Português e Estudos Sociais/História | Licenciatura em Educação Básica ou 80 créditos em Português ou 80 créditos em História. |\n| 210 - Português e Francês | 120 créditos (60 créditos em Português e 60 créditos em Francês). |\n| 220 - Português e Inglês | 120 créditos (60 créditos em Português e 60 créditos em Inglês). |\n| 230 - Matemática e Ciências da Natureza | Licenciatura em Educação Básica ou 80 créditos em Matemática ou 80 créditos em Ciências Naturais. |\n| 240 - Educação Visual e Tecnológica | 120 créditos (50 a 70 em Educação Visual e 50 a 70 em Educação Tecnológica). |\n| 250 - Educação Musical | 120 créditos (25 a 70 em Prática Instrumental e Vocal e 25 a 70 em Formação Musical e 25 a 70 em Ciências Musicais). |\n| 260 - Educação Física | 120 créditos em Educação Física e Desporto. |\n| 290 - Educação Moral e Religiosa Católica | 120 créditos em Ciências Religiosas ou Teologia. |\n| 300 - Português | 80 créditos em Português. |\n| 310 - Latim e Grego | 40 créditos em Latim e Estudos Clássicos. |\n| 320 - Francês | 60 créditos em Francês. |\n| 330 - Inglês | 60 créditos em Inglês. |\n| 340 - Alemão | 60 créditos em Alemão. |\n| 350 - Espanhol | 60 créditos em Espanhol. |\n| 360 - Língua Gestual Portuguesa | 120 créditos em Língua Gestual Portuguesa. |\n| 400 - História | 90 créditos em História. |\n| 410 - Filosofia | 90 créditos em Filosofia. |\n| 420 - Geografia | 90 créditos em Geografia. |\n| 430 - Economia e Contabilidade | 120 créditos (50 a 70 em Economia e 50 a 70 em Contabilidade). |\n| 500 - Matemática | 90 créditos em Matemática. |\n| 510 - Física e Química | 120 créditos (50 a 70 em Física e 50 a 70 em Química). |\n| 520 - Biologia e Geologia | 120 créditos (50 a 70 em Biologia e 50 a 70 em Geologia). |\n| 540 - Eletrotecnia | 120 créditos (25 a 70 em Energias e 25 a 70 em Eletrónica e 25 a 70 em Automação). |\n| 550 - Informática | 90 créditos em Informática. |\n| 560 - Ciências Agropecuárias | 90 créditos em Ciências Agropecuárias. |\n| 600 - Artes Visuais | 90 créditos em Artes Visuais. |\n| 620 - Educação Física | 120 créditos em Educação Física e Desporto. |\n\n> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 230/2026 - Diário da República n.º 240/2026, Série I de 2026-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2026-1204392195), em vigor a partir de 2026-12-15."
   }
- },
- "unavailable_dates": [
-  "2023-09-06"
- ]
+ }
 }

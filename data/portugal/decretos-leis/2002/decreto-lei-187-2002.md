@@ -87,18 +87,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/187/2002/p/cons/20230428/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-67210690
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2002-67210690
-  retrieved_at: '2026-10-22T11:59:24Z'
+  retrieved_at: '2026-12-27T11:15:02Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 866901f6c761f59f87b219f6b8937d6797caa5602304015697e67eb51e723296
+  source_sha256: 3d9b89b7e5dc3a5bb62a3fb11323dc1eb5e880e12f97bb4d0c30805c2f5252ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:24Z'
+  generated_at: '2026-12-27T11:15:02Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-187-2002.versoes.json.
 reuse:
   status: permitted
@@ -144,16 +144,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:24Z'
+  checked_at: '2026-12-27T11:15:02Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 187/2002
-
-Decreto-Lei n.º 187/2002
-
-de 21 de Agosto
 
 Nos termos da Resolução do Conselho de Ministros n.º 103/2002, de 26 de Julho, que aprovou o Programa para a Produtividade e o Crescimento da Economia, foi delineado um conjunto de objectivos macroeconómicos para Portugal, os quais visam alcançar, entre outros, a convergência real com os países mais desenvolvidos da União Europeia, através do aumento significativo e sustentado da produtividade e da competitividade da economia portuguesa.
 
@@ -166,6 +162,8 @@ Foi ouvida a Comissão do Mercado de Valores Mobiliários.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2023 - Diário da República n.º 83/2023, Série I de 2023-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454), em vigor a partir de 2023-05-29
 
 ### Capítulo I — Disposições gerais
 

@@ -79,18 +79,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/75/2015/p/cons/20190821/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-67194332
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-67194332
-  retrieved_at: '2026-10-22T11:59:20Z'
+  retrieved_at: '2026-12-27T11:14:48Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: c71b948c97e0ccd55608de74f95452e8dceb1de561bc10caf083ab2c2d1cd38e
+  source_sha256: e08585176a23b8b6e084f005a41912dd911fc495897bcb9c9124b396e4d86863
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:20Z'
+  generated_at: '2026-12-27T11:14:48Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-75-2015.versoes.json.
 reuse:
   status: permitted
@@ -201,16 +201,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:20Z'
+  checked_at: '2026-12-27T11:14:48Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 75/2015
-
-Decreto-Lei n.º 75/2015
-
-de 11 de maio
 
 Aliar o crescimento económico a comportamentos ambientais responsáveis, com vista à construção de um futuro sustentável para Portugal, constitui um dos desafios essenciais do Governo no domínio do ambiente. Este desafio, assumido no compromisso para o Crescimento Verde, exige a adoção de um conjunto de medidas inovadoras na área dos regimes de licenciamento ambientais, no sentido de melhorar a sua celeridade e eficiência, de forma a contribuir para a dinamização da economia nacional, para a promoção do investimento e para criação de um ambiente de negócios mais atrativo a nível internacional.
 

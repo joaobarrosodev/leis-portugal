@@ -98,18 +98,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/142-b/2012/p/cons/20220629/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-66484805
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-66484805
-  retrieved_at: '2026-10-22T11:58:06Z'
+  retrieved_at: '2026-12-27T11:12:45Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 24cb04b4e71be1a0e33c17faf7f5f5f2da75b30a4cf9c6358b596e0e3fa7cf76
+  source_sha256: 711b0e2d2ef801ede6b70ce80d579836f0f913e9c2819d7804284b32e2a8607b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:58:06Z'
+  generated_at: '2026-12-27T11:12:45Z'
   notes: 6 versão(ões); histórico completo em portaria-142-b-2012.versoes.json.
 reuse:
   status: permitted
@@ -178,14 +178,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:58:06Z'
+  checked_at: '2026-12-27T11:12:45Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 142-B/2012
-
-Portaria n.º 142-B/2012
 
 de 15 de maio
 

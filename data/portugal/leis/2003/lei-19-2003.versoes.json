@@ -466,7 +466,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 19/2003\n\nde 20 de Junho\n\nFinanciamento dos partidos políticos e das campanhas eleitorais\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:"
   },
   "66966336": {
    "fragment_id": "66960265",
@@ -522,7 +522,7 @@
    "heading": "Artigo 5.º — Subvenção pública para financiamento dos partidos políticos",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 5.º — Subvenção pública para financiamento dos partidos políticos\n\n1 - A cada partido que haja concorrido a acto eleitoral, ainda que em coligação, e que obtenha representação na Assembleia da República é concedida, nos termos dos números seguintes, uma subvenção anual, desde que a requeira ao Presidente da Assembleia da República.\n\n2 - A subvenção consiste numa quantia em dinheiro equivalente à fracção 1/135 do salário mínimo mensal nacional por cada voto obtido na mais recente eleição de deputados à Assembleia da República.\n\n3 - Nos casos de coligação eleitoral, a subvenção devida a cada um dos partidos nela integrados é igual à subvenção que, nos termos do número anterior, corresponder à respectiva coligação eleitoral, distribuída proporcionalmente em função dos deputados eleitos por cada partido, salvo disposição expressa em sentido distinto constante de acordo da coligação.\n\n4 - A subvenção é paga em duodécimos, por conta de dotações especiais para esse efeito inscritas no orçamento da Assembleia da República.\n\n5 - A subvenção prevista nos números anteriores é também concedida aos partidos que, tendo concorrido à eleição para a Assembleia da República e não tendo conseguido representação parlamentar, obtenham um número de votos superior a 50000, desde que a requeiram ao Presidente da Assembleia da República.\n\n> Nota: [Acórdão do Tribunal Constitucional n.º 801/2014 - Diário da República n.º 247/2014, Série I de 2014-12-23](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/801-2014-65983204) Declarada a inconstitucionalidade, com força obrigatória geral, das normas constantes do n.º 8 do artigo 5.º da Lei n.º 19/2003, de 20 de junho, na redação que lhe foi dada pelo artigo 1.º da Lei n.º 55/2010, de 24 de dezembro."
+   "markdown": "###### Artigo 5.º — Subvenção pública para financiamento dos partidos políticos\n\n1 - A cada partido que haja concorrido a acto eleitoral, ainda que em coligação, e que obtenha representação na Assembleia da República é concedida, nos termos dos números seguintes, uma subvenção anual, desde que a requeira ao Presidente da Assembleia da República.\n\n2 - A subvenção consiste numa quantia em dinheiro equivalente à fracção 1/135 do salário mínimo mensal nacional por cada voto obtido na mais recente eleição de deputados à Assembleia da República.\n\n3 - Nos casos de coligação eleitoral, a subvenção devida a cada um dos partidos nela integrados é igual à subvenção que, nos termos do número anterior, corresponder à respectiva coligação eleitoral, distribuída proporcionalmente em função dos deputados eleitos por cada partido, salvo disposição expressa em sentido distinto constante de acordo da coligação.\n\n4 - A subvenção é paga em duodécimos, por conta de dotações especiais para esse efeito inscritas no orçamento da Assembleia da República.\n\n5 - A subvenção prevista nos números anteriores é também concedida aos partidos que, tendo concorrido à eleição para a Assembleia da República e não tendo conseguido representação parlamentar, obtenham um número de votos superior a 50000, desde que a requeiram ao Presidente da Assembleia da República."
   },
   "66966343": {
    "fragment_id": "66960272",
@@ -1309,5 +1309,17 @@
    ],
    "markdown": "###### Artigo 33.º — Competência para aplicar as sanções\n\n1 - A Entidade das Contas e Financiamentos Políticos é competente para a aplicação das coimas previstas no presente capítulo.\n\n2 - A Entidade das Contas e Financiamentos Políticos atua, nos prazos legais, por iniciativa própria ou mediante queixa apresentada pelos cidadãos eleitores.\n\n3 - O produto das coimas reverte para o Estado.\n\n4 - A Entidade das Contas e Financiamentos Políticos pode determinar a publicitação de extrato da decisão, a seu requerimento, em local próprio no sítio na Internet do Tribunal Constitucional.\n\n> Alterado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 1/2018 - Diário da República n.º 77/2018, Série I de 2018-04-19](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2018-115138846), em vigor a partir de 2018-04-20"
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Lei n.º 4/2017",
+   "date": "2017-01-01",
+   "published": "2017-01-16"
+  },
+  {
+   "act": "Lei n.º 55/2010",
+   "date": "2009-01-01",
+   "published": "2010-12-24"
+  }
+ ]
 }

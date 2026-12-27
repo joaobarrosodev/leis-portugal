@@ -47,10 +47,20 @@ legal_status_basis:
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-27'
+version_history:
+  file: decreto-lei-203-2026.versoes.json
+  count: 1
+  source_lastmod: '2026-12-23'
+  versions:
+  - date: '2026-12-27'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/203/2026/10/22/p/dre/pt/html
@@ -63,20 +73,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799
   metadata_url: https://data.dre.pt/eli/dec-lei/203/2026/10/22/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2026-1184326799
-  consolidated_url: null
-  retrieved_at: '2026-10-22T18:55:26Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1184548775
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2026-1184548775
+  retrieved_at: '2026-12-27T10:54:03Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-23T00:00:00Z'
 integrity:
-  source_sha256: b0ab0a78850e04730c225248de3645fec1301f3fe2e1e8730ed8dcd180678e35
+  source_sha256: df1a7f3de1e74ca44fb5cee6fbe062fd826779dcc7ac18c1363757d3c00d1ed9
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-22T18:55:26Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-27T10:54:03Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-203-2026.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -223,55 +234,33 @@ relationships:
   source: null
 article_structure:
   article_count: 66
-  section_count: 10
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  section_count: 21
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T18:55:26Z'
+  checked_at: '2026-12-27T10:54:03Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 203/2026
 
-de 22 de outubro
-
-A [Diretiva (UE) 2024/869](https://data.europa.eu/eli/dir/2024/869/oj?locale=pt) do Parlamento Europeu e do Conselho, de 13 de março de 2024, alterou a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt), relativa à proteção dos trabalhadores contra os riscos ligados à exposição a agentes cancerígenos, mutagénicos ou substâncias tóxicas para a reprodução durante o trabalho, e a [Diretiva 98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt), relativa à proteção da segurança e da saúde dos trabalhadores contra os riscos ligados à exposição a agentes químicos no trabalho, no que respeita, respetivamente, ao chumbo e aos seus compostos inorgânicos e aos diisocianatos.
-
-O chumbo e os seus compostos inorgânicos, absorvidos principalmente por via oral ou por inalação, são substâncias tóxicas e perigosas para a reprodução, podendo afetar a função sexual, a fertilidade e o desenvolvimento dos descendentes. Considerando os efeitos adversos do chumbo e os seus compostos inorgânicos durante o desenvolvimento fetal, são determinadas recomendações específicas para trabalhadoras em idade fértil. Os diisocianatos são agentes químicos perigosos cuja absorção pode ocorrer por inalação e por exposição cutânea, podendo causar asma profissional e outras doenças profissionais na pele.
-
-Deste modo, torna-se essencial o reforço das medidas de prevenção e de proteção dos trabalhadores em atividades que impliquem o risco de exposição ao chumbo e aos seus compostos inorgânicos ou aos diisocianatos.
-
-O reforço da proteção dos trabalhadores contra o risco de exposição ao chumbo e aos seus compostos inorgânicos, imposto pela transposição da presente diretiva, implica a previsão de novas medidas de prevenção deste risco no [Decreto-Lei n.º 301/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), de 18 de novembro, entre as quais, a fixação de um valor-limite de exposição profissional ao chumbo inferior ao atualmente previsto e um valor-limite biológico obrigatório, acompanhado de um regime transitório até 31 de dezembro de 2028.
-
-No que se refere à proteção dos trabalhadores contra o risco de exposição aos diisocianatos, é previsto, pela primeira vez, no [Decreto-Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2012-543690), de 6 de fevereiro, um valor-limite de exposição profissional, acompanhado de um regime transitório até 31 de dezembro de 2028.
-
-Considerando as alterações efetuadas aos diplomas mencionados, os mesmos são republicados em anexo ao presente decreto-lei.
-
-Foram ouvidos os órgãos de governo próprio das regiões autónomas.
-
-O presente decreto-lei foi publicado na separata do Boletim do Trabalho e Emprego, n.º 8, de 9 de março de 2026.
-
-Assim:
-
-Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
 ###### Artigo 1.º — Objeto
 
 O presente decreto-lei:
 
-a) Transpõe para a ordem jurídica interna a [Diretiva (UE) 2024/869](https://data.europa.eu/eli/dir/2024/869/oj?locale=pt) do Parlamento Europeu e do Conselho, de 13 de março de 2024, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt), relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos, mutagénicos ou a substâncias tóxicas para a reprodução durante o trabalho, e a [Diretiva 98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt), relativa à proteção da segurança e da saúde dos trabalhadores contra os riscos ligados à exposição a agentes químicos no trabalho;
+a) Transpõe para a ordem jurídica interna a Diretiva (UE) 2024/869 do Parlamento Europeu e do Conselho, de 13 de março de 2024, que altera a Diretiva 2004/37/CE, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos, mutagénicos ou a substâncias tóxicas para a reprodução durante o trabalho, e a Diretiva 98/24/CE, relativa à proteção da segurança e da saúde dos trabalhadores contra os riscos ligados à exposição a agentes químicos no trabalho;
 
-b) Procede à sexta alteração ao [Decreto-Lei n.º 301/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), de 18 de novembro, que regula a proteção dos trabalhadores contra os riscos ligados à exposição a agentes cancerígenos, mutagénicos ou a substâncias tóxicas para a reprodução durante o trabalho;
+b) Procede à sexta alteração ao Decreto-Lei n.º 301/2000, de 18 de novembro, que regula a proteção dos trabalhadores contra os riscos ligados à exposição a agentes cancerígenos, mutagénicos ou a substâncias tóxicas para a reprodução durante o trabalho;
 
-c) Procede à quarta alteração ao [Decreto-Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2012-543690), de 6 de fevereiro, alterado pelos Decretos-Leis n.os[88/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), de 28 de maio, [41/2018](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2018-115487880), de 11 de junho, e [1/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2021-153013704), de 6 de janeiro, que consolida as prescrições mínimas em matéria de proteção dos trabalhadores contra os riscos para a segurança e a saúde devido à exposição a agentes químicos no trabalho.
+c) Procede à quarta alteração ao Decreto-Lei n.º 24/2012, de 6 de fevereiro, alterado pelos Decretos-Leis n.<sup>os </sup>88/2015, de 28 de maio, 41/2018, de 11 de junho, e 1/2021, de 6 de janeiro, que consolida as prescrições mínimas em matéria de proteção dos trabalhadores contra os riscos para a segurança e a saúde devido à exposição a agentes químicos no trabalho.
 
-###### Artigo 2.º — Alteração ao [Decreto-Lei n.º 301/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), de 18 de novembro
+###### Artigo 2.º — Alteração ao Decreto-Lei n.º 301/2000, de 18 de novembro
 
-Os artigos 1.º, 2.º, 3.º, 4.º, 17.º e 18.º do [Decreto-Lei n.º 301/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), de 18 de novembro, passam a ter a seguinte redação:
+Os artigos 1.º, 2.º, 3.º, 4.º, 17.º e 18.º do Decreto-Lei n.º 301/2000, de 18 de novembro, passam a ter a seguinte redação:
 
 «Artigo 1.º
 
@@ -279,19 +268,19 @@ Os artigos 1.º, 2.º, 3.º, 4.º, 17.º e 18.º do [Decreto-Lei n.º 301/2000](
 
 1 - O presente decreto-lei estabelece as prescrições mínimas em matéria de proteção dos trabalhadores contra os riscos para a segurança e a saúde decorrentes da exposição a agentes cancerígenos, mutagénicos ou a substâncias tóxicas para a reprodução durante o trabalho.
 
-2 - O presente decreto-lei assegura o cumprimento da [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt), do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho, que procedeu à codificação e à revogação da [Diretiva 90/394/CEE](https://data.europa.eu/eli/dir/1990/394/oj?locale=pt) do Conselho, de 28 de junho de 1990, e integra, total ou parcialmente, alterações legislativas que resultam da transposição das seguintes diretivas:
+2 - O presente decreto-lei assegura o cumprimento da Diretiva 2004/37/CE, do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho, que procedeu à codificação e à revogação da Diretiva 90/394/CEE do Conselho, de 28 de junho de 1990, e integra, total ou parcialmente, alterações legislativas que resultam da transposição das seguintes diretivas:
 
-a) [Diretiva 2014/27/UE](https://data.europa.eu/eli/dir/2014/27/oj?locale=pt) do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, que altera as Diretivas [92/58/CEE](https://data.europa.eu/eli/dir/1992/58/oj?locale=pt), [92/85/CEE](https://data.europa.eu/eli/dir/1992/85/oj?locale=pt), [94/33/CE](https://data.europa.eu/eli/dir/1994/33/oj?locale=pt) e [98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt) do Conselho e a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) do Parlamento Europeu e do Conselho, a fim de as adaptar ao [Regulamento (CE) n.º 1272/2008](https://data.europa.eu/eli/reg/2008/1272/oj?locale=pt) relativo à classificação, rotulagem e embalagem de substâncias e misturas;
+a) Diretiva 2014/27/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, que altera as Diretivas 92/58/CEE, 92/85/CEE, 94/33/CE e 98/24/CE do Conselho e a Diretiva 2004/37/CE do Parlamento Europeu e do Conselho, a fim de as adaptar ao Regulamento (CE) n.º 1272/2008 relativo à classificação, rotulagem e embalagem de substâncias e misturas;
 
-b) [Diretiva (UE) 2017/2398](https://data.europa.eu/eli/dir/2017/2398/oj?locale=pt) do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
+b) Diretiva (UE) 2017/2398 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que altera a Diretiva 2004/37/CE relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
 
-c) [Diretiva (UE) 2019/130](https://data.europa.eu/eli/dir/2019/130/oj?locale=pt) do Parlamento Europeu e do Conselho, de 16 de janeiro de 2019, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
+c) Diretiva (UE) 2019/130 do Parlamento Europeu e do Conselho, de 16 de janeiro de 2019, que altera a Diretiva 2004/37/CE relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
 
-d) [Diretiva (UE) 2019/983](https://data.europa.eu/eli/dir/2019/983/oj?locale=pt) do Parlamento Europeu e do Conselho, de 5 de junho de 2019, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt), relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
+d) Diretiva (UE) 2019/983 do Parlamento Europeu e do Conselho, de 5 de junho de 2019, que altera a Diretiva 2004/37/CE, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
 
-e) [Diretiva (UE) 2022/431](https://data.europa.eu/eli/dir/2022/431/oj?locale=pt) do Parlamento Europeu e do Conselho, de 9 de março de 2022, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
+e) Diretiva (UE) 2022/431 do Parlamento Europeu e do Conselho, de 9 de março de 2022, que altera a Diretiva 2004/37/CE relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
 
-f) [Diretiva (UE) 2024/869](https://data.europa.eu/eli/dir/2024/869/oj?locale=pt) do Parlamento Europeu e do Conselho, de 13 de março de 2024, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) do Parlamento Europeu e do Conselho e a [Diretiva 98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt) do Conselho no que diz respeito aos valores-limite para o chumbo e os seus compostos inorgânicos e para os diisocianatos.
+f) Diretiva (UE) 2024/869 do Parlamento Europeu e do Conselho, de 13 de março de 2024, que altera a Diretiva 2004/37/CE do Parlamento Europeu e do Conselho e a Diretiva 98/24/CE do Conselho no que diz respeito aos valores-limite para o chumbo e os seus compostos inorgânicos e para os diisocianatos.
 
 Artigo 2.º
 
@@ -307,7 +296,7 @@ Artigo 2.º
 
 5 - [...]
 
-6 - Nas atividades em que haja risco de exposição a agentes químicos classificados como agentes cancerígenos, mutagénicos ou substâncias tóxicas para a reprodução no local de trabalho, são aplicáveis as disposições do [Decreto-Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2012-543690), de 6 de fevereiro, relativas à exposição a agentes químicos durante o trabalho, sem prejuízo das disposições especiais previstas no presente decreto-lei.
+6 - Nas atividades em que haja risco de exposição a agentes químicos classificados como agentes cancerígenos, mutagénicos ou substâncias tóxicas para a reprodução no local de trabalho, são aplicáveis as disposições do Decreto-Lei n.º 24/2012, de 6 de fevereiro, relativas à exposição a agentes químicos durante o trabalho, sem prejuízo das disposições especiais previstas no presente decreto-lei.
 
 Artigo 3.º
 
@@ -365,23 +354,23 @@ Artigo 18.º
 
 1 - Constitui contraordenação muito grave a violação dos artigos 4.º a 5.º, das alíneas a) a e), g) e j) a n) do artigo 6.º, dos artigos 12.º-B e 13.º, do n.º 3 do artigo 14.º e do artigo 17.º-C.
 
-2 - Constitui contraordenação grave a violação das alíneas f), h) e i) do artigo 6.º, do artigo 7.º, dos artigos 8.º a 12.º, dos n.os1, 2, 4 e 5 do artigo 14.º, dos artigos 15.º a 17.º e do artigo 17.º-B.
+2 - Constitui contraordenação grave a violação das alíneas f), h) e i) do artigo 6.º, do artigo 7.º, dos artigos 8.º a 12.º, dos n.<sup>os </sup>1, 2, 4 e 5 do artigo 14.º, dos artigos 15.º a 17.º e do artigo 17.º-B.
 
 3 - [...]
 
 4 - [...]»
 
-###### Artigo 3.º — Alteração ao anexo i ao [Decreto-Lei n.º 301/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), de 18 de novembro
+###### Artigo 3.º — Alteração ao anexo i ao Decreto-Lei n.º 301/2000, de 18 de novembro
 
-O anexo i ao [Decreto-Lei n.º 301/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), de 18 de novembro, é alterado com a redação constante do anexo i ao presente decreto-lei e do qual faz parte integrante.
+O anexo i ao Decreto-Lei n.º 301/2000, de 18 de novembro, é alterado com a redação constante do anexo i ao presente decreto-lei e do qual faz parte integrante.
 
-###### Artigo 4.º — Alteração ao anexo ii ao [Decreto-Lei n.º 301/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), de 18 de novembro
+###### Artigo 4.º — Alteração ao anexo ii ao Decreto-Lei n.º 301/2000, de 18 de novembro
 
-O anexo ii ao [Decreto-Lei n.º 301/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), de 18 de novembro, passa a ter a redação constante do anexo ii ao presente decreto-lei e do qual faz parte integrante.
+O anexo ii ao Decreto-Lei n.º 301/2000, de 18 de novembro, passa a ter a redação constante do anexo ii ao presente decreto-lei e do qual faz parte integrante.
 
-###### Artigo 5.º — Aditamento ao [Decreto-Lei n.º 301/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), de 18 de novembro
+###### Artigo 5.º — Aditamento ao Decreto-Lei n.º 301/2000, de 18 de novembro
 
-São aditados ao [Decreto-Lei n.º 301/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), de 18 de novembro, os artigos 12.º-B, 17.º-B e 17.º-C, com a seguinte redação:
+São aditados ao Decreto-Lei n.º 301/2000, de 18 de novembro, os artigos 12.º-B, 17.º-B e 17.º-C, com a seguinte redação:
 
 «Artigo 12.º-B
 
@@ -409,7 +398,7 @@ Vigilância da saúde do trabalhador exposto ao chumbo e seus compostos inorgân
 
 5 - São realizados exames de saúde periódicos semestrais nas situações em que:
 
-a) Se verifique a exposição do trabalhador a uma concentração de chumbo na atmosfera do local de trabalho superior a 0,015 mg/m3; ou
+a) Se verifique a exposição do trabalhador a uma concentração de chumbo na atmosfera do local de trabalho superior a 0,015 mg/m<sup>3</sup>; ou
 
 b) O resultado da medição do nível de chumbo no sangue do trabalhador seja superior a 9 μg Pb/100 ml de sangue ou, se trabalhadora em idade fértil, superior a 4,5 μg Pb/100 ml de sangue.
 
@@ -435,9 +424,9 @@ Níveis de alerta de exposição ao chumbo e seus compostos inorgânicos
 
 4 - As medidas referidas no n.º 1, destinadas a evitar ou a reduzir os riscos de exposição ao chumbo e seus compostos inorgânicos, têm em conta o risco potencial para o património genético e a proteção contra possíveis efeitos adversos na fertilidade e no desenvolvimento dos fetos.»
 
-###### Artigo 6.º — Alteração ao [Decreto-Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2012-543690), de 6 de fevereiro
+###### Artigo 6.º — Alteração ao Decreto-Lei n.º 24/2012, de 6 de fevereiro
 
-Os artigos 1.º, 2.º, 4.º, 7.º e 11.º do [Decreto-Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2012-543690), de 6 de fevereiro, passam a ter a seguinte redação:
+Os artigos 1.º, 2.º, 4.º, 7.º e 11.º do Decreto-Lei n.º 24/2012, de 6 de fevereiro, passam a ter a seguinte redação:
 
 «Artigo 1.º
 
@@ -449,13 +438,13 @@ Os artigos 1.º, 2.º, 4.º, 7.º e 11.º do [Decreto-Lei n.º 24/2012](https://
 
 3 - O presente diploma integra, ainda, total ou parcialmente, as alterações legislativas que resultam da transposição das seguintes diretivas:
 
-a) [Diretiva 2014/27/UE](https://data.europa.eu/eli/dir/2014/27/oj?locale=pt) do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, que altera as Diretivas [92/58/CEE](https://data.europa.eu/eli/dir/1992/58/oj?locale=pt), [92/85/CEE](https://data.europa.eu/eli/dir/1992/85/oj?locale=pt), [94/33/CE](https://data.europa.eu/eli/dir/1994/33/oj?locale=pt) e [98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt) do Conselho e a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) do Parlamento Europeu e do Conselho, a fim de as adaptar ao [Regulamento (CE) n.º 1272/2008](https://data.europa.eu/eli/reg/2008/1272/oj?locale=pt) relativo à classificação, rotulagem e embalagem de substâncias e misturas;
+a) Diretiva 2014/27/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, que altera as Diretivas 92/58/CEE, 92/85/CEE, 94/33/CE e 98/24/CE do Conselho e a Diretiva 2004/37/CE do Parlamento Europeu e do Conselho, a fim de as adaptar ao Regulamento (CE) n.º 1272/2008 relativo à classificação, rotulagem e embalagem de substâncias e misturas;
 
-b) [Diretiva (UE) 2017/164](https://data.europa.eu/eli/dir/2017/164/oj?locale=pt) da Comissão, de 31 de janeiro de 2017, que estabelece uma quarta lista de valores-limite de exposição profissional indicativos nos termos da [Diretiva 98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt) do Conselho e que altera as Diretivas [91/322/CEE](https://data.europa.eu/eli/dir/1991/322/oj?locale=pt), [2000/39/CE](https://data.europa.eu/eli/dir/2000/39/oj?locale=pt) e [2009/161/CE](https://data.europa.eu/eli/dir/2009/161/oj?locale=pt);
+b) Diretiva (UE) 2017/164 da Comissão, de 31 de janeiro de 2017, que estabelece uma quarta lista de valores-limite de exposição profissional indicativos nos termos da Diretiva 98/24/CE do Conselho e que altera as Diretivas 91/322/CEE, 2000/39/CE e 2009/161/CE;
 
-c) [Diretiva (UE) 2019/1831](https://data.europa.eu/eli/dir/2019/1831/oj?locale=pt) da Comissão de 24 de outubro de 2019 que estabelece uma quinta lista de valores-limite de exposição profissional indicativos nos termos da [Diretiva 98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt) do Conselho e que altera a [Diretiva 2000/39/CE](https://data.europa.eu/eli/dir/2000/39/oj?locale=pt) da Comissão;
+c) Diretiva (UE) 2019/1831 da Comissão de 24 de outubro de 2019 que estabelece uma quinta lista de valores-limite de exposição profissional indicativos nos termos da Diretiva 98/24/CE do Conselho e que altera a Diretiva 2000/39/CE da Comissão;
 
-d) [Diretiva (UE) 2024/869](https://data.europa.eu/eli/dir/2024/869/oj?locale=pt) do Parlamento Europeu e do Conselho, de 13 de março de 2024, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) do Parlamento Europeu e do Conselho e a [Diretiva 98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt) do Conselho no que diz respeito aos valores-limite para o chumbo e os seus compostos inorgânicos e para os diisocianatos.
+d) Diretiva (UE) 2024/869 do Parlamento Europeu e do Conselho, de 13 de março de 2024, que altera a Diretiva 2004/37/CE do Parlamento Europeu e do Conselho e a Diretiva 98/24/CE do Conselho no que diz respeito aos valores-limite para o chumbo e os seus compostos inorgânicos e para os diisocianatos.
 
 Artigo 2.º
 
@@ -539,13 +528,13 @@ e) A emissão de poeiras e fumos contendo agentes químicos perigosos seja reduz
 
 4 - [...]»
 
-###### Artigo 7.º — Alteração ao anexo i ao [Decreto-Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2012-543690), de 6 de fevereiro
+###### Artigo 7.º — Alteração ao anexo i ao Decreto-Lei n.º 24/2012, de 6 de fevereiro
 
-O anexo i ao [Decreto-Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2012-543690), de 6 de fevereiro, passa a ter a redação constante do anexo iii ao presente decreto-lei e do qual faz parte integrante.
+O anexo i ao Decreto-Lei n.º 24/2012, de 6 de fevereiro, passa a ter a redação constante do anexo iii ao presente decreto-lei e do qual faz parte integrante.
 
-###### Artigo 8.º — Alterações sistemáticas ao [Decreto-Lei n.º 301/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), de 18 de novembro
+###### Artigo 8.º — Alterações sistemáticas ao Decreto-Lei n.º 301/2000, de 18 de novembro
 
-São introduzidas as seguintes as alterações sistemáticas ao [Decreto-Lei n.º 301/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), de 18 de novembro:
+São introduzidas as seguintes as alterações sistemáticas ao Decreto-Lei n.º 301/2000, de 18 de novembro:
 
 a) É aditado o capítulo i, com a epígrafe «Objeto e âmbito de aplicação», que integra os artigos 1.º e 2.º;
 
@@ -571,7 +560,7 @@ a) É submetido a vigilância da saúde com exames de saúde e controlo biológi
 
 b) Pode continuar a realizar trabalhos que envolvam a exposição ao chumbo e seus compostos inorgânicos, caso haja tendência decrescente em direção ao valor-limite de 15 μg Pb/100 ml e parecer favorável do médico do trabalho responsável pela vigilância da saúde.
 
-3 - Às situações em que não se verifique a tendência decrescente referida nas alíneas b) dos n.os1 e 2, é aplicável o estipulado nos n.os3 e 4 do artigo 12.º-B do [Decreto-Lei n.º 301/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), de 18 de novembro, com a redação conferida pelo presente decreto-lei.
+3 - Às situações em que não se verifique a tendência decrescente referida nas alíneas b) dos n.<sup>os </sup>1 e 2, é aplicável o estipulado nos n.<sup>os </sup>3 e 4 do artigo 12.º-B do Decreto-Lei n.º 301/2000, de 18 de novembro, com a redação conferida pelo presente decreto-lei.
 
 4 - No caso de trabalhadora em idade fértil, o valor a considerar para efeitos de tendência decrescente é em direção de 4,5 μg Pb/100 ml de sangue.
 
@@ -579,21 +568,21 @@ b) Pode continuar a realizar trabalhos que envolvam a exposição ao chumbo e se
 
 ###### Artigo 10.º — Valores-limite transitórios de exposição profissional aos diisocianatos
 
-Até 31 de dezembro de 2028, são estabelecidos valores-limite transitórios de exposição profissional aos diisocianatos, em relação a um período de referência de oito horas e a uma exposição de curta duração, no anexo i ao [Decreto-Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2012-543690), de 6 de fevereiro, com a redação conferida pelo presente decreto-lei.
+Até 31 de dezembro de 2028, são estabelecidos valores-limite transitórios de exposição profissional aos diisocianatos, em relação a um período de referência de oito horas e a uma exposição de curta duração, no anexo i ao Decreto-Lei n.º 24/2012, de 6 de fevereiro, com a redação conferida pelo presente decreto-lei.
 
 ###### Artigo 11.º — Norma revogatória
 
 São revogados:
 
-a) O [Decreto-Lei n.º 479/85](https://diariodarepublica.pt/dr/detalhe/decreto-lei/479-1985-171897), de 13 de novembro;
+a) O Decreto-Lei n.º 479/85, de 13 de novembro;
 
-b) As alíneas d) e e) do artigo 3.º, o n.º 2 do artigo 4.º, os artigos 17.º a 22.º e o anexo ii do [Decreto-Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2012-543690), de 6 de fevereiro.
+b) As alíneas d) e e) do artigo 3.º, o n.º 2 do artigo 4.º, os artigos 17.º a 22.º e o anexo ii do Decreto-Lei n.º 24/2012, de 6 de fevereiro.
 
 ###### Artigo 12.º — Republicação
 
-1 - É republicado, no anexo iv ao presente decreto-lei e do qual faz parte integrante, o [Decreto-Lei n.º 301/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), de 18 de novembro, com a redação conferida pelo presente decreto-lei.
+1 - É republicado, no anexo iv ao presente decreto-lei e do qual faz parte integrante, o Decreto-Lei n.º 301/2000, de 18 de novembro, com a redação conferida pelo presente decreto-lei.
 
-2 - É republicado, no anexo v ao presente decreto-lei e do qual faz parte integrante, o [Decreto-Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2012-543690), de 6 de fevereiro, com a redação conferida pelo presente decreto-lei.
+2 - É republicado, no anexo v ao presente decreto-lei e do qual faz parte integrante, o Decreto-Lei n.º 24/2012, de 6 de fevereiro, com a redação conferida pelo presente decreto-lei.
 
 ###### Artigo 13.º — Entrada em vigor
 
@@ -611,21 +600,17 @@ Referendado em 29 de setembro de 2026.
 
 O Primeiro-Ministro, Luís Montenegro.
 
-## ANEXO I — (a que se refere o artigo 3.º)
+## Anexo I — (a que se refere o artigo 3.º)
 
-«ANEXO I
-
-[...]
-
-Valores-limite de exposição profissional
+«ANEXO I [...] Valores-limite de exposição profissional
 
 | Nome do agente | N.º CE (1) | N.º CAS (2) | Valores-limite | Notação | Medidas transitórias |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 8 horas (3) | Curta duração (4) |  |  |  |  |  |  |  |  |  |
-| mg/m3(5) | ppm (6) | f/ml (7) | mg/m3(5) | ppm (6) | f/ml (7) |  |  |  |  |  |
+| mg/m3 (5) | ppm (6) | f/ml (7) | mg/m3 (5) | ppm (6) | f/ml (7) |  |  |  |  |  |
 | [...] |  |  |  |  |  |  |  |  |  |  |
 | Compostos de crómio (VI) que são agentes cancerígenos na aceção da alínea a) do n.º 1 do artigo 3.º do presente decreto-lei (como crómio) |  |  | [...] |  |  |  |  |  |  | [...] |
-| Fibras de materiais cerâmicos refratários que são agentes cancerígenos na aceção da alínea a) do artigo 3.º do presente decreto-lei |  |  |  |  | [...] |  |  |  |  |  |
+| Fibras de materiais cerâmicos refratários que são agentes cancerígenos na aceção da alínea a) do n.º 1 do artigo 3.º do presente decreto-lei |  |  |  |  | [...] |  |  |  |  |  |
 | [...] |  |  |  |  |  |  |  |  |  |  |
 | [...] |  |  |  |  |  |  |  |  |  |  |
 | [...] |  |  |  |  |  |  |  |  |  |  |
@@ -643,7 +628,7 @@ Valores-limite de exposição profissional
 | [...] |  |  |  |  |  |  |  |  |  |  |
 | [...] |  |  |  |  |  |  |  |  |  |  |
 | [...] |  |  |  |  |  |  |  |  |  |  |
-| Misturas de hidrocarbonetos aromáticos policíclicos, em especial as que contenham [benzo[a]pireno], que são agentes cancerígenos na aceção da alínea a) do artigo 3.º do presente decreto-lei |  |  |  |  |  |  |  |  | [...] |  |
+| Misturas de hidrocarbonetos aromáticos policíclicos, em especial as que contenham [benzo[a]pireno], que são agentes cancerígenos na aceção da alínea a) do n.º 1 do artigo 3.º do presente decreto-lei |  |  |  |  |  |  |  |  | [...] |  |
 | [...] |  |  |  |  |  |  |  |  |  |  |
 | [...] |  |  |  |  |  |  |  |  |  |  |
 | [...] |  |  |  |  |  |  |  |  |  |  |
@@ -665,41 +650,9 @@ Valores-limite de exposição profissional
 | [...] |  |  |  |  |  |  |  |  |  |  |
 | [...] |  |  |  |  |  |  |  |  |  |  |
 
-(1) [...]
+(1) [...] (2) [...] (3) Medido ou calculado como média ponderada no tempo (MPT) para um período de referência de oito horas. (4) Limite de exposição de curta duração (VLE-CD): valor-limite acima do qual não deve haver exposição e que se refere a um período de 15 minutos, salvo indicação em contrário. (5) [...] (6) [...] (7) [...] (8) [...] (9) [...] (10) [...] (11) [...] (12) [...] (13) [...] (14) [...] (15) [...] (16) [...] (*1) [...]»
 
-(2) [...]
-
-(3) Medido ou calculado como média ponderada no tempo (MPT) para um período de referência de oito horas.
-
-(4) Limite de exposição de curta duração (VLE-CD): valor-limite acima do qual não deve haver exposição e que se refere a um período de 15 minutos, salvo indicação em contrário.
-
-(5) [...]
-
-(6) [...]
-
-(7) [...]
-
-(8) [...]
-
-(9) [...]
-
-(10) [...]
-
-(11) [...]
-
-(12) [...]
-
-(13) [...]
-
-(14) [...]
-
-(15) [...]
-
-(16) [...]
-
-(*1) [...]»
-
-## ANEXO II — (a que se refere o artigo 4.º)
+## Anexo II — (a que se refere o artigo 4.º)
 
 «ANEXO II
 
@@ -715,7 +668,7 @@ a) Até 31 de dezembro de 2028, 30 μg Pb/100 ml de sangue;
 
 b) A partir de 1 de janeiro de 2029, 15 μg Pb/100 ml de sangue.»
 
-## ANEXO III — (a que se refere o artigo 7.º)
+## Anexo III — (a que se refere o artigo 7.º)
 
 «ANEXO I
 
@@ -726,10 +679,10 @@ Valor-limite de exposição profissional obrigatório
 | Nome do agente | N.º CE (1) | N.º CAS (2) | Valores-limite | Notação | Medidas transitórias |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 8 horas (3) | Curta duração (4) |  |  |  |  |  |  |  |  |  |
-| μg/m3(5) | Ppm (6) | f/ml (7) | μg/m3(5) | Ppm (6) | f/ml (7) |  |  |  |  |  |
-| CO (10) |  |  | 6 |  |  | 12 |  |  | Pele (8) Sensibilização cutânea e respiratória (9) | O valor-limite de 10 μg NCO/m3 em relação a um período de referência de oito horas e o valor-limite de exposição de curta duração de 20μgNCO/m3 são aplicáveis até 31 de dezembro de 2028. |
+| μg/m3 (5) | Ppm (6) | f/ml (7) | μg/m3 (5) | Ppm (6) | f/ml (7) |  |  |  |  |  |
+| Diisocianatos [medidos em NCO (10)] |  |  | 6 |  |  | 12 |  |  | Pele (8) Sensibilização cutânea e respiratória (9) | O valor-limite de 10 μg NCO/m3 em relação a um período de referência de oito horas e o valor-limite de exposição de curta duração de 20μgNCO/m3 são aplicáveis até 31 de dezembro de 2028. |
 
-(1) N.º CE, ou seja, EINECS, ELINCS ou NLP (ex-polímero): número oficial da substância na União Europeia, tal como definido no anexo vi, parte 1, ponto 1.1.1.2, do [Regulamento (CE) n.º 1272/2008](https://data.europa.eu/eli/reg/2008/1272/oj?locale=pt).
+(1) N.º CE, ou seja, EINECS, ELINCS ou NLP (ex-polímero): número oficial da substância na União Europeia, tal como definido no anexo vi, parte 1, ponto 1.1.1.2, do Regulamento (CE) n.º 1272/2008.
 
 (2) N.º CAS: número de registo no «Chemical Abstracts Service».
 
@@ -737,7 +690,7 @@ Valor-limite de exposição profissional obrigatório
 
 (4) Limite de exposição de curta duração (VLE - CD): valor-limite acima do qual não deve haver exposição e que se refere a um período de 15 minutos, salvo indicação em contrário.
 
-(5) μg/m3 = microgramas por metro cúbico de ar a 20 °C e a 101,3 kPa (pressão de 760 mm de mercúrio).
+(5) μg/m3 = microgramas por metro cúbico de ar a 20 ºC e a 101,3 kPa (pressão de 760 mm de mercúrio).
 
 (6) ppm = partes por milhão em volume no ar (ml/m3).
 
@@ -749,29 +702,31 @@ Valor-limite de exposição profissional obrigatório
 
 (10) NCO refere-se aos grupos funcionais isocianato dos compostos de diisocianato.»
 
-## ANEXO IV — (a que se refere o n.º 1 do artigo 12.º)
+> Retificado pelo/a [Declaração de Retificação n.º 44-A/2026/1 - Diário da República n.º 245/2026, Suplemento, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/44-a-2026-1207010024), com efeitos a partir de 2026-11-02.
 
-Republicação do [Decreto-Lei n.º 301/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-2000-616576), de 18 de novembro
+## Anexo IV — (a que se refere o n.º 1 do artigo 12.º)
 
-### CAPÍTULO I — OBJETO E ÂMBITO DE APLICAÇÃO
+Republicação do Decreto-Lei n.º 301/2000, de 18 de novembro
+
+### Capítulo I — OBJETO E ÂMBITO DE APLICAÇÃO
 
 ###### Artigo 1.º — Objeto
 
 1 - O presente decreto-lei estabelece as prescrições mínimas em matéria de proteção dos trabalhadores contra os riscos para a segurança e a saúde decorrentes da exposição a agentes cancerígenos, mutagénicos ou a substâncias tóxicas para a reprodução durante o trabalho.
 
-2 - O presente decreto-lei assegura o cumprimento da [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt), do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho, que procedeu à codificação e à revogação da [Diretiva 90/394/CEE](https://data.europa.eu/eli/dir/1990/394/oj?locale=pt) do Conselho, de 28 de junho de 1990, e integra, total ou parcialmente, alterações legislativas que resultam da transposição das seguintes diretivas:
+2 - O presente decreto-lei assegura o cumprimento da Diretiva 2004/37/CE, do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho, que procedeu à codificação e à revogação da Diretiva 90/394/CEE do Conselho, de 28 de junho de 1990, e integra, total ou parcialmente, alterações legislativas que resultam da transposição das seguintes diretivas:
 
-a) [Diretiva 2014/27/UE](https://data.europa.eu/eli/dir/2014/27/oj?locale=pt) do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, que altera as Diretivas [92/58/CEE](https://data.europa.eu/eli/dir/1992/58/oj?locale=pt), [92/85/CEE](https://data.europa.eu/eli/dir/1992/85/oj?locale=pt), [94/33/CE](https://data.europa.eu/eli/dir/1994/33/oj?locale=pt) e [98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt) do Conselho e a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) do Parlamento Europeu e do Conselho, a fim de as adaptar ao [Regulamento (CE) n.º 1272/2008](https://data.europa.eu/eli/reg/2008/1272/oj?locale=pt) relativo à classificação, rotulagem e embalagem de substâncias e misturas;
+a) Diretiva 2014/27/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, que altera as Diretivas 92/58/CEE, 92/85/CEE, 94/33/CE e 98/24/CE do Conselho e a Diretiva 2004/37/CE do Parlamento Europeu e do Conselho, a fim de as adaptar ao Regulamento (CE) n.º 1272/2008 relativo à classificação, rotulagem e embalagem de substâncias e misturas;
 
-b) [Diretiva (UE) 2017/2398](https://data.europa.eu/eli/dir/2017/2398/oj?locale=pt) do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
+b) Diretiva (UE) 2017/2398 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que altera a Diretiva 2004/37/CE relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
 
-c) [Diretiva (UE) 2019/130](https://data.europa.eu/eli/dir/2019/130/oj?locale=pt) do Parlamento Europeu e do Conselho, de 16 de janeiro de 2019, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
+c) Diretiva (UE) 2019/130 do Parlamento Europeu e do Conselho, de 16 de janeiro de 2019, que altera a Diretiva 2004/37/CE relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
 
-d) [Diretiva (UE) 2019/983](https://data.europa.eu/eli/dir/2019/983/oj?locale=pt) do Parlamento Europeu e do Conselho, de 5 de junho de 2019, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt), relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
+d) Diretiva (UE) 2019/983 do Parlamento Europeu e do Conselho, de 5 de junho de 2019, que altera a Diretiva 2004/37/CE, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
 
-e) [Diretiva (UE) 2022/431](https://data.europa.eu/eli/dir/2022/431/oj?locale=pt) do Parlamento Europeu e do Conselho de 9 de março de 2022 que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
+e) Diretiva (UE) 2022/431 do Parlamento Europeu e do Conselho de 9 de março de 2022 que altera a Diretiva 2004/37/CE relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho;
 
-f) [Diretiva (UE) 2024/869](https://data.europa.eu/eli/dir/2024/869/oj?locale=pt) do Parlamento Europeu e do Conselho, de 13 de março de 2024, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) do Parlamento Europeu e do Conselho e a [Diretiva 98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt) do Conselho no que diz respeito aos valores-limite para o chumbo e os seus compostos inorgânicos e para os diisocianatos.
+f) Diretiva (UE) 2024/869 do Parlamento Europeu e do Conselho, de 13 de março de 2024, que altera a Diretiva 2004/37/CE do Parlamento Europeu e do Conselho e a Diretiva 98/24/CE do Conselho no que diz respeito aos valores-limite para o chumbo e os seus compostos inorgânicos e para os diisocianatos.
 
 ###### Artigo 2.º — Âmbito
 
@@ -785,21 +740,21 @@ f) [Diretiva (UE) 2024/869](https://data.europa.eu/eli/dir/2024/869/oj?locale=pt
 
 5 - O disposto pelo n.º 1 inclui os trabalhos suscetíveis de provocar exposição a qualquer substância ou mistura que preencha os requisitos de classificação referidos nas alíneas a) a c) do n.º 1 do artigo 3.º, e que integre a composição dos medicamentos.
 
-6 - Nas atividades em que haja risco de exposição a agentes químicos classificados como agentes cancerígenos, mutagénicos ou substâncias tóxicas para a reprodução no local de trabalho, são aplicáveis as disposições do [Decreto-Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2012-543690), de 6 de fevereiro, relativas à exposição a agentes químicos durante o trabalho, sem prejuízo das disposições especiais previstas no presente decreto-lei.
+6 - Nas atividades em que haja risco de exposição a agentes químicos classificados como agentes cancerígenos, mutagénicos ou substâncias tóxicas para a reprodução no local de trabalho, são aplicáveis as disposições do Decreto-Lei n.º 24/2012, de 6 de fevereiro, relativas à exposição a agentes químicos durante o trabalho, sem prejuízo das disposições especiais previstas no presente decreto-lei.
 
-### CAPÍTULO II — EXPOSIÇÃO A AGENTES CANCERÍGENOS, MUTAGÉNICOS OU SUBSTÂNCIAS TÓXICAS PARA A REPRODUÇÃO
+### Capítulo II — EXPOSIÇÃO A AGENTES CANCERÍGENOS, MUTAGÉNICOS OU SUBSTÂNCIAS TÓXICAS PARA A REPRODUÇÃO
 
-#### SECÇÃO I — DISPOSIÇÕES GERAIS
+#### Secção I — DISPOSIÇÕES GERAIS
 
 ###### Artigo 3.º — Definições
 
 1 - Para efeitos do presente diploma, entende-se por:
 
-a) «Agente cancerígeno» qualquer substância ou mistura que preencha os requisitos para ser classificada como agente cancerígeno das categorias 1A ou 1B, previstos no anexo i do [Regulamento (CE) n.º 1272/2008](https://data.europa.eu/eli/reg/2008/1272/oj?locale=pt), do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008;
+a) «Agente cancerígeno» qualquer substância ou mistura que preencha os requisitos para ser classificada como agente cancerígeno das categorias 1A ou 1B, previstos no anexo i do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008;
 
-b) «Agente mutagénico» qualquer substância ou mistura que preencha os requisitos para ser classificada como agente mutagénico de células germinativas das categorias 1A ou 1B, previstos no anexo i do [Regulamento (CE) n.º 1272/2008](https://data.europa.eu/eli/reg/2008/1272/oj?locale=pt), do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008;
+b) «Agente mutagénico» qualquer substância ou mistura que preencha os requisitos para ser classificada como agente mutagénico de células germinativas das categorias 1A ou 1B, previstos no anexo i do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008;
 
-c) «Substância tóxica para a reprodução», qualquer substância ou mistura que preencha os requisitos para ser classificada como substância tóxica para a reprodução das categorias 1A ou 1B, previstos no anexo i do [Regulamento (CE) n.º 1272/2008](https://data.europa.eu/eli/reg/2008/1272/oj?locale=pt) do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008;
+c) «Substância tóxica para a reprodução», qualquer substância ou mistura que preencha os requisitos para ser classificada como substância tóxica para a reprodução das categorias 1A ou 1B, previstos no anexo i do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008;
 
 d) «Substância tóxica para a reprodução não sujeita a um limiar», qualquer substância tóxica para a reprodução relativamente à qual não existe um nível de exposição seguro para a saúde dos trabalhadores e que seja identificada como tal na coluna de notação do anexo i ao presente decreto-lei;
 
@@ -945,7 +900,7 @@ e) [Revogada.]
 
 a) As atividades e os processos industriais em causa, as razões por que são utilizados agentes cancerígenos, mutagénicos ou substâncias tóxicas para a reprodução e os eventuais casos de substituição;
 
-b) A classificação das substâncias ou misturas, de acordo com o [Regulamento (CE) n.º 1272/2008](https://data.europa.eu/eli/reg/2008/1272/oj?locale=pt), do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, e respetivas quantidades, que contenham agentes cancerígenos, mutagénicos, ou substâncias tóxicas para a reprodução;
+b) A classificação das substâncias ou misturas, de acordo com o Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, e respetivas quantidades, que contenham agentes cancerígenos, mutagénicos, ou substâncias tóxicas para a reprodução;
 
 c) O número de trabalhadores expostos, bem como a natureza, o grau e o tempo de exposição;
 
@@ -989,7 +944,7 @@ O empregador deve assegurar que o acesso às zonas onde decorrem atividades que 
 
 ###### Artigo 12.º — Vigilância da saúde
 
-1 - Sem prejuízo das obrigações gerais em matéria de exames de saúde previstas no regime jurídico da promoção da segurança e saúde no trabalho, aprovado pela [Lei n.º 102/2009](https://diariodarepublica.pt/dr/detalhe/lei/102-2009-490009), de 10 de setembro, na sua redação atual, o empregador deve assegurar a vigilância da saúde dos trabalhadores em relação aos quais o resultado da avaliação revele a existência de riscos, através de exames de saúde de admissão, periódicos ou ocasionais, devendo em qualquer caso os primeiros ser realizados antes da exposição profissional a agente cancerígeno, mutagénico ou a substância tóxica para a reprodução.
+1 - Sem prejuízo das obrigações gerais em matéria de exames de saúde previstas no regime jurídico da promoção da segurança e saúde no trabalho, aprovado pela Lei n.º 102/2009, de 10 de setembro, na sua redação atual, o empregador deve assegurar a vigilância da saúde dos trabalhadores em relação aos quais o resultado da avaliação revele a existência de riscos, através de exames de saúde de admissão, periódicos ou ocasionais, devendo em qualquer caso os primeiros ser realizados antes da exposição profissional a agente cancerígeno, mutagénico ou a substância tóxica para a reprodução.
 
 2 - A vigilância da saúde dos trabalhadores deve permitir a aplicação de medidas de saúde individuais, dos princípios e práticas da medicina do trabalho de acordo com os conhecimentos mais recentes, e incluir os seguintes procedimentos:
 
@@ -1125,7 +1080,7 @@ d) Os registos de acidentes e incidentes de trabalho e das doenças profissionai
 
 Os organismos competentes das áreas governativas do trabalho, solidariedade e segurança social e da saúde podem elaborar guias técnicos, ou outros referenciais, que contenham orientações práticas sobre a prevenção dos riscos profissionais, a proteção e vigilância da saúde dos trabalhadores expostos a agentes cancerígenos, mutagénicos ou a substâncias tóxicas para a reprodução, assim como sobre a avaliação de risco profissional.
 
-#### SECÇÃO II — EXPOSIÇÃO AO CHUMBO E SEUS COMPOSTOS INORGÂNICOS
+#### Secção II — EXPOSIÇÃO AO CHUMBO E SEUS COMPOSTOS INORGÂNICOS
 
 ###### Artigo 17.º-B — Vigilância da saúde do trabalhador exposto ao chumbo e seus compostos inorgânicos
 
@@ -1139,7 +1094,7 @@ Os organismos competentes das áreas governativas do trabalho, solidariedade e s
 
 5 - São realizados exames de saúde periódicos semestrais nas situações em que:
 
-a) Se verifique a exposição do trabalhador a uma concentração de chumbo na atmosfera do local de trabalho superior a 0,015 mg/m3; ou
+a) Se verifique a exposição do trabalhador a uma concentração de chumbo na atmosfera do local de trabalho superior a 0,015 mg/m<sup>3</sup>; ou
 
 b) O resultado da medição do nível de chumbo no sangue do trabalhador seja superior a 9 μg Pb/100 ml de sangue ou, se trabalhadora em idade fértil, superior a 4,5 μg Pb/100 ml de sangue.
 
@@ -1163,17 +1118,17 @@ c) Tenham decorrido três meses sobre a colocação do trabalhador em posto de t
 
 4 - As medidas referidas no n.º 1, destinadas a evitar ou a reduzir os riscos de exposição ao chumbo e seus compostos inorgânicos, têm em conta o risco potencial para o património genético e a proteção contra possíveis efeitos adversos na fertilidade e no desenvolvimento dos fetos.
 
-### CAPÍTULO III — DISPOSIÇÕES FINAIS
+### Capítulo III — DISPOSIÇÕES FINAIS
 
 ###### Artigo 18.º — Contraordenações
 
 1 - Constitui contraordenação muito grave a violação dos artigos 4.º a 5.º, das alíneas a) a e), g) e j) a n) do artigo 6.º, dos artigos 12.º-B e 13.º, do n.º 3 do artigo 14.º e do artigo 17.º-C.
 
-2 - Constitui contraordenação grave a violação das alíneas f), h) e i) do artigo 6.º, do artigo 7.º, dos artigos 8.º a 12.º, dos n.os 1, 2, 4 e 5 do artigo 14.º, dos artigos 15.º a 17.º e do artigo 17.º-B.
+2 - Constitui contraordenação grave a violação das alíneas f), h) e i) do artigo 6.º, do artigo 7.º, dos artigos 8.º a 12.º, dos n.<sup>os</sup> 1, 2, 4 e 5 do artigo 14.º, dos artigos 15.º a 17.º e do artigo 17.º-B.
 
 3 - O regime geral das contraordenações laborais previsto nos artigos 548.º a 566.º do Código do Trabalho aplica-se às infrações por violação do presente diploma.
 
-4 - O processamento das contraordenações laborais segue o regime processual aplicável às contraordenações laborais e de segurança social, aprovado pela [Lei n.º 107/2009](https://diariodarepublica.pt/dr/detalhe/lei/107-2009-489761), de 14 de setembro, alterada pela [Lei n.º 63/2013](https://diariodarepublica.pt/dr/detalhe/lei/63-2013-499519), de 27 de agosto.
+4 - O processamento das contraordenações laborais segue o regime processual aplicável às contraordenações laborais e de segurança social, aprovado pela Lei n.º 107/2009, de 14 de setembro, alterada pela Lei n.º 63/2013, de 27 de agosto.
 
 ###### Artigo 19.º — Fiscalização
 
@@ -1185,9 +1140,9 @@ Sem prejuízo das competências legislativas próprias, as competências atribu�
 
 ###### Artigo 21.º — Revogação
 
-1 - É revogado o [Decreto-Lei n.º 390/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/390-1993-675228), de 20 de novembro.
+1 - É revogado o Decreto-Lei n.º 390/93, de 20 de novembro.
 
-2 - É revogado o [Decreto-Lei n.º 273/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-1989-618543), de 21 de agosto, com efeitos a partir de 29 de abril de 2003.
+2 - É revogado o Decreto-Lei n.º 273/89, de 21 de agosto, com efeitos a partir de 29 de abril de 2003.
 
 ###### Artigo 22.º — Entrada em vigor
 
@@ -1197,28 +1152,26 @@ Sem prejuízo das competências legislativas próprias, as competências atribu�
 
 3 - O presente diploma aplica-se aos trabalhos suscetíveis de provocar a exposição a poeira de madeira de folhosas e às substâncias ou misturas que neles se libertem, bem como ao valor limite de exposição profissional para a referida poeira a partir de 30 de abril de 2003.
 
-## ANEXO I
-
-[a que se referem as alíneas d), e) e f) do n.º 1 do artigo 3.º, a alínea b) do n.º 1 e a alínea b) do n.º 2 do artigo 4.º, os n.os1 e 4 do artigo 4.º-A, o n.º 6 do artigo 5.º e a alínea a) do n.º 1 do artigo 14.º]
+## Anexo I — [a que se referem as alíneas d), e) e f) do n.º 1 do artigo 3.º, a alínea b) do n.º 1 e a alínea b) do n.º 2 do artigo 4.º, os n.os 1 e 4 do artigo 4.º-A, o n.º 6 do artigo 5.º e a alínea a) do n.º 1 do artigo 14.º]
 
 Valores-limite de exposição profissional
 
 | Nome do agente | N.º CE (1) | N.º CAS (2) | Valores-limite | Notação | Medidas transitórias |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 8 horas (3) | Curta duração (4) |  |  |  |  |  |  |  |  |  |
-| mg/m3(5) | ppm (6) | f/ml (7) | mg/m3(5) | ppm (6) | f/ml (7) |  |  |  |  |  |
+| mg/m3 (5) | ppm (6) | f/ml (7) | mg/m3 (5) | ppm (6) | f/ml (7) |  |  |  |  |  |
 | Poeira de madeira de folhosas | - | - | 2 (8) | - | - | - | - | - | - | Valor-limite: 3 mg/m3 até 17 de janeiro de 2023. |
-| Compostos de crómio (VI) que são agentes cancerígenos na aceção da alínea a) do n.º 1 do artigo 3.º do presente decreto-lei (como crómio) | - | - | 0,005 | - | - | - | - | - | - | Valor-limite: 0,010 mg/m3 até 17 de janeiro de 2025. Valor-limite: 0,025 mg/m3 par a processos de soldadura ou corte por plasma ou processos similares que produzam fumos até 17 de janeiro de 2025. |
-| Fibras de materiais cerâmicos refratários que são agentes cancerígenos na aceção da alínea a) do artigo 3.º do presente decreto-lei | - | - | - | - | 0,3 | - | - | - | - |  |
-| Poeira de sílica cristalina respirável | - | - | 0,05 (9) | - | - | - | - | - | - | Valor-limite: 0,1 mg/m3até 31 de dezembro de 2022. |
+| Compostos de crómio (VI) que são agentes cancerígenos na aceção da alínea a) do n.º 1 do artigo 3.º do presente decreto-lei (como crómio) | - | - | 0,005 | - | - | - | - | - | - | Valor-limite 0,010 mg/m3 até 17 de janeiro de 2025. Valor-limite: 0,025 mg/m3 para processos de soldadura ou corte por plasma ou processos similares que produzam fumos até 17 de janeiro de 2025. |
+| Fibras de materiais cerâmicos refratários que são agentes cancerígenos na aceção da alínea a) do n.º 1 do artigo 3.º do presente decreto-lei | - | - | - | - | 0,3 | - | - | - | - |  |
+| Poeira de sílica cristalina respirável | - | - | 0,05 (9) | - | - | - | - | - | - | Valor-limite: 0,1 mg/m3 até 31 de dezembro de 2022. |
 | Benzeno | 200-753-7 | 71-43-2 | 0,66 | 0,2 | - | - | - | - | Pele (10) | Valor-limite: 1 ppm (3,25 mg/m3) até 4 de abril de 2024, inclusive. Valor-limite: 0,5 ppm (1,65 mg/m3) entre 5 de abril de 2024 e 5 de abril de 2026, inclusive. |
-| Cloreto de viniloMonómero | 200-831-0 | 75-01-4 | 2,6 | 1 | - | - | - | - | - |  |
+| Cloreto de vinilo<br>Monómero | 200-831-0 | 75-01-4 | 2,6 | 1 | - | - | - | - | - |  |
 | Óxido de etileno | 200-849-9 | 75-21-8 | 1,8 | 1 | - | - | - | - | Pele (10) |  |
 | 1,2-Epoxipropano | 200-879-2 | 75-56-9 | 2,4 | 1 | - | - | - | - | - |  |
 | Tricloroetileno | 201-167-4 | 79-01-6 | 54,7 | 10 | - | 164,1 | 30 | - | Pele (10) |  |
 | Acrilamida | 201-173-7 | 79-06-1 | 0,1 | - | - | - | - | - | Pele (10) |  |
-| Tricloroetileno | 201-167-4 | 79-01-6 | 54,7 | 10 | - | 164,1 | 30 | - | Pele (10) |  |
-| Acrilamida | 201-173-7 | 79-06-1 | 0,1 | - | - | - | - | - | Pele (10) |  |
+|  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |
 | 2-Nitropropano | 201-209-1 | 79-46-9 | 18 | 5 | - | - | - | - | - |  |
 | o-Toluidina | 202-429-0 | 95-53-4 | 0,5 | 0,1 | - | - | - | - | Pele (10) |  |
 | 4,4′-Metilenodianilina | 202-974-4 | 101-77-9 | 0,08 | - | - | - | - | - | Pele (10) |  |
@@ -1229,15 +1182,15 @@ Valores-limite de exposição profissional
 | Hidrazina | 206-114-9 | 302-01-2 | 0,013 | 0,01 | - | - | - | - | Pele (10) |  |
 | Bromoetileno | 209-800-6 | 593-60-2 | 4,4 | 1 | - | - | - | - | - |  |
 | Emissões de gases de escape dos motores diesel |  |  | 0,05 (*1) |  |  |  |  |  |  | O valor-limite é aplicável a partir de 21 de fevereiro de 2023. No caso da indústria extrativa subterrânea e da construção de túneis, o valor-limite é aplicável a partir de 21 de fevereiro de 2026. |
-| Misturas de idrocarbonetos aromáticos policíclicos, em especial as que contenham benzo[a]pireno], que são agentes cancerígenos na aceção do artigo 3.º, alínea a), do presente decreto-lei |  |  |  |  |  |  |  |  | Pele (10) |  |
+| Misturas de hidrocarbonetos aromáticos policíclicos, em especial as que contenham benzo[a]pireno], que são agentes cancerígenos na aceção da alínea a) do n.º 1 do artigo 3.º do presente decreto-lei |  |  |  |  |  |  |  |  | Pele (10) |  |
 | Óleos minerais que tenham sido previamente utilizados em motores de combustão interna para lubrificar e arrefecer as partes móveis dentro do motor |  |  |  |  |  |  |  |  | Pele (10) |  |
 | Cádmio e seus compostos inorgânicos | - | - | 0,001 (11) | - | - | - | - | - |  | Valor-limite: 0,004 mg/m3 (12) até 11 de julho de 2027. |
 | Berílio e compostos inorgânicos de berílio | - | - | 0,0002 (11) | - | - | - | - | - | Sensibilização cutânea e respiratória (13) | Valor-limite: 0,0006 mg/m3 até 11 de julho de 2026. |
 | Ácido arsénico e seus sais, bem como compostos inorgânicos de arsénio | - | - | 0,01 (11) | - | - | - | - | - | - | Para o setor da fundição de cobre, o valor-limite é aplicável a partir de 11 de julho de 2023. |
 | Formaldeído | 200-001-8 | 50-00-0 | 0,37 | 0,3 | - | 0,74 | 0,6 | - | Sensibilização cutânea (14) | Valor-limite de 0,62 mg/m3 ou de 0,5 ppm (3) para os setores dos cuidados de saúde, funerário e de embalsamamento até 11 de julho de 2024. |
-| 4,4′-Metilenobis (2-cloroanilina) | 202-918-9 | 101-14-4 | 0,01 | - | - | - | - | - | Pele (10) |  |
+| 4,4′-Metileno-bis(2-cloroanilina) | 202-918-9 | 101-14-4 | 0,01 | - | - | - | - | - | Pele (10) |  |
 | Acrilonitrilo | 203-466-5 | 107-13-1 | 1 | 0,45 | - | 4 | 1,8 | - | Pele (10) Sensibilização cutânea (14) | Os valores-limite são aplicáveis a partir de 5 de abril de 2026. |
-| Compostos de níquel | - | - | 0,01 (15)0,05 (16) | - | - | - | - | - | Sensibilização cutâ- nea e respiratória (13) | O valor-limite (15) é aplicável a partir de 18 de janeiro de 2025.O valor-limite (16) é aplicável a partir de 18 de janeiro de 2025. Até essa data, aplica-se um valor-limite de 0,1 mg/m3 (16). |
+| Compostos de níquel | - | - | 0,01 (15)<br>0,05 (16) | - | - | - | - | - | Sensibilização cutâ- nea e respiratória (13) | O valor-limite (15) é aplicável a partir de 18 de janeiro de 2025.<br>O valor-limite (16) é aplicável a partir de 18 de janeiro de 2025. Até essa data, aplica-se um valor-limite de 0,1 mg/m3 (16). |
 | Chumbo e seus compostos inorgânicos |  |  | 0,03 (11) |  |  |  |  |  | Substância tóxica para a reprodução não sujeita a um limiar |  |
 | N,N-Dimetilacetamida | 204-826-4 | 127-19-5 | 36 | 10 |  | 72 | 20 |  | Pele (10) |  |
 | Nitrobenzeno | 202-716-0 | 98-95-3 | 1 | 0,2 |  |  |  |  | Pele (10) |  |
@@ -1245,13 +1198,13 @@ Valores-limite de exposição profissional
 | 2-Metoxietanol | 203-713-7 | 109-86-4 |  | 1 |  |  |  |  | Pele (10) |  |
 | Acetato de 2-metoxietilo | 203-772-9 | 110-49-6 |  | 1 |  |  |  |  | Pele (10) |  |
 | 2-Etoxietanol | 203-804-1 | 110-80-5 | 8 | 2 |  |  |  |  | Pele (10) |  |
-| Acetato de 2etoxietilo | 203-839-2 | 111-15-9 | 11 | 2 |  |  |  |  | Pele (10) |  |
-| 1-Metil-2pirrolidona | 212-828-1 | 872-50-4 | 40 | 10 |  | 80 | 20 |  | Pele (10) |  |
+| Acetato de 2-etoxietilo | 203-839-2 | 111-15-9 | 11 | 2 |  |  |  |  | Pele (10) |  |
+| 1-Metil-2-pirrolidona | 212-828-1 | 872-50-4 | 40 | 10 |  | 80 | 20 |  | Pele (10) |  |
 | Mercúrio e compostos inorgânicos divalentes de mercúrio, incluindo o óxido mercúrico e o cloreto mercúrico (medidos como mercúrio) |  |  | 0,02 |  |  |  |  |  |  |  |
-| Bisfenol A;4,4′-isopropilidenodifenol | 201-245-8 | 80-05-7 | 2 (11) |  |  |  |  |  |  |  |
+| Bisfenol A;<br>4,4′-isopropilidenodifenol | 201-245-8 | 80-05-7 | 2 (11) |  |  |  |  |  |  |  |
 | Monóxido de carbono | 211-128-3 | 630-08-0 | 23 | 20 |  | 117 | 100 |  |  |  |
 
-(1) Número CE, ou seja, EINECS, ELINCS ou NLP: número oficial da substância na União Europeia, na aceção do anexo vi, parte 1, ponto 1.1.1.2, do [Regulamento (CE) n.º 1272/2008](https://data.europa.eu/eli/reg/2008/1272/oj?locale=pt).
+(1) Número CE, ou seja, EINECS, ELINCS ou NLP: número oficial da substância na União Europeia, na aceção do anexo vi, parte 1, ponto 1.1.1.2, do Regulamento (CE) n.º 1272/2008.
 
 (2) Número CAS: número de registo do Chemical Abstract Service.
 
@@ -1259,7 +1212,7 @@ Valores-limite de exposição profissional
 
 (4) Limite de exposição de curta duração (VLE-CD): valor-limite acima do qual não deve haver exposição e que se refere a um período de 15 minutos, salvo indicação em contrário.
 
-(5) mg/m3 = miligramas por metro cúbico de ar a 20 °C e a 101,3 kPa (pressão de 760 mm de mercúrio).
+(5) mg/m3 = miligramas por metro cúbico de ar a 20 ºC e a 101,3 kPa (pressão de 760 mm de mercúrio).
 
 (6) ppm = partes por milhão em volume no ar (ml/m3).
 
@@ -1285,9 +1238,9 @@ Valores-limite de exposição profissional
 
 (*1) Medidas sob a forma de carbono elementar.
 
-## ANEXO II — [a que se referem a alínea g) do n.º 1 do artigo 3.º, o artigo 12.º-A e o n.º 1 do artigo 12.º-B]
+> Retificado pelo/a [Declaração de Retificação n.º 44-A/2026/1 - Diário da República n.º 245/2026, Suplemento, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/44-a-2026-1207010024), com efeitos a partir de 2026-11-02.
 
-Valores-limite biológicos
+## Anexo II — [a que se referem a alínea g) do n.º 1 do artigo 3.º, o artigo 12.º-A e o n.º 1 do artigo 12.º-B]
 
 1 - Chumbo e seus compostos inorgânicos
 
@@ -1297,35 +1250,35 @@ a) Até 31 de dezembro de 2028, 30 μg Pb/100 ml de sangue;
 
 b) A partir de 1 de janeiro de 2029, 15 μg Pb/100 ml de sangue.
 
-## ANEXO V — (a que se refere o n.º 2 do artigo 12.º)
+## Anexo V — (a que se refere o n.º 2 do artigo 12.º)
 
-Republicação do [Decreto-Lei n.º 24/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2012-543690), de 6 de fevereiro.
+Republicação do Decreto-Lei n.º 24/2012, de 6 de fevereiro.
 
-### CAPÍTULO I — OBJETO E ÂMBITO DE APLICAÇÃO
+### Capítulo I — OBJETO E ÂMBITO DE APLICAÇÃO
 
 ###### Artigo 1.º — Objeto
 
-1 - O presente diploma consolida as prescrições mínimas em matéria de proteção dos trabalhadores contra os riscos para a segurança e a saúde devido à exposição a agentes químicos no trabalho e transpõe para a ordem interna a [Diretiva n.º 2009/161/UE](https://data.europa.eu/eli/dir/2009/161/oj?locale=pt), da Comissão, de 17 de dezembro de 2009, que estabelece uma terceira lista de valores limite de exposição profissional indicativos para a aplicação da [Diretiva n.º 98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt), do Conselho, de 7 de abril de 1998, e altera a [Diretiva n.º 2000/39/CE](https://data.europa.eu/eli/dir/2000/39/oj?locale=pt), de 8 de junho de 2000.
+1 - O presente diploma consolida as prescrições mínimas em matéria de proteção dos trabalhadores contra os riscos para a segurança e a saúde devido à exposição a agentes químicos no trabalho e transpõe para a ordem interna a Diretiva n.º 2009/161/UE, da Comissão, de 17 de dezembro de 2009, que estabelece uma terceira lista de valores limite de exposição profissional indicativos para a aplicação da Diretiva n.º 98/24/CE, do Conselho, de 7 de abril de 1998, e altera a Diretiva n.º 2000/39/CE, de 8 de junho de 2000.
 
 2 - O presente diploma respeita a transposição já efetuada das seguintes diretivas:
 
-a) [Diretiva n.º 91/322/CEE](https://data.europa.eu/eli/dir/1991/322/oj?locale=pt), da Comissão, de 29 de maio de 1991, relativa ao estabelecimento de valores limite com caráter indicativo por meio da aplicação da [Diretiva n.º 80/1107/CEE](https://data.europa.eu/eli/dir/1980/1107/oj?locale=pt), do Conselho, de 27 de novembro de 1980, relativa à proteção dos trabalhadores contra os riscos ligados à exposição a agentes químicos, físicos e biológicos durante o trabalho;
+a) Diretiva n.º 91/322/CEE, da Comissão, de 29 de maio de 1991, relativa ao estabelecimento de valores limite com caráter indicativo por meio da aplicação da Diretiva n.º 80/1107/CEE, do Conselho, de 27 de novembro de 1980, relativa à proteção dos trabalhadores contra os riscos ligados à exposição a agentes químicos, físicos e biológicos durante o trabalho;
 
-b) [Diretiva n.º 98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt), do Conselho, de 7 de abril de 1998, relativa à proteção da segurança e da saúde dos trabalhadores contra os riscos ligados à exposição a agentes químicos no trabalho;
+b) Diretiva n.º 98/24/CE, do Conselho, de 7 de abril de 1998, relativa à proteção da segurança e da saúde dos trabalhadores contra os riscos ligados à exposição a agentes químicos no trabalho;
 
-c) [Diretiva n.º 2000/39/CE](https://data.europa.eu/eli/dir/2000/39/oj?locale=pt), da Comissão, de 8 de junho de 2000, relativa ao estabelecimento de uma primeira lista de valores limite de exposição profissional indicativos para execução da [Diretiva n.º 98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt), do Conselho, de 7 de abril de 1998;
+c) Diretiva n.º 2000/39/CE, da Comissão, de 8 de junho de 2000, relativa ao estabelecimento de uma primeira lista de valores limite de exposição profissional indicativos para execução da Diretiva n.º 98/24/CE, do Conselho, de 7 de abril de 1998;
 
-d) [Diretiva n.º 2006/15/CE](https://data.europa.eu/eli/dir/2006/15/oj?locale=pt), da Comissão, de 7 de fevereiro de 2006, que estabelece uma segunda lista de valores limite de exposição profissional indicativos para execução da [Diretiva 98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt), do Conselho, de 7 de abril de 1998, e altera as Diretivas n.os[91/322/CEE](https://data.europa.eu/eli/dir/1991/322/oj?locale=pt), da Comissão, de 29 de maio de 1991, e [2000/39/CE](https://data.europa.eu/eli/dir/2000/39/oj?locale=pt), da Comissão, de 8 de junho de 2000.
+d) Diretiva n.º 2006/15/CE, da Comissão, de 7 de fevereiro de 2006, que estabelece uma segunda lista de valores limite de exposição profissional indicativos para execução da Diretiva 98/24/CE, do Conselho, de 7 de abril de 1998, e altera as Diretivas n.<sup>os </sup>91/322/CEE, da Comissão, de 29 de maio de 1991, e 2000/39/CE, da Comissão, de 8 de junho de 2000.
 
 3 - O presente diploma integra, ainda, total ou parcialmente, as alterações legislativas que resultam da transposição das seguintes diretivas:
 
-a) [Diretiva 2014/27/UE](https://data.europa.eu/eli/dir/2014/27/oj?locale=pt) do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, que altera as Diretivas [92/58/CEE](https://data.europa.eu/eli/dir/1992/58/oj?locale=pt), [92/85/CEE](https://data.europa.eu/eli/dir/1992/85/oj?locale=pt), [94/33/CE](https://data.europa.eu/eli/dir/1994/33/oj?locale=pt) e [98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt) do Conselho e a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) do Parlamento Europeu e do Conselho, a fim de as adaptar ao [Regulamento (CE) n.º 1272/2008](https://data.europa.eu/eli/reg/2008/1272/oj?locale=pt) relativo à classificação, rotulagem e embalagem de substâncias e misturas;
+a) Diretiva 2014/27/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, que altera as Diretivas 92/58/CEE, 92/85/CEE, 94/33/CE e 98/24/CE do Conselho e a Diretiva 2004/37/CE do Parlamento Europeu e do Conselho, a fim de as adaptar ao Regulamento (CE) n.º 1272/2008 relativo à classificação, rotulagem e embalagem de substâncias e misturas;
 
-b) [Diretiva (UE) 2017/164](https://data.europa.eu/eli/dir/2017/164/oj?locale=pt) da Comissão, de 31 de janeiro de 2017, que estabelece uma quarta lista de valores-limite de exposição profissional indicativos nos termos da [Diretiva 98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt) do Conselho e que altera as Diretivas [91/322/CEE](https://data.europa.eu/eli/dir/1991/322/oj?locale=pt), [2000/39/CE](https://data.europa.eu/eli/dir/2000/39/oj?locale=pt) e [2009/161/CE](https://data.europa.eu/eli/dir/2009/161/oj?locale=pt);
+b) Diretiva (UE) 2017/164 da Comissão, de 31 de janeiro de 2017, que estabelece uma quarta lista de valores-limite de exposição profissional indicativos nos termos da Diretiva 98/24/CE do Conselho e que altera as Diretivas 91/322/CEE, 2000/39/CE e 2009/161/CE;
 
-c) [Diretiva (UE) 2019/1831](https://data.europa.eu/eli/dir/2019/1831/oj?locale=pt) da Comissão de 24 de outubro de 2019 que estabelece uma quinta lista de valores-limite de exposição profissional indicativos nos termos da [Diretiva 98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt) do Conselho e que altera a [Diretiva 2000/39/CE](https://data.europa.eu/eli/dir/2000/39/oj?locale=pt) da Comissão;
+c) Diretiva (UE) 2019/1831 da Comissão de 24 de outubro de 2019 que estabelece uma quinta lista de valores-limite de exposição profissional indicativos nos termos da Diretiva 98/24/CE do Conselho e que altera a Diretiva 2000/39/CE da Comissão;
 
-d) [Diretiva (UE) 2024/869](https://data.europa.eu/eli/dir/2024/869/oj?locale=pt) do Parlamento Europeu e do Conselho, de 13 de março de 2024, que altera a [Diretiva 2004/37/CE](https://data.europa.eu/eli/dir/2004/37/oj?locale=pt) do Parlamento Europeu e do Conselho e a [Diretiva 98/24/CE](https://data.europa.eu/eli/dir/1998/24/oj?locale=pt) do Conselho no que diz respeito aos valores-limite para o chumbo e os seus compostos inorgânicos e para os diisocianatos.
+d) Diretiva (UE) 2024/869 do Parlamento Europeu e do Conselho, de 13 de março de 2024, que altera a Diretiva 2004/37/CE do Parlamento Europeu e do Conselho e a Diretiva 98/24/CE do Conselho no que diz respeito aos valores-limite para o chumbo e os seus compostos inorgânicos e para os diisocianatos.
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -1341,9 +1294,9 @@ a) De disposições especiais relativas à proteção dos trabalhadores contra r
 
 b) Da legislação relativa a agentes químicos quanto a medidas de proteção contra radiações, resultante da transposição de diretivas adotadas ao abrigo do Tratado que institui a Comunidade Europeia da Energia Atómica.
 
-### CAPÍTULO II — EXPOSIÇÃO A AGENTES QUÍMICOS
+### Capítulo II — EXPOSIÇÃO A AGENTES QUÍMICOS
 
-#### SECÇÃO I — DISPOSIÇÕES GERAIS
+#### Secção I — DISPOSIÇÕES GERAIS
 
 ###### Artigo 3.º — Definições
 
@@ -1355,13 +1308,13 @@ b) «Agente químico», qualquer elemento ou composto químico, isolado ou em mi
 
 c) «Agente químico perigoso»:
 
-i) Qualquer agente químico que preencha os critérios para ser classificado como perigoso na aceção das classes de perigo físico e/ou para a saúde estabelecidas no [Regulamento (CE) n.º 1272/2008](https://data.europa.eu/eli/reg/2008/1272/oj?locale=pt), do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, quer o agente químico esteja ou não classificado ao abrigo desse Regulamento;
+i) Qualquer agente químico que preencha os critérios para ser classificado como perigoso na aceção das classes de perigo físico e/ou para a saúde estabelecidas no Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, quer o agente químico esteja ou não classificado ao abrigo desse Regulamento;
 
 ii) Qualquer agente químico que, embora não preencha os critérios para ser classificado como perigoso nos termos da subalínea anterior, possa, devido às suas propriedades físico-químicas, químicas ou toxicológicas e à forma como é utilizado ou está presente no local de trabalho, apresentar riscos para a segurança e a saúde dos trabalhadores, incluindo qualquer agente químico que esteja sujeito a um valor limite de exposição profissional estabelecido no presente diploma;
 
 d) «Chumbo», chumbo metálico e respetivos compostos iónicos;
 
-e) «Concentração de chumbo no ar», grandeza que exprime a quantidade de chumbo existente no ar dos locais de trabalho, expressa em miligrama por metro cúbico (mg/m3) e obtida por medição da concentração do chumbo no ar, ponderada em função do tempo;
+e) «Concentração de chumbo no ar», grandeza que exprime a quantidade de chumbo existente no ar dos locais de trabalho, expressa em miligrama por metro cúbico (mg/m<sup>3</sup>) e obtida por medição da concentração do chumbo no ar, ponderada em função do tempo;
 
 f) «Produtos intermédios», as substâncias que se formam no decurso de uma reação química, que são convertidas e, por conseguinte, desaparecem antes do final da reação ou do processo;
 
@@ -1433,7 +1386,7 @@ f) Medidas técnicas ou organizativas para prevenir a exposição dos trabalhado
 
 a) As suas propriedades perigosas;
 
-b) As informações sobre segurança e saúde constantes das fichas de dados de segurança, nos termos do [Regulamento (CE) n.º 1907/2006](https://data.europa.eu/eli/reg/2006/1907/oj?locale=pt), do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição dos produtos químicos (REACH) e outras informações suplementares necessárias à avaliação de risco fornecidas pelo fabricante, designadamente a avaliação específica dos riscos para os utilizadores;
+b) As informações sobre segurança e saúde constantes das fichas de dados de segurança, nos termos do Regulamento (CE) n.º 1907/2006, do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição dos produtos químicos (REACH) e outras informações suplementares necessárias à avaliação de risco fornecidas pelo fabricante, designadamente a avaliação específica dos riscos para os utilizadores;
 
 c) A natureza, o grau e a duração da exposição;
 
@@ -1465,7 +1418,7 @@ c) O resultado da vigilância da saúde justificar a necessidade de nova avalia�
 
 7 - O exercício de atividades que envolva agentes químicos perigosos só pode ser iniciado após avaliação de riscos e execução das medidas preventivas adequadas.
 
-8 - Constitui contraordenação muito grave a violação do disposto no n.º 2 e contraordenação grave a violação do disposto nos n.os3 a 6.
+8 - Constitui contraordenação muito grave a violação do disposto no n.º 2 e contraordenação grave a violação do disposto nos n.<sup>os </sup>3 a 6.
 
 ###### Artigo 8.º — Resultado da avaliação de riscos
 
@@ -1547,9 +1500,9 @@ e) A emissão de poeiras e fumos contendo agentes químicos perigosos seja reduz
 
 a) A avaliação prévia dos perigos da atividade exercida, a forma de os identificar, as precauções e os procedimentos pertinentes para que os serviços de emergência possam preparar os planos de intervenção e as respetivas medidas;
 
-b) As informações disponíveis sobre os perigos específicos verificados ou suscetíveis de se verificarem num acidente ou numa situação de emergência, compreendendo as relativas aos procedimentos previstos nos n.os2 a 5.
+b) As informações disponíveis sobre os perigos específicos verificados ou suscetíveis de se verificarem num acidente ou numa situação de emergência, compreendendo as relativas aos procedimentos previstos nos n.<sup>os </sup>2 a 5.
 
-7 - Constitui contraordenação muito grave a violação do disposto nos n.os1, 3, 4 e 5 e contraordenação grave a violação do disposto nos n.os2 e 6.
+7 - Constitui contraordenação muito grave a violação do disposto nos n.<sup>os </sup>1, 3, 4 e 5 e contraordenação grave a violação do disposto nos n.<sup>os </sup>2 e 6.
 
 ###### Artigo 13.º — Medição da exposição
 
@@ -1559,7 +1512,7 @@ b) As informações disponíveis sobre os perigos específicos verificados ou su
 
 3 - Se o resultado das medições demonstrar que foi ultrapassado um valor limite de exposição profissional, o empregador deve tomar as medidas de prevenção e proteção adequadas o mais rapidamente possível.
 
-4 - Constitui contraordenação muito grave a violação do disposto nos n.os1 e 2, no caso de ser excedido o valor limite de exposição profissional obrigatório, e contraordenação grave a violação do disposto no n.º 3, no caso de ser excedido um valor limite de exposição profissional indicativo.
+4 - Constitui contraordenação muito grave a violação do disposto nos n.<sup>os </sup>1 e 2, no caso de ser excedido o valor limite de exposição profissional obrigatório, e contraordenação grave a violação do disposto no n.º 3, no caso de ser excedido um valor limite de exposição profissional indicativo.
 
 ###### Artigo 14.º — Vigilância da saúde
 
@@ -1601,7 +1554,7 @@ a) Os dados obtidos pela avaliação de riscos e outras informações sempre que
 
 b) Os elementos disponíveis sobre os agentes químicos perigosos presentes no local de trabalho, nomeadamente a sua identificação, os riscos para a segurança e a saúde e os valores limite de exposição profissional e legislação específica aplicável;
 
-c) As fichas de dados de segurança disponibilizadas pelo fornecedor, nos termos dos requisitos que lhes são aplicáveis por força do [Regulamento (CE) n.º 1907/2006](https://data.europa.eu/eli/reg/2006/1907/oj?locale=pt), do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição dos produtos químicos (REACH);
+c) As fichas de dados de segurança disponibilizadas pelo fornecedor, nos termos dos requisitos que lhes são aplicáveis por força do Regulamento (CE) n.º 1907/2006, do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição dos produtos químicos (REACH);
 
 d) As precauções e medidas adequadas para os trabalhadores se protegerem no local de trabalho, incluindo as medidas de emergência respeitantes a agentes químicos perigosos;
 
@@ -1617,7 +1570,7 @@ g) A aplicação das disposições do presente diploma.
 
 5 - Constitui contraordenação grave a violação do disposto no presente artigo.
 
-#### SECÇÃO II — EXPOSIÇÃO AO CHUMBO
+#### Secção II — EXPOSIÇÃO AO CHUMBO
 
 ###### Artigo 17.º — Objeto
 
@@ -1643,39 +1596,39 @@ g) A aplicação das disposições do presente diploma.
 
 [Revogado.]
 
-### CAPÍTULO III — DISPOSIÇÕES FINAIS
+### Capítulo III — DISPOSIÇÕES FINAIS
 
 ###### Artigo 23.º — Regime da responsabilidade contraordenacional
 
 1 - Sem prejuízo das competências legalmente atribuídas aos órgãos e serviços das Regiões Autónomas, aplica-se às contraordenações previstas no presente diploma o regime de responsabilidade contraordenacional previsto no Código do Trabalho.
 
-2 - O processamento das contraordenações previstas no presente diploma é regulado pelo regime processual aplicável às contraordenações laborais e de segurança social, estabelecido na [Lei n.º 107/2009](https://diariodarepublica.pt/dr/detalhe/lei/107-2009-489761), de 14 de setembro.
+2 - O processamento das contraordenações previstas no presente diploma é regulado pelo regime processual aplicável às contraordenações laborais e de segurança social, estabelecido na Lei n.º 107/2009, de 14 de setembro.
 
 ###### Artigo 24.º — Norma revogatória
 
 São revogados os seguintes diplomas:
 
-a) O [Decreto-Lei n.º 274/89](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-1989-618544), de 21 de agosto, alterado pela [Lei n.º 113/99](https://diariodarepublica.pt/dr/detalhe/lei/113-1999-345124), de 3 de agosto;
+a) O Decreto-Lei n.º 274/89, de 21 de agosto, alterado pela Lei n.º 113/99, de 3 de agosto;
 
-b) O [Decreto-Lei n.º 275/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-1991-681595), de 7 de agosto, alterado pela [Lei n.º 113/99](https://diariodarepublica.pt/dr/detalhe/lei/113-1999-345124), de 3 de agosto;
+b) O Decreto-Lei n.º 275/91, de 7 de agosto, alterado pela Lei n.º 113/99, de 3 de agosto;
 
-c) O [Decreto-Lei n.º 290/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/290-2001-605084), de 16 de novembro, alterado pelo [Decreto-Lei n.º 305/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/305-2007-640912), de 24 de agosto.
+c) O Decreto-Lei n.º 290/2001, de 16 de novembro, alterado pelo Decreto-Lei n.º 305/2007, de 24 de agosto.
 
 ###### Artigo 25.º — Entrada em vigor
 
 O presente diploma entra em vigor no 1.º dia do mês seguinte ao da sua publicação.
 
-## ANEXO I — Valor-limite de exposição profissional obrigatório
+## Anexo I — Valor-limite de exposição profissional obrigatório
 
 [a que se referem o n.º 1 do artigo 4.º e a alínea f) do n.º 2 do artigo 7.º]
 
 | Nome do agente | N.º CE (1) | N.º CAS (2) | Valores-limite | Notação | Medidas transitórias |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 8 horas (3) | Curta duração (4) |  |  |  |  |  |  |  |  |  |
-| μg/m3(5) | Ppm (6) | f/ml (7) | μg/m3(5) | Ppm (6) | f/ml (7) |  |  |  |  |  |
-| CO (10) |  |  | 6 |  |  | 12 |  |  | Pele (8)Sensibilização cutânea e respiratória (9) | O valor-limite de 10 μg NCO/m3 em relação a um período de referência de oito horas e o valor-limite de exposição de curta duração de 20 μg NCO/m3 são aplicáveis até 31 de dezembro de 2028. |
+| μg/m3 (5) | Ppm (6) | f/ml (7) | μg/m3 (5) | Ppm (6) | f/ml (7) |  |  |  |  |  |
+| Diisocianatos [medidos em NCO (10)] |  |  | 6 |  |  | 12 |  |  | Pele (8)<br>Sensibilização cutânea e respiratória (9) | O valor-limite de 10 μg NCO/m3 em relação a um período de referência de oito horas e o valor-limite de exposição de curta duração de 20 μg NCO/m3 são aplicáveis até 31 de dezembro de 2028. |
 
-(1) N.º CE, ou seja, EINECS, ELINCS ou NLP (ex-polímero): número oficial da substância na União Europeia, tal como definido no anexo vi, parte 1, ponto 1.1.1.2, do [Regulamento (CE) n.º 1272/2008](https://data.europa.eu/eli/reg/2008/1272/oj?locale=pt).
+(1) N.º CE, ou seja, EINECS, ELINCS ou NLP (ex-polímero): número oficial da substância na União Europeia, tal como definido no anexo vi, parte 1, ponto 1.1.1.2, do Regulamento (CE) n.º 1272/2008.
 
 (2) N.º CAS: número de registo no «Chemical Abstracts Service».
 
@@ -1683,7 +1636,7 @@ O presente diploma entra em vigor no 1.º dia do mês seguinte ao da sua publica
 
 (4) Limite de exposição de curta duração (VLE - CD): valor-limite acima do qual não deve haver exposição e que se refere a um período de 15 minutos, salvo indicação em contrário.
 
-(5) μg/m3 = microgramas por metro cúbico de ar a 20 °C e a 101,3 kPa (pressão de 760 mm de mercúrio).
+(5) μg/m3 = microgramas por metro cúbico de ar a 20 ºC e a 101,3 kPa (pressão de 760 mm de mercúrio).
 
 (6) ppm = partes por milhão em volume no ar (ml/m3).
 
@@ -1695,16 +1648,20 @@ O presente diploma entra em vigor no 1.º dia do mês seguinte ao da sua publica
 
 (10) NCO refere-se aos grupos funcionais isocianato dos compostos de diisocianato.
 
-## ANEXO II — [Revogado.]
+> Retificado pelo/a [Declaração de Retificação n.º 44-A/2026/1 - Diário da República n.º 245/2026, Suplemento, Série I de 2026-12-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/44-a-2026-1207010024), com efeitos a partir de 2026-11-02.
 
-## ANEXO III — Valores-limite de exposição profissional com carácter indicativo
+## Anexo II
+
+[Revogado.]
+
+## Anexo III — Valores-limite de exposição profissional com carácter indicativo
 
 (a que se refere o n.º 3 do artigo 4.º)
 
 | Nome do agente | N.º CE (1) | N.º CAS (2) | Valores-limite | Notação (3) |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 8 horas (4) | Curta duração (5) |  |  |  |  |  |  |
-| mg/m3(6) | ppm (7) | mg/m3(6) | Ppm (7) |  |  |  |  |
+| mg/m3 (6) | ppm (7) | mg/m3 (6) | Ppm (7) |  |  |  |  |
 | Acetato de t-amilo |  | 625-16-1 | 270 | 50 | 540 | 100 | - |
 | Acetato de 2-butoxietilo | 203-933-3 | 112-07-2 | 133 | 20 | 333 | 50 | Cutânea. |
 | Acetato de etilo | 205-500-4 | 141-78-6 | 734 | 200 | 1 468 | 400 | - |
@@ -1862,27 +1819,9 @@ O presente diploma entra em vigor no 1.º dia do mês seguinte ao da sua publica
 | o-Xileno | 202-422-2 | 95-47-6 | 221 | 50 | 442 | 100 | Cutânea. |
 | p-Xileno | 203-396-5 | 106-42-3 | 221 | 50 | 442 | 100 | Cutânea. |
 
-(1) N.º CE: número da Comunidade Europeia (CE), o identificador numérico para as substâncias na União Europeia.
+(1) N.º CE: número da Comunidade Europeia (CE), o identificador numérico para as substâncias na União Europeia. (2) N.º CAS: número de registo do Chemical Abstract Service. (3) Uma notação cutânea atribuída ao valor-limite de exposição profissional assinala a possibilidade de absorção significativa através da pele. (4) Medido ou calculado em relação a uma média ponderada no tempo (TWA) para um período de referência de oito horas. (5) Limite de exposição de curta duração (STEL). Valor-limite acima do qual não deve haver exposição e que se refere a um período de 15 minutos, salvo indicação em contrário. (6) mg/m3: miligramas por metro cúbico de ar. Para os produtos químicos na fase gasosa ou de vapor, o valor-limite é expresso a 20 ºC e 101,3 kPa. (7) ppm: partes por milhão por unidade de volume de ar (ml/m3). (8) Fração inalável. (9) Fração respirável. (10) Valor-limite de exposição de curta duração em relação a um período de referência de 1 minuto.
 
-(2) N.º CAS: número de registo do Chemical Abstract Service.
-
-(3) Uma notação cutânea atribuída ao valor-limite de exposição profissional assinala a possibilidade de absorção significativa através da pele.
-
-(4) Medido ou calculado em relação a uma média ponderada no tempo (TWA) para um período de referência de oito horas.
-
-(5) Limite de exposição de curta duração (STEL). Valor-limite acima do qual não deve haver exposição e que se refere a um período de 15 minutos, salvo indicação em contrário.
-
-(6) mg/m3: miligramas por metro cúbico de ar. Para os produtos químicos na fase gasosa ou de vapor, o valor-limite é expresso a 20 °C e 101,3 kPa.
-
-(7) ppm: partes por milhão por unidade de volume de ar (ml/m3).
-
-(8) Fração inalável.
-
-(9) Fração respirável.
-
-(10) Valor-limite de exposição de curta duração em relação a um período de referência de 1 minuto.
-
-## ANEXO IV — Proibições
+## Anexo IV — Proibições
 
 (a que se referem os n.os 1 e 2 do artigo 5.º)
 
@@ -1893,8 +1832,4 @@ O presente diploma entra em vigor no 1.º dia do mês seguinte ao da sua publica
 | 2-Naftilamina e respetivos sais | 202-080-4 | 91-59-8 | 0,1 % p/p |
 | 4-Nitrodifenilo | 202-204-7 | 92-93-3 | 0,1 % p/p |
 
-(1) Einecs: «European Inventory of Existing Commercial Chemical Substances» (Inventário Europeu das Substâncias Químicas Existentes no Mercado).
-
-(2) CAS: «Chemical Abstracts Service».
-
-119949674
+(1) Einecs: «European Inventory of Existing Commercial Chemical Substances» (Inventário Europeu das Substâncias Químicas Existentes no Mercado). (2) CAS: «Chemical Abstracts Service».

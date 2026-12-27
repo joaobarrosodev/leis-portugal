@@ -301,8 +301,10 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2015-05-10",
-   "changed_by": [],
-   "markdown": "Lei n.º 57/98\n\nde 18 de Agosto\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º, das alíneas b), c) e d) do n.º 1 do artigo 165.º e do n.º 3 do artigo 166.º da Constituição, para valer como lei geral da República, o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 46.º do/a [Lei n.º 37/2015 - Diário da República n.º 86/2015, Série I de 2015-05-05](https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147), em vigor a partir de 2015-05-10"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º, das alíneas b), c) e d) do n.º 1 do artigo 165.º e do n.º 3 do artigo 166.º da Constituição, para valer como lei geral da República, o seguinte:\n\n> Revogado pelo/a Artigo 46.º do/a [Lei n.º 37/2015 - Diário da República n.º 86/2015, Série I de 2015-05-05](https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147), em vigor a partir de 2015-05-10"
   },
   "60859414": {
    "fragment_id": "60858723",
@@ -382,7 +384,7 @@
    "heading": "Artigo 7.º — Acesso à informação por terceiros",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "###### Artigo 7.º — Acesso à informação por terceiros\n\nPodem ainda aceder à informação sobre identificação criminal:\n\na) Os magistrados judiciais e do Ministério Público para fins de investigação criminal e de instrução de processos criminais e de execução de penas;\n\nb) As entidades que, nos termos da lei processual, recebam delegação para a prática de actos de inquérito ou instrução ou a quem incumba cooperar internacionalmente na prevenção e repressão da criminalidade e no âmbito dessas competências;\n\nc) As entidades com competência legal para a instrução dos processos individuais dos reclusos e para esse fim;\n\nd) Os serviços de reinserção social no âmbito da prossecução dos seus fins;\n\ne) As entidades com competência legal para garantir a segurança interna e prevenir a sabotagem, o terrorismo, a espionagem e a prática de actos que, pela sua natureza, podem alterar ou destruir o Estado de direito constitucionalmente estabelecido, no âmbito da prossecução dos seus fins;\n\nf) Entidades oficiais não abrangidas pelas alíneas anteriores para a prossecução de fins públicos a seu cargo, quando os certificados não possam ser obtidos dos próprios titulares, e mediante autorização do Ministro da Justiça;\n\ng) As autoridades ou entidades diplomáticas e consulares estrangeiras, mediante autorização do Ministro da Justiça e nas mesmas condições das correspondentes autoridades nacionais, para instrução de processos criminais;\n\nh) As entidades oficiais de Estados membros das Comunidades Europeias, nas mesmas condições das correspondentes entidades nacionais, mediante autorização do Ministro da Justiça, para os fins constantes do artigo 5.º da Directiva do Conselho n.º <a href=\"eurlex.asp?ano=1964&id=364L0221\" title=\"Link para Directiva da Comunidade Europeia\">64/221/CEE</a>, de 25 de Fevereiro de 1964;\n\ni) Entidades autorizadas pelo Ministro da Justiça para a prossecução de fins de investigação científica ou estatísticos."
+   "markdown": "###### Artigo 7.º — Acesso à informação por terceiros\n\nPodem ainda aceder à informação sobre identificação criminal:\n\na) Os magistrados judiciais e do Ministério Público para fins de investigação criminal e de instrução de processos criminais e de execução de penas;\n\nb) As entidades que, nos termos da lei processual, recebam delegação para a prática de actos de inquérito ou instrução ou a quem incumba cooperar internacionalmente na prevenção e repressão da criminalidade e no âmbito dessas competências;\n\nc) As entidades com competência legal para a instrução dos processos individuais dos reclusos e para esse fim;\n\nd) Os serviços de reinserção social no âmbito da prossecução dos seus fins;\n\ne) As entidades com competência legal para garantir a segurança interna e prevenir a sabotagem, o terrorismo, a espionagem e a prática de actos que, pela sua natureza, podem alterar ou destruir o Estado de direito constitucionalmente estabelecido, no âmbito da prossecução dos seus fins;\n\nf) Entidades oficiais não abrangidas pelas alíneas anteriores para a prossecução de fins públicos a seu cargo, quando os certificados não possam ser obtidos dos próprios titulares, e mediante autorização do Ministro da Justiça;\n\ng) As autoridades ou entidades diplomáticas e consulares estrangeiras, mediante autorização do Ministro da Justiça e nas mesmas condições das correspondentes autoridades nacionais, para instrução de processos criminais;\n\nh) As entidades oficiais de Estados membros das Comunidades Europeias, nas mesmas condições das correspondentes entidades nacionais, mediante autorização do Ministro da Justiça, para os fins constantes do artigo 5.º da Directiva do Conselho n.º 64/221/CEE, de 25 de Fevereiro de 1964;\n\ni) Entidades autorizadas pelo Ministro da Justiça para a prossecução de fins de investigação científica ou estatísticos."
   },
   "60859424": {
    "fragment_id": "60858733",
@@ -582,7 +584,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 57/98\n\nde 18 de Agosto\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º, das alíneas b), c) e d) do n.º 1 do artigo 165.º e do n.º 3 do artigo 166.º da Constituição, para valer como lei geral da República, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º, das alíneas b), c) e d) do n.º 1 do artigo 165.º e do n.º 3 do artigo 166.º da Constituição, para valer como lei geral da República, o seguinte:"
   },
   "60874380": {
    "fragment_id": "60858725",
@@ -1167,5 +1169,12 @@
    ],
    "markdown": "Aprovada em 26 de Junho de 1998.\n\nO Presidente da Assembleia da República, António de Almeida Santos.\n\nPromulgada em 31 de Julho de 1998.\n\nPublique-se.\n\nO Presidente da República, JORGE SAMPAIO.\n\nReferendada em 6 de Agosto de 1998.\n\nO Primeiro-Ministro, António Manuel de Oliveira Guterres.\n\n> Revogado pelo/a Artigo 46.º do/a [Lei n.º 37/2015 - Diário da República n.º 86/2015, Série I de 2015-05-05](https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147), em vigor a partir de 2015-05-10"
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Declaração de Rectificação n.º 16/98",
+   "date": "1998-08-23",
+   "published": "1998-09-30"
+  }
+ ]
 }

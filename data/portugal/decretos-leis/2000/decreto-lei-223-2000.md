@@ -99,7 +99,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/223/2000/p/cons/20260220/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-66935638
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2000-66935638
-  retrieved_at: '2026-10-22T11:58:31Z'
+  retrieved_at: '2026-12-27T11:13:20Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -110,7 +110,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:58:31Z'
+  generated_at: '2026-12-27T11:13:20Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-223-2000.versoes.json.
 reuse:
   status: permitted
@@ -153,7 +153,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:58:31Z'
+  checked_at: '2026-12-27T11:13:20Z'
   warnings: []
   errors: []
 ---
@@ -181,8 +181,6 @@ Foi ouvida a Associação Nacional dos Municípios Portugueses.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Nota: [Artigo 3.º, Decreto-Lei n.º 58/2026 - Diário da República n.º 36/2026, Série I de 2026-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2026-1055043916) Revoga o presente diploma. No entanto, a revogação só opera com a publicação de despacho do membro do Governo responsável pela área da energia, que fixa a data de extinção de cada entidade, concluído o respetivo processo de fusão.
 
 ### Capítulo I — Disposições gerais
 

@@ -147,7 +147,8 @@
     "1127159275",
     "1127159375",
     "1127159475"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -156,8 +157,10 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2026-05-27",
-   "changed_by": [],
-   "markdown": "Portaria n.º 319/2012\n\nde 12 de outubro\n\nO Decreto-Lei n.º 143/2012, de 11 de julho, definiu a missão e as atribuições do Instituto do Emprego e da Formação Profissional, I. P. Importa, agora, no desenvolvimento daquele decreto-lei, determinar a sua organização interna.\n\nAssim:\n\nAo abrigo do artigo 12.º da Lei n.º 3/2004, de 15 de janeiro, manda o Governo, pelos Ministros de Estado e das Finanças e da Economia e do Emprego, o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 2.º do/a [Portaria n.º 230/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), em vigor a partir de 2026-05-27."
+   ],
+   "markdown": "Portaria n.º 319/2012\n\nde 12 de outubro\n\nO Decreto-Lei n.º 143/2012, de 11 de julho, definiu a missão e as atribuições do Instituto do Emprego e da Formação Profissional, I. P. Importa, agora, no desenvolvimento daquele decreto-lei, determinar a sua organização interna.\n\nAssim:\n\nAo abrigo do artigo 12.º da Lei n.º 3/2004, de 15 de janeiro, manda o Governo, pelos Ministros de Estado e das Finanças e da Economia e do Emprego, o seguinte:\n\n> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 230/2026/1 - Diário da República n.º 101/2026, Série I de 2026-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/230-2026-1126594010), em vigor a partir de 2026-05-27."
   },
   "67618151": {
    "fragment_id": "67626872",
@@ -421,7 +424,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Portaria n.º 319/2012\n\nde 12 de outubro\n\nO Decreto-Lei n.º 143/2012, de 11 de julho, definiu a missão e as atribuições do Instituto do Emprego e da Formação Profissional, I. P. Importa, agora, no desenvolvimento daquele decreto-lei, determinar a sua organização interna.\n\nAssim:\n\nAo abrigo do artigo 12.º da Lei n.º 3/2004, de 15 de janeiro, manda o Governo, pelos Ministros de Estado e das Finanças e da Economia e do Emprego, o seguinte:"
+   "markdown": "de 12 de outubro\n\nO Decreto-Lei n.º 143/2012, de 11 de julho, definiu a missão e as atribuições do Instituto do Emprego e da Formação Profissional, I. P. Importa, agora, no desenvolvimento daquele decreto-lei, determinar a sua organização interna.\n\nAssim:\n\nAo abrigo do artigo 12.º da Lei n.º 3/2004, de 15 de janeiro, manda o Governo, pelos Ministros de Estado e das Finanças e da Economia e do Emprego, o seguinte:"
   },
   "67630285": {
    "fragment_id": "67630204",

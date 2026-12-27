@@ -91,7 +91,8 @@
     "180110387",
     "180110388",
     "180110389"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -100,8 +101,10 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2015-08-30",
-   "changed_by": [],
-   "markdown": "Decreto-Lei n.º 62/99\n\nde 2 de Março\n\nA Lei n.º 57/98, de 18 de Agosto, e o Decreto-Lei n.º 381/98, de 27 de Novembro, vieram operar uma profunda renovação do regime jurídico regulador da identificação criminal, além de estabelecerem o quadro normativo por que se rege o registo de contumazes.\n\nPreocupação subjacente a este novo regime jurídico é a da modernização dos serviços, possibilitando o recurso às actuais tecnologias de tratamento da informação, como via para a obtenção de procedimentos mais simples e eficazes de registo da informação e, sobretudo, de disponibilização dessa informação a quem a ela pode aceder.\n\nTratando-se de matéria de reconhecida sensibilidade, expressamente reconhecida, aliás, nas normas legais consagradoras do regime de protecção de dados pessoais informatizados, importa definir com clareza a forma como se organizam os ficheiros informatizados onde consta esta informação, de acordo com as exigências da Lei n.º 67/98, 26 de Outubro.\n\nFoi ouvida a Comissão Nacional de Protecção de Dados.\n\nAssim:\n\nNos termos do artigo 198.º, n.º 1, alínea a), da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 171/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2015-70095697), em vigor a partir de 2015-08-30"
+   ],
+   "markdown": "A Lei n.º 57/98, de 18 de Agosto, e o Decreto-Lei n.º 381/98, de 27 de Novembro, vieram operar uma profunda renovação do regime jurídico regulador da identificação criminal, além de estabelecerem o quadro normativo por que se rege o registo de contumazes.\n\nPreocupação subjacente a este novo regime jurídico é a da modernização dos serviços, possibilitando o recurso às actuais tecnologias de tratamento da informação, como via para a obtenção de procedimentos mais simples e eficazes de registo da informação e, sobretudo, de disponibilização dessa informação a quem a ela pode aceder.\n\nTratando-se de matéria de reconhecida sensibilidade, expressamente reconhecida, aliás, nas normas legais consagradoras do regime de protecção de dados pessoais informatizados, importa definir com clareza a forma como se organizam os ficheiros informatizados onde consta esta informação, de acordo com as exigências da Lei n.º 67/98, 26 de Outubro.\n\nFoi ouvida a Comissão Nacional de Protecção de Dados.\n\nAssim:\n\nNos termos do artigo 198.º, n.º 1, alínea a), da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:\n\n> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 171/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2015-70095697), em vigor a partir de 2015-08-30"
   },
   "63396376": {
    "fragment_id": "61345937",
@@ -197,7 +200,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Decreto-Lei n.º 62/99\n\nde 2 de Março\n\nA Lei n.º 57/98, de 18 de Agosto, e o Decreto-Lei n.º 381/98, de 27 de Novembro, vieram operar uma profunda renovação do regime jurídico regulador da identificação criminal, além de estabelecerem o quadro normativo por que se rege o registo de contumazes.\n\nPreocupação subjacente a este novo regime jurídico é a da modernização dos serviços, possibilitando o recurso às actuais tecnologias de tratamento da informação, como via para a obtenção de procedimentos mais simples e eficazes de registo da informação e, sobretudo, de disponibilização dessa informação a quem a ela pode aceder.\n\nTratando-se de matéria de reconhecida sensibilidade, expressamente reconhecida, aliás, nas normas legais consagradoras do regime de protecção de dados pessoais informatizados, importa definir com clareza a forma como se organizam os ficheiros informatizados onde consta esta informação, de acordo com as exigências da Lei n.º 67/98, 26 de Outubro.\n\nFoi ouvida a Comissão Nacional de Protecção de Dados.\n\nAssim:\n\nNos termos do artigo 198.º, n.º 1, alínea a), da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:"
+   "markdown": "A Lei n.º 57/98, de 18 de Agosto, e o Decreto-Lei n.º 381/98, de 27 de Novembro, vieram operar uma profunda renovação do regime jurídico regulador da identificação criminal, além de estabelecerem o quadro normativo por que se rege o registo de contumazes.\n\nPreocupação subjacente a este novo regime jurídico é a da modernização dos serviços, possibilitando o recurso às actuais tecnologias de tratamento da informação, como via para a obtenção de procedimentos mais simples e eficazes de registo da informação e, sobretudo, de disponibilização dessa informação a quem a ela pode aceder.\n\nTratando-se de matéria de reconhecida sensibilidade, expressamente reconhecida, aliás, nas normas legais consagradoras do regime de protecção de dados pessoais informatizados, importa definir com clareza a forma como se organizam os ficheiros informatizados onde consta esta informação, de acordo com as exigências da Lei n.º 67/98, 26 de Outubro.\n\nFoi ouvida a Comissão Nacional de Protecção de Dados.\n\nAssim:\n\nNos termos do artigo 198.º, n.º 1, alínea a), da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:"
   },
   "61635826": {
    "fragment_id": "61345937",

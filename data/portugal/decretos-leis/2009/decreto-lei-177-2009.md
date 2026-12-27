@@ -88,18 +88,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/177/2009/p/cons/20231229/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-56925464
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-56925464
-  retrieved_at: '2026-10-22T11:55:19Z'
+  retrieved_at: '2026-12-27T11:08:43Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 3a0d873af68fe5ca052bab93a38732cd079cc919ffe804b355bd6767ea22c7c3
+  source_sha256: e389316a655d85df7d4322823468a5113562081427ee985b42380e4e417afd85
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:55:19Z'
+  generated_at: '2026-12-27T11:08:43Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-177-2009.versoes.json.
 reuse:
   status: permitted
@@ -195,14 +195,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:55:19Z'
+  checked_at: '2026-12-27T11:08:43Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 177/2009
-
-Decreto-Lei n.º 177/2009
 
 de 4 de Agosto
 

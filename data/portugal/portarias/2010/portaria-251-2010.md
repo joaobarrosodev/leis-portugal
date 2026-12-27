@@ -88,18 +88,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/251/2010/p/cons/20160229/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2010-69740467
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2010-69740467
-  retrieved_at: '2026-10-22T12:00:46Z'
+  retrieved_at: '2026-12-27T11:17:49Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 26e49c3c522ace888ce211878d5a6928d532ce3db70f3599c47d2dc83a4174e3
+  source_sha256: 1aca92f1c6001c8d149b5c3140e2904ceef2f403dfef73ae0f549be56d633d11
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:46Z'
+  generated_at: '2026-12-27T11:17:49Z'
   notes: 4 versão(ões); histórico completo em portaria-251-2010.versoes.json.
 reuse:
   status: permitted
@@ -157,14 +157,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:46Z'
+  checked_at: '2026-12-27T11:17:49Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 251/2010
-
-Portaria n.º 251/2010
 
 de 4 de Maio
 

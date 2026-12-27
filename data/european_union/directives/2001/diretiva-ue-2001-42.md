@@ -144,10 +144,6 @@ relationships:
   label: null
   source: null
 - type: cited_by
-  target: pt:dre:642219:por
-  label: null
-  source: null
-- type: cited_by
   target: pt:dre:67123272:por
   label: null
   source: null
@@ -348,6 +344,10 @@ relationships:
   source: null
 - type: transposed_by
   target: pt:dre:1452408:por
+  label: null
+  source: null
+- type: transposed_by
+  target: pt:dre:642219:por
   label: null
   source: null
 article_structure:

@@ -41,16 +41,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2024-10-21'
+  consolidation_date: '2026-12-24'
 version_history:
   file: decreto-regulamentar-regional-26-2024-m.versoes.json
-  count: 1
-  source_lastmod: '2024-10-29'
+  count: 2
+  source_lastmod: '2026-12-23'
   versions:
   - date: '2024-10-21'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-24'
+    amending: pt:dre:1207368195:por
+    amending_title: Decreto Regulamentar Regional n.º 20/2026/M
+    changes:
+    - Altera Artigo 3.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/decregulreg/26/2024/m/cons/20241029/pt/html
@@ -65,19 +70,19 @@ source:
   metadata_url: https://data.dre.pt/eli/decregulreg/26/2024/m/cons/20241029/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2024-891867334
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2024-891867334
-  retrieved_at: '2026-10-22T13:18:29Z'
+  retrieved_at: '2026-12-27T10:54:14Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-10-29T00:00:00Z'
+  source_modified_at: '2026-12-23T00:00:00Z'
 integrity:
-  source_sha256: 868ba06fda39d1d4ef2d2a0ab482cf13aa150659c0be319d960a6dac74ba45a5
+  source_sha256: bbf68d625a025bfa76d854c99d8ed4a92e97452e5b15aeb8a7ddf2231dab144a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:18:29Z'
-  notes: 1 versão(ões); histórico completo em decreto-regulamentar-regional-26-2024-m.versoes.json.
+  generated_at: '2026-12-27T10:54:14Z'
+  notes: 2 versão(ões); histórico completo em decreto-regulamentar-regional-26-2024-m.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -94,6 +99,11 @@ subjects:
 - Instituto de Segurança Social da Madeira
 - Secretaria Regional de Inclusão Trabalho e Juventude
 relationships:
+- type: amended_by
+  target: pt:dre:1207368195:por
+  label: Altera Artigo 3.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195
+  date: '2026-12-23'
 - type: cites
   target: pt:dre:105657288:por
   label: null
@@ -139,14 +149,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:18:29Z'
+  checked_at: '2026-12-27T10:54:14Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Regulamentar Regional n.º 26/2024/M
-
-Decreto Regulamentar Regional n.º 26/2024/M
 
 Aprova a orgânica da Secretaria Regional de Inclusão, Trabalho e Juventude
 
@@ -202,7 +210,7 @@ l) Assegurar as ações necessárias a uma política de promoção da natalidade
 
 m) Promover o voluntariado e o serviço à comunidade, como elemento essencial na cidadania ativa, através da dinamização de polos de desenvolvimento social;
 
-n) Orientar e superintender a definição, a coordenação, a execução e a avaliação das políticas públicas de juventude, numa perspetiva holística e transversal, tendo em vista uma integração sistémica e inclusiva dos jovens em todos os domínios da vida social;
+n) Orientar e superintender a definição, a coordenação, a execução e a avaliação das políticas públicas de juventude, numa perspetiva holística e transversal, tendo em vista uma integração sistémica e inclusiva dos jovens em todos os domínios da vida social, bem como assegurar a gestão do Programa Estudante Insular;
 
 o) Desenvolver e coordenar programas, atividades e serviços dirigidos aos jovens, no âmbito da ocupação dos seus tempos livres, nomeadamente nas áreas da cidadania, da inclusão, do voluntariado, da mobilidade, do turismo juvenil e social, da cultura, das artes, da informação, da saúde, do ambiente e do empreendedorismo, assentes em metodologias de educação não formal;
 
@@ -217,6 +225,8 @@ s) Planear, conceber, gerir e monitorizar os programas e os projetos da sua resp
 t) Promover a informação, sensibilização e formação nos domínios sob a sua tutela;
 
 u) Exercer as funções de direção, regulamentação, planeamento, financiamento, orientação, acompanhamento, avaliação, auditoria, inspeção e fiscalização, na execução do referido nas alíneas anteriores, nos termos da lei.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto Regulamentar Regional n.º 20/2026/M - Diário da República n.º 247/2026, Série I de 2026-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195), em vigor a partir de 2026-12-24, com efeitos a partir de 2027-01-01.
 
 ###### Artigo 4.º — Competências do Secretário Regional
 
@@ -350,13 +360,17 @@ g) Exercer as demais funções que lhe forem cometidas e/ou delegadas pelo Secre
 
 1 - O Instituto de Emprego da Madeira, IP-RAM, designado abreviadamente por IEM, IP-RAM, criado pelo Decreto Legislativo Regional n.º 11/2009/M, de 17 de abril, alterado pelo Decreto Legislativo Regional n.º 3/2013/M, de 2 de janeiro, é um serviço público personalizado com autonomia administrativa, financeira e patrimonial, que tem por missão a coordenação e execução da política de emprego na Região Autónoma da Madeira, promovendo a criação e a qualidade do emprego e combatendo o desemprego, através da implementação de medidas ativas e da execução de ações de promoção do emprego.
 
-2 - O IEM, IP-RAM é dirigido por um conselho diretivo, composto por um presidente, cargo de direção superior de 1.º grau, um vice-presidente e um vogal, cargos de direção superior de 2.º grau.
+2 - O IEM, IP-RAM, é dirigido por um conselho diretivo, composto por um presidente e por dois vogais, respetivamente, cargos de direção superior de 1.º grau e de 2.º grau.
+
+> Retificado pelo/a [Declaração de Retificação n.º 2/2024/M/1 - Diário da República n.º 210/2024, Série I de 2024-10-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/2-2024-893782293), produz efeitos a partir de 2024-10-22
 
 ###### Artigo 16.º — Instituto de Segurança Social da Madeira, IP-RAM
 
 1 - O Instituto de Segurança Social da Madeira, IP-RAM, designado abreviadamente por ISSM, IP-RAM, criado pelo Decreto Legislativo Regional n.º 34/2012/M, de 16 de novembro, alterado pelos Decretos Legislativos Regionais n.<sup>os </sup>6/2015/M, de 13 de agosto, 29/2016/M, de 15 de julho, e 26/2018/M, de 31 de dezembro, é um serviço público personalizado com autonomia administrativa, financeira e patrimonial, que tem por missão a gestão dos regimes de segurança social, o reconhecimento dos direitos e o cumprimento das obrigações decorrentes dos regimes de segurança social, a gestão da recuperação da dívida e o exercício da ação social, bem como assegurar a aplicação dos instrumentos internacionais de segurança social na RAM.
 
-2 - O ISSM, IP-RAM é dirigido por um conselho diretivo, composto por um presidente, um vice-presidente e um vogal, respetivamente, cargos de direção superior de 1.º grau e de 2.º grau, sendo equiparados, para efeitos remuneratórios, a gestores públicos.
+2 - O ISSM, IP-RAM, é dirigido por um conselho diretivo, composto por um presidente, cargo de direção superior de 1.º grau, um vice-presidente e um vogal, cargos de direção superior de 2.º grau, sendo equiparados, para efeitos remuneratórios, a gestores públicos.
+
+> Retificado pelo/a [Declaração de Retificação n.º 2/2024/M/1 - Diário da República n.º 210/2024, Série I de 2024-10-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/2-2024-893782293), produz efeitos a partir de 2024-10-22
 
 ### Capítulo IV — PESSOAL
 
@@ -411,6 +425,16 @@ São repristinados os artigos 1.º, 5.º, 6.º a 9.º, 11.º, 12.º, n.<sup>os <
 ###### Artigo 27.º — Entrada em vigor
 
 O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovado em reunião do Conselho do Governo Regional em 26 de setembro de 2024.
+
+O Presidente do Governo Regional, Miguel Filipe Machado de Albuquerque.
+
+Assinado em 16 de outubro de 2024.
+
+Publique-se.
+
+O Representante da República para a Região Autónoma da Madeira, Ireneu Cabral Barreto.
 
 ## Anexo I — Cargos de direção superior da administração direta
 

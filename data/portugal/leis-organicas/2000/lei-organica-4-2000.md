@@ -97,18 +97,18 @@ source:
   metadata_url: https://data.dre.pt/eli/leiorg/4/2000/p/cons/20201111/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2000-67344801
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2000-67344801
-  retrieved_at: '2026-10-22T11:59:53Z'
+  retrieved_at: '2026-12-27T11:16:11Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 96d41388f9a752f68f89e3eab9d23f72bbb7d9415e35a049559fb542f184faff
+  source_sha256: c65dbba8399b9aed83b6e3a04c2950149805ad9c4b253769eab974449c28fec7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:53Z'
+  generated_at: '2026-12-27T11:16:11Z'
   notes: 5 versão(ões); histórico completo em lei-organica-4-2000.versoes.json.
 reuse:
   status: permitted
@@ -175,18 +175,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:53Z'
+  checked_at: '2026-12-27T11:16:11Z'
   warnings: []
   errors: []
 ---
 
 # Lei Orgânica n.º 4/2000
-
-Lei Orgânica n.º 4/2000
-
-de 24 de Agosto
-
-Aprova o regime jurídico do referendo local
 
 A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, a lei orgânica seguinte:
 

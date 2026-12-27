@@ -382,7 +382,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 66-A/2007\n\nde 11 de Dezembro\n\nDefine as competências, modo de organização e funcionamento do Conselho das Comunidades Portuguesas\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": "de 11 de Dezembro\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
   },
   "67334969": {
    "fragment_id": "67339183",
@@ -1461,5 +1461,12 @@
    ],
    "markdown": "###### Artigo 44.º — Interpretação e integração\n\nAs disposições do capítulo iii da presente lei devem ser interpretadas e integradas em harmonia com a legislação eleitoral para a Assembleia da República.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2023 - Diário da República n.º 161/2023, Série I de 2023-08-21](https://diariodarepublica.pt/dr/detalhe/lei/47-2023-220113532), em vigor a partir de 2023-08-22\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2015 - Diário da República n.º 74/2015, Série I de 2015-04-16](https://diariodarepublica.pt/dr/detalhe/lei/29-2015-66997032), em vigor a partir de 2015-04-17"
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Lei n.º 29/2015",
+   "date": "2015-04-07",
+   "published": "2015-04-16"
+  }
+ ]
 }

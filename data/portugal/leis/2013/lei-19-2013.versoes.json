@@ -19,6 +19,23 @@
     "66459838",
     "66459839"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "66459833",
+    "66459834",
+    "66459835",
+    "66459836",
+    "66459837",
+    "224999768",
+    "66459839",
+    "66459840"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
   }
  ],
  "fragments": {
@@ -28,7 +45,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 19/2013\n\nde 21 de fevereiro\n\n29.ª alteração ao Código Penal, aprovado pelo Decreto-Lei n.º 400/82, de 23 de setembro, e primeira alteração à Lei n.º 112/2009, de 16 de setembro, que estabelece o regime jurídico aplicável à prevenção da violência doméstica, à proteção e à assistência das suas vítimas.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
+   "markdown": "de 21 de fevereiro\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:"
   },
   "66459834": {
    "fragment_id": "66463190",
@@ -77,6 +94,24 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "###### Artigo 6.º — Entrada em vigor\n\nA presente lei entra em vigor 30 dias após a sua publicação."
+  },
+  "224999768": {
+   "fragment_id": "66463194",
+   "type": 11,
+   "heading": "Artigo 5.º — Alteração à Lei n.º 112/2009, de 16 de setembro",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Retificação n.º 15/2013 - Diário da República n.º 55/2013, Série I de 2013-03-19](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/15-2013-259772), produz efeitos a partir de 2013-03-23"
+   ],
+   "markdown": "###### Artigo 5.º — Alteração à Lei n.º 112/2009, de 16 de setembro\n\nOs artigos 35.º e 36.º da Lei n.º 112/2009, de 16 de setembro, passam a ter a seguinte redação:\n\n«Artigo 35.º\n\n[...]\n\n1 - O tribunal, com vista à aplicação das medidas e penas previstas nos artigos 52.º e 152.º do Código Penal, no artigo 281.º do Código de Processo Penal e no artigo 31.º da presente lei, deve, sempre que tal se mostre imprescindível para a proteção da vítima, determinar que o cumprimento daquelas medidas seja fiscalizado por meios técnicos de controlo à distância.\n\n2 - ...\n\n3 - ...\n\n4 - ...\n\n5 - ...\n\nArtigo 36.º\n\n[...]\n\n1 - ...\n\n2 - ...\n\n3 - ...\n\n4 - ...\n\n5 - ...\n\n6 - ...\n\n7 - Não se aplica o disposto nos números anteriores sempre que o juiz, de forma fundamentada, determine que a utilização de meios técnicos de controlo à distância é imprescindível para a proteção dos direitos da vítima.»\n\n> Retificado pelo/a [Declaração de Retificação n.º 15/2013 - Diário da República n.º 55/2013, Série I de 2013-03-19](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/15-2013-259772), produz efeitos a partir de 2013-03-23"
+  },
+  "66459840": {
+   "fragment_id": "66463196",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Aprovada em 11 de janeiro de 2013.\n\nA Presidente da Assembleia da República, Maria da Assunção A. Esteves.\n\nPromulgada em 13 de fevereiro de 2013.\n\nPublique-se.\n\nO Presidente da República, Aníbal Cavaco Silva.\n\nReferendada em 13 de fevereiro de 2013.\n\nO Primeiro-Ministro, Pedro Passos Coelho."
   }
  }
 }

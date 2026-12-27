@@ -38,10 +38,19 @@ legal_status: unknown
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2020-06-23'
+version_history:
+  file: resolucao-conselho-ministros-46-2020.versoes.json
+  count: 1
+  source_lastmod: '2026-12-21'
+  versions:
+  - date: '2020-06-23'
+    amending: null
+    amending_title: null
+    changes: []
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/resolconsmin/46/2020/06/23/p/dre/pt/html
@@ -54,20 +63,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/46-2020-136365110
   metadata_url: https://data.dre.pt/eli/resolconsmin/46/2020/06/23/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/46-2020-136365110
-  consolidated_url: null
-  retrieved_at: '2026-10-27T01:13:53Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2020-948466468
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2020-948466468
+  retrieved_at: '2026-12-27T10:51:40Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-21T00:00:00Z'
 integrity:
-  source_sha256: 3fc0024cac2dba0d11233e4740f3cba2272b35cda7d1c5b12365ab78b9a13d70
+  source_sha256: 44db06f3e39aa096fbf0b2e037541c299e4412e1b7837699d182992b17fc465d
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-27T01:13:53Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-27T10:51:40Z'
+  notes: 1 versão(ões); histórico completo em resolucao-conselho-ministros-46-2020.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -97,20 +107,20 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-27T01:13:53Z'
+  checked_at: '2026-12-27T10:51:40Z'
   warnings: []
   errors: []
 ---
 
 # Resolução do Conselho de Ministros n.º 46/2020
 
-Nos termos do Estatuto do Ensino Particular e Cooperativo de nível não superior (EEPC), aprovado pelo [Decreto-Lei n.º 152/2013](https://diariodarepublica.pt/web/guest/pesquisa/-/search/504756/details/normal?l=1), de 4 de novembro, o Estado pode celebrar contratos com estabelecimentos de ensino que se proponham criar cursos com planos próprios e com estabelecimentos de ensino em que sejam ministrados cursos do ensino especializado e promovidas experiências pedagógicas inovadoras.
+Nos termos do Estatuto do Ensino Particular e Cooperativo de nível não superior (EEPC), aprovado pelo Decreto-Lei n.º 152/2013, de 4 de novembro, o Estado pode celebrar contratos com estabelecimentos de ensino que se proponham criar cursos com planos próprios e com estabelecimentos de ensino em que sejam ministrados cursos do ensino especializado e promovidas experiências pedagógicas inovadoras.
 
 O n.º 1 do artigo 19.º do EEPC determina que o Estado pode celebrar com as entidades proprietárias de estabelecimentos de ensino particular contratos de patrocínio quando a ação pedagógica, o interesse pelos cursos, o nível dos programas, os métodos e os meios de ensino ou a qualidade do pessoal docente o justifiquem.
 
@@ -118,33 +128,33 @@ Segundo o n.º 2 do referido artigo, os contratos de patrocínio têm por fim es
 
 Os contratos de patrocínio destinam-se ainda a promover a articulação entre diferentes modalidades de ensino especializado, designadamente artístico, e o ensino regular, nomeadamente ao nível da gestão curricular e do modelo de funcionamento, tendo em vista a respetiva otimização, de acordo com o n.º 3 do artigo 19.º do EEPC.
 
-A [Portaria n.º 224-A/2015](https://diariodarepublica.pt/web/guest/pesquisa/-/search/69905674/details/normal?l=1), de 29 de julho, na sua redação atual, define o regime de concessão do apoio financeiro por parte do Estado, através do Ministério da Educação, no âmbito dos contratos de patrocínio, às entidades titulares de estabelecimentos de ensino artístico especializado de dança, música e artes visuais e audiovisuais da rede do ensino particular e cooperativo para a frequência dos cursos de iniciação, dos cursos de níveis básico e secundário de dança e música e dos cursos de nível secundário de artes visuais e audiovisuais.
+A Portaria n.º 224-A/2015, de 29 de julho, na sua redação atual, define o regime de concessão do apoio financeiro por parte do Estado, através do Ministério da Educação, no âmbito dos contratos de patrocínio, às entidades titulares de estabelecimentos de ensino artístico especializado de dança, música e artes visuais e audiovisuais da rede do ensino particular e cooperativo para a frequência dos cursos de iniciação, dos cursos de níveis básico e secundário de dança e música e dos cursos de nível secundário de artes visuais e audiovisuais.
 
 Neste sentido, revela-se necessária a atribuição de apoio financeiro pelo Estado a estabelecimentos de ensino especializado para os anos letivos de 2020/2021, 2021/2022, 2022/2023, 2023/2024, 2024/2025 e 2025/2026.
 
-A presente resolução autoriza a despesa necessária para garantir o financiamento dos alunos que iniciem o seu percurso no ensino artístico especializado nos anos letivos de 2020/2021 e 2021/2022, bem como a continuidade dos que tenham iniciado o seu ciclo de ensino em anos letivos anteriores, até à conclusão do respetivo ciclo. Nos termos previstos no n.º 1 do artigo 4.º da [Portaria n.º 224-A/2015](https://diariodarepublica.pt/web/guest/pesquisa/-/search/69905674/details/normal?l=1), de 29 de julho, a cada dois anos sobrevirá novo procedimento de contratação e nova autorização de despesa.
+A presente resolução autoriza a despesa necessária para garantir o financiamento dos alunos que iniciem o seu percurso no ensino artístico especializado nos anos letivos de 2020/2021 e 2021/2022, bem como a continuidade dos que tenham iniciado o seu ciclo de ensino em anos letivos anteriores, até à conclusão do respetivo ciclo. Nos termos previstos no n.º 1 do artigo 4.º da Portaria n.º 224-A/2015, de 29 de julho, a cada dois anos sobrevirá novo procedimento de contratação e nova autorização de despesa.
 
 Assim:
 
-Nos termos da alínea e) do n.º 1 do artigo 17.º e do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/web/guest/pesquisa/-/search/311259/details/normal?l=1), de 8 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da [Lei n.º 8/2012](https://diariodarepublica.pt/web/guest/pesquisa/-/search/542996/details/normal?l=1), de 21 de fevereiro, na sua redação atual, do n.º 1 do artigo 11.º do [Decreto-Lei n.º 127/2012](https://diariodarepublica.pt/web/guest/pesquisa/-/search/178845/details/normal?l=1), de 21 de junho, na sua redação atual, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
+Nos termos da alínea e) do n.º 1 do artigo 17.º e do artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, na sua redação atual, do n.º 1 do artigo 11.º do Decreto-Lei n.º 127/2012, de 21 de junho, na sua redação atual, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar a realização da despesa relativa aos apoios decorrentes da celebração de contratos de patrocínio para os anos letivos de 2020/2021, 2021/2022, 2022/2023, 2023/2024, 2024/2025 e 2025/2026, até ao montante global de (euro) 139 286 420,00.
+1 - Autorizar a realização da despesa relativa aos apoios decorrentes da celebração de contratos de patrocínio para os anos letivos de 2020/2021, 2021/2022, 2022/2023, 2023/2024, 2024/2025 e 2025/2026, até ao montante global de (euro) 152 170 880,00.
 
 2 - Determinar que os encargos financeiros resultantes dos apoios referidos no número anterior não podem exceder, em cada ano económico, os seguintes montantes:
 
-a) 2020 - (euro) 16 263 410,00;
+a) 2020 - (euro) 8 136 465,00;
 
-b) 2021 - (euro) 32 526 820,00;
+b) 2021 - (euro) 24 409 395,00;
 
-c) 2022 - (euro) 31 425 790,00;
+c) 2022 - (euro) 32 478 360,00;
 
-d) 2023 - (euro) 27 241 640,00;
+d) 2023 - (euro) 31 278 370,00;
 
-e) 2024 - (euro) 21 442 810,00;
+e) 2024 - (euro) 28 773 765,00;
 
-f) 2025 - (euro) 9 874 750,00;
+f) 2025 - (euro) 20 397 675,00;
 
-g) 2026 - (euro) 511 200,00.
+g) 2026 - (euro) 6 696 850,00.
 
 3 - Determinar que os encargos financeiros resultantes dos contratos referidos no n.º 1 são satisfeitos pelas verbas adequadas inscritas e a inscrever no Orçamento da Direção-Geral dos Estabelecimentos Escolares.
 
@@ -154,6 +164,6 @@ g) 2026 - (euro) 511 200,00.
 
 6 - Determinar que a presente resolução produz efeitos a partir da data da sua aprovação.
 
-Presidência do Conselho de Ministros, 9 de junho de 2020. - O Primeiro-Ministro, António Luís Santos da Costa.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 6/2021 - Diário da República n.º 19/2021, Série I de 2021-01-28](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/6-2021-155601281), com efeitos a partir de 2021-01-21.
 
-113334855
+Presidência do Conselho de Ministros, 9 de junho de 2020. - O Primeiro-Ministro, António Luís Santos da Costa.

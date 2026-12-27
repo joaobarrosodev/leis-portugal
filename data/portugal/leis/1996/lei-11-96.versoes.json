@@ -164,7 +164,8 @@
     "67358157",
     "67358158",
     "67358159"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -174,7 +175,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 11/96\n\nde 18 de Abril\n\nRegime aplicável ao exercício do mandato dos membros das juntas de freguesia\n\nA Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), 167.º, alínea l), e 169.º, n.º 3, da Constituição, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), 167.º, alínea l), e 169.º, n.º 3, da Constituição, o seguinte:"
   },
   "67334945": {
    "fragment_id": "67324355",

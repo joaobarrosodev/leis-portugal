@@ -82,18 +82,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/74-a/2013/p/cons/20180823/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-67390905
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-67390905
-  retrieved_at: '2026-10-22T12:00:04Z'
+  retrieved_at: '2026-12-27T11:16:25Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 8919a66ed0141b13c3b792b2902fad38f222d81f16a0a31ad7fe7901b93e31c0
+  source_sha256: 90065b53a94f8a0f0ea91bc7f60e35af6cd3ab93b210565af22c9bce1c0c05e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:04Z'
+  generated_at: '2026-12-27T11:16:25Z'
   notes: 4 versão(ões); histórico completo em portaria-74-a-2013.versoes.json.
 reuse:
   status: permitted
@@ -170,14 +170,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:04Z'
+  checked_at: '2026-12-27T11:16:25Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 74-A/2013
-
-Portaria n.º 74-A/2013
 
 de 15 de fevereiro
 
@@ -194,6 +192,8 @@ Neste contexto, considerando que importa assegurar o regular funcionamento dos c
 Tendo presente tais circunstâncias, bem assim como a especificidade curricular e da avaliação do ensino profissional, impõe-se, por um lado, que o regime de classificação para efeitos de prosseguimento de estudos no ensino superior reflita essa especificidade, por outro, que se garanta equidade na sua aplicação no ano letivo 2012-2013 face a outras ofertas formativas.
 
 Assim, nos termos do n.º 3 do artigo 6.º do Decreto-Lei n.º 139/2012, de 5 de julho, conjugado com o n.º 3 do artigo 9.º do Decreto-Lei n.º 396/2007, de 31 de dezembro, manda o Governo, pelos Secretários de Estado do Emprego e do Ensino Básico e Secundário, o seguinte:
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 235-A/2018 - Diário da República n.º 162/2018, 1º Suplemento, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2018-116154369), em vigor a partir de 2018-08-24
 
 ### Capítulo I — Organização e funcionamento
 

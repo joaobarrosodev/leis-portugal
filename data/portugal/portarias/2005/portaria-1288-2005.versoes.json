@@ -42,7 +42,8 @@
     "122152335",
     "122152336",
     "122152337"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -51,8 +52,10 @@
    "type": 15,
    "heading": "Diploma",
    "in_force_from": "2017-07-01",
-   "changed_by": [],
-   "markdown": "Portaria n.º 1288/2005\n\nde 15 de Dezembro\n\nO Decreto-Lei n.º 156/2005, de 15 de Setembro, que institui a obrigatoriedade de existência e disponibilização do livro de reclamações a todos os fornecedores de bens e prestadores de serviços mencionados no seu anexo I, prevê no artigo 7.º que o modelo do livro de reclamações e as regras relativas à sua edição e venda, bem como o modelo de letreiro que deve ser afixado nos estabelecimentos comerciais, são aprovados por portaria conjunta dos membros do Governo que tutelam as finanças e a defesa do consumidor.\n\nAssim:\n\nAo abrigo do disposto no artigo 7.º do Decreto-Lei n.º 156/2005, de 15 de Setembro, manda o Governo, pelos Ministros de Estado e das Finanças e da Economia e da Inovação, o seguinte:"
+   "changed_by": [
+    "Revogado pelo/a Artigo 17.º do/a [Portaria n.º 201-A/2017 - Diário da República n.º 125/2017, 1º Suplemento, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/portaria/201-a-2017-107614162), em vigor a partir de 2017-07-01"
+   ],
+   "markdown": "O Decreto-Lei n.º 156/2005, de 15 de Setembro, que institui a obrigatoriedade de existência e disponibilização do livro de reclamações a todos os fornecedores de bens e prestadores de serviços mencionados no seu anexo I, prevê no artigo 7.º que o modelo do livro de reclamações e as regras relativas à sua edição e venda, bem como o modelo de letreiro que deve ser afixado nos estabelecimentos comerciais, são aprovados por portaria conjunta dos membros do Governo que tutelam as finanças e a defesa do consumidor.\n\nAssim:\n\nAo abrigo do disposto no artigo 7.º do Decreto-Lei n.º 156/2005, de 15 de Setembro, manda o Governo, pelos Ministros de Estado e das Finanças e da Economia e da Inovação, o seguinte:\n\n> Revogado pelo/a Artigo 17.º do/a [Portaria n.º 201-A/2017 - Diário da República n.º 125/2017, 1º Suplemento, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/portaria/201-a-2017-107614162), em vigor a partir de 2017-07-01"
   },
   "122152326": {
    "fragment_id": "58828599",

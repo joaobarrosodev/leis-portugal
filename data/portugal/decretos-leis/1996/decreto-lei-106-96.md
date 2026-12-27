@@ -42,16 +42,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '1996-07-31'
+  consolidation_date: '2026-12-27'
 version_history:
   file: decreto-lei-106-96.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2024-06-25'
   versions:
   - date: '1996-07-31'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-27'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/106/1996/p/cons/19961209/pt/html
@@ -66,19 +71,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/106/1996/p/cons/19961209/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1996-61626466
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1996-61626466
-  retrieved_at: '2026-10-22T11:56:54Z'
+  retrieved_at: '2026-12-27T11:10:41Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: e1d46fbcac85c1f351c511cd25f7eaf1c1033ca14ac738bd0b391a56bbe066d4
+  source_sha256: 13ec9c19e777a3a72ff77633e988cf546c6294f5f80189a9582331435d3c5f3e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:54Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-106-96.versoes.json.
+  generated_at: '2026-12-27T11:10:41Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-106-96.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -110,16 +115,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:54Z'
+  checked_at: '2026-12-27T11:10:41Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 106/96
-
-Decreto-Lei n.º 106/96
-
-de 31 de Julho
 
 O Programa RECRIA, cujo regime jurídico consta actualmente do Decreto-Lei n.º 197/92, de 22 de Setembro, tem vindo a revelar-se um instrumento legal de inegáveis virtudes como contributo para a melhoria significativa das condições de habitabilidade em edifícios degradados e, bem assim, para a tendência de inversão da situação de acentuada degradação que vinha ocorrendo há anos atrás nos edifícios habitacionais arrendados.
 
@@ -207,7 +208,9 @@ f) Declaração de compromisso de início das obras no prazo de 90 dias a contar
 
 2 - O prazo a que se refere a alínea f) do número anterior pode ser prorrogado uma vez, por igual período, mediante a apresentação ao IGAPHE de requerimento devidamente fundamentado.
 
-3 - Quando se trate das obras a que se refere o n.º 5 do artigo 4.º, do requerimento deve constar a identificação do despacho conjunto previsto no n.º 3 do artigo 1.º das Medidas Cautelares contra Riscos de Incêndio em Centros Urbanos Antigos, aprovadas pelo Decreto-Lei n.º 426/89, de 6 de Dezembro, bem como declaração da câmara municipal atestando que as obras se destinam a adequar o prédio ao disposto neste diploma.
+3 - Quando se trate das obras a que se refere o n.º 3 do artigo 5.º, do requerimento deve constar a identificação do despacho conjunto previsto no n.º 3 do artigo 1.º das Medidas Cautelares contra Riscos de Incêndio em Centros Urbanos Antigos, aprovadas pelo Decreto-Lei n.º 426/89, de 6 de Dezembro, bem como declaração da câmara municipal atestando que as obras se destinam a adequar o prédio ao disposto neste diploma.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 14-E/96 - Diário da República n.º 227/1996, 3º Suplemento, Série I-A de 1996-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/14-e-1996-147850)
 
 ###### Artigo 7.º — Instrução do pedido de financiamento
 
@@ -258,3 +261,15 @@ Nos 15 dias subsequentes ao início ou à conclusão das obras, os condóminos c
 ###### Artigo 11.º — Representação
 
 O administrador representa o conjunto dos condóminos, nos termos do artigo 1436.º do Código Civil, para efeitos da prática dos actos referidos no presente diploma respeitantes à realização de obras nas partes comuns do prédio.
+
+Visto e aprovado em Conselho de Ministros de 16 de Maio de 1996. - António Manuel de Oliveira Guterres - António Luciano Pacheco de Sousa Franco - João Cardona Gomes Cravinho.
+
+Promulgado em 12 de Julho de 1996.
+
+Publique-se.
+
+O Presidente da República, JORGE SAMPAIO.
+
+Referendado em 15 de Julho de 1996.
+
+O Primeiro-Ministro, António Manuel de Oliveira Guterres.

@@ -60,18 +60,18 @@ source:
   metadata_url: https://data.dre.pt/eli/declegreg/2/2015/a/cons/20150625/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2015-67657020
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2015-67657020
-  retrieved_at: '2026-10-22T12:00:37Z'
+  retrieved_at: '2026-12-27T11:17:26Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 59c92780cd9921a8ec2f6778df5126b200f47e65a75aaae6942d8c69398bb629
+  source_sha256: 32f4174e0176c588a2c5edc7ba17839e1948a56fc5f390966e2f3986fc2f5461
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:37Z'
+  generated_at: '2026-12-27T11:17:26Z'
   notes: 2 versão(ões); histórico completo em decreto-legislativo-regional-2-2015-a.versoes.json.
 reuse:
   status: permitted
@@ -177,14 +177,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:37Z'
+  checked_at: '2026-12-27T11:17:26Z'
   warnings: []
   errors: []
 ---
 
 # Decreto Legislativo Regional n.º 2/2015/A
-
-Decreto Legislativo Regional n.º 2/2015/A
 
 PLANO ANUAL REGIONAL PARA 2015
 

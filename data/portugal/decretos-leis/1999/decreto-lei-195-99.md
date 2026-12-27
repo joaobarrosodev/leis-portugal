@@ -90,18 +90,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/195/1999/p/cons/20160222/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-66041405
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-66041405
-  retrieved_at: '2026-10-22T11:57:32Z'
+  retrieved_at: '2026-12-27T11:11:41Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: f1c8ad7e66a742f4350728a07c12015344a4c6625cea87aeebb48cf378f62156
+  source_sha256: 2ec9ef92de20cb2fabff2ed1b82a8bc00e5f59f845231c9fa05c0246e30b068d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:32Z'
+  generated_at: '2026-12-27T11:11:41Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-195-99.versoes.json.
 reuse:
   status: permitted
@@ -151,16 +151,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:32Z'
+  checked_at: '2026-12-27T11:11:41Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 195/99
-
-Decreto-Lei n.º 195/99
-
-de 8 de Junho
 
 A protecção dos direitos dos consumidores - consagrados na Constituição da República Portuguesa - tem vindo a ser cuidadosamente regulamentada com vista à criação de medidas eficientes para a promoção de regras mais transparentes e equitativas num mercado em crescente globalização.
 

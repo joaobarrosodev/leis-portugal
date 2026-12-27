@@ -77,18 +77,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/1049-a/2008/p/cons/20170913/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-66793822
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-66793822
-  retrieved_at: '2026-10-22T11:58:19Z'
+  retrieved_at: '2026-12-27T11:13:02Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 75ec57e76ff80bc81d8ba678a573b4a30deb7694cbe95bc65fd90c26a06d10a5
+  source_sha256: 450b7eb81ad166594955cf43dc1a68c2491ced85f772713392548f25134d8e03
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:58:19Z'
+  generated_at: '2026-12-27T11:13:02Z'
   notes: 3 versão(ões); histórico completo em portaria-1049-a-2008.versoes.json.
 reuse:
   status: permitted
@@ -125,16 +125,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:58:19Z'
+  checked_at: '2026-12-27T11:13:02Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 1049-A/2008
-
-Portaria n.º 1049-A/2008
-
-de 16 de Setembro
 
 Considerando os objectivos de satisfação das necessidades e da gestão eficiente dos recursos humanos não docentes dos agrupamentos de escolas e das escolas não agrupadas, estabelecem-se os critérios e a fórmula de cálculo da dotação máxima de referência dos auxiliares de acção educativa e dos assistentes de administração escolar. Esta dotação máxima serve igualmente de referência para efeitos da determinação do valor das transferências do orçamento do Ministério da Educação para os municípios para pagamento das remunerações do pessoal não docente, conforme previsto no artigo 4.º do Decreto-Lei n.º 144/2008, de 28 de Julho.
 
@@ -143,6 +139,8 @@ Na determinação da dotação máxima de referência do pessoal não docente, i
 Assim:
 
 Nos termos do n.º 3 do artigo 4.º do Decreto-Lei n.º 144/2008, de 28 de Julho, manda o Governo, pelos Secretários de Estado Adjunto e da Administração Local, da Administração Pública e da Educação, o seguinte:
+
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 272-A/2017 - Diário da República n.º 177/2017, 1º Suplemento, Série I de 2017-09-13](https://diariodarepublica.pt/dr/detalhe/portaria/272-a-2017-108141749), em vigor a partir de 2017-09-14
 
 ###### Artigo 1.º
 

@@ -39,6 +39,43 @@
     "50971275",
     "50971375"
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "future": false,
+   "acts": [],
+   "changes": [],
+   "fragments": [
+    "50968775",
+    "50968875",
+    "50968975",
+    "50969075",
+    "50969175",
+    "50969275",
+    "50969375",
+    "50969475",
+    "50969575",
+    "50969675",
+    "50969775",
+    "50969875",
+    "216765185",
+    "50970075",
+    "50970175",
+    "50970275",
+    "50970375",
+    "50970475",
+    "50970575",
+    "50970675",
+    "50970775",
+    "50970875",
+    "50970975",
+    "50971075",
+    "50971175",
+    "50971275",
+    "50971375",
+    "50971575"
+   ],
+   "date_note": "Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia."
   }
  ],
  "fragments": {
@@ -257,6 +294,24 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "###### Artigo 22.º — Normas revogadas\n\nSão revogados os artigos 3.º do Decreto-Lei n.º 78/87, de 17 de Fevereiro, e 1.º do Decreto-Lei n.º 387-E/87, de 29 de Dezembro."
+  },
+  "216765185": {
+   "fragment_id": "37595075",
+   "type": 11,
+   "heading": "Artigo 10.º — Pagamento voluntário em juízo",
+   "in_force_from": null,
+   "changed_by": [
+    "Retificado pelo/a [Declaração de Rectificação n.º 73/91 - Diário da República n.º 99/1991, 1º Suplemento, Série I-A de 1991-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-1991-185150), produz efeitos a partir de 1991-01-15"
+   ],
+   "markdown": "###### Artigo 10.º — Pagamento voluntário em juízo\n\n1 - Se a infracção for punível unicamente com pena de multa, o arguido pode, em qualquer altura do processo, mas sempre antes do início da audiência de julgamento, requerer o pagamento voluntário da multa, que lhe é liquidada pelo mínimo, acrescendo à liquidação o mínimo da taxa de justiça e demais quantias.\n\n2 - Não tendo havido pagamento voluntário ou sendo a infracção punível com pena de prisão ou medida de segurança, o juiz designa dia para julgamento.\n\n> Retificado pelo/a [Declaração de Rectificação n.º 73/91 - Diário da República n.º 99/1991, 1º Suplemento, Série I-A de 1991-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-1991-185150), produz efeitos a partir de 1991-01-15"
+  },
+  "50971575": {
+   "fragment_id": "36090475",
+   "type": 7,
+   "heading": "Assinatura",
+   "in_force_from": null,
+   "changed_by": [],
+   "markdown": "Visto e aprovado em Conselho de Ministros de 2 de Novembro de 1990. - Aníbal António Cavaco Silva - Álvaro José Brilhante Laborinho Lúcio.\n\nPromulgado em 14 de Dezembro de 1990.\n\nPublique-se.\n\nO Presidente da República, MÁRIO SOARES.\n\nReferendado em 19 de Dezembro de 1990.\n\nO Primeiro-Ministro, Aníbal António Cavaco Silva."
   }
  }
 }

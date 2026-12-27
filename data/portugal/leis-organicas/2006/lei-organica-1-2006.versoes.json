@@ -705,7 +705,8 @@
     "46529475",
     "905499777",
     "905499778"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -714,8 +715,10 @@
    "type": 15,
    "heading": "Diploma — Lei eleitoral para a Assembleia Legislativa da Região Autónoma da Madeira",
    "in_force_from": "2009-01-20",
-   "changed_by": [],
-   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, a seguinte lei orgânica:"
+   "changed_by": [
+    "Alterado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 1/2009 - Diário da República n.º 12/2009, Série I de 2009-01-19](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2009-602689), em vigor a partir de 2009-01-20"
+   ],
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, a seguinte lei orgânica:\n\n> Alterado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 1/2009 - Diário da República n.º 12/2009, Série I de 2009-01-19](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2009-602689), em vigor a partir de 2009-01-20"
   },
   "46509275": {
    "fragment_id": "35492375",

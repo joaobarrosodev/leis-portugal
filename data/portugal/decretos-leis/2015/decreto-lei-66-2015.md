@@ -106,18 +106,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/66/2015/p/cons/20200331/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-67110669
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-67110669
-  retrieved_at: '2026-10-22T11:59:04Z'
+  retrieved_at: '2026-12-27T11:14:12Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 280e32d80b2ce273ceabaa7655355aadd82493be7f7fd5f5a5c8d406d3a5f334
+  source_sha256: bf82ab04079570273546085b0f35004ca5bb2fb9df180827c0a6b2d83b6c8f83
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:04Z'
+  generated_at: '2026-12-27T11:14:12Z'
   notes: 7 versão(ões); histórico completo em decreto-lei-66-2015.versoes.json.
 reuse:
   status: permitted
@@ -252,16 +252,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:04Z'
+  checked_at: '2026-12-27T11:14:12Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 66/2015
-
-Decreto-Lei n.º 66/2015
-
-de 29 de abril
 
 A publicação do Decreto n.º 14.463, de 3 de dezembro de 1927, veio pôr termo, em Portugal, a uma tradição já secular de proibição do jogo. Com efeito, dispunha o Código Civil de 1867, que «o contracto de jogo não é permitido como meio de adquirir». Ademais, também o Código Penal de 1886 criminalizava a atividade de exploração de jogo, a profissão de jogador e o jogo ocasional.
 

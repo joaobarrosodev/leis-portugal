@@ -87,5 +87,12 @@
    "changed_by": [],
    "markdown": "###### Artigo 6.º — Entrada em vigor\n\nA presente portaria entra em vigor no dia útil seguinte ao da sua publicação."
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Portaria n.º 1140/2010",
+   "date": "2010-02-05",
+   "published": "2010-11-02"
+  }
+ ]
 }

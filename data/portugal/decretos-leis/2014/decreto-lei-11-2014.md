@@ -85,18 +85,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/11/2014/p/cons/20150126/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-66442974
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-66442974
-  retrieved_at: '2026-10-22T11:57:54Z'
+  retrieved_at: '2026-12-27T11:12:25Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: efd25615360c07ab7e7a82f4357e04510553a206fb45a3bad00eb6e0b956c4cb
+  source_sha256: edd479e001695b794da4a86f737b8098c86ec5a220ef6aa32c4ca32446f3cffc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:54Z'
+  generated_at: '2026-12-27T11:12:25Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-11-2014.versoes.json.
 reuse:
   status: permitted
@@ -209,14 +209,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:54Z'
+  checked_at: '2026-12-27T11:12:25Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 11/2014
-
-Decreto-Lei n.º 11/2014
 
 de 22 de janeiro
 

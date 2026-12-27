@@ -42,11 +42,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2026-08-14'
+  consolidation_date: '2026-12-11'
 version_history:
   file: decreto-lei-20-a-2023.versoes.json
-  count: 3
-  source_lastmod: '2026-08-18'
+  count: 4
+  source_lastmod: '2026-12-21'
   versions:
   - date: '2023-03-22'
     amending: null
@@ -71,6 +71,11 @@ version_history:
     - Altera Artigo 20.º
     - Altera Artigo 21.º
     - Altera Artigo 28.º
+  - date: '2026-12-11'
+    amending: pt:dre:1203683810:por
+    amending_title: Decreto-Lei n.º 226-A/2026
+    changes:
+    - Altera Artigo 20.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/20-a/2023/p/cons/20260813/pt/html
@@ -85,19 +90,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/20-a/2023/p/cons/20260813/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-224730168
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-224730168
-  retrieved_at: '2026-10-22T13:48:59Z'
+  retrieved_at: '2026-12-27T10:51:18Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2026-08-18T00:00:00Z'
+  source_modified_at: '2026-12-21T00:00:00Z'
 integrity:
-  source_sha256: 679a7767ef7334b562061ceb492b07936f35b7e8b36d79afe4b37acfcc4e3c97
+  source_sha256: 020978903ed7ccffb2d24a34bc4a8d82397440fa8ae1948e14bf0761db581185
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T13:48:59Z'
-  notes: 3 versão(ões); histórico completo em decreto-lei-20-a-2023.versoes.json.
+  generated_at: '2026-12-27T10:51:18Z'
+  notes: 4 versão(ões); histórico completo em decreto-lei-20-a-2023.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -177,6 +182,11 @@ relationships:
   label: Altera Artigo 12.º; Altera Artigo 14.º; Altera Artigo 20.º; Altera Artigo 21.º; Altera Artigo 28.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2026-1156670555
   date: '2026-08-13'
+- type: amended_by
+  target: pt:dre:1203683810:por
+  label: Altera Artigo 20.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810
+  date: '2026-12-10'
 - type: cites
   target: celex:31995R2988
   label: null
@@ -270,18 +280,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T13:48:59Z'
+  checked_at: '2026-12-27T10:51:18Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 20-A/2023
-
-Decreto-Lei n.º 20-A/2023
-
-de 22 de março
-
-Sumário: Estabelece o regime geral de aplicação dos fundos europeus do Portugal 2030 e do Fundo para o Asilo, a Migração e a Integração para o período de programação de 2021-2027.
 
 O Portugal 2030 materializa o ciclo de programação de fundos europeus para o período 2021-2027 e decorre do Acordo de Parceria firmado entre Portugal e a Comissão Europeia, em julho de 2022, que estabelece as grandes prioridades para aplicação dos Fundos da Política de Coesão e do Fundo Europeu dos Assuntos Marítimos, das Pescas e da Aquicultura (FEAMPA), tendo como enquadramento a Estratégia Portugal 2030, aprovada pela Resolução do Conselho de Ministros n.º 98/2020, de 13 de novembro, e procurando contribuir para concretizar a visão de «recuperar a economia e proteger o emprego, e fazer da próxima década um período de recuperação e convergência de Portugal com a UE, assegurando maior resiliência e coesão, social e territorial».
 
@@ -863,7 +867,9 @@ k) Quaisquer negócios jurídicos celebrados, seja a que título for, com titula
 
 8 - Para os programas que tenham mobilizado pelo menos 10 % da respetiva dotação para as novas prioridades estratégicas da União Europeia introduzidas pelo Regulamento (UE) 2025/1914 do Parlamento Europeu e do Conselho, de 18 de setembro de 2025, são elegíveis as despesas que tenham sido realizadas e efetivamente pagas pelos beneficiários até 31 de dezembro de 2030.
 
-9 - O disposto na alínea a) do n.º 5 não é aplicável a operações executadas ao abrigo de regimes de auxílios de Estado.
+9 - A exceção prevista na alínea a) do n.º 5 não é aplicável a operações executadas ao abrigo de regimes de auxílios de Estado.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 226-A/2026 - Diário da República n.º 238/2026, Suplemento, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810), em vigor a partir de 2026-12-11, com efeitos a partir de 2026-08-14.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 165/2026 - Diário da República n.º 156/2026, Série I de 2026-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2026-1156670555), em vigor a partir de 2026-08-14.
 

@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/leiorg/2/2014/p/cons/20150108/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2014-58904638
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2014-58904638
-  retrieved_at: '2026-10-22T11:56:20Z'
+  retrieved_at: '2026-12-27T11:09:54Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 0e855c5c39a3cdd740ca78ac6ea712cfc6513e26187138a0f90e3fad783616a0
+  source_sha256: 22510b577288e270fdd82efd66dc025c42b1d7eede12828e20d918e42ffbe99e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:20Z'
+  generated_at: '2026-12-27T11:09:54Z'
   notes: 2 versão(ões); histórico completo em lei-organica-2-2014.versoes.json.
 reuse:
   status: permitted
@@ -160,18 +160,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:20Z'
+  checked_at: '2026-12-27T11:09:54Z'
   warnings: []
   errors: []
 ---
 
 # Lei Orgânica n.º 2/2014
-
-Lei Orgânica n.º 2/2014
-
-de 6 de agosto
-
-Aprova o Regime do Segredo de Estado, procede à vigésima primeira alteração ao Código de Processo Penal e à trigésima primeira alteração ao Código Penal e revoga a Lei n.º 6/94, de 7 de abril.
 
 A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, a lei orgânica seguinte:
 

@@ -43,11 +43,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2020-12-08'
+  consolidation_date: '2026-12-11'
 version_history:
   file: decreto-lei-61-2012.versoes.json
-  count: 4
-  source_lastmod: '2024-06-25'
+  count: 5
+  source_lastmod: '2026-12-22'
   versions:
   - date: '2012-03-14'
     amending: null
@@ -91,6 +91,11 @@ version_history:
     amending_title: Decreto-Lei n.º 101-F/2020
     changes:
     - Altera Anexo V
+  - date: '2026-12-11'
+    amending: pt:dre:1203684884:por
+    amending_title: Decreto-Lei n.º 223/2026
+    changes:
+    - Altera Anexo V
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/61/2012/p/cons/20201207/pt/html
@@ -105,19 +110,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/61/2012/p/cons/20201207/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-66762405
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-66762405
-  retrieved_at: '2026-12-18T10:24:00Z'
+  retrieved_at: '2026-12-27T10:53:16Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-12-22T00:00:00Z'
 integrity:
-  source_sha256: 890b883028c63220df57a3e8ab286cce53fc0961bc39e53d06fae3d7f48f0fb2
+  source_sha256: 0787b18c092f84aabfc080a22eb31e3b7284d13ff098e3b43af9db49fb17c69e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-18T10:24:00Z'
-  notes: 4 versão(ões); histórico completo em decreto-lei-61-2012.versoes.json.
+  generated_at: '2026-12-27T10:53:16Z'
+  notes: 5 versão(ões); histórico completo em decreto-lei-61-2012.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -159,6 +164,11 @@ relationships:
   label: Altera Anexo V
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706
   date: '2020-12-07'
+- type: amended_by
+  target: pt:dre:1203684884:por
+  label: Altera Anexo V
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/223-2026-1203684884
+  date: '2026-12-10'
 - type: cites
   target: celex:31995L0021
   label: null
@@ -228,6 +238,10 @@ relationships:
   label: null
   source: null
 - type: cites
+  target: celex:32023R1805
+  label: null
+  source: null
+- type: cites
   target: eli:http://data.europa.eu/eli/dir/2002/
   label: null
   source: http://data.europa.eu/eli/dir/2002/
@@ -264,7 +278,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-18T10:24:00Z'
+  checked_at: '2026-12-27T10:53:16Z'
   warnings: []
   errors: []
 ---
@@ -293,9 +307,11 @@ Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo
 
 ###### Artigo 1.º — Objecto
 
-1 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º 2009/16/CE, do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa à inspecção de navios pelo Estado do porto e destinada a contribuir para a redução drástica da presença, nas águas sob jurisdição nacional, de navios que não obedeçam às normas aplicáveis no domínio da segurança marítima, da protecção do transporte marítimo, da protecção do meio marinho e das condições de vida e de trabalho a bordo.
+1 - O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º [2009/16/CE](https://diariodarepublica.pt/eurlex.asp?ano=2009&id=309L0016), do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa à inspecção de navios pelo Estado do porto e destinada a contribuir para a redução drástica da presença, nas águas sob jurisdição nacional, de navios que não obedeçam às normas aplicáveis no domínio da segurança marítima, da protecção do transporte marítimo, da protecção do meio marinho e das condições de vida e de trabalho a bordo.
 
 2 - O presente decreto-lei estabelece ainda os critérios comuns para a inspecção pelo Estado do porto de navios estrangeiros que escalem portos e fundeadouros nacionais, bem como os procedimentos de inspecção, detenção e informação a observar pelas autoridades nacionais competentes neste âmbito.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950).
 
 ###### Artigo 2.º — Âmbito de aplicação
 
@@ -931,9 +947,7 @@ Referendado em 16 de Fevereiro de 2012.
 
 O Primeiro-Ministro, Pedro Passos Coelho.
 
-## Anexo I
-
-Navios que arvoram a bandeira de Estados que não são parte nas convenções e navios de arqueação bruta inferior à prevista nas convenções
+## Anexo I — Navios que arvoram a bandeira de Estados que não são parte nas convenções e navios de arqueação bruta inferior à prevista nas convenções
 
 (a que se refere o n.º 3 do artigo 2.º)
 
@@ -990,6 +1004,8 @@ Se o navio, ou tripulação, possuir algum tipo de certificação alternativa, o
 4) Meios para a recolha, armazenamento e eliminação/descarga do lixo.
 
 3.4 - No caso de existirem deficiências consideradas perigosas para a segurança, condições de vida a bordo e meio ambiente, o inspector do PSC deve tomar as acções consideradas necessárias, incluindo a detenção, se necessário, tendo em consideração os factores mencionados no n.º 2.1 deste anexo, para que essas deficiências sejam corrigidas ou para que o navio não represente um perigo para a segurança, condições de vida a bordo e meio ambiente, caso seja autorizado a prosseguir para outro porto.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950).
 
 ## Anexo II — Elementos do regime comunitário de inspecção pelo Estado do porto
 
@@ -1362,6 +1378,12 @@ Lista de certificados e documentos
 52 - Certificado ou documento equivalente da garantia financeira para o repatriamento (MLC, 2006, emendada).
 
 53 - Certificado ou documento equivalente da garantia financeira relativa à responsabilidade dos armadores (MLC, 2006, emendada).
+
+54 - Documento de conformidade FuelEU emitido ao abrigo do [Regulamento (UE) 2023/1805](https://data.europa.eu/eli/reg/2023/1805/oj?locale=pt), do Parlamento Europeu e do Conselho, de 13 de setembro de 2023, relativo à utilização de combustíveis renováveis e hipocarbónicos no transporte marítimo.
+
+> Nota: [Artigo 17.º, Decreto-Lei n.º 223/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/223-2026-1203684884) Até 31 de dezembro de 2029, o disposto no n.º 54 do presente anexo não se aplica às rotas, aos portos e aos navios que cumpram as condições previstas nos n.ºs 3, 4 e 6 do artigo 2.º do Regulamento (UE) 2023/1805 do Parlamento Europeu e do Conselho, de 13 de setembro (Regulamento FuelEU).
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 223/2026 - Diário da República n.º 238/2026, Série I de 2026-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/223-2026-1203684884), em vigor a partir de 2026-12-11.
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08
 

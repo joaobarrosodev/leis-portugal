@@ -47,10 +47,28 @@ legal_status_basis:
 notes: []
 language: por
 version:
-  kind: original
-  label: Texto publicado no Diário da República
+  kind: consolidated
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: null
+  consolidation_date: '2026-12-12'
+version_history:
+  file: decreto-lei-59-2022.versoes.json
+  count: 1
+  source_lastmod: '2026-12-21'
+  versions:
+  - date: '2026-12-12'
+    amending: pt:dre:1203684952:por
+    amending_title: Decreto-Lei n.º 227/2026
+    changes:
+    - Adita Artigo 3.º-A
+    - Adita Artigo 4.º-A
+    - Adita Artigo 4.º-B
+    - Adita Artigo 4.º-C
+    - Adita Artigo 4.º-D
+    - Adita Artigo 4.º-E
+    - Altera Artigo 1.º
+    - Altera Artigo 16.º
+    - Altera Artigo 17.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/59/2022/09/13/p/dre/pt/html
@@ -63,20 +81,21 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657
   metadata_url: https://data.dre.pt/eli/dec-lei/59/2022/09/13/p/dre/pt/html
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657
-  consolidated_url: null
-  retrieved_at: '2026-10-23T03:44:42Z'
-  retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
-  source_modified_at: null
+  content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-200994966
+  consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2022-200994966
+  retrieved_at: '2026-12-27T10:52:19Z'
+  retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
+    da aplicação web'
+  source_modified_at: '2026-12-21T00:00:00Z'
 integrity:
-  source_sha256: f57c80df8d54e0538ee63e820d5b5f6a082b01b55f93cb28e4849b507039a4b1
+  source_sha256: 4224ae7793ae77a3aa8beabc894078510a096639520a48fcb642e71c8b3b12fd
   source_sha256_scope: official_source_content_bytes
 provenance:
-  collector: leis-portugal DRE
+  collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
-  generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T03:44:42Z'
-  notes: null
+  generated_by: leis-portugal collect dre-consolidated
+  generated_at: '2026-12-27T10:52:19Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-59-2022.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -117,6 +136,12 @@ subjects:
 - Troca Intracomunitária
 - União Europeia
 relationships:
+- type: amended_by
+  target: pt:dre:1203684952:por
+  label: Adita Artigo 3.º-A; Adita Artigo 4.º-A; Adita Artigo 4.º-B; Adita Artigo 4.º-C; Adita Artigo 4.º-D; Adita Artigo
+    4.º-E; Altera Artigo 1.º; Altera Artigo 16.º; Altera Artigo 17.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2026-1203684952
+  date: '2026-12-11'
 - type: cites
   target: celex:31989L0608
   label: null
@@ -178,88 +203,202 @@ relationships:
   label: null
   source: http://data.dre.pt/eli/dec-lei/79/2011/06/20/p/dre
 article_structure:
-  article_count: 20
+  article_count: 26
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Fragmentos da legislação consolidada do DRE (TipoFragmentoId)
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:44:42Z'
+  checked_at: '2026-12-27T10:52:19Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 59/2022
 
-de 13 de setembro
-
-O [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt) do Parlamento Europeu e do Conselho, de 8 de junho de 2016, aplicável desde 1 de novembro de 2018, o [Regulamento de Execução (UE) 2017/716](https://data.europa.eu/eli/reg/2017/716/oj?locale=pt) da Comissão, o [Regulamento de Execução (UE) 2017/717](https://data.europa.eu/eli/reg/2017/717/oj?locale=pt) da Comissão, ambos de 10 de abril de 2017, e o [Regulamento Delegado (UE) 2017/1940](https://data.europa.eu/eli/reg/2017/1940/oj?locale=pt) da Comissão, de 13 de julho de 2017, vieram estabelecer um conjunto significativamente uniforme de normas jurídicas relativas às condições zootécnicas e genealógicas exigíveis no comércio de certos animais reprodutores e respetivos produtos germinais e à sua entrada na União.
-
-A competição no setor da produção animal, associada à manutenção de raças adaptadas a contextos biofísicos específicos e que contrariam o risco de perda da diversidade genética, é essencial para o desenvolvimento sustentável do setor da pecuária, para a proteção da biodiversidade e para a produção regional típica de qualidade, que depende das características hereditárias específicas de raças autóctones de animais domésticos.
-
-A fim de promover a qualidade dos serviços prestados por associações de criadores e centros de produção animal, considerou-se fundamental estabelecer regras uniformes para o processo do seu reconhecimento enquanto tal e para a aprovação dos respetivos programas de melhoramento. Estas regras da União abrangem também o exercício do controlo pelas autoridades competentes dos Estados-Membros e previnem entraves técnicos ao comércio na União de animais reprodutores e respetivos produtos germinais, salvaguardando o eventual alargamento no seu território de programas de melhoramento executados por uma associação de criadores, um centro de produção animal ou outra entidade de produção animal reconhecidos num Estado-Membro.
-
-No [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt) do Parlamento Europeu e do Conselho, de 8 de junho de 2016, prevê-se assim que os programas de melhoramento através da reprodução e seleção devem promover as características desejáveis dos animais ou garantir a conservação de raças. No caso dos suínos reprodutores híbridos, tais programas devem contribuir para o desenvolvimento de características desejáveis por meio do cruzamento deliberado entre diferentes raças, linhagens ou cruzamentos. Por outro lado, o referido Regulamento estabelece também regras inerentes aos processos de reconhecimento das associações de criadores e de centros de produção animal que executam os programas de melhoramento, direitos e obrigações dos associados e mecanismos que garantam a igualdade de tratamento e de participação no respetivo programa, assim como a resolução de litígios.
-
-Este Regulamento salvaguarda igualmente a possibilidade de a autoridade nacional competente executar um programa de melhoramento em casos de necessidade de manter ou promover o desenvolvimento de uma raça num determinado território ou se se tratar de raças ameaçadas.
-
-Ainda de acordo com o [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt) do Parlamento Europeu e do Conselho, de 8 de junho de 2016, as associações de criadores que garantam a manutenção e gestão de livros genealógicos para animais reprodutores de raça pura das espécies bovina, suína, ovina, caprina e equina e os centros de produção animal que garantam a manutenção de registos genealógicos para suínos reprodutores híbridos deverão inscrever os animais reprodutores nos seus livros genealógicos ou registá-los nos respetivos registos genealógicos. Adicionalmente, permite-se às associações de criadores estabelecer secções anexas de um livro genealógico destinadas a registar os animais que não cumprem os critérios de ascendência, mas que podem ser considerados conformes ao padrão da raça estabelecido, de forma a promover os descendentes desses animais à secção principal desse livro genealógico.
-
-Em qualquer dos casos, a inscrição de animais reprodutores de raça pura em livros genealógicos depende da sua prévia identificação, que obedece a regras específicas, sendo que, para os animais da espécie equina, se prevê a emissão de um documento de identificação único vitalício.
-
-De igual modo, a admissão de animais à reprodução, em particular para cobrição ou reprodução assistida, não constitui motivo para proibir, restringir ou impedir o uso de animais reprodutores de raça pura ou dos respetivos produtos germinais na produção de animais não destinados a inscrição como animais reprodutores num livro ou registo genealógico.
-
-Ao nível das autoridades competentes, o [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt) do Parlamento Europeu e do Conselho, de 8 de junho de 2016, prevê que estas possam efetuar controlos oficiais tendo em vista verificar o cumprimento das regras estabelecidas no Regulamento e os requisitos estabelecidos nos programas de melhoramento, incluindo a verificação de equipamentos usados para os testes de desempenho, dos procedimentos instaurados para registo de dados zootécnicos e genealógicos e de documentos ou sistemas usados para o armazenamento e tratamento dos dados recolhidos.
-
-Tendo em conta o exposto, o presente decreto-lei vem aprovar as disposições necessárias à execução na ordem jurídica interna do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt) do Parlamento Europeu e do Conselho, de 8 de junho de 2016, identificando a Direção-Geral de Alimentação e Veterinária como autoridade nacional competente, nomeadamente para execução de controlos e outras atividades oficiais, definindo os procedimentos internos referentes ao reconhecimento de associações de criadores e centros de produção animal e à aprovação de programas de melhoramento e estabelecendo um quadro sancionatório contraordenacional.
-
-O presente decreto-lei vem também revogar um conjunto de atos normativos, estabelecendo disposições transitórias para as organizações de criadores, as organizações de produção animal, as associações de produtores, as empresas privadas e outras organizações ou associações que tenham sido reconhecidas ao abrigo desses atos normativos, bem como para os programas de melhoramento já aprovados. Estas disposições determinam a desnecessidade de submissão de tais entidades e programas aos procedimentos de reconhecimento e aprovação previstos no [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt) do Parlamento Europeu e do Conselho, de 8 de junho de 2016. Porém, as demais disposições são-lhes aplicáveis, nomeadamente as referentes aos controlos oficiais.
-
-Paralelamente, aproveita-se a oportunidade para regular as atividades de secretário técnico, figura responsável pela condução da execução de programas de melhoramento.
-
-Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
-
-Foi promovida a audição da Associação dos Jovens Agricultores de Portugal, da Confederação dos Agricultores de Portugal, da Confederação Nacional da Agricultura, da Confederação Nacional das Cooperativas Agrícolas e do Crédito Agrícola de Portugal e da Confederação Nacional dos Jovens Agricultores de Portugal.
-
-Assim:
-
-Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+> Nota: [Artigo 4.º, Decreto-Lei n.º 227/2026 - Diário da República n.º 239/2026, Série I de 2026-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2026-1203684952) Até à publicação da portaria referida no artigo 5.º do Decreto-Lei n.º 227/2026, de 11 de dezembro, o regime constante do presente diploma, com a redação introduzida pelo referido decreto-lei, aplica-se, com as necessárias adaptações, a todas as espécies integradas em programas de melhoramento ou conservação reconhecidos pela Direção-Geral de Alimentação e Veterinária (DGAV).
 
 ###### Artigo 1.º — Objeto
 
-O presente decreto-lei assegura a execução e garante o cumprimento, na ordem jurídica interna, do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt) do Parlamento Europeu e do Conselho, de 8 de junho de 2016, sobre as condições zootécnicas e genealógicas aplicáveis à produção, ao comércio e à entrada na União de animais reprodutores de raça pura, de suínos reprodutores híbridos e dos respetivos produtos germinais, que altera o [Regulamento (UE) n.º 652/2014](https://data.europa.eu/eli/reg/2014/652/oj?locale=pt) e as Diretivas [89/608/CEE](https://data.europa.eu/eli/dir/1989/608/oj?locale=pt) e [90/425/CEE](https://data.europa.eu/eli/dir/1990/425/oj?locale=pt) do Conselho e revoga determinados atos no domínio da produção animal, doravante designado por [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt).
+O presente decreto-lei:
+
+a) Executa e garante o cumprimento, na ordem jurídica interna, do Regulamento (UE) 2016/1012 do Parlamento Europeu e do Conselho, de 8 de junho de 2016, sobre as condições zootécnicas e genealógicas aplicáveis à produção, ao comércio e à entrada na União de animais reprodutores de raça pura, de suínos reprodutores híbridos e dos respetivos produtos germinais, que altera o Regulamento (UE) n.º 652/2014 e as Diretivas 89/608/CEE e 90/425/CEE do Conselho e revoga determinados atos no domínio da produção animal, doravante designado por Regulamento (UE) 2016/1012;
+
+b) Cria o Catálogo Oficial de Raças de Portugal e um selo de certificação associado às raças autóctones, reforça a execução do Plano Nacional para os Recursos Genéticos Animais, reorganiza o Banco Português de Germoplasma Animal e a Comissão Nacional para os Recursos Genéticos Animais e estabelece as regras relativas ao reconhecimento de associações de criadores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 227/2026 - Diário da República n.º 239/2026, Série I de 2026-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2026-1203684952), em vigor a partir de 2026-12-12.
 
 ###### Artigo 2.º — Definições
 
-Aplicam-se ao presente decreto-lei as definições pertinentes do artigo 2.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt).
+Aplicam-se ao presente decreto-lei as definições pertinentes do artigo 2.º do Regulamento (UE) 2016/1012.
 
 ###### Artigo 3.º — Autoridade competente
 
-1 - A Direção-Geral de Alimentação e Veterinária (DGAV) é a autoridade competente para efeitos do disposto no n.º 8 do artigo 2.º e do artigo 39.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt), tendo, para além das competências daí resultantes, as seguintes competências:
+1 - A Direção-Geral de Alimentação e Veterinária (DGAV) é a autoridade competente para efeitos do disposto no n.º 8 do artigo 2.º e do artigo 39.º do Regulamento (UE) 2016/1012, tendo, para além das competências daí resultantes, as seguintes competências:
 
 a) Fiscalizar, sem prejuízo da competência atribuída por lei a outras entidades, o cumprimento das disposições constantes do presente decreto-lei;
 
-b) Interagir, enquanto autoridade competente e nos termos previstos no [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt), com a Comissão e as autoridades competentes dos outros Estados-Membros, nomeadamente a respeito da extensão das atividades de associações de criadores e de centros de produção animal reconhecidos noutros Estados-Membros e da autorização da extensão a outros Estados-Membros das atividades de associações de criadores e de centros de produção animal reconhecidos em Portugal;
+b) Interagir, enquanto autoridade competente e nos termos previstos no Regulamento (UE) 2016/1012, com a Comissão e as autoridades competentes dos outros Estados-Membros, nomeadamente a respeito da extensão das atividades de associações de criadores e de centros de produção animal reconhecidos noutros Estados-Membros e da autorização da extensão a outros Estados-Membros das atividades de associações de criadores e de centros de produção animal reconhecidos em Portugal;
 
-c) Criar e manter atual e disponível ao público a lista de associações de criadores das espécies bovina, suína, ovina, caprina e equina reconhecidas e os centros de produção animal da espécie suína reconhecidos, incluindo os seus elementos de identificação, observando o modelo aprovado pelo [Regulamento de Execução (UE) 2017/716](https://data.europa.eu/eli/reg/2017/716/oj?locale=pt) da Comissão, de 10 de abril de 2017;
+c) Criar e manter atual e disponível ao público a lista de associações de criadores das espécies bovina, suína, ovina, caprina e equina reconhecidas e os centros de produção animal da espécie suína reconhecidos, incluindo os seus elementos de identificação, observando o modelo aprovado pelo Regulamento de Execução (UE) 2017/716 da Comissão, de 10 de abril de 2017;
 
 d) Cooperar com os centros de referência da União Europeia e com os organismos internacionais em matérias da zootecnia.
 
 2 - A DGAV pode, em caso de recusa de acesso legítimo ou de obstrução ao exercício das suas competências no âmbito de ações de controlo oficial ou de outras atividades oficiais, solicitar a colaboração das autoridades policiais e de outras entidades administrativas competentes, a fim de remover as obstruções e garantir a execução das medidas determinadas e a segurança de pessoas e bens.
 
+###### Artigo 3.º-A — Plano Nacional para os Recursos Genéticos Animais
+
+1 - O Plano Nacional para os Recursos Genéticos Animais (Plano) é um instrumento estratégico de coordenação das políticas públicas de conservação, valorização e uso sustentável da diversidade genética animal para a alimentação e agricultura em Portugal.
+
+2 - A DGAV e o Instituto Nacional de Investigação Agrária e Veterinária, I. P. (INIAV, I. P.), em articulação com as entidades competentes das Regiões Autónomas, entidades representantes das associações de criadores, instituições de ensino superior, instituições científicas, centros tecnológicos e demais entidades relevantes elaboram e executam o Plano.
+
+3 - O Plano define objetivos, metas e ações prioritárias para:
+
+a) A conservação in situ e ex situ das raças autóctones e outras populações de interesse zootécnico;
+
+b) A promoção da utilização sustentável dos recursos genéticos animais;
+
+c) A investigação, formação e transferência de conhecimento técnico-científico;
+
+d) A articulação com programas internacionais, nomeadamente os da Organização das Nações Unidas para a Alimentação e Agricultura (FAO) e da União Europeia.
+
+4 - O Plano tem vigência plurianual, com duração mínima de cinco anos, é revisto periodicamente, com base em indicadores de execução e avaliação de impacto, e publicado nos sítios na Internet da DGAV e do INIAV, I. P.
+
+5 - Os termos de elaboração, execução, monitorização e revisão do Plano, bem como a definição detalhada dos indicadores previstos no presente artigo, são elaborados pela DGAV e pelo INIAV, I. P., e aprovados por despacho do membro do Governo responsável pela área da agricultura.
+
+6 - A assunção de compromissos para a implementação e execução das medidas do Plano depende da existência de dotação disponível por parte das entidades públicas competentes, não havendo lugar, para este efeito, a qualquer reforço orçamental com recurso à dotação provisional ou outras dotações centralizadas do Ministério das Finanças, nem com recurso ao capítulo 60, gerido pela Entidade do Tesouro e Finanças, durante a execução orçamental.
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 227/2026 - Diário da República n.º 239/2026, Série I de 2026-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2026-1203684952), em vigor a partir de 2026-12-12.
+
 ###### Artigo 4.º — Reconhecimento de associações de criadores e de centros de produção animal
 
 1 - Compete ao diretor-geral de Alimentação e Veterinária reconhecer, por despacho, as associações de criadores e os centros de produção animal.
 
-2 - O pedido de reconhecimento é dirigido ao diretor-geral de Alimentação e Veterinária, acompanhado das informações e documentos que demonstrem o cumprimento dos requisitos estabelecidos no n.º 3 do artigo 4.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt).
+2 - O pedido de reconhecimento é dirigido ao diretor-geral de Alimentação e Veterinária, acompanhado das informações e documentos que demonstrem o cumprimento dos requisitos estabelecidos no n.º 3 do artigo 4.º do Regulamento (UE) 2016/1012.
 
 3 - Caso o pedido não seja instruído com todos os elementos necessários, a DGAV solicita ao requerente que o corrija ou complete no prazo de 20 dias, sob pena de indeferimento liminar, cuja cominação consta da solicitação que a DGAV dirige ao requerente.
 
 4 - O diretor-geral de Alimentação e Veterinária decide sobre o pedido de reconhecimento no prazo de 60 dias contados a partir da data de receção de todos os elementos necessários.
 
-5 - A DGAV identifica, no seu sítio na Internet, as informações e os documentos instrutórios necessários aos pedidos a que se refere o n.º 2, bem como os demais elementos a que se refere o anexo i do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt).
+5 - A DGAV identifica, no seu sítio na Internet, as informações e os documentos instrutórios necessários aos pedidos a que se refere o n.º 2, bem como os demais elementos a que se refere o anexo i do Regulamento (UE) 2016/1012.
+
+###### Artigo 4.º-A — Reconhecimento de novas associações de criadores de raças autóctones
+
+1 - Sem prejuízo do disposto no artigo anterior, podem ser reconhecidas associações de criadores dedicadas à gestão de raças autóctones, desde que estas comprovem que trabalham com efetivos de uma raça autóctone que não se encontra em perigo ou em risco de extinção, de acordo com os requisitos técnicos e de gestão previstos no Plano.
+
+2 - O reconhecimento previsto no presente artigo não prejudica os programas de melhoramento ou conservação já aprovados, devendo a nova associação garantir a compatibilidade e complementaridade com os objetivos zootécnicos da raça e dos respetivos programas em vigor.
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 227/2026 - Diário da República n.º 239/2026, Série I de 2026-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2026-1203684952), em vigor a partir de 2026-12-12.
+
+###### Artigo 4.º-B — Catálogo Oficial de Raças de Portugal
+
+1 - É criado o Catálogo Oficial de Raças de Portugal (Catálogo), que constitui o instrumento oficial destinado ao reconhecimento, valorização e conservação das raças de animais domésticos em território nacional.
+
+2 - O Catálogo é gerido pela DGAV, que assegura:
+
+a) A respetiva atualização periódica, em articulação com a Comissão Nacional para os Recursos Genéticos Animais;
+
+b) A disponibilização permanente do Catálogo ao público, incluindo a caracterização de cada raça, o seu estatuto de risco e as entidades gestoras dos respetivos livros genealógicos.
+
+3 - As raças que integram o Catálogo, e a inclusão de uma raça no Catálogo, são objeto de despacho do diretor-geral da DGAV, a publicar na 2.ª série do Diário da República.
+
+4 - A inclusão de uma raça no Catálogo depende da demonstração da sua origem, da sua adaptação a condições agroecológicas específicas no território nacional e da existência de características genéticas e morfológicas ou produtivas distintivas, bem como da possibilidade de gestão da identidade da respetiva população de acordo com critérios a definir por despacho do diretor-geral da DGAV, a publicar na 2.ª série do Diário da República.
+
+5 - As raças autóctones e as demais raças de interesse nacional são definidas por despacho do diretor-geral da DGAV, a publicar na 2.ª série do Diário da República.
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 227/2026 - Diário da República n.º 239/2026, Série I de 2026-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2026-1203684952), em vigor a partir de 2026-12-12.
+
+###### Artigo 4.º-C — Banco Português de Germoplasma Animal
+
+1 - O Banco Português de Germoplasma Animal (BPGA) é uma estrutura técnica nacional dedicada à conservação ex situ de recursos genéticos animais.
+
+2 - O BPGA tem como missão preservar, caracterizar e disponibilizar material genético de animais domésticos, assegurando a manutenção da diversidade genética e apoiando programas de conservação, melhoramento, reconstituição de raças e investigação.
+
+3 - O BPGA é gerido pelo INIAV, I. P., cabendo à DGAV a supervisão, controlo e fiscalização da sua atividade.
+
+4 - O exercício de funções no BPGA não confere aos seus elementos o direito a quaisquer remunerações, incluindo senhas de presença, ou abonos adicionais, nem ajudas de custo.
+
+5 - O BPGA apoia os programas de conservação e melhoramento genéticos aprovados nos termos do presente decreto-lei, podendo receber material genético proveniente de explorações pecuárias, centros de recolha de germoplasma, equipas de produção de embriões, centros de produção animal e outras entidades reconhecidas.
+
+6 - O recurso ao BPGA é obrigatório nos casos de raças em perigo de extinção, como medida complementar aos programas de conservação in situ.
+
+7 - Caso não exista capacidade técnica por parte da entidade gestora da raça, a entidade gestora do BPGA tem o dever de cumprir a respetiva entrega de material genético, sendo responsável pela sua execução técnica.
+
+8 - O material genético depositado no BPGA é da titularidade do Estado Português, sem prejuízo das condições de utilização estabelecidas em protocolo.
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 227/2026 - Diário da República n.º 239/2026, Série I de 2026-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2026-1203684952), em vigor a partir de 2026-12-12.
+
+###### Artigo 4.º-D — Comissão Nacional para os Recursos Genéticos Animais
+
+1 - A Comissão Nacional para os Recursos Genéticos Animais (Comissão) é um órgão de acompanhamento, coordenação, consulta e apoio técnico-científico em matéria de conservação, valorização e utilização sustentável dos recursos genéticos animais em Portugal.
+
+2 - Constituem objetivos da Comissão:
+
+a) Acompanhar a execução e avaliação do Plano;
+
+b) Promover a articulação entre as entidades públicas competentes, as associações de criadores, as instituições científicas e de ensino superior e outras entidades relevantes;
+
+c) Emitir pareceres e recomendações técnicas sobre medidas de conservação, melhoramento e utilização sustentável dos recursos genéticos animais;
+
+d) Contribuir para a definição de prioridades nacionais em matéria de recursos genéticos animais;
+
+e) Assegurar a articulação com iniciativas, estratégias e instrumentos internacionais relevantes, designadamente da Organização das Nações Unidas para a Alimentação e Agricultura (FAO) e da União Europeia;
+
+f) Acompanhar a atividade do BPGA.
+
+3 - No âmbito do acompanhamento do BPGA, compete à Comissão propor e acompanhar a aplicação de critérios técnicos relativos à recolha, armazenamento, caracterização, catalogação, conservação e utilização do material genético, em conformidade com as normas técnicas nacionais e internacionais aplicáveis.
+
+4 - A Comissão integra os seguintes membros representantes:
+
+a) Um representante da DGAV;
+
+b) Um representante do INIAV, I. P.;
+
+c) Um representante da entidade competente da Região Autónoma dos Açores;
+
+d) Um representante da entidade competente da Região Autónoma da Madeira;
+
+e) Um representante de cada uma das associações de criadores reconhecidas;
+
+f) Um representante de cada uma das instituições de ensino superior e de investigação com atividade relevante no domínio dos recursos genéticos animais;
+
+g) Um representante de outras entidades públicas ou privadas cuja participação seja considerada relevante para a prossecução das atribuições da Comissão.
+
+5 - A designação dos membros, a organização interna e as regras de funcionamento da Comissão são definidas no regulamento interno o qual é aprovado por despacho do membro do Governo responsável pela área da agricultura.
+
+6 - A participação na Comissão não confere direito a qualquer remuneração, senhas de presença ou abonos adicionais, sem prejuízo do pagamento de ajudas de custo e despesas de deslocação nos termos legalmente aplicáveis.
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 227/2026 - Diário da República n.º 239/2026, Série I de 2026-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2026-1203684952), em vigor a partir de 2026-12-12.
+
+###### Artigo 4.º-E — Selo Nacional «100 % Autóctone»
+
+1 - É criado o Selo Nacional «100 % Autóctone», adiante designado por Selo, de utilização voluntária, destinado a identificar, certificar e valorizar animais, produtos e sistemas de produção associados a raças autóctones oficialmente reconhecidas e incluídas no Catálogo, assegurando a sua rastreabilidade, origem genealógica e contributo para a conservação dos recursos genéticos animais nacionais.
+
+2 - A gestão, emissão e autorização da utilização do selo de reconhecimento competem às associações de criadores oficialmente reconhecidas como entidades gestoras dos livros genealógicos das respetivas raças autóctones, sem prejuízo do quadro regulamentar definido na portaria referida no número seguinte.
+
+3 - São definidos por portaria do membro do Governo responsável pela área da agricultura a denominação, modelo gráfico e condições de utilização dos selos de certificação previstos no presente artigo, a qual estabelece, designadamente:
+
+a) As diferentes categorias ou variantes dos selos em função da espécie, raça, produto ou sistema de produção abrangido;
+
+b) Os requisitos de elegibilidade dos animais, produtos, operadores e estabelecimentos abrangidos;
+
+c) As regras de rastreabilidade e identificação que permitam assegurar a ligação entre os produtos certificados e os animais inscritos nos respetivos livros genealógicos;
+
+d) Os requisitos técnicos e documentais aplicáveis à certificação;
+
+e) O conteúdo mínimo dos cadernos de especificações a elaborar pelas associações de criadores responsáveis pela gestão dos selos;
+
+f) Os procedimentos de verificação, controlo, auditoria, suspensão e revogação da autorização de utilização;
+
+g) As condições de compatibilidade com outros regimes de certificação, denominações de origem, indicações geográficas protegidas, produção biológica ou outros regimes de valorização da produção agroalimentar;
+
+h) As regras relativas à utilização dos selos em rótulos, embalagens, materiais promocionais e estabelecimentos;
+
+i) As obrigações de registo, conservação de informação e reporte pelas entidades gestoras e pelos operadores autorizados.
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 227/2026 - Diário da República n.º 239/2026, Série I de 2026-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2026-1203684952), em vigor a partir de 2026-12-12.
 
 ###### Artigo 5.º — Aprovação de programas de melhoramento
 
@@ -269,27 +408,25 @@ d) Cooperar com os centros de referência da União Europeia e com os organismos
 
 ###### Artigo 6.º — Reconstituição de uma raça
 
-1 - A associação de criadores de uma raça seriamente ameaçada ou desaparecida que pretenda a sua reconstituição inclui, no âmbito do seu programa de melhoramento, um plano de reconstituição detalhado, conforme previsto no n.º 3 do artigo 19.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt), identificando os animais fundadores e a outra raça pura prevista para os cruzamentos de absorção iniciais.
+1 - A associação de criadores de uma raça seriamente ameaçada ou desaparecida que pretenda a sua reconstituição inclui, no âmbito do seu programa de melhoramento, um plano de reconstituição detalhado, conforme previsto no n.º 3 do artigo 19.º do Regulamento (UE) 2016/1012, identificando os animais fundadores e a outra raça pura prevista para os cruzamentos de absorção iniciais.
 
-2 - Compete ao diretor-geral da Alimentação e Veterinária autorizar os atos referidos no n.º 2 do artigo 19.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt).
+2 - Compete ao diretor-geral da Alimentação e Veterinária autorizar os atos referidos no n.º 2 do artigo 19.º do Regulamento (UE) 2016/1012.
 
 ###### Artigo 7.º — Contratação de terceiros para atividades técnicas relacionadas com programas de melhoramento
 
-1 - A contratação de terceiros para a execução de atividades técnicas específicas relacionadas com a gestão dos programas de melhoramento, nos termos do n.º 4 do artigo 8.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt), carece de autorização da DGAV.
+1 - A contratação de terceiros para a execução de atividades técnicas específicas relacionadas com a gestão dos programas de melhoramento, nos termos do n.º 4 do artigo 8.º do Regulamento (UE) 2016/1012, carece de autorização da DGAV.
 
-2 - O terceiro contratado deve cumprir as exigências estabelecidas no [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt) e demonstrar que dispõe de infraestruturas, equipamento, pessoal qualificado e capacidade de execução das ações contratadas.
+2 - O terceiro contratado deve cumprir as exigências estabelecidas no Regulamento (UE) 2016/1012 e demonstrar que dispõe de infraestruturas, equipamento, pessoal qualificado e capacidade de execução das ações contratadas.
 
 3 - Os terceiros contratados para a execução de testes de desempenho e avaliação genética são identificados em lista a publicar pela DGAV no seu sítio na Internet.
 
-4 - As informações complementares ao previsto no n.º 4 do artigo 8.º e no n.º 3 do artigo 27.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt), os documentos instrutórios necessários ao pedido de autorização da contratação de terceiros, bem como o respetivo procedimento de autorização são identificados e estabelecidos pelo diretor-geral de Alimentação e Veterinária e publicados no sítio na Internet da DGAV.
+4 - As informações complementares ao previsto no n.º 4 do artigo 8.º e no n.º 3 do artigo 27.º do Regulamento (UE) 2016/1012, os documentos instrutórios necessários ao pedido de autorização da contratação de terceiros, bem como o respetivo procedimento de autorização são identificados e estabelecidos pelo diretor-geral de Alimentação e Veterinária e publicados no sítio na Internet da DGAV.
 
-###### Artigo 8.º
+###### Artigo 8.º — Derrogações aos requisitos em matéria de emissão, teor e formato dos certificados zootécnicos para o comércio de animais reprodutores e dos respetivos produtos germinais
 
-Derrogações aos requisitos em matéria de emissão, teor e formato dos certificados zootécnicos para o comércio de animais reprodutores e dos respetivos produtos germinais
+1 - Para efeitos de aplicação do n.º 1 do artigo 31.º do Regulamento (UE) 2016/1012, sempre que os centros de colheita ou de armazenamento de sémen ou as equipas de colheita ou produção de embriões pretendam emitir certificados zootécnicos com base nas informações recebidas das associações de criadores ou dos centros de produção animal, devem solicitar autorização à DGAV.
 
-1 - Para efeitos de aplicação do n.º 1 do artigo 31.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt), sempre que os centros de colheita ou de armazenamento de sémen ou as equipas de colheita ou produção de embriões pretendam emitir certificados zootécnicos com base nas informações recebidas das associações de criadores ou dos centros de produção animal, devem solicitar autorização à DGAV.
-
-2 - Os certificados zootécnicos emitidos de acordo com o número anterior são comunicados pelas entidades emissoras às entidades gestoras do livro genealógico ou do registo genealógico, conforme os casos, previstas no n.º 2 do artigo 30.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt).
+2 - Os certificados zootécnicos emitidos de acordo com o número anterior são comunicados pelas entidades emissoras às entidades gestoras do livro genealógico ou do registo genealógico, conforme os casos, previstas no n.º 2 do artigo 30.º do Regulamento (UE) 2016/1012.
 
 ###### Artigo 9.º — Secretário técnico
 
@@ -323,45 +460,45 @@ d) Informar a DGAV das situações de risco e irregularidades identificadas nas 
 
 11 - As funções de secretário técnico não podem ser acumuladas com outras funções nos órgãos da respetiva associação de criadores ou centro de produção animal.
 
-12 - As associações de criadores e os centros de produção animal preveem, no regulamento interno referido na alínea b) do ponto 1 da secção B da parte 1 do anexo i do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt), para além dos demais aspetos aí referidos, regras de resolução de conflitos resultantes da atuação do secretário técnico, devendo igualmente prever regras relativas a eventuais conflitos de interesses dos secretários técnicos, quando estes sejam igualmente criadores de animais abrangidos pelo programa de melhoramento cuja execução conduzem.
+12 - As associações de criadores e os centros de produção animal preveem, no regulamento interno referido na alínea b) do ponto 1 da secção B da parte 1 do anexo i do Regulamento (UE) 2016/1012, para além dos demais aspetos aí referidos, regras de resolução de conflitos resultantes da atuação do secretário técnico, devendo igualmente prever regras relativas a eventuais conflitos de interesses dos secretários técnicos, quando estes sejam igualmente criadores de animais abrangidos pelo programa de melhoramento cuja execução conduzem.
 
 13 - O disposto no presente artigo é aplicável, com as necessárias adaptações, aos organismos públicos que, não sendo reconhecidos enquanto associações de criadores ou centros de produção animal, executem programas de melhoramento, incluindo a DGAV.
 
 ###### Artigo 10.º — Despesas com medidas em caso de incumprimento confirmado
 
-As despesas incorridas pela DGAV ao tomar as medidas previstas no artigo 47.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt) são suportadas pelos operadores responsáveis.
+As despesas incorridas pela DGAV ao tomar as medidas previstas no artigo 47.º do Regulamento (UE) 2016/1012 são suportadas pelos operadores responsáveis.
 
 ###### Artigo 11.º — Contraordenações
 
-1 - Constituem contraordenações económicas graves, puníveis nos termos do regime jurídico das contraordenações económicas, aprovado em anexo ao [Decreto-Lei n.º 9/2021](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), de 29 de janeiro (RJCE):
+1 - Constituem contraordenações económicas graves, puníveis nos termos do regime jurídico das contraordenações económicas, aprovado em anexo ao Decreto-Lei n.º 9/2021, de 29 de janeiro (RJCE):
 
 a) A contratação de terceiros para a execução de atividades técnicas específicas relacionadas com a gestão dos programas de melhoramento sem autorização da DGAV, nos termos do artigo 7.º;
 
-b) O incumprimento dos critérios de inscrição de animais reprodutores de raça pura nos livros genealógicos ou de registo de suínos reprodutores híbridos em registo genealógico a que se referem os artigos 15.º a 20.º e 23.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt);
+b) O incumprimento dos critérios de inscrição de animais reprodutores de raça pura nos livros genealógicos ou de registo de suínos reprodutores híbridos em registo genealógico a que se referem os artigos 15.º a 20.º e 23.º do Regulamento (UE) 2016/1012;
 
-c) O incumprimento dos métodos de verificação da identidade a que se refere o artigo 22.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt);
+c) O incumprimento dos métodos de verificação da identidade a que se refere o artigo 22.º do Regulamento (UE) 2016/1012;
 
-d) O incumprimento dos critérios de admissão à reprodução de um animal reprodutor de raça pura e dos respetivos produtos germinais ou de um suíno reprodutor híbrido de uma raça, linhagem ou cruzamento e respetivos produtos germinais, a que se referem os artigos 21.º e 24.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt);
+d) O incumprimento dos critérios de admissão à reprodução de um animal reprodutor de raça pura e dos respetivos produtos germinais ou de um suíno reprodutor híbrido de uma raça, linhagem ou cruzamento e respetivos produtos germinais, a que se referem os artigos 21.º e 24.º do Regulamento (UE) 2016/1012;
 
-e) O incumprimento das regras estabelecidas, nos termos do artigo 25.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt), para a realização dos testes de desempenho e avaliação genética;
+e) O incumprimento das regras estabelecidas, nos termos do artigo 25.º do Regulamento (UE) 2016/1012, para a realização dos testes de desempenho e avaliação genética;
 
-f) A não realização de testes de desempenho e da avaliação genética quando essa realização seja necessária de acordo com o programa de melhoramento aprovado a que se refere o n.º 1 do artigo 27.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt);
+f) A não realização de testes de desempenho e da avaliação genética quando essa realização seja necessária de acordo com o programa de melhoramento aprovado a que se refere o n.º 1 do artigo 27.º do Regulamento (UE) 2016/1012;
 
-g) O incumprimento da obrigação a que se refere o n.º 6 do artigo 27.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt);
+g) O incumprimento da obrigação a que se refere o n.º 6 do artigo 27.º do Regulamento (UE) 2016/1012;
 
-h) O incumprimento das obrigações a que se refere o n.º 2 do artigo 28.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt);
+h) O incumprimento das obrigações a que se refere o n.º 2 do artigo 28.º do Regulamento (UE) 2016/1012;
 
-i) O incumprimento das regras estabelecidas para a emissão, teor e formato dos certificados zootécnicos que acompanham os animais reprodutores e respetivos produtos germinais a que se refere o artigo 30.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt);
+i) O incumprimento das regras estabelecidas para a emissão, teor e formato dos certificados zootécnicos que acompanham os animais reprodutores e respetivos produtos germinais a que se refere o artigo 30.º do Regulamento (UE) 2016/1012;
 
-j) A inscrição em livro genealógico ou o registo em registo genealógico, reconhecido a nível nacional, de animais reprodutores inscritos num livro genealógico ou registados num registo genealógico mantido por associação de criadores ou centro de produção animal de outro Estado-Membro da União Europeia ou por entidades de produção animal de países terceiros na ausência do certificado zootécnico a que se refere o n.º 4 ou o n.º 5 do artigo 30.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt), conforme o caso;
+j) A inscrição em livro genealógico ou o registo em registo genealógico, reconhecido a nível nacional, de animais reprodutores inscritos num livro genealógico ou registados num registo genealógico mantido por associação de criadores ou centro de produção animal de outro Estado-Membro da União Europeia ou por entidades de produção animal de países terceiros na ausência do certificado zootécnico a que se refere o n.º 4 ou o n.º 5 do artigo 30.º do Regulamento (UE) 2016/1012, conforme o caso;
 
-k) O comércio intra-União Europeia e a importação ou exportação de animais reprodutores de raça pura das espécies bovina, suína, ovina, caprina e equina de suínos reprodutores híbridos e dos produtos germinais destes animais reprodutores de raça pura ou dos suínos reprodutores híbridos sem certificado zootécnico emitido nos termos do artigo 30.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt).
+k) O comércio intra-União Europeia e a importação ou exportação de animais reprodutores de raça pura das espécies bovina, suína, ovina, caprina e equina de suínos reprodutores híbridos e dos produtos germinais destes animais reprodutores de raça pura ou dos suínos reprodutores híbridos sem certificado zootécnico emitido nos termos do artigo 30.º do Regulamento (UE) 2016/1012.
 
 2 - Constituem contraordenações económicas muito graves, puníveis nos termos do RJCE:
 
-a) O incumprimento de qualquer uma das obrigações previstas no artigo 46.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt);
+a) O incumprimento de qualquer uma das obrigações previstas no artigo 46.º do Regulamento (UE) 2016/1012;
 
-b) O incumprimento de qualquer medida estabelecida nos termos do artigo 47.º [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt), ou a criação de obstáculos ou impedimentos de qualquer natureza à sua execução.
+b) O incumprimento de qualquer medida estabelecida nos termos do artigo 47.º Regulamento (UE) 2016/1012, ou a criação de obstáculos ou impedimentos de qualquer natureza à sua execução.
 
 ###### Artigo 12.º — Sanções acessórias
 
@@ -389,13 +526,17 @@ c) Em 10 % para a entidade que levantou o respetivo auto.
 
 ###### Artigo 16.º — Taxas
 
-Pelos serviços prestados e encargos associados aos artigos 4.º e 8.º do [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt) são devidas taxas de montante e regime a definir por portaria dos membros do Governo responsáveis pelas áreas das finanças e da agricultura e da alimentação.
+Pelos serviços prestados e encargos previstos no presente decreto-lei são devidas taxas de montante e regime a definir por portaria dos membros do Governo responsáveis pelas áreas das finanças e da agricultura.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 227/2026 - Diário da República n.º 239/2026, Série I de 2026-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2026-1203684952), em vigor a partir de 2026-12-12.
 
 ###### Artigo 17.º — Regiões autónomas
 
-1 - Sem prejuízo das competências legislativas e regulamentares próprias, a execução administrativa do presente decreto-lei nas regiões autónomas cabe aos serviços e organismos das respetivas administrações regionais com atribuições e competências no âmbito do presente decreto-lei.
+1 - Nas Regiões Autónomas a execução administrativa do presente decreto-lei, incluindo a instrução de pedidos de aprovação, a análise e avaliação de projetos, a emissão de pareceres e a decisão final, bem como a fiscalização do seu cumprimento e a instrução e a decisão dos processos de contraordenação, cabe às entidades das respetivas administrações regionais autónomas com atribuições e competências em razão das matérias.
 
 2 - O produto das coimas e taxas cobradas nas regiões autónomas constitui receita própria destas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 227/2026 - Diário da República n.º 239/2026, Série I de 2026-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2026-1203684952), em vigor a partir de 2026-12-12.
 
 ###### Artigo 18.º — Disposição transitória
 
@@ -403,25 +544,25 @@ Pelos serviços prestados e encargos associados aos artigos 4.º e 8.º do [Regu
 
 2 - As organizações de criadores, as organizações de produção animal, as associações de produtores, as empresas privadas e as outras organizações ou associações que tenham sido reconhecidas ao abrigo dos atos normativos revogados pelo presente decreto-lei não carecem de novo reconhecimento.
 
-3 - Os programas de conservação e melhoramento executados por organizações de criadores, organizações de produção animal, associações de produtores, empresas privadas ou outras organizações ou associações e que preencham os requisitos previstos nos atos normativos revogados pelo presente decreto-lei não carecem de nova aprovação, devendo, porém, conformar-se com o [Regulamento (UE) 2016/1012](https://data.europa.eu/eli/reg/2016/1012/oj?locale=pt).
+3 - Os programas de conservação e melhoramento executados por organizações de criadores, organizações de produção animal, associações de produtores, empresas privadas ou outras organizações ou associações e que preencham os requisitos previstos nos atos normativos revogados pelo presente decreto-lei não carecem de nova aprovação, devendo, porém, conformar-se com o Regulamento (UE) 2016/1012.
 
 ###### Artigo 19.º — Norma revogatória
 
 São revogados:
 
-a) As alíneas e), i) e j) do artigo 2.º e o artigo 3.º do [Decreto-Lei n.º 37/75](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-1975-159360), de 31 de janeiro, na sua redação atual;
+a) As alíneas e), i) e j) do artigo 2.º e o artigo 3.º do Decreto-Lei n.º 37/75, de 31 de janeiro, na sua redação atual;
 
-b) O [Decreto-Lei n.º 226/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-1992-221361), de 21 de outubro;
+b) O Decreto-Lei n.º 226/92, de 21 de outubro;
 
-c) O [Decreto-Lei n.º 349/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-2007-629134), de 19 de outubro, na sua redação atual;
+c) O Decreto-Lei n.º 349/2007, de 19 de outubro, na sua redação atual;
 
-d) Os anexos ii, iii e vi do [Decreto-Lei n.º 79/2011](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2011-670027), de 20 de junho, na sua redação atual;
+d) Os anexos ii, iii e vi do Decreto-Lei n.º 79/2011, de 20 de junho, na sua redação atual;
 
-e) A [Portaria n.º 385/77](https://diariodarepublica.pt/dr/detalhe/portaria/385-1977-250047), de 25 de junho;
+e) A Portaria n.º 385/77, de 25 de junho;
 
-f) A [Portaria n.º 1066/91](https://diariodarepublica.pt/dr/detalhe/portaria/1066-1991-344423), de 22 de outubro;
+f) A Portaria n.º 1066/91, de 22 de outubro;
 
-g) A [Portaria n.º 748/92](https://diariodarepublica.pt/dr/detalhe/portaria/748-1992-275238), de 1 de agosto.
+g) A Portaria n.º 748/92, de 1 de agosto.
 
 ###### Artigo 20.º — Entrada em vigor
 

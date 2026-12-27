@@ -41,11 +41,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2001-12-15'
+  consolidation_date: '2004-02-20'
 version_history:
   file: decreto-lei-225-99.versoes.json
-  count: 1
-  source_lastmod: '2026-11-27'
+  count: 3
+  source_lastmod: '2026-12-23'
   versions:
   - date: '2001-12-15'
     amending: pt:dre:576276:por
@@ -54,6 +54,43 @@ version_history:
     - Altera Artigo 2.º
     - Altera Artigo 8.º
     - Revoga Artigo 15.º
+  - date: '2003-08-21'
+    amending: pt:dre:654681:por
+    amending_title: Decreto-Lei n.º 186/2003
+    changes:
+    - Altera Artigo 2.º
+    - Revoga Artigo 1.º
+    - Revoga Artigo 3.º
+    - Revoga Artigo 4.º
+    - Revoga Artigo 5.º
+    - Revoga Artigo 6.º
+    - Revoga Artigo 7.º
+    - Revoga Artigo 8.º
+    - Revoga Artigo 9.º
+    - Revoga Artigo 10.º
+    - Revoga Artigo 11.º
+    - Revoga Artigo 12.º
+    - Revoga Artigo 13.º
+    - Revoga Artigo 14.º
+    - Revoga Artigo 15.º
+    - Revoga Artigo 16.º
+    - Revoga Artigo 17.º
+    - Revoga Artigo 18.º
+    - Revoga Artigo 19.º
+    - Revoga Artigo 20.º
+    - Revoga Artigo 21.º
+    - Revoga Artigo 22.º
+    - Revoga Artigo 23.º
+    - Revoga Artigo 24.º
+    - Revoga Artigo 25.º
+    - Revoga Artigo 26.º
+    - Revoga Artigo 27.º
+    - Revoga Anexo
+  - date: '2004-02-20'
+    amending: pt:dre:570303:por
+    amending_title: Decreto-Lei n.º 34/2004
+    changes:
+    - Altera Artigo 2.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/225/1999/06/22/p/dre/pt/html
@@ -68,19 +105,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/225/1999/06/22/p/dre/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-1012968500
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1999-1012968500
-  retrieved_at: '2026-12-20T10:05:24Z'
+  retrieved_at: '2026-12-27T10:54:21Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2026-11-27T00:00:00Z'
+  source_modified_at: '2026-12-23T00:00:00Z'
 integrity:
-  source_sha256: eb9d087549962fccf484eef0480e0643ab900726f10f3d1f70eab04c42d5b196
+  source_sha256: 27cd06243392d42dbc9d146e8e421669800cc7358932a06494a95447ca4c2305
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-20T10:05:24Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-225-99.versoes.json.
+  generated_at: '2026-12-27T10:54:21Z'
+  notes: 3 versão(ões); histórico completo em decreto-lei-225-99.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -108,6 +145,19 @@ relationships:
   label: Altera Artigo 2.º; Altera Artigo 8.º; Revoga Artigo 15.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276
   date: '2001-12-10'
+- type: amended_by
+  target: pt:dre:654681:por
+  label: Altera Artigo 2.º; Revoga Artigo 1.º; Revoga Artigo 3.º; Revoga Artigo 4.º; Revoga Artigo 5.º; Revoga Artigo 6.º;
+    Revoga Artigo 7.º; Revoga Artigo 8.º; Revoga Artigo 9.º; Revoga Artigo 10.º; Revoga Artigo 11.º; Revoga Artigo 12.º; Revoga
+    Artigo 13.º; Revoga Artigo 14.º; Revoga Artigo 15.º; Revoga Artigo 16.º; Revoga Artigo 17.º; Revoga Artigo 18.º; Revoga
+    Artigo 19.º; Revoga Artigo 20.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681
+  date: '2003-08-20'
+- type: amended_by
+  target: pt:dre:570303:por
+  label: Altera Artigo 2.º
+  source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2004-570303
+  date: '2004-02-19'
 - type: cites
   target: pt:dre:138777:por
   label: null
@@ -162,7 +212,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-20T10:05:24Z'
+  checked_at: '2026-12-27T10:54:21Z'
   warnings: []
   errors: []
 ---
@@ -189,33 +239,25 @@ Ao abrigo do disposto no n.º 1 do artigo 49.º do Decreto-Lei n.º 222/96, de 2
 
 A Direcção-Geral das Relações Económicas Internacionais (adiante designada DGREI) é o serviço do Ministério da Economia, dotado de autonomia administrativa, que, no domínio das relações económicas internacionais, contribui para a formulação de políticas e é responsável pela dinamização de acções numa lógica integrada, bem como pela coordenação e apoio técnico do Ministério da Economia em matérias relacionadas com a União Europeia e outras organizações internacionais de carácter económico.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 2.º — Atribuições
 
-1 - São atribuições da DGREI:
-
-a) Contribuir para a definição e execução das políticas que enquadram o relacionamento económico externo, em articulação com o Ministério dos Negócios Estrangeiros e com observância das suas competências próprias consignadas no Decreto-Lei n.º 48/94, de 24 de Fevereiro, apoiando o Ministério da Economia no acompanhamento da actividade das organizações internacionais de carácter económico, designadamente as respeitantes à Organização Mundial do Comércio, e na formulação e execução da política comercial da União Europeia;
-
-b) Contribuir para a internacionalização das empresas industriais, comerciais e de serviços, numa perspectiva de inserção dos movimentos de globalização dos mercados, articulando a respectiva projecção externa com os movimentos de investimento directo estrangeiro;
-
-c) Colaborar com outras entidades nas negociações de acordos de cooperação económica e apoiar o desenvolvimento da cooperação económica externa, bilateral e multilateral;
-
-d) [Revogada.]
-
-e) Desenvolver acções que promovam a articulação entre as políticas sectoriais coordenadas pelo Ministério da Economia e outras políticas relevantes do Governo com reflexos na competitividade e internacionalização da economia;
-
-f) Coordenar e dinamizar, em articulação com o Ministério dos Negócios Estrangeiros, a acção do Ministério da Economia no âmbito da União Europeia;
-
-g) Coordenar a representação do Ministério da Economia nas organizações internacionais de carácter económico no domínio das suas atribuições, nomeadamente através da participação nos comités e grupos de trabalho da Organização para a Cooperação e Desenvolvimento Económico.
+1 -  [Revogado.]
 
 2 - No âmbito das atribuições previstas no número anterior, caberá à DGREI:
 
 a) Assegurar um conhecimento actualizado das relações económicas internacionais e dos mecanismos de apoio, de origem nacional, comunitária ou multilateral, tendo presentes os interesses do tecido empresarial nacional e o objectivo de internacionalização das empresas;
 
-b) Promover a divulgação pelos agentes económicos de informação útil para a definição e formulação das respectivas estratégias empresariais;
+b) [Revogada.]
 
 c) Participar na actividade desenvolvida pelas instituições comunitárias e pelas organizações internacionais de carácter económico, sem prejuízo das competências atribuídas a outras entidades;
 
 d) Assegurar a representação no Conselho de Garantias Financeiras, criado pelo Decreto-Lei n.º 126/91, de 22 de Março.
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 34/2004 - Diário da República n.º 42/2004, Série I-A de 2004-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2004-570303), em vigor a partir de 2004-02-20.
+
+> Alterado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), em vigor a partir de 2001-12-15.
 
@@ -230,6 +272,8 @@ São órgãos da DGREI:
 a) O director-geral;
 
 b) O conselho administrativo.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 4.º — Director-geral
 
@@ -253,6 +297,8 @@ f) Representar a DGREI no Conselho de Garantias Financeiras.
 
 4 - O director-geral pode delegar as suas competências nos subdirectores-gerais.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 5.º — Conselho administrativo
 
 1 - O conselho administrativo é o órgão deliberativo da DGREI em matéria de gestão financeira e patrimonial, sendo constituído pelo:
@@ -262,6 +308,8 @@ a) Director-geral, que preside com voto de qualidade, sendo substituído, nas su
 b) Subdirector-geral que, para o efeito, for designado por despacho do director-geral;
 
 c) Director de Serviços Administrativos e Financeiros.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 6.º — Competências do conselho administrativo
 
@@ -285,6 +333,8 @@ h) Pronunciar-se sobre quaisquer assuntos de gestão financeira e patrimonial qu
 
 2 - O conselho administrativo pode delegar em qualquer dos seus membros a competência para a prática de actos de gestão ordinária.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 7.º — Funcionamento do conselho administrativo
 
 1 - O conselho administrativo reúne ordinariamente uma vez por mês e extraordinariamente sempre que convocado pelo seu presidente, só podendo deliberar quando se encontre presente a maioria dos seus membros.
@@ -292,6 +342,8 @@ h) Pronunciar-se sobre quaisquer assuntos de gestão financeira e patrimonial qu
 2 - O conselho administrativo obriga-se pela assinatura de dois dos seus membros, sendo um deles o presidente ou o seu substituto.
 
 3 - O conselho administrativo é secretariado por um funcionário da DGREI, sem direito a voto, a designar pelo director-geral, que elabora as respectivas actas.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 #### Secção II — Dos serviços
 
@@ -321,6 +373,8 @@ j) A Direcção de Serviços da Coordenação Comunitária, nas áreas do turism
 
 2 - A DGREI dispõe ainda de um Gabinete Jurídico e de um Núcleo para a Cooperação.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), em vigor a partir de 2001-12-15.
 
 ###### Artigo 9.º — Gabinete jurídico
@@ -336,6 +390,8 @@ c) Instruir os processos de contra-ordenação que decorram do quadro legal rela
 d) Exercer outras funções de natureza estritamente jurídica que lhe sejam atribuídas pela direcção, designadamente a instrução de processos disciplinares, de inquéritos ou outros.
 
 2 - O Gabinete Jurídico é dirigido por um director, equiparado a director de serviços.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 10.º — Núcleo para a Cooperação
 
@@ -354,6 +410,8 @@ e) Assegurar a representação do Ministério da Economia no Secretariado Execut
 f) Dinamizar a divulgação, junto das empresas portuguesas, dos instrumentos de cooperação disponíveis no âmbito da União Europeia.
 
 2 - O Núcleo para a Cooperação é dirigido por um director, equiparado a chefe de divisão para todos os efeitos legais.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 11.º — Direcção de Serviços Administrativos e Financeiros
 
@@ -433,6 +491,8 @@ p) Superintender no Núcleo de Reprografia.
 
 6 - A Divisão Financeira e de Administração Geral abrange uma Secção de Orçamento e Contabilidade com as funções constantes das alíneas a) a f), uma Secção de Expediente e Arquivo com as funções constantes das alíneas g) e h) e uma Secção de Aprovisionamento e Património com as funções constantes das alíneas i) a p).
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 12.º — Direcção de Serviços de Análise Económica e Estatística
 
 1 - Compete à Direcção de Serviços de Análise Económica e Estatística:
@@ -479,6 +539,8 @@ c) Assegurar o apoio estatístico às restantes direcções de serviços, promov
 
 d) Preparar a difusão da informação estatística relevante.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 13.º — Direcção de Serviços de Informação e Documentação
 
 1 - Compete à Direcção de Serviços de Informação e Documentação:
@@ -524,6 +586,8 @@ e) Assegurar a actividade do núcleo de composição gráfica, montagem, impress
 f) Gerir o parque gráfico que lhe está afecto;
 
 g) Fazer a gestão de consumíveis necessários à actividade gráfica.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 14.º — Direcção de Serviços de Informática
 
@@ -591,6 +655,8 @@ e) Programar e executar acções de formação para utilizadores finais dos meio
 
 f) Manter um ficheiro actualizado dos sistemas, seus periféricos e software de computação individual existentes na DGREI e propor a aquisição de novos equipamentos ou software.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 15.º — Direcção de Serviços de Licenciamento do Comércio Externo
 
 1 - Compete à Direcção de Serviços de Licenciamento do Comércio Externo:
@@ -635,6 +701,8 @@ b) Apreciar os pedidos relativos ao exercício da actividade de importação, ex
 
 c) Alimentar a base de dados relativa ao licenciamento do comércio externo de produtos industriais e estratégicos.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 > Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 315/2001 - Diário da República n.º 284/2001, Série I-A de 2001-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2001-576276), em vigor a partir de 2001-12-15.
 
 ###### Artigo 16.º — Direcção de Serviços das Relações Bilaterais e dos Instrumentos da Política Comercial Comum
@@ -671,6 +739,8 @@ b) Contribuir para a definição do interesse de Portugal nos processos relativo
 
 c) Assegurar a representação de Portugal nos respectivos comités da Comissão Europeia e grupos do Conselho cuja titularidade foi atribuída à DGREI.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 17.º — Direcção de Serviços das Organizações Internacionais Económicas
 
 1 - Compete à Direcção de Serviços das Organizações Internacionais Económicas:
@@ -698,6 +768,8 @@ a) Estudar e acompanhar a discussão do relacionamento entre a problemática do 
 b) Participar na negociação de acordos internacionais nestas matérias;
 
 c) Avaliar o impacte dos projectos de acordos internacionais no domínio dos novos temas do comércio internacional na economia portuguesa, contribuindo para a identificação dos interesses nacionais neste âmbito.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 18.º — Direcção de Serviços de Apoio à Internacionalização da Economia
 
@@ -753,6 +825,8 @@ c) Propor e avaliar propostas de ajustamento ou de alterações aos projectos em
 
 d) Elaborar os relatórios de acompanhamento dos projectos e formular propostas visando o aperfeiçoamento dos procedimentos em vigor.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 19.º — Direcção de Serviços da Coordenação Comunitária nas Áreas da Indústria e da Energia
 
 1 - Compete à Direcção de Serviços da Coordenação Comunitária nas Áreas da Indústria e da Energia:
@@ -779,6 +853,8 @@ a) Assegurar o apoio técnico da DGREI na preparação do Conselho de Ministros 
 
 b) Acompanhar os trabalhos relativos à implementação do Tratado da Carta Europeia de Energia.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 20.º — Direcção de Serviços da Coordenação Comunitária nas Áreas do Turismo e do Mercado Interno
 
 1 - Compete à Direcção de Serviços da Coordenação Comunitária nas Áreas do Turismo e do Mercado Interno:
@@ -803,6 +879,8 @@ b) Estudar e acompanhar a adopção e a implementação do normativo comunitári
 
 c) Prestar apoio técnico aos serviços e organismos do Ministério da Economia em matéria de transposição de directivas e da aplicação de outros actos normativos comunitários.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ### Capítulo III — Pessoal
 
 ###### Artigo 21.º — Quadro de pessoal
@@ -810,6 +888,8 @@ c) Prestar apoio técnico aos serviços e organismos do Ministério da Economia 
 1 - A DGREI dispõe do quadro de pessoal dirigente que consta do mapa anexo ao presente diploma, que dele faz parte integrante.
 
 2 - O quadro respeitante ao restante pessoal da DGREI necessário ao desempenho das suas funções será aprovado por portaria conjunta do Ministro das Finanças, do Ministro da Economia e do membro do Governo que tutela a Administração Pública.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ### Capítulo IV — Disposições transitórias e finais
 
@@ -827,6 +907,8 @@ b) Com a observância das habilitações legais, para a carreira e categoria que
 
 4 - Para efeitos de promoção e antiguidade, ao pessoal da DGREI abrangido pelo disposto na alínea b) do n.º 2 será contado na nova carreira ou categoria para que transite o tempo de serviço prestado na anterior, desde que haja comprovadamente exercido idênticas funções.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 23.º — Situações especiais
 
 1 - Mantêm-se válidas até ao respectivo termo, salvo despacho em contrário, a proferir pela entidade competente, no prazo de 30 dias após a transição para o novo quadro de pessoal, as requisições, destacamentos e comissões de serviço de pessoal da DGREI noutros serviços.
@@ -837,9 +919,13 @@ b) Com a observância das habilitações legais, para a carreira e categoria que
 
 4 - Os candidatos aprovados em concursos abertos ao abrigo do disposto no n.º 4 do artigo 46.º do Decreto-Lei n.º 222/96, de 25 de Novembro, para o quadro da ex-Direcção-Geral do Comércio e para os quadros dos ex-Gabinete de Estudos e Planeamento e ex-Gabinete de Assuntos Comunitários do ex-Ministério da Indústria e Energia serão providos no quadro da DGREI sempre que estejam em causa áreas funcionais integradas nas atribuições deste serviço.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 24.º — Comissões de serviço
 
 Os dirigentes da ex-Direcção-Geral do Comércio e dos ex-Gabinete de Estudos e Planeamento e ex-Gabinete de Assuntos Comunitários do ex-Ministério da Indústria e Energia cujas comissões de serviço cessaram com a publicação do Decreto-Lei n.º 222/96, de 25 de Novembro, e que se mantiveram no exercício de funções de gestão corrente desde a sua entrada em vigor, nos termos do disposto no n.º 3 do artigo 48.º desse diploma, continuarão no exercício de funções de gestão corrente até à tomada de posse dos novos dirigentes.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 25.º — Sucessão nos direitos e obrigações
 
@@ -855,9 +941,13 @@ Os dirigentes da ex-Direcção-Geral do Comércio e dos ex-Gabinete de Estudos e
 
 6 - As referências à ex-Direcção-Geral do Comércio, constantes dos diplomas legais relativos às matérias mencionadas nos n.os 1 e 2 deste artigo, consideram-se feitas à DGREI.
 
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
+
 ###### Artigo 26.º — Venda de publicações e prestação de serviços
 
 A DGREI pode vender publicações e prestar serviços ou informações remunerados, em qualquer suporte, no âmbito das suas atribuições.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 ###### Artigo 27.º — Receitas
 
@@ -868,6 +958,8 @@ a) O produto da venda de serviços e de publicações;
 b) As verbas ou subsídios que lhe foram concedidos por entidades públicas ou privadas, dependendo a respectiva aceitação da autorização do Ministro da Economia;
 
 c) Outras receitas que lhe sejam devidas por lei, contrato ou a qualquer outro titulo válido.
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 Visto e aprovado em Conselho de Ministros de 15 de Abril de 1999. - António Manuel de Oliveira Guterres - Jaime José Matos da Gama - António Carlos dos Santos - Jorge Paulo Sacadura Almeida Coelho - Vítor Manuel Sampaio Caetano Ramalho - José Mariano Rebelo Pires Gago.
 
@@ -884,5 +976,7 @@ O Primeiro-Ministro, António Manuel de Oliveira Guterres.
 ## Anexo — Mapa a que se refere o n.º 1 do artigo 21.º
 
 (ver mapa no documento original)
+
+> Revogado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 186/2003 - Diário da República n.º 191/2003, Série I-A de 2003-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2003-654681), em vigor a partir de 2003-08-21.
 
 > Retificado pelo/a [Declaração de Rectificação n.º 10-BF/99 - Diário da República n.º 177/1999, 2º Suplemento, Série I-A de 1999-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-bf-1999-402709), com efeitos a partir de 2000-02-03.

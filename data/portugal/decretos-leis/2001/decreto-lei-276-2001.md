@@ -42,11 +42,11 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2021-07-28'
+  consolidation_date: '2026-12-19'
 version_history:
   file: decreto-lei-276-2001.versoes.json
-  count: 9
-  source_lastmod: '2024-06-25'
+  count: 10
+  source_lastmod: '2026-12-23'
   versions:
   - date: '2001-10-17'
     amending: null
@@ -197,6 +197,14 @@ version_history:
     changes:
     - Altera Artigo 68.º
     - Altera Artigo 71.º
+  - date: '2026-12-19'
+    amending: pt:dre:1206704943:por
+    amending_title: Lei n.º 71-A/2026
+    changes:
+    - Altera Artigo 7.º
+    - Altera Artigo 8.º
+    - Altera Artigo 13.º
+    - Altera Artigo 68.º
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/276/2001/p/cons/20210129/pt/html
@@ -211,19 +219,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/276/2001/p/cons/20210129/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34555875
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2001-34555875
-  retrieved_at: '2026-12-20T10:34:37Z'
+  retrieved_at: '2026-12-27T10:54:24Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-12-23T00:00:00Z'
 integrity:
-  source_sha256: 89707db067b74d43e85e3a91547a14c26d560198cce397bfd8efb21746927ce6
+  source_sha256: 551c82ad1727757fd5e363df155a150fb5b64b6bc515204f73fbe4e25655c530
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-12-20T10:34:37Z'
-  notes: 9 versão(ões); histórico completo em decreto-lei-276-2001.versoes.json.
+  generated_at: '2026-12-27T10:54:24Z'
+  notes: 10 versão(ões); histórico completo em decreto-lei-276-2001.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -319,6 +327,11 @@ relationships:
   label: Altera Artigo 68.º; Altera Artigo 71.º
   source: https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595
   date: '2021-01-29'
+- type: amended_by
+  target: pt:dre:1206704943:por
+  label: Altera Artigo 7.º; Altera Artigo 8.º; Altera Artigo 13.º; Altera Artigo 68.º
+  source: https://diariodarepublica.pt/dr/detalhe/lei/71-a-2026-1206704943
+  date: '2026-12-18'
 - type: cites
   target: pt:dre:563986:por
   label: null
@@ -344,7 +357,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-20T10:34:37Z'
+  checked_at: '2026-12-27T10:54:24Z'
   warnings: []
   errors: []
 ---
@@ -753,6 +766,10 @@ Considera-se abandono de animais de companhia a não prestação de cuidados no 
 
 4 - É proibido utilizar animais para fins didácticos e lúdicos, de treino, filmagens, exibições, publicidade ou actividades semelhantes, na medida em que daí resultem para eles dor ou sofrimentos consideráveis, salvo experiência científica de comprovada necessidade e justificada nos termos da lei.
 
+5 - Os animais de companhia não podem ser deixados sem vigilância compatível com as suas necessidades fisiológicas e etológicas por período suscetível de comprometer o seu bem-estar, saúde ou segurança.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 71-A/2026 - Diário da República n.º 244/2026, Suplemento, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/lei/71-a-2026-1206704943), em vigor a partir de 2026-12-19.
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 315/2003 - Diário da República n.º 290/2003, Série I-A de 2003-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2003-432864), em vigor a partir de 2003-12-22
 
 ###### Artigo 8.º — Condições dos alojamentos
@@ -770,6 +787,10 @@ b) A fuga e refúgio de animais sujeitos a agressão por parte de outros;
 4 - As estruturas físicas das instalações, todo o equipamento nelas introduzido e a vegetação não podem representar nenhum tipo de ameaça ao bem-estar dos animais, designadamente não podem possuir objectos ou equipamentos perigosos para os animais.
 
 5 - As instalações devem ser equipadas de acordo com as necessidades específicas dos animais que albergam, com materiais e equipamento que estimulem a expressão do repertório de comportamentos naturais, nomeadamente material para substrato, cama ou ninhos, ramos, buracos, locais para banhos e outros quaisquer adequados ao fim em vista.
+
+6 - A violação do disposto nos números anteriores constitui contraordenação, prevista na alínea f), n.º 1, do artigo 68.º, sem prejuízo da eventual responsabilidade civil ou criminal a que houver lugar nos termos gerais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 71-A/2026 - Diário da República n.º 244/2026, Suplemento, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/lei/71-a-2026-1206704943), em vigor a partir de 2026-12-19.
 
 ###### Artigo 9.º — Factores ambientais
 
@@ -829,7 +850,9 @@ As instalações dos alojamentos referidos nas alíneas p) a t) do n.º 1 do art
 
 4 - O manuseamento dos animais deve ser feito de forma a não lhes causar quaisquer dores, sofrimento ou distúrbios desnecessários.
 
-5 - Quando houver necessidade de recorrer a meios de contenção, não devem estes causar ferimentos, dores ou angústia desnecessária aos animais.
+5 - Quando seja necessário recorrer a meios de contenção ou de treino, estes não devem causar ferimentos, dor ou angústia desnecessários aos animais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 71-A/2026 - Diário da República n.º 244/2026, Suplemento, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/lei/71-a-2026-1206704943), em vigor a partir de 2026-12-19.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 315/2003 - Diário da República n.º 290/2003, Série I-A de 2003-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2003-432864), em vigor a partir de 2003-12-22
 
@@ -1469,6 +1492,8 @@ k) A recusa de transporte de animais que se encontrem nas condições estabeleci
 
 l) A exposição de animais em contrariedade com o disposto no n.º 3 do artigo 55.º
 
+m) O maneio ou a contenção de animais de companhia em violação das condições fixadas no presente diploma.
+
 2 - Constitui contraordenação económica muito grave, punível nos termos do RJCE:
 
 a) A violação do disposto nos n.os 3 e 4 do artigo 2.º;
@@ -1494,6 +1519,8 @@ h) A publicidade ou venda de animais selvagens em contrariedade com o disposto n
 5 - (Revogado.)
 
 6 - Sem prejuízo dos montantes máximos fixados, a coima deverá, sempre que possível, exceder o benefício económico que o agente retirou da prática do acto ilícito.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 71-A/2026 - Diário da República n.º 244/2026, Suplemento, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/lei/71-a-2026-1206704943), em vigor a partir de 2026-12-19.
 
 > Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 

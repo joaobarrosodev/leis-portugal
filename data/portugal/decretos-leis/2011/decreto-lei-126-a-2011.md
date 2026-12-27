@@ -91,18 +91,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/126-a/2011/p/cons/20150206/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-56934606
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2011-56934606
-  retrieved_at: '2026-10-22T11:55:20Z'
+  retrieved_at: '2026-12-27T11:08:50Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 1e92bc858c501cd841231795a7ec8daa9f2ab3726c5ed6eb15632b2a3719b5ca
+  source_sha256: cc20947a0b88b032d3a90b7bbe217dee03511ab6625b563286ca95d02cc3ba1e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:55:20Z'
+  generated_at: '2026-12-27T11:08:50Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-126-a-2011.versoes.json.
 reuse:
   status: permitted
@@ -229,14 +229,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:55:20Z'
+  checked_at: '2026-12-27T11:08:50Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 126-A/2011
-
-Decreto-Lei n.º 126-A/2011
 
 de 29 de Dezembro
 

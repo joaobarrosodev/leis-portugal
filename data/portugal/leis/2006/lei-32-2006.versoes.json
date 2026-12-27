@@ -3,7 +3,7 @@
  "id": "pt:dre:539239:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2006-34529775",
  "dre_path": "/dr/detalhe/lei/32-2006-539239",
- "source_lastmod": "2024-06-25",
+ "source_lastmod": "2026-12-21",
  "versions": [
   {
    "date": "2006-07-26",
@@ -747,8 +747,92 @@
     "49327175",
     "49327275",
     "49327375"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "future": true,
+   "acts": [
+    {
+     "id": "pt:dre:1206154011:por",
+     "title": "Decreto-Lei n.º 233/2026",
+     "published": "2026-12-18",
+     "dre_path": "/dr/detalhe/decreto-lei/233-2026-1206154011"
+    }
    ],
-   "acts_without_text_change": []
+   "changes": [
+    "Altera Artigo 23.º"
+   ],
+   "fragments": [
+    "49321275",
+    "49321375",
+    "49321475",
+    "75184981",
+    "75184982",
+    "74734713",
+    "75184983",
+    "122472383",
+    "74734715",
+    "175984733",
+    "49322275",
+    "74734716",
+    "49322475",
+    "107738320",
+    "107738321",
+    "107738322",
+    "175984737",
+    "175984744",
+    "175984745",
+    "175984747",
+    "175984746",
+    "175984748",
+    "175984749",
+    "175984750",
+    "49323375",
+    "74734717",
+    "74734718",
+    "49323675",
+    "174302690",
+    "174302692",
+    "1206617975",
+    "49323975",
+    "49324075",
+    "74734719",
+    "49324275",
+    "49324375",
+    "49324475",
+    "49324575",
+    "49324675",
+    "49324775",
+    "75184988",
+    "74734720",
+    "49325075",
+    "49325175",
+    "49325275",
+    "49325375",
+    "75184989",
+    "49325575",
+    "49325675",
+    "49325775",
+    "49325875",
+    "175984735",
+    "49326075",
+    "49326175",
+    "49326275",
+    "174302694",
+    "174302695",
+    "174302696",
+    "49326475",
+    "75184991",
+    "49326675",
+    "49326775",
+    "49326875",
+    "49326975",
+    "49327075",
+    "49327175",
+    "49327275",
+    "49327375"
+   ]
   }
  ],
  "fragments": {
@@ -1707,6 +1791,17 @@
     "Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/25-2016-75177806), em vigor a partir de 2016-09-01"
    ],
    "markdown": "###### Artigo 39.º — Gestação de substituição\n\n1 - Quem, enquanto beneficiário, concretizar contratos de gestação de substituição a título oneroso é punido com pena de prisão até 2 anos ou pena de multa até 240 dias.\n\n2 - Quem, enquanto gestante de substituição, concretizar contratos de gestação de substituição a título oneroso é punido com pena de multa até 240 dias.\n\n3 - Quem, enquanto beneficiário, concretizar contratos de gestação de substituição, a título gratuito, fora dos casos previstos nos n.os 2, 4, 5, 7 e 8 do artigo 8.º é punido com pena de prisão até 1 ano ou pena de multa até 120 dias.\n\n4 - Quem, enquanto gestante de substituição, concretizar contratos de gestação de substituição, a título gratuito, fora dos casos previstos nos n.os 2, 4, 5, 7 e 8 do artigo 8.º é punido com pena de multa até 120 dias.\n\n5 - Quem promover, por qualquer meio, designadamente através de convite direto ou por interposta pessoa, ou de anúncio público, a celebração de contratos de gestação de substituição fora dos casos previstos nos n.os 2, 4, 5, 7 e 8 do artigo 8.º é punido com pena de prisão até 2 anos.\n\n6 - Quem, em qualquer circunstância, retirar benefício económico da celebração de contratos de gestação de substituição ou da sua promoção, por qualquer meio, designadamente através de convite direto ou por interposta pessoa, ou de anúncio público, é punido com pena de prisão até 5 anos.\n\n7 - A tentativa é punível.\n\n> Alterado pelo/a Artigo 3.º do/a [Lei n.º 90/2021 - Diário da República n.º 242/2021, Série I de 2021-12-16](https://diariodarepublica.pt/dr/detalhe/lei/90-2021-175983728), em vigor a partir de 2022-01-01\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2016 - Diário da República n.º 160/2016, Série I de 2016-08-22](https://diariodarepublica.pt/dr/detalhe/lei/25-2016-75177806), em vigor a partir de 2016-09-01"
+  },
+  "1206617975": {
+   "fragment_id": "37439575",
+   "type": 11,
+   "heading": "Artigo 23.º — Paternidade",
+   "in_force_from": "2027-01-01",
+   "changed_by": [
+    "Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2026-1206154011), em vigor a partir de 2027-01-01.",
+    "Alterado pelo/a Artigo 2.º do/a [Lei n.º 72/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/72-2021-174244807), em vigor a partir de 2021-11-13."
+   ],
+   "markdown": "###### Artigo 23.º — Paternidade\n\n1 - Se, em virtude da inseminação realizada nos termos previstos nos artigos anteriores, resultar gravidez da mulher inseminada, a criança que vier a nascer é havida como filha do falecido.\n\n2 - Se a inseminação post mortem ocorrer em violação do disposto nos artigos anteriores, a criança que vier a nascer é havida como filha do falecido, sem prejuízo do disposto nos n.os 3 e 7.\n\n3 - Cessa o disposto no número anterior se, à data da inseminação, a mulher tiver contraído casamento ou viver há pelo menos dois anos em união de facto com homem que, nos termos do artigo 14.º, dê o seu consentimento a tal acto, caso em que se aplica o disposto no n.º 3 do artigo 1839.º do Código Civil.\n\n4 - O disposto no número anterior não prejudica o direito de conhecimento da identidade genética por parte da criança que vier a nascer.\n\n5 - Existindo consentimento para a possibilidade de inseminação post mortem, a herança do progenitor falecido não pode ser objeto de partilha durante os três anos seguintes à abertura da sucessão ou até ao nascimento completo e com vida do nascituro, caso esteja pendente a realização dos procedimentos de inseminação permitidos nos termos do n.º 5 do artigo 22.º\n\n6 - Nos casos previstos no número anterior, a herança é posta em administração, nos termos da legislação aplicável.\n\n7 - A realização de procedimentos de inseminação post mortem sem consentimento do dador e que prejudiquem interesses patrimoniais de terceiros, designadamente direitos sucessórios, faz incorrer os seus autores no dever de indemnizar, sem prejuízo da efetivação da responsabilidade criminal prevista na presente lei.\n\n> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 233/2026 - Diário da República n.º 244/2026, Série I de 2026-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2026-1206154011), em vigor a partir de 2027-01-01.\n\n> Alterado pelo/a Artigo 2.º do/a [Lei n.º 72/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/72-2021-174244807), em vigor a partir de 2021-11-13."
   }
  }
 }

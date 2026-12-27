@@ -40,23 +40,18 @@ notes: []
 language: por
 version:
   kind: consolidated
-  label: 'Versão consolidada pelo leis-portugal, sem valor oficial: alterações aplicadas com um LLM e verificadas às cegas'
+  label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2007-12-28'
+  consolidation_date: '2007-10-29'
 version_history:
   file: decreto-lei-357-2007.versoes.json
-  count: 2
+  count: 1
   source_lastmod: '2024-06-25'
   versions:
   - date: '2007-10-29'
     amending: null
     amending_title: null
     changes: []
-  - date: '2007-12-28'
-    amending: pt:dre:628024:por
-    amending_title: Declaração de Rectificação n.º 117/2007
-    changes:
-    - Altera Artigo Anexo A
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/357/2007/p/cons/20071228/pt/html
@@ -71,7 +66,7 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/357/2007/p/cons/20071228/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-64359516
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-64359516
-  retrieved_at: '2026-10-22T11:57:14Z'
+  retrieved_at: '2026-12-27T11:11:23Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -82,9 +77,8 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:14Z'
-  notes: 'Texto em vigor consolidado pelo leis-portugal sobre a versão consolidada pelo DRE de 2007-10-29 com as alterações
-    publicadas em: Declaração de Rectificação n.º 117/2007. Método e verificação: consolidacao/README.md e consolidacao/piloto/portugal/decretos-leis/2007/decreto-lei-357-2007.alteracoes.json'
+  generated_at: '2026-12-27T11:11:23Z'
+  notes: 1 versão(ões); histórico completo em decreto-lei-357-2007.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -137,7 +131,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:14Z'
+  checked_at: '2026-12-27T11:11:23Z'
   warnings: []
   errors: []
 ---
@@ -374,7 +368,7 @@ Conclusão e certificação do ensino secundário pela via escolar com afectaç�
 
 TABELA I
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/2007/12/25000/0911009111.pdf)
+(ver documento original)
 
 TABELA II
 
@@ -387,8 +381,6 @@ TABELA III
 Classificação nacional das áreas de educação e formação
 
 (ver documento original)
-
-> Alterado pelo/a [Declaração de Rectificação n.º 117/2007](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-2007-628024), publicado em 2007-12-28.
 
 ## Anexo B — Conclusão e certificação generalista/indiferenciada de nível secundário de educação
 

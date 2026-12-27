@@ -78,18 +78,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/39/2006/p/cons/20170126/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-64297616
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-64297616
-  retrieved_at: '2026-10-22T11:57:11Z'
+  retrieved_at: '2026-12-27T11:11:12Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 5b1f5c6dbf3aa7c95cc1f925e5a738c9ce7c560a13b68930bfa8aa58c6287b9b
+  source_sha256: c24788f4200fd08fd45ad6ee0fc9eb4ac4f6d13220ff4e6b90d2f5b3ef80c820
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:11Z'
+  generated_at: '2026-12-27T11:11:12Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-39-2006.versoes.json.
 reuse:
   status: permitted
@@ -134,16 +134,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:11Z'
+  checked_at: '2026-12-27T11:11:12Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 39/2006
-
-Decreto-Lei n.º 39/2006
-
-de 20 de Fevereiro
 
 A escolarização e a qualificação da população portuguesa constituem condições imprescindíveis para o crescimento económico sustentado, para a melhoria da qualidade do emprego e para a coesão social. Nesta perspectiva, promover a qualificação e a inovação do funcionamento do sistema de formação profissional representa um imperativo que exige o activo envolvimento de todos aqueles que neste domínio assumem responsabilidades.
 
@@ -168,6 +164,8 @@ O presente decreto-lei foi objecto de apreciação e discussão públicas, nos t
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 14/2017 - Diário da República n.º 19/2017, Série I de 2017-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2017-105808927), em vigor a partir de 2017-01-27
 
 ###### Artigo 1.º — Objecto
 

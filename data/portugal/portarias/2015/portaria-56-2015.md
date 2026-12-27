@@ -43,10 +43,10 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2023-02-28'
+  consolidation_date: '2026-12-27'
 version_history:
   file: portaria-56-2015.versoes.json
-  count: 9
+  count: 10
   source_lastmod: '2024-06-25'
   versions:
   - date: '2015-02-27'
@@ -107,6 +107,11 @@ version_history:
     - Altera Artigo 13.º
     - Altera Anexo II
     - Altera Anexo III
+  - date: '2026-12-27'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/port/56/2015/p/cons/20230329/pt/html
@@ -121,19 +126,19 @@ source:
   metadata_url: https://data.dre.pt/eli/port/56/2015/p/cons/20230329/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-67647882
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-67647882
-  retrieved_at: '2026-10-22T12:00:37Z'
+  retrieved_at: '2026-12-27T11:17:32Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 156bf6911f55030b21a76e14d9b4632951a904585ea32a6dd593534973d9538b
+  source_sha256: 3643ce7ac5b038fbdae4247b76f27178ddae73685779c1b6f446d945f1db572e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:37Z'
-  notes: 9 versão(ões); histórico completo em portaria-56-2015.versoes.json.
+  generated_at: '2026-12-27T11:17:32Z'
+  notes: 10 versão(ões); histórico completo em portaria-56-2015.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -274,16 +279,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:37Z'
+  checked_at: '2026-12-27T11:17:32Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 56/2015
-
-Portaria n.º 56/2015
-
-de 27 de fevereiro
 
 O Decreto-Lei n.º 137/2014, de 12 de setembro, que estabelece o modelo de governação dos fundos europeus estruturais e de investimento (FEEI), entre os quais se inclui o Fundo Europeu Agrícola e de Desenvolvimento Rural (FEADER), determinou a estruturação operacional deste fundo em três programas de desenvolvimento rural (PDR), um para o continente, designado PDR 2020, outro para a região autónoma dos Açores, designado PRORURAL+, e outro para a região autónoma da Madeira, designado PRODERAM 2020.
 
@@ -463,13 +464,15 @@ O apoio previsto no presente capítulo assume a forma de subvenção anual, não
 
 3 - As superfícies de pousio são consideradas elegíveis para pagamento até ao limite máximo de duas vezes as superfícies semeadas com culturas temporárias.
 
-4 - As superfícies forrageiras de sequeiro são consideradas na totalidade desde que a exploração agrícola mantenha, durante o período de retenção para cada espécie, um encabeçamento de bovinos, ovinos, suínos e equídeos, em pastoreio, do próprio, expressos em CN por ha de superfície forrageira, igual ou superior a 0,2.
+4 - As superfícies forrageiras de sequeiro são consideradas na totalidade desde que a exploração agrícola mantenha, durante o período de retenção para cada espécie, um encabeçamento de bovinos, ovinos, caprinos, suínos e equídeos, em pastoreio, do próprio, expressos em CN por ha de superfície forrageira, igual ou superior a 0,2.
 
 5 - Caso o beneficiário não cumpra o encabeçamento previsto no número anterior devido aos casos de força maior referidos nas alíneas g), h) e i) do n.º 2 do artigo 33.º, mantém o direito à totalidade do pagamento das superfícies forrageiras.
 
 6 - Caso o montante total das candidaturas apresentadas exceda a dotação orçamental disponível, os montantes do apoio a conceder por beneficiário são objeto de rateio, reduzindo-se proporcionalmente em função do excesso verificado.
 
 7 - Quando se verifiquem situações de seca extrema ou severa reconhecidas pelas autoridades nacionais competentes, o nível de encabeçamento referido no n.º 4 passa para um mínimo de 0,1 CN/ha de superfície forrageira.
+
+> Retificado pelo/a [Declaração de Retificação n.º 8/2023 - Diário da República n.º 63/2023, Série I de 2023-03-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/8-2023-211131298), produz efeitos a partir de 2023-02-28
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 54-K/2023 - Diário da República n.º 41/2023, 1º Suplemento, Série I de 2023-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/54-k-2023-207942905), em vigor a partir de 2023-02-28, produz efeitos a partir de 2023-01-01
 

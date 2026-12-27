@@ -52,7 +52,7 @@ version_history:
     amending: null
     amending_title: null
     changes: []
-  - date: '2018-02-13'
+  - date: '2018-01-01'
     amending: pt:dre:108010873:por
     amending_title: Lei n.º 77/2017
     changes:
@@ -123,18 +123,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/96/2013/p/cons/20260505/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-34580675
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-34580675
-  retrieved_at: '2026-10-22T11:54:21Z'
+  retrieved_at: '2026-12-27T11:07:10Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 87d54a575e898f750e0c1e329e30c4672daaee6569aebed6114a4291a2be8260
+  source_sha256: c85085bbb14e937437a1e5311e2a167575ca3fe988385e67a3ac21bc908c3aed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:54:21Z'
+  generated_at: '2026-12-27T11:07:10Z'
   notes: 5 versão(ões); histórico completo em decreto-lei-96-2013.versoes.json.
 reuse:
   status: permitted
@@ -235,7 +235,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:54:21Z'
+  checked_at: '2026-12-27T11:07:10Z'
   warnings: []
   errors: []
 ---
@@ -304,19 +304,19 @@ c) Que isoladas ou agregadas a outras áreas arborizadas, rearborizadas ou prove
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2019-118051705), em vigor a partir de 2019-01-22
 
-> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 3.º — Definições
 
 Para efeitos do presente decreto-lei entende-se por:
 
-a) 'Arborização', ação de instalar árvores de espécies florestais, por sementeira ou plantação, em terrenos que não tenham sido ocupados por floresta nos últimos 10 anos;
+a) «Arborização», ação de instalar árvores de espécies florestais, por sementeira ou plantação, em terrenos que não tenham sido ocupados por floresta nos últimos 10 anos;
 
-b) 'Povoamento florestal', terreno com área maior ou igual a 0,5 hectares e largura maior ou igual a 20 metros onde se verifica a presença de árvores florestais que tenham atingido, ou com capacidade para atingir, uma altura superior a 5 metros e um grau de coberto maior ou igual a 10 %;
+b) «Povoamento florestal», terreno com área maior ou igual a 0,5 hectares e largura maior ou igual a 20 metros onde se verifica a presença de árvores florestais que tenham atingido, ou com capacidade para atingir, uma altura superior a 5 metros e um grau de coberto maior ou igual a 10 %;
 
-c) 'Rearborização', ação de reinstalar árvores de espécies florestais, por sementeira ou plantação, em terrenos que já tenham sido ocupados por floresta, nos últimos 10 anos.
+c) «Rearborização», ação de reinstalar árvores de espécies florestais, por sementeira ou plantação, em terrenos que já tenham sido ocupados por floresta, nos últimos 10 anos.
 
-> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 3.º-A — Arborizações e rearborizações com espécies do género Eucalyptus spp.
 
@@ -352,7 +352,7 @@ e) Realizadas em zonas onde não constituam manchas contínuas desta espécie ou
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2019-118051705), em vigor a partir de 2019-01-22
 
-> Aditado pelo/a Artigo 3.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 3.º-B — Projetos de compensação
 
@@ -364,7 +364,7 @@ e) Realizadas em zonas onde não constituam manchas contínuas desta espécie ou
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2019-118051705), em vigor a partir de 2019-01-22
 
-> Aditado pelo/a Artigo 3.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 4.º — Autorização prévia
 
@@ -392,7 +392,7 @@ f) Com recurso a espécies do género Eucalyptus spp.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2020 - Diário da República n.º 126/2020, Série I de 2020-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2020-136990467), em vigor a partir de 2020-12-28
 
-> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 5.º — Comunicação prévia
 
@@ -422,7 +422,7 @@ b) Quando se encontrem previstas em plano de gestão florestal aprovado em decis
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2020 - Diário da República n.º 126/2020, Série I de 2020-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2020-136990467), em vigor a partir de 2020-12-28
 
-> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 6.º — Dispensa de autorização e de comunicação prévia
 
@@ -436,7 +436,7 @@ b) Quando se encontrem previstas em plano de gestão florestal aprovado em decis
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 32/2020 - Diário da República n.º 126/2020, Série I de 2020-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2020-136990467), em vigor a partir de 2020-12-28
 
-> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 7.º — Autorização e comunicação prévia
 
@@ -462,7 +462,7 @@ b) Termo de responsabilidade a emitir pelo autor do projeto ou da ficha de proje
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2020 - Diário da República n.º 126/2020, Série I de 2020-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2020-136990467), em vigor a partir de 2020-12-28
 
-> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 8.º — Sistema de informação
 
@@ -492,7 +492,7 @@ f) A consulta dos dados relativos às ações de arborização e rearborização
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2019-118051705), em vigor a partir de 2019-01-22
 
-> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 9.º — Consultas e pareceres
 
@@ -510,7 +510,7 @@ f) A consulta dos dados relativos às ações de arborização e rearborização
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2020 - Diário da República n.º 126/2020, Série I de 2020-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2020-136990467), em vigor a partir de 2020-12-28
 
-> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 10.º — Decisão
 
@@ -542,7 +542,7 @@ h) As normas e boas práticas de preparação de solo, bem como as condicionante
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2020 - Diário da República n.º 126/2020, Série I de 2020-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2020-136990467), em vigor a partir de 2020-12-28
 
-> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 11.º — Deferimento tácito
 
@@ -568,13 +568,13 @@ d) Em áreas submetidas ao Regime Florestal, nos termos do Decreto de 24 de deze
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2020 - Diário da República n.º 126/2020, Série I de 2020-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2020-136990467), em vigor a partir de 2020-12-28
 
-> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 12.º — Rede Nacional de Áreas Protegidas e Rede Natura 2000
 
 As ações de arborização e rearborização com espécies florestais autorizadas nos termos do presente decreto-lei dispensam todas as autorizações e pareceres com o mesmo objeto previstos nos instrumentos jurídicos aplicáveis à Rede Nacional de Áreas Protegidas e Rede Natura 2000 inseridas no Sistema Nacional de Áreas Classificadas.
 
-> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 12.º-A — Arranque de plantas ilegais
 
@@ -618,7 +618,7 @@ c) Realizadas em desconformidade com comunicação prévia apresentada nos termo
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2019-118051705), em vigor a partir de 2019-01-22
 
-> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 14.º — Programa de recuperação
 
@@ -638,7 +638,7 @@ c) Realizadas em desconformidade com comunicação prévia apresentada nos termo
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2019-118051705), em vigor a partir de 2019-01-22
 
-> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 14.º-A — Embargo
 
@@ -656,7 +656,7 @@ c) Realizadas em desconformidade com comunicação prévia apresentada nos termo
 
 7 - No caso de as ações estarem a ser executadas por pessoa coletiva, o embargo e o respetivo auto são ainda comunicados para a respetiva sede social ou representação em território nacional.
 
-> Aditado pelo/a Artigo 3.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 14.º-B — Obrigação de quem executa
 
@@ -712,7 +712,7 @@ n) O incumprimento da verificação a que se refere o n.º 1 do artigo 14.º-B.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2019-118051705), em vigor a partir de 2019-01-22
 
-> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 16.º — Sanções acessórias
 
@@ -758,7 +758,7 @@ e) 35 % para o Estado.
 
 3 - Os pedidos de autorização de licenciamento ou parecer relativos a ações de arborização e rearborização com espécies florestais que se encontrem em instrução ou não estejam decididos à data da entrada em vigor do presente decreto-lei regem-se pela lei em vigor à data da sua apresentação.
 
-> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 20.º — Regulamentação
 
@@ -816,7 +816,7 @@ h) A Portaria n.º 513/89, de 6 de julho;
 
 i) A Portaria n.º 528/89, de 11 de julho.
 
-> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-01-01.
 
 ###### Artigo 23.º — Entrada em vigor
 

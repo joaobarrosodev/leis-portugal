@@ -84,18 +84,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/235/2008/p/cons/20191203/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-67115259
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-67115259
-  retrieved_at: '2026-10-22T11:59:05Z'
+  retrieved_at: '2026-12-27T11:14:19Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 46d2e0c0204355686d3b390c429025bc0afb4a0457f456aaf2c816b1e24eef63
+  source_sha256: c09fe62f36ae4953025c9b1eae53585ba6653539254c4195b5bf834e93408ad8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:05Z'
+  generated_at: '2026-12-27T11:14:19Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-235-2008.versoes.json.
 reuse:
   status: permitted
@@ -148,14 +148,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:05Z'
+  checked_at: '2026-12-27T11:14:19Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 235/2008
-
-Decreto-Lei n.º 235/2008
 
 de 3 de Dezembro
 

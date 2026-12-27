@@ -98,18 +98,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/178/2012/p/cons/20180302/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-67175429
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-67175429
-  retrieved_at: '2026-10-22T11:59:13Z'
+  retrieved_at: '2026-12-27T11:14:34Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: aeed58cc8d60a18ddfc5a56d121c1e980fe8a2b1de8e3bdbcc00a5bdab830ac6
+  source_sha256: b80a438d60bbfae55e1066eb3a15b539d394cd00e941a7739e86dcae51f7ab09
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:13Z'
+  generated_at: '2026-12-27T11:14:34Z'
   notes: 3 versão(ões); histórico completo em decreto-lei-178-2012.versoes.json.
 reuse:
   status: permitted
@@ -167,14 +167,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:13Z'
+  checked_at: '2026-12-27T11:14:34Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 178/2012
-
-Decreto-Lei n.º 178/2012
 
 de 3 de agosto
 
@@ -197,6 +195,8 @@ Assim:
 Nos termos do disposto na alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
 > Nota: [Lei n.º 8/2018 - Diário da República n.º 44/2018, Série I de 2018-03-02](https://diariodarepublica.pt/dr/detalhe/lei/8-2018-114796179) O Decreto-Lei n.º 178/2012, de 3 de agosto é revogado, sem prejuízo do disposto no n.º 3 do artigo 35.º da mesma Lei. Os procedimentos de Sistema de Recuperação de Empresas por Via Extrajudicial (SIREVE), regulados pelo Decreto-Lei n.º 178/2012, de 3 de agosto, alterado pelo Decreto-Lei n.º 26/2015, de 6 de fevereiro, que estejam em curso sem que tenha sido celebrado acordo, podem ser concluídos ao abrigo do regime em que foram desencadeados, nos termos e prazos estipulados no referido diploma.
+
+> Revogado pelo/a Artigo 36.º do/a [Lei n.º 8/2018 - Diário da República n.º 44/2018, Série I de 2018-03-02](https://diariodarepublica.pt/dr/detalhe/lei/8-2018-114796179), em vigor a partir de 2018-03-03
 
 ###### Artigo 1.º — Objeto
 

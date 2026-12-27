@@ -108,18 +108,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/98/2007/p/cons/20250326/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-66756864
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-66756864
-  retrieved_at: '2026-10-22T11:58:13Z'
+  retrieved_at: '2026-12-27T11:12:57Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 8e93c15bb8604430dd41d1f3d04a99f5e3021900f3cd6903266bd80bf0afe621
+  source_sha256: 1671cd41345fc92d37b10cc3ba52b53c0ca7965a64c3bef7e67573f9a79c7c15
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:58:13Z'
+  generated_at: '2026-12-27T11:12:57Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-98-2007.versoes.json.
 reuse:
   status: permitted
@@ -169,16 +169,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:58:13Z'
+  checked_at: '2026-12-27T11:12:57Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 98/2007
-
-Decreto-Lei n.º 98/2007
-
-de 2 de Abril
 
 O presente decreto-lei aprova um novo regime de incentivo à leitura e ao acesso à informação, directamente dirigido aos potenciais consumidores de publicações periódicas de informação geral de âmbito regional. Este regime de incentivo à leitura fixa um regime proporcionado de partilha dos custos do envio postal de publicações periódicas, que leva a cabo uma ponderação entre a necessidade de intervenção do Estado na divulgação da cultura e da identidade portuguesas e, por outro lado, o incremento de novos suportes destinados à divulgação de conteúdos informativos.
 

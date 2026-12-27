@@ -42,16 +42,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2014-09-09'
+  consolidation_date: '2026-12-27'
 version_history:
   file: decreto-lei-136-2014.versoes.json
-  count: 1
+  count: 2
   source_lastmod: '2024-06-25'
   versions:
   - date: '2014-09-09'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-27'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/dec-lei/136/2014/p/cons/20141110/pt/html
@@ -66,19 +71,19 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/136/2014/p/cons/20141110/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-58869134
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2014-58869134
-  retrieved_at: '2026-10-22T11:56:03Z'
+  retrieved_at: '2026-12-27T11:09:33Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 5ce50eb606cfe554f7ec61ab39c1f06e678f0cfdde7b3765e864b44ec6adf19f
+  source_sha256: dabd8ba25310551d9f51c3d984f372c543f360b1efb6151e0f1e11aaa67822f5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:56:03Z'
-  notes: 1 versão(ões); histórico completo em decreto-lei-136-2014.versoes.json.
+  generated_at: '2026-12-27T11:09:33Z'
+  notes: 2 versão(ões); histórico completo em decreto-lei-136-2014.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -163,16 +168,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:56:03Z'
+  checked_at: '2026-12-27T11:09:33Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 136/2014
-
-Decreto-Lei n.º 136/2014
-
-de 9 de setembro
 
 O Decreto-Lei n.º 555/99, de 16 de dezembro, que estabelece o regime jurídico da urbanização e edificação (RJUE), tem sofrido alterações significativas com o propósito de promover uma simplificação legislativa e de reduzir os tempos inerentes aos processos de licenciamento, redesenhando, assim, um processo administrativo complexo e nem sempre percetível para o cidadão e para as empresas.
 
@@ -564,9 +565,9 @@ a) Quando as entidades consultadas verificarem que existem omissões ou irregula
 
 b) Quando as entidades consultadas estejam, por força de compromissos assumidos no âmbito de tratados internacionais, ou de obrigação decorrente da legislação comunitária, sujeitas à obtenção de parecer prévio de entidade sediada fora do território nacional, devendo essa circunstância ser comunicada à CCDR e não podendo a suspensão ter uma duração superior a 20 dias.
 
-6 - (Anterior n.º 5).
+6 -  Caso não existam posições divergentes entre as entidades consultadas, a CCDR toma a decisão final no prazo de cinco dias a contar do fim do prazo previsto no n.º 3.
 
-7 - Caso existam pareceres negativos das entidades consultadas, a CCDR promove uma reunião, preferencialmente por videoconferência, a realizar no prazo de 10 dias a contar do último parecer recebido dentro do prazo fixado nos termos do n.º 4, com todas as entidades e com o requerente, tendo em vista obter uma solução concertada que permita ultrapassar as objeções formuladas, e toma decisão final vinculativa no prazo de 10 dias.
+7 - Caso existam pareceres negativos das entidades consultadas, a CCDR promove uma reunião, preferencialmente por videoconferência, a realizar no prazo de 10 dias a contar do último parecer recebido dentro do prazo fixado nos termos do n.º 3, com todas as entidades e com o requerente, tendo em vista obter uma solução concertada que permita ultrapassar as objeções formuladas, e toma decisão final vinculativa no prazo de 10 dias.
 
 8 - (Anterior n.º 7).
 
@@ -848,7 +849,7 @@ Artigo 48.º-A
 
 [...]
 
-Sem prejuízo do disposto no artigo anterior, a alteração de operação de loteamento objeto de comunicação prévia só pode ser apresentada se for demonstrada a não oposição da maioria dos proprietários dos lotes constantes da comunicação.
+Sem prejuízo do disposto no artigo anterior, a alteração de operação de loteamento objeto de comunicação prévia só pode ser apresentada se for demonstrada a não oposição dos titulares da maioria dos lotes constantes da comunicação.
 
 Artigo 49.º
 
@@ -1062,7 +1063,7 @@ a) Não for apresentada a comunicação prévia para a realização das respetiv
 
 b) Não for requerido o alvará a que se refere o n.º 3 do artigo 76.º no prazo de um ano a contar da comunicação prévia das respetivas obras de urbanização;
 
-c) Não forem iniciadas as obras de edificação previstas na operação de loteamento no prazo fixado para esse efeito, nos termos da alínea g) do n.º 1 do artigo 77.º
+c) Não forem concluídas as obras de edificação previstas na operação de loteamento no prazo fixado para esse efeito, nos termos da alínea g) do n.º 1 do artigo 77.º.
 
 2 - A licença ou comunicação prévia para a realização de operação de loteamento que não exija a realização de obras de urbanização, bem como a licença para a realização das operações urbanísticas previstas nas alíneas b) a e) do n.º 2 e no n.º 4 do artigo 4.º, caducam, no caso da licença, se no prazo de um ano a contar da notificação do ato de licenciamento não for requerida a emissão do respetivo alvará ou, no caso da comunicação prévia e sendo devida, não ocorra o pagamento das taxas no prazo previsto para o efeito, determinando, em qualquer dos casos, a imediata cessação da operação urbanística.
 
@@ -1538,6 +1539,8 @@ Artigo 121.º
 
 As notificações e comunicações referidas no presente diploma e dirigidas aos requerentes efetuam-se através do sistema eletrónico a que se refere o artigo 8.º-A, por correio eletrónico ou outro meio de transmissão eletrónica de dados, salvo quando estes não forem possíveis ou se mostrarem inadequados.»
 
+> Retificado pelo/a [Declaração de Retificação n.º 46-A/2014 - Diário da República n.º 217/2014, 1º Suplemento, Série I de 2014-11-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-a-2014-58815340), produz efeitos a partir de 2015-01-07
+
 ###### Artigo 3.º — Aditamento ao Decreto-Lei n.º 555/99, de 16 de dezembro
 
 São aditados ao Decreto-Lei n.º 555/99, de 16 de dezembro, os artigos 100.º-A, 102.º-A e 102.º-B, com a seguinte redação:
@@ -1749,6 +1752,18 @@ Todas as referências legais ao Decreto-Lei n.º 555/99, de 16 de dezembro, nome
 ###### Artigo 12.º — Entrada em vigor
 
 O presente decreto-lei entra em vigor 120 dias após a sua publicação.
+
+Visto e aprovado em Conselho de Ministros de 29 de maio de 2014. - Pedro Passos Coelho - Maria Luís Casanova Morgado Dias de Albuquerque - Rui Manuel Parente Chancerelle de Machete - Paula Maria von Hafe Teixeira da Cruz - Luís Miguel Poiares Pessoa Maduro - António de Magalhães Pires de Lima - Jorge Manuel Lopes Moreira da Silva.
+
+Promulgado em 1 de setembro de 2014.
+
+Publique-se.
+
+O Presidente da República, Aníbal Cavaco Silva.
+
+Referendado em 2 de setembro de 2014.
+
+O Primeiro-Ministro, Pedro Passos Coelho.
 
 ## Republicação do Decreto-Lei n.º 555/99, de 16 de dezembro — REGIME JURÍDICO DA URBANIZAÇÃO E DA EDIFICAÇÃO
 

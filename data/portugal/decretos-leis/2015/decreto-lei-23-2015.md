@@ -85,18 +85,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/23/2015/p/cons/20231229/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-66929935
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2015-66929935
-  retrieved_at: '2026-10-22T11:58:33Z'
+  retrieved_at: '2026-12-27T11:13:28Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: bfdfbb66b0c9124586380671d39fecac1adc1e8496221881736279f1aa8ade43
+  source_sha256: c2c04b9561e7a94d7165de0d06cf8cc52f5a3ff1281d79510badd94222a8c4c1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:58:33Z'
+  generated_at: '2026-12-27T11:13:28Z'
   notes: 4 versão(ões); histórico completo em decreto-lei-23-2015.versoes.json.
 reuse:
   status: permitted
@@ -196,16 +196,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:58:33Z'
+  checked_at: '2026-12-27T11:13:28Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 23/2015
-
-Decreto-Lei n.º 23/2015
-
-de 6 de fevereiro
 
 O regime de incentivos do Estado à comunicação social, atualmente previsto no Decreto-Lei n.º 7/2005, de 6 de janeiro, alterado pelo Decreto-Lei n.º 35/2009, de 9 de fevereiro, surgiu em resposta à necessidade que então se fazia notar de reforçar os mecanismos de apoio aos órgãos de comunicação social regional ou local no sentido da sua empresarialização, uma vez que se tinham mostrado insuficientes os resultados obtidos com a aplicação no terreno dos anteriores quadros normativos.
 

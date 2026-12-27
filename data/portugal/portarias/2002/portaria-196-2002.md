@@ -70,7 +70,7 @@ source:
   metadata_url: https://data.dre.pt/eli/port/196/2002/p/cons/20050609/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2002-66253449
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2002-66253449
-  retrieved_at: '2026-10-22T11:57:33Z'
+  retrieved_at: '2026-12-27T11:11:44Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
@@ -81,7 +81,7 @@ provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:33Z'
+  generated_at: '2026-12-27T11:11:44Z'
   notes: 2 versão(ões); histórico completo em portaria-196-2002.versoes.json.
 reuse:
   status: permitted
@@ -116,7 +116,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:33Z'
+  checked_at: '2026-12-27T11:11:44Z'
   warnings: []
   errors: []
 ---
@@ -144,5 +144,7 @@ Manda o Governo, pelo Ministro da Justiça, o seguinte:
 7.º Até à celebração de novo contrato de seguro, é mantido em vigor o contrato de seguro actualmente existente.
 
 8.º Os encargos decorrentes da celebração do contrato de seguro previsto na presente portaria são suportados pelo orçamento da Polícia Judiciária.
+
+> Alterado pelo/a [Portaria n.º 511/2005 - Diário da República n.º 111/2005, Série I-B de 2005-06-09](https://diariodarepublica.pt/dr/detalhe/portaria/511-2005-227402), em vigor a partir de 2005-06-14
 
 30 de Janeiro de 2002. - O Ministro da Justiça, António Luís Santos Costa.

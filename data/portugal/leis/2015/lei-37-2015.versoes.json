@@ -165,7 +165,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 37/2015\n\nde 5 de maio\n\nEstabelece os princípios gerais que regem a organização e o funcionamento da identificação criminal, transpondo para a ordem jurídica interna a Decisão-Quadro 2009/315/JAI, do Conselho, de 26 de fevereiro de 2009, relativa à organização e ao conteúdo do intercâmbio de informações extraídas do registo criminal entre os Estados membros, e revoga a Lei n.º 57/98, de 18 de agosto.\n\nA Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\nLei da identificação criminal"
+   "markdown": "A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:\n\nLei da identificação criminal"
   },
   "67476187": {
    "fragment_id": "67485190",
@@ -697,5 +697,12 @@
    "changed_by": [],
    "markdown": "Aprovada em 20 de março de 2015.\n\nA Presidente da Assembleia da República, Maria da Assunção A. Esteves.\n\nPromulgada em 22 de abril de 2015.\n\nPublique-se.\n\nO Presidente da República, Aníbal Cavaco Silva.\n\nReferendada em 23 de abril de 2015.\n\nO Primeiro-Ministro, Pedro Passos Coelho."
   }
- }
+ },
+ "suspect_dates": [
+  {
+   "act": "Declaração de Retificação n.º 28/2015",
+   "date": "2015-05-10",
+   "published": "2015-06-15"
+  }
+ ]
 }

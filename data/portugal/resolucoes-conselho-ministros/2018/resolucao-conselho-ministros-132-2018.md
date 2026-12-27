@@ -42,16 +42,21 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2018-10-10'
+  consolidation_date: '2026-12-27'
 version_history:
   file: resolucao-conselho-ministros-132-2018.versoes.json
-  count: 1
-  source_lastmod: '2024-06-25'
+  count: 2
+  source_lastmod: '2026-12-22'
   versions:
   - date: '2018-10-10'
     amending: null
     amending_title: null
     changes: []
+  - date: '2026-12-27'
+    amending: null
+    amending_title: null
+    changes: []
+    date_note: 'Data da recolha: o DRE dá este texto como em vigor sem data de entrada em vigor na cronologia.'
 identifiers:
   celex: null
   eli: https://data.dre.pt/eli/resolconsmin/132/2018/p/cons/20230804/pt/html
@@ -66,19 +71,19 @@ source:
   metadata_url: https://data.dre.pt/eli/resolconsmin/132/2018/p/cons/20230804/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2018-216768125
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2018-216768125
-  retrieved_at: '2026-10-22T12:58:37Z'
+  retrieved_at: '2026-12-27T10:53:29Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
-  source_modified_at: '2024-06-25T00:00:00Z'
+  source_modified_at: '2026-12-22T00:00:00Z'
 integrity:
-  source_sha256: 88091687934fd688f8e7c6d02bf357853ecacf0577040a3727cefcd9a7094f70
+  source_sha256: a0bb3dcde4abb010d46b7d62ff9af39e45d882e3da48ad8f43cc98a5a36deb8d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:58:37Z'
-  notes: 1 versão(ões); histórico completo em resolucao-conselho-ministros-132-2018.versoes.json.
+  generated_at: '2026-12-27T10:53:29Z'
+  notes: 2 versão(ões); histórico completo em resolucao-conselho-ministros-132-2018.versoes.json.
 reuse:
   status: permitted
   attribution: Diário da República Eletrónico — Imprensa Nacional-Casa da Moeda
@@ -124,14 +129,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:58:37Z'
+  checked_at: '2026-12-27T10:53:29Z'
   warnings: []
   errors: []
 ---
 
 # Resolução do Conselho de Ministros n.º 132/2018
-
-Resolução do Conselho de Ministros n.º 132/2018
 
 O Programa do XXI Governo Constitucional promove a saúde através de uma nova ambição para a Saúde Pública reduzindo as desigualdades entre cidadãos no seu acesso.
 
@@ -157,7 +160,7 @@ Nos termos do n.º 5 do artigo 51.º da Lei Orgânica n.º 2/2013, de 2 de setem
 
 1 - Aprovar a candidatura apresentada pela Região Autónoma da Madeira, reconhecendo-a como Projeto de Interesse Comum para construção e equipamento médico e hospitalar que constituirá parte integrante do edifício do futuro Hospital Central da Madeira (HCM), que mereceu parecer favorável do Conselho de Acompanhamento das Políticas Financeiras, nos termos do disposto no artigo 51.º da Lei Orgânica n.º 2/2013, de 2 de setembro, na sua redação atual.
 
-2 - Determinar que o Estado assegura, através de transferência orçamental para a Região Autónoma da Madeira, o apoio financeiro à construção do futuro HCM, incluindo a assessoria à fiscalização da empreitada e equipamento médico e hospitalar que constituirá parte integrante do novo HCM, de acordo com a programação financeira da Região Autónoma da Madeira, estimada em (euro) 265 983 447,05, sem IVA, dos quais (euro) 55 045 871,56, sem IVA, para equipamento médico e hospitalar.
+2 - Determinar que o Estado assegura, através de transferência orçamental para a Região Autónoma da Madeira, o apoio financeiro à construção do futuro HCM, incluindo a assessoria à fiscalização da empreitada e equipamento médico e hospitalar que constituirá parte integrante do novo HCM, de acordo com a programação financeira da Região Autónoma da Madeira, estimada em (euro) 265 983 447,05, dos quais (euro) 55 045 871,56, para equipamento médico e hospitalar.
 
 3 - Estabelecer que os encargos decorrentes da presente resolução são suportados pela Direção-Geral do Tesouro e Finanças (DGTF), ficando o membro do Governo responsável pela área das finanças autorizado a inscrever as dotações no Capítulo 60 do Orçamento do Estado, correspondentes a 50 % do valor da construção, incluindo a assessoria à fiscalização da empreitada e equipamento médico e hospitalar que constitui parte integrante do novo HCM, referido no número anterior, não podendo, em cada ano, ultrapassar os seguintes montantes:
 
@@ -189,6 +192,8 @@ b) O montante previsto para os pagamentos a realizar em 2024, após a celebraç�
 
 7 - Determinar que a presente resolução produz efeitos no dia seguinte ao da sua publicação.
 
-Presidência do Conselho de Ministros, 27 de setembro de 2018. - O Primeiro-Ministro, António Luís Santos da Costa.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 88/2023 - Diário da República n.º 151/2023, Série I de 2023-08-04](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/88-2023-216714704), com efeitos a partir de 2018-10-11.
 
-111709452
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 160/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/160-2018-117202786), com efeitos a partir de 2018-10-11.
+
+Presidência do Conselho de Ministros, 27 de setembro de 2018. - O Primeiro-Ministro, António Luís Santos da Costa.

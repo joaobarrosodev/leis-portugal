@@ -35,7 +35,8 @@
     "66858125",
     "66858134",
     "66858129"
-   ]
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -45,7 +46,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Lei n.º 59/90\n\nde 21 de Novembro\n\nAutonomia administrativa dos órgãos independentes que funcionam junto da Assembleia da República\n\nA Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), e 169.º, n.º 3, da Constituição, o seguinte:"
+   "markdown": "A Assembleia da República decreta, nos termos dos artigos 164.º, alínea d), e 169.º, n.º 3, da Constituição, o seguinte:"
   },
   "66858125": {
    "fragment_id": "66876830",

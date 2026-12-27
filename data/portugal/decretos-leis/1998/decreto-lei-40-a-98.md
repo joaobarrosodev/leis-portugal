@@ -106,18 +106,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/40-a/1998/p/cons/20250318/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-67267545
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1998-67267545
-  retrieved_at: '2026-10-22T11:59:36Z'
+  retrieved_at: '2026-12-27T11:15:24Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: d86f234374dcae254c824d19fbc9b95a750709f603a03efbd0ee1dae74a8e295
+  source_sha256: 3b6b4754ddac5d690a4bc7cb40e2d43376810eed6ac45079c88a3eb4f22deb0d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:36Z'
+  generated_at: '2026-12-27T11:15:24Z'
   notes: 8 versão(ões); histórico completo em decreto-lei-40-a-98.versoes.json.
 reuse:
   status: permitted
@@ -198,16 +198,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:36Z'
+  checked_at: '2026-12-27T11:15:24Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 40-A/98
-
-Decreto-Lei n.º 40-A/98
-
-de 27 de Fevereiro
 
 O Decreto-Lei n.º 79/92, de 6 de Maio, definiu pela primeira vez de forma sistemática os mecanismos de funcionamento da carreira diplomática, bem como o conjunto de deveres e de direitos dos funcionários do serviço diplomático. Este diploma procurou criar regras de funcionamento adaptadas às funções que o Ministério dos Negócios Estrangeiros é chamado a desempenhar na actualidade. No entanto, a prática decorrente da sua vigência aconselha a que se proceda ao aperfeiçoamento e a ajustamentos de alguns normativos nele contidos.
 
@@ -218,6 +214,8 @@ Foi ouvida a Associação Sindical dos Diplomatas Portugueses.
 Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 4-A/98, de 20 de Janeiro, o Governo decreta, nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o seguinte:
+
+> Revogado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 21/2025 - Diário da República n.º 54/2025, Série I de 2025-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063), em vigor a partir de 2025-05-17
 
 ### Capítulo I — Disposições gerais
 

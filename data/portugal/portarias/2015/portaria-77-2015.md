@@ -85,18 +85,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/77/2015/p/cons/20180105/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-67393450
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2015-67393450
-  retrieved_at: '2026-10-22T12:00:05Z'
+  retrieved_at: '2026-12-27T11:16:29Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 259700127106f350dce68ecc71d484c7f0a8ac33568ce4e683116db4147261da
+  source_sha256: 63fac1a205a272531aee1202b971e757035440981c5be80123b83633d84a974b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T12:00:05Z'
+  generated_at: '2026-12-27T11:16:29Z'
   notes: 3 versão(ões); histórico completo em portaria-77-2015.versoes.json.
 reuse:
   status: permitted
@@ -179,16 +179,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T12:00:05Z'
+  checked_at: '2026-12-27T11:16:29Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 77/2015
-
-Portaria n.º 77/2015
-
-de 16 de março
 
 O Fundo Florestal Permanente (FFP), criado pelo Decreto-Lei n.º 63/2004, de 22 de março, em desenvolvimento da Lei de Bases da Política Florestal, aprovada pela Lei n.º 33/96, de 17 de agosto, é um instrumento financeiro relevante para a concretização dos objetivos da Estratégia Nacional para as Florestas, aprovada pela Resolução do Conselho de Ministros n.º 6-B/2015, de 4 de fevereiro, e de outras medidas de política setorial.
 

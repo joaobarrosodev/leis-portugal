@@ -162,6 +162,10 @@ relationships:
   source: http://publications.europa.eu/resource/cellar/25668d5e-b354-4087-b611-3756007fd5d9
   date: '2007-01-31'
 - type: cited_by
+  target: pt:dre:1185397565:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:156974201:por
   label: null
   source: null
@@ -195,6 +199,10 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:213810351:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:2211884:por
   label: null
   source: null
 - type: cited_by

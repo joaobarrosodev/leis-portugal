@@ -92,18 +92,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/282/2013/p/cons/20201012/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-34580975
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2013-34580975
-  retrieved_at: '2026-10-22T11:54:28Z'
+  retrieved_at: '2026-12-27T11:07:11Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: aba557283f94e87ffdc02b4588f18227c607ebe0cc050477bde86f9e8b7474d9
+  source_sha256: 44a5a47cca360681c86ce22e0131f68b828aa2b28a137e36726cd3f5676266de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:54:28Z'
+  generated_at: '2026-12-27T11:07:11Z'
   notes: 5 versão(ões); histórico completo em portaria-282-2013.versoes.json.
 reuse:
   status: permitted
@@ -216,14 +216,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:54:28Z'
+  checked_at: '2026-12-27T11:07:11Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 282/2013
-
-Portaria n.º 282/2013
 
 de 29 de agosto
 

@@ -83,18 +83,18 @@ source:
   metadata_url: https://data.dre.pt/eli/port/79/2012/p/cons/20191113/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-67357007
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2012-67357007
-  retrieved_at: '2026-10-22T11:59:58Z'
+  retrieved_at: '2026-12-27T11:16:17Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 8a5533642719070c46f49db712391efd01a36d69b4c3c887316546dd42ee8165
+  source_sha256: 2f5f03e4a9c19012d9bdcc8277f3a7f8a82bb9f8c6d3a0e59fb65ec88ee6df28
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:59:58Z'
+  generated_at: '2026-12-27T11:16:17Z'
   notes: 4 versão(ões); histórico completo em portaria-79-2012.versoes.json.
 reuse:
   status: permitted
@@ -144,14 +144,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:59:58Z'
+  checked_at: '2026-12-27T11:16:17Z'
   warnings: []
   errors: []
 ---
 
 # Portaria n.º 79/2012
-
-Portaria n.º 79/2012
 
 de 27 de março
 
@@ -160,6 +158,8 @@ O Decreto-Lei n.º 4/2012, de 16 de janeiro, definiu a missão, atribuições e 
 Assim:
 
 Ao abrigo dos n.os 4 e 5 do artigo 21.º e do n.º 3 do artigo 22.º da Lei n.º 4/2004, de 15 de janeiro, na redação do Decreto-Lei n.º 116/2011, de 5 de dezembro, e do despacho n.º 9162/2011, de 15 de Julho, publicado no Diário da República, 2.ª série, n.º 138, de 20 de Julho, manda o Governo, pelo Ministro de Estado e das Finanças e pelo Secretário de Estado da Presidência do Conselho de Ministros, o seguinte:
+
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 395/2019 - Diário da República n.º 218/2019, Série I de 2019-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/395-2019-126094284), em vigor a partir de 2019-11-14
 
 ###### Artigo 1.º — Estrutura nuclear da Secretaria-Geral da Presidência do Conselho de Ministros
 

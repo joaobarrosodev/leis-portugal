@@ -78,18 +78,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/176/2009/p/cons/20121231/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-66422839
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-66422839
-  retrieved_at: '2026-10-22T11:57:52Z'
+  retrieved_at: '2026-12-27T11:12:23Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: cc2116dab231f4b7adf1ed88e4763eaebef66fe8906026ece424d908a4ac20c2
+  source_sha256: 82bc6f0540b7e69ee2149a1d0b32af47d7bc7b1ad56e7c4a06919bafa8e1cc67
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:57:52Z'
+  generated_at: '2026-12-27T11:12:23Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-176-2009.versoes.json.
 reuse:
   status: permitted
@@ -167,14 +167,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:57:52Z'
+  checked_at: '2026-12-27T11:12:23Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 176/2009
-
-Decreto-Lei n.º 176/2009
 
 de 4 de Agosto
 

@@ -3,7 +3,7 @@
  "id": "pt:dre:916745909:por",
  "consolidated_url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-regulamentar-regional/2025-916753152",
  "dre_path": "/dr/detalhe/decreto-regulamentar-regional/5-2025-916745909",
- "source_lastmod": "2025-10-01",
+ "source_lastmod": "2026-12-23",
  "versions": [
   {
    "date": "2025-05-05",
@@ -85,6 +85,53 @@
     "916755033",
     "916755034"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "future": false,
+   "acts": [
+    {
+     "id": "pt:dre:1207368195:por",
+     "title": "Decreto Regulamentar Regional n.º 20/2026/M",
+     "published": "2026-12-23",
+     "dre_path": "/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195"
+    }
+   ],
+   "changes": [
+    "Altera Artigo 5.º",
+    "Altera Artigo 7.º",
+    "Altera Artigo 9.º"
+   ],
+   "fragments": [
+    "916755008",
+    "916755009",
+    "937573848",
+    "916755011",
+    "916755012",
+    "937573849",
+    "937573850",
+    "1207565875",
+    "916755016",
+    "1207530275",
+    "916755018",
+    "1207566075",
+    "916755020",
+    "916755021",
+    "916755022",
+    "916755023",
+    "937573851",
+    "916755025",
+    "916755026",
+    "916755027",
+    "916755028",
+    "916755029",
+    "916755030",
+    "916755031",
+    "916755032",
+    "916755033",
+    "916755034"
+   ],
+   "acts_without_text_change": []
   }
  ],
  "fragments": {
@@ -94,7 +141,7 @@
    "heading": "Diploma",
    "in_force_from": null,
    "changed_by": [],
-   "markdown": "Decreto Regulamentar Regional n.º 5/2025/M\n\nAprova a organização e funcionamento do XVI Governo Regional da Madeira\n\nOs artigos 56.º, n.º 3, e 69.º, alínea c), do Estatuto Político-Administrativo da Região Autónoma da Madeira, aprovado pela Lei n.º 13/91, de 5 de junho, e revisto pelas Leis n.<sup>os</sup> 130/99, de 21 de agosto, e 12/2000, de 21 de junho, estabelecem a competência do Governo Regional para aprovar a sua organização e funcionamento, objetivo prosseguido por via deste diploma, que aprova a sua organização e funcionamento, procedendo à redistribuição e reformulação de atribuições entre os seus departamentos regionais.\n\nAssim, nos termos dos artigos 227.º, n.º 1, alínea d), e 231.º, n.º 6, da Constituição da República Portuguesa e dos artigos 56.º, n.º 3, 69.º, alíneas c) e d), e 70.º, n.º 1, do Estatuto Político-Administrativo da Região Autónoma da Madeira, o Governo Regional da Madeira decreta o seguinte:"
+   "markdown": "Aprova a organização e funcionamento do XVI Governo Regional da Madeira\n\nOs artigos 56.º, n.º 3, e 69.º, alínea c), do Estatuto Político-Administrativo da Região Autónoma da Madeira, aprovado pela Lei n.º 13/91, de 5 de junho, e revisto pelas Leis n.<sup>os</sup> 130/99, de 21 de agosto, e 12/2000, de 21 de junho, estabelecem a competência do Governo Regional para aprovar a sua organização e funcionamento, objetivo prosseguido por via deste diploma, que aprova a sua organização e funcionamento, procedendo à redistribuição e reformulação de atribuições entre os seus departamentos regionais.\n\nAssim, nos termos dos artigos 227.º, n.º 1, alínea d), e 231.º, n.º 6, da Constituição da República Portuguesa e dos artigos 56.º, n.º 3, 69.º, alíneas c) e d), e 70.º, n.º 1, do Estatuto Político-Administrativo da Região Autónoma da Madeira, o Governo Regional da Madeira decreta o seguinte:"
   },
   "916755009": {
    "fragment_id": "916753154",
@@ -343,6 +390,36 @@
    "in_force_from": null,
    "changed_by": [],
    "markdown": "Aprovado em Conselho do Governo Regional em 16 de abril de 2025.\n\nO Presidente do Governo Regional, Miguel Filipe Machado de Albuquerque.\n\nAssinado em 2 de maio de 2025.\n\nPublique-se.\n\nO Representante da República para a Região Autónoma da Madeira, Ireneu Cabral Barreto.\n\n119004044"
+  },
+  "1207565875": {
+   "fragment_id": "916753160",
+   "type": 11,
+   "heading": "Artigo 5.º — Secretaria Regional de Economia",
+   "in_force_from": "2026-12-24",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 20/2026/M - Diário da República n.º 247/2026, Série I de 2026-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195), em vigor a partir de 2026-12-24, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 5.º — Secretaria Regional de Economia\n\n1 - À Secretaria Regional de Economia são cometidas as atribuições referentes aos setores seguintes:\n\na) Economia e empresas;\n\nb) Apoio às empresas;\n\nc) Comércio, serviços e indústria;\n\nd) Empreendedorismo da competitividade e da inovação empresarial;\n\ne) Captação do investimento externo e da internacionalização empresarial;\n\nf) Inspeção das atividades económicas;\n\ng) Qualidade e metrologia;\n\nh) Transportes marítimos e acessibilidades marítimas;\n\ni) Mobilidade marítima;\n\nj) Subsídio social de mobilidade do transporte marítimo e aéreo do Porto Santo.\n\n2 - No âmbito das atribuições referidas no número anterior, funciona sob a tutela e superintendência da Secretaria Regional de Economia o Instituto de Desenvolvimento Empresarial, IP-RAM, serviço da administração indireta da Região Autónoma da Madeira.\n\n3 - Sem prejuízo das atribuições legalmente cometidas à Secretaria Regional das Finanças no âmbito do setor empresarial da Região Autónoma da Madeira, a Secretaria Regional de Economia exerce a tutela setorial sobre as seguintes entidades:\n\na) APRAM - Administração dos Portos da Região Autónoma da Madeira, S. A.;\n\nb) Madeira Parques Empresariais, Sociedade Gestora, S. A.;\n\nc) Startup Madeira - More Than Ideas, L.da\n\n4 - A orientação da participação pública na Invest Madeira, Agência para a Internacionalização e Investimento, é da competência da Secretaria Regional de Economia.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 20/2026/M - Diário da República n.º 247/2026, Série I de 2026-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195), em vigor a partir de 2026-12-24, com efeitos a partir de 2027-01-01."
+  },
+  "1207530275": {
+   "fragment_id": "916753162",
+   "type": 11,
+   "heading": "Artigo 7.º — Secretaria Regional das Finanças",
+   "in_force_from": "2026-12-24",
+   "changed_by": [
+    "Alterado pelo/a Artigo 15.º do/a [Decreto Regulamentar Regional n.º 20/2026/M - Diário da República n.º 247/2026, Série I de 2026-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195), em vigor a partir de 2026-12-24, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 7.º — Secretaria Regional das Finanças\n\n1 - À Secretaria Regional das Finanças são cometidas as atribuições referentes aos setores seguintes:\n\na) Administração Pública;\n\nb) Administração Pública do Porto Santo;\n\nc) Finanças;\n\nd) Orçamento;\n\ne) Tesouro;\n\nf) Contabilidade;\n\ng) Assuntos fiscais;\n\nh) Estatística;\n\ni) Centro Internacional de Negócios da Madeira;\n\nj) Registo Internacional de Navios da Madeira;\n\nk) Património;\n\nl) Informática;\n\nm) Comunicações;\n\nn) Conformidade digital e proteção de dados;\n\no) Cibersegurança;\n\np) Inspeção Regional de Finanças;\n\nq) Modernização administrativa;\n\nr) Assuntos europeus;\n\ns) Autarquias locais;\n\nt) Planeamento regional e coordenação de políticas públicas;\n\nu) Coordenação geral dos fundos comunitários;\n\nv) [Revogado].\n\n2 - No âmbito das atribuições referidas no número anterior, funcionam sob a tutela e superintendência da Secretaria Regional das Finanças os seguintes serviços da administração indireta da Região Autónoma da Madeira:\n\na) Instituto de Desenvolvimento Regional, IP-RAM;\n\nb) Agência de Inovação e Modernização da Região Autónoma da Madeira, IP-RAM.\n\n3 - A Secretaria Regional das Finanças exerce a tutela sobre as seguintes entidades:\n\na) SDM - Sociedade de Desenvolvimento da Madeira, S. A.;\n\nb) PATRIRAM - Titularidade e Gestão do Património Público Regional, S. A.;\n\nc) Polo Científico e Tecnológico da Madeira, Madeira Tecnopolo, S. A.\n\n4 - Compete à Secretaria Regional das Finanças assegurar a colaboração e cooperação entre o Governo Regional e o Banco Português de Fomento, com vista a incrementar instrumentos de apoio financeiro ao investimento regional privado ou público, nomeadamente a realizar pelo setor empresarial regional.\n\n5 - A Secretaria Regional das Finanças exerce ainda, em relação às demais empresas públicas do setor empresarial da Região Autónoma da Madeira, as competências que são cometidas ao membro do Governo responsável pela área das finanças.\n\n6 - No âmbito da sua missão de sustentabilidade das finanças públicas, compete à Secretaria Regional das Finanças a coordenação intersetorial no desenvolvimento das políticas públicas, nomeadamente nas áreas com maior impacto orçamental.\n\n7 - Podem ainda ser cometidas à Secretaria Regional das Finanças atribuições de coordenação e supervisão de atividades comuns ou de funcionamento em rede, intra ou interdepartamental, nos termos e para os efeitos do disposto nos artigos 8.º e 9.º do Decreto Legislativo Regional n.º 17/2007/M, de 12 de novembro, alterado pelos Decretos Legislativos Regionais n.os 24/2012/M, de 30 de agosto, 2/2013/M, de 2 de janeiro, 42-A/2016/M, de 30 de dezembro, e 6/2024/M, de 29 de julho.\n\n8 - Na dependência da Secretaria Regional das Finanças funcionam ainda as seguintes estruturas de missão:\n\na) Unidade de Reforma das Finanças Públicas e de Acompanhamento do Planeamento e Políticas Públicas;\n\nb) Gabinete de Representação em Bruxelas da Região Autónoma da Madeira (GRB-RAM).\n\n> Alterado pelo/a Artigo 15.º do/a [Decreto Regulamentar Regional n.º 20/2026/M - Diário da República n.º 247/2026, Série I de 2026-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195), em vigor a partir de 2026-12-24, com efeitos a partir de 2027-01-01."
+  },
+  "1207566075": {
+   "fragment_id": "916753164",
+   "type": 11,
+   "heading": "Artigo 9.º — Secretaria Regional de Inclusão, Trabalho e Juventude",
+   "in_force_from": "2026-12-24",
+   "changed_by": [
+    "Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 20/2026/M - Diário da República n.º 247/2026, Série I de 2026-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195), em vigor a partir de 2026-12-24, com efeitos a partir de 2027-01-01."
+   ],
+   "markdown": "###### Artigo 9.º — Secretaria Regional de Inclusão, Trabalho e Juventude\n\n1 - À Secretaria Regional de Inclusão, Trabalho e Juventude são cometidas as atribuições referentes aos setores seguintes:\n\na) Solidariedade e segurança social;\n\nb) Emprego;\n\nc) Relações laborais e condições de trabalho;\n\nd) Concertação social;\n\ne) Relações com as instituições da economia social;\n\nf) Promoção e proteção social da família, crianças e jovens em risco, pessoas com deficiência e idosos;\n\ng) Cidadania e responsabilidade social;\n\nh) Políticas de inclusão social, igualdade de género, igualdade perante o trabalho e combate às discriminações;\n\ni) Defesa do consumidor;\n\nj) Natalidade;\n\nk) Voluntariado;\n\nl) Juventude;\n\nm) Mecanismos de apoio e de resolução de conflitos de consumo;\n\nn) Programa Estudante Insular.\n\n2 - No âmbito das atribuições referidas no número anterior, funcionam sob a tutela e superintendência da Secretaria Regional de Inclusão, Trabalho e Juventude os seguintes serviços da administração indireta da Região Autónoma da Madeira:\n\na) Instituto de Emprego da Madeira, IP-RAM;\n\nb) Instituto de Segurança Social da Madeira, IP-RAM.\n\n3 - A manutenção, gestão dos recursos humanos e encargos respeitantes ao funcionamento do Parque Desportivo dos Trabalhadores Dr. Sidónio Fernandes compete à Secretaria Regional de Inclusão, Trabalho e Juventude.\n\n4 - A Secretaria Regional de Inclusão, Trabalho e Juventude assegura ainda os meios indispensáveis ao funcionamento do Centro de Arbitragem de Conflitos de Consumo da Região Autónoma da Madeira.\n\n> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 20/2026/M - Diário da República n.º 247/2026, Série I de 2026-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2026-1207368195), em vigor a partir de 2026-12-24, com efeitos a partir de 2027-01-01."
   }
  }
 }

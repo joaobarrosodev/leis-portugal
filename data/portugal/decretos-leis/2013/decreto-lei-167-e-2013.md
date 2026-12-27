@@ -71,18 +71,18 @@ source:
   metadata_url: https://data.dre.pt/eli/dec-lei/167-e/2013/p/cons/20171006/pt/html
   content_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-56363119
   consolidated_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2013-56363119
-  retrieved_at: '2026-10-22T11:54:57Z'
+  retrieved_at: '2026-12-27T11:08:03Z'
   retrieval_method: 'Legislação consolidada do DRE (LegCons_Detalhe): texto em cada data de entrada em vigor; endpoints internos
     da aplicação web'
   source_modified_at: '2024-06-25T00:00:00Z'
 integrity:
-  source_sha256: 1c78755c617d7b498495fc5f7dea4ead4632a14a16e2ba70ba59f9b54c654210
+  source_sha256: d3fbf34423bab931ef61ad3f25b06a124859fe15ed7498e650a49dbbc574926b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE consolidado
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre-consolidated
-  generated_at: '2026-10-22T11:54:57Z'
+  generated_at: '2026-12-27T11:08:03Z'
   notes: 2 versão(ões); histórico completo em decreto-lei-167-e-2013.versoes.json.
 reuse:
   status: permitted
@@ -169,14 +169,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-10-22T11:54:57Z'
+  checked_at: '2026-12-27T11:08:03Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 167-E/2013
-
-Decreto-Lei n.º 167-E/2013
 
 de 31 de dezembro
 
