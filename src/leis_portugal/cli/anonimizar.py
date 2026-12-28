@@ -65,6 +65,19 @@ def register(commands) -> None:
         default=Path(__file__).resolve().parents[3] / "config" / "apelidos.txt",
         help="Ficheiro com apelidos, um por linha, para os nomes em maiúsculas (por omissão config/apelidos.txt).",
     )
+    parser.add_argument(
+        "--contar-em",
+        type=Path,
+        help=(
+            "Para limpar uma amostra: pasta da recolha inteira (p. ex. recolhas/dgsi), cujos processos contam também para"
+            " decidir que nomes são públicos. Usa as entidades já guardadas de uma limpeza anterior (--entidades-de)."
+        ),
+    )
+    parser.add_argument(
+        "--entidades-de",
+        type=Path,
+        help="Pasta .entidades de uma limpeza anterior da recolha inteira (p. ex. recolhas/dgsi-limpo/.entidades).",
+    )
     parser.set_defaults(handler=run)
 
 
@@ -100,6 +113,31 @@ def _texts(record: dict, fields: list[str]) -> dict[str, str]:
         if isinstance(value, str) and value:
             texts[f"outros_campos.{label}"] = value
     return texts
+
+
+def _count_from_previous(source: Path, cache_dir: Path, processes_by_name, rapporteurs) -> int:
+    """Junta à contagem os processos de uma recolha inteira, com as entidades guardadas numa limpeza anterior.
+
+    Numa amostra pequena quase nenhum juiz ou autor chega ao mínimo de processos; com a recolha inteira, a amostra
+    é limpa com os mesmos nomes públicos que a limpeza completa."""
+    counted = 0
+    for path in sorted(source.glob("*.jsonl")):
+        cache_path = cache_dir / path.name
+        if path.name.endswith(".falhas.jsonl") or not cache_path.exists():
+            continue
+        entities_by_id = {item["id"]: item["entidades"] for item in _records(cache_path)}
+        for record in _records(path):
+            if record.get("relator"):
+                rapporteurs.add(record["relator"])
+            entities = entities_by_id.get(record.get("id"))
+            if entities is None:
+                continue
+            counted += 1
+            process = record.get("processo") or record["id"]
+            for spans in entities.values():
+                for _, _, raw in spans:
+                    processes_by_name[normalize_name(raw)].add(process)
+    return counted
 
 
 def run(args) -> int:
@@ -139,6 +177,11 @@ def run(args) -> int:
                         processes_by_name[normalize_name(raw)].add(process)
                 if count % 1000 == 0:
                     progress(f"{path.name}: {count} lidos (1.ª passagem)")
+    if args.contar_em and args.entidades_de:
+        counted = _count_from_previous(args.contar_em, args.entidades_de, processes_by_name, rapporteurs)
+        progress(f"Processos contados de {args.contar_em} (entidades de {args.entidades_de}): {counted}")
+    elif args.contar_em or args.entidades_de:
+        raise SystemExit("--contar-em e --entidades-de vão juntos.")
     public = PublicNames.from_counts(processes_by_name, minimum=args.minimo_processos, extra=rapporteurs)
     progress(f"Nomes públicos (em {args.minimo_processos}+ processos, e os relatores): {len(public.names)}")
 
@@ -146,9 +189,10 @@ def run(args) -> int:
     totals: dict[str, int] = defaultdict(int)
     documents = changed = held = 0
     # `por_rever.jsonl` tem os nomes originais que ficaram: tal como `substituicoes.jsonl`, só local, nunca no git.
-    with (args.saida / "substituicoes.jsonl").open("w", encoding="utf-8") as log, (args.saida / "por_rever.jsonl").open(
-        "w", encoding="utf-8"
-    ) as review:
+    with (
+        (args.saida / "substituicoes.jsonl").open("w", encoding="utf-8") as log,
+        (args.saida / "por_rever.jsonl").open("w", encoding="utf-8") as review,
+    ):
         for path in files:
             cache = {item["id"]: item["entidades"] for item in _records(cache_dir / path.name)}
             with (args.saida / path.name).open("w", encoding="utf-8") as out:
@@ -169,7 +213,8 @@ def run(args) -> int:
                             # Barreira final: o que uma 3.ª leitura ainda der como nome, ou um texto de OCR mau, não se
                             # publica; o registo vai para revisão (critério do João: no máximo, um primeiro nome solto).
                             residual += [
-                                found for found in find_names(clean, person_entities(nlp, clean), public, keep=keep)
+                                found
+                                for found in find_names(clean, person_entities(nlp, clean), public, keep=keep)
                                 if len(found.split()) >= 2
                             ]
                             noisy = noisy or ocr_noise(nlp.vocab, clean) > args.limiar_ocr
@@ -187,7 +232,9 @@ def run(args) -> int:
                     if residual or noisy:
                         held += 1
                         reasons = (["ocr_mau"] if noisy else []) + (["nomes_por_tirar"] if residual else [])
-                        review.write(json.dumps({"id": record["id"], "motivos": reasons, "nomes": sorted(set(residual))}, ensure_ascii=False) + "\n")
+                        review.write(
+                            json.dumps({"id": record["id"], "motivos": reasons, "nomes": sorted(set(residual))}, ensure_ascii=False) + "\n"
+                        )
                         continue
                     out.write(json.dumps(record, ensure_ascii=False) + "\n")
     summary = ", ".join(f"{kind}: {count}" for kind, count in sorted(totals.items())) or "nenhuma"

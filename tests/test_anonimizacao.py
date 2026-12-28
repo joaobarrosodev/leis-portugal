@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from pathlib import Path
 
 from leis_portugal.cli import main
 from leis_portugal.services.anonimizacao import PublicNames, anonymize, initials, list_entities, remove_identifiers
@@ -297,7 +298,7 @@ def test_nomes_sem_papel_em_tabelas_e_cargos_longe():
         "TOTAL Jesus Belmonte (h) V... atual 532,08 €. "
         "18.150,00 24-03-2009 Rui Tomás Penedo Quintela Realização de eventos. "
         "«TOMÁS RUI PENEDO BARRETO, Arguido no processo acima referenciado». "
-        "nomeadamente o Chefe de Divisão da Divisão de Gestão de Recursos José Tomás Mourato\", e outros. "
+        'nomeadamente o Chefe de Divisão da Divisão de Gestão de Recursos José Tomás Mourato", e outros. '
         "Foi elaborada pela técnica superior Céu Tavira a Informação."
     )
     clean, _ = anonymize(text)
@@ -306,3 +307,235 @@ def test_nomes_sem_papel_em_tabelas_e_cargos_longe():
     assert "Divisão de Gestão de Recursos" in clean
     juiz = "Mais se decide o que consta. Lisboa, 28-11-2012 Tomás Mourato Belmonte (Relator) e mais texto da decisão."
     assert "Tomás Mourato Belmonte" in anonymize(juiz)[0]
+
+
+def test_localidade_de_residencia_depois_da_morada_tapada():
+    # Padrões da verificação às cegas de 24/12/2026 (200 acórdãos da DGSI limpos): a rua saía, a terra ficava.
+    casos = [
+        ("C…, solteiro, maior, residente na ... …, nº …, …, …. - … …, Valongo, em que foi decretada", "Valongo"),
+        ("B………. e esposa C………., residentes na ... ………., …, hab. .., Gondomar, requereram ao abrigo", "Gondomar"),
+        ("a testemunha KK, residente na ... ..., ..., .... ...., ..., Paredes, referiu o que ocorreu", "Paredes"),
+        ("O recorrente B………, residente na ..., n.º …., no Marco de Canaveses, na qualidade de chamado", "Canaveses"),
+        ("AA, residente na rua ..., ..., Rio Tinto, Gondomar, intentou procedimento contra BB", "Rio Tinto"),
+        ("contra C…, residente na ... …, … – . C Tras/ ….-… Amarante, e D…, residente", "Amarante"),
+        ("I………., residente em ... de ………., Concelho de Felgueiras, transferiu a responsabilidade", "Felgueiras"),
+        ("filha de EE e de FF, residente na ... ..... , ..., Lavadores, Vila Nova de Gaia; imputando a ambos", "Lavadores"),
+        ("BB, titular do N.I.F. ..., residente em ... ..., ..., ... Penafiel. - Procedemos agora", "Penafiel"),
+        ("aquela era pertença sua e da sua irmã N…, actualmente a viver em Espinho, s) Com espanto", "Espinho"),
+        ("vindo então para Portugal, fixando ambos residência em ..., Matosinhos, aí explorando um restaurante", "Matosinhos"),
+        ("DD veio do Brasil, passando a residir com o arguido e com a mãe, em ..., Valongo. Em data", "Valongo"),
+        ("seguindo para o interior da sua residência, sita também no lugar de Fonte Arcada; 8. A sachola", "Fonte Arcada"),
+        ("vive com uma sua tia e irmão, no lugar de Sanfins, não frequentou a escola", "Sanfins"),
+        ("o agregado familiar reside na ... ..., ..., ... ..., Lousada, correspondente a uma habitação", "Lousada"),
+        ("Reside na habitação dos progenitores da companheira, situada na Travessa ..., ..., ... Trofa. O agregado", "Trofa"),
+        ("a aquisição do prédio urbano, sito em Cabanas, Tavira, composto de casa de habitação", "Cabanas"),
+        ("solteiro, nascido a 3 Mar 85 em Vila Chã, mariscador, filho de BB", "Vila Chã"),
+        ("a autora (A.) reside com os seus pais no ........ do prédio sito na Rua ............., nº ...., no Bonfim – resposta", "Bonfim"),
+    ]
+    for text, place in casos:
+        clean, found = remove_identifiers(text)
+        assert place not in clean, (place, clean)
+    # O resto da frase fica.
+    clean, _ = remove_identifiers(casos[0][0])
+    assert clean.endswith(", em que foi decretada")
+    # Um país não identifica ninguém, nem a lei que se segue.
+    for text in ("Era residente em França.\nFoi ouvido.", "uma testemunha que reside atualmente na Suíça – H… - que"):
+        assert remove_identifiers(text)[0] == text
+
+
+def test_datas_de_nascimento_em_todos_os_formatos():
+    casos = [
+        ("1. Autora nasceu em 12-03-1961 2. No dia", "12-03-1961"),
+        ("o Recorrente nasceu no dia 04-11-1990, tendo 27 anos à data", "04-11-1990"),
+        ("tendo o BB então 17 anos de idade, pois nasceu em 3 de Maio de 2001, sendo que", "Maio de 2001"),
+        ("Os apresentantes nasceram respectivamente em 1965.04.12 e 1968.09.30 e são casados", "1968.09.30"),
+        ("O menor nasceu no dia 21-07-2009 (art. 3.º); 4.", "21-07-2009"),
+        ("A) O menor D… nasceu em 14/02/2012, nesta data os progenitores", "14/02/2012"),
+        ("- D… nasceu a 2 de Junho de 2015 e foi registado como filho", "Junho de 2015"),
+        ("pelos dois filhos menores do casal, nascidos em ... e 9 de Outubro de 2010, e pelo pai", "Outubro de 2010"),
+        ("A Requerente B......... nasceu em 22-05- 1999 e é filha do Requerido.", "1999"),
+        ("O autor AA nasceu em .../.../1957 e a Autora CC nasceu em .../.../1960.", "1957"),
+        ("AA, solteiro, nascido a 3 Mar 85 em Vila Chã, mariscador", "Mar 85"),
+    ]
+    for text, value in casos:
+        clean, _ = remove_identifiers(text)
+        assert value not in clean, (value, clean)
+    assert "Decreto-Lei n.º 12/2001, de 3 de Maio de 2001" in remove_identifiers("Decreto-Lei n.º 12/2001, de 3 de Maio de 2001")[0]
+
+
+def test_numeros_que_identificam_bens_de_particulares():
+    casos = [
+        ("transferido, por via da apólice 0045.10.123.456, para a demandada", "0045.10.123.456"),
+        ("titulado pela apólice nº 45 1234567, do ramo multirriscos", "1234567"),
+        ("por crédito na conta de Depósitos à Ordem n.º 123, actualmente 45678901234, o montante", "45678901234"),
+        ("eram titulares da conta de depósitos à ordem n.º D/O 123/45/678901-2, sediada no balcão", "678901-2"),
+        ("eram titulares da conta D/O 123/45/67890-1, sediada no balcão", "67890-1"),
+        ("prédio esse que está descrito na CPR de Viseu, sob o nº 01234/190598, estando", "01234/190598"),
+        ("um motociclo de marca Yamaha, cor preta, com matrícula Espanha AB12345, quadro n.º 4XY-123456, em bom estado", "AB12345"),
+        ("um motociclo, quadro n.º 4XY-123456, em bom estado", "4XY-123456"),
+        ("O Réu entregou à Autora o cheque n.º 12345678901, da Caixa", "12345678901"),
+        ("[disponível em https://www.fpf.pt/Jogadores/Ficha-de-Jogador/playerId/1234567], ou seja", "1234567"),
+        ("com o aparcamento n.º 3, inscrita na respetiva matriz sob o art.º 1234.º (…)", "1234"),
+        ("o prédio rústico inscrito na matriz sob o art. 567º, com a restituição", "567"),
+        ("o veículo com a matrícula ..-..-ZX, marca BMW", "ZX"),
+        ("um GPS, marca ..., com o n.º de série 4AB123456, de cor preta", "4AB123456"),
+    ]
+    for text, value in casos:
+        clean, _ = remove_identifiers(text)
+        assert value not in clean, (value, clean)
+    lei = "nos termos do artigo 1305.º do Código Civil e do art. 21.º, n.º 1, da Lei n.º 23/2007"
+    assert remove_identifiers(lei)[0] == lei
+
+
+def test_segunda_amostra_as_cegas_da_dgsi():
+    # Padrões da 2.ª verificação às cegas (24/12/2026, n=198), com nomes, terras e números inventados.
+    cortar = [
+        ("prédio descrito na 1.ª Conservatória do Registo Predial de Vila N. de Gaia sob o n.º 01234 e", "01234"),
+        ("descrito sob o nº. 5678, a fls. 12, do Livro B-34, e", "5678"),
+        ("Na ficha n.º 4321, da Conservatória", "4321"),
+        ("descrito no Registo Predial sob o nº 765/19990101", "765/19990101"),
+        ("inscrito na matriz predial rústica da freguesia de S. Tiago sob o art. 345 da Secção M", "345"),
+        ("inscrito na respectiva matriz sob os artigos 12, 13 e 14.", "13"),
+        ("correspondente ao anterior artigo 987 da secção D", "987"),
+        ("descrita na Repartição de Finanças, sob o artigo 4455", "4455"),
+        ("às contas 123456789 e 987654321", "987654321"),
+        ("o empréstimo n.º 0012345678", "0012345678"),
+        ("contrato de crédito à habitação com o n.º 7766554433", "7766554433"),
+        ("certificado de aforro - série B, nº 112233445", "112233445"),
+        ("com o PIN 4321", "4321"),
+        ("o aderente 5544332", "5544332"),
+        ("processo clínico n.º 998877", "998877"),
+        ("o telemóvel com o 1MEI 356789012345678", "356789012345678"),
+        ("apólice n. 20123456", "20123456"),
+        ("residentes na ...º, Esq., Norte, ….., Valbom.", "Valbom"),
+        ("residente no ... e freguesia de ………., Gondomar.", "Gondomar"),
+        ("moradora no ..., junto da …… – Lordelo.", "Lordelo"),
+        ("passou a residir na cidade de Fafe.", "Fafe"),
+        ("fixou residência em Amarante.", "Amarante"),
+        ("prestou termo de identidade e residência (em Paredes).", "Paredes"),
+        ("nascera em 3 de Maio de 1990.", "1990"),
+        ("nasceram, respetivamente, a 12.03.2005 e 13.04.2007.", "2007"),
+        ("A 3 de Maio de 2001, nasceu FF.", "2001"),
+        ("Em 12.03.2005, os requerentes tiveram a sua primeira filha.", "2005"),
+        ("atingiu a maioridade no dia 12/03/2010.", "2010"),
+        ("AA Quintela foi submetido a exame.", "Quintela"),
+        ("o referido menor FF Quintela disse", "Quintela"),
+    ]
+    for text, value in cortar:
+        clean, _ = anonymize(text)
+        assert value not in clean, (value, clean)
+    ficar = [
+        "com a diligência a ter lugar em 12.03.2010.",
+        "a audiência teve lugar em 12/03/2010.",
+        "situado em frente à porta",
+        "residentes em ..., Estado de Connecticut / EUA.",
+        "proferido no processo n. 123/09.3TBPRT",
+        "artigo 50.º e ss. do CP",
+        "conforme o artigo 1234.º do Código Civil",
+        "CJ-91-IV-231",
+        "dgsi.pt/jtre.nsf/x/dbf553618c1eb912345678b1002ee558?OpenDocument",
+        "com o valor patrimonial de 12.345,95 €",
+        "na Estrada Nacional nº 106",
+        "código de 4 dígitos",
+    ]
+    for text in ficar:
+        assert remove_identifiers(text)[0] == text, text
+
+
+def test_amostra_conta_os_processos_da_recolha_inteira(tmp_path):
+    # As opções para limpar uma amostra com a contagem da recolha inteira correm sem erro e não cortam o juiz.
+    inteira, amostra, saida = tmp_path / "inteira", tmp_path / "amostra", tmp_path / "saida"
+    for pasta in (inteira, amostra, inteira / ".entidades"):
+        pasta.mkdir()
+    texto = "Relatório do juiz Albano Quaresma."
+    registos = [{"id": f"r{n}", "processo": f"p{n}", "texto": texto} for n in range(5)]
+    (inteira / "jstj.jsonl").write_text("".join(json.dumps(r) + "\n" for r in registos), encoding="utf-8")
+    entidades = [{"id": r["id"], "entidades": {"texto": [[18, 33, "Albano Quaresma"]]}} for r in registos]
+    (inteira / ".entidades" / "jstj.jsonl").write_text("".join(json.dumps(e) + "\n" for e in entidades), encoding="utf-8")
+    (amostra / "jstj.jsonl").write_text(json.dumps(registos[0]) + "\n", encoding="utf-8")
+    argumentos = ["anonimizar", "--entrada", str(amostra), "--saida", str(saida), "--sem-ner", "--minimo-processos", "3"]
+    assert main([*argumentos, "--contar-em", str(inteira), "--entidades-de", str(inteira / ".entidades")]) == 0
+    assert "Albano Quaresma" in (saida / "jstj.jsonl").read_text(encoding="utf-8")
+
+
+def test_terceira_amostra_as_cegas_da_dgsi():
+    # Padrões da 3.ª verificação às cegas (24/12/2026, n=198), com nomes, terras e números inventados.
+    from leis_portugal.services.anonimizacao import load_surnames
+
+    load_surnames(Path(__file__).resolve().parents[1] / "config" / "apelidos.txt")
+    cortar = [
+        ("prédio descrito na 1a Conservatória do Registo Predial de Braga sob o n.°01234 do Livro 56", "01234"),
+        ("descrito sob o n.º 345/19980101 – B, e", "345/19980101"),
+        ("descrito sob o n° 4455/Gualtar, e", "Gualtar"),
+        ("inscrito sob o art. 678-A e", "678"),
+        ("sob os art.os 345 urbano e 346 rústico", "346"),
+        ("o actual artigo 2345.º urbano da união das freguesias", "2345"),
+        ("conta titulada pela Autora, n.o 0123456789", "0123456789"),
+        ("utilizador do telemóvel n.º 912 345 678", "345"),
+        ("utilizador dos números de telemóvel 912345678 e 934567890", "934567890"),
+        ("com o n. o de arma 12345B", "12345B"),
+        ("o ciclomotor 1-ABC-12-34", "1-ABC-12-34"),
+        ("residiram em Ponte da Barca.", "Barca"),
+        ("natural da freguesia ..., concelho da Maia.", "Maia"),
+        ("nascido a ..., na Freguesia de Vilar, Barcelos.", "Barcelos"),
+        ("O menor FF nasceu na Suíça em 3 de Maio de 2010.", "2010"),
+        ("conhecido pelas alcunhas de «Zé Pequeno», «Pardal»", "Pardal"),
+        ("AA, residente em Valbom. Mais tarde, em Valbom, encontrou", "Valbom"),
+        ("a arguida AA Quintela encontrou o Quintela.", "Quintela"),
+        ("veículo matrícula 12-AB-34; o 12-AB-34 seguia", "12-AB-34"),
+    ]
+    for text, value in cortar:
+        clean, _ = anonymize(text)
+        assert value not in clean, (value, clean)
+    ficar = [
+        "os moradores de Fonte Velha, compartes do baldio",
+        "“GG Portugal, S.A.”",
+        "II Volume, p. 3",
+        "DD Ferreira Sociedade de Advogados",
+        "intentou, no Tribunal do Trabalho de Braga, a acção",
+        "lavrado no Cartório Notarial de Braga",
+        "Doc. n.º 10/ IX-36-10",
+        "por email para geral@seg-social.pt",
+        "subscritos em Junho de 2005",
+        "AA, residente em Valbom. Tribunal Judicial da Comarca de Valbom",
+    ]
+    for text in ficar:
+        clean, _ = anonymize(text)
+        assert text.split(".")[-1].strip() in clean if text.startswith("AA, residente") else clean == text, (text, clean)
+
+
+def test_quarta_amostra_as_cegas_da_dgsi():
+    # Padrões da amostra c (24/12/2026, n=196), com nomes, terras e números inventados.
+    from leis_portugal.services.anonimizacao import load_surnames
+
+    load_surnames(Path(__file__).resolve().parents[1] / "config" / "apelidos.txt")
+    cortar = [
+        ("cheques da arguida AA com os n°s. 1234567, 2345678 e 3456789", "3456789"),
+        ("o cheque n. 7654321 de fls. 4", "7654321"),
+        ("com os NIFS 123456789 e ...", "123456789"),
+        ("descrito na Conservatória do Registo Predial de Braga sob o art.º 1234/19990101, e", "1234"),
+        ("actualmente artigo 4567º urbano", "4567"),
+        ("artigo matricial rústico (8899)", "8899"),
+        ("inscrito na matriz predial sob os arts. 123 e 124", "124"),
+        ("com residência habitual na Rua ..., …, Amarante.", "Amarante"),
+        ("residente na ..., município do Marco.", "Marco"),
+        ("optado por viver na zona da Trofa", "Trofa"),
+        ("deste casamento nasceram três filhos: D, em 12/03/90, B, em 14/05/92, e C, em 01/02/95.", "12/03/90"),
+        ("consta do contrato a sua data de nascimento:3/4/1980]", "1980"),
+    ]
+    for text, value in cortar:
+        clean, _ = anonymize(text)
+        assert value not in clean, (value, clean)
+    ficar = [
+        "acórdão do Juízo Central Criminal de Braga",
+        "em meados de Outubro de 2004",
+        "exigidas nos PEF nºs 3476200801234567",
+        "no total de 1.500,00€ em numerário",
+        "exame pericial n.º 123456789-BTX",
+        "do actual artigo 123.º, n.º 1 e 2",
+        "medida no Centro Educativo Santo António",
+    ]
+    for text in ficar:
+        assert anonymize(text)[0] == text, text
+    repetido = anonymize("AA, residente em Valbom, foi julgado no Juízo Central Criminal de Valbom. Em Outubro, AA saiu de Valbom.")[0]
+    assert "Juízo Central Criminal de Valbom" in repetido and "saiu de Valbom" not in repetido and "Outubro" in repetido
