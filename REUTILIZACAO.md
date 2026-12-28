@@ -69,6 +69,15 @@ Decisões em `data/entidades/cnpd/` (pareceres, deliberações, diretrizes, regu
 - **Dados pessoais:** os registos e as autorizações anteriores ao RGPD identificam o responsável pelo tratamento, por vezes um empresário em nome individual.
 - **Pedido à CNPD:** a CNPD foi notificada em 12/11/2026, com lembrete a 18/12/2026; à espera de resposta.
 
+### Pareceres do Conselho Consultivo da PGR
+
+Pareceres sem texto integral em `data/entidades/pgr/pareceres/`: conclusões, descritores e legislação citada.
+
+- **Base:** o site do Ministério Público anuncia acesso livre e pede respeito pela propriedade intelectual; não tem licença de reutilização (verificado a 24/12/2026). O texto dos pareceres não é protegido pelo direito de autor (artigo 8.º, n.º 1, do CDADC) e reutiliza-se ao abrigo da Lei n.º 26/2016.
+- **Atribuição:** "Ministério Público — Procuradoria-Geral da República (www.ministeriopublico.pt)".
+- **Atenção:** são pareceres, não legislação. As conclusões antigas vêm da fonte quase sem acentos, e o campo «Entidade» traz às vezes o nome de um ministério atual num parecer antigo: fica como a fonte o publica.
+- **Dados pessoais:** onde a fonte ainda tinha dados de particulares está «(...)». Os pareceres com texto integral não estão no acervo, porque a limpeza ainda deixa passar alguns.
+
 ### Tribunal Constitucional
 
 Acórdãos em `data/jurisprudencia/tribunal-constitucional/`.
