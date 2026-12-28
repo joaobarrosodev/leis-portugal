@@ -1,0 +1,213 @@
+---
+schema_version: '1.0'
+id: pt:cada:2026:096
+title: Parecer da CADA n.º 96/2026
+short_title: null
+summary: null
+jurisdiction: regulator
+territory: null
+document_type: parecer-cada
+document_type_label: Parecer da Comissão de Acesso aos Documentos Administrativos
+issuing_authority:
+- Comissão de Acesso aos Documentos Administrativos
+proposing_entity: null
+official_number: 96/2026
+official_date: null
+publication_date: null
+publication: null
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: unknown
+notes:
+- 'Os dados de particulares foram cortados por regra automática ([nome], [número], [morada], [data] ou uma inicial): a mais
+  nalguns sítios, e pode ter escapado algum.'
+language: por
+version:
+  kind: original
+  label: Texto do parecer publicado no site da CADA
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: null
+  eli: null
+  oj: null
+  dre: null
+  dre_path: null
+  internal: pt:cada:2026:096
+source:
+  id: cada
+  name: Comissão de Acesso aos Documentos Administrativos
+  official_url: https://www.cada.pt/files/pareceres/2026/096.pdf
+  metadata_url: https://www.cada.pt/
+  content_url: https://www.cada.pt/files/pareceres/2026/096.pdf
+  consolidated_url: null
+  retrieved_at: '2026-12-24T16:27:49Z'
+  retrieval_method: PDF de cada parecer, pelo endereço com o ano e o número; não é uma API
+  source_modified_at: null
+integrity:
+  source_sha256: 592b639248e8627b8cfea0ce8a4c7ccfac272f736ff6752df6708ab568ee8af0
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal CADA
+  collector_version: 0.1.0
+  generated_by: scripts/publicar_pareceres.py
+  generated_at: '2026-12-24T16:27:49Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: Comissão de Acesso aos Documentos Administrativos
+  reference: https://www.cada.pt/
+  notes: O site não tem condições de utilização (verificado a 24/12/2026). O texto dos pareceres não é protegido pelo direito
+    de autor (artigo 8.º, n.º 1, do CDADC). Faz fé o PDF oficial.
+subjects: []
+relationships: []
+article_structure: null
+derived_material:
+  machine_generated: true
+  notes: Texto extraído automaticamente; o conteúdo-fonte é o PDF oficial (URL e SHA-256).
+validation:
+  status: validated
+  checked_at: '2026-12-24T16:27:49Z'
+  warnings:
+  - Texto tirado do PDF oficial; os quadros podem estar desformatados.
+  errors: []
+---
+
+# Parecer da CADA n.º 96/2026
+
+> Texto do parecer, com os dados de particulares cortados por regra. Faz fé o documento original. [Ver o PDF oficial](https://www.cada.pt/files/pareceres/2026/096.pdf)
+
+Parecer n.º 96/2026
+Processo n.º 1564/2025
+Queixosa: (A.), em representação
+Entidade requerida: Presidente da Assembleia Municipal de Oeiras
+I – Factos e pedido
+1. (A.), dirigiu o seguinte requerimento ao Presidente da Assembleia
+Municipal de Oeiras: «Apesar das insistências realizadas no dia 14/10
+para obter esclarecimentos adicionais e a documentação relativa às
+afirmações proferidas pelo Vice Presidente a respeito do acordo da CMO
+e ERedes no que toca à problemática da linha de alta tensão em Cacilhas
+de Oeiras, o certo é que até à data nenhuma resposta foi dada, nem por
+parte da AMO nem pela CMO. /Face ao facto de terem sido no dia de
+ontem instalados três postes de alta tensão na localização, ao contrário
+do que foi afirmado em sede de reunião de Comissão de Ambiente, e ao
+abrigo do direito à informação consagrado no Estatuto do Direito de
+Oposição, na Constituição da República Portuguesa, no Regimento da
+Assembleia Municipal e ainda com base na Lei n.º 26/2016 de 22 de
+Agosto, nos Artigos 2º (Princípio da administração aberta), 4º (Âmbito de
+aplicação subjetivo), Artigo 5º (Direito de acesso) e ainda nos prazos
+previstos no Artigo 15º (Resposta ao pedido de acesso) e na medida que o
+acesso aos registo de arquivos administrativos integra o elenco
+constitucional dos "direitos e garantias dos administrados", quer seja
+considerado em si, quer seja como desdobramento do direito à
+informação (n.ºs 1 e 2 do artigo 268.º da CRP), vem o Grupo Político
+Evoluir Oeiras requerer à Excelentíssima Senhora Presidente /1-
+esclarecimento cabal sobre a situação (técnico e jurídico) e justificação
+por que o Município não travou a obra, tendo sido realizado o acordo
+mencionado /2 - ata da reunião CMO e ERedes com indicação do acordo/3
+- razão para o incumprimento da providência cautelar /4 - acesso à
+notificação do tribunal administrativo e fiscal de Sintra - providência
+cautelar (…) /5 - Indicação de como o Município irá solucionar a questão
+e prazos.»
+
+2. Por não ter obtido resposta, a requerente apresentou queixa à Comissão
+de Acesso aos Documentos Administrativos (CADA).
+3. A entidade requerida foi convidada a pronunciar-se, nos termos e para os
+efeitos do artigo 16.º, n.º 3, da Lei n.º 26/2016, de 22 de agosto (LADA),
+não tendo sido recebida resposta.
+II – Apreciação Jurídica
+1. O pedido em apreço foi dirigido por membro da assembleia municipal ao
+Presidente deste órgão colegial, invocando a Lei n.º 26/2016, de 22 de
+agosto, diploma que regula o acesso à informação administrativa e
+ambiental e a reutilização dos documentos administrativos (LADA).
+2. Como esta Comissão tem reiterado, o facto de os eleitos locais disporem
+de um regime específico de acesso à informação, no quadro do Regime
+Jurídico das Autarquias Locais (RJAL) e do Estatuto do Direito de
+Oposição (EDO), tal não impede a utilização do regime geral da LADA;
+aquele regime especial de acesso pode somar, não diminuir, aos direitos
+que constam na LADA. - cf., designadamente, os Pareceres n.ºs 123/2023,
+317/2023, 341/2024 e 20/2025 (acessíveis, como todos, em
+www.cada.pt ).
+3. Assim, qualquer eleito local pode solicitar o acesso a informação no
+quadro do RJAL, do EDO, ou ainda, como qualquer outra pessoa, nos
+termos dos artigos 12º e seguintes da LADA.
+4. À CADA compete apreciar o acesso à informação administrativa no
+âmbito da LADA - cf. artigo 28.º, n.º 1. Outros direitos de informação
+resultantes de regimes próprios, como o das autarquias locais e o do
+estatuto do direito de oposição, não são de apreciação direta por esta
+Comissão.
+5. No caso, como se viu, apesar de apresentado por eleito local, o pedido de
+acesso é suportado na LADA, enquadrando-se, por esse motivo, nas
+competências de apreciação desta Comissão.
+6. Nos termos do artigo 5.º da Lei n.º 26/2016, de 22 de agosto, diploma
+que regula o acesso à informação administrativa e ambiental e à
+2
+Proc. n.º 1564/2025
+
+reutilização dos documentos administrativos (LADA): “Todos, sem
+necessidade de enunciar qualquer interesse, têm direito de acesso aos
+documentos administrativos, o qual compreende os direitos de consulta,
+de reprodução e de informação sobre a sua existência e conteúdo.”
+7. Todavia, há situações de restrição de acesso que estão contempladas, em
+geral, no artigo 6.º da LADA.
+8. Os documentos sujeitos a restrições de acesso “são objeto de
+comunicação parcial sempre que seja possível expurgar a informação
+relativa à matéria reservada” (artigo 6.º, n.º 8, da LADA).
+9. No caso, não se revela que a entidade requerida tenha cumprido o dever
+de resposta, nos termos do n.º 1 do artigo 15.º, nem foi recebida
+pronúncia á queixa apresentada junto da CADA, contudo veja-se:
+10.Sobre: «1- esclarecimento cabal sobre a situação (técnico e jurídico) e
+justificação por que o Município não travou a obra, tendo sido realizado o
+acordo mencionado /(…)3 - razão para o incumprimento da providência
+cautelar /(…) /5 - Indicação de como o Município irá solucionar a
+questão e prazos» diga-se que o direito de acesso previsto na LADA
+compreende: 1) a possibilidade de conhecer os documentos
+administrativos existentes e 2) a possibilidade de obter informação sobre
+a sua existência e conteúdo.
+11. Assim, cada entidade só tem o dever de facultar a informação que, de
+alguma forma, esteja vertida num documento administrativo pré-existente
+e que detenha – cf. artigo 3º, n.º 1, conjugado com os artigos 5.º, n.º 1 e
+13.º, n.º 6, todos da LADA.
+12.Quanto à «2 - ata da reunião CMO e ERedes com indicação do acordo», a
+CADA tem entendido que as atas são documentos administrativos na
+aceção do artigo 3.º, n.º 1, alínea a), da LADA.
+13.Para efeitos da LADA, considera-se “documento administrativo”
+«qualquer conteúdo, ou parte desse conteúdo, que esteja na posse ou seja
+detido em nome dos órgãos e entidades referidas no artigo seguinte, seja
+o suporte de informação sob forma escrita, visual, sonora, eletrónica ou
+outra forma material (…)» sendo a regra o livre acesso conforme consta
+no supra mencionado artigo 5.º, n.º 1, da LADA.
+3
+Proc. n.º 1564/2025
+
+14.Poderá, no entanto, existir em alguma da documentação, informação
+reservada, designadamente de natureza nominativa, e irrelevante à
+atividade administrativa.
+15. A verificar-se essa situação, que será residual, a documentação deverá
+ser facultada com expurgo dos elementos reservados, nos termos do
+artigo 6.º, n.º 8, da LADA v.g., Pareceres da CADA nºs 156/2022,
+149/2022, 157/2022 e 200/2022 (todos os pareceres são acessíveis no
+sítio na internet da CADA, em https://www.cada.pt/, no segmento
+«Pareceres», por ano e por ordem numérica).
+16.Finalmente no que toca «à notificação do tribunal administrativo e fiscal
+de Sintra - providência cautelar (…)» refira-se não se tratar de um
+documento cuja elaboração releve da atividade administrativa, inserindo-
+se na função judicial, no contexto de uma providência cautelar, por isso,
+não é um documento administrativo, nem se encontra abrangido pelo
+âmbito de aplicação da Lei n.º 26/2016, de 22 de agosto (LADA) – cf.
+artigo 3.º, n.º2, alínea b), deste diploma.
+17.Agora, recebido que seja o presente parecer, a entidade requerida deverá
+comunicar à requerente a sua posição final fundamentada, no prazo de 10
+dias úteis, nos termos do artigo 16.º, n.º 5, da LADA.
+III – Conclusão
+-Não foi cumprido o dever de resposta – cf. artigo 15.º, n.º 1, alínea c), da
+LADA;
+-Deverá ser facultada a documentação solicitada no quadro exposto ou
+informada a requerente da sua inexistência.
+Comunique-se.
+Lisboa, 25 de fevereiro de 2026.
+Francisco Lima (Relator) - João Filipe Marques - Graça Canto Moniz -
+José Silvano - Renato Gonçalves - Lara Roque Figueiredo - Maria
+Cândida Oliveira - Maria do Céu Neves (Presidente)
+4
+Proc. n.º 1564/2025

@@ -1,0 +1,315 @@
+---
+schema_version: '1.0'
+id: pt:cada:2012:021
+title: Parecer da CADA n.º 21/2012
+short_title: null
+summary: null
+jurisdiction: regulator
+territory: null
+document_type: parecer-cada
+document_type_label: Parecer da Comissão de Acesso aos Documentos Administrativos
+issuing_authority:
+- Comissão de Acesso aos Documentos Administrativos
+proposing_entity: null
+official_number: 21/2012
+official_date: null
+publication_date: null
+publication: null
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: unknown
+notes:
+- 'Os dados de particulares foram cortados por regra automática ([nome], [número], [morada], [data] ou uma inicial): a mais
+  nalguns sítios, e pode ter escapado algum.'
+language: por
+version:
+  kind: original
+  label: Texto do parecer publicado no site da CADA
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: null
+  eli: null
+  oj: null
+  dre: null
+  dre_path: null
+  internal: pt:cada:2012:021
+source:
+  id: cada
+  name: Comissão de Acesso aos Documentos Administrativos
+  official_url: https://www.cada.pt/files/pareceres/2012/021.pdf
+  metadata_url: https://www.cada.pt/
+  content_url: https://www.cada.pt/files/pareceres/2012/021.pdf
+  consolidated_url: null
+  retrieved_at: '2026-12-24T20:35:12Z'
+  retrieval_method: PDF de cada parecer, pelo endereço com o ano e o número; não é uma API
+  source_modified_at: null
+integrity:
+  source_sha256: 43b9fdea7f84e7175c713f6f554ab8616c9a90e2a492cea800c0ad34f609d235
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal CADA
+  collector_version: 0.1.0
+  generated_by: scripts/publicar_pareceres.py
+  generated_at: '2026-12-24T20:35:12Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: Comissão de Acesso aos Documentos Administrativos
+  reference: https://www.cada.pt/
+  notes: O site não tem condições de utilização (verificado a 24/12/2026). O texto dos pareceres não é protegido pelo direito
+    de autor (artigo 8.º, n.º 1, do CDADC). Faz fé o PDF oficial.
+subjects: []
+relationships: []
+article_structure: null
+derived_material:
+  machine_generated: true
+  notes: Texto extraído automaticamente; o conteúdo-fonte é o PDF oficial (URL e SHA-256).
+validation:
+  status: validated
+  checked_at: '2026-12-24T20:35:12Z'
+  warnings:
+  - Texto tirado do PDF oficial; os quadros podem estar desformatados.
+  errors: []
+---
+
+# Parecer da CADA n.º 21/2012
+
+> Texto do parecer, com os dados de particulares cortados por regra. Faz fé o documento original. [Ver o PDF oficial](https://www.cada.pt/files/pareceres/2012/021.pdf)
+
+Parecer n.º 21/2012
+Data: 2012.01.17
+Processo n.º 541/2011
+Queixa de: A... M... S... F... C...
+Entidade requerida: Diretor da Escola Secundária/3 Dr. M... S... (400970) –
+Aveiro
+I - Factos e pedido
+1. A... M... S... F... C..., tendo tomado conhecimento da
+“avaliação atribuída pelo júri”, solicitou ao Diretor da Escola Secundária/3 Dr. M... S... (400970), em Aveiro, que lhe mandasse notificar por escrito “os
+fundamentos de facto e/ou de direito em que se estriba o Exm.º Júri de Avaliação
+para reduzir a avaliação proposta pelo Exm.º Relator em 12/07/2011 (ou seja, de 8,9
+para 7,9)”, bem como “os demais elementos informativos omitidos da referida
+notificação”.
+Pediu, ainda, “fotocópia autenticada simples da(s) ata(s) da(s) reunião(ões) do Exm.º
+Júri de Avaliação, designadamente da realizada em 15/07/2011, bem assim das
+«Fichas de avaliação global do desempenho do pessoal docente» de todos os
+docentes desse estabelecimento de ensino que obtiveram menções qualitativas de
+«Muito Bom» e «Excelente»”.
+No requerimento de acesso é dito que os documentos em causa se destinam “a
+habilitar o interessado com os elementos necessários e imprescindíveis ao uso e
+melhor fundamentação dos meios administrativos e/ou contenciosos que pretende
+usar para tutela dos seus direitos e interesses legítimos que julga ofendidos”.
+2. A entidade requerida deferiu, parcialmente, o pedido, pelo que foi apresentada
+queixa à Comissão de Acesso aos Documentos Administrativos (CADA).
+3. Refere aí que lhe foram facultadas cópias dos seguintes documentos:
+- Diretivas da Comissão de Coordenação da Avaliação de Desempenho Docente
+(CCADD), aprovadas em reunião do Conselho Pedagógico, realizada em 12 de
+janeiro de 2011;
+- Ata da CCADD, de 12/07/2011, embora rasurada;
+- Ata do júri de avaliação, de 15/07/2011.
+Acrescenta ter recebido informação de acordo com a qual “os fundamentos da
+decisão de avaliação «são os que constam da sobredita ata da reunião do júri de
+avaliação de 15/07/2011»”, e também que a entidade requerida entendeu, no
+
+entanto, que, dado o “carácter confidencial do processo de avaliação e dever de
+sigilo a que todos os intervenientes estão sujeitos”, deveria indeferir o pedido na
+parte respeitante às “fichas de avaliação global do desempenho do pessoal docente
+de todos os docentes (…) que obtiveram menções qualitativas de «Muito Bom» e
+«Excelente»”.
+4. Convidado a pronunciar-se sobre tal queixa, o Diretor da Escola Secundária/3 Dr.
+M... S... reafirmou, em síntese, o entendimento que já havia manifestado
+perante o queixoso, que “lecionou em regime de contrato” no ano letivo de
+2010/2011.
+II - Apreciação jurídica
+1. A Escola Secundária/3 Dr. M... S... integra a rede pública de educação e
+ensino, pelo que se lhe aplica a Lei n.º 46/2007, de 24 de agosto, que regula o
+acesso aos documentos administrativos e a sua reutilização (LADA).
+É o que resulta da alínea a) do n.º 1 do artigo 4º desta Lei, à qual se reportam os
+preceitos adiante mencionados sem qualquer outra referência.
+2. O artigo 5º estabelece a regra geral de que “[t]odos, sem necessidade de enunciar
+qualquer interesse, têm direito de acesso aos documentos administrativos, o qual
+compreende os direitos de consulta, de reprodução e de informação sobre a sua
+existência e conteúdo”.
+Assim, o regime de acesso a documentos sem natureza nominativa é generalizado e
+livre.
+3. Quanto a documentos administrativos de caráter nominativo, ou sejam, aqueles que,
+nos termos da alínea b) do n.º 1 do artigo 3º, contenham, “acerca de pessoa
+singular, identificada ou identificável, apreciação ou juízo de valor, ou informação
+abrangida pela reserva da intimidade da vida privada”, a sua comunicação é feita ao
+próprio ou, de acordo com o n.º 5 do artigo 6º, a terceiro “munido de autorização
+escrita da pessoa a quem os dados digam respeito” ou que demonstre possuir
+“interesse direto, pessoal e legítimo suficientemente relevante segundo o princípio
+da proporcionalidade”.
+Esta Comissão, chamada com frequência a pronunciar-se, no âmbito das suas
+competências, sobre a noção de documentos nominativos, tem entendido que, no
+quadro da LADA, serão de classificar como tais aqueles que revelem informação do
+foro íntimo de um indivíduo, como, por exemplo, a sua informação genética ou de
+saúde, a que se prenda com a sua vida sexual, a relativa às suas convicções ou
+
+filiações filosóficas, políticas, religiosas, partidárias ou sindicais, a que contenha
+opiniões sobre a pessoa, designadamente quando expressas em processos de
+averiguações, de inquérito ou disciplinares, ou a que traduza descontos no respetivo
+vencimento, feitos não ope legis, mas ope voluntatis ou na sequência de decisão
+judicial.
+Nesta perspetiva, considerou o Supremo Tribunal de Justiça, em 28 de setembro de
+2011 (Processo n.º 22/09.6YGLSB.S2), e citando o Acórdão proferido pelo Tribunal
+da Relação do Porto, em 31 de maio de 2006 (CJ III/210), que, neste âmbito, “o que
+se pretende abranger e tutelar é apenas «o núcleo duro da vida privada» e mais
+sensível de cada pessoa, como seja a intimidade, a sexualidade, a saúde, a vida
+particular e familiar mais restrita, que se pretende reservada e fora do conhecimento
+das outras pessoas”.
+Assim, não são documentos nominativos aqueles que apenas revelem o nome, a
+filiação, os números de bilhete de identidade ou de contribuinte fiscal; como também
+os curricula vitae, elaborados pelos próprios titulares e descrevendo as respetivas
+habilitações académicas e qualificações profissionais, não revestem caráter
+nominativo.
+4. No entanto, mesmo quando os documentos tenham natureza nominativa ou
+envolvam segredos de empresa, o acesso aos mesmos não poderá ser denegado a
+um terceiro, desde que, como determina o n.º 7 do artigo 6º, seja viável a sua
+“comunicação parcial”, isto é, desde que “seja possível expurgar a informação
+relativa à matéria reservada”.
+5. Visto, ainda que em traços largos, o regime de acesso que a LADA consagra,
+cumpre agora apreciar a situação concreta colocada pela queixa em apreço.
+Os documentos relativos à avaliação do desempenho podem, é certo, conter juízos
+opinativos sobre certa pessoa.
+E é verdade que o artigo 49º do Estatuto da Carreira dos Educadores de Infância e
+dos Professores dos Ensinos Básicos e Secundário (ECD)1 determina que “[s]em
+prejuízo das regras de publicidade previstas no presente Estatuto, o processo de
+avaliação tem carácter confidencial, devendo os instrumentos de avaliação de cada
+docente ser arquivados no respetivo processo individual” (n.º 1) e que “[t]odos os
+intervenientes no processo, à exceção do avaliado, ficam obrigados ao dever de
+sigilo sobre a matéria” (n.º 2).
+1 Aprovado pelo Decreto-Lei n.º 139-A/90, de 28 de abril, e sucessivamente alterado.
+
+Por seu lado, o artigo 32º do Decreto Regulamentar n.º 2/2010, de 23 de junho2
+,
+determina (sob a epígrafe “Aplicação subsidiária”) que “[e]m tudo o que não estiver
+especialmente regulado no presente capítulo, à avaliação do desempenho do
+pessoal docente em período probatório, em regime de contrato, em exercício de
+funções de coordenação de departamento curricular ou de relator aplica-se o
+disposto no capítulo II quanto à avaliação dos docentes integrados na carreira”.
+E o artigo 33º do mesmo Decreto Regulamentar acrescenta que “[a]pós a conclusão
+do processo de avaliação, são divulgados na escola os resultados globais da
+avaliação do desempenho, por menção qualitativa, mediante informação não
+nominativa, bem como o número de docentes não sujeitos a avaliação do
+desempenho”.
+6. Todavia, tem sido entendido pela CADA, nomeadamente nos seus Pareceres n.º
+184/2008, n.º 198/2008, 319/2008, n.º 70/2009, n.º 10/2010 e n.º 409/20103, que não
+existem, em regra, motivos para inviabilizar o acesso por terceiros a documentos
+que insiram este tipo de juízos.
+É que não está em causa a reserva da intimidade da vida privada; do que se trata é
+apenas do conhecimento de apreciações ou juízos meramente funcionais, isto é,
+decorrentes do exercício de funções por parte do(s) avaliado(s). E, se for esse o
+caso, tal informação é acessível por terceiros, mesmo sem a autorização escrita dos
+visados.
+Portanto, se a documentação da avaliação do desempenho contiver, como é normal
+suceder, apenas apreciações de natureza funcional, será acessível a qualquer
+pessoa e sem restrições, ou seja, será acessível mesmo por quem não demonstre
+ser portador de um “interesse direto, pessoal e legítimo suficientemente relevante
+segundo o princípio da proporcionalidade”.
+7. Sobre a conjugação da LADA com a legislação respeitante à avaliação dos
+trabalhadores da Administração Pública, a CADA no seu Parecer n.º 184/2008
+afirmou o seguinte:
+“(…)
+A LADA operou três efeitos favoráveis a um justo equilíbrio entre a transparência e
+a proteção da intimidade da vida privada:
+2 Este diploma regulamenta o sistema de avaliação do desempenho do pessoal docente da educação pré-
+escolar e dos ensinos básico e secundário, tendo revogado os Decretos Regulamentares n.ºs 2/2008, de 10
+de janeiro, 11/2008, de 23 de maio, 1-A/2009, de 5 de janeiro, e 14/2009, de 21 de agosto.
+3 Aprovados, respetivamente, em 2 de julho, 23 de julho, 17 de dezembro de 2008, 1 de abril de 2009, 27 de
+janeiro de 2010 e 22 de dezembro de 2010; estes Pareceres estão disponíveis em www.cada.pt.
+
+a) A LADA tornou inequivocamente dispensável a demonstração de um interesse
+juridicamente atendível no acesso a documentos, na parte em que contenham
+dados públicos (ou publicitáveis, por não terem carácter pessoal);
+b) A LADA viabilizou o acesso a dados não pessoais (ou «neutros», como datas
+de atos e/ou factos), por não contundirem com a reserva da intimidade da vida
+privada;
+c) A LADA não afetou a regra da confidencialidade de informação que recaia no
+quadro da reserva da intimidade da vida privada; mas, como regra que é,
+sofre exceções; e assim sucederá quando, na ponderação de interesses em
+confronto, a CADA reconheça que alguém é portador de um interesse direto,
+pessoal e legítimo no acesso a documentos inserindo dados pessoais
+relativos a terceiros.
+(...)”
+8. Aliás, neste sentido aponta o Acórdão do Supremo Tribunal Administrativo, de 21 de
+setembro de 2010 (Processo 0562/10), que considera a este respeito o seguinte:
+“(…)
+[N]ão existe nos autos qualquer elemento que aponte para a existência, no relatório
+em causa, de qualquer apreciação, juízo de valor ou informação sobre a vida
+privada de qualquer pessoa singular, antes resultando claramente que as
+apreciações existentes se reportam ao grau de cumprimento das recomendações
+efetuadas às entidades auditadas (…), pelo que consubstanciam informações
+funcionais, porque referentes ao exercício de funções públicas e não à reserva da
+intimidade da vida privada dos dirigentes ou trabalhadores dos institutos em causa.
+(…)”.
+Também o Acórdão proferido, em 20 de maio de 2010, pelo Tribunal Central
+Administrativo Sul (Processo n.º 06190/10), refere, designadamente, que:
+“(…)
+[I]ntegram documentos nominativos as apreciações, juízos de valor e informações
+abrangidas pela reserva da intimidade da vida privada.
+Mas não integram informação nominativa as apreciações, juízos de valor e
+informações funcionais, porque referentes ao exercício de funções públicas e não à
+reserva da intimidade da vida privada. Assim, não integra informação nominativa o
+documento do qual conste, acerca de pessoa singular, apreciação, juízo de valor ou
+informação não abrangidos pela reserva da intimidade da vida privada (alínea b do
+n.º 1 do artigo 3º).
+
+E, como bem refere o Mº Pº, o mesmo sucede nas apreciações e juízos de valor
+emitidos no percurso escolar dos alunos ou no quadro dos processos de
+contratação pública ou quando se refere que certo funcionário faltou ao serviço
+durante x dias, quando cumpriu ou não cumpriu certas obrigações legais.
+Assim sendo, muito menos se poderão ter por excluídas do arquivo aberto
+informações que constarão do relatório em causa nos autos, relativas ao
+cumprimento de obrigações legais, por parte de institutos públicos.
+(…)”.
+9. Note-se, ainda, que o Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do
+Conselho, de 30 de maio de 2001, respeitante ao acesso do público aos
+documentos do Parlamento Europeu, do Conselho e da Comissão, consagra
+também esta solução: efetivamente, nele apenas se restringe expressamente o
+acesso aos documentos cuja divulgação possa prejudicar a proteção “da vida
+privada e a integridade do indivíduo” [cfr. alínea b) do n.º 1 do artigo 4.º do citado
+Regulamento].
+10. Por conseguinte, de acordo com o quadro legal, a doutrina e a jurisprudência acima
+expostos, se os documentos relativos aos procedimentos de avaliação contiverem
+apenas apreciações de natureza funcional, eles não serão documentos nominativos,
+sendo, pois, de acesso livre e generalizado.
+11. Cumpre acrescentar o seguinte: ainda que dos documentos inerentes à avaliação
+do desempenho porventura constem informações de natureza nominativa, o
+requerente terá o direito de aceder a elas, mesmo que essas informações respeitem
+a terceiros, na medida em que tenham interferido na classificação de serviço que lhe
+foi atribuída.
+É que, se for esse o caso, é pelo acesso integral a todo esse acervo documental que
+o requerente poderá verificar se foram respeitados os princípios da igualdade e da
+relatividade nas mencionadas ponderações curriculares e, assim, decidir de forma
+esclarecida, se, e em que termos, há-de fazer uso dos meios de impugnação
+procedimentais e processuais que a lei lhe faculta.
+E esta doutrina, que a CADA tem defendido em numerosos Pareceres, está em
+consonância com o que o requerente explicitou quanto à finalidade do acesso: os
+documentos destinam-se “a habilitar o interessado com os elementos necessários e
+imprescindíveis ao uso e melhor fundamentação dos meios administrativos e/ou
+contenciosos que pretende usar para tutela dos seus direitos e interesses legítimos
+que julga ofendidos”.
+
+12. Note-se, no entanto, que como dispõe o artigo 8.º, n.º 2, “os documentos
+nominativos comunicados a terceiros não podem ser utilizados para fins diversos
+dos que determinam o acesso, sob pena de responsabilidade por perdas e danos,
+nos termos legais”.
+III - Conclusão
+Em razão do exposto, deve ser facultada cópia integral da documentação pretendida e
+ainda não disponibilizada ao requerente.
+Comunique-se.
+Lisboa, 17 de janeiro de 2012
+Renato Gonçalves (Relator) - Osvaldo Castro - David Duarte - Diogo Lacerda Machado -
+João Miranda - Antero Rôlo (com declaração de voto) - Vasco Almeida - António José
+Pimpão (Presidente)
+Declaração de Voto
+Concordo com o concluído e designadamente com a doutrina expressa no número
+11. de II - Apreciação jurídica, mas não subscrevo a doutrina concretamente
+reiterada no número 6.e outros do mesmo capítulo.
+Entendo que os juízos de valor, apreciações, e correspondentes informações, sobre
+um trabalhador, vazados em documento, tornam-no nominativo, logo só acessível
+por terceiro nos termos do número 5 do artigo 6.º da LADA. Aliás, é o que está
+consagrado nos vários diplomas que regem a avaliação de desempenho na
+administração pública.
+a) Antero Fernandes Rolo
