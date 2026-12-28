@@ -4,6 +4,13 @@ Alterações ao formato dos dados, aos comandos e aos ficheiros gerados que poss
 
 O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_document.schema.json) (`schema_version: '1.0'`). Uma alteração incompatível ao esquema muda a versão e fica assinalada aqui como **incompatível**.
 
+## 2026-12-28
+
+### Pareceres da CADA e da CITE
+- Duas fontes novas em `data/entidades/`: `cada/<ano>/` (`document_type: parecer-cada`) e `cite/<ano>/` (`parecer-cite`). Não entram no índice de pesquisa nem nas contagens públicas.
+- Os da CITE só têm a parte jurídica; `notes` di-lo e liga ao PDF oficial. Os dados de particulares estão cortados com `[nome]`, `[número]`, `[morada]`, `[data]` ou iniciais.
+- `scripts/publicar_pareceres.py` (novo) grava-os a partir de um ficheiro já limpo, que não está no repositório.
+
 ## 2026-12-24
 
 ### 2.ª Série do DR: dias que o índice recusava

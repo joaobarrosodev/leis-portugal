@@ -27,6 +27,8 @@ Por isso, as fontes que publicam condições restritivas só se recolhem com aut
 | Tribunal de Contas (www.tcontas.pt) | Recolhe-se desde 19/12/2026 (decisão do João), com a mesma base e os mesmos cuidados da DGSI: acórdãos, sentenças e decisões, só em local (`collect tcontas`, em `recolhas/tcontas/`). O site não publica termos nem `robots.txt`. Nada se publica sem a limpeza de nomes, contactos e identificadores de pessoas singulares e sem medir quantos escapam. |
 | Jornal Oficial da Madeira (joram.madeira.gov.pt) | Recolhe-se desde 19/12/2026 (decisão do João), as quatro séries e as separatas, série a série e só em local (`collect joram`, em `recolhas/joram/`). O `robots.txt` não proíbe nada. A II e a IV Séries têm muitos atos sobre pessoas (nomeações, licenças, sócios e gerentes). Tudo passa pela limpeza antes de qualquer publicação, e nada se publica sem medir o que escapa. |
 | Sites das câmaras municipais | Cada câmara é uma fonte com as suas condições. A 23/12/2026 recolheram-se 58 câmaras da Wiremaze (`collect camaras`) e publicaram-se, com o sim do João, 4.520 documentos (`data/municipios/`), depois de cortados os dados de particulares. Lê-se o `robots.txt` em cada corrida e só se recolheu onde ele e as páginas lidas não o impediam. Não se recolhe onde as condições pedem autorização (Guimarães, Águeda, Bragança, Lagoa do Algarve, Murça, Penedono, Sabrosa e Santo Tirso), onde o `robots.txt` fecha o site aos agentes de IA (Figueira da Foz) nem onde há barreira a pedidos automáticos (Lisboa, Albergaria-a-Velha, Baião, Lousada e Mafra). Nenhuma câmara deu autorização expressa: se uma pedir para retirar os seus documentos, apaga-se a pasta dela. Ver `reports/camaras-levantamento.md`. |
+| Comissão de Acesso aos Documentos Administrativos (CADA) | Recolhida a 24/12/2026 e publicada com o sim do João a 28/12/2026: 11.548 pareceres, com os dados de particulares cortados (`data/entidades/cada/`). O site não tem condições de utilização e o `robots.txt` não os fecha. |
+| Comissão para a Igualdade no Trabalho e no Emprego (CITE) | Recolhida a 24/12/2026 e publicada com o sim do João a 28/12/2026: a parte jurídica de 11.159 pareceres (`data/entidades/cite/`). Os termos do site deixam copiar e usar com a fonte, sem «finalidades lucrativas ou ofensivas». |
 
 Um editor que queira algo corrigido ou retirado do acervo pode abrir uma *issue* no repositório.
 
@@ -68,6 +70,23 @@ Decisões em `data/entidades/cnpd/` (pareceres, deliberações, diretrizes, regu
 - **Atenção:** são decisões de uma entidade administrativa independente, não legislação. Só a cópia certificada tem valor legal. O texto é extraído do PDF; os PDF digitalizados ficam só com os metadados e a ligação ao PDF.
 - **Dados pessoais:** os registos e as autorizações anteriores ao RGPD identificam o responsável pelo tratamento, por vezes um empresário em nome individual.
 - **Pedido à CNPD:** a CNPD foi notificada em 12/11/2026, com lembrete a 18/12/2026; à espera de resposta.
+
+### Comissão de Acesso aos Documentos Administrativos (CADA)
+
+Pareceres em `data/entidades/cada/`.
+
+- **Base:** o site não tem condições de utilização, e o texto dos pareceres não é protegido pelo direito de autor (artigo 8.º, n.º 1, do CDADC).
+- **Atribuição:** "Comissão de Acesso aos Documentos Administrativos".
+- **Atenção:** faz fé o PDF oficial, ligado em cada registo. Os pareceres até 2012 traziam nomes de particulares, que foram cortados por regra automática; pode ter escapado algum.
+
+### Comissão para a Igualdade no Trabalho e no Emprego (CITE)
+
+Pareceres em `data/entidades/cite/`, só com a parte jurídica.
+
+- **Base:** os termos do site, que deixam copiar e usar a informação com indicação da fonte.
+- **Limites:** **não são permitidas «finalidades lucrativas ou ofensivas».**
+- **Atribuição:** "Comissão para a Igualdade no Trabalho e no Emprego".
+- **Atenção:** a exposição do caso ficou de fora, para não se reconhecer a pessoa. Mesmo assim a análise fala do caso concreto, e nalguns pareceres pode ainda reconhecer-se quem lá está: não tentes identificar ninguém. Faz fé o PDF oficial.
 
 ### Tribunal Constitucional
 
