@@ -163,6 +163,9 @@ O projeto privilegia fontes primárias e páginas institucionais.
 | [Supremo Tribunal de Justiça](https://www.stj.pt/) | Jurisprudência, numa coleção separada. | Planeada (por agora só os acórdãos publicados no DR) |
 | [Supremo Tribunal Administrativo](https://www.stadministrativo.pt/) | Jurisprudência administrativa e fiscal. | Planeada (por agora só os acórdãos publicados no DR) |
 | [Comissão Nacional de Proteção de Dados](https://www.cnpd.pt/) | Pareceres, deliberações, diretrizes, regulamentos, registos e autorizações (1994–2026), numa coleção separada (`data/entidades/`). | Operacional |
+| [Comissão de Acesso aos Documentos Administrativos](https://www.cada.pt/) | 11.548 pareceres sobre acesso a documentos (1995–2026), em `data/entidades/cada/`, fora do índice de pesquisa. | Recolhida a 24/12/2026, sem atualização automática |
+| [Comissão para a Igualdade no Trabalho e no Emprego](https://cite.gov.pt/) | A parte jurídica de 11.159 pareceres (1981–2026), em `data/entidades/cite/`, fora do índice de pesquisa. | Recolhida a 24/12/2026, sem atualização automática |
+| [Conselho Consultivo da Procuradoria-Geral da República](https://www.ministeriopublico.pt/pareceres-pgr) | 4.691 pareceres sem texto integral (1941–2009): 3.576 com as conclusões e 1.115 só com descritores e legislação citada, em `data/entidades/pgr/`, fora do índice de pesquisa. | Recolhida a 24/12/2026, sem atualização automática |
 
 O registo das fontes, com o mecanismo de acesso, o âmbito verificado, os limites e as condições de reutilização de cada uma, está em [`config/sources.yml`](config/sources.yml).
 
@@ -245,6 +248,9 @@ leis-portugal/
 │       ├── directives/<ano>/diretiva-ue-2022-2555.md
 │       └── decisions/<ano>/decisao-ue-2019-1234.md
 │   ├── entidades/             # decisões de entidades administrativas, separadas da legislação
+│   │   ├── cada/<ano>/parecer-391-2016.md           # pareceres da CADA
+│   │   ├── cite/<ano>/parecer-12-2020.md            # parte jurídica dos pareceres da CITE
+│   │   ├── pgr/pareceres/<ano>/parecer-117-1959-4270.md  # conclusões e descritores dos pareceres da PGR
 │   │   └── cnpd/pareceres/<ano>/parecer-72-2025.md   # e deliberacoes/, diretrizes/, regulamentos/, registos/, autorizacoes/
 │   └── jurisprudencia/        # acórdãos recolhidos nos sites dos tribunais, separados da legislação
 │       └── tribunal-constitucional/<ano>/acordao-tc-500-2024.md

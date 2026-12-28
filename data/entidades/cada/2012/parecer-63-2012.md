@@ -1,0 +1,104 @@
+---
+schema_version: '1.0'
+id: pt:cada:2012:063
+title: Parecer da CADA n.º 63/2012
+short_title: null
+summary: null
+jurisdiction: regulator
+territory: null
+document_type: parecer-cada
+document_type_label: Parecer da Comissão de Acesso aos Documentos Administrativos
+issuing_authority:
+- Comissão de Acesso aos Documentos Administrativos
+proposing_entity: null
+official_number: 63/2012
+official_date: null
+publication_date: null
+publication: null
+entry_into_force_dates: []
+end_of_validity_date: null
+legal_status: unknown
+notes:
+- 'Os dados de particulares foram cortados por regra automática ([nome], [número], [morada], [data] ou uma inicial): a mais
+  nalguns sítios, e pode ter escapado algum.'
+language: por
+version:
+  kind: original
+  label: Texto do parecer publicado no site da CADA
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: null
+  eli: null
+  oj: null
+  dre: null
+  dre_path: null
+  internal: pt:cada:2012:063
+source:
+  id: cada
+  name: Comissão de Acesso aos Documentos Administrativos
+  official_url: https://www.cada.pt/files/pareceres/2012/063.pdf
+  metadata_url: https://www.cada.pt/
+  content_url: https://www.cada.pt/files/pareceres/2012/063.pdf
+  consolidated_url: null
+  retrieved_at: '2026-12-24T20:36:47Z'
+  retrieval_method: PDF de cada parecer, pelo endereço com o ano e o número; não é uma API
+  source_modified_at: null
+integrity:
+  source_sha256: c88c6818556e3b8440644591049b7f09b9b9784611e0d620d626a4445b443836
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal CADA
+  collector_version: 0.1.0
+  generated_by: scripts/publicar_pareceres.py
+  generated_at: '2026-12-24T20:36:47Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: Comissão de Acesso aos Documentos Administrativos
+  reference: https://www.cada.pt/
+  notes: O site não tem condições de utilização (verificado a 24/12/2026). O texto dos pareceres não é protegido pelo direito
+    de autor (artigo 8.º, n.º 1, do CDADC). Faz fé o PDF oficial.
+subjects: []
+relationships: []
+article_structure: null
+derived_material:
+  machine_generated: true
+  notes: Texto extraído automaticamente; o conteúdo-fonte é o PDF oficial (URL e SHA-256).
+validation:
+  status: validated
+  checked_at: '2026-12-24T20:36:47Z'
+  warnings:
+  - Texto tirado do PDF oficial; os quadros podem estar desformatados.
+  errors: []
+---
+
+# Parecer da CADA n.º 63/2012
+
+> Texto do parecer, com os dados de particulares cortados por regra. Faz fé o documento original. [Ver o PDF oficial](https://www.cada.pt/files/pareceres/2012/063.pdf)
+
+Parecer n.º 63/2012
+Data: 2012.03.20
+Processo n.º 172-A/2011
+Assunto: Aditamento ao Parecer n.º 42/2012, de 14 de fevereiro, Processo n.º 172/2011
+A Direção Regional de Economia do Alentejo solicitou que se clarifique a remissão
+constante de “III Conclusão, na medida em que se remete para o referido em II/11
+quando, aparentemente e salvo o devido respeito, a informação transcrita entre
+parêntesis indicia que se pretendia remeter para o disposto em II/10”.
+E tem razão, uma vez que o Parecer da CADA n.º 42/2012, de 14 de fevereiro 2012,
+foi emitido com a incorreção identificada pela requerente.
+Deve por isso retificar-se o mencionado parecer e assim, em “III - Conclusão”, na
+parte onde se lê:
+“Face ao exposto, entende-se que o DREA deve facultar o acesso aos documentos
+referidos em II/11 (informação sobre a área dos estabelecimentos industriais,
+ofícios a enviar projetos de arquitetura, certidão de autorização de localização,
+planta de localização e planta de alçados).”,
+deve ler-se:
+“Face ao exposto, entende-se que o DREA deve facultar o acesso aos documentos
+referidos em II/10 (informação sobre a área dos estabelecimentos industriais,
+ofícios a enviar projetos de arquitetura, certidão de autorização de localização,
+planta de localização e planta de alçados)”.
+Comunique-se.
+Lisboa, 20 de março de 2012
+João Miranda (Relator) - Antero Rôlo - Renato Gonçalves - Artur Trindade - Vasco
+Almeida - António José Pimpão (Presidente)

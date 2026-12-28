@@ -101,6 +101,66 @@ sources:
     limits:
       known: "Não há API: listagens HTML e descargas PDF. Os PDF digitalizados não têm camada de texto e ficam só com os metadados até haver OCR. O assunto da listagem vem cortado a 100 carateres; a data da decisão é lida no texto (última data por extenso) e falta quando não há texto."
       rate_limit_policy: "1 pedido por segundo, com novas tentativas exponenciais em erros 5xx/429."
+  - id: cada
+    name: Comissão de Acesso aos Documentos Administrativos
+    jurisdiction: portugal
+    publisher: Comissão de Acesso aos Documentos Administrativos
+    homepage: https://www.cada.pt/
+    access:
+      type: pdf-download
+      metadata_endpoint: null
+      content_endpoint: https://www.cada.pt/files/pareceres/{ano}/{numero}.pdf
+    status:
+      operational: operational
+      last_verified_at: "2026-12-25"
+      verified_scope: "Pareceres de 1995 a 2026: 11.556 PDF recolhidos, dos quais 11.548 publicados com os dados de particulares cortados. Os outros 8 estão em branco, estragados ou ilegíveis; faltam na fonte 5 números (2008, 2009, dois de 2010 e 2025)."
+    reuse:
+      status: permitted_with_conditions
+      reference: https://www.cada.pt/
+      summary: "O site não tem condições de utilização (verificado a 24/12/2026) e o robots.txt não fecha os pareceres. O texto dos pareceres não é protegido pelo direito de autor (artigo 8.º, n.º 1, do CDADC). Faz fé o PDF oficial, ligado em cada registo."
+    limits:
+      known: "A lista de pareceres do site responde vazia aos pedidos automáticos e não se contornou: faltam o assunto e os descritores. Os cortes são automáticos e pode ter escapado algum nome, sobretudo até 2012."
+      rate_limit_policy: "1 pedido por cada 2 segundos, com novas tentativas em erros 5xx."
+  - id: cite
+    name: Comissão para a Igualdade no Trabalho e no Emprego
+    jurisdiction: portugal
+    publisher: Comissão para a Igualdade no Trabalho e no Emprego
+    homepage: https://cite.gov.pt/
+    access:
+      type: html-listing-pdf-download
+      metadata_endpoint: https://cite.gov.pt/pareceres-{ano}
+      content_endpoint: null
+    status:
+      operational: operational
+      last_verified_at: "2026-12-25"
+      verified_scope: "12.270 PDF das listas de 1981 a 2026. Publicam-se 11.159, só com a parte jurídica (do «Enquadramento jurídico» em diante). Ficam de fora 1.104 em que não se vê onde essa parte começa e 7 ilegíveis."
+    reuse:
+      status: permitted_with_conditions
+      reference: https://cite.gov.pt/
+      summary: "Cópia e uso permitidos com indicação da fonte e sem «finalidades lucrativas ou ofensivas». Faz fé o PDF oficial, ligado em cada registo."
+    limits:
+      known: "A exposição do caso não se publica, para não se reconhecer a pessoa. Na origem faltam 196 números nas listas, 36 entradas de 2021 estão «não disponível» e 36 títulos ligam para o PDF de outro parecer."
+      rate_limit_policy: "1 pedido por cada 2 segundos, com novas tentativas em erros 5xx."
+  - id: pgr
+    name: Conselho Consultivo da Procuradoria-Geral da República
+    jurisdiction: portugal
+    publisher: Ministério Público — Procuradoria-Geral da República
+    homepage: https://www.ministeriopublico.pt/pareceres-pgr
+    access:
+      type: html-listing
+      metadata_endpoint: https://www.ministeriopublico.pt/pareceres-pgr
+      content_endpoint: null
+    status:
+      operational: operational
+      last_verified_at: "2026-12-24"
+      verified_scope: "5.835 pareceres recolhidos, toda a lista do site. Publicam-se os 4.691 sem texto integral (3.576 com conclusões, 1.115 só com descritores e legislação citada), com os dados de particulares cortados. Ficam de fora os 1.144 com texto integral."
+    reuse:
+      status: permitted_with_conditions
+      reference: https://www.ministeriopublico.pt/
+      summary: "O site anuncia acesso livre e pede respeito pela propriedade intelectual; não tem licença de reutilização (verificado a 24/12/2026). O texto dos pareceres não é protegido pelo direito de autor (artigo 8.º, n.º 1, do CDADC) e reutiliza-se ao abrigo da Lei n.º 26/2016, com citação da fonte."
+    limits:
+      known: "O PDF está atrás de um captcha e não se recolhe. 834 dos publicados não têm data na fonte, e as conclusões antigas vêm quase sem acentos. Pode ter escapado algum caso em que se reconheça a pessoa pelo cargo e pelas datas."
+      rate_limit_policy: "1 pedido por cada 2 segundos."
   - id: tribunal-constitucional
     name: Tribunal Constitucional
     jurisdiction: portugal

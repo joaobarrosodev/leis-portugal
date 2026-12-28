@@ -4,7 +4,23 @@ Alterações ao formato dos dados, aos comandos e aos ficheiros gerados que poss
 
 O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_document.schema.json) (`schema_version: '1.0'`). Uma alteração incompatível ao esquema muda a versão e fica assinalada aqui como **incompatível**.
 
+## 2026-12-28
+
+### Pareceres da PGR sem texto integral
+- `scripts/gravar_pgr.py` (novo) grava em `data/entidades/pgr/pareceres/<ano>/` os pareceres do Conselho Consultivo da PGR de que o site só tem as conclusões ou os descritores (`document_type: parecer-pgr`, `source.id: pgr`). Ficam à parte da legislação, como as decisões da CNPD.
+- Só aceita registos que passaram por `anonimizar-pgr` com o reconhecimento de nomes, e deixa de fora os que têm texto integral.
+- Estão gravados 4.691 (3.576 com conclusões). Não entram no índice de pesquisa nem nas contagens públicas.
+
+### Pareceres da CADA e da CITE
+- Duas fontes novas em `data/entidades/`: `cada/<ano>/` (`document_type: parecer-cada`) e `cite/<ano>/` (`parecer-cite`). Não entram no índice de pesquisa nem nas contagens públicas.
+- Os da CITE só têm a parte jurídica; `notes` di-lo e liga ao PDF oficial. Os dados de particulares estão cortados com `[nome]`, `[número]`, `[morada]`, `[data]` ou iniciais.
+- `scripts/publicar_pareceres.py` (novo) grava-os a partir de um ficheiro já limpo, que não está no repositório.
+
 ## 2026-12-24
+
+### Coletor dos pareceres do Conselho Consultivo da PGR
+- `collect pgr` (novo) recolhe os cerca de 5.850 pareceres de www.ministeriopublico.pt para `recolhas/pgr/pareceres.jsonl`, fora do git. Não escreve no `data/`: antes de publicar falta a limpeza de nomes e a sua medição. Numa amostra ao acaso de 102, só 21 tinham texto integral, nenhum anterior a 1989.
+- `anonimizar-pgr` (novo) limpa essa recolha com uma regra própria: um nome só fica se for de um magistrado do parecer, de um autor citado ou de quem fala com o cargo; os outros passam a «(...)». Mexe só nas conclusões e no texto. `--correcoes` aplica cortes feitos à mão em qualquer campo publicado, guardados num ficheiro local. `substituicoes.jsonl` tem os nomes originais e fica só na pasta local.
 
 ### 2.ª Série do DR: dias que o índice recusava
 - `collect dre-serie2 indice` lê os dias com mais de dez números do Diário. A lista do dia só traz os primeiros dez; quando há mais, pedem-se todos à pesquisa avançada do DRE, e o dia continua a ser recusado se o total não bater certo.
