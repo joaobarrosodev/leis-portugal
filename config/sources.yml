@@ -141,6 +141,26 @@ sources:
     limits:
       known: "A exposição do caso não se publica, para não se reconhecer a pessoa. Na origem faltam 196 números nas listas, 36 entradas de 2021 estão «não disponível» e 36 títulos ligam para o PDF de outro parecer."
       rate_limit_policy: "1 pedido por cada 2 segundos, com novas tentativas em erros 5xx."
+  - id: pgr
+    name: Conselho Consultivo da Procuradoria-Geral da República
+    jurisdiction: portugal
+    publisher: Ministério Público — Procuradoria-Geral da República
+    homepage: https://www.ministeriopublico.pt/pareceres-pgr
+    access:
+      type: html-listing
+      metadata_endpoint: https://www.ministeriopublico.pt/pareceres-pgr
+      content_endpoint: null
+    status:
+      operational: operational
+      last_verified_at: "2026-12-24"
+      verified_scope: "5.835 pareceres recolhidos, toda a lista do site. Publicam-se os 4.691 sem texto integral (3.576 com conclusões, 1.115 só com descritores e legislação citada), com os dados de particulares cortados. Ficam de fora os 1.144 com texto integral."
+    reuse:
+      status: permitted_with_conditions
+      reference: https://www.ministeriopublico.pt/
+      summary: "O site anuncia acesso livre e pede respeito pela propriedade intelectual; não tem licença de reutilização (verificado a 24/12/2026). O texto dos pareceres não é protegido pelo direito de autor (artigo 8.º, n.º 1, do CDADC) e reutiliza-se ao abrigo da Lei n.º 26/2016, com citação da fonte."
+    limits:
+      known: "O PDF está atrás de um captcha e não se recolhe. 834 dos publicados não têm data na fonte, e as conclusões antigas vêm quase sem acentos. Pode ter escapado algum caso em que se reconheça a pessoa pelo cargo e pelas datas."
+      rate_limit_policy: "1 pedido por cada 2 segundos."
   - id: tribunal-constitucional
     name: Tribunal Constitucional
     jurisdiction: portugal

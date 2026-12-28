@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import threading
 from collections.abc import Callable, Iterator
 from concurrent.futures import ProcessPoolExecutor
@@ -54,10 +55,11 @@ MUNICIPAL_SCOPE = "municipios"
 MUNICIPAL_SOURCE = "camaras-municipais"
 DECISION_SCOPES = (ENTITIES_SCOPE, CASE_LAW_SCOPE, PARLIAMENT_SCOPE, MUNICIPAL_SCOPE)
 TCONTAS_SOURCE = "tribunal-contas"
+PGR_SOURCE = "pgr"
 # Pareceres da CADA e da CITE (`services/pareceres_registos.py`).
 CADA_SOURCE = "cada"
 CITE_SOURCE = "cite"
-DECISION_SOURCES = frozenset({"cnpd", "tribunal-constitucional", "parlamento", MUNICIPAL_SOURCE, TCONTAS_SOURCE, CADA_SOURCE, CITE_SOURCE})
+DECISION_SOURCES = frozenset({"cnpd", "tribunal-constitucional", "parlamento", MUNICIPAL_SOURCE, TCONTAS_SOURCE, CADA_SOURCE, CITE_SOURCE, PGR_SOURCE})
 # Tipo da iniciativa (document_type sem o sufixo "-ar") -> pasta em `data/parlamento/iniciativas/<legislatura>/`.
 PARLIAMENT_DIRECTORIES = {
     "proposta-de-lei": "propostas-de-lei",
@@ -179,7 +181,7 @@ class Acervo:
         return base / document_type.path / year / f"{stem}.md"
 
     def _decision_path(self, record: LegalRecord, *, disambiguate: bool) -> Path:
-        """Decisões fora da legislação: `data/entidades/cnpd/<tipo>/<ano>/`, `data/entidades/{cada,cite}/<ano>/`,
+        """Decisões fora da legislação: `data/entidades/cnpd/<tipo>/<ano>/`, `data/entidades/{cada,cite}/<ano>/`, `data/entidades/pgr/pareceres/<ano>/`,
         `data/jurisprudencia/tribunal-contas/<coleção>/<ano>/` e
         `data/jurisprudencia/tribunal-constitucional/<ano>/` (as decisões sumárias em
         `decisoes-sumarias/<ano>/`), `data/parlamento/iniciativas/<legislatura>/<tipo>/` e `data/municipios/<câmara>/`."""
@@ -204,6 +206,10 @@ class Acervo:
             _, _, council, document = record.id.split(":", 3)
             suffix = document.replace("writer_file/", "w").replace("document/", "")
             return self.data / MUNICIPAL_SCOPE / council / f"{slugify(record.title, max_length=70)}-{suffix}.md"
+        if record.source.id == PGR_SOURCE:
+            # O número repete-se (pareceres complementares) e nem sempre tem o ano; o id da página é único.
+            year = match.group(0) if (match := re.search(r"(?<!\d)(?:18|19|20)\d{2}(?!\d)", number)) else (record.official_date or "sem-ano")
+            return self.data / ENTITIES_SCOPE / "pgr" / "pareceres" / (year if year == "sem-ano" else year[:4]) / f"{slugify(f'parecer {number}')}-{record.id.rsplit(':', 1)[-1]}.md"
         if record.source.id in (CADA_SOURCE, CITE_SOURCE):
             # `pt:<fonte>:<ano ou anos da lista>:<item>`: a CITE junta os pareceres de 1981 a 1990.
             _, _, year, item = record.id.split(":", 3)
