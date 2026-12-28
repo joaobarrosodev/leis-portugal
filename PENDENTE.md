@@ -223,8 +223,8 @@ Descarregaram-se 131.748 atos (`reports/eurlex-fora-de-vigor.md`): 72.053 em por
 
 - **O achado:** os sitemaps do DRE deixam de fora a maior parte dos avisos de 2000 a 2021 e muitos despachos de 2015 a 2021. Também faltam portarias e declarações de retificação da 2.ª Série. Números, amostra e ressalvas em `reports/serie-ii-por-recolher.md`.
 - **Âmbito:** todos os atos da 2.ª Série desde 1977. O índice (`collect dre-serie2 indice`) está feito quando cada dia, fins de semana incluídos, estiver lido ou tiver o motivo registado.
-- **Feito a 23/12:** o índice dos dias úteis de 2015 a 2026 (3.124 dias, 804.986 atos) e a medição da triagem em 200 atos de 2020, 2021 e 2026.
-- **Por fazer:** acabar o índice; medir a triagem nos anos anteriores a 2020; recolher os textos pela ordem do relatório, a seguir às portarias; limpar e medir os nomes antes de publicar.
+- **Feito a 24/12:** o índice de 1977 a 22/12/2026, com fins de semana; faltam cerca de 1,30 milhões de atos e a medição da triagem em 200 atos de 2020, 2021 e 2026.
+- **Por fazer:** medir a triagem nos anos anteriores a 2020; recolher os textos pela ordem do relatório, a seguir às portarias; limpar e medir os nomes antes de publicar.
 - **Portarias de 2015 a 2021 (23/12):** 3.882 no acervo e 1.546 de fora (atos sobre pessoas, 36 retidas na revisão e 28 que identificam o prédio de um particular). Recolher outra vez as 7 com nomes em iniciais (`notes`) repõe os nomes.
 - **Por decidir (João):** o que fazer aos atos sobre pessoas.
 

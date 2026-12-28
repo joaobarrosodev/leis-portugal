@@ -76,6 +76,36 @@ def test_resposta_incompleta_nao_passa_por_dia_vazio(data):
         DreClient(FakeSession(data)).series2_issues("2015-03-10")
 
 
+class LongDaySession:
+    """Um dia com mais números do que os dez que a lista do dia traz."""
+
+    def __init__(self, searched):
+        self.searched = searched
+
+    def call(self, action, variables):
+        if action == "series2_by_date":
+            return {"DiarioByDiaList": {"List": []}, "Resultado": _search([1, 2], total=4)}
+        assert action == "search" and variables["FiltrosDePesquisa"]["dataPublicacaoDe"] == "1996-12-31"
+        return {"Resultado": self.searched}
+
+
+def test_dia_com_mais_numeros_do_que_a_lista_traz():
+    issues = DreClient(LongDaySession(_search([1, 2, 3, 4]).replace("conteudoTitle", "title"))).series2_issues("1996-12-31")
+    assert [issue["id"] for issue in issues] == ["1", "2", "3", "4"]
+    assert issues[-1] == {"id": "4", "numero": "48", "titulo": "DR 4"}
+
+
+@pytest.mark.parametrize("searched", [_search([1, 2, 3], total=4), "<html>"])
+def test_pesquisa_incompleta_rejeita_o_dia(searched):
+    with pytest.raises(DreApiError):
+        DreClient(LongDaySession(searched)).series2_issues("1996-12-31")
+
+
+def test_ato_sem_numero_no_caminho():
+    entry = serie2.act_entry({"LinkSitemap": "/dr/detalhe/parecer/???-2003-3172837"})
+    assert entry["id"] == "3172837"
+
+
 def test_atos_do_numero_conferem_com_o_total():
     acts = [{"LinkSitemap": "/dr/detalhe/aviso/1-2015-9"}]
     assert DreClient(FakeSession({"DetalheConteudo": {"List": acts}, "Count": "1"})).issue_acts("7") == acts
