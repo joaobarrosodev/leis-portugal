@@ -446,15 +446,18 @@ def public_across(documents: Iterable[tuple[set[str], set[str]]], officials: set
 
 def apply_corrections(record: dict, corrections: Iterable[dict]) -> list[dict]:
     """Corta no registo já limpo os trechos escolhidos à mão. Com `antes`, só onde o trecho vem a seguir a esse texto.
+    Nos descritores, que são uma lista, o que só tinha o trecho sai inteiro.
 
     Um trecho que já não existe é um erro: a regra mudou e a correção pode ter deixado de proteger alguém."""
     removed = []
     for item in corrections:
         name, piece, before = item["campo"], item["trecho"], item.get("antes", "")
-        text, count = re.subn(rf"(?<!\w){re.escape(before)}{re.escape(piece)}(?!\w)", lambda _, before=before: before + CUT, record.get(name) or "")
+        value = record.get(name) or ""
+        text = "\n".join(value) if isinstance(value, list) else value
+        text, count = re.subn(rf"(?<!\w){re.escape(before)}{re.escape(piece)}(?!\w)", lambda _, before=before: before + CUT, text)
         if not count:
             raise ValueError(f"{item['id']}: o trecho de uma correção já não existe em «{name}»")
-        record[name] = text
+        record[name] = [line for line in text.split("\n") if line != CUT] if isinstance(value, list) else text
         removed += [{"campo": name, "tipo": "correcao", "original": piece}] * count
     return removed
 

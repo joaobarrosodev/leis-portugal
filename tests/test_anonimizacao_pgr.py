@@ -9,7 +9,7 @@ import pytest
 from leis_portugal.cli import main
 from leis_portugal.cli.anonimizar_pgr import CONFIG
 from leis_portugal.services import anonimizacao as comum
-from leis_portugal.services.anonimizacao_pgr import Vocabulary, cited_names, clean, mentions, officials_of
+from leis_portugal.services.anonimizacao_pgr import Vocabulary, apply_corrections, cited_names, clean, mentions, officials_of
 
 
 @pytest.fixture(scope="module")
@@ -225,3 +225,14 @@ def test_a_limpeza_comum_nao_corta_o_que_num_parecer_nao_e_de_ninguem(limpa, tex
 )
 def test_a_limpeza_comum_corta_o_que_e_de_alguem(limpa, text, gone):
     assert gone not in limpa(text)
+
+
+def test_correcoes_a_mao_nos_descritores_e_na_legislacao():
+    record = {"descritores": ["PENSÃO", "MOAGEM DA AZENHA", "FEIRA DA AZENHA NOVA"], "legislacao": "DL 1/70.\nDESP DA AZENHA NOVA."}
+    fixes = [
+        {"id": "1", "campo": "descritores", "trecho": "MOAGEM DA AZENHA"},
+        {"id": "1", "campo": "descritores", "trecho": "AZENHA NOVA"},
+        {"id": "1", "campo": "legislacao", "trecho": "AZENHA NOVA"},
+    ]
+    assert len(apply_corrections(record, fixes)) == 3
+    assert record == {"descritores": ["PENSÃO", "FEIRA DA (...)"], "legislacao": "DL 1/70.\nDESP DA (...)."}

@@ -14,6 +14,8 @@ from leis_portugal.services.anonimizacao_pgr import Vocabulary, apply_correction
 
 CONFIG = Path(__file__).resolve().parents[3] / "config"
 FIELDS = ("sumario", "texto")
+# Os outros campos que se publicam só levam cortes à mão.
+CORRECTED_FIELDS = (*FIELDS, "descritores", "legislacao", "jurisprudencia", "referencias_complementares", "entidade", "iniciativa")
 
 
 def register(commands) -> None:
@@ -30,8 +32,8 @@ def _load_corrections(path: Path) -> dict[str, list[dict]]:
         raise SystemExit(f"Não existe {path}")
     corrections: dict[str, list[dict]] = {}
     for item in _records(path):
-        if item.get("campo") not in FIELDS or not item.get("id") or not item.get("trecho"):
-            raise SystemExit(f"{path}: cada correção precisa de id, trecho e campo ({' ou '.join(FIELDS)})")
+        if item.get("campo") not in CORRECTED_FIELDS or not item.get("id") or not item.get("trecho"):
+            raise SystemExit(f"{path}: cada correção precisa de id, trecho e campo ({' ou '.join(CORRECTED_FIELDS)})")
         corrections.setdefault(item["id"], []).append(item)
     return corrections
 

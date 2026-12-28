@@ -25,7 +25,7 @@ def item(**overrides) -> dict:
         "entidade": "Ministério das Finanças",
         "relator": "RITA LEMOS",
         "votantes": None,
-        "descritores": ["APOSENTAÇÃO", "TEMPO DE SERVIÇO"],
+        "descritores": ["APOSENTAÇÃO", "TEMPO DE SERVIÇO", "APOSENTAÇÃO"],
         "sumario": "1 - O tempo conta.\n2 - (...) tem direito.",
         "texto": None,
         "legislacao": "D 16669 DE 1929/03/27 ART15.",

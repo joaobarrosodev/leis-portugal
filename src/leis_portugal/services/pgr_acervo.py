@@ -126,7 +126,7 @@ def to_record(item: dict[str, Any]) -> tuple[LegalRecord, str]:
         integrity=Integrity(source_sha256=item["sha256"]),
         provenance=Provenance(collector="leis-portugal PGR", generated_by="leis-portugal collect pgr"),
         reuse=REUSE,
-        subjects=_lines(item.get("descritores")),
+        subjects=list(dict.fromkeys(_lines(item.get("descritores")))),
     )
     return record, "\n\n".join(sections) + "\n"
 
