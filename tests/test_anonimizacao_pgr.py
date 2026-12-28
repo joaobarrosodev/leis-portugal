@@ -192,3 +192,36 @@ def test_correcoes_a_mao_no_fim_da_limpeza(tmp_path):
         run(id="2", trecho="moleiro da azenha")
     with pytest.raises(SystemExit, match="precisa de"):
         run(trecho="")
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "O anterior artigo 12.º mantém-se, e a matriz constitucional do artigo 20.º da Constituição também.",
+        "O princípio da igualdade, inscrito no artigo 13.º da Constituição, não foi violado.",
+        "O diploma conhecido por «Lei da Televisão» foi revogado.",
+        "Foi provido no lugar de Director de Serviços, com sede no Governo Civil.",
+        "A regra tem lugar no Decreto-Lei n.º 273/79, de 3 de Agosto.",
+        "O edifício sito em Lisboa pertence ao Estado.",
+        "A competência reside no n.º 4 do artigo II da Convenção.",
+        "A Decisão-Quadro n.º 20019999 foi transposta.",
+        "Os cidadãos residentes em Portugal têm esse direito.",
+    ],
+)
+def test_a_limpeza_comum_nao_corta_o_que_num_parecer_nao_e_de_ninguem(limpa, text):
+    """As regras comuns de identificadores são para decisões dos tribunais; aqui cortavam a lei e as instituições."""
+    assert limpa(text) == text
+
+
+@pytest.mark.parametrize(
+    ("text", "gone"),
+    [
+        ("As lojas ficam nos prédios sitos na Avenida das Amendoeiras, lote 9173, ao Moinho.", "9173"),
+        ("O requerente reside na Rua das Flores, n.º 12, em Lisboa.", "Flores"),
+        ("O prédio inscrito na matriz predial rústica sob o artigo 2345.º, Secção J.", "2345"),
+        ("Os factos dizem respeito a quem nasceu em 31 de Fevereiro de 1960.", "31 de Fevereiro"),
+        ("Foi emitido o cheque n.º 100200300 pelo arguido.", "100200300"),
+    ],
+)
+def test_a_limpeza_comum_corta_o_que_e_de_alguem(limpa, text, gone):
+    assert gone not in limpa(text)

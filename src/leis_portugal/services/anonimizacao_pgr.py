@@ -35,6 +35,12 @@ _NOT_HOME_MARK = "\ue001"
 _TABLE_MARK = "\ue002"
 _HOME = re.compile(r"(?i:\b(?:resid(?:e|em|ia|iam|entes?)|vive|vivia)\s+n[oa]s?\s+)(?=([A-ZÀ-Ý][\wÀ-ÿ-]+))")
 _STREET_WORDS = {"Rua", "Avenida", "Travessa", "Largo", "Praça", "Praceta", "Estrada", "Calçada", "Beco", "Alameda", "Urbanização", "Lugar", "Bairro", "Quinta", "Vale", "Sítio", "Caminho", "Loteamento", "Casa", "Monte", "Vila"}
+_KEEP_MARK = "\ue003"
+_STREET_WORD = re.compile(rf"\b(?:{'|'.join(sorted(_STREET_WORDS))}|Av\.)(?!\w)")
+_LAND_REGISTER = re.compile(r"(?i:\binscrit\w*\s+na\s+matriz|\bsob\b|matricia|urban|r[úu]stic)")
+_PLURAL_HOME = re.compile(
+    r"(?i:residentes|domiciliad[oa]s|moradores|residem|residiam|residiram|residirem|vivem|viviam|moravam|naturais|natural\b)"
+)
 _TABLE = re.compile(r"(?<!\d)(?:\d{3} ){7,}\d{3}(?!\d)")
 
 _UP = "A-ZÀ-ÖØ-Ý"
@@ -463,6 +469,67 @@ def _whole_name(text: str, end: int, *, private: bool = False) -> int:
     return end
 
 
+def _is_identifier(kind: str, match: re.Match[str], vocabulary: Vocabulary) -> bool:
+    """Se o que a limpeza comum cortaria identifica mesmo alguém.
+
+    A limpeza comum foi afinada em decisões dos tribunais. Num parecer, «o anterior artigo 12», «conhecido por "Lei da Televisão"»,
+    «no lugar de Director» e «sito em Lisboa» têm a mesma forma e não são de ninguém."""
+    value = match.group(1)
+    digits = len(re.sub(r"\D", "", value))
+    if kind == "artigo_matricial":
+        return bool(_LAND_REGISTER.search(match.string[match.start() : match.start(1)]))
+    if kind == "descricao_predial":
+        return digits >= 4
+    if kind == "conta":
+        return digits >= 6 and not re.match(r"\d{1,3}/(?:19|20)\d\d\b", value)
+    if kind == "numero_de_serie":
+        # «a Decisão-Quadro n.º 2002/475» não é o quadro de um veículo.
+        return digits >= 4 and not match.string[: match.start()].endswith("-")
+    if kind == "matricula_texto":
+        return len(re.findall(r"\w", value)) >= 4
+    if kind == "alcunha":
+        words = _content(re.sub(r"[«»\"“”]", " ", value))
+        return match.group(0).lower().startswith("alcunha") or bool(words) and _is_first_name(words[0])
+    # Residência: com rua e porta sai sempre; sem elas, só a terra de uma pessoa («a sua residência, na Caparica»).
+    before = match.string[match.start() : match.start(1)]
+    if re.search(r"(?<!\w)\d", value) and _STREET_WORD.search(value) or re.search(r"(?i:\blote\s+\w)", value):
+        return True
+    if re.match(r"(?i:sit|situad|lugar)", before):
+        return False
+    first = re.sub(r"^(?:(?i:concelho|freguesia|cidade|lugar|d[aeo]s?|e|em|n[ao]s?)\s+)+", "", value)
+    if first.split(" ")[0].rstrip(",") in _STREET_WORDS:
+        return True
+    head = re.match(rf"{_WORD}(?:\s+(?:d[aeo]s?\s+)?{_WORD})*", first)
+    if not head or _PLURAL_HOME.match(before):
+        return False
+    words = _content(head.group(0))
+    if not words or words[0] in comum._COUNTRIES or head.group(0) in comum._COUNTRIES:
+        return False
+    return (
+        vocabulary.is_land(head.group(0))
+        or (words[0].lower() in vocabulary.places or vocabulary.is_name(words[0]))
+        and not any(vocabulary.is_plain(word) for word in words)
+    )
+
+
+_CHECKED_KINDS = {"residencia", "artigo_matricial", "descricao_predial", "conta", "numero_de_serie", "matricula_texto", "alcunha"}
+
+
+def _keep_marks(text: str, vocabulary: Vocabulary) -> str:
+    """Uma marca antes do que a limpeza comum cortaria sem ser um identificador: com ela, a regra já não o apanha."""
+    for kind, pattern in comum._IDENTIFIERS:
+        if kind not in _CHECKED_KINDS:
+            continue
+        start = 0
+        while match := pattern.search(text, start):
+            if _is_identifier(kind, match, vocabulary):
+                start = match.end()
+            else:
+                text = text[: match.start(1)] + _KEEP_MARK + text[match.start(1) :]
+                start = match.start()
+    return text
+
+
 def clean(
     text: str | None,
     *,
@@ -623,8 +690,8 @@ def clean(
         return match.group(0) + (_NOT_HOME_MARK if vocabulary.is_plain(word) and word not in _STREET_WORDS else "")
 
     text = _TABLE.sub(lambda m: m.group(0).replace(" ", _TABLE_MARK), _HOME.sub(not_home, text))
-    text, identifiers = comum.remove_identifiers(text)
-    text = text.replace(_NOT_HOME_MARK, "").replace(_TABLE_MARK, " ")
+    text, identifiers = comum.remove_identifiers(_keep_marks(text, vocabulary))
+    text = text.replace(_KEEP_MARK, "").replace(_NOT_HOME_MARK, "").replace(_TABLE_MARK, " ")
     # Uma morada que se cortou não pode ficar escrita de outra forma mais à frente.
     # Só o nome de uma rua ou o que tinha número de porta: «reside no Estado» não é a morada de ninguém.
     streets = set()
