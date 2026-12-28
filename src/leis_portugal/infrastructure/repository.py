@@ -56,7 +56,10 @@ MUNICIPAL_SOURCE = "camaras-municipais"
 DECISION_SCOPES = (ENTITIES_SCOPE, CASE_LAW_SCOPE, PARLIAMENT_SCOPE, MUNICIPAL_SCOPE)
 TCONTAS_SOURCE = "tribunal-contas"
 PGR_SOURCE = "pgr"
-DECISION_SOURCES = frozenset({"cnpd", "tribunal-constitucional", "parlamento", MUNICIPAL_SOURCE, TCONTAS_SOURCE, PGR_SOURCE})
+# Pareceres da CADA e da CITE (`services/pareceres_registos.py`).
+CADA_SOURCE = "cada"
+CITE_SOURCE = "cite"
+DECISION_SOURCES = frozenset({"cnpd", "tribunal-constitucional", "parlamento", MUNICIPAL_SOURCE, TCONTAS_SOURCE, CADA_SOURCE, CITE_SOURCE, PGR_SOURCE})
 # Tipo da iniciativa (document_type sem o sufixo "-ar") -> pasta em `data/parlamento/iniciativas/<legislatura>/`.
 PARLIAMENT_DIRECTORIES = {
     "proposta-de-lei": "propostas-de-lei",
@@ -178,7 +181,7 @@ class Acervo:
         return base / document_type.path / year / f"{stem}.md"
 
     def _decision_path(self, record: LegalRecord, *, disambiguate: bool) -> Path:
-        """Decisões fora da legislação: `data/entidades/cnpd/<tipo>/<ano>/`, `data/entidades/pgr/pareceres/<ano>/`,
+        """Decisões fora da legislação: `data/entidades/cnpd/<tipo>/<ano>/`, `data/entidades/{cada,cite}/<ano>/`, `data/entidades/pgr/pareceres/<ano>/`,
         `data/jurisprudencia/tribunal-contas/<coleção>/<ano>/` e
         `data/jurisprudencia/tribunal-constitucional/<ano>/` (as decisões sumárias em
         `decisoes-sumarias/<ano>/`), `data/parlamento/iniciativas/<legislatura>/<tipo>/` e `data/municipios/<câmara>/`."""
@@ -207,6 +210,11 @@ class Acervo:
             # O número repete-se (pareceres complementares) e nem sempre tem o ano; o id da página é único.
             year = match.group(0) if (match := re.search(r"(?<!\d)(?:18|19|20)\d{2}(?!\d)", number)) else (record.official_date or "sem-ano")
             return self.data / ENTITIES_SCOPE / "pgr" / "pareceres" / (year if year == "sem-ano" else year[:4]) / f"{slugify(f'parecer {number}')}-{record.id.rsplit(':', 1)[-1]}.md"
+        if record.source.id in (CADA_SOURCE, CITE_SOURCE):
+            # `pt:<fonte>:<ano ou anos da lista>:<item>`: a CITE junta os pareceres de 1981 a 1990.
+            _, _, year, item = record.id.split(":", 3)
+            stem = slugify(f"parecer {number}") if number else f"documento-{item}"
+            return self.data / ENTITIES_SCOPE / record.source.id / year / f"{stem}{f'-{item}' if disambiguate else ''}.md"
         year = number.split("/")[-1] if "/" in number else (record.official_date or "0000")[:4]
         local_id = record.id.rsplit(":", 1)[-1]
         if record.source.id == "cnpd":
@@ -354,7 +362,9 @@ class Acervo:
                 if existing.short_title and record.short_title:
                     record.short_title = repor_cortes(record.short_title, existing.short_title) or existing.short_title
                 labels = [relation.label for relation in existing.relationships or [] if relation.label]
-                record.relationships = [replace(relation, label=_label_as_cut(relation.label, labels)) for relation in record.relationships or []]
+                record.relationships = [
+                    replace(relation, label=_label_as_cut(relation.label, labels)) for relation in record.relationships or []
+                ]
         return limpar_registo(record, body, self.first_names(), self.surnames())[0]
 
     def write(self, record: LegalRecord, body: str, path: Path) -> bool:

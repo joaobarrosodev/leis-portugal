@@ -10,6 +10,11 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 - `scripts/gravar_pgr.py` (novo) grava em `data/entidades/pgr/pareceres/<ano>/` os pareceres do Conselho Consultivo da PGR de que o site só tem as conclusões ou os descritores (`document_type: parecer-pgr`, `source.id: pgr`). Ficam à parte da legislação, como as decisões da CNPD.
 - Só aceita registos que passaram por `anonimizar-pgr` com o reconhecimento de nomes, e deixa de fora os que têm texto integral.
 
+### Pareceres da CADA e da CITE
+- Duas fontes novas em `data/entidades/`: `cada/<ano>/` (`document_type: parecer-cada`) e `cite/<ano>/` (`parecer-cite`). Não entram no índice de pesquisa nem nas contagens públicas.
+- Os da CITE só têm a parte jurídica; `notes` di-lo e liga ao PDF oficial. Os dados de particulares estão cortados com `[nome]`, `[número]`, `[morada]`, `[data]` ou iniciais.
+- `scripts/publicar_pareceres.py` (novo) grava-os a partir de um ficheiro já limpo, que não está no repositório.
+
 ## 2026-12-24
 
 ### Coletor dos pareceres do Conselho Consultivo da PGR
