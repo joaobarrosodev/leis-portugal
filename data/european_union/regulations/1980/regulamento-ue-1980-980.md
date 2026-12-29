@@ -1,0 +1,199 @@
+---
+schema_version: '1.0'
+id: eu:celex:31980R0980:por
+title: Regulamento (CEE) n.º 980/80 da Comissão, de 22 de abril de 1980, que fixa os valores médios forfetários para efeitos
+  aduaneiros dos citrinos e das maçãs e peras
+short_title: null
+summary: null
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1980/980
+official_date: null
+publication_date: '1980-04-24'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 106 de 24.4.1980
+  number: '106'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/9358417f-1c16-4c3e-8dc5-4c88d52976bc.0006.02/DOC_1
+entry_into_force_dates:
+- '1980-04-25'
+end_of_validity_date: '1002-02-02'
+legal_status: unknown
+notes:
+- 'Traduzido do texto em inglês publicado no EUR-Lex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31980R0980'
+- 'Sem versão portuguesa no EUR-Lex: ato anterior à adesão de Portugal (1986).'
+- Tradução automática por Claude (claude-opus-5-6, subagentes do Claude Code), em 2026-12-28; só o texto original é autêntico.
+language: por
+version:
+  kind: translation
+  label: Tradução não oficial para português europeu do texto em inglês (EUR-Lex); sem valor jurídico
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31980R0980
+  eli: http://data.europa.eu/eli/reg/1980/980/oj
+  oj: oj:JOL_1980_106_R_0009_01
+  dre: null
+  dre_path: null
+  internal: eu:celex:31980R0980:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31980R0980
+  metadata_url: http://publications.europa.eu/resource/cellar/9358417f-1c16-4c3e-8dc5-4c88d52976bc.0006
+  content_url: http://publications.europa.eu/resource/cellar/9358417f-1c16-4c3e-8dc5-4c88d52976bc.0006.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T10:11:54Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2015-11-10T10:00:18.772+01:00'
+integrity:
+  source_sha256: 85bf92198c10a5e57cad20eaf9c8f1930527b30cc0b3d614e2fdad71157dc1e1
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex-traducao
+  generated_at: '2026-12-23T10:11:54Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships:
+- type: based_on
+  target: celex:31970R1570
+  label: null
+  source: http://publications.europa.eu/resource/cellar/d2a57359-f0b0-4fac-9fec-13250495f27e
+  date: '1970-08-04'
+- type: based_on
+  target: celex:31975R1641
+  label: null
+  source: http://publications.europa.eu/resource/cellar/be37a13a-9dc7-4362-a723-5c9f9415dcb2
+  date: '1975-06-28'
+article_structure:
+  article_count: 2
+  section_count: 1
+  extraction_method: Classes XHTML do CELLAR (oj-ti-art / title-article-norm)
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T10:11:54Z'
+  warnings:
+  - Não foi detetado o título principal no XHTML.
+  errors: []
+---
+
+# Regulamento (CEE) n.º 980/80 da Comissão, de 22 de abril de 1980, que fixa os valores médios forfetários para efeitos aduaneiros dos citrinos e das maçãs e peras
+
+> Tradução não oficial para português europeu do texto em inglês. Original (autêntico) no EUR-Lex: [31980R0980](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31980R0980).
+
+****
+
+(1) JO n.º L 171 de 4.8.1970, p. 10.
+
+(2) JO n.º L 32 de 3.2.1978, p. 7.
+
+(3) JO n.º L 165 de 28.6.1975, p. 45.
+
+(4) JO n.º L 32 de 3.2.1978, p. 10.
+
+REGULAMENTO (CEE) N.º 980/80 DA COMISSÃO
+
+de 22 de abril de 1980
+
+que fixa os valores médios forfetários para efeitos aduaneiros dos citrinos e das maçãs e peras
+
+A COMISSÃO DAS
+
+COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+
+Tendo em conta o Regulamento (CEE) n.º 1570/70 da Comissão, de 3 de agosto de 1970, que estabelece um sistema de valores médios forfetários para os citrinos (1), com a última redação que lhe foi dada pelo Regulamento (CEE) n.º 223/78 (2) e, nomeadamente, o seu artigo 2.º,
+
+Tendo em conta o Regulamento (CEE) n.º 1641/75 da Comissão, de 27 de junho de 1975, que estabelece um sistema de valores médios forfetários para a determinação do valor aduaneiro das maçãs e peras (3), com a redação que lhe foi dada pelo Regulamento (CEE) n.º 224/78 (4) e, nomeadamente, o seu artigo 2.º,
+
+Considerando que da aplicação das notas e dos critérios estabelecidos pelos Regulamentos (CEE) n.º 1570/70 e (CEE) n.º 1641/75 aos elementos comunicados à Comissão em conformidade com o n.º 1 do artigo 4.º do Regulamento (CEE) n.º 1570/70 e com o n.º 1 do artigo 4.º do Regulamento (CEE) n.º 1641/75 resulta que os valores médios forfetários devem ser fixados como se indica no Anexo do presente regulamento,
+
+ADOTOU O PRESENTE REGULAMENTO:
+
+###### Artigo 1.º
+
+Os valores médios forfetários previstos no n.º 1 do artigo 2.º do Regulamento (CEE) n.º 1570/70 e no n.º 1 do artigo 2.º do Regulamento (CEE) n.º 1641/75 são os indicados nos quadros do Anexo do presente regulamento.
+
+###### Artigo 2.º
+
+O presente regulamento entra em vigor em 25 de abril de 1980.
+
+O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
+
+Feito em Bruxelas, em 22 de abril de 1980.
+
+Pela Comissão
+
+Etienne Davignon
+
+Membro da Comissão
+
+****
+
+## ANEXO — QUADRO I: CITRINOS
+
+// // //
+
+Código // Designação das mercadorias // Montante dos valores médios forfetários/100 kg brutos //
+
+//
+
+// // FB/Flux // Dkr // DM // FF // Libras irlandesas // Lit // Fl // Libras esterlinas //
+
+//
+
+1. // Limões: //
+
+1.1 // - Espanha // 1 619 // 313,28 // 100,44 // 233,39 // 26,82 // 47 103 // 110,36 // 24,35 // 1.2 // (suprimido) //
+
+1.3 // - Países da África Austral // 1 683 // 325,58 // 104,38 // 242,56 // 27,87 // 48 954 // 114,70 // 25,31 // 1.4 // - Outros países africanos e países do Mediterrâneo // 1 171 // 226,58 // 72,64 // 168,80 // 19,39 // 34 068 // 79,82 // 17,61 // 1.5 // - EUA // 1 792 // 346,71 // 111,16 // 258,30 // 29,68 // 52 130 // 122,14 // 26,95 // 1.6 // - Outros países // - // - // - // - // - // - // - // - //
+
+2. // Laranjas doces: //
+
+2.1 // - Países do Mediterrâneo: //
+
+2.1.1 // - Navels (com exceção das Navel sanguíneas), Navelines, Navelates, Salustianas, Vernas, Valencia Lates, Maltesas brancas, Shamoutis, Ovalis, Trovita, Hamlins // 1 280 // 247,66 // 79,40 // 184,50 // 21,20 // 37 237 // 87,25 // 19,25 // 2.1.2 // - Sanguíneas e semissanguíneas, incluindo as Navel sanguíneas e as Maltesas sanguíneas // 1 591 // 307,76 // 98,67 // 229,28 // 26,34 // 46 274 // 108,42 // 23,92 // 2.1.3 // - Outras // - // - // - // - // - // - // - // - //
+
+2.2 // - Países da África Austral // - // - // - // - // - // - // - // - //
+
+2.3 // - EUA // 1 282 // 248,05 // 79,53 // 184,80 // 21,23 // 37 296 // 87,39 // 19,28 // 2.4 // - Brasil // - // - // - // - // - // - // - // - //
+
+2.5 // - Outros países // 1 242 // 240,27 // 77,03 // 179,00 // 20,57 // 36 126 // 84,64 // 18,68 // 3. // Toranjas e pomelos: //
+
+3.1 // (suprimido) //
+
+3.2 // - Chipre, Egito, Gaza, Israel, Turquia // 1 053 // 203,78 //
+
+65,33 // 151,81 // 17,44 // 30 639 // 71,79 // 15,84 // 3.3 // - Países da África Austral // - // - // - // - // - // - // - // - //
+
+3.4 // - EUA // 1 539 // 297,86 // 95,50 // 221,91 // 25,50 // 44 786 // 104,93 // 23,15 // 3.5 // - Outros países americanos // 708 // 137,10 // 43,95 // 102,14 // 11,73 // 20 613 // 48,30 // 10,65 // 3.6 // - Outros países // 900 // 174,25 // 55,86 // 129,82 // 14,91 // 26 199 // 61,38 // 13,54 // 4. // Clementinas // 2 599 // 502,84 // 161,22 // 374,62 // 43,05 // 75 605 // 177,15 // 39,09 // 5. // Mandarinas, incluindo Wilkings // - // - // - // - // - // - // - // - // // 6. // Monreales e Satsumas // 2 084 // 403,14 // 129,25 // 300,34 // 34,51 // 60 615 // 142,02 // 31,34 // 7. // Tangerinas, tangelos, tangors e outros citrinos da subposição 08.02 B da Pauta Aduaneira Comum, não especificados nem compreendidos noutras posições // 1 731 // 334,84 // 107,35 // 249,46 // 28,66 // 50 346 // 117,96 // 26,03 //
+
+QUADRO II: MAÇÃS E PERAS
+
+// //
+
+8. // Maçãs: //
+
+8.1 // - Países do hemisfério sul // 1 928 // 373,06 // 119,61 // 277,93 // 31,93 // 56 092 // 131,43 // 29,00 // 8.2 // - Países terceiros europeus // 1 701 // 329,15 // 105,53 // 245,22 // 28,18 // 49 490 // 115,96 // 25,59 // 8.3 // - Países do hemisfério norte, com exceção dos países europeus // 2 197 // 425,07 // 136,28 // 316,68 // 36,39 // 63 913 // 149,75 // 33,05 // 9. // Peras: //
+
+9.1 // - Países do hemisfério sul // 2 429 // 469,86 // 150,64 // 350,05 // 40,22 // 70 647 // 165,53 // 36,53 // 9.2 // - Países terceiros europeus // - // - // - // - // - // - // - // - // 9.3 // - Países do hemisfério norte, com exceção dos países europeus // - // - // - // - // - // - // - // - //

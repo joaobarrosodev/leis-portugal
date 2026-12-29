@@ -6,7 +6,7 @@ Contagens do acervo conferidas a 23 de dezembro de 2026 com o [`reports/COBERTUR
 
 ## Numa frase
 
-> A legislação portuguesa em formato aberto: mais de 530 mil diplomas e atos, ligados às fontes oficiais e atualizados todos os dias.
+> A legislação portuguesa em formato aberto: mais de 550 mil diplomas e atos, ligados às fontes oficiais e atualizados todos os dias.
 
 ## Ligações
 
@@ -20,7 +20,7 @@ Contagens do acervo conferidas a 23 de dezembro de 2026 com o [`reports/COBERTUR
 
 ## Em três parágrafos (apresentação, candidatura)
 
-> O leis-portugal é um projeto open-source que reúne a legislação portuguesa num repositório público, em texto legível por pessoas e por máquinas. Tem mais de 530 mil registos: a 1.ª Série do Diário da República desde 1833, praticamente completa, legislação regional dos Açores e da Madeira, cerca de 127 mil atos da União Europeia e mais de 29 mil acórdãos do Tribunal Constitucional. Atualiza-se todos os dias a partir das fontes oficiais.
+> O leis-portugal é um projeto open-source que reúne a legislação portuguesa num repositório público, em texto legível por pessoas e por máquinas. Tem mais de 550 mil registos: a 1.ª Série do Diário da República desde 1833, praticamente completa, legislação regional dos Açores e da Madeira, cerca de 143 mil atos da União Europeia e mais de 29 mil acórdãos do Tribunal Constitucional. Atualiza-se todos os dias a partir das fontes oficiais.
 >
 > Além do texto publicado, o projeto liga os diplomas entre si (cerca de 1,6 milhões de relações de alteração, revogação e citação) e guarda as versões, para se poder ler a lei como estava numa data. Nos diplomas alterados que o Diário da República não consolida, produz o texto em vigor, verificado às cegas e marcado como sem valor oficial.
 >
@@ -30,9 +30,9 @@ Contagens do acervo conferidas a 23 de dezembro de 2026 com o [`reports/COBERTUR
 
 | Frase | Fonte |
 |---|---|
-| Mais de 530 mil diplomas e atos | [README](README.md#o-que-já-existe-dezembro-de-2026), [`reports/COBERTURA.md`](reports/COBERTURA.md) |
+| Mais de 550 mil diplomas e atos | [README](README.md#o-que-já-existe-dezembro-de-2026), [`reports/COBERTURA.md`](reports/COBERTURA.md) |
 | 1.ª Série do Diário da República desde 1833, praticamente completa | [README](README.md#cobertura-e-progresso) |
-| Cerca de 127 mil atos da UE (incluindo 96% dos que estão em vigor) | [README](README.md#cobertura-e-progresso) |
+| Cerca de 143 mil atos da UE (incluindo 96% dos que estão em vigor) | [README](README.md#cobertura-e-progresso) |
 | Mais de 29 mil acórdãos do Tribunal Constitucional (1983–2026) | [README](README.md#cobertura-e-progresso) |
 | Cerca de 1,6 milhões de relações entre diplomas | [README](README.md#o-que-já-existe-dezembro-de-2026) |
 | Atualização diária, automática | [README](README.md#atualização-automática) |
@@ -96,7 +96,7 @@ Só a legislação. As decisões do Tribunal Constitucional e da CNPD ficam de f
 
 Descrição:
 
-> Legislação portuguesa e da União Europeia num repositório público e gratuito, com um ficheiro Markdown por diploma e os metadados em YAML. Tem mais de 530 mil registos: a 1.ª Série do Diário da República desde 1833, praticamente completa, parte da 2.ª Série, legislação regional dos Açores e da Madeira e cerca de 127 mil atos da União Europeia.
+> Legislação portuguesa e da União Europeia num repositório público e gratuito, com um ficheiro Markdown por diploma e os metadados em YAML. Tem mais de 550 mil registos: a 1.ª Série do Diário da República desde 1833, praticamente completa, parte da 2.ª Série, legislação regional dos Açores e da Madeira e cerca de 143 mil atos da União Europeia.
 >
 > Cada registo liga à fonte oficial. Os diplomas estão ligados entre si por cerca de 1,6 milhões de relações (alterações, revogações, citações, transposições), e cerca de 10 mil têm o histórico de versões, para se ler a lei como estava numa data. Atualiza-se todos os dias a partir do Diário da República Eletrónico e do EUR-Lex.
 >
@@ -138,7 +138,7 @@ Em inglês, o servidor MCP:
 
 Em inglês, os dados:
 
-> Portuguese and EU legislation as open data: one Markdown file per act with YAML metadata, more than 530,000 records (Diário da República, Series I since 1833, nearly complete), links between acts and version history. Updated daily from the official sources. The texts have no official value.
+> Portuguese and EU legislation as open data: one Markdown file per act with YAML metadata, more than 550,000 records (Diário da República, Series I since 1833, nearly complete), links between acts and version history. Updated daily from the official sources. The texts have no official value.
 
 ## Imagem de partilha
 

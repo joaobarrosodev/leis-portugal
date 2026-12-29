@@ -1,0 +1,173 @@
+---
+schema_version: '1.0'
+id: eu:celex:31981D0357:por
+title: '81/357/CEE: Decisão da Comissão, de 11 de maio de 1981, que fixa, no âmbito do concurso aberto pelo Regulamento (CEE)
+  n.º 995/81, os montantes máximos para o fornecimento de butteroil a título de ajuda alimentar'
+short_title: null
+summary: null
+jurisdiction: european_union
+territory: null
+document_type: decision
+document_type_label: Decisão
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1981/357
+official_date: null
+publication_date: '1981-05-21'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 134 de 21.5.1981
+  number: '134'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/091e7948-42d6-4b8a-b338-526c83e7acf1.0006.02/DOC_1
+entry_into_force_dates: []
+end_of_validity_date: '1981-07-31'
+legal_status: not_in_force
+notes:
+- 'Traduzido do texto em inglês publicado no EUR-Lex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31981D0357'
+- 'Sem versão portuguesa no EUR-Lex: ato anterior à adesão de Portugal (1986).'
+- Tradução automática por Claude (claude-opus-5-6, subagentes do Claude Code), em 2026-12-28; só o texto original é autêntico.
+language: por
+version:
+  kind: translation
+  label: Tradução não oficial para português europeu do texto em inglês (EUR-Lex); sem valor jurídico
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31981D0357
+  eli: http://data.europa.eu/eli/dec/1981/357/oj
+  oj: oj:JOL_1981_134_R_0040_01
+  dre: null
+  dre_path: null
+  internal: eu:celex:31981D0357:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31981D0357
+  metadata_url: http://publications.europa.eu/resource/cellar/091e7948-42d6-4b8a-b338-526c83e7acf1.0006
+  content_url: http://publications.europa.eu/resource/cellar/091e7948-42d6-4b8a-b338-526c83e7acf1.0006.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T10:11:53Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-21T17:59:31.231+02:00'
+integrity:
+  source_sha256: 808601067c0fa85d13d74da865879b1855f18d58f50199c051626d03e1bc1176
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex-traducao
+  generated_at: '2026-12-23T10:11:53Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships:
+- type: based_on
+  target: celex:31968R0804
+  label: null
+  source: http://publications.europa.eu/resource/cellar/2c2cdf49-a24a-4502-b75f-aeafaeffd09c
+  date: '1968-06-28'
+- type: cites
+  target: celex:31977R0303
+  label: null
+  source: http://publications.europa.eu/resource/cellar/f5c01e16-5567-4b16-a47a-e395743eef99
+- type: cites
+  target: celex:31981R0995
+  label: null
+  source: http://publications.europa.eu/resource/cellar/36a50dfd-28f2-47e1-85e5-2f013076f83b
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Classes XHTML do CELLAR (oj-ti-art / title-article-norm)
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T10:11:53Z'
+  warnings:
+  - Não foi detetado o título principal no XHTML.
+  errors: []
+---
+
+# 81/357/CEE: Decisão da Comissão, de 11 de maio de 1981, que fixa, no âmbito do concurso aberto pelo Regulamento (CEE) n.º 995/81, os montantes máximos para o fornecimento de butteroil a título de ajuda alimentar
+
+> Tradução não oficial para português europeu do texto em inglês. Original (autêntico) no EUR-Lex: [31981D0357](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31981D0357).
+
+****
+
+(1) JO n.º L 148 de 28.6.1968, p. 13.
+
+(2) JO n.º L 291 de 19.11.1980, p. 17.
+
+(3) JO n.º L 104 de 15.4.1981, p. 1.
+
+(4) JO n.º L 43 de 15.2.1977, p. 1.
+
+(5) JO n.º L 363 de 31.12.1980, p. 50.
+
+(6) Para uma quantidade parcial de 500 toneladas.
+
+DECISÃO DA COMISSÃO
+
+de 11 de maio de 1981
+
+que fixa, no âmbito do concurso aberto pelo Regulamento (CEE) n.º 995/81, os montantes máximos para o fornecimento de butteroil a título de ajuda alimentar
+
+(81/357/CEE)
+
+A COMISSÃO DAS COMUNIDADES
+
+EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+
+Tendo em conta o Regulamento (CEE) n.º 804/68 do Conselho, de 27 de junho de 1968, que estabelece a organização comum de mercado no setor do leite e dos produtos lácteos (1), com a última redação que lhe foi dada pelo Ato de Adesão da Grécia (2) e, nomeadamente, o seu artigo 6.º, n.º 7,
+
+Considerando que, nos termos do Regulamento (CEE) n.º 995/81 da Comissão, de 6 de abril de 1981, relativo ao fornecimento de diversos lotes de butteroil a título de ajuda alimentar (3), os organismos de intervenção dos Estados-Membros abriram concurso para o fabrico e os custos de entrega, a título de ajuda alimentar, de 5 300 toneladas de butteroil destinadas a certos países terceiros e organismos beneficiários;
+
+Considerando que, nos termos do artigo 14.º, n.º 2, do Regulamento (CEE) n.º 303/77 da Comissão, de 14 de fevereiro de 1977, que estabelece as regras gerais para o fornecimento de leite em pó desnatado e de butteroil a título de ajuda alimentar (4), com a última redação que lhe foi dada pelo Regulamento (CEE) n.º 3474/80 (5), a proposta apresentada para os lotes C e M pode incidir sobre uma quantidade parcial de 500 toneladas ou um múltiplo de 500 toneladas da totalidade do lote em causa;
+
+Considerando que o artigo 16.º do regulamento acima referido estabelece que, com base nas propostas recebidas, é fixado um montante máximo para cada lote posto a concurso ou é decidido não dar seguimento ao concurso;
+
+Considerando que as medidas previstas na presente decisão estão em conformidade com o parecer do Comité de Gestão do Leite e dos Produtos Lácteos,
+
+ADOTOU A PRESENTE DECISÃO:
+
+###### Artigo 1.º
+
+Os montantes máximos a considerar para efeitos de adjudicação nos termos do Regulamento (CEE) n.º 995/81 são fixados do seguinte modo: // - lote C: // 2 038 621 ECU (NL) (6), //
+
+// 2 043 281 ECU (F) (6), //
+
+- lote D: // 1 694 673 ECU (F), //
+
+- lote E: // 1 681 329 ECU (F), //
+
+- lote K: // 2 085 126 ECU (B), //
+
+- lote L: // 2 085 126 ECU (B), //
+
+- lote M: // 2 030 771 ECU (F) (6), //
+
+- lote N: // 1 959 048 ECU (F). //
+
+###### Artigo 2.º
+
+Os Estados-Membros são destinatários da presente decisão.
+
+Feito em Bruxelas, em 11 de maio de 1981.
+
+Pela Comissão
+
+Poul DALSAGER
+
+Membro da Comissão

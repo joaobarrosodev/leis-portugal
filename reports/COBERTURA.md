@@ -7,8 +7,8 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 
 ## Totais verificados
 
-- Documentos recolhidos: 538264
-- Documentos validados: 538264
+- Documentos recolhidos: 553569
+- Documentos validados: 553569
 - Fontes registadas: 11
 - Fontes operacionais: 10
 
@@ -16,7 +16,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 
 | Fonte | Estado operacional | Reutilização | Documentos no repositório | Âmbito verificado |
 |---|---|---|---|---|
-| eurlex-cellar | operational | permitted_with_conditions | 127405 | Descoberta por data de publicação no JO (incluindo a publicação ato a ato desde 2023), recolha por CELEX e dos regulamentos, diretivas e decisões referidos por documentos do acervo; texto do JO ou consolidado, histórico de versões consolidadas, EuroVoc, autores e relações nos dois sentidos. Acórdãos, despachos e conclusões dos tribunais da UE (`collect tjue`), só em local, fora do data/. |
+| eurlex-cellar | operational | permitted_with_conditions | 142710 | Descoberta por data de publicação no JO (incluindo a publicação ato a ato desde 2023), recolha por CELEX e dos regulamentos, diretivas e decisões referidos por documentos do acervo; texto do JO ou consolidado, histórico de versões consolidadas, EuroVoc, autores e relações nos dois sentidos. Acórdãos, despachos e conclusões dos tribunais da UE (`collect tjue`), só em local, fora do data/. |
 | dre | operational | permitted | 410859 | 1.ª Série por data de publicação (lista do dia, detalhe, texto formatado, alterações/retificações da análise jurídica e descritores); documentos em falta e documentos referidos encontrados pelos sitemaps públicos (todas as séries); catálogo do Jornal Oficial dos Açores; legislação consolidada com histórico de versões (sitemap, cronologia e texto em cada data). |
 | parlamento | operational | permitted_with_conditions | 0 | Piloto de 1/12/2026: iniciativas legislativas (propostas e projetos de lei) de uma legislatura, a partir dos ficheiros JSON de Iniciativas e de Diplomas Aprovados, com a tramitação, as votações, as publicações no DAR, o texto de cada iniciativa (.docx, .doc ou .pdf) e a ligação à lei publicada no DR. O Diário da Assembleia da República (debates) não é recolhido. Ver reports/parlamento-e-anacom.md. |
 | anacom | investigated_not_operational | restricted | 0 | Estudo de 1/12/2026 sem recolha: o robots.txt do www.anacom.pt fecha o site a todos os agentes que não sejam seis motores de busca, e os avisos legais exigem notificação à ANACOM e excluem utilizações derivadas. Ver reports/parlamento-e-anacom.md. |
@@ -32,7 +32,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 
 | Jurisdição | Documentos |
 |---|---:|
-| european_union | 127405 |
+| european_union | 142710 |
 | portugal | 378877 |
 | regional | 31982 |
 
@@ -42,18 +42,18 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 |---|---:|
 | acores | 28405 |
 | madeira | 3577 |
-| nacional | 506282 |
+| nacional | 521587 |
 
 ## Por tipo de diploma
 
 | Tipo | Documentos |
 |---|---:|
 | portaria | 118901 |
-| regulation | 92119 |
+| regulation | 102477 |
 | decreto | 47479 |
 | edital | 39385 |
+| decision | 35867 |
 | decreto-lei | 31748 |
-| decision | 31044 |
 | declaracao | 25769 |
 | deliberacao | 23633 |
 | regulamento | 19029 |
@@ -65,7 +65,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | lei | 6724 |
 | decreto-presidente-republica | 6086 |
 | resolucao-assembleia-republica | 4932 |
-| directive | 4242 |
+| directive | 4366 |
 | despacho | 3489 |
 | decreto-regulamentar-regional | 2606 |
 | decreto-legislativo-regional | 2440 |
@@ -167,14 +167,14 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 |---|---:|
 | consolidated | 15889 |
 | original | 521131 |
-| translation | 1244 |
+| translation | 16549 |
 
 ## Origem do texto
 
 | Origem | Documentos |
 |---|---:|
 | importacao_inicial | 1 |
-| recolha_direta | 538263 |
+| recolha_direta | 553568 |
 
 ## Qualidade do texto (texto pesquisável, só PDF oficial ou só metadados)
 
@@ -182,33 +182,33 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 |---|---:|
 | metadados | 14432 |
 | pdf | 7219 |
-| texto | 516613 |
+| texto | 531918 |
 
 ## Por estado de vigência
 
 | Estado | Documentos |
 |---|---:|
 | in_force | 203693 |
-| not_in_force | 101486 |
+| not_in_force | 115031 |
 | partially_in_force | 792 |
-| repealed | 19167 |
-| unknown | 213126 |
+| repealed | 20660 |
+| unknown | 213393 |
 
 ## Relações registadas
 
 | Relação | Relações |
 |---|---:|
-| amended_by | 177703 |
-| amends | 45034 |
-| based_on | 148306 |
-| cited_by | 29362 |
-| cites | 1085667 |
-| corrected_by | 29899 |
+| amended_by | 180274 |
+| amends | 48949 |
+| based_on | 168602 |
+| cited_by | 29582 |
+| cites | 1094486 |
+| corrected_by | 31053 |
 | corrects | 832 |
-| implicitly_repeals | 8898 |
-| interpreted_by | 9805 |
-| repealed_by | 51349 |
-| repeals | 12985 |
+| implicitly_repeals | 9133 |
+| interpreted_by | 10059 |
+| repealed_by | 52866 |
+| repeals | 13724 |
 | republished_by | 36 |
 | republishes | 13 |
 | transposed_by | 2973 |
@@ -303,45 +303,45 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | 1951 | 1046 |
 | 1952 | 1145 |
 | 1953 | 1152 |
-| 1954 | 1240 |
+| 1954 | 1244 |
 | 1955 | 1179 |
-| 1956 | 1156 |
-| 1957 | 1166 |
-| 1958 | 1289 |
-| 1959 | 1540 |
-| 1960 | 1626 |
-| 1961 | 1730 |
-| 1962 | 1650 |
-| 1963 | 1609 |
-| 1964 | 1606 |
-| 1965 | 1711 |
-| 1966 | 1574 |
-| 1967 | 1707 |
-| 1968 | 1663 |
-| 1969 | 1750 |
-| 1970 | 1766 |
-| 1971 | 1787 |
-| 1972 | 1924 |
-| 1973 | 2274 |
-| 1974 | 2244 |
-| 1975 | 2617 |
-| 1976 | 3681 |
-| 1977 | 3762 |
-| 1978 | 3760 |
-| 1979 | 4214 |
-| 1980 | 4927 |
-| 1981 | 4315 |
-| 1982 | 4897 |
-| 1983 | 4507 |
-| 1984 | 4528 |
-| 1985 | 5083 |
+| 1956 | 1160 |
+| 1957 | 1175 |
+| 1958 | 1297 |
+| 1959 | 1547 |
+| 1960 | 1629 |
+| 1961 | 1735 |
+| 1962 | 1682 |
+| 1963 | 1697 |
+| 1964 | 1666 |
+| 1965 | 1755 |
+| 1966 | 1760 |
+| 1967 | 1755 |
+| 1968 | 1689 |
+| 1969 | 1773 |
+| 1970 | 1834 |
+| 1971 | 1852 |
+| 1972 | 1983 |
+| 1973 | 2371 |
+| 1974 | 3324 |
+| 1975 | 3781 |
+| 1976 | 4935 |
+| 1977 | 5016 |
+| 1978 | 5124 |
+| 1979 | 5591 |
+| 1980 | 6696 |
+| 1981 | 5659 |
+| 1982 | 5965 |
+| 1983 | 5678 |
+| 1984 | 5518 |
+| 1985 | 5715 |
 | 1986 | 7000 |
 | 1987 | 8467 |
-| 1988 | 8436 |
+| 1988 | 8437 |
 | 1989 | 8400 |
 | 1990 | 8496 |
 | 1991 | 9113 |
-| 1992 | 9021 |
+| 1992 | 9022 |
 | 1993 | 9206 |
 | 1994 | 9188 |
 | 1995 | 8365 |
