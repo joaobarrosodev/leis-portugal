@@ -1,0 +1,208 @@
+---
+schema_version: '1.0'
+id: eu:celex:31980R3165:por
+title: Regulamento (CEE) n.º 3165/80 do Conselho, de 4 de dezembro de 1980, relativo à abertura, repartição e modo de gestão
+  de um contingente pautal comunitário de seda crua (não torcida), da posição 50.02 da Pauta Aduaneira Comum (1981)
+short_title: null
+summary: null
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Conselho da União Europeia
+proposing_entity: null
+official_number: 1980/3165
+official_date: null
+publication_date: '1980-12-09'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 331 de 9.12.1980
+  number: '331'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/c6378688-6836-40d1-bd85-3e66f1f42f3e.0006.02/DOC_1
+entry_into_force_dates:
+- '1981-01-01'
+end_of_validity_date: '1981-12-31'
+legal_status: not_in_force
+notes:
+- 'Traduzido do texto em inglês publicado no EUR-Lex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31980R3165'
+- 'Sem versão portuguesa no EUR-Lex: ato anterior à adesão de Portugal (1986).'
+- Tradução automática por Claude (claude-opus-5-6, subagentes do Claude Code), em 2026-12-28; só o texto original é autêntico.
+language: por
+version:
+  kind: translation
+  label: Tradução não oficial para português europeu do texto em inglês (EUR-Lex); sem valor jurídico
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31980R3165
+  eli: http://data.europa.eu/eli/reg/1980/3165/oj
+  oj: oj:JOL_1980_331_R_0010_013
+  dre: null
+  dre_path: null
+  internal: eu:celex:31980R3165:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31980R3165
+  metadata_url: http://publications.europa.eu/resource/cellar/c6378688-6836-40d1-bd85-3e66f1f42f3e.0006
+  content_url: http://publications.europa.eu/resource/cellar/c6378688-6836-40d1-bd85-3e66f1f42f3e.0006.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T10:11:58Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-21T09:03:17.673+02:00'
+integrity:
+  source_sha256: 55cf4bc351691380a3ddb6c96e5cc4dacbfe96e49216dfc6b3936813db58042a
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex-traducao
+  generated_at: '2026-12-23T10:11:58Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships:
+- type: based_on
+  target: celex:11957E028
+  label: null
+  source: http://publications.europa.eu/resource/cellar/6b55a0c1-cdf2-4373-ad42-516a7cb1ec5f
+  date: '1957-03-25'
+article_structure:
+  article_count: 10
+  section_count: 0
+  extraction_method: Classes XHTML do CELLAR (oj-ti-art / title-article-norm)
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T10:11:58Z'
+  warnings:
+  - Não foi detetado o título principal no XHTML.
+  errors: []
+---
+
+# Regulamento (CEE) n.º 3165/80 do Conselho, de 4 de dezembro de 1980, relativo à abertura, repartição e modo de gestão de um contingente pautal comunitário de seda crua (não torcida), da posição 50.02 da Pauta Aduaneira Comum (1981)
+
+> Tradução não oficial para português europeu do texto em inglês. Original (autêntico) no EUR-Lex: [31980R3165](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31980R3165).
+
+****
+
+REGULAMENTO (CEE) N.º 3165/80 DO CONSELHO
+
+DE 4 DE DEZEMBRO DE 1980
+
+RELATIVO À ABERTURA, REPARTIÇÃO E MODO DE GESTÃO DE UM CONTINGENTE PAUTAL COMUNITÁRIO DE SEDA CRUA (NÃO TORCIDA), DA POSIÇÃO 50.02 DA PAUTA ADUANEIRA COMUM (1981)
+
+O CONSELHO DAS COMUNIDADES
+
+EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 28.º,
+
+Tendo em conta o projeto de regulamento apresentado pela Comissão,
+
+Considerando que a produção comunitária de seda crua (não torcida) da posição 50.02 da Pauta Aduaneira Comum não cobre as necessidades das indústrias utilizadoras; que, por conseguinte, o abastecimento destas depende em grande medida das importações provenientes de países não membros; que é do interesse da Comunidade suspender totalmente o direito da Pauta Aduaneira Comum aplicável ao produto em questão, nos limites de um contingente pautal comunitário adequado;
+
+Considerando que é conveniente evitar, neste momento, medidas definitivas que possam conduzir à interrupção das ações empreendidas no setor desde há vários anos com vista a aumentar a produção comunitária; que, nestas condições, é aconselhável prorrogar o regime pautal em vigor em 1980;
+
+Considerando que a produção comunitária não parece ter sofrido alterações consideráveis em comparação com 1980; que, tendo em conta essa produção e as previsões para 1981, as importações necessárias para satisfazer o consumo na Comunidade podem ser estimadas em 4 800 toneladas; que a fixação do volume do contingente a este nível não exclui um ajustamento durante o período de contingentamento;
+
+Considerando que deve ser garantido a todos os importadores da Comunidade o acesso igual e contínuo ao contingente e que a taxa prevista para o contingente pautal deve ser aplicada de modo uniforme a todas as importações do produto em questão até ao esgotamento do contingente; que um regime de utilização do contingente pautal comunitário baseado numa repartição entre os Estados-Membros interessados parece ser, à luz dos princípios acima enunciados, conforme com a natureza comunitária do contingente;
+
+Considerando que, tendo em conta estes elementos, as percentagens das quotas-partes iniciais no volume do contingente para 1981 podem ser expressas aproximadamente do seguinte modo:
+
+Benelux 0,11 Dinamarca 0,11 Alemanha 4,59 Grécia 0,11
+
+França 22,89 Irlanda 0,11 Itália 68,65 Reino Unido 3,43 Considerando que, para ter em conta a evolução futura das importações do produto em questão nos vários Estados-Membros, o contingente deve ser dividido em duas frações, sendo a primeira repartida entre os Estados-Membros e constituindo a segunda uma reserva destinada a cobrir as eventuais necessidades posteriores dos Estados-Membros que tenham esgotado as suas quotas-partes iniciais; que, para garantir um certo grau de segurança aos importadores de cada Estado-Membro, a primeira fração deve, neste caso, ser fixada em cerca de 90 % do contingente total;
+
+Considerando que as quotas-partes iniciais podem ser esgotadas a ritmos diferentes; que, por conseguinte, para evitar perturbações no abastecimento, qualquer Estado-Membro que tenha utilizado quase totalmente a sua quota-parte inicial deve proceder ao saque de uma quota-parte complementar da reserva; que cada Estado-Membro deve proceder a esse saque quando cada uma das suas quotas-partes complementares estiver quase totalmente utilizada, e tantas vezes quantas a reserva o permitir; que as quotas-partes iniciais e complementares devem ser válidas até ao fim do período de contingentamento; que esta forma de gestão exige uma colaboração estreita entre os Estados-Membros e a Comissão, devendo a Comissão estar em condições de acompanhar o estado de esgotamento do contingente pautal e de informar desse facto os Estados-Membros;
+
+Considerando que, se numa determinada data do período de contingentamento existir num Estado-Membro um saldo considerável da quota-parte inicial, é indispensável que esse Estado-Membro transfira uma percentagem significativa desse saldo para a reserva, a fim de evitar que uma parte do contingente pautal comunitário fique por utilizar num Estado-Membro quando poderia ser utilizada noutros;
+
+Considerando que, uma vez que o Reino da Bélgica, o Reino dos Países Baixos e o Grão-Ducado do Luxemburgo estão reunidos na União Económica Benelux e são por ela representados conjuntamente, qualquer medida relativa à gestão das quotas-partes atribuídas à referida União Económica pode ser executada por qualquer dos seus membros,
+
+ADOTOU O PRESENTE REGULAMENTO:
+
+###### Artigo 1.º
+
+1. De 1 de janeiro a 31 de dezembro de 1981, o direito autónomo da Pauta Aduaneira Comum aplicável à seda crua (não torcida), da posição 50.02, é totalmente suspenso no âmbito de um contingente pautal comunitário de 4 800 toneladas.
+
+2. Nos limites do contingente pautal referido no n.º 1, a Grécia aplica direitos calculados em conformidade com as disposições pertinentes do Ato de Adesão de 1979.
+
+###### Artigo 2.º
+
+1. Uma primeira fração de 4 370 toneladas deste contingente pautal comunitário é repartida entre os Estados-Membros; as quotas-partes dos Estados-Membros, que, sem prejuízo do disposto no artigo 5.º, são válidas até 31 de dezembro de 1981, são as seguintes:
+
+(toneladas) Benelux 5 Dinamarca 5 Alemanha 200 Grécia 5 França 1 000 Irlanda 5 Itália 3 000 Reino Unido 150 2. A segunda fração, de 430 toneladas, constitui a reserva.
+
+###### Artigo 3.º
+
+1. Se a quota-parte inicial de um Estado-Membro, tal como fixada no n.º 1 do artigo 2.º, ou essa mesma quota-parte diminuída da parte transferida para a reserva em caso de aplicação do artigo 5.º, tiver sido utilizada em 90 % ou mais, esse Estado-Membro procede imediatamente, mediante notificação à Comissão e na medida em que o montante da reserva o permita, ao saque de uma segunda quota-parte igual a 10 % da sua quota-parte inicial, eventualmente arredondada para a unidade superior.
+
+2. Se, depois de esgotada a sua quota-parte inicial, a segunda quota-parte sacada por um Estado-Membro tiver sido utilizada em 90 % ou mais, esse Estado-Membro procede imediatamente, nas condições previstas no n.º 1, ao saque de uma terceira quota-parte igual a 5 % da sua quota-parte inicial.
+
+3. Se, depois de esgotada a sua segunda quota-parte, a terceira quota-parte sacada por um Estado-Membro tiver sido utilizada em 90 % ou mais, esse Estado-Membro procede imediatamente, nas mesmas condições, ao saque de uma quarta quota-parte igual à terceira.
+
+Este processo continua a ser aplicável até ao esgotamento da reserva.
+
+4. Em derrogação dos n.os 1, 2 e 3, os Estados-Membros podem proceder ao saque de quotas-partes inferiores às fixadas nesses números se houver razões para crer que estas podem não ser esgotadas. Os Estados-Membros informam a Comissão dos motivos que os levaram a aplicar o presente número.
+
+###### Artigo 4.º
+
+As quotas-partes complementares sacadas em aplicação do artigo 3.º são válidas até 31 de dezembro de 1981.
+
+###### Artigo 5.º
+
+Os Estados-Membros transferem para a reserva, o mais tardar em 1 de outubro de 1981, a parte não utilizada da sua quota-parte inicial que, em 15 de setembro de 1981, exceda 30 % da quantidade inicial. Podem transferir uma quantidade maior se houver razões para crer que essa quantidade poderá não ser utilizada.
+
+Os Estados-Membros comunicam à Comissão, o mais tardar em 1 de outubro de 1981, o total das quantidades de seda crua importadas até 15 de setembro de 1981, inclusive, e imputadas ao contingente comunitário, bem como qualquer parte da sua quota-parte inicial transferida para a reserva.
+
+###### Artigo 6.º
+
+A Comissão contabiliza as quotas-partes abertas pelos Estados-Membros em aplicação dos artigos 2.º e 3.º e, logo que receba as notificações, informa cada Estado do estado de esgotamento da reserva.
+
+A Comissão informa os Estados-Membros, o mais tardar em 5 de outubro de 1981, da quantidade existente na reserva após as transferências efetuadas em aplicação do artigo 5.º.
+
+A Comissão vela por que o saque que esgota a reserva se limite ao saldo disponível e, para esse efeito, indica o respetivo montante ao Estado-Membro que procede a esse último saque.
+
+###### Artigo 7.º
+
+1. Os Estados-Membros tomam todas as medidas adequadas para garantir que as quotas-partes complementares sacadas em aplicação do artigo 3.º sejam abertas de modo que as importações possam ser imputadas, sem interrupção, às suas quotas-partes acumuladas do contingente comunitário.
+
+2. Os Estados-Membros garantem aos importadores do produto em questão estabelecidos no seu território o livre acesso às quotas-partes que lhes são atribuídas.
+
+3. Os Estados-Membros imputam às suas quotas-partes as importações do produto em questão à medida que o produto é apresentado na alfândega a coberto de declarações de introdução em livre prática.
+
+4. O estado de esgotamento da quota-parte de um Estado-Membro é determinado com base nas importações imputadas nos termos do n.º 3.
+
+###### Artigo 8.º
+
+A pedido da Comissão, os Estados-Membros informam-na das importações efetivamente imputadas às suas quotas-partes.
+
+###### Artigo 9.º
+
+Os Estados-Membros e a Comissão colaboram estreitamente para assegurar o cumprimento do presente regulamento.
+
+###### Artigo 10.º
+
+O presente regulamento entra em vigor em 1 de janeiro de 1981.
+
+O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
+
+Feito em Bruxelas, em 4 de dezembro de 1980.
+
+Pelo Conselho
+
+O Presidente
+
+J. BARTHEL

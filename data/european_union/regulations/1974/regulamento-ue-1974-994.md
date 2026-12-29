@@ -1,0 +1,233 @@
+---
+schema_version: '1.0'
+id: eu:celex:31974R0994:por
+title: Regulamento (CEE) n.º 994/74 da Comissão, de 25 de abril de 1974, relativo a um concurso para o direito nivelador à
+  exportação de arroz branqueado de grãos longos
+short_title: null
+summary: null
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1974/994
+official_date: null
+publication_date: '1974-04-26'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 113 de 26.4.1974
+  number: '113'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/9c34a09a-5f6f-44f7-9bdd-fa4987cf400e.0004.01/DOC_1
+entry_into_force_dates:
+- '1974-04-27'
+end_of_validity_date: '1974-06-28'
+legal_status: not_in_force
+notes:
+- 'Traduzido do texto em inglês publicado no EUR-Lex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31974R0994'
+- 'Sem versão portuguesa no EUR-Lex: ato anterior à adesão de Portugal (1986).'
+- Tradução automática por Claude (claude-opus-5-6, subagentes do Claude Code), em 2026-12-28; só o texto original é autêntico.
+language: por
+version:
+  kind: translation
+  label: Tradução não oficial para português europeu do texto em inglês (EUR-Lex); sem valor jurídico
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31974R0994
+  eli: http://data.europa.eu/eli/reg/1974/994/oj
+  oj: oj:JOL_1974_113_R_0037_015
+  dre: null
+  dre_path: null
+  internal: eu:celex:31974R0994:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31974R0994
+  metadata_url: http://publications.europa.eu/resource/cellar/9c34a09a-5f6f-44f7-9bdd-fa4987cf400e.0004
+  content_url: http://publications.europa.eu/resource/cellar/9c34a09a-5f6f-44f7-9bdd-fa4987cf400e.0004.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T10:11:36Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-18T13:56:33.703+02:00'
+integrity:
+  source_sha256: c95d54b6f62d4829230f69a96f53877f20f3dc882b95e33125efca9988ed119f
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex-traducao
+  generated_at: '2026-12-23T10:11:36Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships:
+- type: amended_by
+  target: celex:31974R1223
+  label: null
+  source: http://publications.europa.eu/resource/cellar/6c54f368-fd24-454e-87ff-13f795fdbc34
+  date: '1974-05-16'
+- type: based_on
+  target: celex:31967R0359
+  label: null
+  source: http://publications.europa.eu/resource/cellar/54a24625-e537-49c6-ab68-2a6cb5d8eefb
+  date: '1967-07-31'
+- type: based_on
+  target: celex:31973R2737
+  label: null
+  source: http://publications.europa.eu/resource/cellar/05b0231c-443d-46e2-8a9f-bcc659c62796
+  date: '1973-10-09'
+article_structure:
+  article_count: 9
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T10:11:36Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CEE) n.º 994/74 da Comissão, de 25 de abril de 1974, relativo a um concurso para o direito nivelador à exportação de arroz branqueado de grãos longos
+
+> Tradução não oficial para português europeu do texto em inglês. Original (autêntico) no EUR-Lex: [31974R0994](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31974R0994).
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/9c34a09a-5f6f-44f7-9bdd-fa4987cf400e.0004.01/DOC_1).
+
+REGULAMENTO (CEE) n.º 994/74 DA COMISSÃO, de 25 de abril de 1974, relativo a um concurso para o direito nivelador à exportação de arroz branqueado de grãos longos
+
+A COMISSÃO DAS COMUNIDADES
+
+EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia;
+
+Tendo em conta o Regulamento n.º 359/67/CEE (J) do Conselho, de 25 de julho de 1967, que estabelece a organização comum de mercado no setor do arroz, com a última redação que lhe foi dada pelo Ato de Adesão (2);
+
+Tendo em conta o Regulamento (CEE) n.º 2737/73 (3) do Conselho, de 8 de outubro de 1973, que estabelece as regras gerais a aplicar em caso de perturbação do mercado do arroz, e, nomeadamente, o n.º 2 do seu artigo 4.º;
+
+Considerando que, tendo em conta a situa
+
+Considerando que deve ser assegurado o bom funcionamento de um processo de concurso para os direitos niveladores à exportação; que, para esse efeito, é adequado prescrever uma quantidade mínima, bem como o período durante o qual as propostas podem ser apresentadas e a forma da comunicação das propostas apresentadas às autoridades competentes;
+
+Considerando que as medidas previstas no presente regulamento estão em conformidade com o parecer do Comité de Gestão dos Cereais,
+
+ADOTOU O PRESENTE REGULAMENTO:
+
+###### Artigo 1.º
+
+ção atual do mercado do arroz, deve ser | 1. | É aberto um concurso para o
+
+aberto, para o arroz branqueado de grãos longos, um concurso para o direito nivelador à exportação previsto no n.º 1, primeiro travessão, do artigo 2.º do Regulamento (CEE) n.º 2737/73;
+
+Considerando que as regras de execução do processo de concurso para a fixação do direito nivelador à exportação constam do Regulamento (CEE) n.º 3197/73 (4) da Comissão, de 23 de novembro de 1973, que estabelece as condições de aplicação do sistema de concurso para os direitos niveladores à exportação de arroz;
+
+direito nivelador à exportação previsto no n.º 1, primeiro travessão, do artigo 2.º do Regulamento (CEE) n.º 2737/73 do Conselho.
+
+2.
+
+O concurso diz respeito ao arroz branqueado de grãos longos.
+
+3. O concurso está aberto até 28 de junho de 1974.
+
+Durante este período, são abertos concursos semanais, cujos prazos de apresentação das propostas são estabelecidos no anúncio de concurso.
+
+Considerando que, a fim de permitir aos proponentes | 4. | Em derrogação do n.º 2 do artigo 1.º do Regu-
+
+mandar transformar arroz paddy em arroz branqueado ou prever contratos de maior duração, deve ser prevista uma regra especial quanto ao período de eficácia dos certificados de exportação;
+
+Considerando que o objetivo do processo de concurso só pode ser atingido se o adjudicatário cumprir todos os compromissos assumidos no momento da apresentação da sua proposta; que, entre estes compromissos, figura a obrigação de apresentar um pedido de certificado de exportação; que a caução do concurso exigida aquando da apresentação da proposta pode assegurar o cumprimento desta obrigação; que, em caso de incumprimento, esta caução não é liberada se tal pedido não tiver sido apresentado;
+
+Considerando que, a fim de assegurar a igualdade de tratamento de todos os interessados, é necessário prever que o período efetivo de eficácia dos certificados emitidos no âmbito do processo de concurso aos adjudicatários seja idêntico;
+
+(!) JO n.º 174 de 31.7.1967, p. 1.
+
+(2) JO n.º L 73 de 27.3.1972, p. 14.
+
+(3 JO n.º L 282 de 9.10.1973, p. 13.
+
+(4) JO n.º L 326 de 27.11.1973, p. 10.
+
+lamento (CEE) n.º 3197/73, o prazo exigido entre a publicação do anúncio de concurso e a primeira data fixada para a apresentação das propostas é de 10 dias.
+
+###### Artigo 2.º
+
+Uma proposta só é válida se disser respeito a uma quantidade não inferior a 20 toneladas métricas.
+
+###### Artigo 3.º
+
+Um certificado de exportação emitido no âmbito do presente concurso é eficaz durante 90 dias a contar da data da sua emissão.
+
+###### Artigo 4.º
+
+Quando o compromisso referido no n.º 3, alínea b), do artigo 2.º do Regulamento (CEE) n.º 3197/73 não for respeitado, o certificado de exportação não é emitido e, consequentemente, a caução exigida nos termos do artigo 3.º desse regulamento fica perdida.
+
+###### Artigo 5.º
+
+Em derrogação do disposto no n.º 1 do artigo 8.º do Regulamento (CEE) n.º 1373/70 (*), os certificados de exportação emitidos nos termos do n.º 1 do artigo 8.º do Regulamento (CEE) n.º 3197/73 são considerados, para efeitos da determinação do seu período de eficácia, como tendo sido emitidos no dia da apresentação da proposta.
+
+###### Artigo 6.º
+
+1. Quando a obrigação de exportar não tiver sido cumprida, a caução referida no n.º 1 do artigo 3.º do Regulamento (CEE) n.º 3197/73 fica perdida relativamente a uma quantidade igual à diferença entre:
+
+a) 93 % da quantidade líquida indicada no certificado de exportação, e
+
+b) a quantidade líquida efetivamente exportada.
+
+2. Todavia, se a quantidade exportada for inferior a
+
+###### Artigo 7.º
+
+As propostas apresentadas devem chegar à Comissão, por intermédio dos Estados-Membros, o mais tardar uma hora e meia após o termo do prazo
+
+de apresentação semanal das propostas previsto no anúncio de concurso. Devem ser comunicadas segundo o modelo indicado no Anexo.
+
+Na ausência de propostas, os Estados-Membros informam desse facto a Comissão no prazo indicado no parágrafo anterior.
+
+###### Artigo 8.º
+
+Durante o período em que a hora de verão se aplica em Itália, as horas fixadas para a apresentação das propostas são consideradas nesse Estado-Membro como prorrogadas de uma hora. Durante o período em que a hora de verão não se aplica no Reino Unido e na
+
+7 % da quantidade líquida indicada no certificado, a | ' | Irlanda, as horas fixadas para a apresentação das propostas são
+
+caução fica perdida na totalidade.
+
+3. A pedido do titular, os Estados-Membros podem liberar partes da caução proporcionalmente às quantidades de produto relativamente às quais tenha sido apresentada a prova de exportação, em conformidade com o n.º 1 do artigo 7.º do Regulamento (CEE) n.º 3197/73, e na medida em que essa prova comprove que foi exportada uma quantidade igual a, pelo menos, 7 % da quantidade líquida indicada no certificado.
+
+consideradas nesses Estados-Membros como antecipadas de uma hora.
+
+###### Artigo 9.º
+
+O presente regulamento entra em vigor no dia seguinte ao da sua publicação no Jornal Oficial das Comunidades Europeias.
+
+O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
+
+Feito em Bruxelas, em 25 de abril de 1974.
+
+(i) JO n.º L 158 de 20.7.1970, p. 1.
+
+Pela Comissão O Presidente Francois-Xavier ORTOLI
+
+ANEXO Concurso semanal para o direito nivelador à exportação de arroz branqueado de grãos longos ANÚNCIO DE CONCURSO N.º . . .
+
+Termo do prazo de apresentação das propostas (data/hora)
+
+| 1 | I | 2 | I | 3 |
+| --- | --- | --- | --- | --- |
+| Numeração das | Quantidade | Montante do direito nivelador à exportação em moeda nacional |  |  |
+| propostas | em toneladas métricas | por tonelada métrica |  |  |
+
+1 2 3 4 5 etc.

@@ -1,0 +1,159 @@
+---
+schema_version: '1.0'
+id: eu:celex:31977R0928:por
+title: Regulamento (CEE) n.º 928/77 da Comissão, de 29 de abril de 1977, que estabelece regras especiais de aplicação dos
+  montantes compensatórios de adesão com vista a evitar desvios de tráfego no setor da carne de bovino
+short_title: null
+summary: null
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1977/928
+official_date: null
+publication_date: '1977-04-30'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 109 de 30.4.1977
+  number: '109'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/25f4c9b8-c747-45b6-912e-deac808f0c94.0004.01/DOC_1
+entry_into_force_dates:
+- '1977-05-02'
+end_of_validity_date: '1977-12-31'
+legal_status: not_in_force
+notes:
+- 'Traduzido do texto em inglês publicado no EUR-Lex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31977R0928'
+- 'Sem versão portuguesa no EUR-Lex: ato anterior à adesão de Portugal (1986).'
+- Tradução automática por Claude (claude-opus-5-6, subagentes do Claude Code), em 2026-12-28; só o texto original é autêntico.
+language: por
+version:
+  kind: translation
+  label: Tradução não oficial para português europeu do texto em inglês (EUR-Lex); sem valor jurídico
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31977R0928
+  eli: http://data.europa.eu/eli/reg/1977/928/oj
+  oj: oj:JOL_1977_109_R_0009_006
+  dre: null
+  dre_path: null
+  internal: eu:celex:31977R0928:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31977R0928
+  metadata_url: http://publications.europa.eu/resource/cellar/25f4c9b8-c747-45b6-912e-deac808f0c94.0004
+  content_url: http://publications.europa.eu/resource/cellar/25f4c9b8-c747-45b6-912e-deac808f0c94.0004.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T10:11:44Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-19T13:34:27.699+02:00'
+integrity:
+  source_sha256: 0b140f9d4aad1843f1ec6f9ed134ae570739cafd89e721c2046b3ae32a7a44fe
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex-traducao
+  generated_at: '2026-12-23T10:11:44Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships:
+- type: based_on
+  target: celex:31977R0430
+  label: null
+  source: http://publications.europa.eu/resource/cellar/4ac81426-c511-4227-9ebf-03896787e73f
+  date: '1977-03-05'
+- type: repeals
+  target: celex:31977R0644
+  label: null
+  source: http://publications.europa.eu/resource/cellar/41a46daa-5edf-4078-ac3c-46379108fdc6
+  date: '1977-03-30'
+article_structure:
+  article_count: 3
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T10:11:44Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CEE) n.º 928/77 da Comissão, de 29 de abril de 1977, que estabelece regras especiais de aplicação dos montantes compensatórios de adesão com vista a evitar desvios de tráfego no setor da carne de bovino
+
+> Tradução não oficial para português europeu do texto em inglês. Original (autêntico) no EUR-Lex: [31977R0928](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31977R0928).
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/25f4c9b8-c747-45b6-912e-deac808f0c94.0004.01/DOC_1).
+
+REGULAMENTO (CEE) N.º 928/77 DA COMISSÃO, de 29 de abril de 1977, que estabelece regras especiais de aplicação dos montantes compensatórios de adesão com vista a evitar desvios de tráfego no setor da carne de bovino
+
+A COMISSÃO DAS COMUNIDADES
+
+EUROPEIAS,
+
+Tendo em conta o Tratado de Adesão,
+
+Tendo em conta o Regulamento (CEE) n.º 430/77 do Conselho, de 14 de fevereiro de 1977, que estabelece as regras gerais
+
+do regime de montantes compensatórios no setor da carne de alinhados, na medida do necessário, pelos aplicáveis às carcaças e meias-carcaças de bovinos adultos;
+
+Considerando que este regime especial deve ser mantido e que o texto das disposições pertinentes deve ser alinhado pelas novas regras do Regulamento (CEE) n.º 430/77, aplicáveis desde o início da campanha de comercialização de 1977/78, sendo o Regulamento (CEE) n.º 644/77
+
+bovino ('), e, nomeadamente, o primeiro parágrafo do seu artigo | por conseguinte, revogado; | '
+
+10.º,
+
+Considerando que, nos termos do Regulamento (CEE) n.º 430/77, os montantes compensatórios de adesão no setor da carne de bovino são calculados em conformidade com as regras de cálculo dos direitos niveladores; considerando que esse regulamento substituiu o Regulamento (CEE) n.º 181/73 do Conselho, de 23 de janeiro de 1973, que estabelece as regras gerais do regime de montantes compensatórios no setor da carne de bovino (2);
+
+Considerando que os montantes aplicáveis às carcaças e quartos de bovinos adultos são muito inferiores aos aplicáveis aos cortes de carne, em especial aos cortes desossados;
+
+Considerando que, uma vez que estes últimos produtos podem ser facilmente obtidos a partir dos primeiros, o desejo de tirar proveito da diferença entre os montantes compensatórios criou correntes comerciais artificiais e, desse modo, provocou desvios de tráfego em detrimento financeiro da Comunidade;
+
+Considerando que, nestas circunstâncias, as medidas necessárias foram tomadas pelo Regulamento
+
+(CEE) n.º 644/77 da Comissão, de 29 de março de 1977, que estabelece regras especiais de aplicação dos montantes compensatórios de adesão com vista a evitar desvios de tráfego no setor da carne de bovino (3), para pôr termo a essas práticas, sendo os montantes compensatórios para os cortes e para a carne salgada ou em salmoura, bem como para outras preparações e conservas de carne ou de miudezas, não cozidas,
+
+Considerando que as medidas previstas no presente regulamento estão em conformidade com o parecer do Comité de Gestão da Carne de Bovino,
+
+ADOTOU O PRESENTE REGULAMENTO:
+
+###### Artigo 1.º
+
+Até 31 de dezembro de 1977, os montantes compensatórios de adesão para os produtos das subposições 02.01 A II a) 4, 02.01 A II b) 4 (aa) e (bb) 33, 02.06 C I a) e 16.02 B III b) 1 (aa) da Pauta Aduaneira Comum são fixados, na medida necessária para evitar desvios de tráfego ou correntes comerciais artificiais, por alinhamento pelos montantes aplicáveis às carcaças e meias-carcaças de bovinos adultos, a níveis inferiores aos obtidos pela aplicação das regras estabelecidas para o cálculo do direito nivelador.
+
+###### Artigo 2.º
+
+É revogado o Regulamento (CEE) n.º 644/77 da Comissão.
+
+###### Artigo 3.º
+
+O presente regulamento entra em vigor em 2 de maio de 1977.
+
+O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
+
+Feito em Bruxelas, em 29 de abril de 1977.
+
+(•) JO n.º L 61 de 5.3.1977, p. 20.
+
+0 JO n.º L 25 de 30.1.1973, p. 9.
+
+P) JO n.º L 81 de 30.3.1977, p. 10.
+
+Pela Comissão Finn GUNDELACH Vice-Presidente

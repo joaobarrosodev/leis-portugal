@@ -1,6 +1,6 @@
 # Atos da UE em falta no acervo (23/12/2026)
 
-Regulamentos, diretivas e decisões (CELEX `3AAAA[RLD]NNNN`) que o CELLAR tem e o acervo não. Lista feita com `leis-portugal collect eurlex-lista`. A lista é anterior à gravação: a 23/12 entraram depois no `data/` 71.880 atos em português, em duas vezes (ver «Nomes de pessoas» e «Os atos que estavam retidos»). Os outros textos estão fora do repositório.
+Regulamentos, diretivas e decisões (CELEX `3AAAA[RLD]NNNN`) que o CELLAR tem e o acervo não. Lista feita com `leis-portugal collect eurlex-lista`. A lista é anterior à gravação: a 23/12 entraram depois no `data/` 71.880 atos em português, em duas vezes (ver «Nomes de pessoas» e «Os atos que estavam retidos»). A 29/12 entraram mais 15.305, traduzidos (ver «Os atos traduzidos»). Os outros textos estão fora do repositório.
 
 ## Quantos e em que língua
 
@@ -80,7 +80,7 @@ Os textos com marcas de pessoas ficam fora do repositório até se tratarem os n
 - **Segunda procura, só nos 68.513 em português com texto e sem marcas:** iniciais com apelido, nome seguido de apelido em maiúsculas, títulos de nomeação e de sanções, pares de palavras com maiúscula raros no conjunto e processos em tribunal citados. Saíram mais 3.579 atos, muitos por falso alarme (terras, empresas, variedades). Gravaram-se os 64.926 que ficaram, e ficaram retidos 7.904 no total, tratados depois (ver «Os atos que estavam retidos»).
 - **O que escapa agora:** em 1.000 atos ao acaso, antes de tirar os que citam processos, viu-se um particular, num acórdão citado pelo apelido. Os 63 atos desse tipo saíram depois. Com um caso em 1.000, a verdadeira proporção podia ir até cerca de 0,6 % (95 % de confiança). O resto dos nomes vistos era de políticos e de quem assina.
 - **Conferência com o detetor comum do projeto** (`atos_com_pessoas`, 23/12): em 3.000 atos do lote gravado, tirados ao acaso, o que assinalou era de lugares, empresas, produtos e titulares de cargos. Leram-se as linhas à vista, sem ler cada ato. O detetor de NIF, documentos e moradas (`identificadores`) não encontrou nada em 21.500 leituras ao acaso.
-- **Por fazer:** a segunda procura não se repetiu nos 59.695 atos sem português. Neles, a ausência de marcas não chega para publicar.
+- **Por fazer:** nos atos sem português, a procura larga só se fez nos que já estão traduzidos (ver «Os atos traduzidos»). Nos restantes, a ausência de marcas não chega para publicar.
 
 ## Os atos que estavam retidos (23/12/2026)
 
@@ -100,3 +100,18 @@ Dos 7.904 retidos, 7.056 têm versão em português. Os outros 848 (728 em ingl�
 - **Como se conferiu:** numa amostra ao acaso de 1.000 atos escapava um nome, que se cortou. Depois procurou-se nos 6.954, sem amostra: formas de tratamento, iniciais com apelido, nomes próprios abreviados e todos os nomes já cortados noutro ato. Apareceram mais 50 ocorrências em 28 atos, que saíram. Uma última amostra de 1.000 atos mostrou um apelido, numa lista de contactos de importadores, e a leitura dessa lista mostrou outro. Os dois saíram.
 - **Ressalva:** leram-se as sequências com aspeto de nome, e não cada ato de uma ponta à outra. As amostras saíram do lote que se corrigiu, e a contagem não garante que não reste nenhum nome.
 - Em dois atos os cortes tiraram mais de 20 % do texto (2007/144 e 2010/98).
+
+## Os atos traduzidos (29/12)
+
+Dos 59.695 atos sem versão portuguesa, traduziram-se 15.315 que não são de gestão corrente: 14.665 do inglês e 650 do francês. A tradução é automática (`claude-opus-5-6`), não é oficial e não tem valor jurídico. Cada registo di-lo em `version.kind: translation`, nas notas e no início do texto, com a ligação ao original.
+
+| | Atos |
+|---|--:|
+| Traduzidos | 15.315 |
+| De fora: o texto que a fonte serve é de outro ato | 10 |
+| Gravados | 15.305 |
+| Gravados com nomes ou contactos cortados | 371 |
+
+- **O que se cortou:** todas as pessoas nomeadas ou substituídas nos 296 atos de nomeação, e, em 75 outros atos, pessoas de contacto, comerciantes em nome individual, notários e representantes de empresas. Ficam as marcas `[nome]` e `[contacto]`. O que fica à vista segue as regras dos atos que estavam retidos.
+- **Como se conferiu:** em 1.000 atos ao acaso (semente 60129) não se viu nenhum particular; a verdadeira proporção pode ir até cerca de 0,4 % (95 % de confiança). Leu-se uma lista filtrada de nomes de cada ato, e não o texto de uma ponta à outra. Depois da amostra ainda se acharam e cortaram restos em 7 atos, quase todos de nomeações, por isso pode ter escapado algum nome.
+- **Qualidade da tradução:** a conferência foi por trechos de amostras pequenas, e não ato a ato. Só o texto original é autêntico. Em 6.098 atos o texto vem do PDF, com o reconhecimento feito pela fonte, e pode ter erros de leitura.

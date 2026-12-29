@@ -1,0 +1,148 @@
+---
+schema_version: '1.0'
+id: eu:celex:31978D0861:por
+title: '78/861/CEE: Decisão da Comissão, de 6 de outubro de 1978, relativa ao reembolso pela Secção Orientação do FEOGA ao
+  Reino Unido das ajudas concedidas às organizações de produtores no setor da pesca durante o ano de 1976'
+short_title: null
+summary: null
+jurisdiction: european_union
+territory: null
+document_type: decision
+document_type_label: Decisão
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1978/861
+official_date: null
+publication_date: '1978-10-24'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 297 de 24.10.1978
+  number: '297'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/258d3c7d-1bd8-48ba-bc85-3faaee967617.0006.01/DOC_1
+entry_into_force_dates: []
+end_of_validity_date: '1978-12-31'
+legal_status: not_in_force
+notes:
+- 'Traduzido do texto em inglês publicado no EUR-Lex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31978D0861'
+- 'Sem versão portuguesa no EUR-Lex: ato anterior à adesão de Portugal (1986).'
+- Tradução automática por Claude (claude-opus-5-6, subagentes do Claude Code), em 2026-12-28; só o texto original é autêntico.
+language: por
+version:
+  kind: translation
+  label: Tradução não oficial para português europeu do texto em inglês (EUR-Lex); sem valor jurídico
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31978D0861
+  eli: http://data.europa.eu/eli/dec/1978/861/oj
+  oj: oj:JOL_1978_297_R_0017_035
+  dre: null
+  dre_path: null
+  internal: eu:celex:31978D0861:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31978D0861
+  metadata_url: http://publications.europa.eu/resource/cellar/258d3c7d-1bd8-48ba-bc85-3faaee967617.0006
+  content_url: http://publications.europa.eu/resource/cellar/258d3c7d-1bd8-48ba-bc85-3faaee967617.0006.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T10:11:45Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-19T10:17:38.745+02:00'
+integrity:
+  source_sha256: d5b75f84999a83424c2e849bda8e2f37e1490a2adf36e85d214e29283b949d02
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex-traducao
+  generated_at: '2026-12-23T10:11:45Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships:
+- type: based_on
+  target: celex:31976R0100
+  label: null
+  source: http://publications.europa.eu/resource/cellar/073135e4-03ae-4774-9c8f-f19a9b1dcb9a
+  date: '1976-01-28'
+- type: based_on
+  target: celex:31976R0106
+  label: null
+  source: http://publications.europa.eu/resource/cellar/6f46e904-6ea6-42c0-b14e-4c4444d4da46
+  date: '1976-01-28'
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T10:11:45Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# 78/861/CEE: Decisão da Comissão, de 6 de outubro de 1978, relativa ao reembolso pela Secção Orientação do FEOGA ao Reino Unido das ajudas concedidas às organizações de produtores no setor da pesca durante o ano de 1976
+
+> Tradução não oficial para português europeu do texto em inglês. Original (autêntico) no EUR-Lex: [31978D0861](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31978D0861).
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/258d3c7d-1bd8-48ba-bc85-3faaee967617.0006.01/DOC_1).
+
+DECISÃO DA COMISSÃO de 6 de outubro de 1978 relativa ao reembolso pela Secção Orientação do FEOGA ao Reino Unido das ajudas concedidas às organizações de produtores no setor da pesca durante o ano de 1976 (Apenas faz fé o texto em língua inglesa)
+
+(78/861/CEE)
+
+A COMISSÃO DAS COMUNIDADES
+
+EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+
+Tendo em conta o Regulamento (CEE) n.º 100/76 do Conselho, de 19 de janeiro de 1976, que estabelece a organização comum de mercado no setor dos produtos da pesca (1) e, nomeadamente, o seu artigo 24.º,
+
+Tendo em conta o Regulamento (CEE) n.º 106/76 do Conselho, de 19 de janeiro de 1976, relativo à concessão e ao reembolso das ajudas concedidas pelos Estados-Membros às organizações de produtores no setor da pesca (2) e, nomeadamente, o n.º 2 do seu artigo 8.º,
+
+Considerando que o Reino Unido apresentou um pedido de reembolso relativo à totalidade das despesas efetuadas a título das ajudas concedidas durante o ano de 1976 nos termos do n.º 1 do artigo 6.º do Regulamento (CEE) n.º 100/76;
+
+Considerando que este pedido está em conformidade com as disposições do Regulamento (CEE) n.º 1273/72 da Comissão, de 20 de junho de 1972, relativo aos pedidos de reembolso das ajudas concedidas pelos Estados-Membros às organizações de produtores no setor da pesca (3), e com as disposições do Regulamento (CEE) n.º 457/72 da Comissão, de 2 de março de 1972, que define a noção de despesas de gestão das organizações de produtores no setor da pesca (4);
+
+Considerando que resulta do exame das informações fornecidas que foram pagas ajudas no montante de £ 34 786,35 (1) JO n.º L 20 de 28.1.1976, p. 1.
+
+(2) JO n.º L 20 de 28.1.1976, p. 42.
+
+(3) JO n.º L 141 de 21.6.1972, p. 9.
+
+(4) JO n.º L 54 de 3.3.1972, p. 31.
+
+nas condições previstas no n.º 1 do artigo 6.º do Regulamento (CEE) n.º 100/76;
+
+Considerando que a Secção Orientação do Fundo Europeu de Orientação e de Garantia Agrícola deve, por conseguinte, reembolsar 50 % desse montante, ou seja, £ 17 393,18;
+
+Considerando que o Comité do FEOGA foi consultado sobre os aspetos financeiros e, em especial, sobre os recursos disponíveis,
+
+ADOTOU A PRESENTE DECISÃO:
+
+###### Artigo 1.º
+
+A contribuição da Secção Orientação do Fundo Europeu de Orientação e de Garantia Agrícola para as despesas efetuadas pelo Reino Unido durante o ano de 1976 a título das ajudas concedidas às organizações de produtores no setor da pesca é de £ 17 393,18.
+
+###### Artigo 2.º
+
+O Reino Unido é o destinatário da presente decisão.
+
+Feito em Bruxelas, em 6 de outubro de 1978.
+
+Pela Comissão Finn GUNDELACH Vice-Presidente

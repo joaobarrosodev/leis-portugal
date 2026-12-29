@@ -1,0 +1,148 @@
+---
+schema_version: '1.0'
+id: eu:celex:31976D0444:por
+title: Decisão da Comissão, de 2 de abril de 1976, que autoriza a República Francesa a não aplicar o tratamento comunitário
+  aos aparelhos recetores de radiodifusão, mesmo combinados com um aparelho de registo ou de reprodução de som, da subposição
+  85.15 A III da Pauta Aduaneira Comum, originários da Coreia do Sul e em livre prática nos outros Estados-Membros
+short_title: null
+summary: null
+jurisdiction: european_union
+territory: null
+document_type: decision
+document_type_label: Decisão
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1976/444
+official_date: null
+publication_date: '1976-05-07'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 120 de 7.5.1976
+  number: '120'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/0d95f951-24f5-4ad3-81eb-12875209afd5.0004.01/DOC_1
+entry_into_force_dates: []
+end_of_validity_date: '1976-12-31'
+legal_status: not_in_force
+notes:
+- 'Traduzido do texto em inglês publicado no EUR-Lex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31976D0444'
+- 'Sem versão portuguesa no EUR-Lex: ato anterior à adesão de Portugal (1986).'
+- Tradução automática por Claude (claude-opus-5-6, subagentes do Claude Code), em 2026-12-28; só o texto original é autêntico.
+language: por
+version:
+  kind: translation
+  label: Tradução não oficial para português europeu do texto em inglês (EUR-Lex); sem valor jurídico
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31976D0444
+  eli: http://data.europa.eu/eli/dec/1976/444/oj
+  oj: oj:JOL_1976_120_R_0028_019
+  dre: null
+  dre_path: null
+  internal: eu:celex:31976D0444:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31976D0444
+  metadata_url: http://publications.europa.eu/resource/cellar/0d95f951-24f5-4ad3-81eb-12875209afd5.0004
+  content_url: http://publications.europa.eu/resource/cellar/0d95f951-24f5-4ad3-81eb-12875209afd5.0004.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T10:11:41Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-18T13:42:57.612+02:00'
+integrity:
+  source_sha256: d6106828eb75d1543ba008ec358c23e975a352fb54bda4c445e2864c71931dc8
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex-traducao
+  generated_at: '2026-12-23T10:11:41Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships:
+- type: based_on
+  target: celex:11957E115
+  label: null
+  source: http://publications.europa.eu/resource/cellar/75d7cfff-ac7b-4cc6-bb1e-dfca48040457
+  date: '1957-03-25'
+article_structure:
+  article_count: 3
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T10:11:41Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Decisão da Comissão, de 2 de abril de 1976, que autoriza a República Francesa a não aplicar o tratamento comunitário aos aparelhos recetores de radiodifusão, mesmo combinados com um aparelho de registo ou de reprodução de som, da subposição 85.15 A III da Pauta Aduaneira Comum, originários da Coreia do Sul e em livre prática nos outros Estados-Membros
+
+> Tradução não oficial para português europeu do texto em inglês. Original (autêntico) no EUR-Lex: [31976D0444](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31976D0444).
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/0d95f951-24f5-4ad3-81eb-12875209afd5.0004.01/DOC_1).
+
+DECISÃO DA COMISSÃO, de 2 de abril de 1976, que autoriza a República Francesa a não aplicar o tratamento comunitário aos aparelhos recetores de radiodifusão, mesmo combinados com um aparelho de registo ou de reprodução de som, da subposição 85.15 A III da Pauta Aduaneira Comum, originários da Coreia do Sul e em livre prática nos outros Estados-Membros (Apenas faz fé o texto em língua francesa)
+
+(76/444/CEE)
+
+A COMISSÃO DAS COMUNIDADES
+
+EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o primeiro parágrafo do seu artigo 115.º,
+
+Tendo em conta o pedido, ao abrigo do primeiro parágrafo do artigo 115.º do Tratado, apresentado em 26 de março de 1976 pelo Governo francês à Comissão, por telex da sua Representação Permanente junto das Comunidades Europeias, de autorização para não aplicar o tratamento comunitário aos aparelhos recetores de radiodifusão, mesmo combinados com um aparelho de registo ou de reprodução de som, da subposição 85.15 A III da Pauta Aduaneira Comum, originários da Coreia do Sul e em livre prática nos outros Estados-Membros,
+
+Considerando que, desde a aplicação do artigo 115.º, a importação em França do produto em causa medidas de proteção, ao abrigo do primeiro parágrafo do artigo 115.º, nas condições estabelecidas pela Decisão da Comissão de 12 de maio de 1971 (1) e, nomeadamente, no seu artigo 1.º,
+
+ADOTOU A PRESENTE DECISÃO:
+
+###### Artigo 1.º
+
+A República Francesa é autorizada a não aplicar o tratamento comunitário às importações dos seguintes produtos, quando originários da Coreia do Sul e em livre prática nos outros Estados-Membros, relativamente às quais os pedidos de certificados de importação tenham sido apresentados depois de 16 de março de 1976:
+
+Posição da PAC Designação das mercadorias N.º
+
+originário da Coreia do Sul está sujeita a um contingente anual | 85.15 A III | Aparelhos recetores de radiodifusão, mesmo combinados
+
+de 60 000 aparelhos recetores de radiodifusão, que se encontra em grande parte repartido entre importadores que já apresentaram pedidos;
+
+Considerando que as diferenças nas medidas de política comercial tomadas em relação a estes produtos pela França e pelos outros Estados-Membros no que respeita à Coreia do Sul estão a provocar desvios de tráfego;
+
+Considerando que estes desvios de tráfego impedem a com um aparelho de registo ou de reprodução de som
+
+###### Artigo 2.º
+
+A presente decisão é aplicável até à abertura de novas possibilidades de importação em França do produto em causa proveniente da Coreia do Sul e, em qualquer caso, o mais tardar até 31 de dezembro de 1976.
+
+execução | das | medidas | acima | referidas | de
+
+política comercial atualmente tomadas pela França no que respeita à Coreia do Sul;
+
+Considerando que não é possível, neste momento, pôr em marcha os mecanismos destinados a obter a necessária cooperação dos outros Estados-Membros;
+
+Considerando que, a fim de assegurar que a execução das medidas de política comercial acima referidas não seja entravada, deve ser autorizada, por um período limitado, a aplicação de
+
+###### Artigo 3.º
+
+A República Francesa é a destinatária da presente decisão.
+
+Feito em Bruxelas, em 2 de abril de 1976.
+
+Pela Comissão Christopher SOAMES Vice-Presidente (1) JO n.º L 121 de 3.6.1971, p. 26.

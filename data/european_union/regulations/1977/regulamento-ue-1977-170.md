@@ -1,0 +1,148 @@
+---
+schema_version: '1.0'
+id: eu:celex:31977R0170:por
+title: Regulamento (CEE) n.º 170/77 da Comissão, de 26 de janeiro de 1977, que restabelece a cobrança dos direitos aduaneiros
+  aplicáveis às pilhas elétricas da posição 85.03, originárias de Hong Kong, às quais se aplica o regime pautal preferencial
+  previsto no Regulamento (CEE) n.º 3021/76 do Conselho
+short_title: null
+summary: null
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1977/170
+official_date: null
+publication_date: '1977-01-28'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 24 de 28.1.1977
+  number: '24'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/eaffb140-9ae5-4a39-b841-fb2f4fb060db.0004.01/DOC_1
+entry_into_force_dates:
+- '1977-01-31'
+end_of_validity_date: '1977-07-31'
+legal_status: repealed
+notes:
+- 'Traduzido do texto em inglês publicado no EUR-Lex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31977R0170'
+- 'Sem versão portuguesa no EUR-Lex: ato anterior à adesão de Portugal (1986).'
+- Tradução automática por Claude (claude-opus-5-6, subagentes do Claude Code), em 2026-12-28; só o texto original é autêntico.
+language: por
+version:
+  kind: translation
+  label: Tradução não oficial para português europeu do texto em inglês (EUR-Lex); sem valor jurídico
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31977R0170
+  eli: http://data.europa.eu/eli/reg/1977/170/oj
+  oj: oj:JOL_1977_024_R_0017_007
+  dre: null
+  dre_path: null
+  internal: eu:celex:31977R0170:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31977R0170
+  metadata_url: http://publications.europa.eu/resource/cellar/eaffb140-9ae5-4a39-b841-fb2f4fb060db.0004
+  content_url: http://publications.europa.eu/resource/cellar/eaffb140-9ae5-4a39-b841-fb2f4fb060db.0004.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T10:11:43Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-19T08:19:53.880+02:00'
+integrity:
+  source_sha256: bdab9a8cab4e3ee762ac4945d7aeb97baeafbc0c1089451acce26f7730a48d71
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex-traducao
+  generated_at: '2026-12-23T10:11:43Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships:
+- type: based_on
+  target: celex:31976R3021
+  label: null
+  source: http://publications.europa.eu/resource/cellar/bca118db-86ac-4f39-acec-b4944945d047
+  date: '1976-12-20'
+- type: repealed_by
+  target: celex:31977R0307
+  label: null
+  source: http://publications.europa.eu/resource/cellar/d9966b1b-bcdd-4ca3-9538-515d3d6cb3cd
+  date: '1977-02-15'
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T10:11:43Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CEE) n.º 170/77 da Comissão, de 26 de janeiro de 1977, que restabelece a cobrança dos direitos aduaneiros aplicáveis às pilhas elétricas da posição 85.03, originárias de Hong Kong, às quais se aplica o regime pautal preferencial previsto no Regulamento (CEE) n.º 3021/76 do Conselho
+
+> Tradução não oficial para português europeu do texto em inglês. Original (autêntico) no EUR-Lex: [31977R0170](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A31977R0170).
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/eaffb140-9ae5-4a39-b841-fb2f4fb060db.0004.01/DOC_1).
+
+REGULAMENTO (CEE) N.º 170/77 DA COMISSÃO, de 26 de janeiro de 1977, que restabelece a cobrança dos direitos aduaneiros aplicáveis às pilhas elétricas da posição 85.03, originárias de Hong Kong, às quais se aplica o regime pautal preferencial previsto no Regulamento (CEE) n.º 3021/76 do Conselho
+
+A COMISSÃO DAS COMUNIDADES
+
+EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+
+Tendo em conta o Regulamento (CEE) n.º 3021/76 do Conselho, de 13 de dezembro de 1976, que estabelece preferências pautais para determinados produtos originários de países em desenvolvimento (1) e, nomeadamente, o n.º 2 do seu artigo 4.º,
+
+Considerando que os n.os 3 e 4 do artigo 1.º desse regulamento preveem que os direitos aduaneiros podem ser suspensos, para cada categoria de produtos, até um limite máximo comunitário, expresso em unidades de conta, igual — com exceção de determinados produtos para os quais o valor dos limites máximos é indicado no Anexo A do regulamento em questão — à soma obtida pela adição do valor dos produtos em questão importados cif na Comunidade em 1974 e provenientes dos países e territórios abrangidos por esse regime, com exclusão dos produtos provenientes de países e territórios que já beneficiem de diversos regimes pautais preferenciais estabelecidos pela Comunidade, e de 5 % do valor das importações cif de 1974 provenientes de outros países e dos países e territórios que já beneficiem desses regimes; que, no entanto, o limite máximo resultante da soma desta adição não pode, em caso algum, exceder 172,5 % do resultante da substituição do ano de 1974 pelo ano de 1971 no primeiro termo da adição e do ano de 1974 pelo ano de 1972 no segundo termo da adição;
+
+Considerando que, tendo em conta esse limite máximo, os montantes relativos aos produtos originários de qualquer dos países ou territórios enumerados no Anexo B desse regulamento devem situar-se dentro de um montante máximo comunitário que represente 50 % desse limite máximo, com exceção de determinados produtos para os quais o montante máximo deve ser reduzido à percentagem indicada no Anexo A desse regulamento; que, para estes produtos, essa percentagem reduzida é de 30 %;
+
+(1) JO n.º L 349 de 20.12.1976, p. 23.
+
+Considerando que o n.º 2 do artigo 2.º desse regulamento prevê que a cobrança dos direitos aduaneiros pode ser restabelecida a qualquer momento relativamente às importações dos produtos em questão originários de qualquer dos referidos países ou territórios — com exceção dos enumerados no Anexo C do mesmo regulamento — logo que o montante comunitário em causa tenha sido atingido;
+
+Considerando que, relativamente às pilhas elétricas, o limite máximo, calculado como acima se indica, deve ser de 4 441 000 u.c. e que, por conseguinte, o montante máximo é de 1 332 300 u.c.; que, em 21 de janeiro de 1977, os montantes das importações na Comunidade de pilhas elétricas originárias de Hong Kong, país abrangido pelo regime pautal preferencial, atingiram esse montante máximo;
+
+que, tendo em conta os objetivos do Regulamento
+
+(CEE) n.º 3021/76, que prevê que os montantes máximos não devem ser excedidos, os direitos aduaneiros devem ser restabelecidos relativamente aos produtos em questão no que respeita a Hong Kong,
+
+ADOTOU O PRESENTE REGULAMENTO:
+
+###### Artigo 1.º
+
+A partir de 31 de janeiro de 1977, a cobrança dos direitos aduaneiros, suspensa por força do Regulamento
+
+(CEE) n.º 3021/76 do Conselho, é restabelecida relativamente aos seguintes produtos, importados na Comunidade e originários de Hong Kong:
+
+Posição da PAC Designação das mercadorias N.º 85.03 Pilhas elétricas
+
+###### Artigo 2.º
+
+O presente regulamento entra em vigor no terceiro dia seguinte ao da sua publicação no Jornal Oficial das Comunidades Europeias.
+
+O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
+
+Feito em Bruxelas, em 26 de janeiro de 1977.
+
+Pela Comissão Étienne DAVIGNON Membro da Comissão
