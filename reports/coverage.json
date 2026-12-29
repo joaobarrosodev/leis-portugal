@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "methodology": "Contagem direta dos ficheiros Markdown em data/ com front matter válido; sem estimativas de completude. Ano = data de publicação.",
   "totals": {
-    "documents": 538242,
-    "sources_registered": 8,
-    "sources_operational": 7,
-    "validated_documents": 538242
+    "documents": 538264,
+    "sources_registered": 11,
+    "sources_operational": 10,
+    "validated_documents": 538264
   },
   "by_jurisdiction": {
-    "european_union": 127402,
-    "portugal": 378858,
+    "european_union": 127405,
+    "portugal": 378877,
     "regional": 31982
   },
   "by_document_type": {
@@ -39,10 +39,10 @@
     "contrato-extrato": 25,
     "convenio": 2,
     "decisao": 3,
-    "decision": 31041,
+    "decision": 31044,
     "declaracao": 25769,
     "declaracao-extrato": 21,
-    "declaracao-retificacao": 17563,
+    "declaracao-retificacao": 17566,
     "declaracao-retificacao-extrato": 8,
     "decreto": 47479,
     "decreto-aprovacao-constituicao": 1,
@@ -55,7 +55,7 @@
     "decreto-regulamentar": 1933,
     "decreto-regulamentar-regional": 2606,
     "decreto-representante-republica": 69,
-    "deliberacao": 23632,
+    "deliberacao": 23633,
     "deliberacao-assembleia-republica": 1,
     "deliberacao-extracto": 8,
     "deliberacao-extrato": 79,
@@ -102,14 +102,14 @@
     "parecer": 8,
     "parecer-conselho-estado": 20,
     "parecer-extrato": 2,
-    "portaria": 118891,
+    "portaria": 118901,
     "portaria-extrato": 24,
     "recomendacao": 1,
     "rectificacao": 636,
     "regimento": 22,
     "regimento-assembleia-republica": 6,
     "regimento-conselho-estado": 2,
-    "regulamento": 19027,
+    "regulamento": 19029,
     "regulamento-cmvm": 198,
     "regulamento-extracto": 3,
     "regulamento-extrato": 10,
@@ -119,7 +119,7 @@
     "resolucao-assembleia-legislativa-regional": 1876,
     "resolucao-assembleia-nacional": 91,
     "resolucao-assembleia-republica": 4932,
-    "resolucao-conselho-ministros": 6957,
+    "resolucao-conselho-ministros": 6960,
     "resolucao-conselho-ministros-assuntos-economicos": 1,
     "resolucao-conselho-revolucao": 2,
     "resolucao-extrato": 11,
@@ -127,8 +127,8 @@
     "tabela": 1
   },
   "by_source": {
-    "dre": 410840,
-    "eurlex-cellar": 127402
+    "dre": 410859,
+    "eurlex-cellar": 127405
   },
   "by_year": {
     "1833": 2,
@@ -288,54 +288,54 @@
     "2023": 11344,
     "2024": 11486,
     "2025": 11548,
-    "2026": 10319
+    "2026": 10341
   },
   "by_territory": {
     "acores": 28405,
     "madeira": 3577,
-    "nacional": 506260
+    "nacional": 506282
   },
   "by_version_kind": {
     "consolidated": 15889,
-    "original": 521109,
+    "original": 521131,
     "translation": 1244
   },
   "by_legal_status": {
-    "in_force": 203690,
+    "in_force": 203693,
     "not_in_force": 101486,
     "partially_in_force": 792,
     "repealed": 19167,
-    "unknown": 213107
+    "unknown": 213126
   },
   "by_origin": {
     "importacao_inicial": 1,
-    "recolha_direta": 538241
+    "recolha_direta": 538263
   },
   "by_text_quality": {
     "metadados": 14432,
     "pdf": 7219,
-    "texto": 516591
+    "texto": 516613
   },
   "with_version_history": 11384,
   "relationships_by_type": {
     "amended_by": 177703,
-    "amends": 45029,
-    "based_on": 148303,
-    "cited_by": 29359,
-    "cites": 1085554,
+    "amends": 45034,
+    "based_on": 148306,
+    "cited_by": 29362,
+    "cites": 1085667,
     "corrected_by": 29899,
     "corrects": 832,
-    "implicitly_repeals": 8895,
+    "implicitly_repeals": 8898,
     "interpreted_by": 9805,
     "repealed_by": 51349,
-    "repeals": 12979,
+    "repeals": 12985,
     "republished_by": 36,
     "republishes": 13,
     "transposed_by": 2973,
     "transposes": 2981
   },
   "by_validation_status": {
-    "validated": 538242
+    "validated": 538264
   },
   "documents_listed": false,
   "documents": []
