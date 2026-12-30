@@ -1,14 +1,14 @@
 # Cobertura do acervo
 
-Relatório gerado em 2026-12-29 a partir dos registos presentes em `data/`.
+Relatório gerado em 2026-12-30 a partir dos registos presentes em `data/`.
 
 **Este relatório não representa cobertura integral da legislação portuguesa ou europeia.**
 A metodologia conta apenas ficheiros existentes e válidos no repositório; não usa estimativas.
 
 ## Totais verificados
 
-- Documentos recolhidos: 553569
-- Documentos validados: 553569
+- Documentos recolhidos: 553614
+- Documentos validados: 553614
 - Fontes registadas: 11
 - Fontes operacionais: 10
 
@@ -16,8 +16,8 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 
 | Fonte | Estado operacional | Reutilização | Documentos no repositório | Âmbito verificado |
 |---|---|---|---|---|
-| eurlex-cellar | operational | permitted_with_conditions | 142710 | Descoberta por data de publicação no JO (incluindo a publicação ato a ato desde 2023), recolha por CELEX e dos regulamentos, diretivas e decisões referidos por documentos do acervo; texto do JO ou consolidado, histórico de versões consolidadas, EuroVoc, autores e relações nos dois sentidos. Acórdãos, despachos e conclusões dos tribunais da UE (`collect tjue`), só em local, fora do data/. |
-| dre | operational | permitted | 410859 | 1.ª Série por data de publicação (lista do dia, detalhe, texto formatado, alterações/retificações da análise jurídica e descritores); documentos em falta e documentos referidos encontrados pelos sitemaps públicos (todas as séries); catálogo do Jornal Oficial dos Açores; legislação consolidada com histórico de versões (sitemap, cronologia e texto em cada data). |
+| eurlex-cellar | operational | permitted_with_conditions | 142724 | Descoberta por data de publicação no JO (incluindo a publicação ato a ato desde 2023), recolha por CELEX e dos regulamentos, diretivas e decisões referidos por documentos do acervo; texto do JO ou consolidado, histórico de versões consolidadas, EuroVoc, autores e relações nos dois sentidos. Acórdãos, despachos e conclusões dos tribunais da UE (`collect tjue`), só em local, fora do data/. |
+| dre | operational | permitted | 410890 | 1.ª Série por data de publicação (lista do dia, detalhe, texto formatado, alterações/retificações da análise jurídica e descritores); documentos em falta e documentos referidos encontrados pelos sitemaps públicos (todas as séries); catálogo do Jornal Oficial dos Açores; legislação consolidada com histórico de versões (sitemap, cronologia e texto em cada data). |
 | parlamento | operational | permitted_with_conditions | 0 | Piloto de 1/12/2026: iniciativas legislativas (propostas e projetos de lei) de uma legislatura, a partir dos ficheiros JSON de Iniciativas e de Diplomas Aprovados, com a tramitação, as votações, as publicações no DAR, o texto de cada iniciativa (.docx, .doc ou .pdf) e a ligação à lei publicada no DR. O Diário da Assembleia da República (debates) não é recolhido. Ver reports/parlamento-e-anacom.md. |
 | anacom | investigated_not_operational | restricted | 0 | Estudo de 1/12/2026 sem recolha: o robots.txt do www.anacom.pt fecha o site a todos os agentes que não sejam seis motores de busca, e os avisos legais exigem notificação à ANACOM e excluem utilizações derivadas. Ver reports/parlamento-e-anacom.md. |
 | cnpd | operational | permitted_with_conditions | 0 | Histórico de decisões de 1994 a 2026 por ano e tipo (pareceres, deliberações, diretrizes, regulamentos, registos e autorizações; 122.223 anunciados a 12/11/2026, dos quais 114.331 autorizações), com o PDF de cada decisão e o texto extraído quando o PDF tem camada de texto. |
@@ -32,8 +32,8 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 
 | Jurisdição | Documentos |
 |---|---:|
-| european_union | 142710 |
-| portugal | 378877 |
+| european_union | 142724 |
+| portugal | 378908 |
 | regional | 31982 |
 
 ## Por região
@@ -42,30 +42,30 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 |---|---:|
 | acores | 28405 |
 | madeira | 3577 |
-| nacional | 521587 |
+| nacional | 521632 |
 
 ## Por tipo de diploma
 
 | Tipo | Documentos |
 |---|---:|
-| portaria | 118901 |
-| regulation | 102477 |
+| portaria | 118910 |
+| regulation | 102485 |
 | decreto | 47479 |
 | edital | 39385 |
-| decision | 35867 |
+| decision | 35872 |
 | decreto-lei | 31748 |
 | declaracao | 25769 |
 | deliberacao | 23633 |
-| regulamento | 19029 |
-| declaracao-retificacao | 17566 |
+| regulamento | 19035 |
+| declaracao-retificacao | 17567 |
 | resolucao | 15278 |
 | despacho-normativo | 13632 |
-| aviso | 13449 |
-| resolucao-conselho-ministros | 6960 |
+| aviso | 13450 |
+| resolucao-conselho-ministros | 6974 |
 | lei | 6724 |
 | decreto-presidente-republica | 6086 |
 | resolucao-assembleia-republica | 4932 |
-| directive | 4366 |
+| directive | 4367 |
 | despacho | 3489 |
 | decreto-regulamentar-regional | 2606 |
 | decreto-legislativo-regional | 2440 |
@@ -166,7 +166,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | Versão | Documentos |
 |---|---:|
 | consolidated | 15889 |
-| original | 521131 |
+| original | 521176 |
 | translation | 16549 |
 
 ## Origem do texto
@@ -174,7 +174,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | Origem | Documentos |
 |---|---:|
 | importacao_inicial | 1 |
-| recolha_direta | 553568 |
+| recolha_direta | 553613 |
 
 ## Qualidade do texto (texto pesquisável, só PDF oficial ou só metadados)
 
@@ -182,27 +182,27 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 |---|---:|
 | metadados | 14432 |
 | pdf | 7219 |
-| texto | 531918 |
+| texto | 531963 |
 
 ## Por estado de vigência
 
 | Estado | Documentos |
 |---|---:|
-| in_force | 203693 |
+| in_force | 203694 |
 | not_in_force | 115031 |
 | partially_in_force | 792 |
 | repealed | 20660 |
-| unknown | 213393 |
+| unknown | 213437 |
 
 ## Relações registadas
 
 | Relação | Relações |
 |---|---:|
 | amended_by | 180274 |
-| amends | 48949 |
-| based_on | 168602 |
-| cited_by | 29582 |
-| cites | 1094486 |
+| amends | 48987 |
+| based_on | 168624 |
+| cited_by | 29588 |
+| cites | 1094838 |
 | corrected_by | 31053 |
 | corrects | 832 |
 | implicitly_repeals | 9133 |
@@ -375,7 +375,7 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | 2023 | 11344 |
 | 2024 | 11486 |
 | 2025 | 11548 |
-| 2026 | 10341 |
+| 2026 | 10386 |
 
 ## Falhas de recolha registadas
 
@@ -388,13 +388,13 @@ A metodologia conta apenas ficheiros existentes e válidos no repositório; não
 | [dre_serie2_diaria_failures.jsonl](dre_serie2_diaria_failures.jsonl) | Atos (ou dias) da 2.ª Série que a recolha diária ainda não conseguiu trazer | 0 | — |
 | [dre_missing_failures.jsonl](dre_missing_failures.jsonl) | Documentos listados nos sitemaps do DRE que não foi possível recolher | 23656 | erro de acesso à fonte: 27; a fonte não tem o texto: 23629 |
 | [dre_referenced_failures.jsonl](dre_referenced_failures.jsonl) | Diplomas do DRE referidos no acervo que não foi possível recolher | 102 | erro de acesso à fonte: 3; a fonte não tem o texto: 99 |
-| [eurlex_dates_failures.jsonl](eurlex_dates_failures.jsonl) | Atos da UE da recolha por datas que a fonte lista e ainda não foi possível recolher | 3 | a fonte não tem o texto: 3 |
+| [eurlex_dates_failures.jsonl](eurlex_dates_failures.jsonl) | Atos da UE da recolha por datas que a fonte lista e ainda não foi possível recolher | 3 | metadados em falta na fonte: 1; a fonte não tem o texto: 2 |
 | [eurlex_referenced_failures.jsonl](eurlex_referenced_failures.jsonl) | Atos da UE referidos no acervo que não foi possível recolher (p. ex. sem versão portuguesa) | 1586 | metadados em falta na fonte: 3; a fonte não tem o texto: 1583 |
 | [eurlex_consolidated_failures.jsonl](eurlex_consolidated_failures.jsonl) | Atos da UE com consolidações mas sem versão consolidada em português | 457 | a fonte não tem o texto: 457 |
 
 ## Cobertura face aos sitemaps do DRE
 
-Verificado em 2026-10-27 com `leis-portugal collect dre --missing`: documentos que o DRE lista nos sitemaps públicos (1078904), dos quais 385660 estão no acervo e 693244 faltam. Os sitemaps incluem o catálogo do Jornal Oficial dos Açores que o DRE guarda. Tipos marcados com * são sobretudo da 2.ª Série.
+Verificado em 2026-10-27 com `leis-portugal collect dre --missing`: documentos que o DRE lista nos sitemaps públicos (1078910), dos quais 385663 estão no acervo e 693247 faltam. Os sitemaps incluem o catálogo do Jornal Oficial dos Açores que o DRE guarda. Tipos marcados com * são sobretudo da 2.ª Série.
 
 | Tipo | No DRE | No acervo | Em falta |
 |---|---:|---:|---:|
@@ -442,10 +442,10 @@ Verificado em 2026-10-27 com `leis-portugal collect dre --missing`: documentos q
 | Regimento | 22 | 21 | 1 |
 | Regimento da Assembleia da República | 6 | 6 | 0 |
 | Regimento do Conselho de Estado | 2 | 2 | 0 |
-| Regulamento * | 19030 | 19027 | 3 |
+| Regulamento * | 19036 | 19029 | 7 |
 | Regulamento da CMVM | 198 | 198 | 0 |
 | Diretiva * | 278 | 51 | 227 |
-| Deliberação * | 23615 | 23614 | 1 |
+| Deliberação * | 23615 | 23615 | 0 |
 | Acordo Coletivo de Trabalho * | 2154 | 2154 | 0 |
 
 ## Registos existentes

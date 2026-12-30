@@ -87,6 +87,10 @@ relationships:
   label: null
   source: http://publications.europa.eu/resource/cellar/880597b7-63f6-11e4-9cbe-01aa75ed71a1
   date: '2014-11-04'
+- type: cited_by
+  target: pt:dre:1208027295:por
+  label: null
+  source: null
 article_structure:
   article_count: 2
   section_count: 0
