@@ -39,6 +39,7 @@ Alentejo Central
 Alentejo Litoral
 Alfandega da Fé
 Alfândega da Fé
+Algoz Tunes
 Algueirão Mem Martins
 Algueirão-Mem Martins
 Alhos Vedros
@@ -184,6 +185,7 @@ Colmeal da Torre
 Comissão de Acompanhamento
 Competência dos Governos Civis
 Competências dos Governos Civis
+Conceição de Faro
 Condeixa-a-Nova
 Condeixa-a-Velha
 Coordenador do Núcleo de Condutores
@@ -195,6 +197,7 @@ Cortes do Meio
 Corticeiro de Cima
 Cortiçadas de Lavre
 Cortiçô da Serra
+Costa Azul
 Costa Nova do Prado
 Costa da Caparica
 Costa de Caparica
@@ -215,6 +218,7 @@ Devesa Vasta
 Dois Portos
 Dornelas do Zêzere
 Duas Igrejas
+Dão Lafões
 Edificação de Elvas
 Encosta do Sol
 Entre Ambos-os-Rios
@@ -231,6 +235,8 @@ Falagueira-Venda Nova
 Fazendas de Almeirim
 Fenais da Ajuda
 Fenais da Luz
+Fernão Ferro
+Fernão Joanes
 Ferreira de Aves
 Ferreira do Alentejo
 Ferreira do Zêzere
@@ -257,9 +263,11 @@ Foz de Arouce
 Foz do Arelho
 Foz do Douro
 Foz do Sousa
+Frazão Arreigada
 Freguesias de Malhou
 Freixeda do Torrão
 Freixieiro de Soutelo
+Freixo Espada
 Freixo da Serra
 Freixo de Cima
 Freixo de Espada
@@ -275,6 +283,7 @@ Gouvães do Douro
 Granja Nova
 Guimarães da Universidade do Minho
 Gâmbia-Pontes-Alto da Guerra
+Hong Kong
 Horta das Figueiras
 Horta de Apoio
 Idanha-a-Nova
@@ -316,6 +325,7 @@ Luz de Tavira
 Macedo de Cavaleiros
 Macieira da Lixa
 Macieira de Alcoba
+Macieira de Alcôba
 Macieira de Cambra
 Macieira de Rates
 Macieira de Sarnes
@@ -339,6 +349,7 @@ Merelim São Paio
 Mesão Frio
 Mexilhoeira Grande
 Mina de Água
+Mira Sintra
 Mira de Aire
 Miranda do Corvo
 Miranda do Douro
@@ -348,6 +359,7 @@ Moimenta da Beira
 Moimenta da Serra
 Moimenta de Maceira Dão
 Moita dos Ferreiros
+Moitas Venda
 Mondim de Basto
 Monte Abraão
 Monte Córdova
@@ -362,12 +374,14 @@ Monte do Trigo
 Montemor-o-Novo
 Montemor-o-Velho
 Montes da Senhora
+Moreira da Maia
 Moreira de Cónegos
 Moreira do Rei
 Mosteiro de Fráguas
 Moura da Serra
 Médio Tejo
 Ninho do Açor
+Nogueira de Côta
 Nogueira do Cravo
 Norte Alentejano
 Nossa Senhora
@@ -508,6 +522,8 @@ Proença-a-Nova
 Provedor do Estudante
 Pussos São Pedro
 Pêra Velha
+Pero Pinheiro
+Pêro Pinheiro
 Póvoa da Isenta
 Póvoa de Agrações
 Póvoa de Atalaia
@@ -548,13 +564,16 @@ Ribeira de Pena
 Ribeira de São João
 Ribeira do Fárrio
 Ribeira do Neiva
+Rio Ave
 Rio Cabrão
 Rio Caldo
 Rio Covo
 Rio Covo Santa Eugénia
 Rio Frio
+Rio Leça
 Rio Maior
 Rio Mau
+Rio Mira
 Rio Tinto
 Rio Torto
 Rio Vide
@@ -724,6 +743,7 @@ Sendim da Serra
 Senhora da Hora
 Senhora da Saúde
 Serra do Bouro
+Serro Ventoso
 Sete Cidades
 Sever do Vouga
 Silva Escura
@@ -1039,7 +1059,9 @@ Vila Verde
 Vila Verde de Ficalho
 Vila Verde dos Francos
 Vila Viçosa
+Vilar Formoso
 Vilar Maior
+Vilar Seco
 Vilar Torpim
 Vilar da Veiga
 Vilar de Amargo
@@ -1049,6 +1071,7 @@ Vilar de Cunhas
 Vilar de Ferreiros
 Vilar de Figos
 Vilar de Lomba
+Vilar de Mouros
 Vilar de Murteda
 Vilar de Perdizes
 Vilar de Rei

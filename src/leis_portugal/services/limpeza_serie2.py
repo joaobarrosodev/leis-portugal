@@ -59,17 +59,21 @@ def clean_record(record: LegalRecord, body: str) -> tuple[str, Counter[str], lis
     cut: Counter[str] = Counter()
     left: list[str] = []
 
-    def clean(text: str | None) -> str | None:
+    # O sumário de um loteamento diz o lote e o processo, mas não quem pediu: quem o diz é o texto.
+    private_works = atos_com_pessoas.is_private_works(body)
+
+    def clean(text: str | None, *, private_works: bool = False) -> str | None:
         if not text:
             return text
-        result, kinds = atos_com_pessoas.clean(text)
+        options = {"private_works": True} if private_works else {}
+        result, kinds = atos_com_pessoas.clean(text, **options)
         cut.update(kinds)
-        left.extend(atos_com_pessoas.leftovers(result))
+        left.extend(atos_com_pessoas.leftovers(result, **options))
         return result
 
-    record.title = clean(record.title)
-    record.short_title = clean(record.short_title)
-    record.summary = clean(record.summary)
+    record.title = clean(record.title, private_works=private_works)
+    record.short_title = clean(record.short_title, private_works=private_works)
+    record.summary = clean(record.summary, private_works=private_works)
     record.relationships = [replace(relation, label=clean(relation.label)) for relation in record.relationships or []]
     body = clean(body) or ""
     if cut and CUT_NOTE not in record.notes:

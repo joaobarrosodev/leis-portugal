@@ -6,6 +6,11 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 
 ## 2026-12-28
 
+### 2.ª Série do DR: limpeza dos nomes de particulares
+- Nos avisos de loteamentos e obras pedidos por um particular passam a sair também o lote, o sítio, os números do prédio e o número do processo. Se quem pede é uma empresa ou uma entidade, fica tudo.
+- Deixam de ser cortados, na maior parte dos casos, os nomes de ruas, freguesias, planos, prémios, escolas e entidades, os contactos dos serviços e o nome de quem assina ou exerce um cargo.
+- Vale para os atos que as recolhas gravarem daqui em diante. Os que já estão em `data/` não mudam com esta alteração.
+
 ### Pareceres da PGR sem texto integral
 - `scripts/gravar_pgr.py` (novo) grava em `data/entidades/pgr/pareceres/<ano>/` os pareceres do Conselho Consultivo da PGR de que o site só tem as conclusões ou os descritores (`document_type: parecer-pgr`, `source.id: pgr`). Ficam à parte da legislação, como as decisões da CNPD.
 - Só aceita registos que passaram por `anonimizar-pgr` com o reconhecimento de nomes, e deixa de fora os que têm texto integral.

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 import pytest
@@ -321,3 +322,212 @@ def test_nomes_de_coisas_e_de_terras_que_parecem_de_pessoas_ficam(text: str) -> 
 )
 def test_as_pessoas_com_palavras_iguais_continuam_a_sair(text: str, expected: str) -> None:
     assert atos_com_pessoas.clean(text)[0] == expected
+
+
+LOTEAMENTO = (
+    "Torna-se público o pedido de alteração ao alvará de loteamento n.º 12/98, que consiste em alterar o lote 7, sito no lugar da Fontinha, "
+    "freguesia de Aldeia Nova, descrito na Conservatória do Registo Predial sob o n.º 01234/050607 e inscrito na matriz sob o artigo 4321, "
+    "a que respeita o processo n.º 55/2007, em que é requerente {}. O processo pode ser consultado na Divisão de Obras, sita na Praça do Município, 1."
+)
+
+
+def test_loteamento_de_um_particular_sai_o_que_leva_a_ele() -> None:
+    result, kinds = atos_com_pessoas.clean(LOTEAMENTO.format("Zulmira Xarepe Quintela"))
+    for gone in ("12/98", "lote 7", "Fontinha", "01234", "4321", "55/2007", "Zulmira", "Xarepe"):
+        assert gone not in result
+    for kept in ("freguesia de Aldeia Nova", "Divisão de Obras, sita na Praça do Município, 1", "alterar o lote [número]"):
+        assert kept in result
+    assert {"nome", "número do prédio", "morada"} <= set(kinds)
+    assert atos_com_pessoas.leftovers(result) == []
+
+
+@pytest.mark.parametrize("company", ["Construções Xarepe & Filhos, Lda.", "Xarepe Quintela - Imobiliária, S. A.", "Município de Faro"])
+def test_loteamento_de_uma_empresa_ou_entidade_fica(company: str) -> None:
+    text = LOTEAMENTO.format(company)
+    assert atos_com_pessoas.clean(text) == (text, [])
+
+
+@pytest.mark.parametrize(
+    "applicants", ["Construções Quintela, Lda., e Zulmira Xarepe Costa", "Zorniva Xpralto Alvar", "Rui Xarepe Costa e outros"]
+)
+def test_na_duvida_o_loteamento_e_de_um_particular(applicants: str) -> None:
+    result, _ = atos_com_pessoas.clean(LOTEAMENTO.format(applicants))
+    assert "lote 7" not in result and "Fontinha" not in result and "55/2007" not in result
+
+
+def test_o_titulo_de_um_loteamento_de_particular_tambem_se_limpa() -> None:
+    body = LOTEAMENTO.format("Zulmira Xarepe Quintela")
+    assert atos_com_pessoas.is_private_works(body)
+    assert not atos_com_pessoas.is_private_works(LOTEAMENTO.format("Construções Xarepe, Lda."))
+    title = "Alteração ao lote 7 do loteamento n.º 12/98"
+    assert atos_com_pessoas.clean(title)[0] == title
+    assert atos_com_pessoas.clean(title, private_works=True)[0] == "Alteração ao lote [número] do loteamento n.º [número]"
+
+
+@pytest.mark.parametrize(
+    ("text", "expected"),
+    [
+        ("Promove o soldado 20999Zulmira Xarepe ao posto seguinte.", "Promove o soldado [número] ao posto seguinte."),
+        (
+            "Rui Costa Quintela - BI n.º 5043210 de 01/02/2005 - Porto Ana Paula Xarepe Costa - CC n.º 085077777 9 ZZ8",
+            "[nome] - BI n.º [número] de 01/02/2005 - Porto [nome] - CC n.º [número]",
+        ),
+        (
+            "Ana Xarepe Costa, casada, residente na Rua Dr. Rui Quintela, n.º 13, 2.º E, na qualidade de requerente.",
+            "[nome], casada, residente na [morada], na qualidade de requerente.",
+        ),
+        ("Ana Xarepe Costa, titular do número de identificação civil 1234567, casada.", "[nome], titular do número de identificação civil [número], casada."),
+        ("Nome: Ana Xarepe Costa. Data de nascimento: 31 de fevereiro de 1901. Natural de Faro (Fontinha).", "Nome: [nome]. Data de nascimento: [data]. Natural de [morada]."),
+        ("Ana Xarepe Costa, residente na Urb. Xilreira, Lote 77, 3.º Z em Faro.", "[nome], residente na [morada]."),
+        ("Ana Xarepe Costa, residente em Fontinha, Outeiro Novo, Faro, casada.", "[nome], residente em [morada], casada."),
+        ("Ana Xarepe Costa, residente no Bairro da Xilreira, freguesia de Aldeia Nova.", "[nome], residente no [morada]."),
+    ],
+)
+def test_numeros_colados_identificacao_e_moradas_saem(text: str, expected: str) -> None:
+    assert atos_com_pessoas.clean(text)[0] == expected
+
+
+def test_lista_de_pessoal_com_apelido_primeiro_e_nomes_estrangeiros() -> None:
+    names = ["Xarepe, Ana", "Quintela, Rui", "Vorschnik, Zdravka", "Costa, Maria", "Oduyaxi, Temilola", "Faria, José"]
+    result, _ = atos_com_pessoas.clean("Pessoal docente:\n\n" + "\n\n".join(names) + "\n\nFim da lista.")
+    assert not any(part in result for name in names for part in name.split(", "))
+    assert "Pessoal docente" in result and "Fim da lista." in result
+
+
+def test_numa_lista_o_cargo_depois_do_nome_fica() -> None:
+    lines = [f"{name}, Juíza de Direito;" for name in ("Ana Xarepe", "Rui Quintela", "Zulmira Costa", "Maria Xarepe", "José Faria", "Inês Costa")]
+    assert atos_com_pessoas.clean("Júri:\n" + "\n".join(lines))[0].count("Juíza de Direito") == 6
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Elaboração do Plano de Pormenor de Vale de Xarepe, em Faro.",
+        "A sessão decorre na Escola Superior de Saúde Zulmira Xarepe e no Parque Natural da Serra Alta.",
+        "Regulamento do Prémio Literário Zulmira Xarepe Quintela.",
+        "O processo está disponível na Junta de Freguesia, sita na Rua Zulmira Xarepe, n.º 5, 1234-567 Aldeia Nova, telefone 212 345 678.",
+        "Envie as sugestões para zulmira.xarepe@cm-exemplo.pt ou para o fax 212 345 679.",
+        "Declaro que sou residente na Rua ___, n.º ___, em ___.",
+        "Os contentores são propriedade da Entidade Gestora, que faz a alteração.",
+        "Delegar na Vogal do Conselho Diretivo, Dr.ª Zulmira Xarepe Costa, a gestão do pessoal.",
+        "4 de julho de 2009. - Pelo Diretor-Geral, a Chefe de Secção, Zulmira Xarepe. 201234567",
+        "4 de julho de 2009. - A Vereadora das Fontes, Jardins e Miradouros, Zulmira Xarepe Costa, Arq.ta 300000007",
+        "A proposta teve os votos a favor dos Vereadores Zulmira Xarepe, Rui Quintela e Ana Costa.",
+        "O conselho delega competências no Diretor do DXZ, Prof. Rui Quintela Costa, e na Chefe do Departamento de Obras, Zulmira Xarepe Costa.",
+        "O Externato Rui Quintela Costa e o Centro de Estudos Zulmira Xarepe recebem alunos na Sala de Leitura Ana Costa.",
+        "A empresa Xarepe - Têxteis, Lda., pretende ampliar o prédio inscrito na matriz predial sob o artigo n.º 201.",
+    ],
+)
+def test_nomes_de_coisas_contactos_de_servicos_e_titulares_ficam(text: str) -> None:
+    assert atos_com_pessoas.clean(text)[0] == text
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Nomeio Zulmira Xarepe Costa, Diretora do Departamento de Obras.",
+        "Contactar zulmira.xarepe@gmail.com.",
+        "Concede a uma enfermeira do quadro desta Maternidade Zulmira Xarepe Costa a licença pedida.",
+        "4 de julho de 2009. - A Requerente, Zulmira Xarepe Costa.",
+    ],
+)
+def test_quem_ainda_nao_exerce_ou_age_por_si_sai(text: str) -> None:
+    assert "xarepe" not in atos_com_pessoas.clean(text)[0].lower()
+
+
+def test_a_lista_de_predios_do_mesmo_dono_sai_inteira() -> None:
+    text = (
+        "Zulmira Xarepe Costa requereu a delimitação dos prédios descritos na Conservatória do Registo Predial, com os n.os 101/20010203, "
+        "102/20010203 e 103/20010203 e inscritos na matriz predial da União de Freguesias de Fontinha e Outeiro Novo sob os artigos n.os "
+        "201-rústico e 202-urbano, em 2015."
+    )
+    result = atos_com_pessoas.clean(text)[0]
+    assert not any(number in result for number in ("101", "102", "103", "201-", "202", "rústico"))
+    assert "Fontinha e Outeiro Novo" in result and result.endswith("em 2015.")
+
+
+def test_o_posto_abreviado_com_o_numero_e_so_o_apelido() -> None:
+    assert atos_com_pessoas.clean("Referente à promoção do 1 SAR ZZX 012345-Z, Quintela")[0] == "Referente à promoção do 1 SAR ZZX [número], [nome]"
+
+
+def test_quem_delega_competencias_fica_mas_o_tecnico_sai() -> None:
+    text = "Delegação de competências na Vogal, Dr.ª Zulmira Xarepe Costa. O assistente técnico, Rui Quintela Costa, deixa o serviço."
+    result = atos_com_pessoas.clean(text)[0]
+    assert "Zulmira Xarepe Costa" in result and "Rui Quintela" not in result
+
+
+@pytest.mark.parametrize(
+    "summary",
+    [
+        "Discussão pública sobre alteração ao lote 91, em Xilreira do Texugo, freguesia de Fontinha, Braga, em nome de Zulmira Xarepe Costa",
+        "Discussão pública sobre alteração ao lote 91 na Encosta da Xilreira, freguesia de Fontinha, em nome de Zulmira Xarepe Costa",
+        "Discussão pública sobre alteração aos lotes 91, 92 e 93 B, em Xilreira ou Texugal, freguesia de Fontinha",
+    ],
+)
+def test_no_sumario_de_um_loteamento_o_sitio_do_lote_tambem_sai(summary: str) -> None:
+    result = atos_com_pessoas.clean(summary, private_works=True)[0]
+    assert not re.search(r"Xilreira|Texug|Xarepe|9[123]|\bB\b", result)
+    assert "freguesia de Fontinha" in result
+
+
+def test_o_segundo_artigo_da_matriz_tambem_sai() -> None:
+    text = "Loteamento requerido por Zulmira Xarepe Costa, que incide sobre o prédio inscrito na matriz com o artigo urbano 501 e rústico 502, com 80 m2."
+    result = atos_com_pessoas.clean(text)[0]
+    assert "501" not in result and "502" not in result and "80 m2" in result
+
+
+@pytest.mark.parametrize(
+    "summary",
+    [
+        "Discussão pública das alterações do Lot-12/79",
+        "Discussão pública - processo n.º 12L.79",
+        "Aviso de discussão pública - processo n.º 1212/07 927/04",
+        "Discussão pública sobre alteração aos lotes S1.2, S1.2 e S1.12, no Parque Industrial",
+    ],
+)
+def test_os_numeros_de_processo_fora_do_comum_tambem_saem(summary: str) -> None:
+    assert not re.search(r"12|79|04|S1", atos_com_pessoas.clean(summary, private_works=True)[0])
+
+
+def test_uma_empreitada_em_lotes_nao_perde_nada() -> None:
+    text = "Empreitada de pintura de bancos de jardim (2 LOTES)"
+    assert atos_com_pessoas.clean(text, private_works=True)[0] == text
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Autor da rectificação do anúncio: Rui Baltasar Faria (Presidente da Câmara)",
+        "IDENTIFICAÇÃO DO AUTOR DO ANÚNCIO\nNome: Rui Baltasar Faria\nCargo: Presidente da Câmara Municipal",
+        "Delegação de competências e pelouros\na) Dr. Rui Baltasar Faria, Vogal: Direção Financeira;",
+        "As sugestões enviam-se para div-tecnica@mun-fontinha.pt ou regulamentonovo@aefontinha.pt.",
+        "Artigo 43.º (Anterior artigo 41.º)",
+        "Mestrado em Química (Erasmus Mundus)",
+        "| Bombeiros | 291000000 |\n| Emergência | 112 |",
+    ],
+)
+def test_quem_assina_anuncios_e_os_contactos_de_servicos_ficam(text: str) -> None:
+    assert atos_com_pessoas.clean(text)[0] == text
+
+
+def test_a_categoria_de_um_medico_nao_e_um_cargo() -> None:
+    text = "Foram autorizadas as acumulações: Rui Baltasar Faria, Chefe de Serviço de Dermatologia, para dar aulas."
+    assert "Faria" not in atos_com_pessoas.clean(text)[0]
+
+
+def test_o_segundo_artigo_da_matriz_sai_tambem_com_o_tipo_entre_parenteses() -> None:
+    text = "Loteamento requerido por Ana Costa, do prédio descrito na Conservatória sob o n.º 101, com os artigos 201 (urbano) e 502 (rústico)."
+    assert "502" not in atos_com_pessoas.clean(text, private_works=True)[0]
+
+
+def test_uma_lista_de_pessoal_reposicionado_nao_e_quem_exerce_o_cargo() -> None:
+    text = "Lista nominativa:\nAna Baltasar Faria, chefe de secção, posicionada no escalão 9, índice 999."
+    assert "Faria" not in atos_com_pessoas.clean(text)[0]
+
+
+def test_o_numero_de_um_militar_retificado_sai_mesmo_sem_nome() -> None:
+    act = "Retifica-se que onde se lê «{}» deve ler-se «{}». 1 de março de 2031. - {}, Rui Baltasar Faria."
+    military = atos_com_pessoas.clean(act.format("99999901", "99999902", "O Chefe do Estado-Maior do Exército"))[0]
+    assert "9999990" not in military
+    other = act.format("99999901", "99999902", "O Presidente da Câmara Municipal")
+    assert atos_com_pessoas.clean(other)[0] == other
