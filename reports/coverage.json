@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-31",
   "methodology": "Contagem direta dos ficheiros Markdown em data/ com front matter válido; sem estimativas de completude. Ano = data de publicação.",
   "totals": {
-    "documents": 553614,
+    "documents": 553666,
     "sources_registered": 11,
     "sources_operational": 10,
-    "validated_documents": 553614
+    "validated_documents": 553666
   },
   "by_jurisdiction": {
-    "european_union": 142724,
-    "portugal": 378908,
-    "regional": 31982
+    "european_union": 142726,
+    "portugal": 378955,
+    "regional": 31985
   },
   "by_document_type": {
     "acordao": 458,
@@ -39,23 +39,23 @@
     "contrato-extrato": 25,
     "convenio": 2,
     "decisao": 3,
-    "decision": 35872,
+    "decision": 35874,
     "declaracao": 25769,
     "declaracao-extrato": 21,
-    "declaracao-retificacao": 17567,
+    "declaracao-retificacao": 17572,
     "declaracao-retificacao-extrato": 8,
     "decreto": 47479,
     "decreto-aprovacao-constituicao": 1,
     "decreto-governo": 293,
-    "decreto-legislativo-regional": 2440,
-    "decreto-lei": 31748,
+    "decreto-legislativo-regional": 2441,
+    "decreto-lei": 31749,
     "decreto-ministro-republica": 49,
     "decreto-presidente-republica": 6086,
     "decreto-regional": 280,
     "decreto-regulamentar": 1933,
-    "decreto-regulamentar-regional": 2606,
+    "decreto-regulamentar-regional": 2607,
     "decreto-representante-republica": 69,
-    "deliberacao": 23633,
+    "deliberacao": 23637,
     "deliberacao-assembleia-republica": 1,
     "deliberacao-extracto": 8,
     "deliberacao-extrato": 79,
@@ -80,7 +80,7 @@
     "instrucao": 8,
     "instrucoes": 4,
     "jurisprudencia": 20,
-    "lei": 6724,
+    "lei": 6725,
     "lei-constitucional": 8,
     "lei-organica": 94,
     "listagem": 1,
@@ -102,24 +102,24 @@
     "parecer": 8,
     "parecer-conselho-estado": 20,
     "parecer-extrato": 2,
-    "portaria": 118910,
+    "portaria": 118927,
     "portaria-extrato": 24,
     "recomendacao": 1,
     "rectificacao": 636,
     "regimento": 22,
     "regimento-assembleia-republica": 6,
     "regimento-conselho-estado": 2,
-    "regulamento": 19035,
+    "regulamento": 19051,
     "regulamento-cmvm": 198,
     "regulamento-extracto": 3,
     "regulamento-extrato": 10,
     "regulation": 102485,
     "relatorio": 1,
     "resolucao": 15278,
-    "resolucao-assembleia-legislativa-regional": 1876,
+    "resolucao-assembleia-legislativa-regional": 1877,
     "resolucao-assembleia-nacional": 91,
     "resolucao-assembleia-republica": 4932,
-    "resolucao-conselho-ministros": 6974,
+    "resolucao-conselho-ministros": 6977,
     "resolucao-conselho-ministros-assuntos-economicos": 1,
     "resolucao-conselho-revolucao": 2,
     "resolucao-extrato": 11,
@@ -127,8 +127,8 @@
     "tabela": 1
   },
   "by_source": {
-    "dre": 410890,
-    "eurlex-cellar": 142724
+    "dre": 410940,
+    "eurlex-cellar": 142726
   },
   "by_year": {
     "1833": 2,
@@ -288,41 +288,41 @@
     "2023": 11344,
     "2024": 11486,
     "2025": 11548,
-    "2026": 10386
+    "2026": 10438
   },
   "by_territory": {
-    "acores": 28405,
-    "madeira": 3577,
-    "nacional": 521632
+    "acores": 28406,
+    "madeira": 3579,
+    "nacional": 521681
   },
   "by_version_kind": {
     "consolidated": 15889,
-    "original": 521176,
+    "original": 521228,
     "translation": 16549
   },
   "by_legal_status": {
-    "in_force": 203694,
+    "in_force": 203701,
     "not_in_force": 115031,
     "partially_in_force": 792,
     "repealed": 20660,
-    "unknown": 213437
+    "unknown": 213482
   },
   "by_origin": {
     "importacao_inicial": 1,
-    "recolha_direta": 553613
+    "recolha_direta": 553665
   },
   "by_text_quality": {
     "metadados": 14432,
     "pdf": 7219,
-    "texto": 531963
+    "texto": 532015
   },
   "with_version_history": 11384,
   "relationships_by_type": {
     "amended_by": 180274,
-    "amends": 48987,
-    "based_on": 168624,
-    "cited_by": 29588,
-    "cites": 1094838,
+    "amends": 48992,
+    "based_on": 168626,
+    "cited_by": 29605,
+    "cites": 1095296,
     "corrected_by": 31053,
     "corrects": 832,
     "implicitly_repeals": 9133,
@@ -331,11 +331,11 @@
     "repeals": 13724,
     "republished_by": 36,
     "republishes": 13,
-    "transposed_by": 2973,
-    "transposes": 2981
+    "transposed_by": 2974,
+    "transposes": 2982
   },
   "by_validation_status": {
-    "validated": 553614
+    "validated": 553666
   },
   "documents_listed": false,
   "documents": []

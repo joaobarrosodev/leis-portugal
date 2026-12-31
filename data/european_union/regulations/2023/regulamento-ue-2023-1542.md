@@ -176,6 +176,10 @@ relationships:
   target: pt:dre:1075988790:por
   label: null
   source: null
+- type: cited_by
+  target: pt:dre:1208660278:por
+  label: null
+  source: null
 - type: cites
   target: celex:12016E290
   label: null
