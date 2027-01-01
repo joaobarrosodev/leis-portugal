@@ -42,7 +42,7 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2019-04-01'
+  consolidation_date: '2027-01-01'
 version_history:
   file: decreto-lei-278-87.versoes.json
   count: 7
@@ -234,7 +234,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-20T10:27:28Z'
+  checked_at: '2027-01-01T08:59:05Z'
   warnings: []
   errors: []
 ---
@@ -257,11 +257,17 @@ O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Consti
 
 > Nota: [Artigo 47.º, Decreto-Lei n.º 40/2017 - Diário da República n.º 67/2017, Série I de 2017-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2017-106824982) São eliminadas todas as referências a «culturas de espécies marinhas» constantes do Decreto-Lei n.º 278/87, de 7 de julho
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 ###### Artigo 1.º — Objecto
 
 O presente diploma tem por objecto a regulamentação do exercício da pesca marítima e da cultura de espécies marinhas, de modo a assegurar, mediante a definição de medidas adequadas à conservação e preservação a longo prazo, a gestão e o aproveitamento sustentável dos recursos da fauna e da flora existentes nas águas sob soberania e jurisdição portuguesas e que sejam, ou venham a ser, objecto de exploração pela pesca ou cultura para fins não só comerciais mas também científicos ou lúdicos.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
@@ -276,6 +282,8 @@ b) O princípio da aproximação cautelosa ou precaucionária, traduzido na adop
 c) O princípio da equidade intergeracional, de acordo com o qual a actual geração deve respeitar condições que permitam assegurar às que se seguirem uma diversidade de recursos e níveis de abundância pesqueira pelo menos análogos aos herdados das gerações anteriores, mas tanto quanto possível melhorados;
 
 d) O princípio da igualdade e da não discriminação, que implica equidade no tratamento dos diferentes problemas, envolvendo eles o mesmo ou diferentes segmentos da frota nacional, bem como os respeitantes a diferentes bandeiras.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
@@ -317,6 +325,8 @@ q) 'MONICAP' o sistema de monitorização contínua da actividade da pesca basea
 
 r) 'EMC' os equipamentos de monitorização contínua instalados nas embarcações de pesca, também designados, no seu conjunto, 'caixa azul'.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
 ###### Artigo 2.º-A — Natureza das medidas
@@ -331,15 +341,21 @@ c) Recorrer a uma estratégia de aproximação cautelosa sempre que o conhecimen
 
 2 - As medidas de conservação e gestão devem ser periodicamente reapreciadas em função de novos ou mais actualizados conhecimentos, ser compatíveis entre si e coerentes com o objectivo de preservação dos recursos e consequente sustentabilidade a longo prazo da pesca e da aquicultura.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
 ### Capítulo II — Do exercício da pesca
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 ###### Artigo 3.º — Limites legais ao exercício da pesca
 
 1 - O exercício da pesca em águas sob soberania e jurisdição nacionais e por embarcações nacionais em águas não submetidas a soberania e jurisdição nacionais está sujeito aos regulamentos aplicáveis da Comunidade Europeia e às disposições do presente diploma e seus regulamentos, bem como às dos instrumentos internacionais a que Portugal esteja vinculado.
 
 2 - Em qualquer caso, é sempre proibido manter a bordo, transportar, transbordar, desembarcar, armazenar, expor ou vender espécies marinhas cuja pesca não esteja autorizada ou cujos tamanhos ou pesos mínimos não se conformem com o legalmente estabelecido.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
@@ -369,21 +385,29 @@ i) Fixação do tamanho ou peso mínimo dos indivíduos de unidades populacionai
 
 j) Proibição de manter a bordo, transbordar, desembarcar, transportar, vender, armazenar, expor ou colocar à venda espécies marinhas cuja pesca não esteja autorizada ou cujos tamanhos ou pesos mínimos não se conformem com os legalmente estabelecidos.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
 ###### Artigo 5.º — Restrições ao exercício da pesca por outros motivos
 
 O Governo pode estabelecer, a título permanente ou temporário, restrições ao exercício da pesca por motivos de saúde pública, de defesa do ambiente, de segurança e normal circulação da navegação, ou por outros motivos de interesse público.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 ###### Artigo 6.º — Exercício da pesca por embarcações estrangeiras
 
 É proibido o exercício da pesca por embarcações estrangeiras em águas sob soberania e jurisdição nacionais, salvo nas condições e dentro dos limites previstos na regulamentação comunitária.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
 ###### Artigo 7.º — Regime da pesca sem fins comerciais
 
 O exercício da pesca apenas com fins lúdicos será regulado por diploma próprio, que assegurará que tais actividades não prejudiquem a pesca comercial e não comprometam a conservação e gestão dos recursos, podendo determinar a aplicação de todos ou parte dos condicionamentos previstos neste diploma e seus regulamentos.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
@@ -392,6 +416,8 @@ O exercício da pesca apenas com fins lúdicos será regulado por diploma própr
 1 - Sem prejuízo do disposto no artigo 34.º, as autorizações referidas nas alíneas a) e b) do artigo 4.º são da competência do membro do Governo que tiver a seu cargo o sector das pescas.
 
 2 - Os pedidos para a concessão das autorizações previstas no número anterior deverão estar conformes às políticas nacional e da Comunidade Europeia, nomeadamente em matérias relativas às estruturas produtivas e à conservação e gestão dos recursos pesqueiros.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
@@ -411,6 +437,8 @@ b) Experimentar novos tipos de embarcações ou novas artes e técnicas de pesca
 
 5 - O afretamento de embarcações de pesca nacionais fica igualmente sujeito a autorização do membro do Governo que tiver a seu cargo o sector das pescas, com duração de um ano, renovável por iguais períodos.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
 ###### Artigo 10.º — Repartição de quotas, licenças de pesca e máximos de captura autorizados
@@ -425,9 +453,13 @@ c) Os máximos de captura de unidades populacionais de certas espécies, fixados
 
 2 - A repartição de partes das quotas, ou de máximos de captura autorizados por embarcações, ou grupos de embarcações registadas nos portos do continente, bem como a atribuição das respectivas licenças, é da competência do membro do Governo que tiver a seu cargo o sector das pescas, aplicando-se, quanto às embarcações registadas nos portos das Regiões Autónomas, o disposto no artigo 34.º
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
 ### Capítulo III — Das culturas marinhas
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 40/2017 - Diário da República n.º 67/2017, Série I de 2017-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2017-106824982), em vigor a partir de 2017-04-05
 
@@ -437,6 +469,8 @@ c) Os máximos de captura de unidades populacionais de certas espécies, fixados
 
 2 - O regime de utilização privativa de áreas do domínio hídrico para efeitos de instalação dos estabelecimentos previstos no número anterior rege-se pelo disposto nos Decretos-Leis n.os 468/71, de 5 de Novembro, e 46/94, de 22 de Fevereiro.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 40/2017 - Diário da República n.º 67/2017, Série I de 2017-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2017-106824982), em vigor a partir de 2017-04-05
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
@@ -444,6 +478,8 @@ c) Os máximos de captura de unidades populacionais de certas espécies, fixados
 ###### Artigo 12.º — Licenciamento
 
 A exploração dos estabelecimentos de culturas marinhas e conexos está sujeita a licenciamento a conferir pelo director-geral das Pescas e Aquicultura.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 40/2017 - Diário da República n.º 67/2017, Série I de 2017-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2017-106824982), em vigor a partir de 2017-04-05
 
@@ -453,11 +489,15 @@ A exploração dos estabelecimentos de culturas marinhas e conexos está sujeita
 
 Os requisitos e condições relativos à instalação e à exploração dos estabelecimentos previstos nos artigos 11.º e 12.º, bem como às condições de transmissão e cessação das autorizações e das licenças, são estabelecidos por diploma específico.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 40/2017 - Diário da República n.º 67/2017, Série I de 2017-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2017-106824982), em vigor a partir de 2017-04-05
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
 ### Capítulo IV — Dos registos e informação
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
@@ -466,6 +506,8 @@ Os requisitos e condições relativos à instalação e à exploração dos esta
 1 - Sem prejuízo do disposto no artigo 34.º, para além dos registos da actividade da pesca previstos nos regulamentos da Comunidade Europeia, o Governo poderá estabelecer, através de diploma próprio, outros registos obrigatórios das actividades de pesca e das culturas marinhas, para fins de informação e controlo.
 
 2 - Os registos obrigatórios mencionados no número anterior integrarão o banco nacional de dados para as pescas, gerido pela Direcção-Geral das Pescas e Aquicultura (DGPA).
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
@@ -477,6 +519,8 @@ a) Os órgãos de governo próprio das Regiões Autónomas darão conhecimento a
 
 b) O Governo comunicará aos órgãos de governo próprio das Regiões Autónomas todas as informações de que disponha relativas às descargas de pescado efectuadas em portos do continente e estrangeiros, nomeadamente as provenientes de capturas realizadas em águas sob soberania e jurisdição nacional, abrangidas pelas Regiões, sua composição específica e respectivo peso e valor, bem como aos actos relativos às matérias reguladas no presente diploma, sempre que solicitadas pelos órgãos de governo próprio das Regiões Autónomas.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
 ###### Artigo 15.º — Fiscalização de actividades
@@ -484,6 +528,8 @@ b) O Governo comunicará aos órgãos de governo próprio das Regiões Autónoma
 1 - A fiscalização das actividades de captura, desembarque, cultura e comercialização das espécies marinhas, no âmbito da defesa, conservação e gestão dos recursos, é coordenada a nível nacional pela Inspecção-Geral das Pescas, nos termos do artigo 15.º-A, competindo a sua execução aos órgãos e serviços dos Ministérios da Defesa Nacional, das Finanças, da Administração Interna, da Economia, da Agricultura, do Desenvolvimento Rural e das Pescas e do Ambiente, no âmbito das atribuições e competências que lhes estejam legalmente conferidas relativamente à inspecção, vigilância e controlo.
 
 2 - Os órgãos e serviços referidos no número anterior levantarão o respectivo auto de notícia, tomando, de acordo com a lei geral, as necessárias medidas cautelares quando, no exercício das suas funções, verificarem ou comprovarem pessoal e directamente, ainda que por forma não imediata, a prática de qualquer contra-ordenação prevista neste diploma, remetendo-o às entidades competentes para investigação e instrução dos processos, no caso de tal competência não lhes estar atribuída.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -493,11 +539,15 @@ b) O Governo comunicará aos órgãos de governo próprio das Regiões Autónoma
 
 No âmbito da defesa, conservação e gestão dos recursos, compete à Inspecção-Geral das Pescas, na qualidade de autoridade nacional de pesca, programar, coordenar e executar, em colaboração com outros organismos e instituições dotados de poderes de vigilância, fiscalização e controlo da pesca, da aquicultura e das actividades conexas, as acções de controlo da pesca, prevenindo e sancionando o incumprimento das normas nacionais, comunitárias e internacionais.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
 ### Capítulo V — Da fiscalização e da responsabilidade contra-ordenacional
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -505,11 +555,15 @@ No âmbito da defesa, conservação e gestão dos recursos, compete à Inspecç�
 
 #### Secção I — Princípios gerais
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 ###### Artigo 16.º — Legislação subsidiária
 
 Em tudo o que não se encontrar especialmente regulado no presente diploma é aplicável o regime geral das contra-ordenações.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -520,6 +574,8 @@ Em tudo o que não se encontrar especialmente regulado no presente diploma é ap
 1 - A negligência é sempre punível.
 
 2 - A tentativa é punível nas contra-ordenações previstas no artigo 21.º-A, sendo os limites mínimos e máximos previstos no correspondente tipo legal reduzidos a metade.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -537,6 +593,8 @@ b) Que o agente pratique o facto no seu próprio interesse e o representante act
 
 3 - As pessoas colectivas, sociedades e outras entidades referidas no n.º 1 respondem solidariamente, nos termos da lei civil, pelo pagamento das coimas em que forem condenados os agentes das infracções previstas no presente diploma, nos termos dos números anteriores.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
@@ -549,6 +607,8 @@ b) Que o agente pratique o facto no seu próprio interesse e o representante act
 
 3 - Sem prejuízo do disposto no n.º 3 do artigo anterior, a responsabilidade das entidades referidas no n.º 1 não exclui a responsabilidade individual dos respectivos agentes.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
@@ -558,6 +618,8 @@ b) Que o agente pratique o facto no seu próprio interesse e o representante act
 1 - Às contra-ordenações referidas no artigo 16.º são aplicáveis coimas entre 10000$00 e 5000000$00.
 
 2 - As coimas aplicáveis às pessoas colectivas e equiparadas nos termos do artigo anterior podem elevar-se até ao triplo do máximo previsto para a respectiva contra-ordenação, em caso de dolo, e até ao dobro, em caso de negligência.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -576,6 +638,8 @@ b) 30% para a entidade que proceder à instrução do processo;
 c) 40% para a IGP.
 
 3 - A distribuição pelas instituições do Ministério da Defesa Nacional com responsabilidades em matéria de fiscalização da pesca das receitas que lhes são consignadas nos termos do número anterior é da competência do Ministro da Defesa Nacional.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -695,6 +759,8 @@ n) (Revogada).
 
 7 - Se o mesmo facto constituir simultaneamente crime e contra-ordenação, será o agente punido a título de crime, sem prejuízo das sanções acessórias previstas para a contra-ordenação.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Alterado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 40/2017 - Diário da República n.º 67/2017, Série I de 2017-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2017-106824982), em vigor a partir de 2017-04-05
@@ -705,6 +771,8 @@ n) (Revogada).
 
 A determinação da medida da coima faz-se em função da gravidade da contra-ordenação, da culpa, da situação económica do agente e do benefício económico que este retirou da prática da infracção, bem como dos antecedentes do infractor relativamente ao não cumprimento das disposições do presente diploma e dos seus regulamentos.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
@@ -714,6 +782,8 @@ A determinação da medida da coima faz-se em função da gravidade da contra-or
 1 - No caso de se tratar de infractor sem qualquer antecedente no respectivo registo individual, poderá este proceder ao pagamento voluntário pelo mínimo legal da coima prevista para a respectiva infracção, até ao limite do prazo que lhe vier a ser fixado para o exercício do direito de audição e defesa.
 
 2 - O pagamento voluntário da coima não exclui a possibilidade de aplicação de sanções acessórias.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -751,6 +821,8 @@ h) Devolução dos espécimes de culturas, apanhados, capturados, transportados 
 
 7 - Sem prejuízo do disposto nos números anteriores, serão destruídos os bens declarados perdidos a título de sanção acessória que não estiverem em conformidade com os requisitos ou características legalmente estabelecidos.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
@@ -771,6 +843,8 @@ d) A coação, a falsificação, as falsas declarações, a simulação ou outro
 
 3 - A qualificação de uma infração como grave determina a aplicação dos pontos previstos no anexo ao presente decreto-lei.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 10/2017 - Diário da República n.º 7/2017, Série I de 2017-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2017-105711870), em vigor a partir de 2017-01-15, produz efeitos a partir de 2017-01-01
@@ -784,6 +858,8 @@ d) A coação, a falsificação, as falsas declarações, a simulação ou outro
 3 - O pedido de autorização de aquisição ou de afretamento da embarcação deve ser acompanhado de um certificado do número de pontos aplicados à licença da embarcação em causa por forma a assegurar que o interessado na aquisição ou no afretamento tem conhecimento dos pontos aplicados.
 
 4 - O certificado referido no número anterior é requerido pelo interessado na venda ou no afretamento da embarcação de pesca e junto ao respetivo pedido de autorização.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -809,6 +885,8 @@ d) Participação em pescaria abrangida por um regime de rótulo ecológico conc
 
 5 - São, ainda, anulados todos os pontos aplicados à licença de pesca da embarcação que não cometam outra contraordenação qualificada como infração grave, no prazo de três anos, contados a partir da data da prática da última contraordenação qualificada como tal.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 10/2017 - Diário da República n.º 7/2017, Série I de 2017-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2017-105711870), em vigor a partir de 2017-01-15, produz efeitos a partir de 2017-01-01
@@ -816,6 +894,8 @@ d) Participação em pescaria abrangida por um regime de rótulo ecológico conc
 ###### Artigo 22.º-D — Efeitos da aplicação de pontos
 
 Quanto aos efeitos da aplicação de pontos, rege o disposto nos artigos 129.º e seguintes do Regulamento de Execução (UE) n.º 404/2011, da Comissão, de 8 de abril de 2011, alterado pelo Regulamento de Execução (UE) n.º 2015/1962, da Comissão, de 28 de abril de 2015.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -843,6 +923,8 @@ d) A partir de 130 pontos - 12 meses.
 
 6 - No caso das embarcações com comprimento fora-a-fora até 12 metros, sendo o capitão simultaneamente proprietário da embarcação com licença de pesca, só são aplicados pontos, pela prática de contraordenação qualificada como infração grave, ao capitão.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 10/2017 - Diário da República n.º 7/2017, Série I de 2017-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2017-105711870), em vigor a partir de 2017-01-15, produz efeitos a partir de 2017-01-01
@@ -850,6 +932,8 @@ d) A partir de 130 pontos - 12 meses.
 ###### Artigo 22.º-F — Direito subsidiário
 
 Em tudo o que não encontrar disposto no presente Decreto-Lei, aplicam-se subsidiariamente as disposições do Regulamento (CE) n.º 1224/2009, do Conselho, de 20 de novembro de 2009, alterado pelos Regulamentos (UE) n.os 1379/2013 e 1380/2013, do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, 1385/2013, do Conselho, de 17 de dezembro de 2013, 508/2014, do Parlamento Europeu e do Conselho, de 15 de maio de 2014 e 2015/812, do Parlamento Europeu e do Conselho, de 20 de maio de 2015, e no Regulamento de Execução (UE) n.º 404/2011, da Comissão, de 8 de abril de 2011, alterado pelo Regulamento de Execução (UE) 2015/1962, da Comissão, de 28 de abril de 2015.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -871,6 +955,8 @@ d) Quando os factos ilícitos tenham sido detectados através do sistema de moni
 
 3 - Compete ao Diretor-Geral de Recursos Naturais, Segurança e Serviços Marítimos, sempre que estejam em causa contraordenações previstas no Anexo, suscetíveis de serem qualificadas como infrações graves, a aplicação de coimas e sanções acessórias, bem como aplicar o sistema de pontos, assegurando ainda a centralização do respetivo registo e informação.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 10/2017 - Diário da República n.º 7/2017, Série I de 2017-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2017-105711870), em vigor a partir de 2017-01-15, produz efeitos a partir de 2017-01-01
@@ -878,6 +964,8 @@ d) Quando os factos ilícitos tenham sido detectados através do sistema de moni
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
 #### Secção II — Das contra-ordenações em especial
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -889,6 +977,8 @@ a) Por embarcações de Estados não membros da Comunidade Económica Europeia s
 
 b) Por embarcações de Estados membros da Comunidade Económica Europeia em infracção aos regulamentos comunitários, bem como às disposições do Tratado de Adesão à Comunidade que definam as regras de acesso às águas nacionais.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
@@ -897,6 +987,8 @@ b) Por embarcações de Estados membros da Comunidade Económica Europeia em inf
 
 Constitui contra-ordenação punível com coima até 250000$00 a falta dos registos obrigatórios de actividade da pesca estabelecidos pela legislação comunitária ou pela legislação nacional, nomeadamente a falta de preenchimento ou o preenchimento viciado dos diários de pesca.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
@@ -904,6 +996,8 @@ Constitui contra-ordenação punível com coima até 250000$00 a falta dos regis
 ###### Artigo 26.º — Regime sancionatório especial das contra-ordenações
 
 Os regulamentos de execução do presente diploma definirão o regime sancionatório especial das infracções ao que neles for estabelecido e às disposições dos regulamentos da Comunidade Económica Europeia aplicáveis ao exercício da pesca marítima e das culturas marinhas.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -925,6 +1019,8 @@ Os regulamentos de execução do presente diploma definirão o regime sancionat�
 
 7 - O disposto no número anterior aplica-se aos elementos de prova obtidos através de aparelhos, instrumentos ou equipamentos utilizados nos termos legais, nomeadamente os recolhidos através do sistema de monitorização contínua da actividade da pesca (MONICAP).
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
@@ -935,17 +1031,23 @@ Os regulamentos de execução do presente diploma definirão o regime sancionat�
 
 2 - É correspondentemente aplicável, com as necessárias adaptações, o disposto no artigo anterior.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
 #### Secção III — Do processo
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 ###### Artigo 27.º — Entidades competentes para a investigação e instrução
 
 A investigação e instrução dos processos de contra-ordenações previstas neste diploma são da competência das entidades mencionadas no n.º 1 do artigo 15.º que levantarem o auto de notícia, no âmbito das atribuições que lhes estejam legalmente cometidas relativamente a inspecção, vigilância e polícia, sem prejuízo do disposto no n.º 2 do mesmo artigo.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -960,6 +1062,8 @@ A investigação e instrução dos processos de contra-ordenações previstas ne
 3 - Enquanto os bens se mantiverem apreendidos, é permitido ao seu proprietário beneficiá-los ou conservá-los sob vigilância da autoridade à ordem da qual estiverem apreendidos, não sendo, todavia, esta responsável pelos prejuízos que possam resultar da falta de conveniente beneficiação ou conservação.
 
 4 - São ineficazes os negócios jurídicos que tenham por objecto bens apreendidos.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -985,6 +1089,8 @@ c) Requerimento do respectivo dono ou detentor para que estes sejam alienados.
 
 6 - Quando razões de economia nacional o justifiquem e não haja prejuízo para a saúde do consumidor, o membro do Governo que tiver a seu cargo o sector das pescas poderá determinar que os bens apreendidos sejam aproveitados para os fins e nas condições que estabelecer.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
@@ -995,6 +1101,8 @@ c) Requerimento do respectivo dono ou detentor para que estes sejam alienados.
 
 2 - Sem prejuízo do disposto no número anterior, serão destruídos os bens declarados perdidos a título de sanção acessória que não estiverem em conformidade com os requisitos ou características legalmente estabelecidos.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
@@ -1002,6 +1110,8 @@ c) Requerimento do respectivo dono ou detentor para que estes sejam alienados.
 ###### Artigo 31.º — Garantia de pagamento
 
 Constituem garantias de pagamento da coima, custas e demais encargos legais os bens apreendidos aos agentes infractores ou o valor correspondente.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -1019,6 +1129,8 @@ Constituem garantias de pagamento da coima, custas e demais encargos legais os b
 
 5 - A infracção será levada ao conhecimento do Estado de bandeira do responsável pela mesma.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
@@ -1028,6 +1140,8 @@ Constituem garantias de pagamento da coima, custas e demais encargos legais os b
 1 - São declaradas perdidas a favor do Estado as mercadorias e quaisquer quantias apreendidas no processo, se não reclamadas no prazo de dois meses a contar da notificação do despacho ou decisão que ordenar a sua entrega.
 
 2 - A notificação a que se refere o n.º 1 conterá advertência de que, em caso de não haver reclamação, os bens serão declarados perdidos a favor do Estado.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -1041,15 +1155,21 @@ Constituem garantias de pagamento da coima, custas e demais encargos legais os b
 
 3 - Nos processos em que deva ser apreciada a responsabilidade de qualquer arguido é sempre junta uma cópia dos registos que lhe digam respeito, podendo o interessado ter acesso ao seu registo sempre que o solicite.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
 ### Capítulo VI — Disposições finais
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 ###### Artigo 33.º — Direito de visita
 
 No exercício das suas atribuições e a fim de assegurar o cumprimento da legislação em vigor, as entidades com poderes de fiscalização referidas no artigo 15.º poderão visitar quaisquer embarcações de pesca atracadas em portos, no mar, em estuários, rias, lagoas costeiras ou rios, bem como nos estabelecimentos de aquicultura e conexos, locais de descarga de pescado, lotas, postos de vendagem, nas áreas dos portos de pesca e em todos os locais ou estabelecimentos relevantes para o controlo do cumprimento das medidas de defesa e conservação dos recursos piscatórios.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -1080,6 +1200,8 @@ i) A competência prevista no artigo 13.º, relativamente a agentes económicos 
 2 - Sempre que estejam em causa outros interesses pesqueiros específicos das Regiões Autónomas, o membro do Governo que tiver a seu cargo o sector das pescas, no exercício das competências que lhe são cometidas pelo presente diploma, consultará previamente os órgãos de governo próprio daquelas Regiões.
 
 3 - (Revogado).
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Alterado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
@@ -1135,9 +1257,13 @@ Decreto-Lei n.º 52/85, de 1 de Março.
 
 3 - Quando as disposições legais remeterem para os preceitos legais revogados por este decreto-lei, entende-se que a remissão valerá para as correspondentes disposições deste diploma, salvo se a interpretação daquelas impuser solução diferente.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 ###### Artigo 36.º — Entrada em vigor
 
 O presente diploma entra em vigor 30 dias após a sua publicação.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 Visto e aprovado em Conselho de Ministros de 9 de Abril de 1987. - Aníbal António Cavaco Silva - Leonardo Eugénio Ramos Ribeiro de Almeida - Miguel José Ribeiro Cadilhe - Luís Francisco Valente de Oliveira - Mário Ferreira Bastos Raposo - Álvaro Roque de Pinho Bissaia Barreto - Fernando Augusto dos Santos Martins - João Maria Leitão de Oliveira Martins.
 
@@ -1151,8 +1277,12 @@ Referendado em 8 de Junho de 1987.
 
 O Primeiro-Ministro, Aníbal António Cavaco Silva.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
+
 ## Anexo — (a que se refere o n.º 3 do artigo 22.º-A)
 
 (ver documento original)
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2027-01-01
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 10/2017 - Diário da República n.º 7/2017, Série I de 2017-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2017-105711870), em vigor a partir de 2017-01-15, produz efeitos a partir de 2017-01-01

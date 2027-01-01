@@ -90,6 +90,10 @@ relationships:
   target: pt:dre:1193730359:por
   label: null
   source: null
+- type: cited_by
+  target: pt:dre:1208661811:por
+  label: null
+  source: null
 - type: cites
   target: celex:32021R2115
   label: null

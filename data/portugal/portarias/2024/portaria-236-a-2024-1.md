@@ -43,7 +43,7 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2025-04-16'
+  consolidation_date: '2027-01-01'
 version_history:
   file: portaria-236-a-2024-1.versoes.json
   count: 3
@@ -153,7 +153,7 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-12-20T10:09:42Z'
+  checked_at: '2027-01-01T08:59:09Z'
   warnings: []
   errors: []
 ---
@@ -292,11 +292,13 @@ g) Subsídio de apoio ao cuidador informal principal.
 
 3 - Os contratos de crédito garantidos pelo Estado devem ser celebrados entre os mutuários e a instituição após a data da adesão ao Protocolo e da assinatura da Garantia referidos no número anterior.
 
-4 - Para beneficiar da garantia pessoal concedida pelo Estado, os contratos de crédito entre as instituições e os mutuários devem ser formalizados até ao dia 31 de dezembro de 2026.
+4 - Para beneficiar da garantia pessoal concedida pelo Estado, os contratos de crédito entre as instituições e os mutuários devem ser formalizados até ao dia 31 de dezembro de 2027.
 
 5 - O prazo referido no número anterior pode ser prorrogado após avaliação do impacto da medida.
 
 > Nota: [Artigo 3.º, Portaria n.º 187/2025/1 - Diário da República n.º 74/2025, Série I de 2025-04-15](https://diariodarepublica.pt/dr/detalhe/portaria/187-2025-915072122) Para efeitos de adesão ao Protocolo das instituições a que se refere a alínea b) do n.º 1 do artigo 1.º da presente Portaria, o prazo a que se refere o n.º 1 do presente artigo conta-se a partir de 16/04/2025.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 564/2026/1 - Diário da República n.º 240/2026, Série I de 2026-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/564-2026-1204392196), em vigor a partir de 2027-01-01.
 
 ###### Artigo 6.º — Modalidade da garantia
 

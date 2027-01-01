@@ -41,7 +41,7 @@ version:
   kind: consolidated
   label: Versão consolidada pelo DRE
   language: por
-  consolidation_date: '2022-01-01'
+  consolidation_date: '2027-01-01'
 version_history:
   file: decreto-lei-63-2019.versoes.json
   count: 3
@@ -183,16 +183,12 @@ derived_material:
   notes: Markdown gerado a partir dos fragmentos consolidados do DRE; as versões anteriores estão no ficheiro de versões.
 validation:
   status: validated
-  checked_at: '2026-11-20T13:50:00Z'
+  checked_at: '2027-01-01T08:59:06Z'
   warnings: []
   errors: []
 ---
 
 # Decreto-Lei n.º 63/2019
-
-Decreto-Lei n.º 63/2019
-
-de 16 de maio
 
 A revisão do regime jurídico aplicável às instituições que se dedicam à investigação científica e desenvolvimento tecnológico, aprovado pelo Decreto-Lei n.º 125/99, de 20 de abril, na sua redação atual, é um dos desígnios do XXI Governo Constitucional, que tem consagração no Programa do Governo.
 
@@ -240,11 +236,17 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ### Capítulo I — Disposição gerais
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 1.º — Objeto
 
 O presente decreto-lei estabelece o regime jurídico das instituições que se dedicam à investigação e desenvolvimento (I&D) e demais intervenientes no sistema nacional de ciência e tecnologia, define os princípios gerais da respetiva avaliação e financiamento, e regula a valorização, acesso e divulgação do conhecimento.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 2.º — Definições
 
@@ -272,7 +274,11 @@ vi) No planeamento e gestão dos aspetos científicos e técnicos das atividades
 
 vii) Na preparação, divulgação e publicação de resultados científicos.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ### Capítulo II — Princípios da investigação e desenvolvimento
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 3.º — Liberdade de investigação
 
@@ -280,15 +286,21 @@ vii) Na preparação, divulgação e publicação de resultados científicos.
 
 2 - As instituições de I&D privadas gozam de liberdade de auto-organização, de autorregulação, de determinação dos seus objetivos e de escolha dos seus projetos de investigação.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 4.º — Responsabilidade
 
 1 - A responsabilidade é indissociável da liberdade de investigação.
 
 2 - As instituições de I&D são responsáveis pelas consequências da divulgação ou não divulgação dos resultados da sua atividade de I&D, sempre que estiverem em causa questões relevantes para a segurança ou saúde públicas.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 5.º — Capacitação científica
 
 As instituições de I&D devem contribuir para capacitação científica da sociedade, através da formação e valorização social de recursos humanos dedicados à investigação, em articulação com as instituições de ensino superior.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 6.º — Promoção do emprego científico
 
@@ -296,15 +308,21 @@ As instituições de I&D devem contribuir para capacitação científica da soci
 
 2 - As instituições de I&D devem promover a formação profissional do pessoal que nelas exerça a sua atividade profissional, fomentando, pelos meios mais adequados, a sua constante valorização pessoal, profissional e cultural.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 7.º — Integridade
 
 1 - As instituições de I&D e os investigadores devem pautar a sua atividade pela integridade institucional e individual, em conformidade com princípios orientadores das melhores práticas científicas internacionais, adotando os procedimentos adequados à sua efetivação.
 
 2 - No desenvolvimento da sua atividade, as instituições de I&D e os investigadores devem considerar, designadamente, as melhores práticas de conduta e os padrões éticos fundamentais reconhecidos e adequados à sua área científica, incluindo a responsabilidade social da investigação, a utilização de financiamento público de acordo com os princípios da economia, eficiência e eficácia e o combate ativo à fraude académica e científica.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 8.º — Ciência aberta
 
 As instituições de I&D devem contribuir para uma ciência aberta, de acordo com as melhores práticas internacionais, garantindo o acesso livre e aberto do público ao conhecimento científico e promovendo o envolvimento e interação com a sociedade.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 9.º — Promoção da cultura científica e tecnológica
 
@@ -322,15 +340,21 @@ e) Fomento da participação do público em atividades de I&D e na conceção de
 
 f) Disponibilização ao público das estruturas e infraestruturas de apoio à produção do conhecimento, nomeadamente arquivos, bibliotecas, repositórios digitais e laboratórios.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 10.º — Cooperação
 
 1 - As instituições de I&D devem promover formas de cooperação com as entidades relevantes, de âmbito nacional e internacional, como forma de potenciar a criação e disseminação do conhecimento e das suas atividades de I&D.
 
 2 - As entidades que integram o sistema nacional de ciência e tecnologia podem associar-se entre si, designadamente de modo a partilhar recursos humanos e materiais e a desenvolver estratégias conjuntas de afirmação nacional e internacional.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 11.º — Promoção da língua portuguesa
 
 As instituições de I&D devem contribuir para a difusão internacional da língua portuguesa como língua de trabalho em ciência, em paralelo com as práticas correntes de internacionalização e de colaboração internacional, nomeadamente através do apoio à formação avançada de investigadores no âmbito da Comunidade dos Países de Língua Portuguesa.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 12.º — Internacionalização
 
@@ -338,13 +362,21 @@ As instituições de I&D devem contribuir para a difusão internacional da líng
 
 2 - A participação nacional em organizações internacionais de ciência e tecnologia deve ser apoiada, promovida e divulgada no meio científico, académico e empresarial, fomentando a criação e o crescimento de empresas de base científica e tecnológica e o estabelecimento de parcerias internacionais estratégicas, em todas as áreas do conhecimento.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 13.º — Interação entre o conhecimento e a inovação
 
 As instituições de I&D devem, sempre que possível, implementar mecanismos e meios diversificados de interface que permitam a valorização social e económica do conhecimento e a sua utilização no estímulo à inovação, sem prejuízo da natureza dinâmica, interativa e não linear da interação entre a produção, a difusão de conhecimento e a inovação.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ### Capítulo III — Intervenientes no sistema nacional de ciência e tecnologia
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 14.º — Sistema nacional de ciência e tecnologia
 
@@ -366,6 +398,8 @@ d) As infraestruturas de ciência e tecnologia;
 
 e) As redes e consórcios de ciência e tecnologia.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 126-B/2021 - Diário da República n.º 253/2021, 2º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-b-2021-176907547), em vigor a partir de 2022-01-01
 
 ###### Artigo 15.º — Instituições de investigação e desenvolvimento
@@ -378,6 +412,8 @@ e) As redes e consórcios de ciência e tecnologia.
 
 4 - A aplicação do regime previsto no presente decreto-lei aos laboratórios do Estado e às instituições de ensino superior faz-se no respeito pela sua autonomia legal e constitucionalmente prevista.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 16.º — Unidades de investigação e desenvolvimento
 
 1 - A base da organização do sistema científico e tecnológico nacional são as unidades de I&D.
@@ -385,6 +421,8 @@ e) As redes e consórcios de ciência e tecnologia.
 2 - As unidades de I&D são compostas por recursos humanos, equipamentos e infraestruturas técnicas que se dedicam à I&D, formação e disseminação científica e tecnológica.
 
 3 - Uma instituição de I&D pode integrar uma ou mais unidades de I&D.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 17.º — Laboratórios do Estado
 
@@ -395,6 +433,8 @@ e) As redes e consórcios de ciência e tecnologia.
 3 - Os laboratórios do Estado gozam de autonomia administrativa e financeira.
 
 4 - Os laboratórios do Estado são formalmente consultados pelo Governo sobre a definição dos programas e instrumentos da política científica e tecnológica nacional.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 18.º — Laboratórios associados
 
@@ -430,6 +470,8 @@ b) Implicar a alteração dos termos do contrato-programa referido no número an
 
 8 - Os laboratórios associados são formalmente consultados pelo Governo sobre a definição dos programas e instrumentos da política científica e tecnológica nacional.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 19.º — Laboratório colaborativo
 
 1 - Os laboratórios colaborativos são instituições de I&D que têm como objetivo principal a colaboração dos seus membros na prossecução de agendas comuns de investigação e de inovação de curto e médio prazo, orientadas para a criação de emprego qualificado e de valor económico e social.
@@ -454,6 +496,8 @@ e) A criação de novas centralidades para atividades de I&D em todo o territór
 
 6 - No decurso do período de vigência do estatuto de laboratório colaborativo, é realizada uma avaliação do desempenho da instituição beneficiária na prossecução da agenda a que se vinculou, a qual pode implicar a alteração dos termos do contrato-programa referido no n.º 4 ou a revogação do estatuto.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 20.º — Centros de tecnologia e inovação
 
 1 - Os centros de tecnologia e inovação, adiante CTI, são as entidades que atuam no espaço intermédio do sistema de inovação e que se dedicam à produção, difusão e transmissão de conhecimento, orientado para as empresas e para a criação de valor económico, contribuindo para a prossecução de objetivos de política pública e para o incremento do valor acrescentado e a qualificação da oferta nacional.
@@ -468,6 +512,8 @@ e) A criação de novas centralidades para atividades de I&D em todo o territór
 
 6 - (Revogado.)
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 126-B/2021 - Diário da República n.º 253/2021, 2º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-b-2021-176907547), em vigor a partir de 2022-01-01
 
 ###### Artigo 21.º — Infraestruturas de ciência e tecnologia
@@ -479,6 +525,8 @@ e) A criação de novas centralidades para atividades de I&D em todo o territór
 3 - A criação de infraestruturas de ciência e tecnologia e a sua inclusão no roteiro nacional de infraestruturas científicas pode ser promovida por iniciativa do Governo, através de despacho do membro do Governo responsável pela área da ciência e tecnologia, ouvidas as instituições de I&D.
 
 4 - A criação e o funcionamento de infraestruturas de ciência e tecnologia podem ser financiados por contratos-programa de financiamento plurianual, nos termos do artigo 45.º
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 22.º — Redes e consórcios de ciência e tecnologia
 
@@ -494,7 +542,11 @@ e) A criação de novas centralidades para atividades de I&D em todo o territór
 
 6 - As redes e consórcios de ciência e tecnologia podem celebrar contratos-programa de financiamento plurianual, nos termos do artigo 45.º
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 #### Secção II — Organização interna das instituições de investigação e desenvolvimento
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 23.º — Órgãos das instituições de investigação e desenvolvimento
 
@@ -526,11 +578,15 @@ f) Comissão paritária, sem prejuízo do disposto no n.º 4 do artigo 29.º
 
 5 - As leis orgânicas ou os estatutos das instituições de I&D regulam a composição de cada órgão, bem como a duração dos mandatos dos seus membros e a respetiva forma de designação, podendo prever a existência de outros órgãos além dos órgãos referidos nos números anteriores.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 24.º — Direção
 
 1 - Aos órgãos de direção das instituições de I&D compete a direção, gestão e administração da instituição, bem como, no caso dos laboratórios do Estado e de outras instituições de I&D públicas, a ligação com a respetiva tutela.
 
 2 - Atendendo ao caráter eminentemente técnico das respetivas funções, os cargos dirigentes das instituições de I&D públicas devem ser exercidos por especialistas de reconhecido mérito, nacionais ou estrangeiros, sem prejuízo do disposto na Lei n.º 2/2004, de 15 de janeiro, na sua redação atual.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 25.º — Conselho científico
 
@@ -539,6 +595,8 @@ f) Comissão paritária, sem prejuízo do disposto no n.º 4 do artigo 29.º
 2 - Compete ao conselho científico aprovar o seu regimento e emitir parecer sobre o orçamento, o plano e o relatório anual de atividades da instituição.
 
 3 - A lei orgânica, os estatutos da instituição de I&D ou o regimento do conselho científico devem assegurar que este órgão funciona de forma eficiente, podendo designadamente prever o seu funcionamento em secções ou a existência de uma comissão coordenadora do conselho científico quando o número de elementos que o compõem o justifique.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 26.º — Órgão de avaliação interna
 
@@ -554,6 +612,8 @@ f) Comissão paritária, sem prejuízo do disposto no n.º 4 do artigo 29.º
 
 6 - Nos laboratórios do Estado e nos laboratórios associados em que sejam dominantes as atividades de desenvolvimento de apoio às empresas, as respetivas leis orgânicas ou estatutos podem prever ainda outros mecanismos de participação de entidades e individualidades representativas do setor empresarial.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 27.º — Conselho de orientação
 
 1 - Junto da direção dos laboratórios do Estado funciona um conselho de orientação, integrado por:
@@ -565,6 +625,8 @@ b) Um representante do membro do Governo responsável pela área da ciência e t
 c) Representantes de outros membros do Governo responsáveis por áreas relacionadas com a área de atividade do laboratório do Estado.
 
 2 - Ao conselho de orientação compete o acompanhamento da atividade do laboratório do Estado, devendo, em especial, apoiar a direção na conceção, enquadramento e execução das ações necessárias à concretização das missões que lhe forem atribuídas pelo Governo, dirigindo àquela, para o efeito, os pareceres e as recomendações que entenda formular ou que por ela lhe forem solicitados.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 28.º — Órgão de fiscalização
 
@@ -582,6 +644,8 @@ d) Participar às entidades competentes as irregularidades que detetar;
 
 e) Exercer as demais competências que lhe sejam atribuídas por lei e pronunciar-se sobre todas as questões que lhe sejam submetidas pelos órgãos competentes da instituição de I&D.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 29.º — Comissão paritária
 
 1 - A comissão paritária é constituída por membros eleitos pelos representantes dos trabalhadores da instituição e por membros designados pela direção da mesma, em número idêntico, que é estabelecido nas leis orgânicas das instituições.
@@ -592,11 +656,17 @@ e) Exercer as demais competências que lhe sejam atribuídas por lei e pronuncia
 
 4 - As leis orgânicas dos laboratórios do Estado podem prever, em alternativa ao modelo estabelecido nos números anteriores, outros modos de audição dos trabalhadores sobre as matérias referidas no número anterior.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 30.º — Confidencialidade
 
 A participação de especialistas ou individualidades externas às instituições de I&D, para o exercício de funções de aconselhamento e avaliação, pode ser condicionada à assunção de deveres de confidencialidade e reserva no que respeita às informações que lhes sejam prestadas ou a que tenham acesso.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 #### Secção III — Representação institucional
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 31.º — Conselho Nacional de Ciência, Tecnologia e Inovação
 
@@ -644,23 +714,33 @@ f) Comissões temáticas, em qualquer área do conhecimento, integrando investig
 
 8 - O CNCTI aprova o seu regimento.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 126-B/2021 - Diário da República n.º 253/2021, 2º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-b-2021-176907547), em vigor a partir de 2022-01-01
 
 ###### Artigo 32.º — Colaboração nos debates parlamentares
 
 O CNCTI deve colaborar nos debates parlamentares em matéria de ciência, tecnologia e inovação, sempre que para tal seja solicitado pela Assembleia da República.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ### Capítulo IV — Difusão e promoção da ciência e tecnologia
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 33.º — Difusão e promoção de ciência e tecnologia
 
 As instituições de I&D e os centros de difusão e promoção de ciência e tecnologia devem promover a cultura científica na sociedade, valorizando a identidade e herança cultural e o património científico e tecnológico, designadamente através da comunicação e disseminação da ciência e tecnologia e da educação para a experimentação.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 34.º — Ciência Viva - Agência Nacional para a Cultura Científica e Tecnológica
 
 1 - A Ciência Viva - Agência Nacional para a Cultura Científica e Tecnológica (Ciência Viva) é a associação de direito privado, com utilidade pública, responsável pela execução de políticas públicas de difusão do ensino experimental das ciências, de promoção da cultura científica e tecnológica e de apoio aos museus e centros de ciência.
 
 2 - Deve ser celebrado com a Ciência Viva um contrato-programa de financiamento plurianual, nos termos do artigo 45.º
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 35.º — Redes Ciência Viva
 
@@ -684,7 +764,11 @@ f) Promover a salvaguarda, valorização, divulgação, acesso e fruição do se
 
 4 - Os vários tipos de Redes Ciência Viva devem dispor de recursos financeiros e humanos adequados à sua dimensão, garantindo a sua sustentabilidade e o desenvolvimento da sua atividade.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ### Capítulo V — Avaliação da ciência e tecnologia
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 36.º — Avaliação da ciência e tecnologia
 
@@ -695,6 +779,8 @@ f) Promover a salvaguarda, valorização, divulgação, acesso e fruição do se
 a) Dispor de mecanismos regulares de autoavaliação e de acompanhamento interno do seu desempenho científico;
 
 b) Ser objeto de avaliação externa, a promover pelo Estado, nos termos previstos no presente capítulo.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 37.º — Princípios fundamentais da avaliação
 
@@ -714,6 +800,8 @@ f) Respeitar a legislação em vigor sobre proteção de dados pessoais.
 
 2 - Quando o número de interessados a ouvir em audiência prévia seja de tal modo elevado que a torne impraticável, esta é substituída por consulta pública com a duração máxima de 10 dias, através da divulgação do projeto de decisão e demais elementos necessários para que os interessados possam conhecer todas as matérias de facto e de direito relevantes para a decisão.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 38.º — Avaliação externa
 
 1 - A avaliação externa das instituições de I&D é um exercício de avaliação que versa sobre as atividades científicas e tecnológicas desenvolvidas num determinado período de tempo e sobre a estratégia de investigação e de desenvolvimento adotada.
@@ -727,6 +815,8 @@ f) Respeitar a legislação em vigor sobre proteção de dados pessoais.
 5 - O processo de avaliação tem por base, designadamente, candidaturas, relatórios de atividades, nas suas componentes científica e financeira, visitas de avaliação e a audição dos responsáveis ou de outros elementos da instituição de I&D.
 
 6 - Sem prejuízo de eventuais avaliações externas promovidas pelas áreas setoriais, compete ao membro do Governo responsável pela área da ciência e tecnologia assegurar que os laboratórios do Estado e as instituições públicas de I&D são objeto de um exercício sistemático e coerente de avaliação periódica e independente, regido pelo princípio da colaboração das instituições avaliadas, adotando sempre as melhores práticas internacionais de avaliação e a sua relação com o financiamento público dessas instituições.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 39.º — Fatores de avaliação
 
@@ -746,9 +836,15 @@ e) O plano de atividades e estratégia de desenvolvimento científico e tecnoló
 
 3 - Quando o processo de avaliação conduzir à conclusão de que a qualidade das atividades de I&D é insuficiente, pode ser determinada a suspensão ou a cessação do financiamento público que, para esse fim, tenha sido atribuído.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ### Capítulo VI — Recursos humanos e financeiros
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 #### Secção I — Recursos humanos
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 40.º — Recursos humanos
 
@@ -770,11 +866,17 @@ f) Acordo de colaboração e acordo de consórcio entre instituições de I&D ou
 
 3 - Quando uma instituição de I&D não tenha personalidade jurídica, deve a respetiva instituição de acolhimento dispor dos recursos humanos especificamente dedicados à atividade de I&D, nos termos do disposto n.º 1.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 41.º — Mobilidade de recursos humanos
 
 A gestão dos recursos humanos das instituições de I&D e a sua afetação a programas e projetos de I&D pode incluir, para além dos mecanismos gerais de mobilidade, mecanismos especiais de mobilidade e a mobilidade entre as carreiras docentes do ensino superior e a carreira de investigação, nos termos da lei.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 #### Secção II — Recursos financeiros
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 42.º — Financiamento público da ciência, tecnologia e inovação
 
@@ -785,6 +887,8 @@ A gestão dos recursos humanos das instituições de I&D e a sua afetação a pr
 3 - Os procedimentos concursais para atribuição de financiamento público devem ser periódicos e regulares, sujeitos à disponibilidade de fundos.
 
 4 - A divulgação pública de planos nos sítios das entidades financiadoras na Internet deve ocorrer até 1 de outubro de cada ano, reportando-se aos anos seguintes.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 43.º — Objetivos do financiamento público
 
@@ -802,6 +906,8 @@ d) A aquisição, melhoria e desenvolvimento de equipamentos e infraestruturas d
 
 3 - Devem ser promovidas estratégias que permitam aumentar a escala e a intensidade do financiamento para I&D e para a ciência, a tecnologia e o ensino superior em todas as áreas setoriais e de atividade pública.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 44.º — Otimização do financiamento público das instituições de investigação e desenvolvimento
 
 1 - As instituições de I&D devem utilizar o financiamento público de que são beneficiárias de acordo com os princípios da economia, eficiência e eficácia.
@@ -809,6 +915,8 @@ d) A aquisição, melhoria e desenvolvimento de equipamentos e infraestruturas d
 2 - Sempre que se verifique que as instalações, equipamentos ou outros recursos obtidos com financiamento público não estão a ser utilizados de acordo com os princípios referidos no número anterior, o membro do Governo responsável pela área setorial deve assegurar a eficaz utilização daquelas instalações, equipamentos ou recursos.
 
 3 - Quando não for possível ultrapassar a razão da utilização não adequada referida no número anterior, o membro do Governo aí referido pode determinar a reafetação a outras instituições de I&D das instalações, equipamentos e recursos obtidos através do financiamento público concedido.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 45.º — Contratos-programa
 
@@ -840,7 +948,11 @@ b) O compromisso do laboratório colaborativo em garantir o desenvolvimento de c
 
 5 - Podem ser celebrados contratos-programa para o financiamento plurianual de infraestruturas e redes e consórcios de ciência e tecnologia, os quais devem especificar os elementos previstos no n.º 1.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ### Capítulo VII — Observação e registo
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 46.º — Registo e análise de dados
 
@@ -848,13 +960,19 @@ b) O compromisso do laboratório colaborativo em garantir o desenvolvimento de c
 
 2 - Os dados recolhidos e produzidos sobre ciência e tecnologia no âmbito do sistema referido no número anterior são facultados ao Instituto Nacional de Estatística, I. P., para produção e divulgação de estatísticas oficiais, nos termos da Lei n.º 22/2008, de 13 de maio.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ### Capítulo VIII — Disposições finais
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 47.º — Instituições militares e policiais
 
 1 - O regime estabelecido no presente decreto-lei não se aplica às instituições de I&D de índole militar.
 
 2 - A aplicação do regime estabelecido no presente decreto-lei às instituições de I&D de índole policial deve salvaguardar as especificidades decorrentes da legislação aplicável a estas instituições.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 ###### Artigo 48.º — Norma revogatória
 
@@ -864,9 +982,13 @@ a) O Decreto-Lei n.º 125/99, de 20 de abril, na sua redação atual;
 
 b) O Decreto-Lei n.º 231/2015, de 12 de outubro.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
+
 ###### Artigo 49.º — Entrada em vigor
 
 O presente decreto-lei entra em vigor no dia seguinte ao da sua publicação.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.
 
 Visto e aprovado em Conselho de Ministros de 21 de fevereiro de 2019. - António Luís Santos da Costa - Mariana Guimarães Vieira da Silva - Ricardo Emanuel Martins Mourinho Félix - Pedro Gramaxo de Carvalho Siza Vieira - Manuel Frederico Tojal de Valsassina Heitor.
 
@@ -881,3 +1003,5 @@ Referendado em 7 de maio de 2019.
 O Primeiro-Ministro, António Luís Santos da Costa.
 
 112283718
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 210/2026 - Diário da República n.º 213/2026, Série I de 2026-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2026-1190370817), em vigor a partir de 2027-01-01.

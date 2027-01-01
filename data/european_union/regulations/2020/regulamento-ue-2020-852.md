@@ -125,6 +125,18 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:1208661808:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:1208661809:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:1208661810:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:176714555:por
   label: null
   source: null
