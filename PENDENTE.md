@@ -79,6 +79,14 @@ O `rag/indice/indice-0712.sqlite` (checkout principal) leva o OCR do DRE e o `st
 - **O servidor MCP (`mcp/servidor.py`)** passou a usar o `rag.pesquisa.abrir()` (18/12): o mesmo reranker da aplicação, a ler as perguntas.
 - **A leitura nova das revogações** só chega a quem usa a aplicação com uma versão nova, que é decisão do João (`reports/revogacoes-por-ler-no-indice.md`).
 
+## Leis dadas como alteradas por quem só as cita (24/12)
+
+`consolidacao/auditoria/alteracoes-por-prova.jsonl` tira o aviso «Texto original; alterado por …» a 70 dos 300 diplomas lidos (`rag/README.md`, secção com o mesmo nome). Por decidir ou fazer:
+
+- **Medir com LLM antes de publicar:** `cmp-003`, `sem-070`, `sem-073` e `cc-lit-011`. Nas duas `sem`, o aviso errado garantia o «não sei».
+- **Publicar:** a lista segue com a próxima publicação do índice, e só a lê quem tiver uma versão nova da aplicação. As duas são decisão do João.
+- **Os outros 230** ficam com o aviso. Nos grupos `b` e `c` (193) o aviso acusa o diploma errado, mas o texto pode mesmo estar desatualizado: precisam de um aviso próprio («altera outra lei; confirma a redação atual»), por desenhar.
+
 ## Jornal Oficial dos Açores: 364 textos novos no DRE, o resto nos números completos do site oficial (22/12)
 
 Está tudo em [`reports/acores-texto.md`](reports/acores-texto.md). O catálogo do DRE não tinha texto nem PDF em 20.150 dos 23.980 registos. O DRE pôs entretanto texto em 364.

@@ -216,6 +216,30 @@ def revogado_por_prova(documento: str, chave: str, data: str | None = None) -> d
     return linha
 
 
+ALTERACOES_POR_PROVA = "alteracoes-por-prova.jsonl"
+
+
+@functools.lru_cache(maxsize=1)
+def alteracoes_so_citadas() -> frozenset[tuple[str, str]]:
+    """Pares (diploma, alterador) em que o DRE regista uma alteração e o alterador só cita o diploma.
+
+    O DRE põe, por exemplo, a Lei n.º 58/2019 (proteção de dados) como alterada pelo Decreto-Lei n.º 157/2026, que
+    altera outro diploma e só a refere. O ficheiro tem os 300 diplomas lidos, com `documento`, `alterador`,
+    `decisao`, `grupo`, `motivo` e `prova`; só contam os de `decisao` «so_cita». Os de «fica» mantêm o aviso.
+    A exceção é do par: outro alterador do mesmo diploma continua a dar o aviso. Lê-se de onde se lê a
+    `revogados_por_prova`."""
+    for candidato in (PASTA_INDICE / ALTERACOES_POR_PROVA, RAIZ / "consolidacao" / "auditoria" / ALTERACOES_POR_PROVA):
+        if candidato.exists():
+            linhas = (json.loads(linha) for linha in candidato.read_text(encoding="utf-8").splitlines() if linha.strip())
+            return frozenset((r["documento"], r["alterador"]) for r in linhas if r["decisao"] == "so_cita")
+    return frozenset()
+
+
+def so_citado(documento: str, alterador: str) -> bool:
+    """O alterador que o DRE regista só cita o diploma, segundo a leitura do projeto (`alteracoes_so_citadas`)."""
+    return (documento, alterador) in alteracoes_so_citadas()
+
+
 def export_sqlite() -> Path:
     """O `exports/leis-portugal.sqlite`: na raiz, ou na pasta principal quando se corre numa worktree."""
     if os.environ.get("RAG_EXPORT"):

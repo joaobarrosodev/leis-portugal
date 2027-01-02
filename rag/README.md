@@ -1811,6 +1811,34 @@ O leitor de artigos (`avaliacao/comum.py`) deixou de juntar ao artigo anterior a
 
 Pormenor em `reports/revogacoes-por-ler-no-indice.md`.
 
+
+## Leis dadas como alteradas por quem só as cita (24/12/2026)
+
+O DRE regista, por exemplo, a Lei n.º 58/2019 (execução do RGPD) como alterada pelo Decreto-Lei n.º 157/2026, que altera o Decreto-Lei n.º 67/2020 e só a refere. A pesquisa avisava «Texto original; alterado por …» e, com IA no modo estrito, esse aviso torna a resposta em «não sei» (`rag.resposta.interpretar`).
+
+`consolidacao/auditoria/alteracoes-por-prova.jsonl` tem 300 diplomas em que a triagem automática não viu alteração ao texto e o DRE diz que todos os alteradores mudam outro diploma. Foram lidos um a um, por um só leitor (o Claude), com os sítios em que o alterador os refere:
+
+| Grupo | Diplomas | Aviso |
+|---|--:|---|
+| `e`: o alterador muda outro diploma e só cita este | 61 | sai |
+| `h`: o alterador trata de outro diploma com o mesmo número (outra região) | 9 | sai |
+| `a`: o alterador mexe na situação do diploma (extingue, renomeia, prorroga, retifica), ou não se exclui | 37 | fica |
+| `b`: o diploma deu redação a uma lei que o alterador volta a mudar | 149 | fica |
+| `c`: o diploma é sobretudo uma alteração, retificação ou prorrogação de outro | 44 | fica |
+
+**Porque não entram os 300.** Nos grupos `b` e `c`, o aviso acusa o diploma errado, mas o artigo que se mostraria pode ter a redação antiga de outra lei. Tirá-lo trocava um «não sei» por uma resposta que pode estar errada.
+
+`rag.fontes.so_citado` tira o aviso ao **par** (diploma, alterador): se o diploma for alterado por outro, o aviso volta. O índice e o `data/` não mudam. A lista lê-se da pasta do índice ou do repositório, e está nos `EXTRAS` do `rag.dados`: segue com a próxima publicação do índice.
+
+**Medido** com o índice em uso (o de 18/12) e sem LLM, antes e depois da lista:
+
+- **Os 300, artigo a artigo:** o aviso sai nos 1.714 artigos dos 70 diplomas e fica em todos os artigos dos outros 230. Os restantes avisos são iguais nos 300. Com uma resposta de IA simulada que cita o primeiro artigo, o modo estrito deixa de a recusar nos 70 e continua a recusá-la nos 230.
+- **Pesquisa da aplicação, 71 perguntas** (uma por diploma da lista, feita com uma epígrafe e o título, e a do RGPD em jornais oficiais, nomeando a Lei n.º 58/2019): a ordem, as notas e o artigo mostrado são iguais nas 71. O primeiro artigo levava o aviso em 69 e passa a não o levar em nenhuma. Os 5 avisos de diplomas fora da lista mantêm-se. Como as perguntas nomeiam o diploma, isto confirma a mudança, não mede a pesquisa.**
+- **Perguntas de avaliação:** as medições guardadas deste índice (1.298, 221 da UE e da 2.ª Série e 113 do Código Comercial) têm um diploma da lista em primeiro lugar, com o aviso, em 4 (`cmp-003`, `sem-070`, `sem-073` e `cc-lit-011`). Sem LLM, o aviso não entra na decisão de responder nem na ordem: as certas e os «não sei» não mudam. Não se voltaram a correr as 1.632.
+- **Por medir, com LLM:** a `sem-070` e a `sem-073` perguntam à Lei n.º 58/2019 o que está no RGPD, e a resposta certa é «não sei». Hoje o aviso errado garante esse «não sei» no modo estrito. Sem ele, depende de a IA reconhecer que os artigos não respondem. Correr estas quatro com chave antes de publicar.
+
+**Ressalvas:** a leitura é de um só leitor e viu os excertos à volta de cada citação, não o alterador inteiro. O aviso continua em cerca de 24.000 diplomas; numa amostra de 40 dos 12.914 que a triagem dá como «só citados», cerca de metade era engano, por isso a triagem sozinha não chega para os tirar.
+
 ## Perguntas coloquiais e compostas: palavras do dia a dia (22/12/2026)
 
 **O problema** (medição de 18/12, `indice1812`, sem LLM): 0 certas em 100 compostas, e 135 «não sei» em 281 coloquiais.
