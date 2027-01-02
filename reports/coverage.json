@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-01",
+  "generated_at": "2027-01-02",
   "methodology": "Contagem direta dos ficheiros Markdown em data/ com front matter válido; sem estimativas de completude. Ano = data de publicação.",
   "totals": {
-    "documents": 553723,
+    "documents": 553724,
     "sources_registered": 11,
     "sources_operational": 10,
-    "validated_documents": 553723
+    "validated_documents": 553724
   },
   "by_jurisdiction": {
-    "european_union": 142728,
+    "european_union": 142729,
     "portugal": 379006,
     "regional": 31989
   },
@@ -113,7 +113,7 @@
     "regulamento-cmvm": 198,
     "regulamento-extracto": 3,
     "regulamento-extrato": 10,
-    "regulation": 102486,
+    "regulation": 102487,
     "relatorio": 1,
     "resolucao": 15280,
     "resolucao-assembleia-legislativa-regional": 1877,
@@ -128,7 +128,7 @@
   },
   "by_source": {
     "dre": 410995,
-    "eurlex-cellar": 142728
+    "eurlex-cellar": 142729
   },
   "by_year": {
     "1833": 2,
@@ -288,16 +288,16 @@
     "2023": 11344,
     "2024": 11486,
     "2025": 11548,
-    "2026": 10495
+    "2026": 10496
   },
   "by_territory": {
     "acores": 28410,
     "madeira": 3579,
-    "nacional": 521734
+    "nacional": 521735
   },
   "by_version_kind": {
     "consolidated": 15889,
-    "original": 521285,
+    "original": 521286,
     "translation": 16549
   },
   "by_legal_status": {
@@ -305,24 +305,24 @@
     "not_in_force": 115031,
     "partially_in_force": 792,
     "repealed": 20660,
-    "unknown": 213539
+    "unknown": 213540
   },
   "by_origin": {
     "importacao_inicial": 1,
-    "recolha_direta": 553722
+    "recolha_direta": 553723
   },
   "by_text_quality": {
     "metadados": 14432,
     "pdf": 7219,
-    "texto": 532072
+    "texto": 532073
   },
   "with_version_history": 11384,
   "relationships_by_type": {
     "amended_by": 180274,
-    "amends": 48995,
-    "based_on": 168630,
+    "amends": 48996,
+    "based_on": 168631,
     "cited_by": 29627,
-    "cites": 1095954,
+    "cites": 1095962,
     "corrected_by": 31053,
     "corrects": 832,
     "implicitly_repeals": 9133,
@@ -335,7 +335,7 @@
     "transposes": 2982
   },
   "by_validation_status": {
-    "validated": 553723
+    "validated": 553724
   },
   "documents_listed": false,
   "documents": []
